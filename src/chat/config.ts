@@ -61,7 +61,7 @@ const EnvSchema = z.object({
   /** Aufbewahrung in Tagen; 0 schaltet das Protokoll ab und leert die Datei. */
   MISS_LOG_DAYS: z.coerce.number().int().min(0).max(90).default(30),
   HOST: z.string().default('127.0.0.1'),
-  PORT: z.coerce.number().int().min(1).max(65535).default(8787),
+  PORT: z.coerce.number().int().min(1).max(65535).default(8795),
   BASE_PATH: z
     .string()
     .regex(/^\/[a-z0-9-]+$/)

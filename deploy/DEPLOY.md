@@ -5,13 +5,13 @@ Annahmen (in Schritt 0 geprüft):
 
 - Repository-Verzeichnis: `/var/www/kodini-chat`
 - Webroot der Website: `/var/www/kodinitools.com`
-- Der Chat-Server läuft auf Port 8787 und ist nur lokal erreichbar. NGINX leitet `/chat-api/` dorthin weiter.
+- Der Chat-Server läuft auf Port 8795 und ist nur lokal erreichbar. NGINX leitet `/chat-api/` dorthin weiter.
 
 ## 0. Prüfen
 
 ```bash
 node -v; npm -v; pm2 -v; nginx -v
-ss -ltnp | grep -E ':8787\b' || echo "Port 8787 frei"
+ss -ltnp | grep -E ':8795\b' || echo "Port 8795 frei"
 grep -rlE "server_name[^;]*kodinitools\.com" /etc/nginx/sites-enabled/ /etc/nginx/conf.d/ 2>/dev/null
 grep -rhE "^\s*root " /etc/nginx/sites-enabled/ 2>/dev/null | sort -u
 ```
@@ -57,7 +57,7 @@ Die übrigen Werte bleiben wie sie sind.
 ```bash
 pm2 start deploy/ecosystem.config.cjs
 pm2 save
-curl -s http://127.0.0.1:8787/chat-api/health; echo
+curl -s http://127.0.0.1:8795/chat-api/health; echo
 ```
 
 Erwartet wird `{"ok":true,"kb":"…"}`. Bei einem Fehler zeigt `pm2 logs kodini-chat --lines 30` die Ursache.
