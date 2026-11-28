@@ -89,7 +89,7 @@
         "lokal"
       ],
       "public_url": "https://kodinitools.com/",
-      "content": "Nur im Browser, ohne Upload: Audio-Normalizer, 19-Band EQ Pro, Interaktiver Audio-Equalizer, Wiedergabelisten-Generator, Musikplayer, Alarmtool, Fotocollage, Kodini Farbextraktor, Texteditor und PDF-Editor.\nTeils Browser, teils Server: Audio-Konverter (ab 20 MB Server), Audio-Schneider (Server-Modus nur für manche Formate), Audio-Visualizer (MP4-, GIF- und HQ-Export), Bildkonverter (TIFF, HEIC, RAW) und Batch Bildbearbeitung (nur SVG-Export).\nAuf dem Server: MP3-Konverter, Wiedergabelisten-Konverter, Videokonverter und Favicon-Generator. Der Moderne Musikplayer streamt das KodiniTools Radio vom Server, die Bildergalerie liefert ihre Bilder vom Server.\nHochgeladene Dateien werden nach der Verarbeitung automatisch gelöscht; die genauen Fristen nenne ich Ihnen je Tool.",
+      "content": "Nur im Browser, ohne Upload: Audio-Normalizer, 19-Band EQ Pro, Interaktiver Audio-Equalizer, Wiedergabelisten-Generator, Musikplayer, Alarmtool, Fotocollage, Kodini Farbextraktor, Texteditor und PDF-Editor.\nTeils Browser, teils Server: Audio-Konverter (ab 20 MB Server), Audio-Schneider (Server-Modus nur für manche Formate), Audio-Visualizer (MP4-, GIF- und HQ-Export), Bildkonverter (Öffnen von TIFF, HEIC und RAW, Speichern als TIFF, HEIF, GIF und SVG) und Batch Bildbearbeitung (nur SVG-Export).\nAuf dem Server: MP3-Konverter, Wiedergabelisten-Konverter, Videokonverter und Favicon-Generator. Der Moderne Musikplayer streamt das KodiniTools Radio vom Server, die Bildergalerie liefert ihre Bilder vom Server.\nHochgeladene Dateien werden nach der Verarbeitung automatisch gelöscht; die genauen Fristen nenne ich Ihnen je Tool.",
       "facts": [],
       "provenance": [
         {
@@ -102,8 +102,7 @@
           "commit": "252ea346bf",
           "path": "src/locales/de.json"
         }
-      ],
-      "review_note": "Verarbeitungsort laut Code-Analyse 2026-11-28; Startseiten-Angaben weichen teils ab (Kodini: beide gelten, transparent je Tool erklären)."
+      ]
     },
     {
       "id": "startseite.technik.browser-oder-server.en",
@@ -121,7 +120,7 @@
         "local"
       ],
       "public_url": "https://kodinitools.com/?lang=en",
-      "content": "Browser only, no upload: Audio Normalizer, 19-Band EQ Pro, Interactive Audio Equalizer, Audio Playlist Generator, Music Player, Alarm Tool, Photo Collage, Kodini Color Extractor, Text Editor and PDF Editor.\nPartly browser, partly server: Audio Converter (server from 20 MB), Audio Cutter (server mode only for some formats), Audio Visualizer (MP4, GIF and HQ export), Image Converter (TIFF, HEIC, RAW) and Batch Image Editor (SVG export only).\nOn the server: MP3 Converter, Playlist to WebM Converter, Video Converter and Favicon Generator. The Modern Music Player streams KodiniTools Radio from the server, and the gallery serves its images from the server.\nUploaded files are deleted automatically after processing; I can tell you the exact times per tool.",
+      "content": "Browser only, no upload: Audio Normalizer, 19-Band EQ Pro, Interactive Audio Equalizer, Audio Playlist Generator, Music Player, Alarm Tool, Photo Collage, Kodini Color Extractor, Text Editor and PDF Editor.\nPartly browser, partly server: Audio Converter (server from 20 MB), Audio Cutter (server mode only for some formats), Audio Visualizer (MP4, GIF and HQ export), Image Converter (opening TIFF, HEIC and RAW, saving as TIFF, HEIF, GIF and SVG) and Batch Image Editor (SVG export only).\nOn the server: MP3 Converter, Playlist to WebM Converter, Video Converter and Favicon Generator. The Modern Music Player streams KodiniTools Radio from the server, and the gallery serves its images from the server.\nUploaded files are deleted automatically after processing; I can tell you the exact times per tool.",
       "facts": [],
       "provenance": [
         {
@@ -134,8 +133,7 @@
           "commit": "252ea346bf",
           "path": "src/locales/de.json"
         }
-      ],
-      "review_note": "Verarbeitungsort laut Code-Analyse 2026-11-28; Startseiten-Angaben weichen teils ab (Kodini: beide gelten, transparent je Tool erklären)."
+      ]
     }
   ]
 }

@@ -74,7 +74,7 @@ tool('visualizer','Audio-Visualizer','Audio Visualizer',Vi,'hybrid',u('/visualiz
 B='Bildkonverter'
 tool('bildkonverter','Bildkonverter','Image Converter',B,'hybrid',u('/bildkonverter/'),
  ['bildkonverter','bild konverter','image converter','bild umwandeln','jpg in png','heic in jpg','webp umwandeln','convert image'],
- ['src/i18n/de.ts','src/i18n/en.ts','backend-deploy/routes/convert.js'],
+ ['src/i18n/de.ts','src/i18n/en.ts','backend-deploy/routes/convert.js','src/utils/fileUtils.ts','src/utils/formatInfo.ts','src/utils/exportUtils.ts'],
  [fact('bildkonverter.server_max_mb','Höchstgröße für Server-Formate in MB','300',rc(B,'backend-deploy/routes/convert.js',r'fileSize: (\d+) \* 1024 \* 1024'))])
 Ba='Bilder-Batchbearbeitung'
 tool('bilder-batchbearbeitung','Batch Bildbearbeitung','Batch Image Editor',Ba,'hybrid',u('/bilderseriebearbeiten/','/bilderseriebearbeiten/app'),
@@ -97,7 +97,9 @@ tool('favicon-tool','Favicon-Generator','Favicon Generator',F,'server',u('/favic
  [fact('favicon-tool.max_mb','Höchstgröße des Bildes in MB','10',rc(F,'src/lib/constants.ts',r'MAX_BYTES = (\d+) \* 1024'))])
 tool('bildergalerie','Bildergalerie','Discover the world in pictures','Kodini-Bildergalerie','server',u('/bildergalerie/'),
  ['bildergalerie','galerie','gallery','image gallery','discover the world in pictures','entdecke die welt in bildern','bilder kaufen','buy images'],
- ['src/i18n/locales/de.ts','src/i18n/locales/en.ts'])
+ ['src/i18n/locales/de.ts','src/i18n/locales/en.ts','backend/api/orders.php'],
+ [fact('bildergalerie.download_days','Gekaufte Bilder: Download-Zeitraum in Tagen','30',rc('Kodini-Bildergalerie','backend/api/orders.php',r"ORDER_DOWNLOAD_DAYS', (\d+)")),
+  fact('bildergalerie.max_downloads','Gekaufte Bilder: höchstens so viele Downloads','20',rc('Kodini-Bildergalerie','backend/api/orders.php',r"ORDER_MAX_DOWNLOADS', (\d+)"))])
 tool('text-editor','Texteditor','Text Editor','Text-Editor','browser',u('/texteditor/','/texteditor/app'),
  ['texteditor','text editor','text-editor','markdown editor','notizen','txt bearbeiten'],
  ['src/i18n/messages.ts','src/components/EditorToolbar.vue'])

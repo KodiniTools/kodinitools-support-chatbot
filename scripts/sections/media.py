@@ -49,15 +49,14 @@ write('playliste-konverter',
  + sec('playliste-konverter','technik','verarbeitung','/playlistkonverter/',
   ('Wiedergabelisten-Konverter: Upload, Grenzen und Löschung', ['upload','server','größe','limit','500 mb','5 gb','anzahl','tracks','gelöscht'],
    '''Der Wiedergabelisten-Konverter fügt die Tracks auf dem KodiniTools-Server zusammen; Ihre Dateien werden dafür hochgeladen.
-Grenzen: höchstens 500 MB pro Datei und 5 GB pro Wiedergabeliste, bis zu 200 Dateien pro Upload. Die Startseite nennt bis zu 50 Tracks als Richtwert; verbindlich sind die genannten Größen.
+Grenzen: höchstens 500 MB pro Datei und 5 GB pro Wiedergabeliste, bis zu 200 Dateien pro Upload.
 Ihre Dateien werden nach 1 Stunde ohne Aktivität automatisch vom Server gelöscht.'''),
   ('Playlist to WebM Converter: upload, limits and deletion', ['upload','server','size','limit','500 mb','5 gb','number','tracks','deleted'],
    '''The Playlist to WebM Converter joins the tracks on the KodiniTools server, so your files are uploaded.
-Limits: up to 500 MB per file and 5 GB per playlist, up to 200 files per upload. The home page mentions up to 50 tracks as a guideline; the sizes above are what counts.
+Limits: up to 500 MB per file and 5 GB per playlist, up to 200 files per upload.
 Your files are deleted from the server automatically after 1 hour without activity.'''),
   prov(P,'server/config.js:18-24','server/app.js:115-514','index.html:227,348'),
-  facts=['playliste-konverter.max_file_mb','playliste-konverter.max_total_gb','playliste-konverter.max_files','playliste-konverter.session_ttl_min'],
-  note='„50 Tracks“: laut Kodini 2026-11-28 keine Empfehlung, als Option behalten. Löschfrist 1 h = Code-Standard, später mit Server abgleichen.')
+  facts=['playliste-konverter.max_file_mb','playliste-konverter.max_total_gb','playliste-konverter.max_files','playliste-konverter.session_ttl_min'])
 )
 
 # ---------- Videokonverter ----------
@@ -89,8 +88,7 @@ write('videokonverter',
 - Deletion: the source file is deleted after conversion and the result after your download. If you do not download it, it is removed automatically after 15 minutes.
 - At most 10 uploads are possible within 15 minutes.'''),
   prov(V,'backend/src/config.ts:11-30','backend/src/routes/convert.ts:203-219','frontend/js/converter.js:525-532'),
-  facts=['videokonverter.max_gb','videokonverter.cleanup_min'],
-  note='15 Min = Code-Standard; später mit Server abgleichen. Video-Cutter nie erwähnen.')
+  facts=['videokonverter.max_gb','videokonverter.cleanup_min'])
 )
 
 # ---------- Audio-Visualizer ----------
@@ -126,8 +124,7 @@ Dateien auf dem Server werden nach 1 Stunde automatisch gelöscht.'''),
 - On the KodiniTools server: “Save MP4” (converting the recording), “Export as GIF” and the high-quality export. For these the file is uploaded, up to 5 GB.
 Files on the server are deleted automatically after 1 hour.'''),
   prov(Vi,'server/routes/api.js:58,114,201,707,1042','src/lib/i18n/de.ts:1264-1290'),
-  facts=['visualizer.upload_max_gb','visualizer.cleanup_min'],
-  note='1 h = Code-Standard; später mit Server abgleichen.')
+  facts=['visualizer.upload_max_gb','visualizer.cleanup_min'])
 )
 
 # ---------- Alarmtool ----------

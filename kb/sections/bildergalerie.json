@@ -17,8 +17,11 @@
         "bild"
       ],
       "public_url": "https://kodinitools.com/bildergalerie/",
-      "content": "1. Öffnen Sie die Bildergalerie und wählen Sie eine Kategorie.\n2. Öffnen Sie ein Bild in der Großansicht.\n3. Kostenlose Bilder laden Sie mit „Herunterladen“. Sie dürfen sie privat und nicht kommerziell nutzen, auch verändert und ohne Namensnennung.\n4. Bei kostenpflichtigen Bildern klicken Sie auf „Kaufen · {Preis}“, bestätigen den Hinweis zum Widerrufsrecht und bezahlen. Danach laden Sie das Original mit „Original herunterladen“; der Link bleibt eine begrenzte Zeit gültig. Gekaufte Bilder dürfen privat und kommerziell genutzt, aber nicht weitergegeben oder weiterverkauft werden.\nBilder lassen sich auch direkt an Fotocollage, Bildkonverter, Batch Bildbearbeitung oder Farbextraktor übergeben.",
-      "facts": [],
+      "content": "1. Öffnen Sie die Bildergalerie und wählen Sie eine Kategorie.\n2. Öffnen Sie ein Bild in der Großansicht.\n3. Kostenlose Bilder laden Sie mit „Herunterladen“. Sie dürfen sie privat und nicht kommerziell nutzen, auch verändert und ohne Namensnennung.\n4. Bei kostenpflichtigen Bildern klicken Sie auf „Kaufen · {Preis}“, bestätigen den Hinweis zum Widerrufsrecht und bezahlen. Danach laden Sie das Original mit „Original herunterladen“; der Download ist 30 Tage lang und höchstens 20 Mal möglich. Gekaufte Bilder dürfen privat und kommerziell genutzt, aber nicht weitergegeben oder weiterverkauft werden.\nBilder lassen sich auch direkt an Fotocollage, Bildkonverter, Batch Bildbearbeitung oder Farbextraktor übergeben.",
+      "facts": [
+        "bildergalerie.download_days",
+        "bildergalerie.max_downloads"
+      ],
       "provenance": [
         {
           "repo": "Kodini-Bildergalerie",
@@ -31,9 +34,14 @@
           "commit": "cb1fd70003",
           "path": "src/i18n/locales/en.ts",
           "lines": "450"
+        },
+        {
+          "repo": "Kodini-Bildergalerie",
+          "commit": "cb1fd70003",
+          "path": "backend/api/orders.php",
+          "lines": "8,19-20"
         }
-      ],
-      "review_note": "Verkauf laut Kodini 2026-11-28 live (Zahlung über Stripe). Lizenztexte vor Freigabe mit Kodini abstimmen."
+      ]
     },
     {
       "id": "bildergalerie.bedienung.herunterladen-kaufen.en",
@@ -51,8 +59,11 @@
         "image"
       ],
       "public_url": "https://kodinitools.com/bildergalerie/?lang=en",
-      "content": "1. Open the gallery and pick a category.\n2. Open an image in the large view.\n3. Free images: download them with “Download”. You may use them privately and non-commercially, also modified and without attribution.\n4. Paid images: click “Buy · {price}”, confirm the note on the right of withdrawal and pay. Afterwards you download the original; the link stays valid for a limited time. Purchased images may be used privately and commercially, but the file may not be passed on or resold.\nImages can also be handed directly to Photo Collage, Image Converter, Batch Image Editor or Color Extractor.",
-      "facts": [],
+      "content": "1. Open the gallery and pick a category.\n2. Open an image in the large view.\n3. Free images: download them with “Download”. You may use them privately and non-commercially, also modified and without attribution.\n4. Paid images: click “Buy · {price}”, confirm the note on the right of withdrawal and pay. Afterwards you download the original; downloading is possible for 30 days and up to 20 times. Purchased images may be used privately and commercially, but the file may not be passed on or resold.\nImages can also be handed directly to Photo Collage, Image Converter, Batch Image Editor or Color Extractor.",
+      "facts": [
+        "bildergalerie.download_days",
+        "bildergalerie.max_downloads"
+      ],
       "provenance": [
         {
           "repo": "Kodini-Bildergalerie",
@@ -65,9 +76,14 @@
           "commit": "cb1fd70003",
           "path": "src/i18n/locales/en.ts",
           "lines": "450"
+        },
+        {
+          "repo": "Kodini-Bildergalerie",
+          "commit": "cb1fd70003",
+          "path": "backend/api/orders.php",
+          "lines": "8,19-20"
         }
-      ],
-      "review_note": "Verkauf laut Kodini 2026-11-28 live (Zahlung über Stripe). Lizenztexte vor Freigabe mit Kodini abstimmen."
+      ]
     },
     {
       "id": "bildergalerie.technik.zahlung.de",
@@ -85,17 +101,25 @@
         "abgebrochen"
       ],
       "public_url": "https://kodinitools.com/bildergalerie/",
-      "content": "- „Die Zahlung ist noch nicht bestätigt“: Das kann einen Moment dauern; laden Sie die Seite gleich noch einmal.\n- „Der Kauf wurde abgebrochen. Es wurde nichts berechnet.“\n- „Der Download-Zeitraum für diesen Kauf ist abgelaufen.“: Der Download-Link ist nur eine begrenzte Zeit gültig. Wenden Sie sich bitte über das Kontaktformular an uns.\n- „Der Verkauf ist gerade nicht möglich.“: Versuchen Sie es später erneut.",
-      "facts": [],
+      "content": "- „Die Zahlung ist noch nicht bestätigt“: Das kann einen Moment dauern; laden Sie die Seite gleich noch einmal.\n- „Der Kauf wurde abgebrochen. Es wurde nichts berechnet.“\n- „Der Download-Zeitraum für diesen Kauf ist abgelaufen.“: Ein Kauf kann 30 Tage lang und höchstens 20 Mal heruntergeladen werden. Wenden Sie sich bitte über das Kontaktformular an uns.\n- „Der Verkauf ist gerade nicht möglich.“: Versuchen Sie es später erneut.",
+      "facts": [
+        "bildergalerie.download_days",
+        "bildergalerie.max_downloads"
+      ],
       "provenance": [
         {
           "repo": "Kodini-Bildergalerie",
           "commit": "cb1fd70003",
           "path": "src/i18n/locales/de.ts",
-          "lines": "455-500"
+          "lines": "455-500,548"
+        },
+        {
+          "repo": "Kodini-Bildergalerie",
+          "commit": "cb1fd70003",
+          "path": "backend/api/orders.php",
+          "lines": "19-20"
         }
-      ],
-      "review_note": "Kontaktweg bei abgelaufenem Download mit Kodini klären."
+      ]
     },
     {
       "id": "bildergalerie.technik.zahlung.en",
@@ -113,17 +137,25 @@
         "cancelled"
       ],
       "public_url": "https://kodinitools.com/bildergalerie/?lang=en",
-      "content": "- “The payment has not been confirmed yet.”: this can take a moment; please reload the page shortly.\n- “The purchase was cancelled. You have not been charged.”\n- “The download period for this purchase has expired.”: the download link is only valid for a limited time. Please contact us via the contact form.\n- “Purchases are not possible right now.”: please try again later.",
-      "facts": [],
+      "content": "- “The payment has not been confirmed yet.”: this can take a moment; please reload the page shortly.\n- “The purchase was cancelled. You have not been charged.”\n- “The download period for this purchase has expired.”: a purchase can be downloaded for 30 days and up to 20 times. Please contact us via the contact form.\n- “Purchases are not possible right now.”: please try again later.",
+      "facts": [
+        "bildergalerie.download_days",
+        "bildergalerie.max_downloads"
+      ],
       "provenance": [
         {
           "repo": "Kodini-Bildergalerie",
           "commit": "cb1fd70003",
           "path": "src/i18n/locales/de.ts",
-          "lines": "455-500"
+          "lines": "455-500,548"
+        },
+        {
+          "repo": "Kodini-Bildergalerie",
+          "commit": "cb1fd70003",
+          "path": "backend/api/orders.php",
+          "lines": "19-20"
         }
-      ],
-      "review_note": "Kontaktweg bei abgelaufenem Download mit Kodini klären."
+      ]
     }
   ]
 }

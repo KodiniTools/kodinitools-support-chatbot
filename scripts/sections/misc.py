@@ -18,15 +18,16 @@ For many images at once, use “Convert multiple images”.'''),
  + sec('bildkonverter','technik','verarbeitung','/bildkonverter/',
   ('Bildkonverter: Welche Formate werden hochgeladen?', ['upload','server','browser','heic','tiff','raw','datenschutz','größe','limit'],
    '''Der Bildkonverter arbeitet gemischt:
-- JPEG, PNG, WebP, GIF, BMP und SVG werden direkt in Ihrem Browser umgewandelt, ohne Upload.
-- TIFF, HEIC/HEIF und Kamera-RAW-Formate (zum Beispiel CR2, CR3, NEF, ARW, DNG, RAF, ORF, RW2, PEF) kann der Browser nicht selbst lesen. Diese Dateien werden zur Umwandlung auf den KodiniTools-Server übertragen (bis 300 MB) und direkt danach gelöscht.'''),
+- Im Browser, ohne Upload: Öffnen von JPEG, PNG, WebP, GIF, BMP und SVG sowie Speichern als JPEG, PNG, WebP, AVIF, BMP oder PDF.
+- Auf dem KodiniTools-Server: Öffnen von TIFF, HEIC/HEIF und Kamera-RAW-Formaten (zum Beispiel CR2, CR3, NEF, ARW, DNG, RAF, ORF, RW2, PEF), weil der Browser sie nicht selbst lesen kann, sowie Speichern als TIFF, HEIF, GIF oder SVG.
+Für die Server-Schritte wird das Bild hochgeladen (bis 300 MB). Es wird nur während der Umwandlung verarbeitet und danach sofort gelöscht, nicht gespeichert.'''),
   ('Image Converter: which formats are uploaded?', ['upload','server','browser','heic','tiff','raw','privacy','size','limit'],
    '''The Image Converter works in two ways:
-- JPEG, PNG, WebP, GIF, BMP and SVG are converted right in your browser, without an upload.
-- TIFF, HEIC/HEIF and camera RAW formats (for example CR2, CR3, NEF, ARW, DNG, RAF, ORF, RW2, PEF) cannot be read by the browser itself. These files are sent to the KodiniTools server for conversion (up to 300 MB) and deleted right afterwards.'''),
-  prov(B,'backend-deploy/routes/convert.js:3,13,153,170-222','README.md'),
-  facts=['bildkonverter.server_max_mb'],
-  note='Eigene App-FAQ nennt „spätestens innerhalb von 15 Minuten“ und GIF als Serverformat; Code: GIF im Browser, Löschung sofort. Widerspruch vor Freigabe klären.')
+- In the browser, without an upload: opening JPEG, PNG, WebP, GIF, BMP and SVG, and saving as JPEG, PNG, WebP, AVIF, BMP or PDF.
+- On the KodiniTools server: opening TIFF, HEIC/HEIF and camera RAW formats (for example CR2, CR3, NEF, ARW, DNG, RAF, ORF, RW2, PEF), because the browser cannot read them itself, and saving as TIFF, HEIF, GIF or SVG.
+For the server steps the image is uploaded (up to 300 MB). It is only processed during the conversion and deleted right afterwards, not stored.'''),
+  prov(B,'backend-deploy/routes/convert.js:11-13,153,222','src/utils/fileUtils.ts:23,37,60-63','src/utils/formatInfo.ts:69-118','src/utils/exportUtils.ts:339,362,384,476'),
+  facts=['bildkonverter.server_max_mb'])
 )
 
 # ---------- Batch Bildbearbeitung ----------
@@ -135,8 +136,7 @@ Das Bild darf höchstens 10 MB groß sein. Meldung „Zeitüberschreitung – bi
 It is processed in memory only and not stored permanently.
 The image can be up to 10 MB. “Request timed out – please try again.”: processing took too long; try again, possibly with a smaller image.'''),
   prov(F,'main.py:210-211,292,323','src/stores/favicon.ts:181-203','src/lib/constants.ts:1'),
-  facts=['favicon-tool.max_mb'],
-  note='Startseiten-FAQ im Repo sagt noch „Browser“; live laut Kodini 2026-11-28 korrigiert (Server).')
+  facts=['favicon-tool.max_mb'])
 )
 
 # ---------- Bildergalerie ----------
@@ -147,29 +147,29 @@ write('bildergalerie',
    '''1. Öffnen Sie die Bildergalerie und wählen Sie eine Kategorie.
 2. Öffnen Sie ein Bild in der Großansicht.
 3. Kostenlose Bilder laden Sie mit „Herunterladen“. Sie dürfen sie privat und nicht kommerziell nutzen, auch verändert und ohne Namensnennung.
-4. Bei kostenpflichtigen Bildern klicken Sie auf „Kaufen · {Preis}“, bestätigen den Hinweis zum Widerrufsrecht und bezahlen. Danach laden Sie das Original mit „Original herunterladen“; der Link bleibt eine begrenzte Zeit gültig. Gekaufte Bilder dürfen privat und kommerziell genutzt, aber nicht weitergegeben oder weiterverkauft werden.
+4. Bei kostenpflichtigen Bildern klicken Sie auf „Kaufen · {Preis}“, bestätigen den Hinweis zum Widerrufsrecht und bezahlen. Danach laden Sie das Original mit „Original herunterladen“; der Download ist 30 Tage lang und höchstens 20 Mal möglich. Gekaufte Bilder dürfen privat und kommerziell genutzt, aber nicht weitergegeben oder weiterverkauft werden.
 Bilder lassen sich auch direkt an Fotocollage, Bildkonverter, Batch Bildbearbeitung oder Farbextraktor übergeben.'''),
   ('Download or buy images from the gallery', ['gallery','download','buy','license','free','image'],
    '''1. Open the gallery and pick a category.
 2. Open an image in the large view.
 3. Free images: download them with “Download”. You may use them privately and non-commercially, also modified and without attribution.
-4. Paid images: click “Buy · {price}”, confirm the note on the right of withdrawal and pay. Afterwards you download the original; the link stays valid for a limited time. Purchased images may be used privately and commercially, but the file may not be passed on or resold.
+4. Paid images: click “Buy · {price}”, confirm the note on the right of withdrawal and pay. Afterwards you download the original; downloading is possible for 30 days and up to 20 times. Purchased images may be used privately and commercially, but the file may not be passed on or resold.
 Images can also be handed directly to Photo Collage, Image Converter, Batch Image Editor or Color Extractor.'''),
-  prov(Gal,'src/i18n/locales/de.ts:130,449-540','src/i18n/locales/en.ts:450'),
-  note='Verkauf laut Kodini 2026-11-28 live (Zahlung über Stripe). Lizenztexte vor Freigabe mit Kodini abstimmen.')
+  prov(Gal,'src/i18n/locales/de.ts:130,449-540','src/i18n/locales/en.ts:450','backend/api/orders.php:8,19-20'),
+  facts=['bildergalerie.download_days','bildergalerie.max_downloads'])
  + sec('bildergalerie','technik','zahlung','/bildergalerie/',
   ('Bildergalerie: Probleme beim Kauf', ['kauf','zahlung','bezahlt','download','abgelaufen','abgebrochen'],
    '''- „Die Zahlung ist noch nicht bestätigt“: Das kann einen Moment dauern; laden Sie die Seite gleich noch einmal.
 - „Der Kauf wurde abgebrochen. Es wurde nichts berechnet.“
-- „Der Download-Zeitraum für diesen Kauf ist abgelaufen.“: Der Download-Link ist nur eine begrenzte Zeit gültig. Wenden Sie sich bitte über das Kontaktformular an uns.
+- „Der Download-Zeitraum für diesen Kauf ist abgelaufen.“: Ein Kauf kann 30 Tage lang und höchstens 20 Mal heruntergeladen werden. Wenden Sie sich bitte über das Kontaktformular an uns.
 - „Der Verkauf ist gerade nicht möglich.“: Versuchen Sie es später erneut.'''),
   ('Gallery: problems with a purchase', ['purchase','payment','paid','download','expired','cancelled'],
    '''- “The payment has not been confirmed yet.”: this can take a moment; please reload the page shortly.
 - “The purchase was cancelled. You have not been charged.”
-- “The download period for this purchase has expired.”: the download link is only valid for a limited time. Please contact us via the contact form.
+- “The download period for this purchase has expired.”: a purchase can be downloaded for 30 days and up to 20 times. Please contact us via the contact form.
 - “Purchases are not possible right now.”: please try again later.'''),
-  prov(Gal,'src/i18n/locales/de.ts:455-500'),
-  note='Kontaktweg bei abgelaufenem Download mit Kodini klären.')
+  prov(Gal,'src/i18n/locales/de.ts:455-500,548','backend/api/orders.php:19-20'),
+  facts=['bildergalerie.download_days','bildergalerie.max_downloads'])
 )
 
 # ---------- Texteditor ----------
@@ -253,14 +253,13 @@ You will find all tools in the overview on the home page.'''),
  + sec('startseite','technik','browser-oder-server','/',
   ('Welche Tools arbeiten im Browser, welche auf dem Server?', ['browser','server','upload','datenschutz','hochgeladen','lokal'],
    '''Nur im Browser, ohne Upload: Audio-Normalizer, 19-Band EQ Pro, Interaktiver Audio-Equalizer, Wiedergabelisten-Generator, Musikplayer, Alarmtool, Fotocollage, Kodini Farbextraktor, Texteditor und PDF-Editor.
-Teils Browser, teils Server: Audio-Konverter (ab 20 MB Server), Audio-Schneider (Server-Modus nur für manche Formate), Audio-Visualizer (MP4-, GIF- und HQ-Export), Bildkonverter (TIFF, HEIC, RAW) und Batch Bildbearbeitung (nur SVG-Export).
+Teils Browser, teils Server: Audio-Konverter (ab 20 MB Server), Audio-Schneider (Server-Modus nur für manche Formate), Audio-Visualizer (MP4-, GIF- und HQ-Export), Bildkonverter (Öffnen von TIFF, HEIC und RAW, Speichern als TIFF, HEIF, GIF und SVG) und Batch Bildbearbeitung (nur SVG-Export).
 Auf dem Server: MP3-Konverter, Wiedergabelisten-Konverter, Videokonverter und Favicon-Generator. Der Moderne Musikplayer streamt das KodiniTools Radio vom Server, die Bildergalerie liefert ihre Bilder vom Server.
 Hochgeladene Dateien werden nach der Verarbeitung automatisch gelöscht; die genauen Fristen nenne ich Ihnen je Tool.'''),
   ('Which tools work in the browser and which on the server?', ['browser','server','upload','privacy','uploaded','local'],
    '''Browser only, no upload: Audio Normalizer, 19-Band EQ Pro, Interactive Audio Equalizer, Audio Playlist Generator, Music Player, Alarm Tool, Photo Collage, Kodini Color Extractor, Text Editor and PDF Editor.
-Partly browser, partly server: Audio Converter (server from 20 MB), Audio Cutter (server mode only for some formats), Audio Visualizer (MP4, GIF and HQ export), Image Converter (TIFF, HEIC, RAW) and Batch Image Editor (SVG export only).
+Partly browser, partly server: Audio Converter (server from 20 MB), Audio Cutter (server mode only for some formats), Audio Visualizer (MP4, GIF and HQ export), Image Converter (opening TIFF, HEIC and RAW, saving as TIFF, HEIF, GIF and SVG) and Batch Image Editor (SVG export only).
 On the server: MP3 Converter, Playlist to WebM Converter, Video Converter and Favicon Generator. The Modern Music Player streams KodiniTools Radio from the server, and the gallery serves its images from the server.
 Uploaded files are deleted automatically after processing; I can tell you the exact times per tool.'''),
-  prov(H,'src/content/toolCatalog.ts','src/locales/de.json'),
-  note='Verarbeitungsort laut Code-Analyse 2026-11-28; Startseiten-Angaben weichen teils ab (Kodini: beide gelten, transparent je Tool erklären).')
+  prov(H,'src/content/toolCatalog.ts','src/locales/de.json'))
 )

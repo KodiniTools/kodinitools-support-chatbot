@@ -89,7 +89,7 @@
         "limit"
       ],
       "public_url": "https://kodinitools.com/bildkonverter/",
-      "content": "Der Bildkonverter arbeitet gemischt:\n- JPEG, PNG, WebP, GIF, BMP und SVG werden direkt in Ihrem Browser umgewandelt, ohne Upload.\n- TIFF, HEIC/HEIF und Kamera-RAW-Formate (zum Beispiel CR2, CR3, NEF, ARW, DNG, RAF, ORF, RW2, PEF) kann der Browser nicht selbst lesen. Diese Dateien werden zur Umwandlung auf den KodiniTools-Server übertragen (bis 300 MB) und direkt danach gelöscht.",
+      "content": "Der Bildkonverter arbeitet gemischt:\n- Im Browser, ohne Upload: Öffnen von JPEG, PNG, WebP, GIF, BMP und SVG sowie Speichern als JPEG, PNG, WebP, AVIF, BMP oder PDF.\n- Auf dem KodiniTools-Server: Öffnen von TIFF, HEIC/HEIF und Kamera-RAW-Formaten (zum Beispiel CR2, CR3, NEF, ARW, DNG, RAF, ORF, RW2, PEF), weil der Browser sie nicht selbst lesen kann, sowie Speichern als TIFF, HEIF, GIF oder SVG.\nFür die Server-Schritte wird das Bild hochgeladen (bis 300 MB). Es wird nur während der Umwandlung verarbeitet und danach sofort gelöscht, nicht gespeichert.",
       "facts": [
         "bildkonverter.server_max_mb"
       ],
@@ -98,15 +98,27 @@
           "repo": "Bildkonverter",
           "commit": "4b55cf25ec",
           "path": "backend-deploy/routes/convert.js",
-          "lines": "3,13,153,170-222"
+          "lines": "11-13,153,222"
         },
         {
           "repo": "Bildkonverter",
           "commit": "4b55cf25ec",
-          "path": "README.md"
+          "path": "src/utils/fileUtils.ts",
+          "lines": "23,37,60-63"
+        },
+        {
+          "repo": "Bildkonverter",
+          "commit": "4b55cf25ec",
+          "path": "src/utils/formatInfo.ts",
+          "lines": "69-118"
+        },
+        {
+          "repo": "Bildkonverter",
+          "commit": "4b55cf25ec",
+          "path": "src/utils/exportUtils.ts",
+          "lines": "339,362,384,476"
         }
-      ],
-      "review_note": "Eigene App-FAQ nennt „spätestens innerhalb von 15 Minuten“ und GIF als Serverformat; Code: GIF im Browser, Löschung sofort. Widerspruch vor Freigabe klären."
+      ]
     },
     {
       "id": "bildkonverter.technik.verarbeitung.en",
@@ -127,7 +139,7 @@
         "limit"
       ],
       "public_url": "https://kodinitools.com/bildkonverter/?lang=en",
-      "content": "The Image Converter works in two ways:\n- JPEG, PNG, WebP, GIF, BMP and SVG are converted right in your browser, without an upload.\n- TIFF, HEIC/HEIF and camera RAW formats (for example CR2, CR3, NEF, ARW, DNG, RAF, ORF, RW2, PEF) cannot be read by the browser itself. These files are sent to the KodiniTools server for conversion (up to 300 MB) and deleted right afterwards.",
+      "content": "The Image Converter works in two ways:\n- In the browser, without an upload: opening JPEG, PNG, WebP, GIF, BMP and SVG, and saving as JPEG, PNG, WebP, AVIF, BMP or PDF.\n- On the KodiniTools server: opening TIFF, HEIC/HEIF and camera RAW formats (for example CR2, CR3, NEF, ARW, DNG, RAF, ORF, RW2, PEF), because the browser cannot read them itself, and saving as TIFF, HEIF, GIF or SVG.\nFor the server steps the image is uploaded (up to 300 MB). It is only processed during the conversion and deleted right afterwards, not stored.",
       "facts": [
         "bildkonverter.server_max_mb"
       ],
@@ -136,15 +148,27 @@
           "repo": "Bildkonverter",
           "commit": "4b55cf25ec",
           "path": "backend-deploy/routes/convert.js",
-          "lines": "3,13,153,170-222"
+          "lines": "11-13,153,222"
         },
         {
           "repo": "Bildkonverter",
           "commit": "4b55cf25ec",
-          "path": "README.md"
+          "path": "src/utils/fileUtils.ts",
+          "lines": "23,37,60-63"
+        },
+        {
+          "repo": "Bildkonverter",
+          "commit": "4b55cf25ec",
+          "path": "src/utils/formatInfo.ts",
+          "lines": "69-118"
+        },
+        {
+          "repo": "Bildkonverter",
+          "commit": "4b55cf25ec",
+          "path": "src/utils/exportUtils.ts",
+          "lines": "339,362,384,476"
         }
-      ],
-      "review_note": "Eigene App-FAQ nennt „spätestens innerhalb von 15 Minuten“ und GIF als Serverformat; Code: GIF im Browser, Löschung sofort. Widerspruch vor Freigabe klären."
+      ]
     }
   ]
 }

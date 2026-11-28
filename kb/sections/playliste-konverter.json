@@ -101,7 +101,7 @@
         "gelöscht"
       ],
       "public_url": "https://kodinitools.com/playlistkonverter/",
-      "content": "Der Wiedergabelisten-Konverter fügt die Tracks auf dem KodiniTools-Server zusammen; Ihre Dateien werden dafür hochgeladen.\nGrenzen: höchstens 500 MB pro Datei und 5 GB pro Wiedergabeliste, bis zu 200 Dateien pro Upload. Die Startseite nennt bis zu 50 Tracks als Richtwert; verbindlich sind die genannten Größen.\nIhre Dateien werden nach 1 Stunde ohne Aktivität automatisch vom Server gelöscht.",
+      "content": "Der Wiedergabelisten-Konverter fügt die Tracks auf dem KodiniTools-Server zusammen; Ihre Dateien werden dafür hochgeladen.\nGrenzen: höchstens 500 MB pro Datei und 5 GB pro Wiedergabeliste, bis zu 200 Dateien pro Upload.\nIhre Dateien werden nach 1 Stunde ohne Aktivität automatisch vom Server gelöscht.",
       "facts": [
         "playliste-konverter.max_file_mb",
         "playliste-konverter.max_total_gb",
@@ -127,8 +127,7 @@
           "path": "index.html",
           "lines": "227,348"
         }
-      ],
-      "review_note": "„50 Tracks“: laut Kodini 2026-11-28 keine Empfehlung, als Option behalten. Löschfrist 1 h = Code-Standard, später mit Server abgleichen."
+      ]
     },
     {
       "id": "playliste-konverter.technik.verarbeitung.en",
@@ -149,7 +148,7 @@
         "deleted"
       ],
       "public_url": "https://kodinitools.com/playlistkonverter/?lang=en",
-      "content": "The Playlist to WebM Converter joins the tracks on the KodiniTools server, so your files are uploaded.\nLimits: up to 500 MB per file and 5 GB per playlist, up to 200 files per upload. The home page mentions up to 50 tracks as a guideline; the sizes above are what counts.\nYour files are deleted from the server automatically after 1 hour without activity.",
+      "content": "The Playlist to WebM Converter joins the tracks on the KodiniTools server, so your files are uploaded.\nLimits: up to 500 MB per file and 5 GB per playlist, up to 200 files per upload.\nYour files are deleted from the server automatically after 1 hour without activity.",
       "facts": [
         "playliste-konverter.max_file_mb",
         "playliste-konverter.max_total_gb",
@@ -175,8 +174,7 @@
           "path": "index.html",
           "lines": "227,348"
         }
-      ],
-      "review_note": "„50 Tracks“: laut Kodini 2026-11-28 keine Empfehlung, als Option behalten. Löschfrist 1 h = Code-Standard, später mit Server abgleichen."
+      ]
     }
   ]
 }

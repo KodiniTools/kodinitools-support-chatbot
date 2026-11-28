@@ -699,7 +699,10 @@
       "allowed_files": [
         "src/i18n/de.ts",
         "src/i18n/en.ts",
-        "backend-deploy/routes/convert.js"
+        "backend-deploy/routes/convert.js",
+        "src/utils/fileUtils.ts",
+        "src/utils/formatInfo.ts",
+        "src/utils/exportUtils.ts"
       ],
       "facts": [
         {
@@ -915,9 +918,31 @@
       ],
       "allowed_files": [
         "src/i18n/locales/de.ts",
-        "src/i18n/locales/en.ts"
+        "src/i18n/locales/en.ts",
+        "backend/api/orders.php"
       ],
-      "facts": []
+      "facts": [
+        {
+          "id": "bildergalerie.download_days",
+          "description": "Gekaufte Bilder: Download-Zeitraum in Tagen",
+          "expected": "30",
+          "repo_check": {
+            "repo": "Kodini-Bildergalerie",
+            "path": "backend/api/orders.php",
+            "pattern": "ORDER_DOWNLOAD_DAYS', (\\d+)"
+          }
+        },
+        {
+          "id": "bildergalerie.max_downloads",
+          "description": "Gekaufte Bilder: höchstens so viele Downloads",
+          "expected": "20",
+          "repo_check": {
+            "repo": "Kodini-Bildergalerie",
+            "path": "backend/api/orders.php",
+            "pattern": "ORDER_MAX_DOWNLOADS', (\\d+)"
+          }
+        }
+      ]
     },
     {
       "tool_id": "text-editor",

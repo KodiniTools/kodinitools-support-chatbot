@@ -41,8 +41,7 @@ Limits: höchstens 300 MB pro Datei; ZIP-Archive höchstens 500 MB, 1.000 Eintr�
 - On the server, the original is deleted after conversion and the result is removed automatically after 6 hours at the latest.
 Limits: up to 300 MB per file; ZIP archives up to 500 MB, 1,000 entries and 2 GB unpacked.'''),
   prov(A,'src/services/WasmAudioService.ts:7,23','src/stores/audioStore.ts:103','src/utils/audioFiles.ts:2','src/utils/unzipAudio.ts:21-25','backend/server.js:53-58,376-382,496-509','src/locales/de.ts:95','src/locales/en.ts:97-98'),
-  facts=['audiokonverter.max_file_mb','audiokonverter.local_threshold_mb','audiokonverter.result_ttl_h'],
-  note='6 h ist Code-Standard (per Umgebungsvariable änderbar). Laut Kodini 2026-11-28 vorläufig so nennen, später mit Server abgleichen.')
+  facts=['audiokonverter.max_file_mb','audiokonverter.local_threshold_mb','audiokonverter.result_ttl_h'])
  + sec('audiokonverter','fehler','meldungen','/audiokonverter/app',
   ('Fehlermeldungen im Audio-Konverter', ['fehler','zu groß','archiv','zip','nicht unterstützt','verschlüsselt'],
    '''- „Zu groß (max. 300MB)“: Die Datei überschreitet 300 MB. Teilen Sie die Aufnahme oder verwenden Sie ein komprimiertes Format.
@@ -89,8 +88,7 @@ Wenn Ihre Dateien Ihr Gerät nicht verlassen sollen: Der Audio-Konverter wandelt
 - The result is deleted from the server as soon as you save it; unsaved results are removed automatically after 60 minutes.
 If your files should not leave your device: the Audio Converter converts files up to 20 MB right in the browser.'''),
   prov(M,'src/stores/converter.js:103,116-118,322','backend/server.js:42-44','src/locales/de.json:36'),
-  facts=['mp3-konverter.ui_limit','mp3-konverter.result_ttl_min','audiokonverter.local_threshold_mb'],
-  note='100 MB = sichere Angabe laut Kodini 2026-11-28 (Server technisch 300 MB). Browser-Konvertierung angekündigt: Abschnitt anpassen, sobald live.')
+  facts=['mp3-konverter.ui_limit','mp3-konverter.result_ttl_min','audiokonverter.local_threshold_mb'])
 )
 
 # ---------- Audio-Schneider ----------
