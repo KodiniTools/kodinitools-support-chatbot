@@ -1,0 +1,1114 @@
+{
+  "schema_version": 1,
+  "site": {
+    "overview_url": {
+      "de": "https://kodinitools.com/",
+      "en": "https://kodinitools.com/?lang=en"
+    },
+    "contact_url": {
+      "de": "https://kodinitools.com/kontaktformular/",
+      "en": "https://kodinitools.com/kontaktformular/?lang=en"
+    }
+  },
+  "excluded_tools": [
+    "video-cutter"
+  ],
+  "forbidden_terms": [
+    "pdf-editor-privat",
+    "Video-Cutter",
+    "Video schneiden",
+    "Basic Auth",
+    "Gemini",
+    "Lyria",
+    "dcraw",
+    "vtracer",
+    "FastAPI",
+    "Express"
+  ],
+  "repos": [
+    {
+      "name": "Alarmtool",
+      "github": "kodinitools/alarmtool",
+      "branch": "main"
+    },
+    {
+      "name": "Audio-Cutter",
+      "github": "kodinitools/audio-cutter",
+      "branch": "main"
+    },
+    {
+      "name": "Audio-Normalizer",
+      "github": "kodinitools/audio-normalizer",
+      "branch": "main"
+    },
+    {
+      "name": "Audiokonverter",
+      "github": "kodinitools/audiokonverter",
+      "branch": "main"
+    },
+    {
+      "name": "Bilder-Batchbearbeitung",
+      "github": "kodinitools/bilder-batchbearbeitung",
+      "branch": "main"
+    },
+    {
+      "name": "Bildkonverter",
+      "github": "kodinitools/bildkonverter",
+      "branch": "main"
+    },
+    {
+      "name": "Collage-Maker",
+      "github": "kodinitools/collage-maker",
+      "branch": "main"
+    },
+    {
+      "name": "Equalizer-19",
+      "github": "kodinitools/equalizer-19",
+      "branch": "main"
+    },
+    {
+      "name": "Favicon-Tool",
+      "github": "kodinitools/favicon-tool",
+      "branch": "main"
+    },
+    {
+      "name": "Interaktiver-Audioequalizer",
+      "github": "kodinitools/interaktiver-audioequalizer",
+      "branch": "main"
+    },
+    {
+      "name": "Kodini-Bildergalerie",
+      "github": "kodinitools/kodini-bildergalerie",
+      "branch": "main"
+    },
+    {
+      "name": "Kodini-Color-Extractor",
+      "github": "kodinitools/kodini-color-extractor",
+      "branch": "main"
+    },
+    {
+      "name": "Kodinitools-Home",
+      "github": "kodinitools/kodinitools-home",
+      "branch": "main"
+    },
+    {
+      "name": "MP3-Konverter",
+      "github": "kodinitools/mp3-konverter",
+      "branch": "main"
+    },
+    {
+      "name": "Moderner-Musikplayer",
+      "github": "kodinitools/moderner-musikplayer",
+      "branch": "main"
+    },
+    {
+      "name": "PDF-EDITOR",
+      "github": "kodinitools/pdf-editor",
+      "branch": "main"
+    },
+    {
+      "name": "Playlist-Generator",
+      "github": "kodinitools/playlist-generator",
+      "branch": "main"
+    },
+    {
+      "name": "Playliste-Konverter",
+      "github": "kodinitools/playliste-konverter",
+      "branch": "main"
+    },
+    {
+      "name": "Text-Editor",
+      "github": "kodinitools/text-editor",
+      "branch": "main"
+    },
+    {
+      "name": "Ultimativer-Musikplayer",
+      "github": "kodinitools/ultimativer-musikplayer",
+      "branch": "main"
+    },
+    {
+      "name": "Videokonverter",
+      "github": "kodinitools/videokonverter",
+      "branch": "main"
+    },
+    {
+      "name": "Visualizer",
+      "github": "kodinitools/visualizer",
+      "branch": "main"
+    }
+  ],
+  "tools": [
+    {
+      "tool_id": "startseite",
+      "published": true,
+      "name": {
+        "de": "KodiniTools Startseite",
+        "en": "KodiniTools home page"
+      },
+      "repo": "Kodinitools-Home",
+      "processing": null,
+      "public_url": {
+        "de": "https://kodinitools.com/",
+        "en": "https://kodinitools.com/?lang=en"
+      },
+      "aliases": [
+        "startseite",
+        "kodinitools",
+        "homepage",
+        "home page",
+        "übersicht",
+        "alle tools",
+        "all tools"
+      ],
+      "allowed_files": [
+        "src/locales/de.json",
+        "src/locales/en.json",
+        "src/content/toolCatalog.ts"
+      ],
+      "facts": []
+    },
+    {
+      "tool_id": "audiokonverter",
+      "published": true,
+      "name": {
+        "de": "Audio-Konverter",
+        "en": "Audio Converter"
+      },
+      "repo": "Audiokonverter",
+      "processing": "hybrid",
+      "public_url": {
+        "de": "https://kodinitools.com/audiokonverter/",
+        "en": "https://kodinitools.com/audiokonverter/?lang=en"
+      },
+      "app_url": {
+        "de": "https://kodinitools.com/audiokonverter/app",
+        "en": "https://kodinitools.com/audiokonverter/app?lang=en"
+      },
+      "aliases": [
+        "audiokonverter",
+        "audio konverter",
+        "audio-konverter",
+        "audio converter",
+        "audio umwandeln",
+        "musik umwandeln",
+        "wav in mp3",
+        "flac in mp3",
+        "convert audio"
+      ],
+      "allowed_files": [
+        "src/locales/de.ts",
+        "src/locales/en.ts",
+        "src/components/ConversionSettings.vue",
+        "src/components/FileUpload.vue",
+        "src/utils/audioFiles.ts",
+        "src/utils/unzipAudio.ts",
+        "src/services/WasmAudioService.ts",
+        "backend/server.js"
+      ],
+      "facts": [
+        {
+          "id": "audiokonverter.max_file_mb",
+          "description": "Höchstgröße pro Datei in MB",
+          "expected": "300",
+          "repo_check": {
+            "repo": "Audiokonverter",
+            "path": "src/utils/audioFiles.ts",
+            "pattern": "MAX_FILE_SIZE = (\\d+) \\* 1024"
+          }
+        },
+        {
+          "id": "audiokonverter.local_threshold_mb",
+          "description": "Bis zu dieser Größe (MB) wird im Browser umgewandelt",
+          "expected": "20",
+          "repo_check": {
+            "repo": "Audiokonverter",
+            "path": "src/services/WasmAudioService.ts",
+            "pattern": "WASM_THRESHOLD = (\\d+) \\*"
+          }
+        },
+        {
+          "id": "audiokonverter.result_ttl_h",
+          "description": "Ergebnisse werden nach so vielen Stunden entfernt (Code-Standard)",
+          "expected": "6",
+          "repo_check": {
+            "repo": "Audiokonverter",
+            "path": "backend/server.js",
+            "pattern": ": (\\d+) \\* 60 \\* 60 \\* 1000"
+          }
+        }
+      ]
+    },
+    {
+      "tool_id": "mp3-konverter",
+      "published": true,
+      "name": {
+        "de": "MP3-Konverter",
+        "en": "MP3 Converter"
+      },
+      "repo": "MP3-Konverter",
+      "processing": "server",
+      "public_url": {
+        "de": "https://kodinitools.com/mp3konverter/",
+        "en": "https://kodinitools.com/mp3konverter/?lang=en"
+      },
+      "app_url": {
+        "de": "https://kodinitools.com/mp3konverter/app/",
+        "en": "https://kodinitools.com/mp3konverter/app/?lang=en"
+      },
+      "aliases": [
+        "mp3 konverter",
+        "mp3-konverter",
+        "mp3konverter",
+        "mp3 converter",
+        "in mp3 umwandeln",
+        "convert to mp3"
+      ],
+      "allowed_files": [
+        "src/locales/de.json",
+        "src/locales/en.json",
+        "src/stores/converter.js",
+        "backend/server.js"
+      ],
+      "facts": [
+        {
+          "id": "mp3-konverter.ui_limit",
+          "description": "In der Oberfläche genannte Höchstgröße (Kodini: 100 MB nennen)",
+          "expected": "100 MB",
+          "repo_check": {
+            "repo": "MP3-Konverter",
+            "path": "src/locales/de.json",
+            "pattern": "bis (\\d+ MB)"
+          }
+        },
+        {
+          "id": "mp3-konverter.result_ttl_min",
+          "description": "Nicht gespeicherte Ergebnisse werden nach so vielen Minuten entfernt (Code-Standard)",
+          "expected": "60",
+          "repo_check": {
+            "repo": "MP3-Konverter",
+            "path": "backend/server.js",
+            "pattern": "undefined \\? (\\d+) \\* 60 \\* 1000"
+          }
+        }
+      ]
+    },
+    {
+      "tool_id": "audio-cutter",
+      "published": true,
+      "name": {
+        "de": "Audio-Schneider",
+        "en": "Audio Cutter"
+      },
+      "repo": "Audio-Cutter",
+      "processing": "hybrid",
+      "public_url": {
+        "de": "https://kodinitools.com/audio-cutter/",
+        "en": "https://kodinitools.com/audio-cutter/?lang=en"
+      },
+      "app_url": {
+        "de": "https://kodinitools.com/audio-cutter/app",
+        "en": "https://kodinitools.com/audio-cutter/app?lang=en"
+      },
+      "aliases": [
+        "audio schneider",
+        "audio-schneider",
+        "audio cutter",
+        "audio-cutter",
+        "audio schneiden",
+        "mp3 schneiden",
+        "cut audio",
+        "trim audio"
+      ],
+      "allowed_files": [
+        "src/i18n/locales/de.ts",
+        "src/i18n/locales/en.ts",
+        "src/stores/audioCutter.ts",
+        "server/index.js"
+      ],
+      "facts": [
+        {
+          "id": "audio-cutter.server_max_mb",
+          "description": "Höchstgröße im Server-Modus in MB",
+          "expected": "300",
+          "repo_check": {
+            "repo": "Audio-Cutter",
+            "path": "server/index.js",
+            "pattern": "MAX_FILE_MB\\) \\|\\| (\\d+)"
+          }
+        }
+      ]
+    },
+    {
+      "tool_id": "audio-normalizer",
+      "published": true,
+      "name": {
+        "de": "Audio-Normalizer",
+        "en": "Audio Normalizer"
+      },
+      "repo": "Audio-Normalizer",
+      "processing": "browser",
+      "public_url": {
+        "de": "https://kodinitools.com/audionormalisierer/",
+        "en": "https://kodinitools.com/audionormalisierer/?lang=en"
+      },
+      "app_url": {
+        "de": "https://kodinitools.com/audionormalisierer/app",
+        "en": "https://kodinitools.com/audionormalisierer/app?lang=en"
+      },
+      "aliases": [
+        "audio normalizer",
+        "audio-normalizer",
+        "audionormalisierer",
+        "normalisierer",
+        "lautstärke angleichen",
+        "normalize audio",
+        "lufs"
+      ],
+      "allowed_files": [
+        "src/locales/de.json",
+        "src/locales/en.json",
+        "src/data/presets.ts",
+        "src/utils/audioUtils.ts"
+      ],
+      "facts": []
+    },
+    {
+      "tool_id": "equalizer-19",
+      "published": true,
+      "name": {
+        "de": "19-Band EQ Pro",
+        "en": "19-Band EQ Pro"
+      },
+      "repo": "Equalizer-19",
+      "processing": "browser",
+      "public_url": {
+        "de": "https://kodinitools.com/equaliser19/",
+        "en": "https://kodinitools.com/equaliser19/?lang=en"
+      },
+      "app_url": {
+        "de": "https://kodinitools.com/equaliser19/app",
+        "en": "https://kodinitools.com/equaliser19/app?lang=en"
+      },
+      "aliases": [
+        "equalizer 19",
+        "equaliser19",
+        "19 band",
+        "19-band eq",
+        "eq pro",
+        "equalizer mit aufnahme",
+        "19-band equalizer"
+      ],
+      "allowed_files": [
+        "src/i18n/de.ts",
+        "src/i18n/en.ts",
+        "src/utils/offlineRender.ts"
+      ],
+      "facts": [
+        {
+          "id": "equalizer-19.offline_max_min",
+          "description": "Offline-Export höchstens so viele Minuten",
+          "expected": "20",
+          "repo_check": {
+            "repo": "Equalizer-19",
+            "path": "src/utils/offlineRender.ts",
+            "pattern": "MAX_EXPORT_SECONDS = (\\d+) \\* 60"
+          }
+        }
+      ]
+    },
+    {
+      "tool_id": "interaktiver-audioequalizer",
+      "published": true,
+      "name": {
+        "de": "Interaktiver Audio-Equalizer",
+        "en": "Interactive Audio Equalizer"
+      },
+      "repo": "Interaktiver-Audioequalizer",
+      "processing": "browser",
+      "public_url": {
+        "de": "https://kodinitools.com/audioequalizer/",
+        "en": "https://kodinitools.com/audioequalizer/?lang=en"
+      },
+      "app_url": {
+        "de": "https://kodinitools.com/audioequalizer/app",
+        "en": "https://kodinitools.com/audioequalizer/app?lang=en"
+      },
+      "aliases": [
+        "interaktiver equalizer",
+        "interaktiver audio-equalizer",
+        "audioequalizer",
+        "15-band equalizer",
+        "15 band",
+        "interactive equalizer"
+      ],
+      "allowed_files": [
+        "src/stores/i18n.js",
+        "src/composables/useAudioEqualizer.js",
+        "src/stores/presets.js"
+      ],
+      "facts": []
+    },
+    {
+      "tool_id": "playlist-generator",
+      "published": true,
+      "name": {
+        "de": "Wiedergabelisten-Generator",
+        "en": "Audio Playlist Generator"
+      },
+      "repo": "Playlist-Generator",
+      "processing": "browser",
+      "public_url": {
+        "de": "https://kodinitools.com/playlist_generator/",
+        "en": "https://kodinitools.com/playlist_generator/?lang=en"
+      },
+      "app_url": {
+        "de": "https://kodinitools.com/playlist_generator/app",
+        "en": "https://kodinitools.com/playlist_generator/app?lang=en"
+      },
+      "aliases": [
+        "playlist generator",
+        "playlist-generator",
+        "wiedergabelisten-generator",
+        "wiedergabeliste erstellen",
+        "m3u erstellen",
+        "create playlist",
+        "m3u"
+      ],
+      "allowed_files": [
+        "src/i18n/de.ts",
+        "src/i18n/en.ts",
+        "src/stores/playlist.ts",
+        "src/components/PlaylistConfig.vue",
+        "src/utils/zipArchive.ts"
+      ],
+      "facts": []
+    },
+    {
+      "tool_id": "playliste-konverter",
+      "published": true,
+      "name": {
+        "de": "Wiedergabelisten-Konverter",
+        "en": "Playlist to WebM Converter"
+      },
+      "repo": "Playliste-Konverter",
+      "processing": "server",
+      "public_url": {
+        "de": "https://kodinitools.com/playlistkonverter/",
+        "en": "https://kodinitools.com/playlistkonverter/?lang=en"
+      },
+      "app_url": {
+        "de": "https://kodinitools.com/playlistkonverter/app.html",
+        "en": "https://kodinitools.com/playlistkonverter/app.html?lang=en"
+      },
+      "aliases": [
+        "wiedergabelisten-konverter",
+        "playlist konverter",
+        "playlistkonverter",
+        "playliste konverter",
+        "tracks zusammenfügen",
+        "audio zusammenfügen",
+        "merge audio",
+        "playlist to webm",
+        "playlist converter"
+      ],
+      "allowed_files": [
+        "src/i18n/locales/de.json",
+        "src/i18n/locales/en.json",
+        "src/stores/converter.ts",
+        "server/config.js",
+        "index.html"
+      ],
+      "facts": [
+        {
+          "id": "playliste-konverter.max_file_mb",
+          "description": "Höchstgröße pro Datei in MB",
+          "expected": "500",
+          "repo_check": {
+            "repo": "Playliste-Konverter",
+            "path": "server/config.js",
+            "pattern": "MAX_FILE_SIZE, (\\d+) \\* 1024 \\*\\* 2"
+          }
+        },
+        {
+          "id": "playliste-konverter.max_total_gb",
+          "description": "Höchstgröße pro Sitzung in GB",
+          "expected": "5",
+          "repo_check": {
+            "repo": "Playliste-Konverter",
+            "path": "server/config.js",
+            "pattern": "MAX_PLAYLIST_SIZE, (\\d+) \\* 1024 \\*\\* 3"
+          }
+        },
+        {
+          "id": "playliste-konverter.max_files",
+          "description": "Höchstzahl Dateien pro Upload",
+          "expected": "200",
+          "repo_check": {
+            "repo": "Playliste-Konverter",
+            "path": "server/config.js",
+            "pattern": "MAX_FILES = (\\d+)"
+          }
+        },
+        {
+          "id": "playliste-konverter.session_ttl_min",
+          "description": "Sitzung wird nach so vielen Minuten Inaktivität entfernt (Code-Standard)",
+          "expected": "60",
+          "repo_check": {
+            "repo": "Playliste-Konverter",
+            "path": "server/config.js",
+            "pattern": "SESSION_MAX_AGE = (\\d+) \\* 60 \\* 1000"
+          }
+        }
+      ]
+    },
+    {
+      "tool_id": "videokonverter",
+      "published": true,
+      "name": {
+        "de": "Videokonverter",
+        "en": "Video Converter"
+      },
+      "repo": "Videokonverter",
+      "processing": "server",
+      "public_url": {
+        "de": "https://kodinitools.com/videokonverter/",
+        "en": "https://kodinitools.com/videokonverter/?lang=en"
+      },
+      "app_url": {
+        "de": "https://kodinitools.com/videokonverter/app/",
+        "en": "https://kodinitools.com/videokonverter/app/?lang=en"
+      },
+      "aliases": [
+        "videokonverter",
+        "video konverter",
+        "video converter",
+        "video umwandeln",
+        "mp4 umwandeln",
+        "convert video"
+      ],
+      "allowed_files": [
+        "frontend/js/i18n.js",
+        "frontend/js/converter.js",
+        "frontend/index.html",
+        "backend/src/config.ts",
+        "backend/src/routes/convert.ts"
+      ],
+      "facts": [
+        {
+          "id": "videokonverter.max_gb",
+          "description": "Höchstgröße pro Datei in GB",
+          "expected": "5",
+          "repo_check": {
+            "repo": "Videokonverter",
+            "path": "backend/src/config.ts",
+            "pattern": "maxFileSizeGB: (\\d+)"
+          },
+          "live_check": {
+            "url": "https://kodinitools.com/videokonverter/",
+            "pattern": "bis (\\d+) GB"
+          }
+        },
+        {
+          "id": "videokonverter.cleanup_min",
+          "description": "Nicht heruntergeladene Dateien werden nach so vielen Minuten gelöscht (Code-Standard)",
+          "expected": "15",
+          "repo_check": {
+            "repo": "Videokonverter",
+            "path": "backend/src/config.ts",
+            "pattern": "maxAgeMs: (\\d+) \\* 60 \\* 1000"
+          }
+        }
+      ]
+    },
+    {
+      "tool_id": "visualizer",
+      "published": true,
+      "name": {
+        "de": "Audio-Visualizer",
+        "en": "Audio Visualizer"
+      },
+      "repo": "Visualizer",
+      "processing": "hybrid",
+      "public_url": {
+        "de": "https://kodinitools.com/visualizer/",
+        "en": "https://kodinitools.com/visualizer/?lang=en"
+      },
+      "app_url": {
+        "de": "https://kodinitools.com/visualizer/app",
+        "en": "https://kodinitools.com/visualizer/app?lang=en"
+      },
+      "aliases": [
+        "visualizer",
+        "audio visualizer",
+        "audio-visualizer",
+        "musikvideo erstellen",
+        "audio video",
+        "music video"
+      ],
+      "allowed_files": [
+        "src/lib/i18n/de.ts",
+        "src/lib/i18n/en.ts",
+        "server/routes/api.js"
+      ],
+      "facts": [
+        {
+          "id": "visualizer.upload_max_gb",
+          "description": "Höchstgröße für Server-Umwandlung in GB",
+          "expected": "5",
+          "repo_check": {
+            "repo": "Visualizer",
+            "path": "server/routes/api.js",
+            "pattern": "fileSize: (\\d+) \\* 1024 \\* 1024 \\* 1024"
+          }
+        },
+        {
+          "id": "visualizer.cleanup_min",
+          "description": "Server-Dateien werden nach so vielen Minuten entfernt (Code-Standard)",
+          "expected": "60",
+          "repo_check": {
+            "repo": "Visualizer",
+            "path": "server/routes/api.js",
+            "pattern": "const maxAge = (\\d+) \\* 60 \\* 1000"
+          }
+        }
+      ]
+    },
+    {
+      "tool_id": "bildkonverter",
+      "published": true,
+      "name": {
+        "de": "Bildkonverter",
+        "en": "Image Converter"
+      },
+      "repo": "Bildkonverter",
+      "processing": "hybrid",
+      "public_url": {
+        "de": "https://kodinitools.com/bildkonverter/",
+        "en": "https://kodinitools.com/bildkonverter/?lang=en"
+      },
+      "aliases": [
+        "bildkonverter",
+        "bild konverter",
+        "image converter",
+        "bild umwandeln",
+        "jpg in png",
+        "heic in jpg",
+        "webp umwandeln",
+        "convert image"
+      ],
+      "allowed_files": [
+        "src/i18n/de.ts",
+        "src/i18n/en.ts",
+        "backend-deploy/routes/convert.js"
+      ],
+      "facts": [
+        {
+          "id": "bildkonverter.server_max_mb",
+          "description": "Höchstgröße für Server-Formate in MB",
+          "expected": "300",
+          "repo_check": {
+            "repo": "Bildkonverter",
+            "path": "backend-deploy/routes/convert.js",
+            "pattern": "fileSize: (\\d+) \\* 1024 \\* 1024"
+          }
+        }
+      ]
+    },
+    {
+      "tool_id": "bilder-batchbearbeitung",
+      "published": true,
+      "name": {
+        "de": "Batch Bildbearbeitung",
+        "en": "Batch Image Editor"
+      },
+      "repo": "Bilder-Batchbearbeitung",
+      "processing": "hybrid",
+      "public_url": {
+        "de": "https://kodinitools.com/bilderseriebearbeiten/",
+        "en": "https://kodinitools.com/bilderseriebearbeiten/?lang=en"
+      },
+      "app_url": {
+        "de": "https://kodinitools.com/bilderseriebearbeiten/app",
+        "en": "https://kodinitools.com/bilderseriebearbeiten/app?lang=en"
+      },
+      "aliases": [
+        "batch bildbearbeitung",
+        "bilder batchbearbeitung",
+        "bilderserie",
+        "bilderseriebearbeiten",
+        "viele bilder bearbeiten",
+        "batch image editor",
+        "bulk image editor"
+      ],
+      "allowed_files": [
+        "src/locales/de.json",
+        "src/locales/en.json",
+        "src/lib/features/import-zip.ts",
+        "src/lib/features/export-svg.ts",
+        "backend/main.py"
+      ],
+      "facts": [
+        {
+          "id": "bilder-batchbearbeitung.zip_max_images",
+          "description": "Höchstzahl Bilder beim ZIP-Import",
+          "expected": "2000",
+          "repo_check": {
+            "repo": "Bilder-Batchbearbeitung",
+            "path": "src/lib/features/import-zip.ts",
+            "pattern": "ZIP_MAX_IMAGES = (\\d+)"
+          }
+        },
+        {
+          "id": "bilder-batchbearbeitung.svg_max_mb",
+          "description": "Höchstgröße pro Bild für SVG-Export in MB",
+          "expected": "20",
+          "repo_check": {
+            "repo": "Bilder-Batchbearbeitung",
+            "path": "backend/main.py",
+            "pattern": "MAX_FILE_SIZE = (\\d+) \\* 1024"
+          }
+        }
+      ]
+    },
+    {
+      "tool_id": "collage-maker",
+      "published": true,
+      "name": {
+        "de": "Fotocollage",
+        "en": "Photo Collage"
+      },
+      "repo": "Collage-Maker",
+      "processing": "browser",
+      "public_url": {
+        "de": "https://kodinitools.com/collagemaker/",
+        "en": "https://kodinitools.com/collagemaker/?lang=en"
+      },
+      "app_url": {
+        "de": "https://kodinitools.com/collagemaker/editor",
+        "en": "https://kodinitools.com/collagemaker/editor?lang=en"
+      },
+      "aliases": [
+        "fotocollage",
+        "collage",
+        "collage maker",
+        "collagemaker",
+        "photo collage",
+        "collage erstellen"
+      ],
+      "allowed_files": [
+        "src/i18n/de.ts",
+        "src/i18n/en.ts",
+        "src/components/ImageUploader.vue",
+        "src/components/ExportControls.vue"
+      ],
+      "facts": [
+        {
+          "id": "collage-maker.max_image_mb",
+          "description": "Höchstgröße pro Bild in MB",
+          "expected": "50",
+          "repo_check": {
+            "repo": "Collage-Maker",
+            "path": "src/components/ImageUploader.vue",
+            "pattern": "file\\.size <= (\\d+) \\* 1024 \\* 1024"
+          }
+        }
+      ]
+    },
+    {
+      "tool_id": "color-extractor",
+      "published": true,
+      "name": {
+        "de": "Kodini Farbextraktor",
+        "en": "Kodini Color Extractor"
+      },
+      "repo": "Kodini-Color-Extractor",
+      "processing": "browser",
+      "public_url": {
+        "de": "https://kodinitools.com/kodini-color-extractor/",
+        "en": "https://kodinitools.com/kodini-color-extractor/?lang=en"
+      },
+      "app_url": {
+        "de": "https://kodinitools.com/kodini-color-extractor/app",
+        "en": "https://kodinitools.com/kodini-color-extractor/app?lang=en"
+      },
+      "aliases": [
+        "farbextraktor",
+        "color extractor",
+        "colour extractor",
+        "farbpalette",
+        "farben aus bild",
+        "farbgenerator",
+        "color palette"
+      ],
+      "allowed_files": [
+        "src/i18n/translations.ts",
+        "src/lib/core/paletteExport.ts"
+      ],
+      "facts": []
+    },
+    {
+      "tool_id": "favicon-tool",
+      "published": true,
+      "name": {
+        "de": "Favicon-Generator",
+        "en": "Favicon Generator"
+      },
+      "repo": "Favicon-Tool",
+      "processing": "server",
+      "public_url": {
+        "de": "https://kodinitools.com/favicon-tool/",
+        "en": "https://kodinitools.com/favicon-tool/?lang=en"
+      },
+      "app_url": {
+        "de": "https://kodinitools.com/favicon-tool/app",
+        "en": "https://kodinitools.com/favicon-tool/app?lang=en"
+      },
+      "aliases": [
+        "favicon",
+        "favicon generator",
+        "favicon-generator",
+        "favicon tool",
+        "favicon konverter",
+        "ico erstellen",
+        "website icon"
+      ],
+      "allowed_files": [
+        "src/locales/de.ts",
+        "src/locales/en.ts",
+        "src/lib/constants.ts"
+      ],
+      "facts": [
+        {
+          "id": "favicon-tool.max_mb",
+          "description": "Höchstgröße des Bildes in MB",
+          "expected": "10",
+          "repo_check": {
+            "repo": "Favicon-Tool",
+            "path": "src/lib/constants.ts",
+            "pattern": "MAX_BYTES = (\\d+) \\* 1024"
+          }
+        }
+      ]
+    },
+    {
+      "tool_id": "bildergalerie",
+      "published": true,
+      "name": {
+        "de": "Bildergalerie",
+        "en": "Discover the world in pictures"
+      },
+      "repo": "Kodini-Bildergalerie",
+      "processing": "server",
+      "public_url": {
+        "de": "https://kodinitools.com/bildergalerie/",
+        "en": "https://kodinitools.com/bildergalerie/?lang=en"
+      },
+      "aliases": [
+        "bildergalerie",
+        "galerie",
+        "gallery",
+        "image gallery",
+        "discover the world in pictures",
+        "entdecke die welt in bildern",
+        "bilder kaufen",
+        "buy images"
+      ],
+      "allowed_files": [
+        "src/i18n/locales/de.ts",
+        "src/i18n/locales/en.ts"
+      ],
+      "facts": []
+    },
+    {
+      "tool_id": "text-editor",
+      "published": true,
+      "name": {
+        "de": "Texteditor",
+        "en": "Text Editor"
+      },
+      "repo": "Text-Editor",
+      "processing": "browser",
+      "public_url": {
+        "de": "https://kodinitools.com/texteditor/",
+        "en": "https://kodinitools.com/texteditor/?lang=en"
+      },
+      "app_url": {
+        "de": "https://kodinitools.com/texteditor/app",
+        "en": "https://kodinitools.com/texteditor/app?lang=en"
+      },
+      "aliases": [
+        "texteditor",
+        "text editor",
+        "text-editor",
+        "markdown editor",
+        "notizen",
+        "txt bearbeiten"
+      ],
+      "allowed_files": [
+        "src/i18n/messages.ts",
+        "src/components/EditorToolbar.vue"
+      ],
+      "facts": []
+    },
+    {
+      "tool_id": "pdf-editor",
+      "published": true,
+      "name": {
+        "de": "PDF-Editor",
+        "en": "PDF Editor"
+      },
+      "repo": "PDF-EDITOR",
+      "processing": "browser",
+      "public_url": {
+        "de": "https://kodinitools.com/pdf-editor/",
+        "en": "https://kodinitools.com/pdf-editor/?lang=en"
+      },
+      "app_url": {
+        "de": "https://kodinitools.com/pdf-editor/app",
+        "en": "https://kodinitools.com/pdf-editor/app?lang=en"
+      },
+      "aliases": [
+        "pdf editor",
+        "pdf-editor",
+        "pdf bearbeiten",
+        "pdf zusammenfügen",
+        "pdf schwärzen",
+        "pdf unterschreiben",
+        "edit pdf",
+        "merge pdf",
+        "sign pdf"
+      ],
+      "allowed_files": [
+        "src/i18n/locales/de.ts",
+        "src/i18n/locales/en.ts",
+        "src/stores/document.ts",
+        "src/lib/image.ts",
+        "src/components/SignatureDialog.vue",
+        "README.md"
+      ],
+      "facts": [
+        {
+          "id": "pdf-editor.max_pdf_mb",
+          "description": "Höchstgröße PDF in MB",
+          "expected": "100",
+          "repo_check": {
+            "repo": "PDF-EDITOR",
+            "path": "src/stores/document.ts",
+            "pattern": "MAX_FILE_BYTES = (\\d+) \\* 1024"
+          }
+        },
+        {
+          "id": "pdf-editor.max_image_mb",
+          "description": "Höchstgröße Bild in MB",
+          "expected": "20",
+          "repo_check": {
+            "repo": "PDF-EDITOR",
+            "path": "src/lib/image.ts",
+            "pattern": "MAX_IMAGE_BYTES = (\\d+) \\* 1024"
+          }
+        },
+        {
+          "id": "pdf-editor.max_signature_mb",
+          "description": "Höchstgröße Signaturbild in MB",
+          "expected": "5",
+          "repo_check": {
+            "repo": "PDF-EDITOR",
+            "path": "src/components/SignatureDialog.vue",
+            "pattern": "MAX_UPLOAD_BYTES = (\\d+) \\* 1024"
+          }
+        }
+      ]
+    },
+    {
+      "tool_id": "ultimativer-musikplayer",
+      "published": true,
+      "name": {
+        "de": "Musikplayer",
+        "en": "Music Player"
+      },
+      "repo": "Ultimativer-Musikplayer",
+      "processing": "browser",
+      "public_url": {
+        "de": "https://kodinitools.com/ultimativer-musikplayer/",
+        "en": "https://kodinitools.com/ultimativer-musikplayer/?lang=en"
+      },
+      "app_url": {
+        "de": "https://kodinitools.com/ultimativer-musikplayer/app/",
+        "en": "https://kodinitools.com/ultimativer-musikplayer/app/?lang=en"
+      },
+      "aliases": [
+        "musikplayer",
+        "ultimativer musikplayer",
+        "music player",
+        "audio player",
+        "mp3 abspielen",
+        "play music"
+      ],
+      "allowed_files": [
+        "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js",
+        "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js"
+      ],
+      "facts": []
+    },
+    {
+      "tool_id": "moderner-musikplayer",
+      "published": true,
+      "name": {
+        "de": "Moderner Musikplayer",
+        "en": "Modern Music Player"
+      },
+      "repo": "Moderner-Musikplayer",
+      "processing": "server",
+      "public_url": {
+        "de": "https://kodinitools.com/modernermusikplayer/",
+        "en": "https://kodinitools.com/modernermusikplayer/?lang=en"
+      },
+      "aliases": [
+        "moderner musikplayer",
+        "modernermusikplayer",
+        "radio",
+        "kodinitools radio",
+        "radio player",
+        "modern music player",
+        "webradio"
+      ],
+      "allowed_files": [
+        "src/locales/de.json",
+        "src/locales/en.json"
+      ],
+      "facts": []
+    },
+    {
+      "tool_id": "alarmtool",
+      "published": true,
+      "name": {
+        "de": "Alarmtool",
+        "en": "Alarm Tool"
+      },
+      "repo": "Alarmtool",
+      "processing": "browser",
+      "public_url": {
+        "de": "https://kodinitools.com/alarmtool/",
+        "en": "https://kodinitools.com/alarmtool/?lang=en"
+      },
+      "app_url": {
+        "de": "https://kodinitools.com/alarmtool/app/",
+        "en": "https://kodinitools.com/alarmtool/app/?lang=en"
+      },
+      "aliases": [
+        "alarmtool",
+        "alarm tool",
+        "alarmton",
+        "alarm sound",
+        "sirene",
+        "weckton",
+        "alarm erstellen"
+      ],
+      "allowed_files": [
+        "src/i18n/de.ts",
+        "src/i18n/en.ts"
+      ],
+      "facts": []
+    }
+  ]
+}

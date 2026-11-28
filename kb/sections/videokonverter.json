@@ -1,0 +1,166 @@
+{
+  "tool_id": "videokonverter",
+  "sections": [
+    {
+      "id": "videokonverter.bedienung.umwandeln.de",
+      "tool_id": "videokonverter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Ein Video in ein anderes Format umwandeln",
+      "keywords": [
+        "video",
+        "umwandeln",
+        "mp4",
+        "webm",
+        "mov",
+        "konvertieren",
+        "herunterladen",
+        "qualität"
+      ],
+      "public_url": "https://kodinitools.com/videokonverter/app/",
+      "content": "1. Öffnen Sie den Videokonverter und ziehen Sie Ihr Video in das Upload-Feld oder klicken Sie darauf, um eine Datei auszuwählen.\n2. Wählen Sie bei „Format:“ das Zielformat (MP4, WebM, AVI, MOV, MKV oder TS) und bei „Qualität:“ eine Stufe von Niedrig bis Ultra. Voreingestellt sind MP4 und Hoch.\n3. Klicken Sie auf „Konvertieren“ und warten Sie, bis die Umwandlung fertig ist.\n4. Klicken Sie auf „Herunterladen“.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "ce1f3bf871",
+          "path": "frontend/js/i18n.js",
+          "lines": "43-52,107-116"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "ce1f3bf871",
+          "path": "frontend/js/converter.js",
+          "lines": "172-173,525-532"
+        }
+      ]
+    },
+    {
+      "id": "videokonverter.bedienung.umwandeln.en",
+      "tool_id": "videokonverter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Convert a video to another format",
+      "keywords": [
+        "video",
+        "convert",
+        "mp4",
+        "webm",
+        "mov",
+        "download",
+        "quality"
+      ],
+      "public_url": "https://kodinitools.com/videokonverter/app/?lang=en",
+      "content": "1. Open the Video Converter and drop your video onto the upload area or click it to choose a file.\n2. Choose the target format under “Format:” (MP4, WebM, AVI, MOV, MKV or TS) and a level from low to Ultra under “Quality:”. MP4 and high are preset.\n3. Click “Convert” and wait until the conversion is done.\n4. Click “Download”.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "ce1f3bf871",
+          "path": "frontend/js/i18n.js",
+          "lines": "43-52,107-116"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "ce1f3bf871",
+          "path": "frontend/js/converter.js",
+          "lines": "172-173,525-532"
+        }
+      ]
+    },
+    {
+      "id": "videokonverter.technik.verarbeitung.de",
+      "tool_id": "videokonverter",
+      "lang": "de",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Videokonverter: Upload, Größenlimit und Löschung",
+      "keywords": [
+        "upload",
+        "server",
+        "größe",
+        "limit",
+        "5 gb",
+        "gelöscht",
+        "formate",
+        "flv",
+        "wmv"
+      ],
+      "public_url": "https://kodinitools.com/videokonverter/",
+      "content": "Der Videokonverter wandelt auf dem KodiniTools-Server um; Ihr Video wird dafür hochgeladen.\n- Eingabe: MP4, WebM, AVI, MOV, MKV, FLV, WMV und TS. FLV und WMV sind nur als Quelle möglich, nicht als Ziel.\n- Höchstgröße: 5 GB pro Datei.\n- Löschung: Die Quelldatei wird nach der Umwandlung gelöscht, das Ergebnis nach Ihrem Download. Laden Sie es nicht herunter, wird es nach 15 Minuten automatisch entfernt.\n- Es sind höchstens 10 Uploads innerhalb von 15 Minuten möglich.",
+      "facts": [
+        "videokonverter.max_gb",
+        "videokonverter.cleanup_min"
+      ],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "ce1f3bf871",
+          "path": "backend/src/config.ts",
+          "lines": "11-30"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "ce1f3bf871",
+          "path": "backend/src/routes/convert.ts",
+          "lines": "203-219"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "ce1f3bf871",
+          "path": "frontend/js/converter.js",
+          "lines": "525-532"
+        }
+      ],
+      "review_note": "15 Min = Code-Standard; später mit Server abgleichen. Video-Cutter nie erwähnen."
+    },
+    {
+      "id": "videokonverter.technik.verarbeitung.en",
+      "tool_id": "videokonverter",
+      "lang": "en",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Video Converter: upload, size limit and deletion",
+      "keywords": [
+        "upload",
+        "server",
+        "size",
+        "limit",
+        "5 gb",
+        "deleted",
+        "formats",
+        "flv",
+        "wmv"
+      ],
+      "public_url": "https://kodinitools.com/videokonverter/?lang=en",
+      "content": "The Video Converter converts on the KodiniTools server, so your video is uploaded.\n- Input: MP4, WebM, AVI, MOV, MKV, FLV, WMV and TS. FLV and WMV are only possible as a source, not as a target.\n- Maximum size: 5 GB per file.\n- Deletion: the source file is deleted after conversion and the result after your download. If you do not download it, it is removed automatically after 15 minutes.\n- At most 10 uploads are possible within 15 minutes.",
+      "facts": [
+        "videokonverter.max_gb",
+        "videokonverter.cleanup_min"
+      ],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "ce1f3bf871",
+          "path": "backend/src/config.ts",
+          "lines": "11-30"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "ce1f3bf871",
+          "path": "backend/src/routes/convert.ts",
+          "lines": "203-219"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "ce1f3bf871",
+          "path": "frontend/js/converter.js",
+          "lines": "525-532"
+        }
+      ],
+      "review_note": "15 Min = Code-Standard; später mit Server abgleichen. Video-Cutter nie erwähnen."
+    }
+  ]
+}

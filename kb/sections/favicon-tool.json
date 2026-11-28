@@ -1,0 +1,167 @@
+{
+  "tool_id": "favicon-tool",
+  "sections": [
+    {
+      "id": "favicon-tool.bedienung.paket.de",
+      "tool_id": "favicon-tool",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Ein Favicon für eine Website erstellen",
+      "keywords": [
+        "favicon",
+        "ico",
+        "website",
+        "paket",
+        "zip",
+        "apple touch",
+        "manifest"
+      ],
+      "public_url": "https://kodinitools.com/favicon-tool/app",
+      "content": "1. Öffnen Sie den Favicon-Generator und klicken Sie auf „Datei auswählen oder hierher ziehen“ (PNG, JPG, WebP, GIF, BMP oder SVG). Auch Text oder ein Emoji ist möglich.\n2. Wählen Sie, wie das Bild eingepasst wird: „Transparent auffüllen“ oder „Mittig zuschneiden“. Optional: Hintergrundfarbe, Innenabstand, Eckenradius, App-Name und Theme-Farbe.\n3. Klicken Sie auf „Paket herunterladen (ZIP)“. Das Paket enthält favicon.ico, PNG-Icons, das Apple-Touch-Icon (180 px), Android-Icons (192 und 512 px), site.webmanifest und den passenden HTML-Code, den Sie mit „Kopieren“ übernehmen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Favicon-Tool",
+          "commit": "f33378e28e",
+          "path": "src/locales/de.ts"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "f33378e28e",
+          "path": "src/locales/en.ts"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "f33378e28e",
+          "path": "src/lib/constants.ts",
+          "lines": "1-3"
+        }
+      ]
+    },
+    {
+      "id": "favicon-tool.bedienung.paket.en",
+      "tool_id": "favicon-tool",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Create a favicon for a website",
+      "keywords": [
+        "favicon",
+        "ico",
+        "website",
+        "package",
+        "zip",
+        "apple touch",
+        "manifest"
+      ],
+      "public_url": "https://kodinitools.com/favicon-tool/app?lang=en",
+      "content": "1. Open the Favicon Generator and click “Choose a file or drag it here” (PNG, JPG, WebP, GIF, BMP or SVG). Text or an emoji also works.\n2. Choose how the image is fitted: “Pad with transparency” or “Crop to center”. Optional: background color, padding, corner radius, app name and theme color.\n3. Click “Download package (ZIP)”. The package contains favicon.ico, PNG icons, the Apple touch icon (180 px), Android icons (192 and 512 px), site.webmanifest and the matching HTML code, which you can take over with “Copy”.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Favicon-Tool",
+          "commit": "f33378e28e",
+          "path": "src/locales/de.ts"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "f33378e28e",
+          "path": "src/locales/en.ts"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "f33378e28e",
+          "path": "src/lib/constants.ts",
+          "lines": "1-3"
+        }
+      ]
+    },
+    {
+      "id": "favicon-tool.technik.verarbeitung.de",
+      "tool_id": "favicon-tool",
+      "lang": "de",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Favicon-Generator: Wird mein Bild hochgeladen?",
+      "keywords": [
+        "upload",
+        "server",
+        "hochgeladen",
+        "datenschutz",
+        "größe",
+        "10 mb",
+        "gespeichert"
+      ],
+      "public_url": "https://kodinitools.com/favicon-tool/",
+      "content": "Ja. Der Favicon-Generator erstellt die Icons auf dem KodiniTools-Server; Ihr Bild wird dafür hochgeladen.\nEs wird nur im Arbeitsspeicher verarbeitet und nicht dauerhaft gespeichert.\nDas Bild darf höchstens 10 MB groß sein. Meldung „Zeitüberschreitung – bitte erneut versuchen.“: Die Verarbeitung hat zu lange gedauert; versuchen Sie es erneut, eventuell mit einem kleineren Bild.",
+      "facts": [
+        "favicon-tool.max_mb"
+      ],
+      "provenance": [
+        {
+          "repo": "Favicon-Tool",
+          "commit": "f33378e28e",
+          "path": "main.py",
+          "lines": "210-211,292,323"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "f33378e28e",
+          "path": "src/stores/favicon.ts",
+          "lines": "181-203"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "f33378e28e",
+          "path": "src/lib/constants.ts",
+          "lines": "1"
+        }
+      ],
+      "review_note": "Startseiten-FAQ im Repo sagt noch „Browser“; live laut Kodini 2026-11-28 korrigiert (Server)."
+    },
+    {
+      "id": "favicon-tool.technik.verarbeitung.en",
+      "tool_id": "favicon-tool",
+      "lang": "en",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Favicon Generator: is my image uploaded?",
+      "keywords": [
+        "upload",
+        "server",
+        "uploaded",
+        "privacy",
+        "size",
+        "10 mb",
+        "stored"
+      ],
+      "public_url": "https://kodinitools.com/favicon-tool/?lang=en",
+      "content": "Yes. The Favicon Generator creates the icons on the KodiniTools server, so your image is uploaded.\nIt is processed in memory only and not stored permanently.\nThe image can be up to 10 MB. “Request timed out – please try again.”: processing took too long; try again, possibly with a smaller image.",
+      "facts": [
+        "favicon-tool.max_mb"
+      ],
+      "provenance": [
+        {
+          "repo": "Favicon-Tool",
+          "commit": "f33378e28e",
+          "path": "main.py",
+          "lines": "210-211,292,323"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "f33378e28e",
+          "path": "src/stores/favicon.ts",
+          "lines": "181-203"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "f33378e28e",
+          "path": "src/lib/constants.ts",
+          "lines": "1"
+        }
+      ],
+      "review_note": "Startseiten-FAQ im Repo sagt noch „Browser“; live laut Kodini 2026-11-28 korrigiert (Server)."
+    }
+  ]
+}

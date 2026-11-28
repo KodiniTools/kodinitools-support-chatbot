@@ -1,0 +1,150 @@
+{
+  "tool_id": "bildkonverter",
+  "sections": [
+    {
+      "id": "bildkonverter.bedienung.umwandeln.de",
+      "tool_id": "bildkonverter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Ein Bild in ein anderes Format umwandeln",
+      "keywords": [
+        "bild",
+        "umwandeln",
+        "konvertieren",
+        "jpg",
+        "png",
+        "webp",
+        "avif",
+        "herunterladen"
+      ],
+      "public_url": "https://kodinitools.com/bildkonverter/",
+      "content": "1. Öffnen Sie den Bildkonverter und klicken Sie auf „Bild auswählen“ oder ziehen Sie das Bild in das Feld.\n2. Wählen Sie das gewünschte Zielformat und die Qualitätsstufe.\n3. Klicken Sie auf „Herunterladen“.\nFür viele Bilder auf einmal nutzen Sie „Mehrere Bilder konvertieren“.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bildkonverter",
+          "commit": "4b55cf25ec",
+          "path": "src/i18n/de.ts",
+          "lines": "31-33,215-256"
+        },
+        {
+          "repo": "Bildkonverter",
+          "commit": "4b55cf25ec",
+          "path": "src/i18n/en.ts",
+          "lines": "32,219"
+        }
+      ]
+    },
+    {
+      "id": "bildkonverter.bedienung.umwandeln.en",
+      "tool_id": "bildkonverter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Convert an image to another format",
+      "keywords": [
+        "image",
+        "convert",
+        "jpg",
+        "png",
+        "webp",
+        "avif",
+        "download"
+      ],
+      "public_url": "https://kodinitools.com/bildkonverter/?lang=en",
+      "content": "1. Open the Image Converter and click “Choose image” or drop the image onto the area.\n2. Choose the target format and the quality level.\n3. Click “Download”.\nFor many images at once, use “Convert multiple images”.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bildkonverter",
+          "commit": "4b55cf25ec",
+          "path": "src/i18n/de.ts",
+          "lines": "31-33,215-256"
+        },
+        {
+          "repo": "Bildkonverter",
+          "commit": "4b55cf25ec",
+          "path": "src/i18n/en.ts",
+          "lines": "32,219"
+        }
+      ]
+    },
+    {
+      "id": "bildkonverter.technik.verarbeitung.de",
+      "tool_id": "bildkonverter",
+      "lang": "de",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Bildkonverter: Welche Formate werden hochgeladen?",
+      "keywords": [
+        "upload",
+        "server",
+        "browser",
+        "heic",
+        "tiff",
+        "raw",
+        "datenschutz",
+        "größe",
+        "limit"
+      ],
+      "public_url": "https://kodinitools.com/bildkonverter/",
+      "content": "Der Bildkonverter arbeitet gemischt:\n- JPEG, PNG, WebP, GIF, BMP und SVG werden direkt in Ihrem Browser umgewandelt, ohne Upload.\n- TIFF, HEIC/HEIF und Kamera-RAW-Formate (zum Beispiel CR2, CR3, NEF, ARW, DNG, RAF, ORF, RW2, PEF) kann der Browser nicht selbst lesen. Diese Dateien werden zur Umwandlung auf den KodiniTools-Server übertragen (bis 300 MB) und direkt danach gelöscht.",
+      "facts": [
+        "bildkonverter.server_max_mb"
+      ],
+      "provenance": [
+        {
+          "repo": "Bildkonverter",
+          "commit": "4b55cf25ec",
+          "path": "backend-deploy/routes/convert.js",
+          "lines": "3,13,153,170-222"
+        },
+        {
+          "repo": "Bildkonverter",
+          "commit": "4b55cf25ec",
+          "path": "README.md"
+        }
+      ],
+      "review_note": "Eigene App-FAQ nennt „spätestens innerhalb von 15 Minuten“ und GIF als Serverformat; Code: GIF im Browser, Löschung sofort. Widerspruch vor Freigabe klären."
+    },
+    {
+      "id": "bildkonverter.technik.verarbeitung.en",
+      "tool_id": "bildkonverter",
+      "lang": "en",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Image Converter: which formats are uploaded?",
+      "keywords": [
+        "upload",
+        "server",
+        "browser",
+        "heic",
+        "tiff",
+        "raw",
+        "privacy",
+        "size",
+        "limit"
+      ],
+      "public_url": "https://kodinitools.com/bildkonverter/?lang=en",
+      "content": "The Image Converter works in two ways:\n- JPEG, PNG, WebP, GIF, BMP and SVG are converted right in your browser, without an upload.\n- TIFF, HEIC/HEIF and camera RAW formats (for example CR2, CR3, NEF, ARW, DNG, RAF, ORF, RW2, PEF) cannot be read by the browser itself. These files are sent to the KodiniTools server for conversion (up to 300 MB) and deleted right afterwards.",
+      "facts": [
+        "bildkonverter.server_max_mb"
+      ],
+      "provenance": [
+        {
+          "repo": "Bildkonverter",
+          "commit": "4b55cf25ec",
+          "path": "backend-deploy/routes/convert.js",
+          "lines": "3,13,153,170-222"
+        },
+        {
+          "repo": "Bildkonverter",
+          "commit": "4b55cf25ec",
+          "path": "README.md"
+        }
+      ],
+      "review_note": "Eigene App-FAQ nennt „spätestens innerhalb von 15 Minuten“ und GIF als Serverformat; Code: GIF im Browser, Löschung sofort. Widerspruch vor Freigabe klären."
+    }
+  ]
+}

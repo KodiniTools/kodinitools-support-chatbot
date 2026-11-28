@@ -1,0 +1,127 @@
+{
+  "tool_id": "text-editor",
+  "sections": [
+    {
+      "id": "text-editor.bedienung.speichern.de",
+      "tool_id": "text-editor",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Texte im Texteditor öffnen, speichern und exportieren",
+      "keywords": [
+        "öffnen",
+        "speichern",
+        "pdf",
+        "markdown",
+        "txt",
+        "html",
+        "drucken"
+      ],
+      "public_url": "https://kodinitools.com/texteditor/app",
+      "content": "1. Öffnen Sie den Texteditor. Mit „Öffnen“ laden Sie TXT-, Markdown- oder HTML-Dateien.\n2. Schreiben und formatieren Sie Ihren Text; mehrere Dokumente sind in Tabs möglich.\n3. Speichern Sie mit „Speichern“ (Strg+S) als TXT, Markdown oder HTML, mit „Als .txt speichern“ oder mit „Als PDF exportieren“. Drucken mit Strg+P.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Text-Editor",
+          "commit": "929eeea43c",
+          "path": "src/i18n/messages.ts",
+          "lines": "237-285"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "929eeea43c",
+          "path": "src/components/EditorToolbar.vue",
+          "lines": "547-561"
+        }
+      ]
+    },
+    {
+      "id": "text-editor.bedienung.speichern.en",
+      "tool_id": "text-editor",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Open, save and export texts in the Text Editor",
+      "keywords": [
+        "open",
+        "save",
+        "pdf",
+        "markdown",
+        "txt",
+        "html",
+        "print"
+      ],
+      "public_url": "https://kodinitools.com/texteditor/app?lang=en",
+      "content": "1. Open the Text Editor. “Open” loads TXT, Markdown or HTML files.\n2. Write and format your text; several documents can be open in tabs.\n3. Save with “Save” (Ctrl+S) as TXT, Markdown or HTML, with “Save as .txt” or with “Export as PDF”. Print with Ctrl+P.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Text-Editor",
+          "commit": "929eeea43c",
+          "path": "src/i18n/messages.ts",
+          "lines": "237-285"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "929eeea43c",
+          "path": "src/components/EditorToolbar.vue",
+          "lines": "547-561"
+        }
+      ]
+    },
+    {
+      "id": "text-editor.technik.speicherort.de",
+      "tool_id": "text-editor",
+      "lang": "de",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Texteditor: Wo werden meine Texte gespeichert?",
+      "keywords": [
+        "gespeichert",
+        "speicherort",
+        "browser",
+        "verloren",
+        "datenschutz",
+        "upload"
+      ],
+      "public_url": "https://kodinitools.com/texteditor/",
+      "content": "Der Texteditor läuft vollständig in Ihrem Browser. Ihre Dokumente werden automatisch im Speicher Ihres Browsers gesichert, nicht auf einem Server.\nWichtig: Löschen Sie Ihre Browserdaten oder wechseln Sie Browser oder Gerät, sind die Dokumente dort nicht vorhanden. Speichern Sie wichtige Texte deshalb zusätzlich als Datei.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Text-Editor",
+          "commit": "929eeea43c",
+          "path": "README.md",
+          "lines": "2-4"
+        }
+      ]
+    },
+    {
+      "id": "text-editor.technik.speicherort.en",
+      "tool_id": "text-editor",
+      "lang": "en",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Text Editor: where are my texts stored?",
+      "keywords": [
+        "stored",
+        "storage",
+        "browser",
+        "lost",
+        "privacy",
+        "upload"
+      ],
+      "public_url": "https://kodinitools.com/texteditor/?lang=en",
+      "content": "The Text Editor runs entirely in your browser. Your documents are saved automatically in your browser's storage, not on a server.\nImportant: if you clear your browser data or switch browser or device, the documents are not available there. Save important texts as a file as well.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Text-Editor",
+          "commit": "929eeea43c",
+          "path": "README.md",
+          "lines": "2-4"
+        }
+      ]
+    }
+  ]
+}

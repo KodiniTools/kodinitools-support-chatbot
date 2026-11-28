@@ -1,0 +1,173 @@
+{
+  "tool_id": "bilder-batchbearbeitung",
+  "sections": [
+    {
+      "id": "bilder-batchbearbeitung.bedienung.exportieren.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Viele Bilder auf einmal bearbeiten und speichern",
+      "keywords": [
+        "viele bilder",
+        "batch",
+        "wasserzeichen",
+        "umbenennen",
+        "pdf",
+        "zip",
+        "speichern"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app",
+      "content": "1. Öffnen Sie die Batch Bildbearbeitung und laden Sie Ihre Bilder per Klick, Drag & Drop oder als ZIP-Archiv.\n2. Bearbeiten Sie die Bilder, zum Beispiel mit Filtern, Größenänderung, Wasserzeichen oder Massen-Umbenennen.\n3. Wählen Sie die Bilder aus und exportieren Sie über die Export-Leiste:\n   - „Speichern…“: bearbeitete Bilder als PNG, JPG oder WebP.\n   - „PDF (Auswahl)“ oder „PDF (alle Bilder)“.\n   - „SVG“: Vektorisierung.\n   - „ZIP“: Achtung, das ZIP enthält die Originale der Auswahl, nicht die bearbeiteten Bilder.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "2639559528",
+          "path": "src/locales/de.json",
+          "lines": "355-366"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "2639559528",
+          "path": "src/locales/en.json",
+          "lines": "174-185"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "2639559528",
+          "path": "src/components/ExportSettingsModal.vue",
+          "lines": "417-419"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.bedienung.exportieren.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Edit and save many images at once",
+      "keywords": [
+        "many images",
+        "batch",
+        "watermark",
+        "rename",
+        "pdf",
+        "zip",
+        "save"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app?lang=en",
+      "content": "1. Open the Batch Image Editor and load your images by clicking, drag and drop or as a ZIP archive.\n2. Edit the images, for example with filters, resizing, watermarks or bulk renaming.\n3. Select the images and export via the export bar:\n   - “Save As…”: processed images as PNG, JPG or WebP.\n   - “PDF (selection)” or “PDF (all images)”.\n   - “SVG”: vectorization.\n   - “ZIP”: note that the ZIP contains the originals of the selection, not the processed images.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "2639559528",
+          "path": "src/locales/de.json",
+          "lines": "355-366"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "2639559528",
+          "path": "src/locales/en.json",
+          "lines": "174-185"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "2639559528",
+          "path": "src/components/ExportSettingsModal.vue",
+          "lines": "417-419"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.technik.verarbeitung.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Batch Bildbearbeitung: Upload und Grenzen",
+      "keywords": [
+        "upload",
+        "browser",
+        "server",
+        "svg",
+        "zip",
+        "limit",
+        "2000",
+        "datenschutz"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/",
+      "content": "Die Bearbeitung läuft vollständig in Ihrem Browser. Nur der SVG-Export (Vektorisierung) findet auf dem KodiniTools-Server statt; dafür wird das jeweilige Bild hochgeladen (bis 20 MB pro Bild) und direkt danach gelöscht.\nBeim ZIP-Import sind bis zu 2.000 Bilder und 1 GB entpackt möglich.",
+      "facts": [
+        "bilder-batchbearbeitung.zip_max_images",
+        "bilder-batchbearbeitung.svg_max_mb"
+      ],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "2639559528",
+          "path": "src/lib/features/export-svg.ts",
+          "lines": "88,172"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "2639559528",
+          "path": "backend/main.py",
+          "lines": "47"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "2639559528",
+          "path": "src/lib/features/import-zip.ts",
+          "lines": "10-11"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.technik.verarbeitung.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Batch Image Editor: upload and limits",
+      "keywords": [
+        "upload",
+        "browser",
+        "server",
+        "svg",
+        "zip",
+        "limit",
+        "2000",
+        "privacy"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/?lang=en",
+      "content": "Editing runs entirely in your browser. Only the SVG export (vectorization) takes place on the KodiniTools server; the image is uploaded for this (up to 20 MB per image) and deleted right afterwards.\nA ZIP import can hold up to 2,000 images and 1 GB unpacked.",
+      "facts": [
+        "bilder-batchbearbeitung.zip_max_images",
+        "bilder-batchbearbeitung.svg_max_mb"
+      ],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "2639559528",
+          "path": "src/lib/features/export-svg.ts",
+          "lines": "88,172"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "2639559528",
+          "path": "backend/main.py",
+          "lines": "47"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "2639559528",
+          "path": "src/lib/features/import-zip.ts",
+          "lines": "10-11"
+        }
+      ]
+    }
+  ]
+}

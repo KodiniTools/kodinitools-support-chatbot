@@ -1,0 +1,182 @@
+{
+  "tool_id": "playliste-konverter",
+  "sections": [
+    {
+      "id": "playliste-konverter.bedienung.zusammenfuegen.de",
+      "tool_id": "playliste-konverter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Mehrere Audiodateien zu einer Datei zusammenfügen",
+      "keywords": [
+        "zusammenfügen",
+        "tracks",
+        "eine datei",
+        "crossfade",
+        "mp3",
+        "webm",
+        "konvertieren"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/app.html",
+      "content": "1. Öffnen Sie den Wiedergabelisten-Konverter und klicken Sie auf „Dateien auswählen“ oder „Ordner auswählen“.\n2. Bringen Sie die Tracks in die gewünschte Reihenfolge.\n3. Wählen Sie unter „Übergänge und Bearbeitung“, was „Zwischen den Tracks“ passieren soll: „Direkt“, „Pause“ oder „Crossfade“. Optional: „Lautstärke der Tracks angleichen“ (−16 LUFS) und „Stille am Anfang und Ende entfernen“.\n4. Wählen Sie das Ausgabeformat: MP3 (Standard), WebM (Opus) oder OGG (Vorbis), mit 64 bis 320 kbps.\n5. Klicken Sie auf „Track(s) konvertieren“ und danach auf „„{Name}“ herunterladen“.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "eb9faed07c",
+          "path": "src/i18n/locales/de.json",
+          "lines": "42-56,153,204"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "eb9faed07c",
+          "path": "src/i18n/locales/en.json",
+          "lines": "42-56,204"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "eb9faed07c",
+          "path": "src/stores/converter.ts",
+          "lines": "73-74"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.bedienung.zusammenfuegen.en",
+      "tool_id": "playliste-konverter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Join several audio files into one file",
+      "keywords": [
+        "join",
+        "merge",
+        "tracks",
+        "one file",
+        "crossfade",
+        "mp3",
+        "webm",
+        "convert"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/app.html?lang=en",
+      "content": "1. Open the Playlist to WebM Converter and click “Select files” or “Select folder”.\n2. Put the tracks in the order you want.\n3. Under “Transitions and editing”, choose what happens “Between tracks”: “Direct”, “Pause” or “Crossfade”. Optional: “Even out track loudness” (−16 LUFS) and “Remove silence at start and end”.\n4. Choose the output format: MP3 (default), WebM (Opus) or OGG (Vorbis), at 64 to 320 kbps.\n5. Click “Convert track(s)” and then the download button for your file.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "eb9faed07c",
+          "path": "src/i18n/locales/de.json",
+          "lines": "42-56,153,204"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "eb9faed07c",
+          "path": "src/i18n/locales/en.json",
+          "lines": "42-56,204"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "eb9faed07c",
+          "path": "src/stores/converter.ts",
+          "lines": "73-74"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.technik.verarbeitung.de",
+      "tool_id": "playliste-konverter",
+      "lang": "de",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Wiedergabelisten-Konverter: Upload, Grenzen und Löschung",
+      "keywords": [
+        "upload",
+        "server",
+        "größe",
+        "limit",
+        "500 mb",
+        "5 gb",
+        "anzahl",
+        "tracks",
+        "gelöscht"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/",
+      "content": "Der Wiedergabelisten-Konverter fügt die Tracks auf dem KodiniTools-Server zusammen; Ihre Dateien werden dafür hochgeladen.\nGrenzen: höchstens 500 MB pro Datei und 5 GB pro Wiedergabeliste, bis zu 200 Dateien pro Upload. Die Startseite nennt bis zu 50 Tracks als Richtwert; verbindlich sind die genannten Größen.\nIhre Dateien werden nach 1 Stunde ohne Aktivität automatisch vom Server gelöscht.",
+      "facts": [
+        "playliste-konverter.max_file_mb",
+        "playliste-konverter.max_total_gb",
+        "playliste-konverter.max_files",
+        "playliste-konverter.session_ttl_min"
+      ],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "eb9faed07c",
+          "path": "server/config.js",
+          "lines": "18-24"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "eb9faed07c",
+          "path": "server/app.js",
+          "lines": "115-514"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "eb9faed07c",
+          "path": "index.html",
+          "lines": "227,348"
+        }
+      ],
+      "review_note": "„50 Tracks“: laut Kodini 2026-11-28 keine Empfehlung, als Option behalten. Löschfrist 1 h = Code-Standard, später mit Server abgleichen."
+    },
+    {
+      "id": "playliste-konverter.technik.verarbeitung.en",
+      "tool_id": "playliste-konverter",
+      "lang": "en",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Playlist to WebM Converter: upload, limits and deletion",
+      "keywords": [
+        "upload",
+        "server",
+        "size",
+        "limit",
+        "500 mb",
+        "5 gb",
+        "number",
+        "tracks",
+        "deleted"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/?lang=en",
+      "content": "The Playlist to WebM Converter joins the tracks on the KodiniTools server, so your files are uploaded.\nLimits: up to 500 MB per file and 5 GB per playlist, up to 200 files per upload. The home page mentions up to 50 tracks as a guideline; the sizes above are what counts.\nYour files are deleted from the server automatically after 1 hour without activity.",
+      "facts": [
+        "playliste-konverter.max_file_mb",
+        "playliste-konverter.max_total_gb",
+        "playliste-konverter.max_files",
+        "playliste-konverter.session_ttl_min"
+      ],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "eb9faed07c",
+          "path": "server/config.js",
+          "lines": "18-24"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "eb9faed07c",
+          "path": "server/app.js",
+          "lines": "115-514"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "eb9faed07c",
+          "path": "index.html",
+          "lines": "227,348"
+        }
+      ],
+      "review_note": "„50 Tracks“: laut Kodini 2026-11-28 keine Empfehlung, als Option behalten. Löschfrist 1 h = Code-Standard, später mit Server abgleichen."
+    }
+  ]
+}

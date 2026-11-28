@@ -1,0 +1,184 @@
+{
+  "tool_id": "mp3-konverter",
+  "sections": [
+    {
+      "id": "mp3-konverter.bedienung.umwandeln.de",
+      "tool_id": "mp3-konverter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Audiodateien in MP3 umwandeln",
+      "keywords": [
+        "mp3",
+        "umwandeln",
+        "konvertieren",
+        "bitrate",
+        "aac",
+        "speichern"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/app/",
+      "content": "1. Öffnen Sie den MP3-Konverter.\n2. Klicken Sie auf „Dateien auswählen“ oder ziehen Sie Audiodateien in das Feld.\n3. Wählen Sie unter „Konvertierungsoptionen“ den „Audio-Codec:“ (MP3 oder AAC) und die „Bitrate:“ (128, 192, 256 oder 320 kbps; voreingestellt sind 192 kbps).\n4. Klicken Sie auf „Konvertieren“.\n5. Klicken Sie bei der fertigen Datei auf „Speichern“, um Dateiname und Speicherort selbst zu wählen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "0795dae592",
+          "path": "src/locales/de.json",
+          "lines": "32-81"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "0795dae592",
+          "path": "src/locales/en.json"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "0795dae592",
+          "path": "src/stores/converter.js",
+          "lines": "14-15"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "0795dae592",
+          "path": "src/components/ConversionOptions.vue",
+          "lines": "21-45"
+        }
+      ]
+    },
+    {
+      "id": "mp3-konverter.bedienung.umwandeln.en",
+      "tool_id": "mp3-konverter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Convert audio files to MP3",
+      "keywords": [
+        "mp3",
+        "convert",
+        "bitrate",
+        "aac",
+        "save"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/app/?lang=en",
+      "content": "1. Open the MP3 Converter.\n2. Click “Select Files” or drag audio files into the area.\n3. Under the conversion options, choose the “Audio Codec:” (MP3 or AAC) and the “Bitrate:” (128, 192, 256 or 320 kbps; 192 kbps is preset).\n4. Click “Convert”.\n5. Click “Save” next to the finished file to choose the file name and location yourself.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "0795dae592",
+          "path": "src/locales/de.json",
+          "lines": "32-81"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "0795dae592",
+          "path": "src/locales/en.json"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "0795dae592",
+          "path": "src/stores/converter.js",
+          "lines": "14-15"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "0795dae592",
+          "path": "src/components/ConversionOptions.vue",
+          "lines": "21-45"
+        }
+      ]
+    },
+    {
+      "id": "mp3-konverter.technik.verarbeitung.de",
+      "tool_id": "mp3-konverter",
+      "lang": "de",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Wo wird beim MP3-Konverter umgewandelt? Wie groß darf eine Datei sein?",
+      "keywords": [
+        "upload",
+        "server",
+        "hochgeladen",
+        "größe",
+        "limit",
+        "100 mb",
+        "gelöscht",
+        "datenschutz"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/",
+      "content": "Der MP3-Konverter wandelt auf dem KodiniTools-Server um. Ihre Dateien werden dafür hochgeladen.\n- Pro Datei sind bis zu 100 MB vorgesehen.\n- Eingabeformate: MP3, WAV, OGG, M4A, FLAC, AAC und WMA.\n- Das Ergebnis wird vom Server gelöscht, sobald Sie es speichern; nicht gespeicherte Ergebnisse werden nach 60 Minuten automatisch entfernt.\nWenn Ihre Dateien Ihr Gerät nicht verlassen sollen: Der Audio-Konverter wandelt Dateien bis 20 MB direkt im Browser um.",
+      "facts": [
+        "mp3-konverter.ui_limit",
+        "mp3-konverter.result_ttl_min",
+        "audiokonverter.local_threshold_mb"
+      ],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "0795dae592",
+          "path": "src/stores/converter.js",
+          "lines": "103,116-118,322"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "0795dae592",
+          "path": "backend/server.js",
+          "lines": "42-44"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "0795dae592",
+          "path": "src/locales/de.json",
+          "lines": "36"
+        }
+      ],
+      "review_note": "100 MB = sichere Angabe laut Kodini 2026-11-28 (Server technisch 300 MB). Browser-Konvertierung angekündigt: Abschnitt anpassen, sobald live."
+    },
+    {
+      "id": "mp3-konverter.technik.verarbeitung.en",
+      "tool_id": "mp3-konverter",
+      "lang": "en",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Where does the MP3 Converter convert? How large can a file be?",
+      "keywords": [
+        "upload",
+        "server",
+        "uploaded",
+        "size",
+        "limit",
+        "100 mb",
+        "deleted",
+        "privacy"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/?lang=en",
+      "content": "The MP3 Converter converts on the KodiniTools server, so your files are uploaded.\n- Files of up to 100 MB each are supported.\n- Input formats: MP3, WAV, OGG, M4A, FLAC, AAC and WMA.\n- The result is deleted from the server as soon as you save it; unsaved results are removed automatically after 60 minutes.\nIf your files should not leave your device: the Audio Converter converts files up to 20 MB right in the browser.",
+      "facts": [
+        "mp3-konverter.ui_limit",
+        "mp3-konverter.result_ttl_min",
+        "audiokonverter.local_threshold_mb"
+      ],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "0795dae592",
+          "path": "src/stores/converter.js",
+          "lines": "103,116-118,322"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "0795dae592",
+          "path": "backend/server.js",
+          "lines": "42-44"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "0795dae592",
+          "path": "src/locales/de.json",
+          "lines": "36"
+        }
+      ],
+      "review_note": "100 MB = sichere Angabe laut Kodini 2026-11-28 (Server technisch 300 MB). Browser-Konvertierung angekündigt: Abschnitt anpassen, sobald live."
+    }
+  ]
+}

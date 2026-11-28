@@ -1,0 +1,165 @@
+{
+  "tool_id": "equalizer-19",
+  "sections": [
+    {
+      "id": "equalizer-19.bedienung.aufnehmen-exportieren.de",
+      "tool_id": "equalizer-19",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Mit dem 19-Band EQ Pro bearbeiten und das Ergebnis speichern",
+      "keywords": [
+        "equalizer",
+        "aufnahme",
+        "export",
+        "offline",
+        "wav",
+        "speichern",
+        "presets"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/app",
+      "content": "1. Öffnen Sie den 19-Band EQ Pro und laden Sie eine Audiodatei.\n2. Stellen Sie die 19 Bänder (20 Hz bis 20 kHz) und bei Bedarf den Kompressor ein, oder wählen Sie ein Preset. Eigene Presets können Sie speichern.\n3. Zum Speichern haben Sie zwei Wege:\n   - „Offline-Export“: berechnet die bearbeitete Datei schneller als in Echtzeit als WAV (für Titel bis 20 Minuten).\n   - „Aufnahme starten“: nimmt die Wiedergabe in Echtzeit auf, als WAV (16, 24 oder 32 Bit Float) oder WebM (Opus). Danach „Speichern“.\nRückgängig und Wiederholen: Strg+Z und Strg+Y.",
+      "facts": [
+        "equalizer-19.offline_max_min"
+      ],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "3b0da9904e",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "3b0da9904e",
+          "path": "src/i18n/en.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "3b0da9904e",
+          "path": "src/utils/offlineRender.ts",
+          "lines": "13"
+        }
+      ]
+    },
+    {
+      "id": "equalizer-19.bedienung.aufnehmen-exportieren.en",
+      "tool_id": "equalizer-19",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Edit with the 19-Band EQ Pro and save the result",
+      "keywords": [
+        "equalizer",
+        "recording",
+        "export",
+        "offline",
+        "wav",
+        "save",
+        "presets"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/app?lang=en",
+      "content": "1. Open the 19-Band EQ Pro and load an audio file.\n2. Adjust the 19 bands (20 Hz to 20 kHz) and, if needed, the compressor, or pick a preset. You can save your own presets.\n3. There are two ways to save:\n   - “Offline export”: renders the processed file faster than real time as WAV (for tracks up to 20 minutes).\n   - “Start recording”: records the playback in real time as WAV (16, 24 or 32-bit float) or WebM (Opus). Then “Save”.\nUndo and redo: Ctrl+Z and Ctrl+Y.",
+      "facts": [
+        "equalizer-19.offline_max_min"
+      ],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "3b0da9904e",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "3b0da9904e",
+          "path": "src/i18n/en.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "3b0da9904e",
+          "path": "src/utils/offlineRender.ts",
+          "lines": "13"
+        }
+      ]
+    },
+    {
+      "id": "equalizer-19.technik.verarbeitung.de",
+      "tool_id": "equalizer-19",
+      "lang": "de",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Arbeitet der 19-Band EQ Pro im Browser?",
+      "keywords": [
+        "browser",
+        "upload",
+        "lokal",
+        "mikrofon",
+        "line-in",
+        "datenschutz",
+        "limit"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/",
+      "content": "Ja. Der 19-Band EQ Pro läuft vollständig in Ihrem Browser, ohne Upload.\n- Neben Dateien können Sie auch einen Audio-Eingang nutzen, etwa Mikrofon oder Line-In; dafür fragt der Browser nach Ihrer Erlaubnis.\n- Der „Offline-Export“ ist auf 20 Minuten Spieldauer begrenzt. Für längere Titel verwenden Sie „Aufnahme starten“.\n- Meldung „Die Datei konnte nicht gelesen werden.“: Ihr Browser kann das Format nicht dekodieren; wandeln Sie die Datei vorher zum Beispiel mit dem Audio-Konverter in WAV oder MP3 um.",
+      "facts": [
+        "equalizer-19.offline_max_min"
+      ],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "3b0da9904e",
+          "path": "README.md"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "3b0da9904e",
+          "path": "src/utils/offlineRender.ts",
+          "lines": "13"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "3b0da9904e",
+          "path": "src/i18n/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "equalizer-19.technik.verarbeitung.en",
+      "tool_id": "equalizer-19",
+      "lang": "en",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Does the 19-Band EQ Pro run in the browser?",
+      "keywords": [
+        "browser",
+        "upload",
+        "local",
+        "microphone",
+        "line-in",
+        "privacy",
+        "limit"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/?lang=en",
+      "content": "Yes. The 19-Band EQ Pro runs entirely in your browser, without an upload.\n- Besides files you can use an audio input such as a microphone or line-in; your browser asks for permission first.\n- “Offline export” is limited to 20 minutes of playing time. For longer tracks, use “Start recording”.\n- “The file could not be read.”: your browser cannot decode the format; convert it to WAV or MP3 first, for example with the Audio Converter.",
+      "facts": [
+        "equalizer-19.offline_max_min"
+      ],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "3b0da9904e",
+          "path": "README.md"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "3b0da9904e",
+          "path": "src/utils/offlineRender.ts",
+          "lines": "13"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "3b0da9904e",
+          "path": "src/i18n/de.ts"
+        }
+      ]
+    }
+  ]
+}
