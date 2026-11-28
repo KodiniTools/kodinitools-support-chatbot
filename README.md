@@ -2,7 +2,7 @@
 
 Support-Chatbot für [kodinitools.com](https://kodinitools.com). Er beantwortet Fragen zur Bedienung und Technik der veröffentlichten Tools auf Deutsch und Englisch, ausschließlich aus einer geprüften Wissensbasis. Er informiert nur und führt keine Aktionen in den Tools aus.
 
-**Stand: Etappe 1** – Wissensbasis und Importwerkzeug. Suche (Etappe 2), Chat-Server mit Admin-Seite (Etappe 3) und Widget (Etappe 4) folgen.
+**Stand: Etappe 3** – Wissensbasis, Importwerkzeug, Suche und Chat-Server mit Admin-Seite. Das Widget (Etappe 4) folgt.
 
 ## Aufbau
 
@@ -15,7 +15,9 @@ kb/text-sources.json     Quellen für den Textimport: Blog-Verzeichnisse, FAQ-Da
 src/kb/                  Schema, Laden, Regelprüfung (keine internen Details im Besuchertext)
 src/import/              Lesender Repo-Zugriff, Änderungserkennung, Faktenprüfung (Repo + Live), Prüfbericht
 src/export/              Export der freigegebenen Abschnitte nach SQLite mit FTS5-Index
-src/cli/kb.ts            Kommandozeile
+src/search/              Suche in kb.sqlite (Tool-Erkennung, Volltext, Rückfrage)
+src/chat/                Chat-Server: Prompt, Modelladapter, Antwortprüfung, Budget, Grenzen, Admin-Seite
+src/cli/                 Kommandozeilen (kb.ts, server.ts, admin-hash.ts, chat-eval.ts)
 scripts/                 Einmalige Hilfsskripte für die Erstfassung (nicht für den Betrieb)
 ```
 
@@ -56,6 +58,35 @@ Der Chat-Server sucht in `kb.sqlite` (nur Lesezugriff):
 3. **Ergebnis:** `answer` (Abschnitte eines oder mehrerer genannter Tools), `clarify` (ohne genanntes Tool liegen mehrere Tools gleichauf, der Bot fragt nach dem Tool) oder `none` (nichts passt; der Bot verweist auf Übersicht und Kontaktformular). Auf einer Tool-Seite (`pageTool`) gilt eine Frage ohne Tool-Namen diesem Tool.
 
 `kb/search-questions.json` enthält DE/EN-Testfragen mit erwartetem Ergebnis. `npm test` prüft sie gegen die aktuelle Wissensbasis.
+
+## Chat-Server (src/chat)
+
+Ein Node-Dienst ohne Framework, nur auf `127.0.0.1`, gedacht für den Betrieb hinter NGINX unter `/chat-api/`.
+
+```bash
+npm run kb:export                                         # out/kb.sqlite (nur freigegebene Abschnitte)
+printf '%s' '<passwort>' | npm run --silent chat:admin-hash # Wert für ADMIN_PASSWORD_HASH
+ANTHROPIC_API_KEY=… ADMIN_PASSWORD_HASH=… npm run chat:server
+npm run chat:eval                                         # zeigt nur die Kostenschätzung
+ANTHROPIC_API_KEY=… npm run chat:eval -- --yes --limit 10 # echte Antworten -> out/chat-eval-<datum>.md
+```
+
+Ohne `ANTHROPIC_API_KEY` läuft der Server im Vorschaumodus: Er gibt die gefundenen Abschnitte ohne Modell wieder (keine Kosten). Umgebungsvariablen: siehe `src/chat/config.ts` und `.env.example`.
+
+**Schnittstelle**
+
+- `POST /chat-api/chat` mit `{ "question": "…", "lang": "de", "page_tool": "videokonverter", "history": [{ "q": "…", "a": "…" }] }`. Antwort als Server-Sent Events: `meta` (Ergebnisart, Tool mit Verarbeitungsort, Quellen), `delta` (Textteil), `replace` (Antwort ersetzen, z. B. nach Prüfungstreffer oder Fehler), `done`. Der Verlauf liegt nur im Browser (sessionStorage) und wird als Daten mitgeschickt.
+- `GET /chat-api/health`
+- `GET /chat-api/admin` (Basic Auth, Nutzer `kodini`): Modellwahl Opus/Sonnet/Haiku, Monatsbudget, Zähler des Monats.
+
+**Ablauf je Frage**
+
+1. Prüfung: höchstens 500 Zeichen, 10 Fragen je Minute und 60 je Tag pro Adresse (nur als Tageshash im Speicher), erlaubter Origin.
+2. Suche. Rückfrage oder kein Treffer: feste Antwort ohne Modellaufruf. Nennt eine Folgefrage kein Tool, gilt das zuletzt genannte.
+3. Budget: Die geschätzten Kosten werden vor dem Aufruf reserviert. Reicht das Monatsbudget (Standard 25 $) nicht, kommt eine Hinweisantwort mit Startseite und Kontaktformular.
+4. Modell (Standard Claude Opus 5.5, `effort: low`, Zeitlimit 20 s): fester, zwischengespeicherter Systemtext; Tool-Angaben, Abschnitte, Verlauf und Frage stehen als gekennzeichnete Daten in der Nachricht.
+5. Antwortprüfung beim Streamen: Text geht nur bis zur letzten Wortgrenze raus. Links zu anderen Domains als kodinitools.com werden entfernt. Gesperrte Begriffe aus dem Manifest und interne Details (Ports, Pfade, Infrastruktur, Zugangsdaten, E-Mail) brechen die Antwort ab und ersetzen sie.
+6. Zähler: Fragen, Ergebnisart, Tool, Fehlerart, Tokens, Kosten je Monat in `STATE_FILE`. Fragen und Antworten werden nicht gespeichert.
 
 ## Regeln für Besuchertexte
 

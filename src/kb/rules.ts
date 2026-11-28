@@ -14,7 +14,7 @@ export interface Finding {
 }
 
 /** Feste Muster, die nie in Besuchertexten stehen dürfen. */
-const FORBIDDEN_PATTERNS: { re: RegExp; why: string }[] = [
+export const FORBIDDEN_PATTERNS: { re: RegExp; why: string }[] = [
   { re: /\b(?:localhost|127\.0\.0\.1|0\.0\.0\.0)\b/i, why: 'lokale Adresse' },
   { re: /:\d{4,5}\b(?!\s*(?:kbps|MB|GB|Min|px))/, why: 'möglicher Port' },
   { re: /\/(?:var|etc|home|root|opt|srv)\//, why: 'Serverpfad' },
