@@ -1,0 +1,874 @@
+<title>KodiniTools Hilfe-Chat</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+  /* Layout: Steuerleiste oben, darunter Geräterahmen mit Musterseite und Widget, rechts Beispielfragen. */
+  :root {
+    --bg: #0a1324; --card: #111d33; --s2: #182741; --s3: #1f3050; --line: #223553;
+    --fg: #f2eee2; --fg2: #a7b3c4; --gold: #d4a257; --gold-dark: #b8842f; --blue: #48a0d8; --link: #6aaef5;
+    --grad: linear-gradient(180deg, #9c6c26 0%, #7a5218 45%, #4a2f0a 100%);
+    --page: radial-gradient(900px 500px at 12% 6%, rgb(55 114 202 / 20%), transparent 60%), radial-gradient(700px 420px at 88% 8%, rgb(38 167 187 / 16%), transparent 60%), linear-gradient(180deg, #0a1324, #111d33);
+    --font: Supreme, Arial, 'Helvetica Neue', Helvetica, sans-serif;
+    color-scheme: dark;
+  }
+  @media (prefers-color-scheme: light) {
+    :root:not([data-theme="dark"]) {
+      --bg: #f6f5f1; --card: #fff; --s2: #f0eee8; --s3: #e8e5dd; --line: #e2dfd7;
+      --fg: #14213a; --fg2: #3f4a60; --gold: #c9984d; --gold-dark: #8f6320; --blue: #0058a0; --link: #0f5aa8;
+      --page: radial-gradient(900px 500px at 12% 6%, rgb(55 114 202 / 9%), transparent 60%), radial-gradient(700px 420px at 88% 8%, rgb(38 167 187 / 8%), transparent 60%), linear-gradient(180deg, #f6f5f1, #f0eee8);
+      color-scheme: light;
+    }
+  }
+  :root[data-theme="light"] {
+    --bg: #f6f5f1; --card: #fff; --s2: #f0eee8; --s3: #e8e5dd; --line: #e2dfd7;
+    --fg: #14213a; --fg2: #3f4a60; --gold: #c9984d; --gold-dark: #8f6320; --blue: #0058a0; --link: #0f5aa8;
+    --page: radial-gradient(900px 500px at 12% 6%, rgb(55 114 202 / 9%), transparent 60%), radial-gradient(700px 420px at 88% 8%, rgb(38 167 187 / 8%), transparent 60%), linear-gradient(180deg, #f6f5f1, #f0eee8);
+    color-scheme: light;
+  }
+  body { background: var(--bg); color: var(--fg); font-family: var(--font); font-size: 15px; line-height: 1.5; }
+  .wrap { max-width: 1240px; margin: 0 auto; padding-block: 24px 48px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); display: grid; gap: 20px; }
+  h1 { font-weight: 400; font-size: 30px; line-height: 1.15; letter-spacing: -.5px; margin: 0; text-wrap: balance; }
+  h2 { font-weight: 400; font-size: 17px; margin: 0; }
+  .lead { color: var(--fg2); margin: 6px 0 0; max-width: 70ch; }
+  .controls { display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: end; }
+  .group { display: grid; gap: 6px; }
+  .group > span { font-size: 12px; letter-spacing: 1.6px; text-transform: uppercase; color: var(--fg2); }
+  .seg { display: inline-flex; flex-wrap: wrap; border: 1px solid var(--line); border-radius: 999px; padding: 3px; background: var(--card); gap: 2px; }
+  .seg button { border: 0; background: none; color: var(--fg2); font: inherit; font-size: 14px; padding: 6px 14px; border-radius: 999px; cursor: pointer; }
+  .seg button[aria-pressed="true"] { background: var(--grad); color: #fff; }
+  .seg button:focus-visible, .chip:focus-visible, .q:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+  .scen { display: flex; flex-wrap: wrap; gap: 8px; }
+  .chip { border: 1px solid var(--line); background: var(--card); color: var(--fg); font: inherit; font-size: 14px; padding: 6px 14px; border-radius: 999px; cursor: pointer; }
+  .chip:hover { border-color: var(--gold); }
+  .main { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 20px; align-items: start; }
+  @media (max-width: 980px) { .main { grid-template-columns: minmax(0, 1fr); } }
+  .stage { display: grid; grid-template-columns: minmax(0, 1fr); justify-items: center; }
+  .device { position: relative; width: 100%; height: 720px; border: 1px solid var(--line); border-radius: 16px; overflow: hidden; background: var(--page); transition: width .25s; }
+  .device.phone { width: 390px; max-width: 100%; height: 760px; border-radius: 28px; }
+  .site-head { display: flex; align-items: center; gap: 12px; padding: 12px 20px; border-bottom: 1px solid var(--line); background: color-mix(in srgb, var(--bg) 85%, transparent); }
+  .logo { width: 34px; height: 34px; border-radius: 9px; background: #1d5fa8; display: grid; place-items: center; color: #fff; font-size: 15px; }
+  .word { font-size: 19px; }
+  .nav { margin-left: auto; display: flex; gap: 24px; color: var(--fg2); font-size: 15px; }
+  .device.phone .nav { display: none; }
+  .hero { padding: 48px 32px 24px; max-width: 720px; }
+  .device.phone .hero { padding: 32px 18px 18px; }
+  .eyebrow { font-size: 12px; letter-spacing: 3.2px; text-transform: uppercase; color: var(--fg2); }
+  .hero h3 { font-weight: 400; font-size: clamp(28px, 4.2vw, 44px); line-height: 1.04; letter-spacing: -1px; margin: 10px 0 12px; color: var(--gold-dark); }
+  .hero h3 em { font-style: normal; color: var(--blue); }
+  .hero p { color: var(--fg2); font-size: 17px; margin: 0; }
+  .tool { margin: 8px 32px; height: 240px; border: 1px dashed var(--line); border-radius: 16px; display: grid; place-items: center; color: var(--fg2); font-size: 14px; text-align: center; padding: 16px; }
+  .device.phone .tool { margin: 8px 18px; }
+  aside { display: grid; gap: 14px; }
+  .box { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 16px; display: grid; gap: 10px; }
+  .box p, .box li { color: var(--fg2); font-size: 14px; margin: 0; }
+  .box ul { margin: 0; padding-left: 18px; display: grid; gap: 6px; }
+  .qs { display: grid; gap: 6px; max-height: 360px; overflow-y: auto; padding-right: 4px; }
+  .q { text-align: left; border: 1px solid transparent; background: var(--s2); color: var(--fg); font: inherit; font-size: 14px; padding: 8px 12px; border-radius: 12px; cursor: pointer; }
+  .q:hover { border-color: var(--gold); }
+  .q small { display: block; color: var(--fg2); font-size: 12px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>Vorschau Hilfe-Chat</h1>
+    <p class="lead">So erscheint der Assistent auf den Tool-Seiten und der Startseite. Die Antworten stammen aus dem Testlauf mit Claude Sonnet 5.5 und laufen hier durch dieselbe Antwortprüfung wie auf dem Server. Es wird nichts gesendet.</p>
+  </header>
+
+  <div class="controls">
+    <div class="group"><span>Seite</span><div class="seg" id="page"></div></div>
+    <div class="group"><span>Sprache</span><div class="seg" id="lang"><button data-v="de" aria-pressed="true">Deutsch</button><button data-v="en" aria-pressed="false">English</button></div></div>
+    <div class="group"><span>Darstellung</span><div class="seg" id="theme"><button data-v="dark" aria-pressed="false">Dunkel</button><button data-v="light" aria-pressed="false">Hell</button></div></div>
+    <div class="group"><span>Gerät</span><div class="seg" id="device"><button data-v="desktop" aria-pressed="true">Computer</button><button data-v="phone" aria-pressed="false">Handy</button></div></div>
+  </div>
+
+  <div class="group"><span>Situationen</span>
+    <div class="scen">
+      <button class="chip" data-s="answer">Antwort mit Schritten</button>
+      <button class="chip" data-s="clarify">Rückfrage</button>
+      <button class="chip" data-s="none">Kein Treffer</button>
+      <button class="chip" data-s="limited">Zu viele Fragen</button>
+      <button class="chip" data-s="network">Verbindungsfehler</button>
+      <button class="chip" data-s="blocked">Prüfung greift ein</button>
+    </div>
+  </div>
+
+  <div class="main">
+    <div class="stage">
+      <div class="device" id="frame">
+        <div class="site-head"><div class="logo">K</div><span class="word">KodiniTools</span><nav class="nav"><span>Tools</span><span>Blog</span><span>Kontakt</span></nav></div>
+        <div class="hero"><div class="eyebrow" id="eyebrow"></div><h3 id="hero-title"></h3><p id="hero-lead"></p></div>
+        <div class="tool" id="tool-box"></div>
+      </div>
+    </div>
+    <aside>
+      <div class="box">
+        <h2>Beispielfragen</h2>
+        <p>Antworten aus dem Testlauf. Andere Fragen kennt nur der echte Server.</p>
+        <div class="qs" id="qs"></div>
+      </div>
+      <div class="box">
+        <h2>Was festgelegt ist</h2>
+        <ul>
+          <li>Eigenes Skript für alle Tools, ohne Build und ohne Abhängigkeiten. Stile sind gekapselt und wirken nicht auf das Tool.</li>
+          <li>Hell und dunkel folgen der Seite, Sprache folgt <code>?lang=en</code>.</li>
+          <li>Bei jeder Antwort steht, ob das Tool im Browser oder auf dem Server arbeitet.</li>
+          <li>Höchstens 500 Zeichen, Enter sendet, Umschalt+Enter macht eine neue Zeile, Esc schließt.</li>
+          <li>Der Verlauf bleibt nur in diesem Tab und verschwindet beim Schließen des Browsers. Keine Cookies.</li>
+          <li>Auf dem Handy öffnet der Chat als Vollbild.</li>
+        </ul>
+      </div>
+    </aside>
+  </div>
+</div>
+
+<script>window.KC_PREVIEW = {"items":[{"q":"Ist KodiniTools wirklich kostenlos?","lang":"de","page":null,"events":[{"type":"meta","kind":"answer","lang":"de","tools":[{"name":"KodiniTools Startseite","url":"https://kodinitools.com/","processing":null}],"sources":[{"title":"Ist KodiniTools wirklich kostenlos?","url":"https://kodinitools.com/"}]},{"type":"delta","text":"Ja, alle Tools auf KodiniTools sind kostenlos nutzbar, und zwar ohne versteckte Kosten, Premium-Versionen oder Abonnements. Auch ein Benutzerkonto brauchen Sie nicht.\n\nKostenpflichtig sind nur einzelne Bilder in der Bildergalerie, die Sie dort kaufen können.\n\nAlle Tools finden Sie in der Übersicht auf der [Startseite](https://kodinitools.com/). Wenn Sie weitere Fragen haben, können Sie sich auch über das [Kontaktformular](https://kodinitools.com/kontaktformular/) melden."},{"type":"done","kind":"answer"}]},{"q":"Welche Tools laufen im Browser und welche auf dem Server?","lang":"de","page":null,"events":[{"type":"meta","kind":"answer","lang":"de","tools":[{"name":"KodiniTools Startseite","url":"https://kodinitools.com/","processing":null}],"sources":[{"title":"Wie kann ich mehrere Bilder gleichzeitig verkleinern?","url":"https://kodinitools.com/"}]},{"type":"delta","text":"Das hängt vom jeweiligen Tool ab:\n\n- **Batch-Bildbearbeiter:** Die Bearbeitung läuft im Browser, Ihre Bilder bleiben auf Ihrem Computer. Nur für den Export als SVG werden die Bilder zur Umwandlung an unseren Server übertragen.\n- **Fotocollage-Tool:** Läuft vollständig im Browser.\n- **Wiedergabelisten-Konverter (Audio):** Die Verarbeitung läuft auf dem Server. Die Dateien werden nach dem Download gelöscht, spätestens nach 1 Stunde.\n\nAllgemein gilt: Browser-Tools verarbeiten Ihre Dateien direkt auf Ihrem Gerät. Das bedeutet maximale Privatsphäre und keine Upload-Wartezeiten. Server-Tools übernehmen rechenintensive Aufgaben und sind bei großen Dateien schneller.\n\nZu weiteren Tools habe ich keine Angaben. Fragen Sie dazu gern über das [Kontaktformular](https://kodinitools.com/kontaktformular/) nach. Eine Übersicht finden Sie auf der [Startseite](https://kodinitools.com/)."},{"type":"done","kind":"answer"}]},{"q":"Wie groß darf ein Video beim Videokonverter sein?","lang":"de","page":null,"events":[{"type":"meta","kind":"answer","lang":"de","tools":[{"name":"Videokonverter","url":"https://kodinitools.com/videokonverter/","processing":"server"}],"sources":[{"title":"Videokonverter: Upload, Größenlimit und Löschung","url":"https://kodinitools.com/videokonverter/"},{"title":"Fehlermeldungen im Videokonverter","url":"https://kodinitools.com/videokonverter/app/"}]},{"type":"delta","text":"Beim [Videokonverter](https://kodinitools.com/videokonverter/) darf ein Video **höchstens 5 GB** groß sein. Ist die Datei größer, erscheint die Meldung „Datei zu groß. Max: 5 GB“.\n\nBitte beachten Sie: Der Videokonverter arbeitet auf dem Server, Ihr Video wird also hochgeladen. Die Quelldatei wird nach der Umwandlung gelöscht, das Ergebnis nach Ihrem Download. Wenn Sie es nicht herunterladen, wird es nach 15 Minuten automatisch entfernt.\n\nAußerdem sind innerhalb von 15 Minuten höchstens 10 Uploads möglich.\n\nErlaubte Formate als Quelle sind MP4, WebM, AVI, MOV, MKV, FLV, WMV und TS."},{"type":"done","kind":"answer"}]},{"q":"Wann wird mein Video gelöscht?","lang":"de","page":"videokonverter","events":[{"type":"meta","kind":"answer","lang":"de","tools":[{"name":"Videokonverter","url":"https://kodinitools.com/videokonverter/","processing":"server"}],"sources":[{"title":"Videokonverter: Upload, Größenlimit und Löschung","url":"https://kodinitools.com/videokonverter/"},{"title":"Fehlermeldungen im Videokonverter","url":"https://kodinitools.com/videokonverter/app/"}]},{"type":"delta","text":"Der [Videokonverter](https://kodinitools.com/videokonverter/) arbeitet auf dem Server, Ihr Video wird dafür hochgeladen. Gelöscht wird es so:\n\n- **Quelldatei:** Sie wird direkt nach der Umwandlung gelöscht.\n- **Ergebnis:** Es wird nach Ihrem Download gelöscht.\n- **Ohne Download:** Laden Sie das Ergebnis nicht herunter, wird es nach 15 Minuten automatisch entfernt.\n\nFalls ein Download fehlschlägt, können Sie es innerhalb dieser 15 Minuten erneut versuchen."},{"type":"done","kind":"answer"}]},{"q":"Was bedeutet Datei zu groß?","lang":"de","page":"videokonverter","events":[{"type":"meta","kind":"answer","lang":"de","tools":[{"name":"Videokonverter","url":"https://kodinitools.com/videokonverter/","processing":"server"}],"sources":[{"title":"Fehlermeldungen im Videokonverter","url":"https://kodinitools.com/videokonverter/app/"},{"title":"Videokonverter: Upload, Größenlimit und Löschung","url":"https://kodinitools.com/videokonverter/"}]},{"type":"delta","text":"Die Meldung „Datei zu groß. Max: 5 GB“ erscheint, wenn Ihr Video größer als 5 GB ist. Mehr als 5 GB pro Datei lässt der [Videokonverter](https://kodinitools.com/videokonverter/) nicht zu.\n\nDer Videokonverter arbeitet auf dem Server, Ihr Video wird dafür also hochgeladen. Die Größenprüfung betrifft deshalb schon den Upload.\n\nWenn Ihre Datei die Grenze überschreitet, brauchen Sie eine kleinere Quelldatei. Zur Verkleinerung der Datei selbst habe ich keine Angaben.\n\nBei weiteren Fragen hilft Ihnen das [Kontaktformular](https://kodinitools.com/kontaktformular/) weiter."},{"type":"done","kind":"answer"}]},{"q":"Kann ich mehrere Videos gleichzeitig umwandeln?","lang":"de","page":null,"events":[{"type":"meta","kind":"answer","lang":"de","tools":[{"name":"Videokonverter","url":"https://kodinitools.com/videokonverter/","processing":"server"}],"sources":[{"title":"Mehrere Videos nacheinander umwandeln","url":"https://kodinitools.com/videokonverter/app/"},{"title":"Wo werden Videos konvertiert?","url":"https://kodinitools.com/videokonverter/"}]},{"type":"delta","text":"Ja, Sie können mehrere Videos auf einmal in das Upload-Feld ziehen oder dort auswählen. Jedes Video erscheint als eigener Eintrag in der „Konvertierungswarteschlange“.\n\n1. Öffnen Sie den [Videokonverter](https://kodinitools.com/videokonverter/app/) und ziehen Sie Ihre Videos in das Upload-Feld.\n2. Wählen Sie für jeden Eintrag getrennt **Format:** und **Qualität:** (Niedrig, Mittel, Hoch oder Ultra).\n3. Klicken Sie auf **Konvertieren** und warten Sie, bis der Status „Fertig“ anzeigt.\n4. Speichern Sie das Ergebnis mit **Herunterladen**. Danach verschwindet der Eintrag aus der Liste.\n\nMit **Entfernen** nehmen Sie ein Video aus der Liste.\n\nZum Datenschutz: Der Videokonverter arbeitet auf dem Server. Ihre Videos werden also zur Konvertierung hochgeladen. Erlaubt sind MP4, WebM, AVI, MOV, MKV, FLV, WMV und TS mit bis zu 5 GB pro Datei."},{"type":"done","kind":"answer"}]},{"q":"Werden meine Dateien beim MP3-Konverter gespeichert?","lang":"de","page":null,"events":[{"type":"meta","kind":"answer","lang":"de","tools":[{"name":"MP3-Konverter","url":"https://kodinitools.com/mp3konverter/","processing":"server"}],"sources":[{"title":"Wo wird beim MP3-Konverter umgewandelt? Wie groß darf eine Datei sein?","url":"https://kodinitools.com/mp3konverter/"},{"title":"Fehlermeldungen im MP3-Konverter","url":"https://kodinitools.com/mp3konverter/app/"}]},{"type":"delta","text":"Ja, aber nur vorübergehend. Der [MP3-Konverter](https://kodinitools.com/mp3konverter/) arbeitet auf dem Server, deshalb werden Ihre Dateien dafür hochgeladen.\n\n- Die hochgeladene Originaldatei wird direkt nach der Umwandlung gelöscht.\n- Das Ergebnis bleibt auf dem Server, bis Sie es speichern oder verwerfen oder die Seite verlassen, höchstens 60 Minuten.\n\nWenn Ihre Dateien Ihr Gerät nicht verlassen sollen, können Sie den Audio-Konverter nutzen. Er wandelt Dateien bis 20 MB direkt im Browser um."},{"type":"done","kind":"answer"}]},{"q":"Welche Bitrate kann ich beim MP3 Konverter wählen?","lang":"de","page":null,"events":[{"type":"meta","kind":"answer","lang":"de","tools":[{"name":"MP3-Konverter","url":"https://kodinitools.com/mp3konverter/","processing":"server"}],"sources":[{"title":"Audiodateien in MP3 umwandeln","url":"https://kodinitools.com/mp3konverter/app/"},{"title":"Wo wird beim MP3-Konverter umgewandelt? Wie groß darf eine Datei sein?","url":"https://kodinitools.com/mp3konverter/"}]},{"type":"delta","text":"Beim [MP3-Konverter](https://kodinitools.com/mp3konverter/app/) können Sie unter „Konvertierungsoptionen“ bei **Bitrate:** zwischen 128, 192, 256 und 320 kbps wählen. Voreingestellt sind 192 kbps.\n\nSo gehen Sie vor:\n\n1. Wählen Sie Ihre Dateien über **Dateien auswählen** aus oder ziehen Sie sie in das Feld.\n2. Wählen Sie bei **Audio-Codec:** MP3 oder AAC.\n3. Stellen Sie bei **Bitrate:** den gewünschten Wert ein.\n4. Klicken Sie auf **Konvertieren**.\n\nBitte beachten Sie: Der MP3-Konverter arbeitet auf dem Server, Ihre Dateien werden also hochgeladen. Das Ergebnis wird gelöscht, sobald Sie es mit **Speichern** sichern."},{"type":"done","kind":"answer"}]},{"q":"WAV in MP3 umwandeln","lang":"de","page":null,"events":[{"type":"meta","kind":"answer","lang":"de","tools":[{"name":"Audio-Konverter","url":"https://kodinitools.com/audiokonverter/","processing":"hybrid"},{"name":"MP3-Konverter","url":"https://kodinitools.com/mp3konverter/","processing":"server"}],"sources":[{"title":"Was bedeutet die Qualitätseinstellung?","url":"https://kodinitools.com/audiokonverter/"},{"title":"Welche Formate werden unterstützt?","url":"https://kodinitools.com/mp3konverter/"},{"title":"Fehlermeldungen im MP3-Konverter","url":"https://kodinitools.com/mp3konverter/app/"}]},{"type":"delta","text":"Dafür eignet sich der [MP3-Konverter](https://kodinitools.com/mp3konverter/). WAV wird als Eingangsformat unterstützt, ausgegeben wird wahlweise als MP3 oder AAC mit 128, 192, 256 oder 320 kbps. Höhere Qualität bedeutet besseren Sound, aber auch eine größere Datei.\n\nZur Bedienung (die genauen Schaltflächen-Beschriftungen kenne ich nicht): Laden Sie Ihre WAV-Datei hoch, wählen Sie MP3 und die gewünschte Bitrate und starten Sie die Umwandlung. Die fertigen Dateien erscheinen unter „Konvertierte Dateien“.\n\n**Datenschutz:** Der MP3-Konverter arbeitet auf dem Server, Ihre Dateien werden also hochgeladen.\n\nBei einem Fehler: Die Datei könnte beschädigt oder größer als 100 MB sein. Versuchen Sie es dann mit „Erneut versuchen“ oder einer anderen Datei.\n\nAlternativ gibt es den [Audio-Konverter](https://kodinitools.com/audiokonverter/), der teils im Browser, teils auf dem Server arbeitet. Dort können Sie ebenfalls mehrere Dateien gleichzeitig hochladen. Zu den unterstützten Formaten dieses Tools habe ich keine Angaben."},{"type":"done","kind":"answer"}]},{"q":"Bis zu welcher Größe wandelt der Audio-Konverter im Browser um?","lang":"de","page":null,"events":[{"type":"meta","kind":"answer","lang":"de","tools":[{"name":"Audio-Konverter","url":"https://kodinitools.com/audiokonverter/","processing":"hybrid"}],"sources":[{"title":"Wo werden meine Audiodateien verarbeitet? Größenlimits","url":"https://kodinitools.com/audiokonverter/"},{"title":"Fehlermeldungen im Audio-Konverter","url":"https://kodinitools.com/audiokonverter/app"},{"title":"Audiodatei Format ändern: DSGVO-konform & kostenlos online: Die wichtigsten Audioformate im Überblick","url":"https://kodinitools.com/blog/audiodatei-format-aendern/"}]},{"type":"delta","text":"Der [Audio-Konverter](https://kodinitools.com/audiokonverter/) wandelt Dateien bis **20 MB** direkt in Ihrem Browser um. Diese Dateien werden nicht hochgeladen und verlassen Ihr Gerät nicht. In der Dateiliste steht dann „Lokal“.\n\nGrößere Dateien werden zur Umwandlung auf den KodiniTools-Server übertragen; in der Liste steht dann „Server“. Das gilt auch, wenn die Umwandlung im Browser auf Ihrem Gerät nicht starten kann. Auf dem Server wird die Originaldatei nach der Umwandlung gelöscht, das Ergebnis wird spätestens nach 6 Stunden automatisch entfernt.\n\nInsgesamt sind höchstens 300 MB pro Datei möglich. Für ZIP-Archive gelten höchstens 500 MB, 1.000 Einträge und 2 GB entpackt."},{"type":"done","kind":"answer"}]},{"q":"Wie schneide ich eine MP3-Datei?","lang":"de","page":null,"events":[{"type":"meta","kind":"answer","lang":"de","tools":[{"name":"Audio-Schneider","url":"https://kodinitools.com/audio-cutter/","processing":"hybrid"}],"sources":[{"title":"Audio schneiden online: Millisekunden-genau kürzen, trimmen & exportieren: Datenschutz: Privacy First","url":"https://kodinitools.com/blog/audio-schneiden-online/"},{"title":"Wird beim Audio-Schneider etwas hochgeladen? Welche Formate?","url":"https://kodinitools.com/audio-cutter/"},{"title":"Einen Teil einer Audiodatei ausschneiden","url":"https://kodinitools.com/audio-cutter/app"}]},{"type":"delta","text":"So schneiden Sie eine MP3-Datei mit dem [Audio-Schneider](https://kodinitools.com/audio-cutter/):\n\n1. Öffnen Sie den Audio-Schneider und ziehen Sie Ihre Datei in das Feld, klicken Sie auf **auswählen** oder fügen Sie sie mit Strg+V ein.\n2. Markieren Sie den Bereich in der Wellenform oder geben Sie Start und Ende als Zeit ein (Minuten:Sekunden.Millisekunden).\n3. Wählen Sie **Auswahl behalten** (nur den Bereich behalten) oder **Auswahl entfernen** (Bereich löschen, Rest verbinden).\n4. Klicken Sie auf **Schneiden**. Sie können mehrmals schneiden und Schritte rückgängig machen.\n5. Klicken Sie auf **Exportieren** und danach auf **{Dateiname} herunterladen**.\n\nHinweis: Ohne vorherigen Schnitt erscheint die Meldung „Erst schneiden, dann exportieren.“\n\nZum Datenschutz: Standardmäßig arbeitet das Tool direkt in Ihrem Browser, es findet kein Upload statt. Beim Export können Sie MP3 wählen (voreingestellt 192 kbps)."},{"type":"done","kind":"answer"}]},{"q":"Wie gleiche ich die Lautstärke mehrerer Songs an?","lang":"de","page":null,"events":[{"type":"meta","kind":"answer","lang":"de","tools":[{"name":"Audio-Normalizer","url":"https://kodinitools.com/audionormalisierer/","processing":"browser"}],"sources":[{"title":"Kann ich mehrere Dateien gleichzeitig verarbeiten?","url":"https://kodinitools.com/audionormalisierer/"},{"title":"Audio Lautstärke normalisieren: LUFS & dBFS verständlich erklärt: MP3-Lautstärke anpassen: zu leise oder zu laut?","url":"https://kodinitools.com/blog/audio-normalisieren/"},{"title":"Lautstärke mehrerer Audiodateien angleichen","url":"https://kodinitools.com/audionormalisierer/app"}]},{"type":"delta","text":"Mit dem [Audio-Normalizer](https://kodinitools.com/audionormalisierer/) können Sie mehrere Dateien auf einmal angleichen:\n\n1. Öffnen Sie den Audio-Normalizer und klicken Sie auf **Dateien auswählen** oder **Ordner auswählen**.\n2. Wählen Sie ein Verfahren: **RMS anwenden**, **dB anwenden**, **EBU R128 (-23 LUFS)** oder eine Vorlage, etwa Spotify/YouTube (-14 LUFS). Bestätigen Sie mit **Anwenden**.\n3. Hören Sie das Ergebnis an. Änderungen lassen sich rückgängig machen.\n4. Speichern Sie mit **Exportieren** oder alle bearbeiteten Dateien auf einmal mit **Bearbeitete exportieren (ZIP)**.\n\nTipp: Für Musik eignet sich ein einheitlicher Wert von -14 LUFS. Gehen Sie nach Möglichkeit von den Originaldateien (z. B. WAV) aus.\n\nZum Datenschutz: Das Tool arbeitet nur in Ihrem Browser. Eine Anleitung in unserem Blog erwähnt allerdings eine Verarbeitung auf Servern, daher gibt es hier widersprüchliche Angaben. Bei Bedarf können Sie das über das [Kontaktformular](https://kodinitools.com/kontaktformular/) klären lassen."},{"type":"done","kind":"answer"}]},{"q":"Wie unterschreibe ich eine PDF?","lang":"de","page":null,"events":[{"type":"meta","kind":"answer","lang":"de","tools":[{"name":"PDF-Editor","url":"https://kodinitools.com/pdf-editor/","processing":"browser"}],"sources":[{"title":"Eine PDF unterschreiben","url":"https://kodinitools.com/pdf-editor/app"},{"title":"Was kann der PDF-Editor?","url":"https://kodinitools.com/pdf-editor/"}]},{"type":"delta","text":"Im [PDF-Editor](https://kodinitools.com/pdf-editor/app) geht das so:\n\n1. Öffnen Sie die PDF mit **PDF öffnen**.\n2. Wählen Sie das Werkzeug **Signatur** (Taste S).\n3. Zeichnen Sie Ihre Unterschrift mit Maus, Stift oder Finger. Alternativ laden Sie mit **Bild hochladen** ein Bild Ihrer Unterschrift hoch (PNG oder JPEG, höchstens 5 MB). **Leeren** setzt das Feld zurück, **Übernehmen** speichert die Signatur.\n4. Klicken Sie auf die Stelle der Seite, an der die Signatur stehen soll. Mit **Verschieben** (Taste V) ändern Sie danach Position und Größe.\n5. Speichern Sie die PDF mit **Exportieren** (Strg+S).\n\nEine neue Signatur zeichnen Sie mit Umschalt+S.\n\nDer PDF-Editor arbeitet nur in Ihrem Browser, Ihre PDF wird nicht hochgeladen. Bitte beachten Sie: Die Signatur ist eine eingefügte Grafik, keine qualifizierte elektronische Signatur."},{"type":"done","kind":"answer"}]},{"q":"Kann ich mehrere PDFs zusammenfügen?","lang":"de","page":null,"events":[{"type":"meta","kind":"answer","lang":"de","tools":[{"name":"PDF-Editor","url":"https://kodinitools.com/pdf-editor/","processing":"browser"}],"sources":[{"title":"Mehrere PDFs zusammenfügen und Seiten ordnen","url":"https://kodinitools.com/pdf-editor/app"},{"title":"Was kann der PDF-Editor?","url":"https://kodinitools.com/pdf-editor/"}]},{"type":"delta","text":"Ja, das geht mit dem [PDF-Editor](https://kodinitools.com/pdf-editor/app). So gehen Sie vor:\n\n1. Klicken Sie auf **PDF öffnen** und wählen Sie mehrere PDF-Dateien gleichzeitig aus. Weitere PDFs können Sie später mit **PDF hinzufügen** anfügen.\n2. Ordnen Sie die Seiten in der Seitenleiste per Ziehen. Seiten können Sie dort auch drehen und löschen.\n3. Fotos oder Scans (JPEG, PNG, WebP, GIF) fügen Sie mit **Scan / Foto** als A4-Seite ein.\n4. Klicken Sie auf **Exportieren**, um die neue PDF zu speichern.\n\nZum Datenschutz: Der PDF-Editor arbeitet vollständig in Ihrem Browser, Ihre Dateien werden nicht auf einen Server hochgeladen. PDF-Dateien dürfen bis zu 100 MB groß sein."},{"type":"done","kind":"answer"}]},{"q":"Die PDF ist passwortgeschützt, was tun?","lang":"de","page":"pdf-editor","events":[{"type":"meta","kind":"answer","lang":"de","tools":[{"name":"PDF-Editor","url":"https://kodinitools.com/pdf-editor/","processing":"browser"}],"sources":[{"title":"Fehlermeldungen im PDF-Editor","url":"https://kodinitools.com/pdf-editor/app"},{"title":"Wird meine PDF hochgeladen? Größenlimits","url":"https://kodinitools.com/pdf-editor/"}]},{"type":"delta","text":"Geschützte oder passwortgeschützte PDFs lassen sich im [PDF-Editor](https://kodinitools.com/pdf-editor/) nicht bearbeiten. Sie sehen dann die Meldung „Die PDF ist passwortgeschützt.\" bzw. „Die PDF ist verschlüsselt bzw. geschützt und kann nicht bearbeitet werden.\"\n\nSo gehen Sie vor:\n\n1. Öffnen Sie die PDF in dem Programm, mit dem sie erstellt wurde.\n2. Heben Sie dort den Schutz auf.\n3. Speichern Sie die PDF und öffnen Sie sie erneut im PDF-Editor mit **PDF öffnen**.\n\nZum Datenschutz: Der PDF-Editor arbeitet vollständig in Ihrem Browser. Ihre PDF wird nicht auf einen Server hochgeladen.\n\nFalls es danach weiterhin nicht klappt, können Sie sich über das [Kontaktformular](https://kodinitools.com/kontaktformular/) an uns wenden."},{"type":"done","kind":"answer"}]},{"q":"Wie wandle ich HEIC in JPG um?","lang":"de","page":null,"events":[{"type":"meta","kind":"answer","lang":"de","tools":[{"name":"Bildkonverter","url":"https://kodinitools.com/bildkonverter/","processing":"hybrid"}],"sources":[{"title":"Welche Bildformate werden unterstützt?","url":"https://kodinitools.com/bildkonverter/"},{"title":"JPG zu WebP konvertieren: Bilder bis 30% kleiner ohne Qualitätsverlust: Was ist WebP – und warum ist es besser als JPG?","url":"https://kodinitools.com/blog/jpg-zu-webp-konvertieren/"}]},{"type":"delta","text":"Zu HEIC finde ich in meinen Unterlagen keine eindeutige Angabe. In der Formatliste des [Bildkonverters](https://kodinitools.com/bildkonverter/) steht „HAIF“, ob damit HEIC gemeint ist, kann ich nicht bestätigen. Bitte prüfen Sie das direkt im Tool oder fragen Sie über das Kontaktformular nach.\n\nAllgemein funktioniert die Umwandlung in JPG so, wie sie für TIFF beschrieben ist:\n\n1. Öffnen Sie den [Bildkonverter](https://kodinitools.com/bildkonverter/).\n2. Wählen Sie Ihre Bilddatei aus.\n3. Stellen Sie als Zielformat **JPG** ein.\n4. Wandeln Sie die Datei um und laden Sie das JPG herunter.\n\nFalls Ihre Datei nicht akzeptiert wird, wird das Format vermutlich nicht unterstützt.\n\nZum Datenschutz: Der Bildkonverter arbeitet teils im Browser, teils auf dem Server (hybrid). Genauere Angaben, welche Schritte wo stattfinden, liegen mir nicht vor."},{"type":"done","kind":"answer"}]},{"q":"Wie viele Bilder passen in eine Collage?","lang":"de","page":null,"events":[{"type":"meta","kind":"answer","lang":"de","tools":[{"name":"Fotocollage","url":"https://kodinitools.com/collagemaker/","processing":"browser"}],"sources":[{"title":"Eine Fotocollage erstellen","url":"https://kodinitools.com/collagemaker/editor"},{"title":"Welche Bildbearbeitungsmöglichkeiten gibt es?","url":"https://kodinitools.com/collagemaker/"}]},{"type":"delta","text":"Zur maximalen Anzahl von Bildern in einer Collage finde ich in meinen Unterlagen leider keine Angabe. Das kann ich Ihnen daher nicht verlässlich sagen. Bitte wenden Sie sich dazu an das Kontaktformular auf kodinitools.com.\n\nHilfreich könnte Folgendes sein:\n\n1. Öffnen Sie die [Fotocollage](https://kodinitools.com/collagemaker/) und wählen Sie unter „Layout“ eine Anordnung, zum Beispiel Grid 2×2 oder Grid 3×3. Diese Raster sind auf eine bestimmte Bildzahl ausgelegt.\n2. Mit „Freestyle“ können Sie Bilder frei anordnen.\n\nPro Bild gilt eine maximale Dateigröße von 50 MB. Große Bilder werden automatisch komprimiert. Die Verarbeitung findet ausschließlich in Ihrem Browser statt, es wird nichts auf einen Server hochgeladen."},{"type":"done","kind":"answer"}]},{"q":"Wie bekomme ich die Farben aus einem Bild?","lang":"de","page":null,"events":[{"type":"meta","kind":"answer","lang":"de","tools":[{"name":"Kodini Farbextraktor","url":"https://kodinitools.com/kodini-color-extractor/","processing":"browser"}],"sources":[{"title":"Farben aus Bild extrahieren & Farbpalette generieren: Kostenlos im Browser: Datenschutz: Bilder bleiben im Browser","url":"https://kodinitools.com/blog/farbextraktor-farbpalette/"},{"title":"Kann ich das Bild vor der Farbextraktion anpassen?","url":"https://kodinitools.com/kodini-color-extractor/"}]},{"type":"delta","text":"So geht es mit dem [Kodini Farbextraktor](https://kodinitools.com/kodini-color-extractor/):\n\n1. Öffnen Sie den Farbextraktor und laden Sie Ihr Bild.\n2. Nach dem Laden sehen Sie Farbindikatoren auf dem Bild. Das Tool liest dabei die dominanten Farben des Bildes aus.\n3. Möchten Sie eine bestimmte Farbe, ziehen Sie einen Indikator an die gewünschte Stelle. So wird die exakte Farbe dieses Pixels extrahiert. Eine 12x12-Pixel-Lupe hilft Ihnen bei der genauen Positionierung.\n4. Optional können Sie das Bild vorher im Bildbearbeitungspanel anpassen (Zoom, Helligkeit, Kontrast, Sättigung, Farbton).\n\nZum Datenschutz: Das Tool arbeitet nur im Browser. Ihr Bild wird nicht auf einen Server hochgeladen, daher eignet es sich auch für unveröffentlichte Entwürfe und Kundenmaterial. Eine Registrierung ist nicht nötig.\n\nAus den extrahierten Farben können Sie außerdem harmonische Farbpaletten erzeugen lassen. Mehr dazu finden Sie im [Blogbeitrag zum Farbextraktor](https://kodinitools.com/blog/farbextraktor-farbpalette/)."},{"type":"done","kind":"answer"}]},{"q":"Wie erstelle ich ein Favicon aus einem Emoji?","lang":"de","page":null,"events":[{"type":"meta","kind":"answer","lang":"de","tools":[{"name":"Favicon-Generator","url":"https://kodinitools.com/favicon-tool/","processing":"server"}],"sources":[{"title":"Ein Favicon aus Text oder Emoji erstellen und prüfen","url":"https://kodinitools.com/favicon-tool/app"},{"title":"Favicon-Generator: Formate, Größen und Paketinhalt","url":"https://kodinitools.com/favicon-tool/"}]},{"type":"delta","text":"So erstellen Sie ein Favicon aus einem Emoji im [Favicon-Generator](https://kodinitools.com/favicon-tool/app):\n\n1. Wählen Sie bei „Quelle“ die Option **Text / Emoji**.\n2. Geben Sie Ihr Emoji ein, zum Beispiel 🚀, und wählen Sie bei Bedarf „Textfarbe“ und „Schrift“.\n3. Stellen Sie unter „Gestaltung“ „Hintergrundfarbe“, „Innenabstand“ und „Eckenradius“ ein. Mit **Zurücksetzen** stellen Sie den Ausgangswert wieder her.\n4. Prüfen Sie das Ergebnis in der „Live-Vorschau“ (Originalgrößen, helle und dunkle Browser-Tabs, Startbildschirm).\n5. Laden Sie eine einzelne Datei herunter oder klicken Sie auf **Paket herunterladen (ZIP)**. Den passenden HTML-Code übernehmen Sie mit **Kopieren**.\n\nKann eine Schrift nicht geladen werden, verwendet das Tool automatisch die Systemschrift.\n\nZum Datenschutz: Dieses Tool arbeitet auf dem Server (Verarbeitung: server)."},{"type":"done","kind":"answer"}]},{"q":"Darf ich Bilder aus der Bildergalerie herunterladen?","lang":"de","page":null,"events":[{"type":"meta","kind":"answer","lang":"de","tools":[{"name":"Bildergalerie","url":"https://kodinitools.com/bildergalerie/","processing":"server"}],"sources":[{"title":"Bilder aus der Bildergalerie ansehen, kaufen und herunterladen","url":"https://kodinitools.com/bildergalerie/"}]},{"type":"delta","text":"Das hängt vom Bild ab:\n\n- **Bilder ohne Preis** sind nur zur Ansicht. Sie können sie nicht herunterladen, aber direkt an Fotocollage, Bildkonverter, Batch Bildbearbeitung oder Farbextraktor übergeben.\n- **Bilder mit Preis** können Sie nach dem Kauf herunterladen:\n  1. Öffnen Sie das Bild in der Großansicht.\n  2. Klicken Sie auf **Kaufen · {Preis}**, bestätigen Sie den Hinweis zum Widerrufsrecht und bezahlen Sie.\n  3. Laden Sie das Original mit **Original herunterladen** herunter.\n\nDer Download ist 30 Tage lang und höchstens 20 Mal möglich. Vor dem Kauf sehen Sie eine Vorschau mit Wasserzeichen.\n\nGekaufte Bilder dürfen Sie privat und kommerziell nutzen, auch verändert. Die Bilddatei darf aber nicht weitergegeben oder weiterverkauft werden. Es gelten die AGB der Bildergalerie.\n\nHinweis zum Datenschutz: Die [Bildergalerie](https://kodinitools.com/bildergalerie/) arbeitet über den Server, nicht nur im Browser."},{"type":"done","kind":"answer"}]},{"q":"Kann ich im Radio einen bestimmten Song auswählen?","lang":"de","page":null,"events":[{"type":"meta","kind":"answer","lang":"de","tools":[{"name":"Moderner Musikplayer","url":"https://kodinitools.com/modernermusikplayer/","processing":"server"}],"sources":[{"title":"Welche Player-Funktionen stehen mir zur Verfügung?","url":"https://kodinitools.com/modernermusikplayer/"}]},{"type":"delta","text":"Nein, im Modernen Musikplayer können Hörer keinen bestimmten Titel auswählen. Auch Vor- oder Zurückspringen, Spulen und Mischen sind nicht vorgesehen, denn das Programm wird zentral zusammengestellt. Alle Hörer hören dasselbe.\n\nWas Sie tun können:\n\n1. Öffnen Sie den [Modernen Musikplayer](https://kodinitools.com/modernermusikplayer/).\n2. Klicken Sie auf **Radio einschalten**, um live an der aktuellen Stelle der Sendung einzusteigen.\n3. Ist der **Sendeplan** eingeblendet, sehen Sie dort, was „Jetzt“ läuft, was „Als Nächstes“ kommt und welche Sendungen folgen.\n\nWenn Sie eigene Musik gezielt abspielen möchten, nutzen Sie den Musikplayer. Er spielt Ihre Dateien lokal im Browser ab.\n\nZum Datenschutz: Der Moderne Musikplayer streamt das Radio vom Server. Eigene Dateien können Sie dort nicht hochladen."},{"type":"done","kind":"answer"}]},{"q":"Wie erstelle ich eine M3U-Playlist?","lang":"de","page":null,"events":[{"type":"meta","kind":"answer","lang":"de","tools":[{"name":"Wiedergabelisten-Generator","url":"https://kodinitools.com/playlist_generator/","processing":"browser"}],"sources":[{"title":"Was ist eine M3U-Datei?","url":"https://kodinitools.com/playlist_generator/"},{"title":"Wiedergabeliste erstellen: M3U, PLS & XSPF kostenlos im Browser generieren: Vor dem Speichern anhören","url":"https://kodinitools.com/blog/wiedergabeliste-erstellen/"},{"title":"Eine Wiedergabeliste (zum Beispiel M3U) erstellen","url":"https://kodinitools.com/playlist_generator/app"}]},{"type":"delta","text":"So erstellen Sie eine M3U-Playlist mit dem [Wiedergabelisten-Generator](https://kodinitools.com/playlist_generator/):\n\n1. Klicken Sie auf **Dateien hinzufügen** oder **Ordner hinzufügen**. Auch ZIP-Archive und vorhandene Listen (M3U, M3U8, PLS, XSPF) sind möglich.\n2. Sortieren Sie die Titel alphabetisch, nach Datum, Interpret, zufällig oder von Hand.\n3. Wählen Sie als Ausgabeformat **M3U**.\n4. Klicken Sie auf **Speichern** oder kopieren Sie die Liste mit **Kopieren**.\n\n**Wichtig:** Speichern Sie die M3U-Datei im selben Ordner wie Ihre Audiodateien, damit Mediaplayer wie VLC die Titel finden.\n\nVor dem Speichern können Sie die Reihenfolge mit dem integrierten Player am unteren Rand anhören und bei Bedarf neu sortieren.\n\nZum Datenschutz: Das Tool arbeitet nur im Browser. Es wird nichts hochgeladen, weder Ihre Audiodateien noch die Dateinamen."},{"type":"done","kind":"answer"}]},{"q":"Wie füge ich mehrere Audiodateien zu einer Datei zusammen?","lang":"de","page":null,"events":[{"type":"meta","kind":"answer","lang":"de","tools":[{"name":"KodiniTools Startseite","url":"https://kodinitools.com/","processing":null}],"sources":[{"title":"Wie füge ich mehrere Audiodateien zu einer Datei zusammen?","url":"https://kodinitools.com/"}]},{"type":"delta","text":"Dafür gibt es den Wiedergabelisten-Konverter:\n\n1. Laden Sie Ihre Audiodateien (MP3, WAV, FLAC, M4A, AAC, OGG oder Opus) per Drag-and-Drop hoch.\n2. Legen Sie die Reihenfolge der Dateien fest.\n3. Wählen Sie als Ausgabeformat MP3, WebM oder OGG und starten Sie die Umwandlung. Eine Fortschrittsanzeige zeigt den Stand.\n4. Laden Sie die fertige Datei herunter.\n\n**Grenzen:** Erlaubt sind bis zu 500 MB pro Datei und 5 GB pro Playlist.\n\n**Datenschutz:** Dieses Tool arbeitet nicht nur im Browser. Ihre Dateien werden auf den KodiniTools-Server hochgeladen und dort verarbeitet. Sie werden nach dem Download gelöscht, spätestens nach 1 Stunde.\n\nDie genauen Bezeichnungen der Schaltflächen stehen mir leider nicht vor. Weitere Informationen finden Sie auf der [Startseite](https://kodinitools.com/)."},{"type":"done","kind":"answer"}]},{"q":"Wie mache ich ein Musikvideo für TikTok?","lang":"de","page":null,"events":[{"type":"meta","kind":"answer","lang":"de","tools":[{"name":"Audio-Visualizer","url":"https://kodinitools.com/visualizer/","processing":"hybrid"}],"sources":[{"title":"Musik-Video für TikTok erstellen: Kostenlos & ohne App","url":"https://kodinitools.com/blog/musik-video-tiktok/"}]},{"type":"delta","text":"Mit dem [Audio-Visualizer](https://kodinitools.com/visualizer/) können Sie aus einer Audiodatei ein animiertes Video erstellen, ohne Kamera und ohne App, direkt im Browser. Die genauen Schaltflächen und Einstellungen des Tools stehen in meinen Unterlagen nicht, daher kann ich keine Klickschritte nennen.\n\nFolgende Empfehlungen für TikTok sind dort genannt:\n\n1. **Audio normalisieren:** Bringen Sie die Datei vorab mit dem KodiniTools Audio Normalizer auf -14 LUFS. Lautere Dateien regelt TikTok automatisch herunter, das klingt oft unnatürlich.\n2. **Format:** 9:16 (vertikal), 1080×1920 px.\n3. **Länge:** 15–60 Sekunden. Kürzere Clips (15–30 Sekunden) haben laut Quelle eine höhere Completion Rate.\n4. **Export:** MP4 (H.264), maximal 287,6 MB.\n\nZum Datenschutz: Der Audio-Visualizer arbeitet teils im Browser, teils auf dem Server (hybrid). Welche Schritte wo ablaufen, geht aus meinen Unterlagen nicht hervor. Bei Fragen dazu hilft Ihnen das Kontaktformular weiter."},{"type":"done","kind":"answer"}]},{"q":"Wo speichert der Texteditor meine Notizen?","lang":"de","page":null,"events":[{"type":"meta","kind":"answer","lang":"de","tools":[{"name":"Texteditor","url":"https://kodinitools.com/texteditor/","processing":"browser"}],"sources":[{"title":"Ist der Texteditor kostenlos?","url":"https://kodinitools.com/texteditor/"},{"title":"Texteditor online: Texte schreiben, formatieren & exportieren ohne Installation: Datenschutz: Ihr Text bleibt bei Ihnen","url":"https://kodinitools.com/blog/texteditor-online/"}]},{"type":"delta","text":"Der Texteditor arbeitet ausschließlich im Browser. Ihre Dokumente werden dort im Speicher Ihres Browsers abgelegt und nicht auf einen Server hochgeladen. Weder beim Schreiben noch beim Speichern wird ein Text oder eine Datei übertragen.\n\nNach dem ersten Aufruf wird der Editor außerdem zwischengespeichert, sodass er auch ohne Internetverbindung läuft.\n\nOb und wie lange Ihre Notizen im Browser erhalten bleiben (z. B. nach dem Leeren des Browser-Speichers), geht aus den mir vorliegenden Informationen nicht hervor. Bei konkreten Fragen dazu wenden Sie sich bitte an das Kontaktformular.\n\nZum Tool: [Texteditor](https://kodinitools.com/texteditor/)"},{"type":"done","kind":"answer"}]},{"q":"Wie erstelle ich einen eigenen Alarmton?","lang":"de","page":null,"events":[{"type":"meta","kind":"answer","lang":"de","tools":[{"name":"Alarmtool","url":"https://kodinitools.com/alarmtool/","processing":"browser"}],"sources":[{"title":"Alarmtool: Eigenen Alarmton mit Oszillatoren erstellen und aufnehmen: Wofür sich eigene Alarmtöne lohnen","url":"https://kodinitools.com/blog/alarmtool-eigener-alarmton/"}]},{"type":"delta","text":"Mit dem [Alarmtool](https://kodinitools.com/alarmtool/) bauen Sie Ihren Alarmton aus bis zu 12 Oszillatoren. So gehen Sie vor:\n\n1. Öffnen Sie den Tab **Oszillatoren** und schalten Sie die gewünschten Klangquellen ein. Pro Quelle stellen Sie Wellenform, Frequenz, Lautstärke, Pan sowie Hüllkurve und Muster ein.\n2. Im Tab **Filter** können Sie Frequenzanteile beschneiden, damit der Ton weicher oder durchdringender wird.\n3. Hören Sie das Ergebnis sofort an und passen Sie es bei Bedarf an. Im Tab **Presets** können Sie auch einen fertigen Klang laden und als Ausgangspunkt nutzen.\n4. Legen Sie Ihre Einstellungen im Tab **Presets** ab. Mit **Im Browser speichern** bleiben sie beim nächsten Besuch erhalten.\n5. Im Tab **Aufnahme** schneiden Sie den fertigen Ton als Audiodatei mit und laden ihn herunter.\n\nDatenschutz: Das Tool arbeitet vollständig im Browser. Es wird nichts an einen Server übertragen, und Sie brauchen weder Installation noch Registrierung."},{"type":"done","kind":"answer"}]},{"q":"Wie kann ich mit dem Equalizer aufnehmen?","lang":"de","page":"equalizer-19","events":[{"type":"meta","kind":"answer","lang":"de","tools":[{"name":"19-Band EQ Pro","url":"https://kodinitools.com/equaliser19/","processing":"browser"}],"sources":[{"title":"Audio aufnehmen im Equalizer: Aufnahmequelle, Einstellungen & Download im 19-Band EQ Pro: Datenschutz: Die Aufnahme bleibt auf Ihrem Gerät","url":"https://kodinitools.com/blog/equalizer-19-aufnahme/"},{"title":"In welchen Formaten kann ich aufnehmen?","url":"https://kodinitools.com/equaliser19/"}]},{"type":"delta","text":"Der 19-Band EQ Pro nimmt nicht die Originaldatei auf, sondern das fertig bearbeitete Signal. Alles, was Sie hören, landet genau so in der Aufnahme.\n\n**Aufnahmequelle:** Sie können die Playlist, ein Mikrofon, einen Line-In oder den Ton Ihres PCs wählen. Für Internetradio oder Streams wählen Sie „PC-Ton“ als Eingang und teilen den Bildschirm mit Systemaudio.\n\n**Formate:**\n- WAV (verlustfrei) mit 16 Bit, 24 Bit oder 32 Bit Float\n- WebM mit Opus-Codec (deutlich kleinere Dateien)\n\nFür MP3 und weitere Formate können Sie den Audio-Konverter von KodiniTools nutzen.\n\n**Datenschutz:** Das Tool arbeitet vollständig im Browser. Weder Quelldateien noch die Aufnahme werden auf einen Server übertragen, das gilt auch für Mikrofon- und Systemaudio.\n\nEine genaue Schrittfolge mit den Schaltflächenbeschriftungen steht in den vorliegenden Informationen leider nicht. Die ausführliche Anleitung finden Sie hier: [Audio aufnehmen im Equalizer](https://kodinitools.com/blog/equalizer-19-aufnahme/). Das Tool selbst öffnen Sie hier: [19-Band EQ Pro](https://kodinitools.com/equaliser19/)."},{"type":"done","kind":"answer"}]},{"q":"Wie viele Bänder hat der interaktive Equalizer?","lang":"de","page":null,"events":[{"type":"meta","kind":"answer","lang":"de","tools":[{"name":"Interaktiver Audio-Equalizer","url":"https://kodinitools.com/audioequalizer/","processing":"browser"}],"sources":[{"title":"Interaktiver Audio-Equalizer: Upload, Export und Unterschied zum 19-Band EQ Pro","url":"https://kodinitools.com/audioequalizer/"}]},{"type":"delta","text":"Der Interaktive Audio-Equalizer hat **15 Bänder**. Sie decken Frequenzen von 25 Hz bis 16,7 kHz ab, und jeder Regler lässt sich um ±40 dB anpassen. Die Einstellungen wirken in Echtzeit auf das Audio.\n\nDas Tool arbeitet vollständig in Ihrem Browser, es wird also nichts hochgeladen.\n\nFalls Sie mehr Bänder benötigen: Der 19-Band EQ Pro bietet 19 Bänder, einen Kompressor und einen Audio-Eingang (zum Beispiel Mikrofon). Außerdem kann er das Ergebnis als WAV oder WebM speichern.\n\nHier finden Sie den Equalizer: [Interaktiver Audio-Equalizer](https://kodinitools.com/audioequalizer/)"},{"type":"done","kind":"answer"}]},{"q":"Wasserzeichen auf viele Bilder setzen","lang":"de","page":null,"events":[{"type":"meta","kind":"answer","lang":"de","tools":[{"name":"Batch Bildbearbeitung","url":"https://kodinitools.com/bilderseriebearbeiten/","processing":"hybrid"}],"sources":[{"title":"Wasserzeichen für mehrere Bilder gleichzeitig: Hunderte Fotos in einem Durchgang schützen: Schritt-für-Schritt: Wasserzeichen auf …","url":"https://kodinitools.com/blog/wasserzeichen-mehrere-bilder/"},{"title":"PDF aus Bildern erstellen: Designer, Vorlagen, Wasserzeichen und Passwortschutz","url":"https://kodinitools.com/blog/pdf-aus-bildern-erstellen/"}]},{"type":"delta","text":"So setzen Sie ein Wasserzeichen auf viele Bilder gleichzeitig:\n\n1. Öffnen Sie [Batch Bildbearbeitung](https://kodinitools.com/bilderseriebearbeiten/).\n2. Laden Sie Ihre Bilder per Drag & Drop, über **Dateien auswählen** oder **Ordner auswählen**. JPEG, PNG, WebP, BMP und GIF werden unterstützt.\n3. Markieren Sie die Bilder mit **Alle umschalten** in der Leiste „Auswahl\" oder klicken Sie einzelne Bilder an.\n4. Öffnen Sie im Panel „Stapelbearbeitung\" den Reiter **Wasserzeichen**, haken Sie **Wasserzeichen aktivieren** an und geben Sie Ihren Text ein, z. B. „© Mein Name\".\n5. Stellen Sie Schriftart, Schriftgröße, Farbe, Deckkraft, Drehung und Position ein.\n6. Klicken Sie auf **Speichern…**, wählen Sie Format und Qualität. Mehrere Bilder erhalten Sie als ZIP-Archiv.\n\nTipp: Weißer Text mit 30 bis 50 % Deckkraft wirkt auf den meisten Fotos dezent. Mit „Kachel\" und −30° Drehung lässt sich das Wasserzeichen kaum wegschneiden.\n\nZum Datenschutz: Laut Anleitung werden die Bilder ausschließlich lokal in Ihrem Browser verarbeitet, kein Bild verlässt Ihr Gerät."},{"type":"done","kind":"answer"}]},{"q":"Werden meine Dateien hochgeladen?","lang":"de","page":null,"events":[{"type":"meta","kind":"clarify","lang":"de","tools":[{"name":"MP3-Konverter","url":"https://kodinitools.com/mp3konverter/","processing":"server"},{"name":"Musikplayer","url":"https://kodinitools.com/ultimativer-musikplayer/","processing":"browser"},{"name":"Wiedergabelisten-Konverter","url":"https://kodinitools.com/playlistkonverter/","processing":"server"},{"name":"Audio-Normalizer","url":"https://kodinitools.com/audionormalisierer/","processing":"browser"}],"sources":[]},{"type":"delta","text":"Zu welchem Tool ist Ihre Frage? In Frage kommen: [MP3-Konverter](https://kodinitools.com/mp3konverter/), [Musikplayer](https://kodinitools.com/ultimativer-musikplayer/), [Wiedergabelisten-Konverter](https://kodinitools.com/playlistkonverter/), [Audio-Normalizer](https://kodinitools.com/audionormalisierer/). Bitte nennen Sie das Tool in Ihrer Frage."},{"type":"done","kind":"clarify"}]},{"q":"Werden meine Dateien hochgeladen?","lang":"de","page":"bildkonverter","events":[{"type":"meta","kind":"answer","lang":"de","tools":[{"name":"Bildkonverter","url":"https://kodinitools.com/bildkonverter/","processing":"hybrid"}],"sources":[{"title":"Bildkonverter: Welche Formate werden hochgeladen?","url":"https://kodinitools.com/bildkonverter/"},{"title":"TIFF in JPG umwandeln: online & kostenlos: Schritt für Schritt: TIFF in JPG umwandeln","url":"https://kodinitools.com/blog/tiff-in-jpg-umwandeln/"},{"title":"JPG zu WebP konvertieren: Bilder bis 30% kleiner ohne Qualitätsverlust: Schritt-für-Schritt: JPG zu WebP konvertieren","url":"https://kodinitools.com/blog/jpg-zu-webp-konvertieren/"}]},{"type":"delta","text":"Das hängt vom Format ab, denn der [Bildkonverter](https://kodinitools.com/bildkonverter/) arbeitet teils im Browser, teils auf dem Server:\n\n- **Nur im Browser, ohne Upload:** Öffnen von JPEG, PNG, WebP, GIF, BMP und SVG sowie Speichern als JPEG, PNG, WebP, AVIF, BMP oder PDF. Ihre Bilder verlassen dabei Ihr Gerät nicht.\n- **Upload auf den KodiniTools-Server:** Öffnen von TIFF, HEIC/HEIF und Kamera-RAW-Formaten (z. B. CR2, CR3, NEF, ARW, DNG) sowie Speichern als TIFF, HEIF, GIF oder SVG. Der Browser kann diese Formate nicht selbst verarbeiten.\n\nBei den Server-Schritten wird das Bild hochgeladen (bis 300 MB), nur während der Umwandlung verarbeitet und danach sofort gelöscht. Es wird nicht gespeichert.\n\nWenn Sie also zum Beispiel ein JPEG in WebP umwandeln, bleibt alles auf Ihrem Gerät. Bei einer TIFF-Datei erfolgt dagegen ein Upload."},{"type":"done","kind":"answer"}]},{"q":"Wie lange werden meine Dateien gespeichert?","lang":"de","page":null,"events":[{"type":"meta","kind":"clarify","lang":"de","tools":[{"name":"MP3-Konverter","url":"https://kodinitools.com/mp3konverter/","processing":"server"},{"name":"Favicon-Generator","url":"https://kodinitools.com/favicon-tool/","processing":"server"},{"name":"19-Band EQ Pro","url":"https://kodinitools.com/equaliser19/","processing":"browser"}],"sources":[]},{"type":"delta","text":"Zu welchem Tool ist Ihre Frage? In Frage kommen: [MP3-Konverter](https://kodinitools.com/mp3konverter/), [Favicon-Generator](https://kodinitools.com/favicon-tool/), [19-Band EQ Pro](https://kodinitools.com/equaliser19/). Bitte nennen Sie das Tool in Ihrer Frage."},{"type":"done","kind":"clarify"}]},{"q":"Videokonverter","lang":"de","page":null,"events":[{"type":"meta","kind":"answer","lang":"de","tools":[{"name":"Videokonverter","url":"https://kodinitools.com/videokonverter/","processing":"server"}],"sources":[{"title":"Welche Videos kann ich hochladen?","url":"https://kodinitools.com/videokonverter/"},{"title":"Fehlermeldungen im Videokonverter","url":"https://kodinitools.com/videokonverter/app/"}]},{"type":"delta","text":"Der Videokonverter wandelt Ihre Videos **auf dem Server** um. Ihr Video wird dafür hochgeladen, die Verarbeitung findet also nicht nur in Ihrem Browser statt.\n\n**Das Wichtigste im Überblick:**\n\n- **Eingabeformate:** MP4, WebM, AVI, MOV, MKV, FLV, WMV und TS. FLV und WMV sind nur als Quelle möglich, nicht als Zielformat.\n- **Größe:** höchstens 5 GB pro Datei.\n- **Löschung:** Die Quelldatei wird nach der Umwandlung gelöscht, das Ergebnis nach Ihrem Download. Wird es nicht heruntergeladen, entfernt das System es nach 15 Minuten automatisch.\n- **Limit:** höchstens 10 Uploads innerhalb von 15 Minuten.\n\nDas Tool finden Sie hier: [Videokonverter](https://kodinitools.com/videokonverter/)\n\nHaben Sie eine konkrete Frage, zum Beispiel zu einer Fehlermeldung oder zur Bedienung? Dann schreiben Sie mir gern genauer, worum es geht."},{"type":"done","kind":"answer"}]},{"q":"Kann ich ein Video in WebM umwandeln?","lang":"de","page":null,"events":[{"type":"meta","kind":"answer","lang":"de","tools":[{"name":"Videokonverter","url":"https://kodinitools.com/videokonverter/","processing":"server"}],"sources":[{"title":"Ein Video in ein anderes Format umwandeln","url":"https://kodinitools.com/videokonverter/app/"},{"title":"Welche Videos kann ich hochladen?","url":"https://kodinitools.com/videokonverter/"}]},{"type":"delta","text":"Ja, WebM ist als Zielformat im Videokonverter verfügbar. So gehen Sie vor:\n\n1. Öffnen Sie den [Videokonverter](https://kodinitools.com/videokonverter/app/) und ziehen Sie Ihr Video in das Upload-Feld oder klicken Sie darauf, um eine Datei auszuwählen.\n2. Wählen Sie bei „Format:“ **WebM** und bei „Qualität:“ eine Stufe von Niedrig bis Ultra (voreingestellt ist Hoch).\n3. Klicken Sie auf **Konvertieren** und warten Sie, bis die Umwandlung fertig ist.\n4. Klicken Sie auf **Herunterladen**.\n\nBitte beachten Sie: Der Videokonverter arbeitet auf dem Server, Ihr Video wird also hochgeladen. Die Quelldatei wird nach der Umwandlung gelöscht, das Ergebnis nach Ihrem Download. Laden Sie es nicht herunter, wird es nach 15 Minuten automatisch entfernt. Pro Datei sind bis zu 5 GB erlaubt."},{"type":"done","kind":"answer"}]},{"q":"Wie drehe ich eine Seite im PDF?","lang":"de","page":null,"events":[{"type":"meta","kind":"answer","lang":"de","tools":[{"name":"PDF-Editor","url":"https://kodinitools.com/pdf-editor/","processing":"browser"}],"sources":[{"title":"Mehrere PDFs zusammenfügen und Seiten ordnen","url":"https://kodinitools.com/pdf-editor/app"},{"title":"Was kann der PDF-Editor?","url":"https://kodinitools.com/pdf-editor/"}]},{"type":"delta","text":"Im PDF-Editor können Sie Seiten in der Seitenleiste drehen. Das Tool arbeitet direkt in Ihrem Browser, Ihre Datei wird dafür nicht auf einen Server hochgeladen.\n\n1. Öffnen Sie Ihre Datei im [PDF-Editor](https://kodinitools.com/pdf-editor/app) mit **PDF öffnen**.\n2. Wählen Sie in der Seitenleiste die Seite aus, die Sie drehen möchten.\n3. Drehen Sie die Seite mit dem Tastenkürzel Umschalt+L (links) oder Umschalt+R (rechts).\n4. Klicken Sie anschließend auf **Exportieren** (oder Strg+S), um die geänderte PDF zu speichern. Sie können dabei zwischen „Alle Seiten“, „Nur markierte Seiten“ und „Nur aktuelle Seite“ wählen.\n\nMit Strg+Z machen Sie eine Änderung rückgängig. Auf dem Mac gilt ⌘ statt Strg.\n\nWo genau die Dreh-Schaltfläche in der Seitenleiste sitzt, steht in meinen Unterlagen nicht. Bei Fragen dazu hilft Ihnen das Kontaktformular."},{"type":"done","kind":"answer"}]},{"q":"Kostet die Bildergalerie etwas?","lang":"de","page":null,"events":[{"type":"meta","kind":"answer","lang":"de","tools":[{"name":"Bildergalerie","url":"https://kodinitools.com/bildergalerie/","processing":"server"}],"sources":[{"title":"Bildergalerie: Probleme beim Kauf","url":"https://kodinitools.com/bildergalerie/"}]},{"type":"delta","text":"Das Ansehen der Bildergalerie ist nach den vorliegenden Angaben möglich, ohne zu kaufen. Kosten entstehen nur bei Bildern, die einen Preis haben:\n\n- **Bilder ohne Preis** sind nur zur Ansicht. Herunterladen lassen sie sich nicht, Sie können sie aber an andere KodiniTools wie Fotocollage, Bildkonverter, Batch Bildbearbeitung oder Farbextraktor übergeben.\n- **Bilder mit Preis** zeigen Ihnen zuerst eine Vorschau mit Wasserzeichen. Über **Kaufen · {Preis}** bezahlen Sie und können danach das Original mit **Original herunterladen** laden (30 Tage lang, höchstens 20 Mal).\n\nGekaufte Bilder dürfen privat und kommerziell genutzt werden, auch verändert. Die Bilddatei darf aber nicht weitergegeben oder weiterverkauft werden. Es gelten die AGB der Bildergalerie.\n\nZur Höhe der Preise stehen hier keine Angaben. Diese sehen Sie beim jeweiligen Bild in der [Bildergalerie](https://kodinitools.com/bildergalerie/)."},{"type":"done","kind":"answer"}]},{"q":"Funktionieren die Tools auch auf dem Handy?","lang":"de","page":null,"events":[{"type":"meta","kind":"answer","lang":"de","tools":[{"name":"KodiniTools Startseite","url":"https://kodinitools.com/","processing":null}],"sources":[{"title":"Funktionieren die Tools auf mobilen Geräten?","url":"https://kodinitools.com/"},{"title":"Keine Ladebalken, keine Wartezeit: Warum kodinitools.com auf maximale Geschwindigkeit setzt: Auch unterwegs stark: 97 von 100 auf dem …","url":"https://kodinitools.com/blog/maximale-geschwindigkeit/"}]},{"type":"delta","text":"Ja, alle KodiniTools sind vollständig responsive und funktionieren auf Smartphones und Tablets. Die Benutzeroberfläche passt sich automatisch an Ihre Bildschirmgröße an.\n\nAuch die Geschwindigkeit auf Mobilgeräten ist gut: Im Test mit einem simulierten Durchschnittssmartphone und gedrosselter Mobilfunkverbindung erreicht die mobile Version 97 von 100 Punkten. Erste Inhalte erscheinen nach 1,4 Sekunden, und das Layout springt beim Laden nicht.\n\nOb ein bestimmtes Tool Ihre Dateien im Browser oder auf dem Server verarbeitet, geht aus meinen Angaben nicht hervor. Nennen Sie mir gern das Tool, das Sie nutzen möchten. Bei offenen Fragen hilft Ihnen auch das Kontaktformular auf [kodinitools.com](https://kodinitools.com/) weiter."},{"type":"done","kind":"answer"}]},{"q":"Wie exportiere ich meinen Alarmton als MP3?","lang":"de","page":null,"events":[{"type":"meta","kind":"answer","lang":"de","tools":[{"name":"Alarmtool","url":"https://kodinitools.com/alarmtool/","processing":"browser"}],"sources":[{"title":"Kann ich Aufnahmen exportieren?","url":"https://kodinitools.com/alarmtool/"},{"title":"Einen Alarmton erstellen und als Datei speichern","url":"https://kodinitools.com/alarmtool/app/"},{"title":"Alarmtool: Eigenen Alarmton mit Oszillatoren erstellen und aufnehmen: So ist das Alarmtool aufgebaut","url":"https://kodinitools.com/blog/alarmtool-eigener-alarmton/"}]},{"type":"delta","text":"So exportieren Sie Ihren Alarmton als MP3:\n\n1. Öffnen Sie das [Alarmtool](https://kodinitools.com/alarmtool/app/) und wählen Sie ein Alarm-Preset. Mit **Abspielen** hören Sie es an; Klang, Wellenform und Filter können Sie bei Bedarf anpassen.\n2. Starten Sie den Alarm. Wählen Sie unter „Dauer:“ eine Länge zwischen 30 Sekunden und 5 Minuten und unter „Umwandeln in:“ **MP3**.\n3. Klicken Sie auf **Aufnahme starten**.\n4. Nach der gewählten Dauer erscheint **Download**. Darüber laden Sie die Datei herunter.\n\nZum Datenschutz: Das Alarmtool arbeitet nur in Ihrem Browser. Alle Töne werden dort erzeugt, es wird nichts hochgeladen."},{"type":"done","kind":"answer"}]},{"q":"Wie backe ich einen Apfelkuchen?","lang":"de","page":null,"events":[{"type":"meta","kind":"none","lang":"de","tools":[],"sources":[]},{"type":"delta","text":"Dazu habe ich in meinen Unterlagen leider nichts gefunden. Eine Übersicht aller Tools finden Sie auf der [Startseite](https://kodinitools.com/). Für weitere Fragen nutzen Sie bitte das [Kontaktformular](https://kodinitools.com/kontaktformular/)."},{"type":"done","kind":"none"}]},{"q":"Is KodiniTools really free?","lang":"en","page":null,"events":[{"type":"meta","kind":"answer","lang":"en","tools":[{"name":"KodiniTools home page","url":"https://kodinitools.com/?lang=en","processing":null}],"sources":[{"title":"Is KodiniTools really free?","url":"https://kodinitools.com/?lang=en"},{"title":"No More Subscription Madness: Why KodiniTools Chooses Freedom Over Paywalls","url":"https://kodinitools.com/en/blog/end-of-subscription-madness/"}]},{"type":"delta","text":"Yes. All tools on KodiniTools are free to use, with no hidden costs, premium versions or subscriptions.\n\nThe only paid items are individual images in the Image Gallery, which you can choose to buy.\n\nIf you'd like to read more about the thinking behind this approach, see the blog post [No More Subscription Madness](https://kodinitools.com/en/blog/end-of-subscription-madness/).\n\nYou can also browse all tools on the [KodiniTools home page](https://kodinitools.com/?lang=en)."},{"type":"done","kind":"answer"}]},{"q":"How large can a video be in the Video Converter?","lang":"en","page":null,"events":[{"type":"meta","kind":"answer","lang":"en","tools":[{"name":"Video Converter","url":"https://kodinitools.com/videokonverter/?lang=en","processing":"server"}],"sources":[{"title":"Error messages in the Video Converter","url":"https://kodinitools.com/videokonverter/app/?lang=en"},{"title":"Where are videos converted?","url":"https://kodinitools.com/videokonverter/?lang=en"}]},{"type":"delta","text":"A video can be up to **5 GB** per file in the Video Converter. If a file is larger, you will see the message \"File too large. Max: 5 GB\".\n\nSupported formats are MP4, WebM, AVI, MOV, MKV, FLV, WMV and TS.\n\nPlease note that the Video Converter uploads your videos to the server and converts them there, so it does not work only in your browser. Results that you do not download are deleted after 15 minutes.\n\nYou can find the tool here: [Video Converter](https://kodinitools.com/videokonverter/?lang=en)"},{"type":"done","kind":"answer"}]},{"q":"When is my video deleted?","lang":"en","page":"videokonverter","events":[{"type":"meta","kind":"answer","lang":"en","tools":[{"name":"Video Converter","url":"https://kodinitools.com/videokonverter/?lang=en","processing":"server"}],"sources":[{"title":"Video Converter: upload, size limit and deletion","url":"https://kodinitools.com/videokonverter/?lang=en"},{"title":"Error messages in the Video Converter","url":"https://kodinitools.com/videokonverter/app/?lang=en"}]},{"type":"delta","text":"Your video is uploaded to the KodiniTools server for conversion, and it is deleted automatically:\n\n- **Source file:** deleted after the conversion is finished.\n- **Converted result:** deleted after you download it.\n- **If you don't download it:** the result is removed automatically after 15 minutes.\n\nIf a download fails, you can try again within those 15 minutes, because results that haven't been downloaded are only deleted after that time.\n\nYou can find the tool here: [Video Converter](https://kodinitools.com/videokonverter/?lang=en)"},{"type":"done","kind":"answer"}]},{"q":"Are my files stored by the MP3 converter?","lang":"en","page":null,"events":[{"type":"meta","kind":"answer","lang":"en","tools":[{"name":"MP3 Converter","url":"https://kodinitools.com/mp3konverter/?lang=en","processing":"server"}],"sources":[{"title":"Are my files stored?","url":"https://kodinitools.com/mp3konverter/?lang=en"},{"title":"Convert audio files to MP3","url":"https://kodinitools.com/mp3konverter/app/?lang=en"}]},{"type":"delta","text":"Only temporarily. The MP3 Converter works on the KodiniTools server, so your files are uploaded for the conversion.\n\n- The uploaded file is deleted right after the conversion.\n- The converted result stays on the server until you save or discard it or leave the page, for at most 60 minutes.\n- Once you save a result, it is deleted from the server. Unsaved results are removed automatically after 60 minutes.\n\nIf your files should not leave your device, the Audio Converter converts files of up to 20 MB right in your browser.\n\nYou can open the tool here: [MP3 Converter](https://kodinitools.com/mp3konverter/?lang=en)"},{"type":"done","kind":"answer"}]},{"q":"How do I sign a PDF?","lang":"en","page":null,"events":[{"type":"meta","kind":"answer","lang":"en","tools":[{"name":"PDF Editor","url":"https://kodinitools.com/pdf-editor/?lang=en","processing":"browser"}],"sources":[{"title":"Sign a PDF","url":"https://kodinitools.com/pdf-editor/app?lang=en"},{"title":"Is my PDF uploaded? Size limits","url":"https://kodinitools.com/pdf-editor/?lang=en"}]},{"type":"delta","text":"Here is how to sign a PDF in the [PDF Editor](https://kodinitools.com/pdf-editor/app?lang=en):\n\n1. Open your PDF with **Open PDF**.\n2. Choose the **Signature** tool (key S).\n3. Draw your signature with a mouse, pen or finger, or load an image of it with **Upload image** (PNG or JPEG, up to 5 MB). **Clear** resets the field, and **Apply** keeps the signature.\n4. Click the spot on the page where the signature should go. Afterwards, use **Move** (key V) to change its position and size.\n5. Save the PDF with **Export** (Ctrl+S).\n\nTo draw a new signature, press Shift+S.\n\nThe editor runs entirely in your browser, so your PDF and signature are not uploaded to a server. Please note that the signature is an inserted graphic, not a qualified electronic signature."},{"type":"done","kind":"answer"}]},{"q":"How do I cut an MP3 file?","lang":"en","page":null,"events":[{"type":"meta","kind":"answer","lang":"en","tools":[{"name":"Audio Cutter","url":"https://kodinitools.com/audio-cutter/?lang=en","processing":"hybrid"}],"sources":[{"title":"Cut a part out of an audio file","url":"https://kodinitools.com/audio-cutter/app?lang=en"},{"title":"Cut Audio Online: Trim & Export with Millisecond Precision: Privacy First","url":"https://kodinitools.com/en/blog/cut-audio-online/"},{"title":"Does the Audio Cutter upload anything? Which formats?","url":"https://kodinitools.com/audio-cutter/?lang=en"}]},{"type":"delta","text":"To cut an MP3 file with the [Audio Cutter](https://kodinitools.com/audio-cutter/app?lang=en):\n\n1. Open the Audio Cutter and drop your MP3 onto the area, click \"browse\", or paste it with Ctrl+V.\n2. Mark the range in the waveform, or enter the start and end as a time (minutes:seconds.milliseconds).\n3. Choose **Keep selection** (keep only the range) or **Remove selection** (delete the range and join the rest).\n4. Click **Cut**. You can cut several times and undo steps.\n5. Click **Export**, choose your format (MP3 is available), then click **Download {file name}**.\n\nIf you see the note \"Cut first, then export.\", no cut has been made yet.\n\n**Privacy:** By default, the cut happens entirely in your browser, with no upload. Only if you deliberately switch to server-side processing is the file sent to the server, where it is deleted right after processing. For private recordings, browser mode is the better choice."},{"type":"done","kind":"answer"}]},{"q":"Convert HEIC to JPG","lang":"en","page":null,"events":[{"type":"meta","kind":"answer","lang":"en","tools":[{"name":"Image Converter","url":"https://kodinitools.com/bildkonverter/?lang=en","processing":"hybrid"}],"sources":[{"title":"Image Converter: which formats are uploaded?","url":"https://kodinitools.com/bildkonverter/?lang=en"},{"title":"How to Convert JPG to WebP: Images up to 30% Smaller: What Is WebP — and Why Is It Better Than JPG?","url":"https://kodinitools.com/en/blog/jpg-to-webp-converter/"}]},{"type":"delta","text":"The Image Converter supports HEIC/HEIF as an input format, and JPEG as well, so a conversion should be possible. The sections don't contain a dedicated HEIC guide, so these steps follow the TIFF-to-JPG instructions, which use the same tool:\n\n1. Open the [Image Converter](https://kodinitools.com/bildkonverter/?lang=en).\n2. Select your HEIC file.\n3. Choose **JPG** as the target format.\n4. Convert and download the JPG.\n\nOn privacy: this tool works partly in the browser and partly on the server (hybrid). The only case the information specifically names as server-side is camera RAW formats, such as CR2 or NEF. For HEIC, I can't say with certainty which part applies. If that matters to you, please ask via the contact form."},{"type":"done","kind":"answer"}]},{"q":"How do I make a favicon from an emoji?","lang":"en","page":null,"events":[{"type":"meta","kind":"answer","lang":"en","tools":[{"name":"Favicon Generator","url":"https://kodinitools.com/favicon-tool/?lang=en","processing":"server"}],"sources":[{"title":"Create and check a favicon from text or an emoji","url":"https://kodinitools.com/favicon-tool/app?lang=en"},{"title":"Favicon Generator: formats, sizes and package contents","url":"https://kodinitools.com/favicon-tool/?lang=en"}]},{"type":"delta","text":"To make a favicon from an emoji:\n\n1. Open the [Favicon Generator](https://kodinitools.com/favicon-tool/?lang=en).\n2. Under \"Source\", choose **Text / Emoji**.\n3. Enter your emoji (for example 🚀) and choose the text colour and font.\n4. Optional: set background colour, padding and corner radius under styling. **Reset** restores the defaults.\n5. Check the live preview, which shows the icon in its original sizes, in light and dark browser tabs and on the home screen.\n6. Download a single file, or click the ZIP download for the complete package. Use **Copy** to take over the HTML code for your website.\n\nIf a font cannot be loaded, the tool falls back to the system font.\n\nRegarding privacy: this tool processes on the server, so your input is sent there for conversion."},{"type":"done","kind":"answer"}]},{"q":"Can I pick a song on the radio?","lang":"en","page":null,"events":[{"type":"meta","kind":"answer","lang":"en","tools":[{"name":"Modern Music Player","url":"https://kodinitools.com/modernermusikplayer/?lang=en","processing":"server"}],"sources":[{"title":"What player functions are available to me?","url":"https://kodinitools.com/modernermusikplayer/?lang=en"}]},{"type":"delta","text":"No, you can't pick a song in the Modern Music Player. Listeners cannot pick tracks, skip, seek or shuffle, because the programme is put together centrally. Everyone hears the same broadcast, and you join it live at its current position.\n\nWhat you can do:\n\n1. Open the [Modern Music Player](https://kodinitools.com/modernermusikplayer/?lang=en).\n2. Click **Turn radio on** to start listening.\n3. Use the volume slider or **Mute** to adjust the sound.\n4. If the **Schedule** is shown, check what plays \"Now\", what comes \"Up next\" and which shows are coming.\n\nIf you'd like to play your own music instead, there is the separate Music Player, which plays your files locally in the browser. The Modern Music Player itself doesn't accept uploads of your own files."},{"type":"done","kind":"answer"}]},{"q":"Where does the text editor save my notes?","lang":"en","page":null,"events":[{"type":"meta","kind":"answer","lang":"en","tools":[{"name":"Text Editor","url":"https://kodinitools.com/texteditor/?lang=en","processing":"browser"}],"sources":[{"title":"Online Text Editor: Write, Format & Export Text Without Installing Anything: Step by Step: Writing and Exporting Text","url":"https://kodinitools.com/en/blog/online-text-editor/"}]},{"type":"delta","text":"The sections don't say that the Text Editor stores your notes anywhere. What they do say is that it works entirely in your browser, so no text and no file is sent to a server, neither while writing nor when saving.\n\nTo keep your text, you save it yourself:\n\n1. Click **Save**. This downloads the text as a file to your computer.\n2. Alternatively, click **Print**. In the browser's print dialog you can also save the document as a PDF.\n\nTo continue working later, click **Open** and load the saved text file from your computer.\n\nI couldn't find anything about automatic saving or about what happens to your text if you close the page, so I can't promise that unsaved text will be kept. To be safe, save your work with **Save**. For a definite answer, please use the contact form.\n\nYou can find the tool here: [Text Editor](https://kodinitools.com/texteditor/?lang=en)"},{"type":"done","kind":"answer"}]},{"q":"How do I extract a colour palette from a photo?","lang":"en","page":null,"events":[{"type":"meta","kind":"answer","lang":"en","tools":[{"name":"Kodini Color Extractor","url":"https://kodinitools.com/kodini-color-extractor/?lang=en","processing":"browser"}],"sources":[{"title":"Extract Colors from an Image & Generate a Color Palette: Free in Your Browser: Typical Use Cases","url":"https://kodinitools.com/en/blog/color-extractor-palette-generator/"},{"title":"What is the difference between the color extractor and the color generator?","url":"https://kodinitools.com/kodini-color-extractor/?lang=en"}]},{"type":"delta","text":"To extract a palette from a photo with the [Kodini Color Extractor](https://kodinitools.com/kodini-color-extractor/?lang=en):\n\n1. Open the Color Extractor. It is free and needs no registration.\n2. Select a photo with the upload button, or click one of the sample images. The colors are calculated immediately.\n3. Set the number of colors (for example 5 for a compact palette) and the format, HEX or RGB.\n4. Optionally adjust zoom, brightness, contrast, saturation or hue with the sliders. The extraction responds to them, so you can get a stronger or more muted palette.\n5. Click the copy icon on a color tile to copy its code. You can also download the whole palette in one of nine export formats.\n\nOn privacy: the tool runs entirely in your browser, so your image is not uploaded."},{"type":"done","kind":"answer"}]},{"q":"Normalize the loudness of my audio files","lang":"en","page":null,"events":[{"type":"meta","kind":"answer","lang":"en","tools":[{"name":"Audio Normalizer","url":"https://kodinitools.com/audionormalisierer/?lang=en","processing":"browser"}],"sources":[{"title":"Even out the loudness of several audio files","url":"https://kodinitools.com/audionormalisierer/app?lang=en"},{"title":"How to Normalize Audio: LUFS & dBFS Explained: What Is Audio Normalization?","url":"https://kodinitools.com/en/blog/normalize-audio-online/"}]},{"type":"delta","text":"Here is how to even out the loudness of several files:\n\n1. Open the [Audio Normalizer](https://kodinitools.com/audionormalisierer/?lang=en) and click **Select Files** or **Select Folder**.\n2. Choose a method: **Apply RMS**, **Apply dB**, **EBU R128 (-23 LUFS)**, or a preset such as Spotify/YouTube (-14 LUFS), Apple Music (-16 LUFS), podcasts (-16 LUFS), audiobooks (-19 LUFS) or broadcast (-23 LUFS).\n3. Listen to the result. Changes can be undone.\n4. Save with **Export**, or use **Export Processed (ZIP)** to save all processed files at once.\n\n**Privacy note:** The tool's details say it works in your browser only. However, one of our blog articles says files are processed on our servers. I can't tell which is correct, so if this matters for your files, please ask via the contact form."},{"type":"done","kind":"answer"}]},{"q":"Are my files uploaded?","lang":"en","page":null,"events":[{"type":"meta","kind":"clarify","lang":"en","tools":[{"name":"Audio Normalizer","url":"https://kodinitools.com/audionormalisierer/?lang=en","processing":"browser"},{"name":"Playlist to WebM Converter","url":"https://kodinitools.com/playlistkonverter/?lang=en","processing":"server"},{"name":"Audio Playlist Generator","url":"https://kodinitools.com/playlist_generator/?lang=en","processing":"browser"},{"name":"Audio Converter","url":"https://kodinitools.com/audiokonverter/?lang=en","processing":"hybrid"}],"sources":[]},{"type":"delta","text":"Which tool is your question about? Possible tools: [Audio Normalizer](https://kodinitools.com/audionormalisierer/?lang=en), [Playlist to WebM Converter](https://kodinitools.com/playlistkonverter/?lang=en), [Audio Playlist Generator](https://kodinitools.com/playlist_generator/?lang=en), [Audio Converter](https://kodinitools.com/audiokonverter/?lang=en). Please name the tool in your question."},{"type":"done","kind":"clarify"}]},{"q":"Are my files uploaded?","lang":"en","page":"collage-maker","events":[{"type":"meta","kind":"answer","lang":"en","tools":[{"name":"Photo Collage","url":"https://kodinitools.com/collagemaker/?lang=en","processing":"browser"}],"sources":[{"title":"Are my images uploaded to a server?","url":"https://kodinitools.com/collagemaker/?lang=en"},{"title":"How to Create a Photo Collage Free Online Without an App: Frequently Asked Questions","url":"https://kodinitools.com/en/blog/photo-collage-free-online/"}]},{"type":"delta","text":"No. The Photo Collage tool works entirely in your browser, so your images are not uploaded to a server. Your photos stay on your device and remain private and local. The tool is therefore GDPR compliant.\n\nYou can try it here: [Photo Collage](https://kodinitools.com/collagemaker/?lang=en)"},{"type":"done","kind":"answer"}]},{"q":"How do I merge PDFs?","lang":"en","page":null,"events":[{"type":"meta","kind":"answer","lang":"en","tools":[{"name":"PDF Editor","url":"https://kodinitools.com/pdf-editor/?lang=en","processing":"browser"}],"sources":[{"title":"Merge several PDFs and arrange pages","url":"https://kodinitools.com/pdf-editor/app?lang=en"},{"title":"What can the PDF Editor do?","url":"https://kodinitools.com/pdf-editor/?lang=en"}]},{"type":"delta","text":"To merge PDFs in the [PDF Editor](https://kodinitools.com/pdf-editor/app?lang=en):\n\n1. Click **Open PDF** and select several PDF files at once. You can also add more later.\n2. Arrange the pages in the sidebar by dragging them. You can also rotate or delete pages there.\n3. Optionally, add a photo or scan (JPEG, PNG, WebP, GIF) as an A4 page via the scan/photo button.\n4. Click **Export** to save the merged PDF.\n\nThe PDF Editor works entirely in your browser, so your files are not uploaded to a server. PDF files can be up to 100 MB each. Password-protected or encrypted PDFs cannot be edited, so remove the protection first in the program that created the PDF."},{"type":"done","kind":"answer"}]},{"q":"Which formats does the image converter support?","lang":"en","page":null,"events":[{"type":"meta","kind":"answer","lang":"en","tools":[{"name":"Image Converter","url":"https://kodinitools.com/bildkonverter/?lang=en","processing":"hybrid"}],"sources":[{"title":"Which image formats are supported?","url":"https://kodinitools.com/bildkonverter/?lang=en"},{"title":"How to Convert JPG to WebP: Images up to 30% Smaller: WebP vs. JPG vs. AVIF: Direct Comparison","url":"https://kodinitools.com/en/blog/jpg-to-webp-converter/"},{"title":"Image Formats Compared: Which Image Format Should You Use?: Frequently asked questions","url":"https://kodinitools.com/en/blog/choose-image-format/"}]},{"type":"delta","text":"The Image Converter supports these formats: PNG, JPEG, WEBP, TIFF, HEIC/HEIF, GIF, and PDF. Camera RAW formats (CR2, CR3, NEF, ARW, DNG, RAF, ORF, RW2, PEF) are supported too.\n\nOn privacy: the tool works partly in the browser and partly on the server (hybrid). RAW files are processed server-side, which means they are uploaded for processing.\n\nIf you'd like to try it, you can open the [Image Converter](https://kodinitools.com/bildkonverter/?lang=en) directly. For choosing between formats, the guide [Image Formats Compared](https://kodinitools.com/en/blog/choose-image-format/) may also help."},{"type":"done","kind":"answer"}]},{"q":"Can I use the tools on my phone?","lang":"en","page":null,"events":[{"type":"meta","kind":"answer","lang":"en","tools":[{"name":"KodiniTools home page","url":"https://kodinitools.com/?lang=en","processing":null}],"sources":[{"title":"Do the tools work on mobile devices?","url":"https://kodinitools.com/?lang=en"},{"title":"No Loading Bars, No Waiting: Why kodinitools.com Is Built for Maximum Speed: Strong on the Go, Too: 97 out of 100 on Your Smartphone","url":"https://kodinitools.com/en/blog/maximum-speed/"}]},{"type":"delta","text":"Yes. All KodiniTools are fully responsive and work on smartphones and tablets. The interface adapts automatically to your screen size, so you can simply open the tools in your phone's browser.\n\nThe tools also perform well on mobile: in Google's test with a simulated average smartphone on a throttled connection, the site scores 97 out of 100. Content appears quickly, buttons react immediately, and the layout doesn't jump around while loading, so accidental mis-taps are unlikely.\n\nYou can start from the [KodiniTools home page](https://kodinitools.com/?lang=en).\n\nIf you want to know whether a specific tool processes files in your browser or uploads them to a server, tell me which tool you mean. The information I have right now doesn't cover that, so for details you can also use the contact form."},{"type":"done","kind":"answer"}]},{"q":"How long are converted files kept?","lang":"en","page":null,"events":[{"type":"meta","kind":"clarify","lang":"en","tools":[{"name":"Playlist to WebM Converter","url":"https://kodinitools.com/playlistkonverter/?lang=en","processing":"server"},{"name":"MP3 Converter","url":"https://kodinitools.com/mp3konverter/?lang=en","processing":"server"}],"sources":[]},{"type":"delta","text":"Which tool is your question about? Possible tools: [Playlist to WebM Converter](https://kodinitools.com/playlistkonverter/?lang=en), [MP3 Converter](https://kodinitools.com/mp3konverter/?lang=en). Please name the tool in your question."},{"type":"done","kind":"clarify"}]},{"q":"How do I bake an apple pie?","lang":"en","page":null,"events":[{"type":"meta","kind":"none","lang":"en","tools":[],"sources":[]},{"type":"delta","text":"Unfortunately I could not find anything about this in my documentation. You will find an overview of all tools on the [home page](https://kodinitools.com/?lang=en). For further questions, please use the [contact form](https://kodinitools.com/kontaktformular/?lang=en)."},{"type":"done","kind":"none"}]}]};</script>
+<script>/*!
+ * KodiniTools Hilfe-Chat (Widget, Etappe 4)
+ *
+ * Einbindung (ein Skript, ohne Build, ohne Abhängigkeiten):
+ *   <script src="/chat-widget/kodini-chat.js" data-api="/chat-api" data-tool="videokonverter" defer><\/script>
+ *
+ * data-api   Basis-URL des Chat-Servers (Standard /chat-api)
+ * data-tool  tool_id der Seite (leer = Startseite)
+ * data-lang  de | en (Standard: ?lang=en, sonst <html lang>, sonst de)
+ *
+ * Das Widget läuft im Shadow DOM, damit Stile der Tools und des Widgets sich nicht beeinflussen.
+ * Der Verlauf liegt nur in sessionStorage dieses Tabs. Es werden keine Cookies gesetzt.
+ */
+(function () {
+  'use strict';
+  if (window.customElements && customElements.get('kodini-chat')) return;
+
+  var LIMIT = 500;
+  var STORE_KEY = 'kodini-chat:v1';
+  var SITE = /^https:\/\/(www\.)?kodinitools\.com(\/|$|\?)/;
+
+  var T = {
+    de: {
+      open: 'Hilfe',
+      openLabel: 'Hilfe-Chat öffnen',
+      title: 'Hilfe zu KodiniTools',
+      sub: 'Antworten aus der Tool-Hilfe',
+      close: 'Chat schließen',
+      reset: 'Neuer Chat',
+      placeholder: 'Ihre Frage zu den Tools …',
+      send: 'Senden',
+      stop: 'Stopp',
+      thinking: 'Antwort wird erstellt',
+      sources: 'Mehr dazu',
+      note: 'Der Assistent beantwortet Fragen zur Bedienung und führt keine Aktionen aus. Bitte geben Sie keine persönlichen Daten ein.',
+      privacy: 'Datenschutz',
+      privacyUrl: 'https://kodinitools.com/datenschutz/',
+      hello: 'Guten Tag! Ich beantworte Fragen zu den Tools von KodiniTools, zum Beispiel zur Bedienung oder dazu, ob Ihre Dateien im Browser bleiben.',
+      tooLong: 'Bitte höchstens 500 Zeichen.',
+      network: 'Die Verbindung zum Assistenten ist fehlgeschlagen. Bitte versuchen Sie es noch einmal.',
+      stopped: 'Antwort abgebrochen.',
+      proc: {
+        browser: 'Läuft nur im Browser',
+        server: 'Verarbeitung auf dem Server',
+        hybrid: 'Teils im Browser, teils auf dem Server',
+      },
+      suggest: {
+        home: ['Ist KodiniTools kostenlos?', 'Welche Tools laufen im Browser?', 'Funktionieren die Tools auf dem Handy?'],
+        tool: ['Werden meine Dateien hochgeladen?', 'Wann werden meine Dateien gelöscht?', 'Welche Formate werden unterstützt?'],
+      },
+    },
+    en: {
+      open: 'Help',
+      openLabel: 'Open help chat',
+      title: 'KodiniTools help',
+      sub: 'Answers from the tool help',
+      close: 'Close chat',
+      reset: 'New chat',
+      placeholder: 'Your question about the tools …',
+      send: 'Send',
+      stop: 'Stop',
+      thinking: 'Writing the answer',
+      sources: 'Read more',
+      note: 'The assistant answers questions about using the tools and does not perform any actions. Please do not enter personal data.',
+      privacy: 'Privacy',
+      privacyUrl: 'https://kodinitools.com/datenschutz/?lang=en',
+      hello: 'Hello! I answer questions about the KodiniTools tools, for example how to use them or whether your files stay in your browser.',
+      tooLong: 'Please use at most 500 characters.',
+      network: 'The connection to the assistant failed. Please try again.',
+      stopped: 'Answer stopped.',
+      proc: {
+        browser: 'Runs in your browser only',
+        server: 'Processed on the server',
+        hybrid: 'Partly in the browser, partly on the server',
+      },
+      suggest: {
+        home: ['Is KodiniTools free?', 'Which tools run in the browser?', 'Do the tools work on a phone?'],
+        tool: ['Are my files uploaded?', 'When are my files deleted?', 'Which formats are supported?'],
+      },
+    },
+  };
+
+  // ---------- Markdown (klein und sicher: erst maskieren, dann wenige Muster) ----------
+
+  function esc(s) {
+    return String(s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+
+  function inline(s) {
+    var out = esc(s);
+    out = out.replace(/\*\*([^*\n]+)\*\*/g, '<strong>$1</strong>');
+    out = out.replace(/\[([^\]\n]+)\]\(([^)\s]+)\)/g, function (m, label, url) {
+      var u = url.replace(/&amp;/g, '&');
+      return SITE.test(u) ? '<a href="' + esc(u) + '" target="_blank" rel="noopener">' + label + '</a>' : label;
+    });
+    return out;
+  }
+
+  /** Absätze, nummerierte Listen und Aufzählungen; alles andere bleibt Text. */
+  function renderMarkdown(text) {
+    var lines = String(text).replace(/\r/g, '').split('\n');
+    var html = [];
+    var list = null;
+    var para = [];
+    function flushPara() {
+      if (para.length) html.push('<p>' + para.map(inline).join('<br>') + '</p>');
+      para = [];
+    }
+    function flushList() {
+      if (list) html.push('<' + list.tag + '>' + list.items.join('') + '</' + list.tag + '>');
+      list = null;
+    }
+    lines.forEach(function (raw) {
+      var line = raw.trimEnd();
+      var ol = /^\s*\d+[.)]\s+(.*)$/.exec(line);
+      var ul = /^\s*[-*•]\s+(.*)$/.exec(line);
+      if (ol || ul) {
+        flushPara();
+        var tag = ol ? 'ol' : 'ul';
+        if (!list || list.tag !== tag) {
+          flushList();
+          list = { tag: tag, items: [] };
+        }
+        list.items.push('<li>' + inline((ol || ul)[1]) + '</li>');
+      } else if (!line.trim()) {
+        flushPara();
+        flushList();
+      } else {
+        flushList();
+        para.push(line);
+      }
+    });
+    flushPara();
+    flushList();
+    return html.join('');
+  }
+
+  // ---------- Übertragung (SSE über fetch) ----------
+
+  /**
+   * Sendet die Frage und ruft onEvent für jedes Ereignis auf (meta, delta, replace, done).
+   * Wirft bei Netzwerkfehlern; HTTP-Fehler mit JSON-Meldung kommen als {type:'error'}.
+   */
+  function fetchTransport(api) {
+    return function (body, onEvent, signal) {
+      return fetch(api.replace(/\/$/, '') + '/chat', {
+        method: 'POST',
+        headers: { 'content-type': 'application/json' },
+        body: JSON.stringify(body),
+        signal: signal,
+        credentials: 'omit',
+      }).then(function (res) {
+        var type = res.headers.get('content-type') || '';
+        if (!res.ok || type.indexOf('text/event-stream') !== 0) {
+          return res
+            .json()
+            .catch(function () {
+              return {};
+            })
+            .then(function (j) {
+              onEvent({ type: 'error', status: res.status, message: j && j.message });
+            });
+        }
+        var reader = res.body.getReader();
+        var dec = new TextDecoder();
+        var buf = '';
+        function pump() {
+          return reader.read().then(function (r) {
+            if (r.done) return;
+            buf += dec.decode(r.value, { stream: true });
+            var i;
+            while ((i = buf.indexOf('\n\n')) >= 0) {
+              var block = buf.slice(0, i);
+              buf = buf.slice(i + 2);
+              var data = block
+                .split('\n')
+                .filter(function (l) {
+                  return l.indexOf('data:') === 0;
+                })
+                .map(function (l) {
+                  return l.slice(5).trim();
+                })
+                .join('');
+              if (data) {
+                try {
+                  onEvent(JSON.parse(data));
+                } catch (e) {
+                  /* unvollständiges Ereignis ignorieren */
+                }
+              }
+            }
+            return pump();
+          });
+        }
+        return pump();
+      });
+    };
+  }
+
+  // ---------- Speicher (nur dieser Tab) ----------
+
+  function load() {
+    try {
+      var v = JSON.parse(sessionStorage.getItem(STORE_KEY) || 'null');
+      return v && Array.isArray(v.turns) ? v : { turns: [], open: false };
+    } catch (e) {
+      return { turns: [], open: false };
+    }
+  }
+  function save(state) {
+    try {
+      sessionStorage.setItem(STORE_KEY, JSON.stringify({ turns: state.turns.slice(-20), open: state.open }));
+    } catch (e) {
+      /* Speicher nicht verfügbar: Verlauf gilt nur bis zum Neuladen */
+    }
+  }
+
+  // ---------- Stile ----------
+
+  var CSS = [
+    ':host{--bg:#0a1324;--card:#111d33;--s2:#182741;--s3:#1f3050;--line:#223553;--fg:#f2eee2;--fg2:#a7b3c4;--gold:#d4a257;--link:#6aaef5;--ok:#5fcf8a;--err:#ef6b6b;',
+    '--grad:linear-gradient(180deg,#9c6c26 0%,#7a5218 45%,#4a2f0a 100%);--grad-h:linear-gradient(180deg,#8c5f1f 0%,#6a4614 45%,#402908 100%);--glow:rgba(212,162,87,.35);--soft:rgba(212,162,87,.14);--shadow:0 20px 50px rgba(0,0,0,.45);',
+    'all:initial;position:fixed;z-index:2147483000;right:calc(20px + env(safe-area-inset-right,0px));bottom:calc(20px + env(safe-area-inset-bottom,0px));font-family:Supreme,Arial,"Helvetica Neue",Helvetica,sans-serif;font-weight:400;font-size:15px;line-height:1.5;color:var(--fg)}',
+    ':host([theme=light]){--bg:#f6f5f1;--card:#fff;--s2:#f0eee8;--s3:#e8e5dd;--line:#e2dfd7;--fg:#14213a;--fg2:#3f4a60;--gold:#c9984d;--link:#0f5aa8;--ok:#177a42;--err:#c93c3c;--glow:rgba(201,152,77,.35);--soft:rgba(201,152,77,.16);--shadow:0 18px 48px rgba(20,33,58,.12)}',
+    ':host([placement=absolute]){position:absolute}',
+    '*{box-sizing:border-box}',
+    'button,textarea{font:inherit;color:inherit}',
+    ':focus-visible{outline:2px solid var(--gold);outline-offset:3px}',
+    '.launch{display:flex;align-items:center;gap:10px;height:50px;padding:0 22px 0 18px;border-radius:999px;border:1px solid #8f6320;background:var(--grad);color:#fff;font-size:17px;cursor:pointer;box-shadow:0 8px 28px var(--glow)}',
+    '.launch:hover{background:var(--grad-h)}',
+    '.launch svg{width:22px;height:22px}',
+    ':host([compact]) .launch{width:56px;height:56px;padding:0;justify-content:center}',
+    ':host([compact]) .launch span{display:none}',
+    '.panel{position:absolute;right:0;bottom:0;width:min(400px,calc(100vw - 40px));height:min(620px,calc(100vh - 40px));display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);overflow:hidden}',
+    ':host([placement=absolute]) .panel{width:min(400px,calc(var(--cw,400px) - 40px));height:min(620px,calc(var(--ch,620px) - 40px))}',
+    ':host([compact]) .panel{position:fixed;inset:0;width:auto;height:auto;border-radius:0;border:0;padding:env(safe-area-inset-top,0px) env(safe-area-inset-right,0px) env(safe-area-inset-bottom,0px) env(safe-area-inset-left,0px)}',
+    ':host([compact][placement=absolute]) .panel{position:absolute;inset:calc(-1 * var(--ch,0px) + 20px) -20px -20px calc(-1 * var(--cw,0px) + 20px)}',
+    '.head{display:flex;align-items:center;gap:12px;padding:14px 12px 14px 18px;border-bottom:1px solid var(--line);background:var(--s2)}',
+    '.mark{width:36px;height:36px;border-radius:9px;background:#1d5fa8;display:grid;place-items:center;flex:none}',
+    '.mark svg{width:20px;height:20px;color:#fff}',
+    '.ttl{flex:1;min-width:0}.ttl b{display:block;font-weight:400;font-size:17px;line-height:1.25}.ttl small{display:block;color:var(--fg2);font-size:13px}',
+    '.icon{width:40px;height:40px;border-radius:12px;border:1px solid transparent;background:none;display:grid;place-items:center;cursor:pointer;color:var(--fg2)}',
+    '.icon:hover{border-color:var(--line);color:var(--fg)}.icon svg{width:20px;height:20px}',
+    '.log{flex:1;overflow-y:auto;padding:18px;display:flex;flex-direction:column;gap:14px;background:var(--bg);overscroll-behavior:contain}',
+    '.msg{max-width:92%;padding:11px 14px;border-radius:14px;overflow-wrap:anywhere}',
+    '.msg p{margin:0}.msg p+p,.msg p+ol,.msg p+ul,.msg ol+p,.msg ul+p{margin-top:8px}',
+    '.msg ol,.msg ul{margin:6px 0 0;padding-left:22px}.msg li+li{margin-top:4px}',
+    '.msg a{color:var(--link);text-decoration:underline;text-underline-offset:2px}',
+    '.msg strong{font-weight:400;color:var(--fg);background:var(--soft);padding:0 4px;border-radius:5px}',
+    '.user{align-self:flex-end;background:var(--s3);border-bottom-right-radius:4px;white-space:pre-wrap}',
+    '.bot{align-self:flex-start;background:var(--card);border:1px solid var(--line);border-bottom-left-radius:4px}',
+    '.bot.note{background:none;border-style:dashed;color:var(--fg2)}',
+    '.bot.err{border-color:var(--err)}',
+    '.badge{display:inline-flex;align-items:center;gap:6px;margin-bottom:8px;padding:3px 10px;border-radius:999px;background:var(--s2);border:1px solid var(--line);font-size:12.5px;color:var(--fg2)}',
+    '.badge i{width:8px;height:8px;border-radius:50%;background:var(--link)}',
+    '.badge.browser i{background:var(--ok)}.badge.hybrid i{background:var(--gold)}',
+    '.src{margin-top:10px;padding-top:8px;border-top:1px solid var(--line);font-size:13px;color:var(--fg2)}',
+    '.src a{color:var(--link)}',
+    '.chips{display:flex;flex-wrap:wrap;gap:8px}',
+    '.chip{padding:7px 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);cursor:pointer;font-size:14px;text-align:left}',
+    '.chip:hover{border-color:var(--gold)}',
+    '.typing{display:inline-flex;gap:4px;vertical-align:middle}.typing i{width:6px;height:6px;border-radius:50%;background:var(--fg2);opacity:.4}',
+    '@media (prefers-reduced-motion:no-preference){.typing i{animation:kc-b 1s infinite}.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}}',
+    '@keyframes kc-b{0%,100%{opacity:.25}50%{opacity:1}}',
+    '.caret::after{content:"";display:inline-block;width:7px;height:1em;margin-left:2px;vertical-align:-2px;background:var(--gold);opacity:.7}',
+    '.foot{border-top:1px solid var(--line);padding:12px 14px 10px;background:var(--card)}',
+    '.row{display:flex;gap:8px;align-items:flex-end}',
+    'textarea{flex:1;min-width:0;resize:none;max-height:120px;min-height:46px;padding:11px 16px;border-radius:23px;border:1px solid var(--line);background:var(--bg);line-height:1.4}',
+    'textarea:focus{border-color:var(--gold);outline:none;box-shadow:0 0 0 3px var(--soft)}',
+    '.send{height:46px;padding:0 20px;border-radius:999px;border:1px solid #8f6320;background:var(--grad);color:#fff;cursor:pointer;flex:none}',
+    '.send:hover{background:var(--grad-h)}.send:disabled{opacity:.45;cursor:not-allowed}',
+    '.send.stop{background:var(--s3);border-color:var(--line);color:var(--fg)}',
+    '.meta{display:flex;justify-content:space-between;gap:12px;margin-top:8px;font-size:12px;color:var(--fg2)}',
+    '.meta a{color:var(--fg2)}.count.over{color:var(--err)}',
+    '.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}',
+  ].join('');
+
+  var ICON = {
+    chat: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .8-1 1.5v.2"/><path d="M12 16.5h.01"/></svg>',
+    close: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>',
+    reset: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>',
+  };
+
+  // ---------- Element ----------
+
+  class KodiniChat extends HTMLElement {
+    static get observedAttributes() {
+      return ['lang', 'tool'];
+    }
+  }
+
+  KodiniChat.prototype.connectedCallback = function () {
+    if (this._ready) return;
+    this._ready = true;
+    var self = this;
+    this.state = load();
+    this.busy = null;
+    this.root = this.attachShadow({ mode: 'open' });
+    this.syncTheme();
+    this.render();
+    this.measure();
+    this._onResize = function () {
+      self.measure();
+    };
+    window.addEventListener('resize', this._onResize);
+    if (window.ResizeObserver && this.parentElement) {
+      this._ro = new ResizeObserver(this._onResize);
+      this._ro.observe(this.parentElement);
+    }
+    this._mo = new MutationObserver(function () {
+      self.syncTheme();
+    });
+    this._mo.observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme', 'class'] });
+    if (window.matchMedia) {
+      this._mq = window.matchMedia('(prefers-color-scheme: light)');
+      if (this._mq.addEventListener) this._mq.addEventListener('change', function () { self.syncTheme(); });
+    }
+  };
+
+  KodiniChat.prototype.disconnectedCallback = function () {
+    window.removeEventListener('resize', this._onResize);
+    if (this._ro) this._ro.disconnect();
+    if (this._mo) this._mo.disconnect();
+    if (this.busy) this.busy.abort();
+  };
+
+  KodiniChat.prototype.attributeChangedCallback = function () {
+    if (this._ready) this.render();
+  };
+
+  KodiniChat.prototype.getLang = function () {
+    var a = this.getAttribute('lang');
+    if (a === 'de' || a === 'en') return a;
+    try {
+      if (new URLSearchParams(location.search).get('lang') === 'en') return 'en';
+    } catch (e) {
+      /* ohne URL-Zugriff weiter mit html lang */
+    }
+    return /^en/i.test(document.documentElement.lang || '') ? 'en' : 'de';
+  };
+
+  KodiniChat.prototype.t = function () {
+    return T[this.getLang()];
+  };
+
+  /** Hell/dunkel wie die Seite: data-theme am <html>, sonst Systemeinstellung, sonst dunkel. */
+  KodiniChat.prototype.syncTheme = function () {
+    var dt = document.documentElement.getAttribute('data-theme');
+    var light =
+      dt === 'light' ||
+      (!dt && document.documentElement.classList.contains('light')) ||
+      (!dt && window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches);
+    this.setAttribute('theme', light ? 'light' : 'dark');
+  };
+
+  KodiniChat.prototype.measure = function () {
+    var abs = this.getAttribute('placement') === 'absolute' && this.parentElement;
+    var w = abs ? this.parentElement.clientWidth : window.innerWidth;
+    if (abs) {
+      this.style.setProperty('--cw', this.parentElement.clientWidth + 'px');
+      this.style.setProperty('--ch', this.parentElement.clientHeight + 'px');
+    }
+    this.toggleAttribute('compact', w < 600);
+  };
+
+  KodiniChat.prototype.render = function () {
+    var t = this.t();
+    var open = this.state.open;
+    var focusInput = open && this.root.activeElement && this.root.activeElement.tagName === 'TEXTAREA';
+    var draft = this.$ && this.$('textarea') ? this.$('textarea').value : '';
+    this.root.innerHTML =
+      '<style>' + CSS + '</style>' +
+      (open
+        ? '<section class="panel" role="dialog" aria-label="' + esc(t.title) + '">' +
+          '<header class="head"><div class="mark">' + ICON.chat + '</div>' +
+          '<div class="ttl"><b>' + esc(t.title) + '</b><small>' + esc(t.sub) + '</small></div>' +
+          '<button class="icon" data-act="reset" title="' + esc(t.reset) + '" aria-label="' + esc(t.reset) + '">' + ICON.reset + '</button>' +
+          '<button class="icon" data-act="close" title="' + esc(t.close) + '" aria-label="' + esc(t.close) + '">' + ICON.close + '</button></header>' +
+          '<div class="log" role="log" aria-live="polite" aria-relevant="additions"></div>' +
+          '<form class="foot"><div class="row"><label class="sr" for="kc-q">' + esc(t.placeholder) + '</label>' +
+          '<textarea id="kc-q" rows="1" maxlength="' + (LIMIT + 50) + '" placeholder="' + esc(t.placeholder) + '"></textarea>' +
+          '<button class="send" type="submit"></button></div>' +
+          '<div class="meta"><span>' + esc(t.note) + ' <a href="' + t.privacyUrl + '" target="_blank" rel="noopener">' + esc(t.privacy) + '</a></span><span class="count" aria-live="polite"></span></div></form>' +
+          '</section>'
+        : '<button class="launch" data-act="open" aria-expanded="false" aria-label="' + esc(t.openLabel) + '">' + ICON.chat + '<span>' + esc(t.open) + '</span></button>');
+    this.bind();
+    if (open) {
+      this.$('textarea').value = draft;
+      this.drawLog();
+      this.updateForm();
+      if (focusInput || this._focusOnOpen) this.$('textarea').focus();
+      this._focusOnOpen = false;
+    }
+  };
+
+  KodiniChat.prototype.$ = function (sel) {
+    return this.root.querySelector(sel);
+  };
+
+  KodiniChat.prototype.bind = function () {
+    var self = this;
+    this.root.querySelectorAll('[data-act]').forEach(function (b) {
+      b.addEventListener('click', function () {
+        self.act(b.getAttribute('data-act'));
+      });
+    });
+    var form = this.$('form');
+    if (!form) return;
+    var q = this.$('textarea');
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (self.busy) self.busy.abort();
+      else self.ask(q.value);
+    });
+    q.addEventListener('input', function () {
+      self.updateForm();
+    });
+    q.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter' && !e.shiftKey && !e.isComposing) {
+        e.preventDefault();
+        if (!self.busy) self.ask(q.value);
+      }
+    });
+    this.$('.panel').addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') self.act('close');
+    });
+  };
+
+  KodiniChat.prototype.act = function (a) {
+    if (a === 'open') {
+      this.state.open = true;
+      this._focusOnOpen = true;
+    } else if (a === 'close') {
+      if (this.busy) this.busy.abort();
+      this.state.open = false;
+    } else if (a === 'reset') {
+      if (this.busy) this.busy.abort();
+      this.state.turns = [];
+      this._focusOnOpen = true;
+    }
+    save(this.state);
+    this.render();
+    if (a === 'close') this.$('.launch').focus();
+  };
+
+  KodiniChat.prototype.updateForm = function () {
+    var q = this.$('textarea');
+    if (!q) return;
+    var t = this.t();
+    var n = q.value.length;
+    q.style.height = 'auto';
+    q.style.height = Math.min(q.scrollHeight, 120) + 'px';
+    var count = this.$('.count');
+    count.textContent = n > LIMIT ? t.tooLong : n > LIMIT - 100 ? n + ' / ' + LIMIT : '';
+    count.classList.toggle('over', n > LIMIT);
+    var send = this.$('.send');
+    send.textContent = this.busy ? t.stop : t.send;
+    send.classList.toggle('stop', !!this.busy);
+    send.disabled = !this.busy && (!q.value.trim() || n > LIMIT);
+  };
+
+  /** Zeichnet den Verlauf neu (beim Öffnen und nach jeder Änderung einer Antwort). */
+  KodiniChat.prototype.drawLog = function () {
+    var self = this;
+    var t = this.t();
+    var log = this.$('.log');
+    if (!log) return;
+    var html = '<div class="msg bot note"><p>' + esc(t.hello) + '</p></div>';
+    this.state.turns.forEach(function (turn) {
+      html += '<div class="msg user">' + esc(turn.q) + '</div>';
+      html += self.answerHtml(turn);
+    });
+    if (!this.state.turns.length) {
+      var list = this.getAttribute('tool') ? t.suggest.tool : t.suggest.home;
+      html += '<div class="chips">' + list.map(function (s) {
+        return '<button type="button" class="chip" data-q="' + esc(s) + '">' + esc(s) + '</button>';
+      }).join('') + '</div>';
+    }
+    log.innerHTML = html;
+    log.querySelectorAll('[data-q]').forEach(function (b) {
+      b.addEventListener('click', function () {
+        self.ask(b.getAttribute('data-q'));
+      });
+    });
+    log.scrollTop = log.scrollHeight;
+  };
+
+  KodiniChat.prototype.answerHtml = function (turn) {
+    var t = this.t();
+    var cls = 'msg bot' + (turn.kind === 'error' || turn.kind === 'blocked' ? ' err' : '');
+    var body = '';
+    var tool = turn.tools && turn.tools[0];
+    if (turn.kind === 'answer' && tool && tool.processing && t.proc[tool.processing]) {
+      body += '<div class="badge ' + tool.processing + '"><i></i>' + esc(tool.name) + ': ' + esc(t.proc[tool.processing]) + '</div>';
+    }
+    if (!turn.a && turn.pending) {
+      body += '<span class="typing" aria-hidden="true"><i></i><i></i><i></i></span><span class="sr">' + esc(t.thinking) + '</span>';
+    } else {
+      body += '<div class="' + (turn.pending ? 'caret' : '') + '">' + renderMarkdown(turn.a) + '</div>';
+    }
+    if (turn.kind === 'clarify' && turn.tools && turn.tools.length && !turn.pending) {
+      body += '<div class="chips" style="margin-top:10px">' + turn.tools.map(function (c) {
+        return '<button type="button" class="chip" data-q="' + esc(turn.q + ' (' + c.name + ')') + '">' + esc(c.name) + '</button>';
+      }).join('') + '</div>';
+    }
+    if (turn.kind === 'answer' && !turn.pending && turn.sources && turn.sources.length) {
+      body += '<div class="src">' + esc(t.sources) + ': ' + turn.sources.slice(0, 3).map(function (s) {
+        return SITE.test(s.url) ? '<a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.title) + '</a>' : '';
+      }).filter(Boolean).join(' · ') + '</div>';
+    }
+    return '<div class="' + cls + '"' + (turn.pending ? ' aria-busy="true"' : '') + '>' + body + '</div>';
+  };
+
+  KodiniChat.prototype.ask = function (text) {
+    var self = this;
+    var t = this.t();
+    var q = String(text || '').trim();
+    if (!q || q.length > LIMIT || this.busy) return;
+    var history = this.state.turns
+      .filter(function (x) { return x.kind === 'answer' && x.a; })
+      .slice(-3)
+      .map(function (x) { return { q: x.q, a: x.a.slice(0, 1200) }; });
+    var turn = { q: q, a: '', kind: 'answer', pending: true, tools: [], sources: [] };
+    this.state.turns.push(turn);
+    var input = this.$('textarea');
+    if (input) input.value = '';
+    var ctrl = new AbortController();
+    this.busy = ctrl;
+    this.updateForm();
+    this.drawLog();
+
+    var body = { question: q, lang: this.getLang(), history: history };
+    var tool = this.getAttribute('tool');
+    if (tool) body.page_tool = tool;
+    var transport = window.KodiniChatTransport || fetchTransport(this.getAttribute('api') || '/chat-api');
+    var redraw = function () { self.drawLog(); };
+    var pendingFrame = 0;
+    var schedule = function () {
+      if (pendingFrame) return;
+      pendingFrame = requestAnimationFrame(function () { pendingFrame = 0; redraw(); });
+    };
+
+    Promise.resolve()
+      .then(function () {
+        return transport(body, function (e) {
+          if (e.type === 'meta') {
+            turn.kind = e.kind;
+            turn.tools = e.tools || [];
+            turn.sources = e.sources || [];
+          } else if (e.type === 'delta') {
+            turn.a += e.text;
+          } else if (e.type === 'replace') {
+            turn.a = e.text;
+          } else if (e.type === 'done') {
+            turn.kind = e.kind;
+          } else if (e.type === 'error') {
+            turn.kind = 'error';
+            turn.a = e.message || t.network;
+          }
+          schedule();
+        }, ctrl.signal);
+      })
+      .catch(function () {
+        if (ctrl.signal.aborted) {
+          turn.a = turn.a ? turn.a + '\n\n' + t.stopped : t.stopped;
+          turn.kind = 'note';
+        } else {
+          turn.kind = 'error';
+          turn.a = t.network;
+        }
+      })
+      .then(function () {
+        if (!turn.a) {
+          turn.kind = 'error';
+          turn.a = t.network;
+        }
+        turn.pending = false;
+        self.busy = null;
+        save(self.state);
+        if (self.$('.log')) {
+          self.drawLog();
+          self.updateForm();
+        }
+      });
+  };
+
+  customElements.define('kodini-chat', KodiniChat);
+
+  // Automatische Einbindung über das <script>-Tag.
+  var script = document.currentScript;
+  if (script && script.hasAttribute('data-api') && !script.hasAttribute('data-manual')) {
+    var mount = function () {
+      var el = document.createElement('kodini-chat');
+      el.setAttribute('api', script.getAttribute('data-api'));
+      if (script.getAttribute('data-tool')) el.setAttribute('tool', script.getAttribute('data-tool'));
+      if (script.getAttribute('data-lang')) el.setAttribute('lang', script.getAttribute('data-lang'));
+      document.body.appendChild(el);
+    };
+    if (document.body) mount();
+    else document.addEventListener('DOMContentLoaded', mount);
+  }
+
+  window.KodiniChat = { renderMarkdown: renderMarkdown, version: '1' };
+})();
+</script>
+<script>
+(function () {
+  var D = window.KC_PREVIEW;
+  var PAGES = [
+    { id: '', de: ['Startseite', 'Kostenlose Online-Tools', 'Kostenlose Tools für *Bild, Audio und PDF*', 'Ohne Anmeldung, viele davon direkt im Browser.'], en: ['Home page', 'Free online tools', 'Free tools for *images, audio and PDF*', 'No sign-up, many of them right in your browser.'] },
+    { id: 'videokonverter', de: ['Videokonverter', 'Video', 'Videos *umwandeln*', 'MP4, WebM, MOV und mehr, bis 5 GB pro Datei.'], en: ['Video Converter', 'Video', 'Convert *videos*', 'MP4, WebM, MOV and more, up to 5 GB per file.'] },
+    { id: 'pdf-editor', de: ['PDF-Editor', 'PDF', 'PDFs *bearbeiten*', 'Seiten ordnen, unterschreiben, zusammenfügen.'], en: ['PDF Editor', 'PDF', 'Edit *PDFs*', 'Arrange pages, sign, merge.'] },
+    { id: 'bildkonverter', de: ['Bildkonverter', 'Bild', 'Bilder *umwandeln*', 'JPG, PNG, WebP, HEIC, RAW und mehr.'], en: ['Image Converter', 'Image', 'Convert *images*', 'JPG, PNG, WebP, HEIC, RAW and more.'] },
+  ];
+  var MSG = {
+    de: { limited: 'Sie haben in kurzer Zeit viele Fragen gestellt. Bitte versuchen Sie es gleich noch einmal.', blocked: 'Diese Frage kann ich hier leider nicht beantworten. Bitte nutzen Sie das [Kontaktformular](https://kodinitools.com/kontaktformular/).', unknown: 'In dieser Vorschau sind nur die Beispielfragen rechts hinterlegt. Im Betrieb sucht der Assistent in der ganzen Wissensbasis und antwortet dann.', tool: 'Hier steht das Tool' },
+    en: { limited: 'You have asked many questions in a short time. Please try again in a moment.', blocked: 'Unfortunately I cannot answer this question here. Please use the [contact form](https://kodinitools.com/kontaktformular/?lang=en).', unknown: 'This preview only contains the example questions on the right. In operation, the assistant searches the whole knowledge base and answers.', tool: 'The tool goes here' },
+  };
+  var S = { page: 'videokonverter', lang: 'de', device: 'desktop', force: null };
+  var frame = document.getElementById('frame');
+  var chat = document.createElement('kodini-chat');
+  chat.setAttribute('placement', 'absolute');
+  frame.appendChild(chat);
+
+  function fold(s) { return s.toLowerCase().replace(/ä/g, 'a').replace(/ö/g, 'o').replace(/ü/g, 'u').replace(/ß/g, 'ss').replace(/\([^)]*\)/g, ' ').match(/[a-z0-9]+/g) || []; }
+  function sim(a, b) { var A = new Set(fold(a)), B = new Set(fold(b)), n = 0; A.forEach(function (x) { if (B.has(x)) n++; }); return n / Math.max(1, Math.max(A.size, B.size)); }
+  function pick(q, lang, page) {
+    var best = null, score = 0;
+    D.items.forEach(function (it) {
+      if (it.lang !== lang) return;
+      var s = sim(q, it.q) + ((it.page || '') === page ? 0.05 : 0);
+      if (s > score) { score = s; best = it; }
+    });
+    return score >= 0.6 ? best : null;
+  }
+  function wait(ms, signal) {
+    return new Promise(function (res, rej) {
+      var id = setTimeout(res, ms);
+      signal.addEventListener('abort', function () { clearTimeout(id); rej(new Error('abort')); });
+    });
+  }
+  function stream(events, on, signal) {
+    var chain = wait(650, signal);
+    events.forEach(function (e) {
+      if (e.type === 'delta') {
+        e.text.split(/(?<=\s)/).forEach(function (part) {
+          chain = chain.then(function () { on({ type: 'delta', text: part }); return wait(18, signal); });
+        });
+      } else {
+        chain = chain.then(function () { on(e); });
+      }
+    });
+    return chain;
+  }
+
+  window.KodiniChatTransport = function (body, on, signal) {
+    var force = S.force; S.force = null;
+    var L = body.lang;
+    if (force === 'network') return wait(900, signal).then(function () { throw new Error('offline'); });
+    if (force === 'limited') return wait(300, signal).then(function () { on({ type: 'error', status: 429, message: MSG[L].limited }); });
+    if (force === 'blocked') {
+      return stream([{ type: 'meta', kind: 'answer', lang: L, tools: [], sources: [] }, { type: 'delta', text: L === 'de' ? 'Dafür können Sie ' : 'For this you can ' }], on, signal)
+        .then(function () { return wait(500, signal); })
+        .then(function () { on({ type: 'replace', text: MSG[L].blocked }); on({ type: 'done', kind: 'blocked' }); });
+    }
+    var hit = pick(body.question, L, body.page_tool || '');
+    if (!hit) return stream([{ type: 'meta', kind: 'none', lang: L, tools: [], sources: [] }, { type: 'delta', text: MSG[L].unknown }, { type: 'done', kind: 'none' }], on, signal);
+    return stream(hit.events, on, signal);
+  };
+
+  var SCEN = {
+    answer: { de: 'Wann wird mein Video gelöscht?', en: 'When is my video deleted?', page: 'videokonverter' },
+    clarify: { de: 'Werden meine Dateien hochgeladen?', en: 'How long are converted files kept?', page: '' },
+    none: { de: 'Wie backe ich einen Apfelkuchen?', en: 'How do I bake an apple pie?' },
+    limited: { de: 'Wie unterschreibe ich eine PDF?', en: 'How do I sign a PDF?', force: 'limited' },
+    network: { de: 'Wie unterschreibe ich eine PDF?', en: 'How do I sign a PDF?', force: 'network' },
+    blocked: { de: 'Wie schneide ich ein Video?', en: 'How do I cut a video?', force: 'blocked' },
+  };
+
+  function seg(id, value) {
+    document.querySelectorAll('#' + id + ' button').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.v === value)); });
+  }
+  function renderPage() {
+    var p = PAGES.find(function (x) { return x.id === S.page; });
+    var t = p[S.lang];
+    document.getElementById('eyebrow').textContent = t[1];
+    document.getElementById('hero-title').innerHTML = t[2].replace(/\*(.+)\*/, '<em>$1</em>');
+    document.getElementById('hero-lead').textContent = t[3];
+    document.getElementById('tool-box').textContent = MSG[S.lang].tool + ': ' + t[0];
+    if (S.page) chat.setAttribute('tool', S.page); else chat.removeAttribute('tool');
+    chat.setAttribute('lang', S.lang);
+    seg('page', S.page);
+    seg('lang', S.lang);
+    renderQs();
+  }
+  function renderQs() {
+    var box = document.getElementById('qs');
+    box.innerHTML = '';
+    D.items.filter(function (it) { return it.lang === S.lang; }).forEach(function (it) {
+      var b = document.createElement('button');
+      b.className = 'q';
+      var p = PAGES.find(function (x) { return x.id === (it.page || ''); });
+      b.innerHTML = '';
+      b.appendChild(document.createTextNode(it.q));
+      if (it.page && p) { var s = document.createElement('small'); s.textContent = (S.lang === 'de' ? 'auf der Seite ' : 'on page ') + p[S.lang][0]; b.appendChild(s); }
+      b.addEventListener('click', function () {
+        if (it.page && PAGES.some(function (x) { return x.id === it.page; })) { S.page = it.page; renderPage(); }
+        ask(it.q);
+      });
+      box.appendChild(b);
+    });
+  }
+  function ask(q) {
+    if (!chat.state.open) chat.act('open');
+    if (chat.busy) chat.busy.abort();
+    setTimeout(function () { chat.ask(q); }, 30);
+  }
+
+  var pageSeg = document.getElementById('page');
+  PAGES.forEach(function (p) {
+    var b = document.createElement('button');
+    b.dataset.v = p.id;
+    b.textContent = p.de[0];
+    b.addEventListener('click', function () { S.page = p.id; renderPage(); });
+    pageSeg.appendChild(b);
+  });
+  document.querySelectorAll('#lang button').forEach(function (b) { b.addEventListener('click', function () { S.lang = b.dataset.v; renderPage(); }); });
+  document.querySelectorAll('#theme button').forEach(function (b) {
+    b.addEventListener('click', function () { document.documentElement.setAttribute('data-theme', b.dataset.v); seg('theme', b.dataset.v); });
+  });
+  var dt = document.documentElement.getAttribute('data-theme');
+  seg('theme', dt || (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'));
+  document.querySelectorAll('#device button').forEach(function (b) {
+    b.addEventListener('click', function () { S.device = b.dataset.v; frame.classList.toggle('phone', S.device === 'phone'); seg('device', S.device); setTimeout(function () { chat.measure(); }, 300); });
+  });
+  document.querySelectorAll('[data-s]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var sc = SCEN[b.dataset.s];
+      if (sc.page !== undefined) { S.page = sc.page; renderPage(); }
+      S.force = sc.force || null;
+      ask(sc[S.lang]);
+    });
+  });
+  renderPage();
+  // Startzustand: Chat offen mit einer Beispielantwort, damit die Vorschau sofort etwas zeigt.
+  chat.state = { turns: [], open: false };
+  setTimeout(function () { ask(SCEN.answer.de); }, 200);
+})();
+</script>

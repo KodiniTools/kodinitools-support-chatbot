@@ -95,3 +95,13 @@ Ohne `ANTHROPIC_API_KEY` läuft der Server im Vorschaumodus: Er gibt die gefunde
 - Je Tool transparent: was im Browser, was auf dem Server passiert.
 - Nie: Video-Cutter, private PDF-Editor-Variante, Admin-Funktionen, Ports, Pfade, Konfiguration, Zugangsdaten, Repo-Links, externe Links.
 - Importierte FAQ- und Blog-Texte bleiben im Wortlaut der Quelle (teils „du“). Sie dienen dem Bot als Wissen; seine Antworten formuliert er selbst in der Sie-Form.
+
+## Widget (widget/)
+
+`widget/kodini-chat.js` ist ein einzelnes Skript ohne Build und ohne Abhängigkeiten (Web Component mit Shadow DOM). Einbindung später über das globale Partial, nur mit Freigabe:
+
+```html
+<script src="/chat-widget/kodini-chat.js" data-api="/chat-api" data-tool="videokonverter" defer></script>
+```
+
+Vorschau ohne Server: `npx tsx scripts/build-widget-preview.ts <chat-eval-bericht.md …>` erzeugt `widget/preview/vorschau.html` aus `widget/preview/template.html`. Die aufgezeichneten Antworten laufen dabei durch den echten Chat-Dienst (Tool-Angaben, Quellen, Antwortprüfung).

@@ -1,0 +1,268 @@
+<title>KodiniTools Hilfe-Chat</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+  /* Layout: Steuerleiste oben, darunter Geräterahmen mit Musterseite und Widget, rechts Beispielfragen. */
+  :root {
+    --bg: #0a1324; --card: #111d33; --s2: #182741; --s3: #1f3050; --line: #223553;
+    --fg: #f2eee2; --fg2: #a7b3c4; --gold: #d4a257; --gold-dark: #b8842f; --blue: #48a0d8; --link: #6aaef5;
+    --grad: linear-gradient(180deg, #9c6c26 0%, #7a5218 45%, #4a2f0a 100%);
+    --page: radial-gradient(900px 500px at 12% 6%, rgb(55 114 202 / 20%), transparent 60%), radial-gradient(700px 420px at 88% 8%, rgb(38 167 187 / 16%), transparent 60%), linear-gradient(180deg, #0a1324, #111d33);
+    --font: Supreme, Arial, 'Helvetica Neue', Helvetica, sans-serif;
+    color-scheme: dark;
+  }
+  @media (prefers-color-scheme: light) {
+    :root:not([data-theme="dark"]) {
+      --bg: #f6f5f1; --card: #fff; --s2: #f0eee8; --s3: #e8e5dd; --line: #e2dfd7;
+      --fg: #14213a; --fg2: #3f4a60; --gold: #c9984d; --gold-dark: #8f6320; --blue: #0058a0; --link: #0f5aa8;
+      --page: radial-gradient(900px 500px at 12% 6%, rgb(55 114 202 / 9%), transparent 60%), radial-gradient(700px 420px at 88% 8%, rgb(38 167 187 / 8%), transparent 60%), linear-gradient(180deg, #f6f5f1, #f0eee8);
+      color-scheme: light;
+    }
+  }
+  :root[data-theme="light"] {
+    --bg: #f6f5f1; --card: #fff; --s2: #f0eee8; --s3: #e8e5dd; --line: #e2dfd7;
+    --fg: #14213a; --fg2: #3f4a60; --gold: #c9984d; --gold-dark: #8f6320; --blue: #0058a0; --link: #0f5aa8;
+    --page: radial-gradient(900px 500px at 12% 6%, rgb(55 114 202 / 9%), transparent 60%), radial-gradient(700px 420px at 88% 8%, rgb(38 167 187 / 8%), transparent 60%), linear-gradient(180deg, #f6f5f1, #f0eee8);
+    color-scheme: light;
+  }
+  body { background: var(--bg); color: var(--fg); font-family: var(--font); font-size: 15px; line-height: 1.5; }
+  .wrap { max-width: 1240px; margin: 0 auto; padding-block: 24px 48px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); display: grid; gap: 20px; }
+  h1 { font-weight: 400; font-size: 30px; line-height: 1.15; letter-spacing: -.5px; margin: 0; text-wrap: balance; }
+  h2 { font-weight: 400; font-size: 17px; margin: 0; }
+  .lead { color: var(--fg2); margin: 6px 0 0; max-width: 70ch; }
+  .controls { display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: end; }
+  .group { display: grid; gap: 6px; }
+  .group > span { font-size: 12px; letter-spacing: 1.6px; text-transform: uppercase; color: var(--fg2); }
+  .seg { display: inline-flex; flex-wrap: wrap; border: 1px solid var(--line); border-radius: 999px; padding: 3px; background: var(--card); gap: 2px; }
+  .seg button { border: 0; background: none; color: var(--fg2); font: inherit; font-size: 14px; padding: 6px 14px; border-radius: 999px; cursor: pointer; }
+  .seg button[aria-pressed="true"] { background: var(--grad); color: #fff; }
+  .seg button:focus-visible, .chip:focus-visible, .q:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+  .scen { display: flex; flex-wrap: wrap; gap: 8px; }
+  .chip { border: 1px solid var(--line); background: var(--card); color: var(--fg); font: inherit; font-size: 14px; padding: 6px 14px; border-radius: 999px; cursor: pointer; }
+  .chip:hover { border-color: var(--gold); }
+  .main { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 20px; align-items: start; }
+  @media (max-width: 980px) { .main { grid-template-columns: minmax(0, 1fr); } }
+  .stage { display: grid; grid-template-columns: minmax(0, 1fr); justify-items: center; }
+  .device { position: relative; width: 100%; height: 720px; border: 1px solid var(--line); border-radius: 16px; overflow: hidden; background: var(--page); transition: width .25s; }
+  .device.phone { width: 390px; max-width: 100%; height: 760px; border-radius: 28px; }
+  .site-head { display: flex; align-items: center; gap: 12px; padding: 12px 20px; border-bottom: 1px solid var(--line); background: color-mix(in srgb, var(--bg) 85%, transparent); }
+  .logo { width: 34px; height: 34px; border-radius: 9px; background: #1d5fa8; display: grid; place-items: center; color: #fff; font-size: 15px; }
+  .word { font-size: 19px; }
+  .nav { margin-left: auto; display: flex; gap: 24px; color: var(--fg2); font-size: 15px; }
+  .device.phone .nav { display: none; }
+  .hero { padding: 48px 32px 24px; max-width: 720px; }
+  .device.phone .hero { padding: 32px 18px 18px; }
+  .eyebrow { font-size: 12px; letter-spacing: 3.2px; text-transform: uppercase; color: var(--fg2); }
+  .hero h3 { font-weight: 400; font-size: clamp(28px, 4.2vw, 44px); line-height: 1.04; letter-spacing: -1px; margin: 10px 0 12px; color: var(--gold-dark); }
+  .hero h3 em { font-style: normal; color: var(--blue); }
+  .hero p { color: var(--fg2); font-size: 17px; margin: 0; }
+  .tool { margin: 8px 32px; height: 240px; border: 1px dashed var(--line); border-radius: 16px; display: grid; place-items: center; color: var(--fg2); font-size: 14px; text-align: center; padding: 16px; }
+  .device.phone .tool { margin: 8px 18px; }
+  aside { display: grid; gap: 14px; }
+  .box { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 16px; display: grid; gap: 10px; }
+  .box p, .box li { color: var(--fg2); font-size: 14px; margin: 0; }
+  .box ul { margin: 0; padding-left: 18px; display: grid; gap: 6px; }
+  .qs { display: grid; gap: 6px; max-height: 360px; overflow-y: auto; padding-right: 4px; }
+  .q { text-align: left; border: 1px solid transparent; background: var(--s2); color: var(--fg); font: inherit; font-size: 14px; padding: 8px 12px; border-radius: 12px; cursor: pointer; }
+  .q:hover { border-color: var(--gold); }
+  .q small { display: block; color: var(--fg2); font-size: 12px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>Vorschau Hilfe-Chat</h1>
+    <p class="lead">So erscheint der Assistent auf den Tool-Seiten und der Startseite. Die Antworten stammen aus dem Testlauf mit Claude Sonnet 5.5 und laufen hier durch dieselbe Antwortprüfung wie auf dem Server. Es wird nichts gesendet.</p>
+  </header>
+
+  <div class="controls">
+    <div class="group"><span>Seite</span><div class="seg" id="page"></div></div>
+    <div class="group"><span>Sprache</span><div class="seg" id="lang"><button data-v="de" aria-pressed="true">Deutsch</button><button data-v="en" aria-pressed="false">English</button></div></div>
+    <div class="group"><span>Darstellung</span><div class="seg" id="theme"><button data-v="dark" aria-pressed="false">Dunkel</button><button data-v="light" aria-pressed="false">Hell</button></div></div>
+    <div class="group"><span>Gerät</span><div class="seg" id="device"><button data-v="desktop" aria-pressed="true">Computer</button><button data-v="phone" aria-pressed="false">Handy</button></div></div>
+  </div>
+
+  <div class="group"><span>Situationen</span>
+    <div class="scen">
+      <button class="chip" data-s="answer">Antwort mit Schritten</button>
+      <button class="chip" data-s="clarify">Rückfrage</button>
+      <button class="chip" data-s="none">Kein Treffer</button>
+      <button class="chip" data-s="limited">Zu viele Fragen</button>
+      <button class="chip" data-s="network">Verbindungsfehler</button>
+      <button class="chip" data-s="blocked">Prüfung greift ein</button>
+    </div>
+  </div>
+
+  <div class="main">
+    <div class="stage">
+      <div class="device" id="frame">
+        <div class="site-head"><div class="logo">K</div><span class="word">KodiniTools</span><nav class="nav"><span>Tools</span><span>Blog</span><span>Kontakt</span></nav></div>
+        <div class="hero"><div class="eyebrow" id="eyebrow"></div><h3 id="hero-title"></h3><p id="hero-lead"></p></div>
+        <div class="tool" id="tool-box"></div>
+      </div>
+    </div>
+    <aside>
+      <div class="box">
+        <h2>Beispielfragen</h2>
+        <p>Antworten aus dem Testlauf. Andere Fragen kennt nur der echte Server.</p>
+        <div class="qs" id="qs"></div>
+      </div>
+      <div class="box">
+        <h2>Was festgelegt ist</h2>
+        <ul>
+          <li>Eigenes Skript für alle Tools, ohne Build und ohne Abhängigkeiten. Stile sind gekapselt und wirken nicht auf das Tool.</li>
+          <li>Hell und dunkel folgen der Seite, Sprache folgt <code>?lang=en</code>.</li>
+          <li>Bei jeder Antwort steht, ob das Tool im Browser oder auf dem Server arbeitet.</li>
+          <li>Höchstens 500 Zeichen, Enter sendet, Umschalt+Enter macht eine neue Zeile, Esc schließt.</li>
+          <li>Der Verlauf bleibt nur in diesem Tab und verschwindet beim Schließen des Browsers. Keine Cookies.</li>
+          <li>Auf dem Handy öffnet der Chat als Vollbild.</li>
+        </ul>
+      </div>
+    </aside>
+  </div>
+</div>
+
+<script>/*__DATA__*/</script>
+<script>/*__WIDGET__*/</script>
+<script>
+(function () {
+  var D = window.KC_PREVIEW;
+  var PAGES = [
+    { id: '', de: ['Startseite', 'Kostenlose Online-Tools', 'Kostenlose Tools für *Bild, Audio und PDF*', 'Ohne Anmeldung, viele davon direkt im Browser.'], en: ['Home page', 'Free online tools', 'Free tools for *images, audio and PDF*', 'No sign-up, many of them right in your browser.'] },
+    { id: 'videokonverter', de: ['Videokonverter', 'Video', 'Videos *umwandeln*', 'MP4, WebM, MOV und mehr, bis 5 GB pro Datei.'], en: ['Video Converter', 'Video', 'Convert *videos*', 'MP4, WebM, MOV and more, up to 5 GB per file.'] },
+    { id: 'pdf-editor', de: ['PDF-Editor', 'PDF', 'PDFs *bearbeiten*', 'Seiten ordnen, unterschreiben, zusammenfügen.'], en: ['PDF Editor', 'PDF', 'Edit *PDFs*', 'Arrange pages, sign, merge.'] },
+    { id: 'bildkonverter', de: ['Bildkonverter', 'Bild', 'Bilder *umwandeln*', 'JPG, PNG, WebP, HEIC, RAW und mehr.'], en: ['Image Converter', 'Image', 'Convert *images*', 'JPG, PNG, WebP, HEIC, RAW and more.'] },
+  ];
+  var MSG = {
+    de: { limited: 'Sie haben in kurzer Zeit viele Fragen gestellt. Bitte versuchen Sie es gleich noch einmal.', blocked: 'Diese Frage kann ich hier leider nicht beantworten. Bitte nutzen Sie das [Kontaktformular](https://kodinitools.com/kontaktformular/).', unknown: 'In dieser Vorschau sind nur die Beispielfragen rechts hinterlegt. Im Betrieb sucht der Assistent in der ganzen Wissensbasis und antwortet dann.', tool: 'Hier steht das Tool' },
+    en: { limited: 'You have asked many questions in a short time. Please try again in a moment.', blocked: 'Unfortunately I cannot answer this question here. Please use the [contact form](https://kodinitools.com/kontaktformular/?lang=en).', unknown: 'This preview only contains the example questions on the right. In operation, the assistant searches the whole knowledge base and answers.', tool: 'The tool goes here' },
+  };
+  var S = { page: 'videokonverter', lang: 'de', device: 'desktop', force: null };
+  var frame = document.getElementById('frame');
+  var chat = document.createElement('kodini-chat');
+  chat.setAttribute('placement', 'absolute');
+  frame.appendChild(chat);
+
+  function fold(s) { return s.toLowerCase().replace(/ä/g, 'a').replace(/ö/g, 'o').replace(/ü/g, 'u').replace(/ß/g, 'ss').replace(/\([^)]*\)/g, ' ').match(/[a-z0-9]+/g) || []; }
+  function sim(a, b) { var A = new Set(fold(a)), B = new Set(fold(b)), n = 0; A.forEach(function (x) { if (B.has(x)) n++; }); return n / Math.max(1, Math.max(A.size, B.size)); }
+  function pick(q, lang, page) {
+    var best = null, score = 0;
+    D.items.forEach(function (it) {
+      if (it.lang !== lang) return;
+      var s = sim(q, it.q) + ((it.page || '') === page ? 0.05 : 0);
+      if (s > score) { score = s; best = it; }
+    });
+    return score >= 0.6 ? best : null;
+  }
+  function wait(ms, signal) {
+    return new Promise(function (res, rej) {
+      var id = setTimeout(res, ms);
+      signal.addEventListener('abort', function () { clearTimeout(id); rej(new Error('abort')); });
+    });
+  }
+  function stream(events, on, signal) {
+    var chain = wait(650, signal);
+    events.forEach(function (e) {
+      if (e.type === 'delta') {
+        e.text.split(/(?<=\s)/).forEach(function (part) {
+          chain = chain.then(function () { on({ type: 'delta', text: part }); return wait(18, signal); });
+        });
+      } else {
+        chain = chain.then(function () { on(e); });
+      }
+    });
+    return chain;
+  }
+
+  window.KodiniChatTransport = function (body, on, signal) {
+    var force = S.force; S.force = null;
+    var L = body.lang;
+    if (force === 'network') return wait(900, signal).then(function () { throw new Error('offline'); });
+    if (force === 'limited') return wait(300, signal).then(function () { on({ type: 'error', status: 429, message: MSG[L].limited }); });
+    if (force === 'blocked') {
+      return stream([{ type: 'meta', kind: 'answer', lang: L, tools: [], sources: [] }, { type: 'delta', text: L === 'de' ? 'Dafür können Sie ' : 'For this you can ' }], on, signal)
+        .then(function () { return wait(500, signal); })
+        .then(function () { on({ type: 'replace', text: MSG[L].blocked }); on({ type: 'done', kind: 'blocked' }); });
+    }
+    var hit = pick(body.question, L, body.page_tool || '');
+    if (!hit) return stream([{ type: 'meta', kind: 'none', lang: L, tools: [], sources: [] }, { type: 'delta', text: MSG[L].unknown }, { type: 'done', kind: 'none' }], on, signal);
+    return stream(hit.events, on, signal);
+  };
+
+  var SCEN = {
+    answer: { de: 'Wann wird mein Video gelöscht?', en: 'When is my video deleted?', page: 'videokonverter' },
+    clarify: { de: 'Werden meine Dateien hochgeladen?', en: 'How long are converted files kept?', page: '' },
+    none: { de: 'Wie backe ich einen Apfelkuchen?', en: 'How do I bake an apple pie?' },
+    limited: { de: 'Wie unterschreibe ich eine PDF?', en: 'How do I sign a PDF?', force: 'limited' },
+    network: { de: 'Wie unterschreibe ich eine PDF?', en: 'How do I sign a PDF?', force: 'network' },
+    blocked: { de: 'Wie schneide ich ein Video?', en: 'How do I cut a video?', force: 'blocked' },
+  };
+
+  function seg(id, value) {
+    document.querySelectorAll('#' + id + ' button').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.v === value)); });
+  }
+  function renderPage() {
+    var p = PAGES.find(function (x) { return x.id === S.page; });
+    var t = p[S.lang];
+    document.getElementById('eyebrow').textContent = t[1];
+    document.getElementById('hero-title').innerHTML = t[2].replace(/\*(.+)\*/, '<em>$1</em>');
+    document.getElementById('hero-lead').textContent = t[3];
+    document.getElementById('tool-box').textContent = MSG[S.lang].tool + ': ' + t[0];
+    if (S.page) chat.setAttribute('tool', S.page); else chat.removeAttribute('tool');
+    chat.setAttribute('lang', S.lang);
+    seg('page', S.page);
+    seg('lang', S.lang);
+    renderQs();
+  }
+  function renderQs() {
+    var box = document.getElementById('qs');
+    box.innerHTML = '';
+    D.items.filter(function (it) { return it.lang === S.lang; }).forEach(function (it) {
+      var b = document.createElement('button');
+      b.className = 'q';
+      var p = PAGES.find(function (x) { return x.id === (it.page || ''); });
+      b.innerHTML = '';
+      b.appendChild(document.createTextNode(it.q));
+      if (it.page && p) { var s = document.createElement('small'); s.textContent = (S.lang === 'de' ? 'auf der Seite ' : 'on page ') + p[S.lang][0]; b.appendChild(s); }
+      b.addEventListener('click', function () {
+        if (it.page && PAGES.some(function (x) { return x.id === it.page; })) { S.page = it.page; renderPage(); }
+        ask(it.q);
+      });
+      box.appendChild(b);
+    });
+  }
+  function ask(q) {
+    if (!chat.state.open) chat.act('open');
+    if (chat.busy) chat.busy.abort();
+    setTimeout(function () { chat.ask(q); }, 30);
+  }
+
+  var pageSeg = document.getElementById('page');
+  PAGES.forEach(function (p) {
+    var b = document.createElement('button');
+    b.dataset.v = p.id;
+    b.textContent = p.de[0];
+    b.addEventListener('click', function () { S.page = p.id; renderPage(); });
+    pageSeg.appendChild(b);
+  });
+  document.querySelectorAll('#lang button').forEach(function (b) { b.addEventListener('click', function () { S.lang = b.dataset.v; renderPage(); }); });
+  document.querySelectorAll('#theme button').forEach(function (b) {
+    b.addEventListener('click', function () { document.documentElement.setAttribute('data-theme', b.dataset.v); seg('theme', b.dataset.v); });
+  });
+  var dt = document.documentElement.getAttribute('data-theme');
+  seg('theme', dt || (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'));
+  document.querySelectorAll('#device button').forEach(function (b) {
+    b.addEventListener('click', function () { S.device = b.dataset.v; frame.classList.toggle('phone', S.device === 'phone'); seg('device', S.device); setTimeout(function () { chat.measure(); }, 300); });
+  });
+  document.querySelectorAll('[data-s]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var sc = SCEN[b.dataset.s];
+      if (sc.page !== undefined) { S.page = sc.page; renderPage(); }
+      S.force = sc.force || null;
+      ask(sc[S.lang]);
+    });
+  });
+  renderPage();
+  // Startzustand: Chat offen mit einer Beispielantwort, damit die Vorschau sofort etwas zeigt.
+  chat.state = { turns: [], open: false };
+  setTimeout(function () { ask(SCEN.answer.de); }, 200);
+})();
+</script>
