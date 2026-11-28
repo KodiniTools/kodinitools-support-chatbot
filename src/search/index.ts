@@ -131,6 +131,26 @@ export class KbIndex {
   }
 
   /**
+   * Ordnet einen Seitenhinweis einem Tool zu: entweder eine tool_id oder der erste Pfadteil der
+   * Tool-Adresse (`mp3konverter` für https://kodinitools.com/mp3konverter/). Unbekanntes ergibt
+   * undefined.
+   */
+  resolvePageTool(hint: string | undefined): string | undefined {
+    if (!hint) return undefined;
+    if (this.tools.has(hint)) return hint;
+    for (const t of this.tools.values()) {
+      for (const url of [t.url_de, t.url_en]) {
+        try {
+          if (new URL(url).pathname.split('/')[1] === hint) return t.tool_id;
+        } catch {
+          // ungültige Adresse im Manifest: kein Treffer
+        }
+      }
+    }
+    return undefined;
+  }
+
+  /**
    * Erkennt Tools, die in der Anfrage genannt werden. Überlappen sich Aliase, gewinnt der längere
    * („moderner musikplayer“ vor „musikplayer“). Gleich lange, überlappende Treffer verschiedener
    * Tools bleiben beide erhalten.

@@ -83,12 +83,13 @@ export class ChatService {
    * als Seitenhinweis („Und wie lange dauert das?“).
    */
   private contextTool(req: ChatRequest): string | undefined {
-    if (this.deps.index.detectTools(req.question).length) return req.pageTool;
+    const page = this.deps.index.resolvePageTool(req.pageTool);
+    if (this.deps.index.detectTools(req.question).length) return page;
     for (const turn of [...req.history].reverse()) {
       const t = this.deps.index.detectTools(turn.q).find((x) => x !== HOME_TOOL);
       if (t) return t;
     }
-    return req.pageTool;
+    return page;
   }
 
   async handle(
@@ -124,7 +125,11 @@ export class ChatService {
       );
     }
     if (result.kind === 'none') {
-      this.deps.misses?.add({ q: req.question, lang, page: req.pageTool });
+      this.deps.misses?.add({
+        q: req.question,
+        lang,
+        page: index.resolvePageTool(req.pageTool) ?? null,
+      });
       return finish('none', t.none(links), null);
     }
 

@@ -22,9 +22,9 @@ Voraussetzung: Node **22.13 oder neuer**. Bei einer älteren Version erst kläre
 
 ```bash
 cd /var/www
-git clone https://github.com/KodiniTools/kodinitools-support-chatbot.git kodini-chat
+git clone -b main https://github.com/KodiniTools/kodinitools-support-chatbot.git kodini-chat
 cd kodini-chat
-npm ci --omit=dev
+npm ci
 npm run kb:export
 ```
 
@@ -66,8 +66,10 @@ Erwartet wird `{"ok":true,"kb":"…"}`. Bei einem Fehler zeigt `pm2 logs kodini-
 
 ```bash
 mkdir -p /var/www/kodinitools.com/chat-widget
-cp widget/kodini-chat.js /var/www/kodinitools.com/chat-widget/
+cp widget/kodini-chat.js widget/test.html /var/www/kodinitools.com/chat-widget/
 ```
+
+`test.html` ist eine nicht verlinkte Testseite (`noindex`): `https://kodinitools.com/chat-widget/test.html`.
 
 ## 5. NGINX
 
@@ -100,11 +102,19 @@ Sichtbar wird der Chat erst, wenn das Skript im globalen Partial eingebunden ist
 ```bash
 cd /var/www/kodini-chat
 git pull
-npm ci --omit=dev
+npm ci
 npm run kb:export -- --out out/kb.new.sqlite && mv out/kb.new.sqlite out/kb.sqlite
 pm2 reload kodini-chat
-cp widget/kodini-chat.js /var/www/kodinitools.com/chat-widget/
+cp widget/kodini-chat.js widget/test.html /var/www/kodinitools.com/chat-widget/
 ```
+
+Bricht `git pull` wegen lokaler Änderungen an `deploy/nginx-chat-api.conf` ab (die Datei wurde bei der Ersteinrichtung auf dem Server von Hand angepasst), setzt dieser Befehl sie auf den Repository-Stand zurück. Danach `git pull` wiederholen:
+
+```bash
+git checkout -- deploy/nginx-chat-api.conf
+```
+
+Nach einer Änderung am NGINX-Ausschnitt zusätzlich `nginx -t && systemctl reload nginx` ausführen.
 
 ## Zurücknehmen
 

@@ -5,7 +5,8 @@
  *   <script src="/chat-widget/kodini-chat.js" data-api="/chat-api" data-tool="videokonverter" defer></script>
  *
  * data-api   Basis-URL des Chat-Servers (Standard /chat-api)
- * data-tool  tool_id der Seite (leer = Startseite)
+ * data-tool  tool_id der Seite (leer = Startseite); „auto“ nimmt den ersten Teil des Pfads
+ *            (/videokonverter/ → videokonverter), der Server ordnet ihn dem Tool zu
  * data-lang  de | en (Standard: ?lang=en, sonst <html lang>, sonst de)
  *
  * Das Widget läuft im Shadow DOM, damit Stile der Tools und des Widgets sich nicht beeinflussen.
@@ -35,10 +36,12 @@
       note: 'Der Assistent beantwortet Fragen zur Bedienung und führt keine Aktionen aus. Bitte geben Sie keine persönlichen Daten ein.',
       privacy: 'Datenschutz',
       privacyUrl: 'https://kodinitools.com/datenschutz/',
-      hello: 'Guten Tag, ich bin Kodini. Ich beantworte Fragen zu den Tools von KodiniTools, zum Beispiel zur Bedienung oder dazu, ob Ihre Dateien im Browser bleiben.',
+      hello:
+        'Guten Tag, ich bin Kodini. Ich beantworte Fragen zu den Tools von KodiniTools, zum Beispiel zur Bedienung oder dazu, ob Ihre Dateien im Browser bleiben.',
       limit: 'Höchstens 500 Zeichen',
       tooLong: 'Bitte höchstens 500 Zeichen.',
-      network: 'Die Verbindung zum Assistenten ist fehlgeschlagen. Bitte versuchen Sie es noch einmal.',
+      network:
+        'Die Verbindung zum Assistenten ist fehlgeschlagen. Bitte versuchen Sie es noch einmal.',
       stopped: 'Antwort abgebrochen.',
       proc: {
         browser: 'Läuft nur im Browser',
@@ -61,7 +64,8 @@
       note: 'The assistant answers questions about using the tools and does not perform any actions. Please do not enter personal data.',
       privacy: 'Privacy',
       privacyUrl: 'https://kodinitools.com/datenschutz/?lang=en',
-      hello: 'Hello, I am Kodini. I answer questions about the KodiniTools tools, for example how to use them or whether your files stay in your browser.',
+      hello:
+        'Hello, I am Kodini. I answer questions about the KodiniTools tools, for example how to use them or whether your files stay in your browser.',
       limit: 'At most 500 characters',
       tooLong: 'Please use at most 500 characters.',
       network: 'The connection to the assistant failed. Please try again.',
@@ -87,7 +91,9 @@
     out = out.replace(/\*\*([^*\n]+)\*\*/g, '<strong>$1</strong>');
     out = out.replace(/\[([^\]\n]+)\]\(([^)\s]+)\)/g, function (m, label, url) {
       var u = url.replace(/&amp;/g, '&');
-      return SITE.test(u) ? '<a href="' + esc(u) + '" target="_blank" rel="noopener">' + label + '</a>' : label;
+      return SITE.test(u)
+        ? '<a href="' + esc(u) + '" target="_blank" rel="noopener">' + label + '</a>'
+        : label;
     });
     return out;
   }
@@ -137,6 +143,12 @@
    * Sendet die Frage und ruft onEvent für jedes Ereignis auf (meta, delta, replace, done).
    * Wirft bei Netzwerkfehlern; HTTP-Fehler mit JSON-Meldung kommen als {type:'error'}.
    */
+  /** Erster Pfadteil als Seitenhinweis; leer, wenn er nicht wie ein Tool-Pfad aussieht. */
+  function pathTool(pathname) {
+    var seg = String(pathname || '').split('/')[1] || '';
+    return /^[a-z0-9_-]{1,40}$/.test(seg) ? seg : '';
+  }
+
   function fetchTransport(api) {
     return function (body, onEvent, signal) {
       return fetch(api.replace(/\/$/, '') + '/chat', {
@@ -205,7 +217,10 @@
   }
   function save(state) {
     try {
-      sessionStorage.setItem(STORE_KEY, JSON.stringify({ turns: state.turns.slice(-20), open: state.open }));
+      sessionStorage.setItem(
+        STORE_KEY,
+        JSON.stringify({ turns: state.turns.slice(-20), open: state.open }),
+      );
     } catch {
       /* Speicher nicht verfügbar: Verlauf gilt nur bis zum Neuladen */
     }
@@ -275,8 +290,10 @@
 
   var ICON = {
     chat: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .8-1 1.5v.2"/><path d="M12 16.5h.01"/></svg>',
-    close: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>',
-    reset: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>',
+    close:
+      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>',
+    reset:
+      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>',
   };
 
   // ---------- Element ----------
@@ -308,10 +325,16 @@
     this._mo = new MutationObserver(function () {
       self.syncTheme();
     });
-    this._mo.observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme', 'class'] });
+    this._mo.observe(document.documentElement, {
+      attributes: true,
+      attributeFilter: ['data-theme', 'class'],
+    });
     if (window.matchMedia) {
       this._mq = window.matchMedia('(prefers-color-scheme: light)');
-      if (this._mq.addEventListener) this._mq.addEventListener('change', function () { self.syncTheme(); });
+      if (this._mq.addEventListener)
+        this._mq.addEventListener('change', function () {
+          self.syncTheme();
+        });
     }
   };
 
@@ -364,23 +387,66 @@
   KodiniChat.prototype.render = function () {
     var t = this.t();
     var open = this.state.open;
-    var focusInput = open && this.root.activeElement && this.root.activeElement.tagName === 'TEXTAREA';
+    var focusInput =
+      open && this.root.activeElement && this.root.activeElement.tagName === 'TEXTAREA';
     var draft = this.$ && this.$('textarea') ? this.$('textarea').value : '';
     this.root.innerHTML =
-      '<style>' + CSS + '</style>' +
+      '<style>' +
+      CSS +
+      '</style>' +
       (open
-        ? '<section class="panel" role="dialog" aria-label="' + esc(t.title) + '">' +
-          '<header class="head"><div class="mark">' + ICON.chat + '</div>' +
-          '<div class="ttl"><b>' + esc(t.title) + '</b><small>' + esc(t.sub) + '</small></div>' +
-          '<button class="icon" data-act="reset" title="' + esc(t.reset) + '" aria-label="' + esc(t.reset) + '">' + ICON.reset + '</button>' +
-          '<button class="icon" data-act="close" title="' + esc(t.close) + '" aria-label="' + esc(t.close) + '">' + ICON.close + '</button></header>' +
+        ? '<section class="panel" role="dialog" aria-label="' +
+          esc(t.title) +
+          '">' +
+          '<header class="head"><div class="mark">' +
+          ICON.chat +
+          '</div>' +
+          '<div class="ttl"><b>' +
+          esc(t.title) +
+          '</b><small>' +
+          esc(t.sub) +
+          '</small></div>' +
+          '<button class="icon" data-act="reset" title="' +
+          esc(t.reset) +
+          '" aria-label="' +
+          esc(t.reset) +
+          '">' +
+          ICON.reset +
+          '</button>' +
+          '<button class="icon" data-act="close" title="' +
+          esc(t.close) +
+          '" aria-label="' +
+          esc(t.close) +
+          '">' +
+          ICON.close +
+          '</button></header>' +
           '<div class="log" role="log" aria-live="polite" aria-relevant="additions"></div>' +
-          '<form class="foot"><div class="limit"><span>' + esc(t.limit) + '</span><span class="count"></span></div><div class="row"><label class="sr" for="kc-q">' + esc(t.placeholder) + '</label>' +
-          '<textarea id="kc-q" rows="1" maxlength="' + (LIMIT + 50) + '" placeholder="' + esc(t.placeholder) + '"></textarea>' +
+          '<form class="foot"><div class="limit"><span>' +
+          esc(t.limit) +
+          '</span><span class="count"></span></div><div class="row"><label class="sr" for="kc-q">' +
+          esc(t.placeholder) +
+          '</label>' +
+          '<textarea id="kc-q" rows="1" maxlength="' +
+          (LIMIT + 50) +
+          '" placeholder="' +
+          esc(t.placeholder) +
+          '"></textarea>' +
           '<button class="send" type="submit"></button></div>' +
-          '<div class="meta"><span>' + esc(t.note) + ' <a href="' + t.privacyUrl + '" target="_blank" rel="noopener">' + esc(t.privacy) + '</a></span></div></form>' +
+          '<div class="meta"><span>' +
+          esc(t.note) +
+          ' <a href="' +
+          t.privacyUrl +
+          '" target="_blank" rel="noopener">' +
+          esc(t.privacy) +
+          '</a></span></div></form>' +
           '</section>'
-        : '<button class="launch" data-act="open" aria-expanded="false" aria-label="' + esc(t.openLabel) + '">' + ICON.chat + '<span>' + esc(t.open) + '</span></button>');
+        : '<button class="launch" data-act="open" aria-expanded="false" aria-label="' +
+          esc(t.openLabel) +
+          '">' +
+          ICON.chat +
+          '<span>' +
+          esc(t.open) +
+          '</span></button>');
     this.bind();
     if (open) {
       this.$('textarea').value = draft;
@@ -483,24 +549,63 @@
     var body = '';
     var tool = turn.tools && turn.tools[0];
     if (turn.kind === 'answer' && tool && tool.processing && t.proc[tool.processing]) {
-      body += '<div class="badge ' + tool.processing + '"><i></i>' + esc(tool.name) + ': ' + esc(t.proc[tool.processing]) + '</div>';
+      body +=
+        '<div class="badge ' +
+        tool.processing +
+        '"><i></i>' +
+        esc(tool.name) +
+        ': ' +
+        esc(t.proc[tool.processing]) +
+        '</div>';
     }
     if (!turn.a && turn.pending) {
-      body += '<span class="typing" aria-hidden="true"><i></i><i></i><i></i></span><span class="sr">' + esc(t.thinking) + '</span>';
+      body +=
+        '<span class="typing" aria-hidden="true"><i></i><i></i><i></i></span><span class="sr">' +
+        esc(t.thinking) +
+        '</span>';
     } else {
-      body += '<div class="' + (turn.pending ? 'caret' : '') + '">' + renderMarkdown(turn.a) + '</div>';
+      body +=
+        '<div class="' + (turn.pending ? 'caret' : '') + '">' + renderMarkdown(turn.a) + '</div>';
     }
     if (turn.kind === 'clarify' && turn.tools && turn.tools.length && !turn.pending) {
-      body += '<div class="chips" style="margin-top:10px">' + turn.tools.map(function (c) {
-        return '<button type="button" class="chip" data-q="' + esc(turn.q + ' (' + c.name + ')') + '">' + esc(c.name) + '</button>';
-      }).join('') + '</div>';
+      body +=
+        '<div class="chips" style="margin-top:10px">' +
+        turn.tools
+          .map(function (c) {
+            return (
+              '<button type="button" class="chip" data-q="' +
+              esc(turn.q + ' (' + c.name + ')') +
+              '">' +
+              esc(c.name) +
+              '</button>'
+            );
+          })
+          .join('') +
+        '</div>';
     }
     if (turn.kind === 'answer' && !turn.pending && turn.sources && turn.sources.length) {
-      body += '<div class="src">' + esc(t.sources) + ': ' + turn.sources.slice(0, 3).map(function (s) {
-        return SITE.test(s.url) ? '<a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.title) + '</a>' : '';
-      }).filter(Boolean).join(' · ') + '</div>';
+      body +=
+        '<div class="src">' +
+        esc(t.sources) +
+        ': ' +
+        turn.sources
+          .slice(0, 3)
+          .map(function (s) {
+            return SITE.test(s.url)
+              ? '<a href="' +
+                  esc(s.url) +
+                  '" target="_blank" rel="noopener">' +
+                  esc(s.title) +
+                  '</a>'
+              : '';
+          })
+          .filter(Boolean)
+          .join(' · ') +
+        '</div>';
     }
-    return '<div class="' + cls + '"' + (turn.pending ? ' aria-busy="true"' : '') + '>' + body + '</div>';
+    return (
+      '<div class="' + cls + '"' + (turn.pending ? ' aria-busy="true"' : '') + '>' + body + '</div>'
+    );
   };
 
   KodiniChat.prototype.ask = function (text) {
@@ -509,9 +614,13 @@
     var q = String(text || '').trim();
     if (!q || q.length > LIMIT || this.busy) return;
     var history = this.state.turns
-      .filter(function (x) { return x.kind === 'answer' && x.a; })
+      .filter(function (x) {
+        return x.kind === 'answer' && x.a;
+      })
       .slice(-3)
-      .map(function (x) { return { q: x.q, a: x.a.slice(0, 1200) }; });
+      .map(function (x) {
+        return { q: x.q, a: x.a.slice(0, 1200) };
+      });
     var turn = { q: q, a: '', kind: 'answer', pending: true, tools: [], sources: [] };
     this.state.turns.push(turn);
     var input = this.$('textarea');
@@ -523,34 +632,45 @@
 
     var body = { question: q, lang: this.getLang(), history: history };
     var tool = this.getAttribute('tool');
+    if (tool === 'auto') tool = pathTool(location.pathname);
     if (tool) body.page_tool = tool;
-    var transport = window.KodiniChatTransport || fetchTransport(this.getAttribute('api') || '/chat-api');
-    var redraw = function () { self.drawLog(); };
+    var transport =
+      window.KodiniChatTransport || fetchTransport(this.getAttribute('api') || '/chat-api');
+    var redraw = function () {
+      self.drawLog();
+    };
     var pendingFrame = 0;
     var schedule = function () {
       if (pendingFrame) return;
-      pendingFrame = requestAnimationFrame(function () { pendingFrame = 0; redraw(); });
+      pendingFrame = requestAnimationFrame(function () {
+        pendingFrame = 0;
+        redraw();
+      });
     };
 
     Promise.resolve()
       .then(function () {
-        return transport(body, function (e) {
-          if (e.type === 'meta') {
-            turn.kind = e.kind;
-            turn.tools = e.tools || [];
-            turn.sources = e.sources || [];
-          } else if (e.type === 'delta') {
-            turn.a += e.text;
-          } else if (e.type === 'replace') {
-            turn.a = e.text;
-          } else if (e.type === 'done') {
-            turn.kind = e.kind;
-          } else if (e.type === 'error') {
-            turn.kind = 'error';
-            turn.a = e.message || t.network;
-          }
-          schedule();
-        }, ctrl.signal);
+        return transport(
+          body,
+          function (e) {
+            if (e.type === 'meta') {
+              turn.kind = e.kind;
+              turn.tools = e.tools || [];
+              turn.sources = e.sources || [];
+            } else if (e.type === 'delta') {
+              turn.a += e.text;
+            } else if (e.type === 'replace') {
+              turn.a = e.text;
+            } else if (e.type === 'done') {
+              turn.kind = e.kind;
+            } else if (e.type === 'error') {
+              turn.kind = 'error';
+              turn.a = e.message || t.network;
+            }
+            schedule();
+          },
+          ctrl.signal,
+        );
       })
       .catch(function () {
         if (ctrl.signal.aborted) {
@@ -584,13 +704,15 @@
     var mount = function () {
       var el = document.createElement('kodini-chat');
       el.setAttribute('api', script.getAttribute('data-api'));
-      if (script.getAttribute('data-tool')) el.setAttribute('tool', script.getAttribute('data-tool'));
-      if (script.getAttribute('data-lang')) el.setAttribute('lang', script.getAttribute('data-lang'));
+      if (script.getAttribute('data-tool'))
+        el.setAttribute('tool', script.getAttribute('data-tool'));
+      if (script.getAttribute('data-lang'))
+        el.setAttribute('lang', script.getAttribute('data-lang'));
       document.body.appendChild(el);
     };
     if (document.body) mount();
     else document.addEventListener('DOMContentLoaded', mount);
   }
 
-  window.KodiniChat = { renderMarkdown: renderMarkdown, version: '1' };
+  window.KodiniChat = { renderMarkdown: renderMarkdown, pathTool: pathTool, version: '1' };
 })();
