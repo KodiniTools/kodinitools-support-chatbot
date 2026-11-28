@@ -5,7 +5,7 @@
 import type { Lang } from '../kb/schema.js';
 import { HOME_TOOL, type KbIndex, type ToolInfo } from '../search/index.js';
 import { LIMITS, MODELS, type ModelId } from './config.js';
-import { AnswerGuard } from './guard.js';
+import { AnswerGuard, urlKey } from './guard.js';
 import { detectLang } from './lang.js';
 import { texts, type Links } from './messages.js';
 import { mapError, ModelError, type ModelAdapter } from './model.js';
@@ -127,6 +127,7 @@ export class ChatService {
     const model = state.model;
     const user = buildUserMessage({
       lang,
+      links,
       tools: result.tools,
       hits: result.hits,
       history: req.history,
@@ -145,7 +146,17 @@ export class ChatService {
       .map((h) => ({ title: h.title, url: h.public_url }));
     emit({ type: 'meta', kind: 'answer', lang, tools: result.tools.map(publicTool), sources });
 
-    const guard = new AnswerGuard(this.deps.forbiddenTerms);
+    const known = new Set(
+      [
+        links.overview,
+        links.contact,
+        ...result.tools.map((x) => x.url),
+        ...result.hits.map((h) => h.public_url),
+      ]
+        .map(urlKey)
+        .filter((k): k is string => k !== null),
+    );
+    const guard = new AnswerGuard(this.deps.forbiddenTerms, known);
     // Bricht das Modell ab, sobald die Prüfung anschlägt: Der Rest würde nur Kosten verursachen.
     const stop = new AbortController();
     const ctrl = AbortSignal.any([signal, stop.signal, AbortSignal.timeout(LIMITS.modelTimeoutMs)]);

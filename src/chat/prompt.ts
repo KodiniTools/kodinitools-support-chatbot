@@ -15,10 +15,11 @@ Regeln:
 3. Antworten Sie in der Sprache, die in <sprache> steht. Deutsch in der Sie-Form mit ß; Englisch höflich und schlicht.
 4. Bei Bedienfragen: kurze nummerierte Schritte mit den Beschriftungen der Schaltflächen, wie sie in den Abschnitten stehen.
 5. Wenn es um Dateien oder Datenschutz geht, sagen Sie klar, ob das Tool im Browser arbeitet oder Dateien auf den Server hochlädt (Feld "verarbeitung" des Tools: browser = nur im Browser, server = auf dem Server, hybrid = teils, teils). Übernehmen Sie dazu die Aussagen der Abschnitte.
-6. Links nur zu kodinitools.com und nur solche, die in den Abschnitten oder Tool-Angaben stehen. Schreiben Sie Links als Markdown [Text](URL).
+6. Links nur mit genau den URLs aus <tools>, <abschnitte> und <seiten> (Startseite, Kontaktformular). Erfinden oder verändern Sie keine URLs. Schreiben Sie Links als Markdown [Text](URL). Verweisen Sie auf das Kontaktformular immer mit seinem Link.
 7. Nennen Sie keine technischen Interna: keine Server, Ports, Pfade, Programmnamen, Konfiguration, Zugangsdaten, Namen von Personen oder Bibliotheken. Sprechen Sie nicht über Tools, die nicht in den Abschnitten vorkommen.
-8. Fassen Sie sich kurz: höchstens etwa 150 Wörter, schlichtes Markdown (Absätze, nummerierte Listen, **fett** für Schaltflächen), keine Überschriften, keine Tabellen.
-9. Fragen ohne Bezug zu KodiniTools beantworten Sie nicht; verweisen Sie freundlich auf die Startseite.`;
+8. Sprechen Sie Besucher direkt an und erwähnen Sie die Datenblöcke nicht: Schreiben Sie nie „die Abschnitte“, „die Daten“ oder „die Tool-Angabe“, sondern bei fehlenden Angaben „dazu habe ich keine Angaben“.
+9. Fassen Sie sich kurz: höchstens etwa 150 Wörter, schlichtes Markdown (Absätze, nummerierte Listen, **fett** für Schaltflächen), keine Überschriften, keine Tabellen.
+10. Fragen ohne Bezug zu KodiniTools beantworten Sie nicht; verweisen Sie freundlich auf die Startseite.`;
 
 export interface HistoryTurn {
   q: string;
@@ -36,6 +37,7 @@ function truncate(s: string, max: number): string {
 
 export interface PromptInput {
   lang: Lang;
+  links: { overview: string; contact: string };
   tools: ToolInfo[];
   hits: Hit[];
   history: HistoryTurn[];
@@ -67,6 +69,7 @@ export function buildUserMessage(p: PromptInput): string {
   return [
     `<sprache>${p.lang === 'de' ? 'Deutsch' : 'English'}</sprache>`,
     `<tools>\n${tools}\n</tools>`,
+    `<seiten startseite="${escapeData(p.links.overview)}" kontaktformular="${escapeData(p.links.contact)}" />`,
     `<abschnitte>\n${sections}\n</abschnitte>`,
     history ? `<verlauf>\n${history}\n</verlauf>` : '',
     `<frage>${escapeData(p.question)}</frage>`,

@@ -150,6 +150,18 @@ describe('Antwortprüfung', () => {
     expect(sanitizeLinks('https://kodinitools.com:8443/ x')).toBe(' x');
   });
 
+  it('lässt mit bekannter URL-Liste nur gelieferte Links zu', () => {
+    const known = new Set(['kodinitools.com/kontaktformular', 'kodinitools.com/videokonverter']);
+    expect(
+      sanitizeLinks(
+        '[Kontakt](https://kodinitools.com/kontakt/) [Formular](https://kodinitools.com/kontaktformular/) [VK](https://www.kodinitools.com/videokonverter)',
+        known,
+      ),
+    ).toBe(
+      'Kontakt [Formular](https://kodinitools.com/kontaktformular/) [VK](https://www.kodinitools.com/videokonverter)',
+    );
+  });
+
   it('findet gesperrte Begriffe und interne Details', () => {
     expect(findForbidden('Nutzen Sie den Video-Cutter', ['Video-Cutter'])).not.toBeNull();
     expect(findForbidden('Der Dienst läuft auf localhost', [])).not.toBeNull();
@@ -175,6 +187,10 @@ describe('Prompt', () => {
   it('kennzeichnet Daten und maskiert Blockgrenzen', () => {
     const msg = buildUserMessage({
       lang: 'de',
+      links: {
+        overview: 'https://kodinitools.com/',
+        contact: 'https://kodinitools.com/kontaktformular/',
+      },
       tools: [
         { tool_id: 'x', name: 'X', url: 'https://kodinitools.com/x/', processing: 'browser' },
       ],
@@ -419,5 +435,16 @@ describe('Konfiguration', () => {
     expect(c.host).toBe('127.0.0.1');
     expect(c.defaultBudgetUsd).toBe(25);
     expect(c.trustProxy).toBe(false);
+  });
+});
+
+describe('Erfundene Links', () => {
+  it('entfernt Links, die nicht in den Daten standen', async () => {
+    const model = new FakeModel([
+      'Siehe [Kontakt](https://kodinitools.com/kontakt/) ',
+      'oder [Formular](https://kodinitools.com/kontaktformular/).',
+    ]);
+    const r = await run(model, 'Wann wird mein Video beim Videokonverter gelöscht?');
+    expect(r.text).toBe('Siehe Kontakt oder [Formular](https://kodinitools.com/kontaktformular/).');
   });
 });

@@ -12,26 +12,39 @@ const ALLOWED_HOSTS = new Set(['kodinitools.com', 'www.kodinitools.com']);
 const MD_LINK = /\[([^\]\n]*)\]\(([^)\s]*)\)/g;
 const BARE_URL = /\b(?:https?:\/\/|www\.)[^\s)<>"'\]]+/gi;
 
-export function isAllowedUrl(raw: string): boolean {
+/** Vergleichsform einer URL: ohne Anker, ohne abschließenden Schrägstrich, Host ohne www. */
+export function urlKey(raw: string): string | null {
   try {
     const u = new URL(raw);
-    return u.protocol === 'https:' && ALLOWED_HOSTS.has(u.hostname) && u.port === '' && !u.username;
+    if (u.protocol !== 'https:' || !ALLOWED_HOSTS.has(u.hostname) || u.port !== '' || u.username)
+      return null;
+    return `kodinitools.com${u.pathname.replace(/\/+$/, '')}${u.search}`;
   } catch {
-    return false;
+    return null;
   }
 }
 
+/**
+ * Erlaubt sind nur https-Links zu kodinitools.com. Mit `known` zusätzlich nur URLs, die das
+ * Modell in den Daten bekommen hat (verhindert erfundene Pfade wie /kontakt/).
+ */
+export function isAllowedUrl(raw: string, known?: ReadonlySet<string>): boolean {
+  const key = urlKey(raw);
+  if (!key) return false;
+  return !known || known.has(key);
+}
+
 /** Entfernt fremde Links. Markdown-Links behalten ihren Text, nackte fremde URLs entfallen. */
-export function sanitizeLinks(text: string): string {
+export function sanitizeLinks(text: string, known?: ReadonlySet<string>): string {
   const keep: string[] = [];
   const masked = text.replace(MD_LINK, (_m, label: string, url: string) => {
-    if (!isAllowedUrl(url)) return label;
+    if (!isAllowedUrl(url, known)) return label;
     keep.push(`[${label}](${url})`);
     return `\u0000${keep.length - 1}\u0000`;
   });
   const cleaned = masked.replace(BARE_URL, (url) => {
     const trimmed = url.replace(/[.,;:!?]+$/, '');
-    return isAllowedUrl(trimmed) ? url : url.slice(trimmed.length);
+    return isAllowedUrl(trimmed, known) ? url : url.slice(trimmed.length);
   });
   // eslint-disable-next-line no-control-regex
   return cleaned.replace(/\u0000(\d+)\u0000/g, (_m, i: string) => keep[Number(i)] ?? '');
@@ -56,7 +69,11 @@ export class AnswerGuard {
   private sent = '';
   private stopped: GuardFinding | null = null;
 
-  constructor(private readonly terms: readonly string[]) {}
+  constructor(
+    private readonly terms: readonly string[],
+    /** Vergleichsformen (urlKey) der URLs, die verlinkt werden dürfen; ohne Angabe alle von kodinitools.com. */
+    private readonly known?: ReadonlySet<string>,
+  ) {}
 
   get blocked(): GuardFinding | null {
     return this.stopped;
@@ -87,7 +104,7 @@ export class AnswerGuard {
   }
 
   private emit(chunk: string): string {
-    const clean = sanitizeLinks(chunk);
+    const clean = sanitizeLinks(chunk, this.known);
     // Geprüft wird der gesamte Text, damit über Teilgrenzen verteilte Begriffe auffallen.
     const finding = findForbidden(this.sent + clean, this.terms);
     if (finding) {
