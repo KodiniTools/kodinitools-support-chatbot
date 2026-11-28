@@ -553,3 +553,47 @@ describe('Protokoll ohne Treffer', () => {
     expect(JSON.parse(await readFile(file, 'utf8')).entries).toHaveLength(0);
   });
 });
+
+describe('Seitenhinweis aus dem Pfad', () => {
+  it('ordnet tool_id und ersten Pfadteil der Tool-Adresse zu', async () => {
+    const file = path.join(await tmp(), 'kb.sqlite');
+    const mp3: Tool = {
+      ...tool('mp3-konverter', 'MP3-Konverter', ['mp3-konverter'], 'server'),
+      public_url: {
+        de: 'https://kodinitools.com/mp3konverter/',
+        en: 'https://kodinitools.com/mp3konverter/?lang=en',
+      },
+    };
+    await exportSqlite(
+      file,
+      manifest({ tools: [mp3] }),
+      [sec('mp3-konverter', 'limit', 'Wie groß darf eine Datei sein?', 'Bis zu 100 MB pro Datei.')],
+      { includeDrafts: true, version: 't' },
+    );
+    const idx = KbIndex.open(file);
+    expect(idx.resolvePageTool('mp3-konverter')).toBe('mp3-konverter');
+    expect(idx.resolvePageTool('mp3konverter')).toBe('mp3-konverter');
+    expect(idx.resolvePageTool('blog')).toBeUndefined();
+    expect(idx.resolvePageTool(undefined)).toBeUndefined();
+
+    const log = await MissLog.open(null, 30);
+    const service = new ChatService({
+      index: idx,
+      state: await StateStore.open(null, 25),
+      adapter: new FakeModel(['Bis 100 MB.']),
+      forbiddenTerms: [],
+      misses: log,
+    });
+    const ask = (question: string, pageTool: string) =>
+      service.handle(
+        { question, pageTool, history: [] },
+        () => undefined,
+        new AbortController().signal,
+      );
+    expect(await ask('Wie groß darf eine Datei sein?', 'mp3konverter')).toBe('answer');
+    expect(await ask('Wie backe ich einen Apfelkuchen?', 'mp3konverter')).toBe('none');
+    expect(await ask('Wie backe ich einen Apfelkuchen?', 'unbekannt')).toBe('none');
+    expect(log.list().map((e) => e.page)).toEqual([null, 'mp3-konverter']);
+    idx.close();
+  });
+});

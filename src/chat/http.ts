@@ -25,7 +25,7 @@ export const ChatBodySchema = z
     lang: z.enum(LANGS).optional(),
     page_tool: z
       .string()
-      .regex(/^[a-z0-9-]{1,40}$/)
+      .regex(/^[a-z0-9_-]{1,40}$/)
       .optional(),
     history: z
       .array(
