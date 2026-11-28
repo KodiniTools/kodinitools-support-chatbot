@@ -6,7 +6,7 @@
       "tool_id": "audiokonverter",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Mehrere Audiodateien auf einmal umwandeln",
       "keywords": [
         "mehrere dateien",
@@ -39,14 +39,19 @@
           "path": "src/components/ConversionSettings.vue",
           "lines": "12-20"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "f3a4518a2945a126f65787acedecf8b9f7e6325597f47bd8fb87563fbbbded9d",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "audiokonverter.bedienung.mehrere-dateien.en",
       "tool_id": "audiokonverter",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Convert several audio files at once",
       "keywords": [
         "multiple files",
@@ -78,14 +83,19 @@
           "path": "src/components/ConversionSettings.vue",
           "lines": "12-20"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "944e1b5ff30489613a16640e3b4f2b3edd51fa052e986d8a1f7a62b4bda9c0a9",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "audiokonverter.ueberblick.formate.de",
       "tool_id": "audiokonverter",
       "lang": "de",
       "topic": "ueberblick",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Welche Formate kann der Audio-Konverter?",
       "keywords": [
         "formate",
@@ -130,14 +140,19 @@
           "path": "src/locales/en.ts",
           "lines": "195-197"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "b301a8a6c328119f079c903d4f82dffcf5213d178f4bdd1f1244630ba429e9b1",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "audiokonverter.ueberblick.formate.en",
       "tool_id": "audiokonverter",
       "lang": "en",
       "topic": "ueberblick",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Which formats does the Audio Converter support?",
       "keywords": [
         "formats",
@@ -182,14 +197,19 @@
           "path": "src/locales/en.ts",
           "lines": "195-197"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "ab9a99c4e66302a13205f8cf5d07ae67f365d2a08b4af779a6f77810d655214d",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "audiokonverter.technik.verarbeitung.de",
       "tool_id": "audiokonverter",
       "lang": "de",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Wo werden meine Audiodateien verarbeitet? Größenlimits",
       "keywords": [
         "upload",
@@ -253,14 +273,19 @@
           "path": "src/locales/en.ts",
           "lines": "97-98"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "f4985b136e971035aaef75c47682d77203d6239d5e482473b9aecc86238bec57",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "audiokonverter.technik.verarbeitung.en",
       "tool_id": "audiokonverter",
       "lang": "en",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Where are my audio files processed? Size limits",
       "keywords": [
         "upload",
@@ -324,14 +349,19 @@
           "path": "src/locales/en.ts",
           "lines": "97-98"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "e25483277b765c70f8ea8cbe4b746f252a9f0cd51779dd280f2b77189c69f92b",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "audiokonverter.fehler.meldungen.de",
       "tool_id": "audiokonverter",
       "lang": "de",
       "topic": "fehler",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Fehlermeldungen im Audio-Konverter",
       "keywords": [
         "fehler",
@@ -359,14 +389,19 @@
           "path": "src/locales/en.ts",
           "lines": "122"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "edf072480e9f49d8aac6ce465bd4d0beaf7b317c53b96e1bbfbfe114d75cf7e7",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "audiokonverter.fehler.meldungen.en",
       "tool_id": "audiokonverter",
       "lang": "en",
       "topic": "fehler",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Error messages in the Audio Converter",
       "keywords": [
         "error",
@@ -394,7 +429,12 @@
           "path": "src/locales/en.ts",
           "lines": "122"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "f650478e48354c93f9c777a28915883d1ba510e6ba5fd62db08c8c7b0e7bd73c",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     }
   ]
 }

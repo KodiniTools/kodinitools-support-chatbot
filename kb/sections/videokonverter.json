@@ -6,7 +6,7 @@
       "tool_id": "videokonverter",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Ein Video in ein anderes Format umwandeln",
       "keywords": [
         "video",
@@ -34,14 +34,19 @@
           "path": "frontend/js/converter.js",
           "lines": "172-173,525-532"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "1c01fa13d1162f4c3776b28c6ed4455a83260d265752b43c634f5e6001ace3f3",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "videokonverter.bedienung.umwandeln.en",
       "tool_id": "videokonverter",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Convert a video to another format",
       "keywords": [
         "video",
@@ -68,14 +73,19 @@
           "path": "frontend/js/converter.js",
           "lines": "172-173,525-532"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "e5a46bb26e568878be1506e498c82982cd11452cd09cefc9aac096081035ec33",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "videokonverter.technik.verarbeitung.de",
       "tool_id": "videokonverter",
       "lang": "de",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Videokonverter: Upload, Größenlimit und Löschung",
       "keywords": [
         "upload",
@@ -113,14 +123,19 @@
           "path": "frontend/js/converter.js",
           "lines": "525-532"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "d949e971114533f2de196b1ab949778cb0fb40854f5ca971bc0ae7c5a14064bf",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "videokonverter.technik.verarbeitung.en",
       "tool_id": "videokonverter",
       "lang": "en",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Video Converter: upload, size limit and deletion",
       "keywords": [
         "upload",
@@ -158,7 +173,12 @@
           "path": "frontend/js/converter.js",
           "lines": "525-532"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "750f54f1792b187647d4099dda9a26fe26f337d582b1f28e7322d506600740a0",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     }
   ]
 }

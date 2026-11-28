@@ -6,7 +6,7 @@
       "tool_id": "mp3-konverter",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Audiodateien in MP3 umwandeln",
       "keywords": [
         "mp3",
@@ -43,14 +43,19 @@
           "path": "src/components/ConversionOptions.vue",
           "lines": "21-45"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "db1e18b3c6d917a2da16af1ef213d0c728f6715253b76f3673238f12e6e6bdf0",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "mp3-konverter.bedienung.umwandeln.en",
       "tool_id": "mp3-konverter",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Convert audio files to MP3",
       "keywords": [
         "mp3",
@@ -86,14 +91,19 @@
           "path": "src/components/ConversionOptions.vue",
           "lines": "21-45"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "63de445f5da81b424cc4f5e75519263726f953ffc30eb89e30342e812cab6344",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "mp3-konverter.technik.verarbeitung.de",
       "tool_id": "mp3-konverter",
       "lang": "de",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Wo wird beim MP3-Konverter umgewandelt? Wie groß darf eine Datei sein?",
       "keywords": [
         "upload",
@@ -131,14 +141,19 @@
           "path": "src/locales/de.json",
           "lines": "36"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "a420f033cf053600054124be3c53772abff4f522648e233aab99b2ad658dcdc0",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "mp3-konverter.technik.verarbeitung.en",
       "tool_id": "mp3-konverter",
       "lang": "en",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Where does the MP3 Converter convert? How large can a file be?",
       "keywords": [
         "upload",
@@ -176,7 +191,12 @@
           "path": "src/locales/de.json",
           "lines": "36"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "5ccb83a6197e8cb9c8cfa43562ba455e778913722769fbec545adb5ff6f9af48",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     }
   ]
 }

@@ -6,7 +6,7 @@
       "tool_id": "color-extractor",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Die Farbpalette eines Bildes herausfinden",
       "keywords": [
         "farben",
@@ -26,14 +26,19 @@
           "path": "src/i18n/translations.ts",
           "lines": "7-18,346-358"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "062c80a425daed3ff58c8c0d59752c219f3301e8f93ba844c9cbb30f13193c85",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "color-extractor.bedienung.palette.en",
       "tool_id": "color-extractor",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Find the colour palette of an image",
       "keywords": [
         "colors",
@@ -53,14 +58,19 @@
           "path": "src/i18n/translations.ts",
           "lines": "7-18,346-358"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "601c9dc6cb05b79c22ee9cf84098f313bcd95098a81b07dcbc10f128651598fb",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "color-extractor.technik.formate.de",
       "tool_id": "color-extractor",
       "lang": "de",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Farbextraktor: Exportformate und Datenschutz",
       "keywords": [
         "export",
@@ -86,14 +96,19 @@
           "path": "CONTEXT.md",
           "lines": "135-138"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "c0745f0a10657a6888bde61d0a33a9f1437cbbd02fdc0331f61f23c40682050d",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "color-extractor.technik.formate.en",
       "tool_id": "color-extractor",
       "lang": "en",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Color Extractor: export formats and privacy",
       "keywords": [
         "export",
@@ -119,7 +134,12 @@
           "path": "CONTEXT.md",
           "lines": "135-138"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "11d987761ce9f25935a389bb9183d701e98dbc12b2990c649857b4301d87e71c",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     }
   ]
 }

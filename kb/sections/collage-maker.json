@@ -6,7 +6,7 @@
       "tool_id": "collage-maker",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Eine Fotocollage erstellen",
       "keywords": [
         "collage",
@@ -38,14 +38,19 @@
           "path": "src/components/ExportControls.vue",
           "lines": "53-57"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "d0ab7d4bac94fdfb2d709659e813aeaee8c1f973ffd6d028512457c74b9e7550",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.erstellen.en",
       "tool_id": "collage-maker",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Create a photo collage",
       "keywords": [
         "collage",
@@ -77,14 +82,19 @@
           "path": "src/components/ExportControls.vue",
           "lines": "53-57"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "aca8c89fa6a10d51d8e18118bf184ad14a6dcb74d85a45acbfea13936f5d62ad",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.technik.verarbeitung.de",
       "tool_id": "collage-maker",
       "lang": "de",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Fotocollage: Upload und Bildgröße",
       "keywords": [
         "upload",
@@ -118,14 +128,19 @@
           "path": "CONTEXT.md",
           "lines": "42"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "7077edbc2b544e7580abe34be6faf625ee792096e6ea918a7492839ae8e3d65a",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.technik.verarbeitung.en",
       "tool_id": "collage-maker",
       "lang": "en",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Photo Collage: upload and image size",
       "keywords": [
         "upload",
@@ -159,7 +174,12 @@
           "path": "CONTEXT.md",
           "lines": "42"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "52eb9cd99cfd28f4bcc840341585d614693eafac2d7b574838277599e4a97347",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     }
   ]
 }

@@ -6,7 +6,7 @@
       "tool_id": "startseite",
       "lang": "de",
       "topic": "ueberblick",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Was ist KodiniTools?",
       "keywords": [
         "kodinitools",
@@ -35,14 +35,19 @@
           "commit": "252ea346bf",
           "path": "src/content/toolCatalog.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "c96a2fe8a1177b761fa68b6c308f7250c2b7f9ecd985bc2dfe865e0dc39c2700",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "startseite.ueberblick.kodinitools.en",
       "tool_id": "startseite",
       "lang": "en",
       "topic": "ueberblick",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "What is KodiniTools?",
       "keywords": [
         "kodinitools",
@@ -71,14 +76,19 @@
           "commit": "252ea346bf",
           "path": "src/content/toolCatalog.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "29d6f47373e3f7f27406a83841fab9eb098309f5b8fc39909187bac9f4f15aea",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "startseite.technik.browser-oder-server.de",
       "tool_id": "startseite",
       "lang": "de",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Welche Tools arbeiten im Browser, welche auf dem Server?",
       "keywords": [
         "browser",
@@ -108,14 +118,19 @@
           "commit": "252ea346bf",
           "path": "src/locales/de.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "f209cba6bcf1e2fb0d10ed545a51330cb583b315afb37a620683c16fae7182b1",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "startseite.technik.browser-oder-server.en",
       "tool_id": "startseite",
       "lang": "en",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Which tools work in the browser and which on the server?",
       "keywords": [
         "browser",
@@ -145,7 +160,12 @@
           "commit": "252ea346bf",
           "path": "src/locales/de.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "08f49a09108460eda30474c282d278333bf8671eb2fe2c46d483fbcbfdb973c2",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     }
   ]
 }

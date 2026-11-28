@@ -6,7 +6,7 @@
       "tool_id": "videokonverter",
       "lang": "de",
       "topic": "faq",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Welche Videos kann ich hochladen?",
       "keywords": [
         "videos",
@@ -22,14 +22,19 @@
           "commit": "ce1f3bf871",
           "path": "frontend/js/i18n.js"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "4e058b100ed9bb95c984a8f2afa40d8dd11f09187e8c0e34df0bc9effd36e083",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "videokonverter.faq.faqserverquestion.de",
       "tool_id": "videokonverter",
       "lang": "de",
       "topic": "faq",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Wo werden Videos konvertiert?",
       "keywords": [
         "werden",
@@ -45,14 +50,19 @@
           "commit": "ce1f3bf871",
           "path": "frontend/js/i18n.js"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "48b49a26edc10b2999ce337095c8164f38a65068188ae838bc36d57bdd29e1a6",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "videokonverter.faq.faquploadquestion.en",
       "tool_id": "videokonverter",
       "lang": "en",
       "topic": "faq",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Which video formats can I upload?",
       "keywords": [
         "video",
@@ -68,14 +78,19 @@
           "commit": "ce1f3bf871",
           "path": "frontend/js/i18n.js"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "712159c1d4febfbd9073d4a7570f37ffde9f6e8fc1357243cb30010a2e84ebee",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "videokonverter.faq.faqserverquestion.en",
       "tool_id": "videokonverter",
       "lang": "en",
       "topic": "faq",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Where are videos converted?",
       "keywords": [
         "videos",
@@ -91,7 +106,12 @@
           "commit": "ce1f3bf871",
           "path": "frontend/js/i18n.js"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "e3107128b8a9f45eabb1a8aef71429f5c743ee206694b7508c8232b5a19f61c1",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     }
   ]
 }

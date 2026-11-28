@@ -6,7 +6,7 @@
       "tool_id": "bildergalerie",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Bildergalerie durchsuchen und als Slideshow ansehen",
       "keywords": [
         "galerie",
@@ -31,14 +31,19 @@
           "commit": "cb1fd70003",
           "path": "src/i18n/locales/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "c5cbc420a06a99d2e70f4fbf989eda77bff3de34d89de526e830965bfc4b7106",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "bildergalerie.bedienung.ansehen-slideshow.en",
       "tool_id": "bildergalerie",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Browse the gallery and view it as a slideshow",
       "keywords": [
         "gallery",
@@ -63,14 +68,19 @@
           "commit": "cb1fd70003",
           "path": "src/i18n/locales/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "bb71faa065f10394ea39f33fc16d2e8ed9f915757a26075834402fbb4f171348",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "bildergalerie.bedienung.uebergabe.de",
       "tool_id": "bildergalerie",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Bilder aus der Galerie in anderen KodiniTools bearbeiten",
       "keywords": [
         "übergeben",
@@ -102,14 +112,19 @@
           "path": "src/lib/toolHandoff.ts",
           "lines": "74,105"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "b968db0f5f3c81306a4eaf1c101b0f6c498464f5be9d2ae9d11c8e444edaa1d4",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "bildergalerie.bedienung.uebergabe.en",
       "tool_id": "bildergalerie",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Edit gallery images in other KodiniTools",
       "keywords": [
         "hand over",
@@ -141,14 +156,19 @@
           "path": "src/lib/toolHandoff.ts",
           "lines": "74,105"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "f6dbb417200ff58d0026fd1183d2e9f214cc21f154b6435dcbfccd83170710bd",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "bildergalerie.ueberblick.lizenz.de",
       "tool_id": "bildergalerie",
       "lang": "de",
       "topic": "ueberblick",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Bildergalerie: Was darf ich mit den Bildern tun?",
       "keywords": [
         "lizenz",
@@ -191,14 +211,19 @@
           "path": "backend/api/media.php",
           "lines": "65-150"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "e7c55d2653d7942c89eeb76e60a210c4e07393468c47411bea7c345393fd0063",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "bildergalerie.ueberblick.lizenz.en",
       "tool_id": "bildergalerie",
       "lang": "en",
       "topic": "ueberblick",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Gallery: what may I do with the images?",
       "keywords": [
         "license",
@@ -241,7 +266,12 @@
           "path": "backend/api/media.php",
           "lines": "65-150"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "ee39a6a57b95ac580d8a879643ebd1daba2f69569d3a7d247c03ce2b47228e36",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     }
   ]
 }

@@ -6,7 +6,7 @@
       "tool_id": "bildergalerie",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Bilder aus der Bildergalerie ansehen, kaufen und herunterladen",
       "keywords": [
         "galerie",
@@ -54,14 +54,19 @@
           "path": "backend/api/orders.php",
           "lines": "8,19-20"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "fc569c15d412fa25e153eda98748494c65d4b81d21a42f8f0eae28c8cc7b8303",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "bildergalerie.bedienung.herunterladen-kaufen.en",
       "tool_id": "bildergalerie",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "View, buy and download images from the gallery",
       "keywords": [
         "gallery",
@@ -109,14 +114,19 @@
           "path": "backend/api/orders.php",
           "lines": "8,19-20"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "452132742f435452a5aca911af9d25bc767c57190f081a1bc56c9fd29973c671",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "bildergalerie.technik.zahlung.de",
       "tool_id": "bildergalerie",
       "lang": "de",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Bildergalerie: Probleme beim Kauf",
       "keywords": [
         "kauf",
@@ -145,14 +155,19 @@
           "path": "backend/api/orders.php",
           "lines": "19-20"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "0b11051bc4691547a86705499b32c1af63366345b07f59485244631e6a3d010a",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "bildergalerie.technik.zahlung.en",
       "tool_id": "bildergalerie",
       "lang": "en",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Gallery: problems with a purchase",
       "keywords": [
         "purchase",
@@ -181,7 +196,12 @@
           "path": "backend/api/orders.php",
           "lines": "19-20"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "9708880245abee49404a44d6396a53e560f81851b1ec9cfbe59559c8919cb6b2",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     }
   ]
 }
