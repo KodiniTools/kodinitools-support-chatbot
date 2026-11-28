@@ -431,6 +431,8 @@ describe('HTTP', () => {
 
   it('schützt die Admin-Seite und speichert Einstellungen nur mit Header', async () => {
     expect((await fetch(`${url}/admin`)).status).toBe(401);
+    expect((await fetch(`${url}/admin/`)).status).toBe(401);
+    expect((await fetch(`${url}/admin/x`)).status).toBe(404);
     const page = await fetch(`${url}/admin`, { headers: { authorization: auth } });
     expect(page.status).toBe(200);
     expect(page.headers.get('content-security-policy')).toContain("frame-ancestors 'none'");
