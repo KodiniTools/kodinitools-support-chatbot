@@ -7,17 +7,18 @@
       "lang": "de",
       "topic": "bedienung",
       "status": "entwurf",
-      "title": "Bilder aus der Bildergalerie herunterladen oder kaufen",
+      "title": "Bilder aus der Bildergalerie ansehen, kaufen und herunterladen",
       "keywords": [
         "galerie",
         "herunterladen",
         "kaufen",
         "lizenz",
         "kostenlos",
-        "bild"
+        "bild",
+        "ansicht"
       ],
       "public_url": "https://kodinitools.com/bildergalerie/",
-      "content": "1. Öffnen Sie die Bildergalerie und wählen Sie eine Kategorie.\n2. Öffnen Sie ein Bild in der Großansicht.\n3. Kostenlose Bilder laden Sie mit „Herunterladen“. Sie dürfen sie privat und nicht kommerziell nutzen, auch verändert und ohne Namensnennung.\n4. Bei kostenpflichtigen Bildern klicken Sie auf „Kaufen · {Preis}“, bestätigen den Hinweis zum Widerrufsrecht und bezahlen. Danach laden Sie das Original mit „Original herunterladen“; der Download ist 30 Tage lang und höchstens 20 Mal möglich. Gekaufte Bilder dürfen privat und kommerziell genutzt, aber nicht weitergegeben oder weiterverkauft werden.\nBilder lassen sich auch direkt an Fotocollage, Bildkonverter, Batch Bildbearbeitung oder Farbextraktor übergeben.",
+      "content": "1. Öffnen Sie die Bildergalerie und wählen Sie eine Kategorie.\n2. Öffnen Sie ein Bild in der Großansicht.\n3. Bilder ohne Preis sind nur zur Ansicht; Besucher können sie nicht herunterladen. Sie lassen sich aber an andere KodiniTools übergeben (siehe unten).\n4. Bei kostenpflichtigen Bildern klicken Sie auf „Kaufen · {Preis}“, bestätigen den Hinweis zum Widerrufsrecht und bezahlen. Danach laden Sie das Original mit „Original herunterladen“; der Download ist 30 Tage lang und höchstens 20 Mal möglich. Gekaufte Bilder dürfen privat und kommerziell genutzt werden, auch verändert, aber die Bilddatei darf nicht weitergegeben oder weiterverkauft werden.\nBilder ohne Preis lassen sich direkt an Fotocollage, Bildkonverter, Batch Bildbearbeitung oder Farbextraktor übergeben; verkäufliche Bilder nicht.",
       "facts": [
         "bildergalerie.download_days",
         "bildergalerie.max_downloads"
@@ -27,13 +28,25 @@
           "repo": "Kodini-Bildergalerie",
           "commit": "cb1fd70003",
           "path": "src/i18n/locales/de.ts",
-          "lines": "130,449-540"
+          "lines": "81,130,449-540"
         },
         {
           "repo": "Kodini-Bildergalerie",
           "commit": "cb1fd70003",
           "path": "src/i18n/locales/en.ts",
           "lines": "450"
+        },
+        {
+          "repo": "Kodini-Bildergalerie",
+          "commit": "cb1fd70003",
+          "path": "src/components/ImageViewer.vue",
+          "lines": "134,1162-1188"
+        },
+        {
+          "repo": "Kodini-Bildergalerie",
+          "commit": "cb1fd70003",
+          "path": "src/lib/toolHandoff.ts",
+          "lines": "105"
         },
         {
           "repo": "Kodini-Bildergalerie",
@@ -49,17 +62,18 @@
       "lang": "en",
       "topic": "bedienung",
       "status": "entwurf",
-      "title": "Download or buy images from the gallery",
+      "title": "View, buy and download images from the gallery",
       "keywords": [
         "gallery",
         "download",
         "buy",
         "license",
         "free",
-        "image"
+        "image",
+        "view only"
       ],
       "public_url": "https://kodinitools.com/bildergalerie/?lang=en",
-      "content": "1. Open the gallery and pick a category.\n2. Open an image in the large view.\n3. Free images: download them with “Download”. You may use them privately and non-commercially, also modified and without attribution.\n4. Paid images: click “Buy · {price}”, confirm the note on the right of withdrawal and pay. Afterwards you download the original; downloading is possible for 30 days and up to 20 times. Purchased images may be used privately and commercially, but the file may not be passed on or resold.\nImages can also be handed directly to Photo Collage, Image Converter, Batch Image Editor or Color Extractor.",
+      "content": "1. Open the gallery and pick a category.\n2. Open an image in the large view.\n3. Images without a price are view-only; visitors cannot download them. You can, however, hand them over to other KodiniTools (see below).\n4. Paid images: click “Buy · {price}”, confirm the note on the right of withdrawal and pay. Afterwards you download the original; downloading is possible for 30 days and up to 20 times. Purchased images may be used privately and commercially, also modified, but the file may not be passed on or resold.\nImages without a price can be handed directly to Photo Collage, Image Converter, Batch Image Editor or Color Extractor; images for sale cannot.",
       "facts": [
         "bildergalerie.download_days",
         "bildergalerie.max_downloads"
@@ -69,13 +83,25 @@
           "repo": "Kodini-Bildergalerie",
           "commit": "cb1fd70003",
           "path": "src/i18n/locales/de.ts",
-          "lines": "130,449-540"
+          "lines": "81,130,449-540"
         },
         {
           "repo": "Kodini-Bildergalerie",
           "commit": "cb1fd70003",
           "path": "src/i18n/locales/en.ts",
           "lines": "450"
+        },
+        {
+          "repo": "Kodini-Bildergalerie",
+          "commit": "cb1fd70003",
+          "path": "src/components/ImageViewer.vue",
+          "lines": "134,1162-1188"
+        },
+        {
+          "repo": "Kodini-Bildergalerie",
+          "commit": "cb1fd70003",
+          "path": "src/lib/toolHandoff.ts",
+          "lines": "105"
         },
         {
           "repo": "Kodini-Bildergalerie",

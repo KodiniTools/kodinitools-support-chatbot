@@ -5,10 +5,11 @@
  *   tsx src/cli/kb.ts check   [--repos <dir>] [--live] [--mark] [--save-state]
  *   tsx src/cli/kb.ts approve <abschnitt-id | tool_id> [--by <name>]
  *   tsx src/cli/kb.ts export  [--out <datei>] [--include-drafts]
+ *   tsx src/cli/kb.ts import-texts [--repos <dir>]
  *
  * Umgebungsvariablen: KB_DIR (Standard ./kb), REPOS_DIR (Standard ../repos)
  */
-import { mkdir, writeFile } from 'node:fs/promises';
+import { mkdir, readFile, unlink, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { parseArgs } from 'node:util';
 import { exportSqlite } from '../export/sqlite.js';
@@ -16,6 +17,7 @@ import { readState, snapshot, writeState } from '../import/changes.js';
 import { checkLiveFacts, checkRepoFacts, type FactResult } from '../import/facts.js';
 import { localRepoReader } from '../import/repo.js';
 import { affectedSections, renderReport } from '../import/report.js';
+import { importTexts, renderImportReport, TextSourcesSchema } from '../import/texts.js';
 import { contentHash, loadKnowledgeBase } from '../kb/load.js';
 import { checkKnowledgeBase } from '../kb/rules.js';
 
@@ -114,10 +116,16 @@ async function main(argv: string[]): Promise<number> {
         return 1;
       }
       let n = 0;
+      let held = 0;
       for (const f of kb.files) {
         let dirty = false;
         for (const s of f.data.sections) {
           if (s.id !== target && s.tool_id !== target) continue;
+          // Abschnitte mit Prüfhinweis nur einzeln (per ID) freigeben
+          if (s.id !== target && s.review_note) {
+            held++;
+            continue;
+          }
           s.status = 'freigegeben';
           s.approved = { hash: contentHash(s), date: today(), by: values.by ?? 'kodini' };
           dirty = true;
@@ -126,6 +134,10 @@ async function main(argv: string[]): Promise<number> {
         if (dirty) await writeFile(f.file, JSON.stringify(f.data, null, 2) + '\n', 'utf8');
       }
       console.log(`${n} Abschnitte freigegeben`);
+      if (held)
+        console.log(
+          `${held} Abschnitte mit Prüfhinweis übersprungen (bitte prüfen und einzeln per ID freigeben)`,
+        );
       return n ? 0 : 1;
     }
 
@@ -146,8 +158,42 @@ async function main(argv: string[]): Promise<number> {
       return 0;
     }
 
+    case 'import-texts': {
+      const reader = localRepoReader(
+        path.resolve(values.repos ?? process.env.REPOS_DIR ?? '../repos'),
+      );
+      const sources = TextSourcesSchema.parse(
+        JSON.parse(await readFile(path.join(KB_DIR, 'text-sources.json'), 'utf8')),
+      );
+      const isImport = (file: string): boolean => file.endsWith('.import.json');
+      const previous = kb.files.filter((f) => isImport(f.file)).flatMap((f) => f.data.sections);
+      const manual = kb.files.filter((f) => !isImport(f.file)).flatMap((f) => f.data.sections);
+      const result = await importTexts(kb.manifest, sources, reader, previous, manual);
+
+      const dir = path.join(KB_DIR, 'sections');
+      const byTool = new Map<string, typeof result.sections>();
+      for (const s of result.sections) byTool.set(s.tool_id, [...(byTool.get(s.tool_id) ?? []), s]);
+      for (const f of kb.files.filter((x) => isImport(x.file))) {
+        if (!byTool.has(f.data.tool_id)) await unlink(f.file);
+      }
+      for (const [tool, sections] of byTool) {
+        await writeFile(
+          path.join(dir, `${tool}.import.json`),
+          JSON.stringify({ tool_id: tool, sections }, null, 2) + '\n',
+          'utf8',
+        );
+      }
+      await mkdir('out', { recursive: true });
+      const reportFile = path.join('out', `textimport-${today()}.md`);
+      await writeFile(reportFile, renderImportReport(today(), result, previous), 'utf8');
+      console.log(
+        `${result.sections.length} Abschnitte übernommen, ${result.dropped.length} verworfen, ${result.missing.length} Quellen fehlen. Bericht: ${reportFile}`,
+      );
+      return result.missing.length ? 2 : 0;
+    }
+
     default:
-      console.error('Befehle: validate | check | approve | export');
+      console.error('Befehle: validate | check | approve | export | import-texts');
       return 1;
   }
 }

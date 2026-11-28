@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "blog": {
+    "repo": "Kodinitools-Home",
+    "dir": { "de": "src/content/blog/de", "en": "src/content/blog/en" },
+    "url": { "de": "https://kodinitools.com/blog/", "en": "https://kodinitools.com/en/blog/" },
+    "fallback_tool": "startseite"
+  },
+  "faq": [
+    { "tool_id": "startseite", "repo": "Kodinitools-Home", "de": { "file": "src/locales/de.json" }, "en": { "file": "src/locales/en.json" } },
+    { "tool_id": "alarmtool", "repo": "Alarmtool", "de": { "file": "src/i18n/de.ts" }, "en": { "file": "src/i18n/en.ts" } },
+    { "tool_id": "audio-normalizer", "repo": "Audio-Normalizer", "de": { "file": "src/locales/de.json" }, "en": { "file": "src/locales/en.json" } },
+    { "tool_id": "audiokonverter", "repo": "Audiokonverter", "de": { "file": "src/locales/de.ts" }, "en": { "file": "src/locales/en.ts" } },
+    { "tool_id": "audiokonverter", "repo": "Audiokonverter", "de": { "file": "index.html" }, "en": { "file": "index.html" } },
+    { "tool_id": "bilder-batchbearbeitung", "repo": "Bilder-Batchbearbeitung", "de": { "file": "src/locales/de.json" }, "en": { "file": "src/locales/en.json" } },
+    { "tool_id": "bildkonverter", "repo": "Bildkonverter", "de": { "file": "src/i18n/de.ts" }, "en": { "file": "src/i18n/en.ts" } },
+    { "tool_id": "collage-maker", "repo": "Collage-Maker", "de": { "file": "src/i18n/de.ts" }, "en": { "file": "src/i18n/en.ts" } },
+    { "tool_id": "equalizer-19", "repo": "Equalizer-19", "de": { "file": "src/i18n/de.ts" }, "en": { "file": "src/i18n/en.ts" } },
+    { "tool_id": "color-extractor", "repo": "Kodini-Color-Extractor", "de": { "file": "src/i18n/translations.ts" }, "en": { "file": "src/i18n/translations.ts" } },
+    { "tool_id": "mp3-konverter", "repo": "MP3-Konverter", "de": { "file": "src/locales/de.json" }, "en": { "file": "src/locales/en.json" } },
+    { "tool_id": "moderner-musikplayer", "repo": "Moderner-Musikplayer", "de": { "file": "src/locales/de.json" }, "en": { "file": "src/locales/en.json" } },
+    { "tool_id": "playlist-generator", "repo": "Playlist-Generator", "de": { "file": "src/i18n/de.ts" }, "en": { "file": "src/i18n/en.ts" } },
+    { "tool_id": "playliste-konverter", "repo": "Playliste-Konverter", "filter": ".", "de": { "file": "faq.html" }, "en": { "file": "faq.html" } },
+    { "tool_id": "playliste-konverter", "repo": "Playliste-Konverter", "de": { "file": "index.html" }, "en": { "file": "index.html" } },
+    { "tool_id": "ultimativer-musikplayer", "repo": "Ultimativer-Musikplayer", "de": { "file": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js" }, "en": { "file": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js" } },
+    { "tool_id": "videokonverter", "repo": "Videokonverter", "de": { "file": "frontend/js/i18n.js" }, "en": { "file": "frontend/js/i18n.js" } },
+    { "tool_id": "text-editor", "repo": "Text-Editor", "de": { "file": "src/i18n/messages.ts" }, "en": { "file": "src/i18n/messages.ts" } },
+    { "tool_id": "visualizer", "repo": "Visualizer", "de": { "file": "src/lib/i18n/de.ts" }, "en": { "file": "src/lib/i18n/en.ts" } },
+    { "tool_id": "interaktiver-audioequalizer", "repo": "Interaktiver-Audioequalizer", "filter": ".", "de": { "file": "src/components/FAQSection.vue", "root": "arr0" }, "en": { "file": "src/components/FAQSection.vue", "root": "arr1" } }
+  ],
+  "skip": []
+}

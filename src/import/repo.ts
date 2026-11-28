@@ -4,7 +4,7 @@
  */
 import { execFile } from 'node:child_process';
 import { createHash } from 'node:crypto';
-import { readFile } from 'node:fs/promises';
+import { readFile, readdir } from 'node:fs/promises';
 import path from 'node:path';
 import { promisify } from 'node:util';
 
@@ -17,8 +17,13 @@ export interface RepoReader {
   readText(repo: string, file: string): Promise<string | null>;
 }
 
+export interface LocalRepoReader extends RepoReader {
+  /** Dateinamen eines Verzeichnisses oder null, wenn es fehlt. */
+  listDir(repo: string, dir: string): Promise<string[] | null>;
+}
+
 /** Liest aus `<reposDir>/<repoName>/…`. Pfade außerhalb des Repos werden abgelehnt. */
-export function localRepoReader(reposDir: string): RepoReader {
+export function localRepoReader(reposDir: string): LocalRepoReader {
   const resolveInRepo = (repo: string, file: string): string => {
     const root = path.resolve(reposDir, repo);
     const full = path.resolve(root, file);
@@ -38,6 +43,14 @@ export function localRepoReader(reposDir: string): RepoReader {
         return stdout.trim() || null;
       } catch {
         return null;
+      }
+    },
+    async listDir(repo, dir) {
+      try {
+        return await readdir(resolveInRepo(repo, dir));
+      } catch (e) {
+        if ((e as NodeJS.ErrnoException).code === 'ENOENT') return null;
+        throw e;
       }
     },
     async readText(repo, file) {

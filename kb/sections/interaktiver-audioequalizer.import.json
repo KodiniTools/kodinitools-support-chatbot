@@ -1,0 +1,288 @@
+{
+  "tool_id": "interaktiver-audioequalizer",
+  "sections": [
+    {
+      "id": "interaktiver-audioequalizer.faq.0-question.de",
+      "tool_id": "interaktiver-audioequalizer",
+      "lang": "de",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Welche Audioformate werden unterstützt?",
+      "keywords": [
+        "audioformate",
+        "werden",
+        "unterstützt"
+      ],
+      "public_url": "https://kodinitools.com/audioequalizer/",
+      "content": "Der Audio-Equalizer unterstützt alle gängigen Audioformate, die von modernen Webbrowsern unterstützt werden, einschließlich MP3, WAV, FLAC, OGG, M4A und AAC. Die Anwendung nutzt die HTML5-Audio-API für optimale Kompatibilität.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "51b33f1096",
+          "path": "src/components/FAQSection.vue"
+        }
+      ]
+    },
+    {
+      "id": "interaktiver-audioequalizer.faq.1-question.de",
+      "tool_id": "interaktiver-audioequalizer",
+      "lang": "de",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Wie funktioniert der 15-Band-Equalizer?",
+      "keywords": [
+        "funktioniert",
+        "band",
+        "equalizer"
+      ],
+      "public_url": "https://kodinitools.com/audioequalizer/",
+      "content": "Der Equalizer arbeitet mit 15 präzisen Frequenzbändern von 25 Hz bis 16,7 kHz. Jeder Regler kann um ±40 dB angepasst werden. Die Einstellungen werden in Echtzeit auf das Audio angewendet, ohne Latenz oder Qualitätsverlust.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "51b33f1096",
+          "path": "src/components/FAQSection.vue"
+        }
+      ]
+    },
+    {
+      "id": "interaktiver-audioequalizer.faq.2-question.de",
+      "tool_id": "interaktiver-audioequalizer",
+      "lang": "de",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Was zeigt der Audio-Visualisierer an?",
+      "keywords": [
+        "zeigt",
+        "audio",
+        "visualisierer"
+      ],
+      "public_url": "https://kodinitools.com/audioequalizer/",
+      "content": "Der Visualisierer zeigt Frequenzspektrum-Balken in Echtzeit an, gespiegelt für einen symmetrischen Effekt. Zusätzlich werden RMS-Pegel (grün-blauer Balken) und Peak-Werte (rote Linie) angezeigt, um die Audiodynamik zu visualisieren.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "51b33f1096",
+          "path": "src/components/FAQSection.vue"
+        }
+      ]
+    },
+    {
+      "id": "interaktiver-audioequalizer.faq.3-question.de",
+      "tool_id": "interaktiver-audioequalizer",
+      "lang": "de",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Kann ich mehrere Dateien gleichzeitig laden?",
+      "keywords": [
+        "mehrere",
+        "dateien",
+        "gleichzeitig",
+        "laden"
+      ],
+      "public_url": "https://kodinitools.com/audioequalizer/",
+      "content": "Ja, Sie können mehrere Audiodateien gleichzeitig auswählen. Diese werden automatisch zur Wiedergabeliste hinzugefügt und können in der Seitenleiste verwaltet werden. Die Wiedergabe erfolgt nacheinander oder im Zufallsmodus.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "51b33f1096",
+          "path": "src/components/FAQSection.vue"
+        }
+      ]
+    },
+    {
+      "id": "interaktiver-audioequalizer.faq.4-question.de",
+      "tool_id": "interaktiver-audioequalizer",
+      "lang": "de",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Funktioniert der Equalizer auf mobilen Geräten?",
+      "keywords": [
+        "funktioniert",
+        "equalizer",
+        "mobilen",
+        "geräten"
+      ],
+      "public_url": "https://kodinitools.com/audioequalizer/",
+      "content": "Ja, die Anwendung ist vollständig responsive und funktioniert auf Smartphones und Tablets. Das Interface passt sich automatisch an kleinere Bildschirme an, wobei alle Funktionen erhalten bleiben.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "51b33f1096",
+          "path": "src/components/FAQSection.vue"
+        }
+      ]
+    },
+    {
+      "id": "interaktiver-audioequalizer.faq.5-question.de",
+      "tool_id": "interaktiver-audioequalizer",
+      "lang": "de",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Werden meine Audiodateien gespeichert oder übertragen?",
+      "keywords": [
+        "werden",
+        "meine",
+        "audiodateien",
+        "gespeichert",
+        "übertragen"
+      ],
+      "public_url": "https://kodinitools.com/audioequalizer/",
+      "content": "Nein, alle Audiodateien bleiben vollständig auf Ihrem Gerät. Die Verarbeitung erfolgt lokal im Browser mit der Web-Audio-API. Es werden keine Daten übertragen oder auf Servern gespeichert – maximale Privatsphäre und Sicherheit.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "51b33f1096",
+          "path": "src/components/FAQSection.vue"
+        }
+      ]
+    },
+    {
+      "id": "interaktiver-audioequalizer.faq.0-question.en",
+      "tool_id": "interaktiver-audioequalizer",
+      "lang": "en",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Which audio formats are supported?",
+      "keywords": [
+        "audio",
+        "formats",
+        "supported"
+      ],
+      "public_url": "https://kodinitools.com/audioequalizer/?lang=en",
+      "content": "The Audio Equalizer supports all common audio formats supported by modern web browsers, including MP3, WAV, FLAC, OGG, M4A, and AAC. The application uses the HTML5 Audio API for optimal compatibility.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "51b33f1096",
+          "path": "src/components/FAQSection.vue"
+        }
+      ]
+    },
+    {
+      "id": "interaktiver-audioequalizer.faq.1-question.en",
+      "tool_id": "interaktiver-audioequalizer",
+      "lang": "en",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "How does the 15-band equalizer work?",
+      "keywords": [
+        "band",
+        "equalizer",
+        "work"
+      ],
+      "public_url": "https://kodinitools.com/audioequalizer/?lang=en",
+      "content": "The equalizer works with 15 precise frequency bands from 25 Hz to 16.7 kHz. Each control can be adjusted by ±40 dB. Settings are applied to audio in real-time without latency or quality loss.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "51b33f1096",
+          "path": "src/components/FAQSection.vue"
+        }
+      ]
+    },
+    {
+      "id": "interaktiver-audioequalizer.faq.2-question.en",
+      "tool_id": "interaktiver-audioequalizer",
+      "lang": "en",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "What does the Audio Visualizer display?",
+      "keywords": [
+        "audio",
+        "visualizer",
+        "display"
+      ],
+      "public_url": "https://kodinitools.com/audioequalizer/?lang=en",
+      "content": "The visualizer displays frequency spectrum bars in real-time, mirrored for a symmetrical effect. Additionally, RMS levels (green-blue bar) and peak values (red line) are shown to visualize audio dynamics.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "51b33f1096",
+          "path": "src/components/FAQSection.vue"
+        }
+      ]
+    },
+    {
+      "id": "interaktiver-audioequalizer.faq.3-question.en",
+      "tool_id": "interaktiver-audioequalizer",
+      "lang": "en",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Can I load multiple files simultaneously?",
+      "keywords": [
+        "load",
+        "multiple",
+        "files",
+        "simultaneously"
+      ],
+      "public_url": "https://kodinitools.com/audioequalizer/?lang=en",
+      "content": "Yes, you can select multiple audio files at once. They are automatically added to the playlist and can be managed in the sidebar. Playback occurs sequentially or in shuffle mode.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "51b33f1096",
+          "path": "src/components/FAQSection.vue"
+        }
+      ]
+    },
+    {
+      "id": "interaktiver-audioequalizer.faq.4-question.en",
+      "tool_id": "interaktiver-audioequalizer",
+      "lang": "en",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Does the equalizer work on mobile devices?",
+      "keywords": [
+        "equalizer",
+        "work",
+        "mobile",
+        "devices"
+      ],
+      "public_url": "https://kodinitools.com/audioequalizer/?lang=en",
+      "content": "Yes, the application is fully responsive and works on smartphones and tablets. The interface automatically adapts to smaller screens while retaining all features.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "51b33f1096",
+          "path": "src/components/FAQSection.vue"
+        }
+      ]
+    },
+    {
+      "id": "interaktiver-audioequalizer.faq.5-question.en",
+      "tool_id": "interaktiver-audioequalizer",
+      "lang": "en",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Are my audio files stored or transmitted?",
+      "keywords": [
+        "audio",
+        "files",
+        "stored",
+        "transmitted"
+      ],
+      "public_url": "https://kodinitools.com/audioequalizer/?lang=en",
+      "content": "No, all audio files remain completely on your device. Processing occurs locally in the browser using the Web Audio API. No data is transmitted or stored on servers - maximum privacy and security.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "51b33f1096",
+          "path": "src/components/FAQSection.vue"
+        }
+      ]
+    }
+  ]
+}

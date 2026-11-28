@@ -12,6 +12,7 @@
     "kb:check": "tsx src/cli/kb.ts check",
     "kb:approve": "tsx src/cli/kb.ts approve",
     "kb:export": "tsx src/cli/kb.ts export",
+    "kb:import-texts": "tsx src/cli/kb.ts import-texts",
     "test": "vitest run",
     "typecheck": "tsc --noEmit",
     "lint": "eslint .",

@@ -1,0 +1,527 @@
+{
+  "tool_id": "audiokonverter",
+  "sections": [
+    {
+      "id": "audiokonverter.anleitung.blog-audiodatei-format-aendern-1.de",
+      "tool_id": "audiokonverter",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Audiodatei Format ändern: DSGVO-konform & kostenlos online",
+      "keywords": [
+        "audiodatei",
+        "format",
+        "ändern",
+        "dsgvo",
+        "konform",
+        "kostenlos",
+        "online"
+      ],
+      "public_url": "https://kodinitools.com/blog/audiodatei-format-aendern/",
+      "content": "Eine Audiodatei in ein anderes Format zu ändern klingt technisch – ist aber in wenigen Sekunden erledigt. Was dabei oft übersehen wird: Nicht jeder Online-Konverter ist datenschutzkonform. In diesem Guide erklären wir, welches Format wann sinnvoll ist, wie die Konvertierung funktioniert und was „DSGVO-konform\" bei Audio-Tools bedeutet.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/de/audiodatei-format-aendern.html"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.anleitung.blog-audiodatei-format-aendern-2.de",
+      "tool_id": "audiokonverter",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Audiodatei Format ändern: DSGVO-konform & kostenlos online: Die wichtigsten Audioformate im Überblick",
+      "keywords": [
+        "wichtigsten",
+        "audioformate",
+        "überblick",
+        "audiodatei",
+        "format",
+        "ändern",
+        "dsgvo",
+        "konform"
+      ],
+      "public_url": "https://kodinitools.com/blog/audiodatei-format-aendern/",
+      "content": "Format\nKomprimierung\nDateigrösse\nIdealer Einsatz\nMP3 | Verlustbehaftet | Klein | Streaming, Podcasts\nWAV | Unkomprimiert | Sehr gross | Professionelles Editing\nFLAC | Verlustfrei | Mittel–gross | Archivierung, HiFi\nOGG | Verlustbehaftet | Klein | Open-Source, Web\nAAC / M4A | Verlustbehaftet | Klein | Apple-Ökosystem, iTunes\nAIFF | Unkomprimiert | Sehr gross | macOS / Logic Pro",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/de/audiodatei-format-aendern.html"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.anleitung.blog-audiodatei-format-aendern-3.de",
+      "tool_id": "audiokonverter",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Audiodatei Format ändern: DSGVO-konform & kostenlos online: Wann welches Format wählen?",
+      "keywords": [
+        "wann",
+        "format",
+        "wählen",
+        "audiodatei",
+        "ändern",
+        "dsgvo",
+        "konform",
+        "kostenlos"
+      ],
+      "public_url": "https://kodinitools.com/blog/audiodatei-format-aendern/",
+      "content": "MP3 – der Allrounder\nMP3 bei 192–320 kbps ist für die meisten Anwendungen vollkommen ausreichend: Streaming-Plattformen, Podcast-Uploads, Social Media, E-Mail-Anhänge. Universell kompatibel mit praktisch jedem Gerät.\nWAV – für professionelle Bearbeitung\nWAV ist das Standard-Format für Tonstudios und Videoproduktionen. Keine Kompression bedeutet keine Qualitätseinbussen bei der Bearbeitung. Nachteil: Sehr grosse Dateien (~10× grösser als MP3).\nFLAC – verlustfreie Kompression\nFLAC komprimiert Audiodaten ohne Qualitätsverlust – etwa 50% kleiner als WAV, aber identische Klangqualität. Ideal für Archivierung und HiFi-Wiedergabe auf audiophilen Systemen.\nAAC / M4A – Apple-Standard\nAAC ist qualitativ besser als MP3 bei gleicher Bitrate und der Standard von Apple Music, iTunes und Podcasts auf Apple-Geräten. Wenn Ihre Zielgruppe hauptsächlich iOS-Nutzer sind, ist AAC eine gute Wahl.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/de/audiodatei-format-aendern.html"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.anleitung.blog-audiodatei-format-aendern-4.de",
+      "tool_id": "audiokonverter",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Audiodatei Format ändern: DSGVO-konform & kostenlos online: Schritt-für-Schritt: Audiodatei Format ändern",
+      "keywords": [
+        "schritt",
+        "audiodatei",
+        "format",
+        "ändern",
+        "dsgvo",
+        "konform",
+        "kostenlos",
+        "online"
+      ],
+      "public_url": "https://kodinitools.com/blog/audiodatei-format-aendern/",
+      "content": "Audio Konverter öffnen\nBesuchen Sie kodinitools.com/audiokonverter – DSGVO-konform, keine Registrierung.\nAudiodatei hochladen\nUnterstützt werden MP3, WAV, OGG, FLAC, AAC, M4A, AIFF und weitere gängige Formate.\nZielformat auswählen\nWählen Sie das gewünschte Ausgabeformat aus dem Dropdown-Menü.\nQualität / Bitrate einstellen (optional)\nFür MP3: 192 kbps (gut) oder 320 kbps (sehr gut). Für Podcasts: 128 kbps reicht aus.\nKonvertieren & herunterladen\nDie Datei wird auf unseren sicheren Servern verarbeitet und nach dem Download automatisch gelöscht.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/de/audiodatei-format-aendern.html"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.anleitung.blog-audiodatei-format-aendern-5.de",
+      "tool_id": "audiokonverter",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Audiodatei Format ändern: DSGVO-konform & kostenlos online: Was bedeutet DSGVO-konform bei Audio-Konvertern?",
+      "keywords": [
+        "bedeutet",
+        "dsgvo",
+        "konform",
+        "audio",
+        "konvertern",
+        "audiodatei",
+        "format",
+        "ändern"
+      ],
+      "public_url": "https://kodinitools.com/blog/audiodatei-format-aendern/",
+      "content": "Viele kostenlose Online-Konverter aus dem Nicht-EU-Ausland speichern Ihre hochgeladenen Dateien dauerhaft oder geben sie an Dritte weiter. Das ist in der EU problematisch – besonders bei Dateien mit personenbezogenen Inhalten (Sprachnachrichten, Interviews, Meetings).\nDSGVO-konform bedeutet konkret:\n- Server-Standort in der EU (oder Schweiz mit Angemessenheitsbeschluss)\n- Hochgeladene Dateien werden nach der Konvertierung automatisch gelöscht\n- Keine Weitergabe der Dateien an Drittanbieter\n- Klare Datenschutzerklärung mit Angabe der Speicherdauer\nKodiniTools Audio Konverter: Alle hochgeladenen Audiodateien werden nach der Verarbeitung automatisch von unseren Servern gelöscht. Der Standort ist in der EU/Schweiz, vollständig DSGVO-konform.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/de/audiodatei-format-aendern.html"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.anleitung.blog-audiodatei-format-aendern-6.de",
+      "tool_id": "audiokonverter",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Audiodatei Format ändern: DSGVO-konform & kostenlos online: Batch-Konvertierung: Mehrere Audiodateien auf einmal umwandeln",
+      "keywords": [
+        "batch",
+        "konvertierung",
+        "mehrere",
+        "audiodateien",
+        "einmal",
+        "umwandeln",
+        "audiodatei",
+        "format"
+      ],
+      "public_url": "https://kodinitools.com/blog/audiodatei-format-aendern/",
+      "content": "Wenn Sie viele Dateien auf einmal konvertieren müssen – z.B. eine ganze Podcast-Staffel von WAV zu MP3 – unterstützt der KodiniTools Audio Konverter die Stapelverarbeitung: Mehrere Dateien hochladen, Format wählen, alle auf einmal konvertieren und als ZIP herunterladen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/de/audiodatei-format-aendern.html"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.anleitung.blog-audiodatei-format-aendern-1.en",
+      "tool_id": "audiokonverter",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "How to Change Audio File Format: GDPR-Compliant & Free",
+      "keywords": [
+        "change",
+        "audio",
+        "file",
+        "format",
+        "gdpr",
+        "compliant",
+        "free"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/change-audio-file-format/",
+      "content": "Changing an audio file to a different format sounds technical — but it's done in seconds. What's often overlooked: not every online converter is privacy compliant. This guide explains which format is right for which purpose, how conversion works, and what \"GDPR compliant\" means for audio tools.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/en/change-audio-file-format.html"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.anleitung.blog-audiodatei-format-aendern-2.en",
+      "tool_id": "audiokonverter",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "How to Change Audio File Format: GDPR-Compliant & Free: The Most Important Audio Formats at a Glance",
+      "keywords": [
+        "most",
+        "important",
+        "audio",
+        "formats",
+        "glance",
+        "change",
+        "file",
+        "format"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/change-audio-file-format/",
+      "content": "Format\nCompression\nFile Size\nIdeal Use\nMP3 | Lossy | Small | Streaming, podcasts\nWAV | Uncompressed | Very large | Professional editing\nFLAC | Lossless | Medium–large | Archiving, HiFi\nOGG | Lossy | Small | Open-source, web\nAAC / M4A | Lossy | Small | Apple ecosystem, iTunes\nAIFF | Uncompressed | Very large | macOS / Logic Pro",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/en/change-audio-file-format.html"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.anleitung.blog-audiodatei-format-aendern-3.en",
+      "tool_id": "audiokonverter",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "How to Change Audio File Format: GDPR-Compliant & Free: Which Format for Which Purpose?",
+      "keywords": [
+        "format",
+        "purpose",
+        "change",
+        "audio",
+        "file",
+        "gdpr",
+        "compliant",
+        "free"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/change-audio-file-format/",
+      "content": "MP3 — the all-rounder\nMP3 at 192–320 kbps is perfectly adequate for most applications: streaming platforms, podcast uploads, social media, email attachments. Universally compatible with virtually every device.\nWAV — for professional editing\nWAV is the standard format for recording studios and video production. No compression means no quality loss during editing. Downside: very large files (~10× larger than MP3).\nFLAC — lossless compression\nFLAC compresses audio data without any quality loss — about 50% smaller than WAV but identical sound quality. Ideal for archiving and HiFi playback on audiophile systems.\nAAC / M4A — the Apple standard\nAAC is qualitatively better than MP3 at the same bitrate and is the standard for Apple Music, iTunes and podcasts on Apple devices. If your audience is primarily iOS users, AAC is a good choice.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/en/change-audio-file-format.html"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.anleitung.blog-audiodatei-format-aendern-4.en",
+      "tool_id": "audiokonverter",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "How to Change Audio File Format: GDPR-Compliant & Free: Step-by-Step: Change Audio File Format",
+      "keywords": [
+        "step",
+        "change",
+        "audio",
+        "file",
+        "format",
+        "gdpr",
+        "compliant",
+        "free"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/change-audio-file-format/",
+      "content": "Open the Audio Converter\nVisit kodinitools.com/audiokonverter — GDPR compliant, no registration.\nUpload your audio file\nSupported formats include MP3, WAV, OGG, FLAC, AAC, M4A, AIFF and other common formats.\nSelect the target format\nChoose your desired output format from the dropdown menu.\nSet quality / bitrate (optional)\nFor MP3: 192 kbps (good) or 320 kbps (very good). For podcasts: 128 kbps is sufficient.\nConvert & download\nThe file is processed on our secure servers and automatically deleted after download.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/en/change-audio-file-format.html"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.anleitung.blog-audiodatei-format-aendern-5.en",
+      "tool_id": "audiokonverter",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "How to Change Audio File Format: GDPR-Compliant & Free: What Does GDPR-Compliant Mean for Audio Converters?",
+      "keywords": [
+        "gdpr",
+        "compliant",
+        "mean",
+        "audio",
+        "converters",
+        "change",
+        "file",
+        "format"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/change-audio-file-format/",
+      "content": "Many free online converters from outside the EU permanently store your uploaded files or share them with third parties. This is problematic in the EU — especially for files with personal content (voice messages, interviews, meetings).\nGDPR-compliant means specifically:\n- Server location in the EU (or Switzerland with adequacy decision)\n- Uploaded files are automatically deleted after conversion\n- No sharing of files with third-party providers\n- Clear privacy policy stating the retention period\nKodiniTools Audio Converter: All uploaded audio files are automatically deleted from our servers after processing. Server location is in the EU/Switzerland, fully GDPR compliant.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/en/change-audio-file-format.html"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.anleitung.blog-audiodatei-format-aendern-6.en",
+      "tool_id": "audiokonverter",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "How to Change Audio File Format: GDPR-Compliant & Free: Batch Conversion: Convert Multiple Audio Files at Once",
+      "keywords": [
+        "batch",
+        "conversion",
+        "convert",
+        "multiple",
+        "audio",
+        "files",
+        "once",
+        "change"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/change-audio-file-format/",
+      "content": "If you need to convert many files at once — e.g. an entire podcast season from WAV to MP3 — the KodiniTools Audio Converter supports batch processing: upload multiple files, choose the format, convert all at once, and download as a ZIP.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/en/change-audio-file-format.html"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.faq.faq-questions-formats-q.de",
+      "tool_id": "audiokonverter",
+      "lang": "de",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Welche Formate werden unterstützt?",
+      "keywords": [
+        "formate",
+        "werden",
+        "unterstützt"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/",
+      "content": "MP3, WAV, FLAC, OGG, AAC, M4A, OPUS, AIFF und WMA werden unterstützt. Zusätzlich lassen sich WebM-Dateien (z. B. Aufnahmen aus dem Browser) als Quelle in jedes dieser Formate umwandeln.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "c8c8a868b9",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.faq.faq-questions-quality-q.de",
+      "tool_id": "audiokonverter",
+      "lang": "de",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Was bedeutet die Qualitätseinstellung?",
+      "keywords": [
+        "bedeutet",
+        "qualitätseinstellung",
+        "audiokonverter"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/",
+      "content": "Höhere Qualität = besserer Sound, größere Datei.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "c8c8a868b9",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.faq.faq-questions-privacy-q.de",
+      "tool_id": "audiokonverter",
+      "lang": "de",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Sind meine Dateien sicher?",
+      "keywords": [
+        "meine",
+        "dateien",
+        "sicher"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/",
+      "content": "Ja! Kleine Dateien (unter 20 MB) werden direkt in deinem Browser konvertiert und verlassen nie dein Gerät. Größere Dateien werden sicher auf dem Server verarbeitet und nach der Konvertierung automatisch gelöscht.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "c8c8a868b9",
+          "path": "src/locales/de.ts"
+        }
+      ],
+      "review_note": "Text behauptet reine Browser-Verarbeitung; laut Code verarbeitet das Tool teilweise auf dem Server."
+    },
+    {
+      "id": "audiokonverter.faq.faq-questions-batch-q.de",
+      "tool_id": "audiokonverter",
+      "lang": "de",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Kann ich mehrere Dateien gleichzeitig konvertieren?",
+      "keywords": [
+        "mehrere",
+        "dateien",
+        "gleichzeitig",
+        "konvertieren"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/",
+      "content": "Klar! Einfach mehrere Dateien hochladen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "c8c8a868b9",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.faq.faq-questions-formats-q.en",
+      "tool_id": "audiokonverter",
+      "lang": "en",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Which formats are supported?",
+      "keywords": [
+        "formats",
+        "supported",
+        "audiokonverter"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/?lang=en",
+      "content": "MP3, WAV, FLAC, OGG, AAC, M4A, OPUS, AIFF and WMA are supported. WebM files (e.g. browser recordings) can also be used as a source and converted to any of these formats.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "c8c8a868b9",
+          "path": "src/locales/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.faq.faq-questions-quality-q.en",
+      "tool_id": "audiokonverter",
+      "lang": "en",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "What does the quality setting mean?",
+      "keywords": [
+        "quality",
+        "setting",
+        "mean"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/?lang=en",
+      "content": "Higher quality = better sound, larger file.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "c8c8a868b9",
+          "path": "src/locales/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.faq.faq-questions-privacy-q.en",
+      "tool_id": "audiokonverter",
+      "lang": "en",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Are my files safe?",
+      "keywords": [
+        "files",
+        "safe",
+        "audiokonverter"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/?lang=en",
+      "content": "Yes! Small files (under 20 MB) are converted directly in your browser and never leave your device. Larger files are securely processed on our server and automatically deleted after conversion.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "c8c8a868b9",
+          "path": "src/locales/en.ts"
+        }
+      ],
+      "review_note": "Text behauptet reine Browser-Verarbeitung; laut Code verarbeitet das Tool teilweise auf dem Server."
+    },
+    {
+      "id": "audiokonverter.faq.faq-questions-batch-q.en",
+      "tool_id": "audiokonverter",
+      "lang": "en",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Can I convert multiple files at once?",
+      "keywords": [
+        "convert",
+        "multiple",
+        "files",
+        "once"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/?lang=en",
+      "content": "Sure! Just upload multiple files.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "c8c8a868b9",
+          "path": "src/locales/en.ts"
+        }
+      ]
+    }
+  ]
+}

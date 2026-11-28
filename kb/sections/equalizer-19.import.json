@@ -1,0 +1,1923 @@
+{
+  "tool_id": "equalizer-19",
+  "sections": [
+    {
+      "id": "equalizer-19.anleitung.blog-equalizer-19-aufnahme-1.de",
+      "tool_id": "equalizer-19",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Audio aufnehmen im Equalizer: Aufnahmequelle, Einstellungen & Download im 19-Band EQ Pro",
+      "keywords": [
+        "audio",
+        "aufnehmen",
+        "equalizer",
+        "aufnahmequelle",
+        "einstellungen",
+        "download",
+        "band"
+      ],
+      "public_url": "https://kodinitools.com/blog/equalizer-19-aufnahme/",
+      "content": "Equalizer und Kompressor einzustellen ist die eine Hälfte der Arbeit, das Ergebnis als Datei zu behalten die andere. Der KodiniTools 19-Band EQ Pro nimmt deshalb nicht die Originaldatei auf, sondern das fertig bearbeitete Signal: Alles, was Sie hören, landet genau so in der Aufnahme. Als Quelle dient wahlweise die Playlist, ein Mikrofon, ein Line-In oder der Ton Ihres PCs. Dieser Beitrag zeigt, wie Sie die Aufnahmequelle wählen, welche Einstellungen es gibt und wie der Download funktioniert.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/de/equalizer-19-aufnahme.html"
+        }
+      ]
+    },
+    {
+      "id": "equalizer-19.anleitung.blog-equalizer-19-aufnahme-2.de",
+      "tool_id": "equalizer-19",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Audio aufnehmen im Equalizer: Aufnahmequelle, Einstellungen & Download im 19-Band EQ Pro: Was genau aufgenommen wird",
+      "keywords": [
+        "genau",
+        "aufgenommen",
+        "audio",
+        "aufnehmen",
+        "equalizer",
+        "aufnahmequelle",
+        "einstellungen",
+        "download"
+      ],
+      "public_url": "https://kodinitools.com/blog/equalizer-19-aufnahme/",
+      "content": "Der Recorder sitzt am Ende der Verarbeitungskette, direkt hinter Equalizer und Kompressor. Aufgenommen wird also immer das bearbeitete Signal, nie die rohe Quelle. Das hat zwei praktische Folgen: Was Sie während der Aufnahme am Equalizer oder Kompressor ändern, ist ab diesem Moment in der Datei enthalten. Und die Aufnahme läuft ungestört weiter, wenn Sie zwischendurch den Kompressor umgehen, ein anderes Eingabegerät wählen oder von der Playlist auf den Audio-Eingang wechseln.\nDie Aufnahme endet nicht automatisch mit dem Titel, sondern erst, wenn Sie auf Stopp klicken. Pausen zwischen zwei Titeln werden als Stille aufgezeichnet. Eine rote Zeitanzeige in der Player-Leiste zählt die Aufnahmedauer in Minuten und Sekunden mit.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/de/equalizer-19-aufnahme.html"
+        }
+      ]
+    },
+    {
+      "id": "equalizer-19.anleitung.blog-equalizer-19-aufnahme-3.de",
+      "tool_id": "equalizer-19",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Audio aufnehmen im Equalizer: Aufnahmequelle, Einstellungen & Download im 19-Band EQ Pro: Aufnahmequelle wählen: Playlist oder …",
+      "keywords": [
+        "aufnahmequelle",
+        "wählen",
+        "playlist",
+        "audio",
+        "eingang",
+        "aufnehmen",
+        "equalizer",
+        "einstellungen"
+      ],
+      "public_url": "https://kodinitools.com/blog/equalizer-19-aufnahme/",
+      "content": "Die Karte „Eingangsquelle“ links oben entscheidet, welches Signal durch Equalizer, Kompressor und Recorder läuft. Zwei Modi stehen zur Wahl:\nQuelle\nWas aufgenommen wird\nTypischer Einsatz\nPlaylist | Die geladenen Audiodateien, so wie der Player sie abspielt | Vorhandene Titel klanglich anpassen und als neue Datei speichern\nAudio-Eingang: Mikrofon, Line-In, Audio-Interface | Das Live-Signal des gewählten Aufnahmegeräts | Sprache, Instrumente oder einen Plattenspieler direkt mit EQ und Kompressor aufnehmen\nAudio-Eingang: Stereomix oder virtuelles Audiokabel | Die Wiedergabe des Rechners als Eingangssignal | Beliebige Programme bearbeiten, wenn die Bildschirmfreigabe nicht in Frage kommt\nAudio-Eingang: PC-Ton (Systemaudio) | Der Ton eines Browser-Tabs oder des ganzen Bildschirms, per Freigabe-Dialog des Browsers | YouTube, Spotify oder Internetradio live durch den Equalizer schicken und mitschneiden\nPlaylist\nIm Standardmodus liefern die Dateien in der Playlist das Signal. Laden Sie einzelne Titel oder ganze Ordner per Klick oder Drag & Drop, starten Sie die Wiedergabe, und die Aufnahme nimmt den laufenden Titel auf. Mehrere Titel nacheinander ergeben eine zusammenhängende Datei.\nAudio-Eingang\nMit dem Schalter „Audio-Eingang“ wechseln Sie auf ein Live-Signal. Das Dropdown „Gerät“ listet alle Aufnahmegeräte, die Ihr System dem Browser bereitstellt: den Standardeingang, Mikrofone, Line-In, Audio-Interfaces oder den Stereomix. Nach „Eingang starten“ fragt der Browser einmalig nach der Berechtigung, danach erscheinen die Gerätenamen. Ihre Auswahl merkt sich die App für den nächsten Besuch. Die Sprachfilter des Browsers (Echo- und Rauschunterdrückung, automatische Lautstärke) schaltet der Equalizer bewusst ab, damit Musik unverfälscht bleibt; wo möglich wird in Stereo aufgenommen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/de/equalizer-19-aufnahme.html"
+        }
+      ]
+    },
+    {
+      "id": "equalizer-19.anleitung.blog-equalizer-19-aufnahme-4.de",
+      "tool_id": "equalizer-19",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Audio aufnehmen im Equalizer: Aufnahmequelle, Einstellungen & Download im 19-Band EQ Pro: Aufnahmequelle wählen: Playlist oder …",
+      "keywords": [
+        "aufnahmequelle",
+        "wählen",
+        "playlist",
+        "audio",
+        "eingang",
+        "aufnehmen",
+        "equalizer",
+        "einstellungen"
+      ],
+      "public_url": "https://kodinitools.com/blog/equalizer-19-aufnahme/",
+      "content": "Unter „Wiedergabe des PCs“ steht zusätzlich der Eintrag „PC-Ton (Systemaudio)“. Da Browser keine Ausgabegeräte öffnen können, läuft dieser Weg über den Freigabe-Dialog für Bildschirmfreigaben: Wählen Sie dort „Gesamter Bildschirm“ und setzen Sie den Haken „Systemaudio teilen“. Die App verwendet nur den Ton, das Bild wird sofort wieder verworfen. Das funktioniert in Chrome und Edge unter Windows; unter macOS und Linux lässt sich meist nur der Ton eines einzelnen Tabs teilen. Teilen Sie einen Browser-Tab, schaltet der Browser dessen Originalton stumm und Sie hören nur noch die bearbeitete Version, während die App im Vordergrund bleibt.\nMithören: Der Schalter „Mithören“ gibt das bearbeitete Signal auf die Lautsprecher. Bei Mikrofon oder Stereomix ist er standardmässig aus, weil der Ton sonst erneut aufgenommen würde und eine Rückkopplung entsteht. Schalten Sie ihn dort nur mit Kopfhörern ein. Aufnahme und Pegel-Meter arbeiten unabhängig davon, auch ohne Mithören.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/de/equalizer-19-aufnahme.html"
+        }
+      ]
+    },
+    {
+      "id": "equalizer-19.anleitung.blog-equalizer-19-aufnahme-5.de",
+      "tool_id": "equalizer-19",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Audio aufnehmen im Equalizer: Aufnahmequelle, Einstellungen & Download im 19-Band EQ Pro: Einstellungen: Format, Bit-Tiefe und …",
+      "keywords": [
+        "einstellungen",
+        "format",
+        "tiefe",
+        "startverzögerung",
+        "audio",
+        "aufnehmen",
+        "equalizer",
+        "aufnahmequelle"
+      ],
+      "public_url": "https://kodinitools.com/blog/equalizer-19-aufnahme/",
+      "content": "Alle Aufnahme-Einstellungen liegen in der Player-Leiste am unteren Bildschirmrand, rechts neben der Lautstärke. Solange keine Aufnahme läuft, sehen Sie dort die Formatwahl, bei WAV die Bit-Tiefe und das Timer-Symbol für die Startverzögerung.\nWAV oder WebM\nWAV ist unkomprimiert und verlustfrei. Der Equalizer greift die Abtastwerte direkt hinter der Verarbeitungskette ab und schreibt sie ohne verlustbehafteten Zwischenschritt in die Datei, mit der Abtastrate Ihres Audiosystems, in der Regel 44,1 oder 48 kHz. Der Preis ist die Dateigrösse: Eine Minute Stereo belegt bei 44,1 kHz rund 10 MB mit 16 Bit und rund 16 MB mit 24 Bit. WebM nutzt den Opus-Codec und erzeugt bei sehr guter Qualität deutlich kleinere Dateien, ideal für Sprachaufnahmen oder zum schnellen Teilen. Wer am Ende MP3, FLAC oder AAC braucht, wandelt die WAV-Datei anschliessend mit dem Audio-Konverter um.\nBit-Tiefe bei WAV\nEinstellung\nFormat\nWann sinnvoll\n16 | 16 Bit PCM, CD-Qualität | Standard für fertige Titel, kleinste WAV-Datei, überall abspielbar\n24 | 24 Bit PCM, Studio-Qualität | Material, das noch weiterbearbeitet wird, mehr Reserve bei leisen Passagen\n32f | 32 Bit Float, verlustfrei | Exakte Kopie der internen Verarbeitung; Pegel über 0 dBFS werden nicht abgeschnitten, sondern bleiben erhalten\nDie Bit-Tiefe lässt sich auch nach der Aufnahme noch umschalten, solange Sie die Datei noch nicht gespeichert haben: Der Equalizer hält den Mitschnitt intern als Fliesskommawerte vor und wandelt ihn erst beim Speichern in die gewählte Tiefe um. Ihre Wahl bleibt für künftige Aufnahmen gespeichert.\nStartverzögerung\nÜber das Timer-Symbol wählen Sie, ob die Aufnahme sofort oder nach 3, 5 oder 10 Sekunden beginnt. Nach einem Klick auf den Aufnahme-Knopf zählt ein grosser Countdown in der Bildschirmmitte herunter. Die App bleibt dabei bedienbar, Sie können also in Ruhe die Wiedergabe starten oder zum Mikrofon greifen. Abbrechen geht per Schaltfläche, mit einem Klick auf die Sekundenanzeige in der Leiste oder mit der Esc-Taste. Auch diese Einstellung wird gespeichert.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/de/equalizer-19-aufnahme.html"
+        }
+      ]
+    },
+    {
+      "id": "equalizer-19.anleitung.blog-equalizer-19-aufnahme-6.de",
+      "tool_id": "equalizer-19",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Audio aufnehmen im Equalizer: Aufnahmequelle, Einstellungen & Download im 19-Band EQ Pro: Schritt-für-Schritt: Vom Signal zur Datei",
+      "keywords": [
+        "schritt",
+        "signal",
+        "datei",
+        "audio",
+        "aufnehmen",
+        "equalizer",
+        "aufnahmequelle",
+        "einstellungen"
+      ],
+      "public_url": "https://kodinitools.com/blog/equalizer-19-aufnahme/",
+      "content": "19-Band EQ Pro öffnen\nBesuchen Sie kodinitools.com/equaliser19 – kostenlos, keine Registrierung.\nAufnahmequelle festlegen\nEntweder Titel in die Playlist laden oder in der Karte „Eingangsquelle“ auf „Audio-Eingang“ wechseln, ein Gerät wählen und „Eingang starten“ klicken. Das Live-Abzeichen in der Karte und der Eintrag „Live-Eingang“ in der Player-Leiste zeigen, dass das Signal anliegt.\nKlang einstellen\nPreset wählen, Bänder nachjustieren, bei Bedarf den Kompressor aktivieren. Das Pegel-Meter zeigt Eingang und Ausgang in dBFS; der Ausgangspegel sollte unter 0 dBFS bleiben, damit die Aufnahme nicht übersteuert.\nFormat und Verzögerung wählen\nIn der Player-Leiste WAV oder WebM anklicken, bei WAV die Bit-Tiefe setzen und über das Timer-Symbol die Startverzögerung festlegen.\nAufnahme starten\nAuf den roten Aufnahme-Knopf klicken. Läuft ein Countdown, beginnt die Aufnahme bei null. Bei der Playlist jetzt die Wiedergabe starten; die Zeitanzeige zählt die Dauer mit.\nStoppen und herunterladen\nMit dem Stopp-Knopf beenden. Anschliessend erscheinen der grüne Download-Knopf und „Neue Aufnahme“. Download öffnet den Dialog „Aufnahme herunterladen“ mit dem Feld für den Dateinamen; die Endung .wav oder .webm wird automatisch angehängt.\nSpeichern\nIn Chrome und Edge am Desktop öffnet „Speichern“ den Systemdialog, in dem Sie den Zielordner wählen. Andere Browser legen die Datei im Standard-Download-Ordner ab. Nach dem Speichern ist der Aufnahme-Knopf wieder frei für die nächste Aufnahme.\nTipp: Brechen Sie den Systemdialog ab, bleibt die Aufnahme erhalten und Sie können den Download erneut starten. Erst „Neue Aufnahme“ verwirft den Mitschnitt. Dieser Weg ist auch nötig, wenn Sie nach einer Aufnahme das Format wechseln möchten.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/de/equalizer-19-aufnahme.html"
+        }
+      ]
+    },
+    {
+      "id": "equalizer-19.anleitung.blog-equalizer-19-aufnahme-7.de",
+      "tool_id": "equalizer-19",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Audio aufnehmen im Equalizer: Aufnahmequelle, Einstellungen & Download im 19-Band EQ Pro: Typische Anwendungsfälle",
+      "keywords": [
+        "typische",
+        "anwendungsfälle",
+        "audio",
+        "aufnehmen",
+        "equalizer",
+        "aufnahmequelle",
+        "einstellungen",
+        "download"
+      ],
+      "public_url": "https://kodinitools.com/blog/equalizer-19-aufnahme/",
+      "content": "- Podcast-Folge nachbearbeiten: Datei in die Playlist, Preset Podcast, Kompressor Vocal, als WAV mit 16 Bit aufnehmen und als fertige Version speichern.\n- Plattenspieler oder Kassette digitalisieren: Line-In als Eingang, Rumpeln unter 45 Hz absenken, WAV mit 24 Bit für die spätere Bearbeitung.\n- Internetradio oder Stream mitschneiden: PC-Ton als Eingang, Bildschirm mit Systemaudio teilen, Equalizer nach Geschmack, WebM für kleine Dateien.\n- Sprachaufnahme mit Countdown: Mikrofon als Eingang, Mithören aus, 5 Sekunden Verzögerung, damit der Mausklick nicht in der Aufnahme landet.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/de/equalizer-19-aufnahme.html"
+        }
+      ]
+    },
+    {
+      "id": "equalizer-19.anleitung.blog-equalizer-19-aufnahme-8.de",
+      "tool_id": "equalizer-19",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Audio aufnehmen im Equalizer: Aufnahmequelle, Einstellungen & Download im 19-Band EQ Pro: Wenn etwas nicht klappt",
+      "keywords": [
+        "etwas",
+        "klappt",
+        "audio",
+        "aufnehmen",
+        "equalizer",
+        "aufnahmequelle",
+        "einstellungen",
+        "download"
+      ],
+      "public_url": "https://kodinitools.com/blog/equalizer-19-aufnahme/",
+      "content": "- Die Aufnahme ist leer oder still: Bei der Playlist muss ein Titel laufen, beim Audio-Eingang muss der Eingang gestartet sein. Das Pegel-Meter zeigt, ob Signal anliegt.\n- Es pfeift oder hallt: Rückkopplung durch Mithören bei Mikrofon oder Stereomix über Lautsprecher. Mithören ausschalten oder Kopfhörer nutzen.\n- Beim PC-Ton kommt kein Ton an: Im Freigabe-Dialog war „Systemaudio teilen“ nicht angehakt, oder es wurde ein Fenster statt des ganzen Bildschirms gewählt. Freigabe beenden und erneut starten.\n- Der Browser blockiert das Mikrofon: Zugriff in den Datenschutz-Einstellungen des Betriebssystems freigeben, danach „Eingang starten“ wiederholen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/de/equalizer-19-aufnahme.html"
+        }
+      ]
+    },
+    {
+      "id": "equalizer-19.anleitung.blog-equalizer-19-aufnahme-9.de",
+      "tool_id": "equalizer-19",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Audio aufnehmen im Equalizer: Aufnahmequelle, Einstellungen & Download im 19-Band EQ Pro: Datenschutz: Die Aufnahme bleibt auf Ihrem Gerät",
+      "keywords": [
+        "datenschutz",
+        "aufnahme",
+        "bleibt",
+        "ihrem",
+        "gerät",
+        "audio",
+        "aufnehmen",
+        "equalizer"
+      ],
+      "public_url": "https://kodinitools.com/blog/equalizer-19-aufnahme/",
+      "content": "Die Aufnahme entsteht vollständig im Browser über die Web Audio API. Weder die Quelldateien noch der Mitschnitt werden auf einen Server übertragen; das gilt auch für Mikrofon- und Systemaudio-Signale. Die Datei existiert nur dort, wo Sie sie speichern.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/de/equalizer-19-aufnahme.html"
+        }
+      ]
+    },
+    {
+      "id": "equalizer-19.anleitung.blog-equalizer-19-band-1.de",
+      "tool_id": "equalizer-19",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Equalizer online: 19-Band EQ mit Kompressor kostenlos im Browser nutzen",
+      "keywords": [
+        "equalizer",
+        "online",
+        "band",
+        "kompressor",
+        "kostenlos",
+        "browser",
+        "nutzen"
+      ],
+      "public_url": "https://kodinitools.com/blog/equalizer-19-band/",
+      "content": "Zu wenig Bass, zu scharfe Höhen, ein Podcast, der dumpf klingt – oft fehlt nur eine gezielte Frequenzkorrektur. Der KodiniTools 19-Band EQ Pro bringt einen vollwertigen Equalizer samt Kompressor in den Browser. Sie laden Ihre Audiodatei, hören die Änderungen in Echtzeit und exportieren das Ergebnis direkt als WAV oder WebM. Ohne Installation, ohne Upload.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/de/equalizer-19-band.html"
+        }
+      ]
+    },
+    {
+      "id": "equalizer-19.anleitung.blog-equalizer-19-band-2.de",
+      "tool_id": "equalizer-19",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Equalizer online: 19-Band EQ mit Kompressor kostenlos im Browser nutzen: Was ein 19-Band Equalizer anders macht",
+      "keywords": [
+        "band",
+        "equalizer",
+        "anders",
+        "macht",
+        "online",
+        "kompressor",
+        "kostenlos",
+        "browser"
+      ],
+      "public_url": "https://kodinitools.com/blog/equalizer-19-band/",
+      "content": "Einfache Equalizer bieten drei bis fünf Regler: Bass, Mitten, Höhen. Das reicht für grobe Korrekturen, nicht aber für gezielte Eingriffe. Der 19-Band EQ Pro teilt das hörbare Spektrum von 20 Hz bis 20 kHz in 19 schmale Bänder auf. So lässt sich ein dröhnender Bereich bei 135 Hz absenken, ohne den Tiefbass zu verlieren, oder die Sprachverständlichkeit um 2 bis 3 kHz anheben, ohne dass Zischlaute schärfer werden.\nBereich\nBänder\nWirkung\nTiefbass | 20, 30, 45 Hz | Druck und Fundament, spürbar statt hörbar\nBass | 63, 90, 135 Hz | Wärme, Kick, Bassgitarre – hier entsteht oft Dröhnen\nTiefe Mitten | 200, 300, 450 Hz | Körper von Stimmen und Instrumenten, zu viel klingt matschig\nMitten | 630, 900 Hz, 1.4 kHz | Präsenz, nasaler Charakter bei Überbetonung\nHohe Mitten | 2, 3, 4.5 kHz | Sprachverständlichkeit, Attack von Drums\nHöhen | 6.3, 9, 13.5, 20 kHz | Brillanz, Luft, Zischlaute bei Übertreibung",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/de/equalizer-19-band.html"
+        }
+      ]
+    },
+    {
+      "id": "equalizer-19.anleitung.blog-equalizer-19-band-3.de",
+      "tool_id": "equalizer-19",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Equalizer online: 19-Band EQ mit Kompressor kostenlos im Browser nutzen: Presets als Ausgangspunkt",
+      "keywords": [
+        "presets",
+        "ausgangspunkt",
+        "equalizer",
+        "online",
+        "band",
+        "kompressor",
+        "kostenlos",
+        "browser"
+      ],
+      "public_url": "https://kodinitools.com/blog/equalizer-19-band/",
+      "content": "Wer nicht bei null anfangen möchte, wählt ein Preset aus dem Dropdown, etwa Rock, und passt von dort aus einzelne Bänder an. Eigene Einstellungen lassen sich speichern und mit einem Klick zurücksetzen. Für den Kompressor gibt es zusätzlich fertige Vorlagen in vier Gruppen:\n- Basis: Gentle, Medium, Heavy – von sanfter Glättung bis kräftiger Verdichtung.\n- Genre: Rock, Pop, Electro, Jazz, Hip-Hop, Classical.\n- Instrument: Vocal, Drums, Bass, Podcast.\n- Mastering: Master und Limiter für den letzten Schliff.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/de/equalizer-19-band.html"
+        }
+      ]
+    },
+    {
+      "id": "equalizer-19.anleitung.blog-equalizer-19-band-4.de",
+      "tool_id": "equalizer-19",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Equalizer online: 19-Band EQ mit Kompressor kostenlos im Browser nutzen: Der Kompressor: gleichmässige Lautstärke ohne Pumpen",
+      "keywords": [
+        "kompressor",
+        "gleichmässige",
+        "lautstärke",
+        "ohne",
+        "pumpen",
+        "equalizer",
+        "online",
+        "band"
+      ],
+      "public_url": "https://kodinitools.com/blog/equalizer-19-band/",
+      "content": "Ein Kompressor senkt laute Passagen ab und lässt leise Stellen stehen. Das Ergebnis wirkt dichter und lauter, ohne zu übersteuern. Der 19-Band EQ Pro bietet die fünf klassischen Parameter:\n- Schwelle (Threshold): Ab welchem Pegel der Kompressor eingreift, z.B. -30 dB.\n- Verhältnis (Ratio): Wie stark reduziert wird. 4:1 ist ein guter Allround-Wert.\n- Knee: Wie weich der Übergang in die Kompression ausfällt.\n- Attack: Wie schnell der Kompressor reagiert. Kurze Werte wie 3 ms fangen Transienten ab.\n- Release: Wie schnell er wieder loslässt, etwa 250 ms für Musik.\nDas Pegelmeter zeigt Eingang und Ausgang in dBFS nebeneinander. So sehen Sie sofort, wie viel der Kompressor tatsächlich abfängt, und ob das Signal noch Reserven nach oben hat.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/de/equalizer-19-band.html"
+        }
+      ]
+    },
+    {
+      "id": "equalizer-19.anleitung.blog-equalizer-19-band-5.de",
+      "tool_id": "equalizer-19",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Equalizer online: 19-Band EQ mit Kompressor kostenlos im Browser nutzen: Schritt-für-Schritt: Audio mit dem Equalizer bearbeiten",
+      "keywords": [
+        "schritt",
+        "audio",
+        "equalizer",
+        "bearbeiten",
+        "online",
+        "band",
+        "kompressor",
+        "kostenlos"
+      ],
+      "public_url": "https://kodinitools.com/blog/equalizer-19-band/",
+      "content": "19-Band EQ Pro öffnen\nBesuchen Sie kodinitools.com/equaliser19 – kostenlos, keine Registrierung.\nAudiodateien in die Playlist laden\nEinzelne Dateien oder mehrere Tracks hinzufügen. Die Playlist links zeigt Name, Grösse und Reihenfolge, per Tastatur springen Sie mit N und P zwischen den Titeln.\nPreset wählen und Bänder anpassen\nTitel abspielen, Preset auswählen und einzelne Regler nachjustieren. Jede Änderung ist sofort hörbar, die Spektrumanzeige darunter zeigt, wo im Frequenzbereich gerade Energie liegt.\nKompressor einschalten (optional)\nÜber den Schalter rechts oben aktivieren, ein Preset wählen oder Schwelle, Verhältnis, Attack und Release manuell setzen. Das Pegelmeter kontrolliert das Ergebnis.\nAufnehmen und exportieren\nFormat WAV oder WebM in der Leiste unten wählen, Aufnahme starten und den Track abspielen. Die bearbeitete Version wird direkt als Datei gespeichert.\nTipp: Weniger ist mehr. Absenken wirkt meist natürlicher als Anheben. Wenn eine Stimme dumpf klingt, senken Sie zuerst den Bereich um 200 bis 450 Hz leicht ab, statt die Höhen stark zu verstärken.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/de/equalizer-19-band.html"
+        }
+      ]
+    },
+    {
+      "id": "equalizer-19.anleitung.blog-equalizer-19-band-6.de",
+      "tool_id": "equalizer-19",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Equalizer online: 19-Band EQ mit Kompressor kostenlos im Browser nutzen: Typische Anwendungsfälle",
+      "keywords": [
+        "typische",
+        "anwendungsfälle",
+        "equalizer",
+        "online",
+        "band",
+        "kompressor",
+        "kostenlos",
+        "browser"
+      ],
+      "public_url": "https://kodinitools.com/blog/equalizer-19-band/",
+      "content": "- Podcast-Nachbearbeitung: Preset Podcast, leichte Anhebung bei 2 bis 3 kHz, Kompressor Medium – die Stimme sitzt vorne und bleibt gleichmässig laut.\n- Musik für Kopfhörer: Etwas mehr Tiefbass bei 45 bis 63 Hz, Höhen bei 9 bis 13.5 kHz für Brillanz.\n- Alte Aufnahmen auffrischen: Rauschen im Bereich über 13.5 kHz absenken, Mitten anheben, Limiter als letzten Schritt.\n- Lautstärke angleichen: Kompressor Master oder Limiter, um mehrere Tracks auf ein ähnliches Niveau zu bringen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/de/equalizer-19-band.html"
+        }
+      ]
+    },
+    {
+      "id": "equalizer-19.anleitung.blog-equalizer-19-band-7.de",
+      "tool_id": "equalizer-19",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Equalizer online: 19-Band EQ mit Kompressor kostenlos im Browser nutzen: Datenschutz: Alles bleibt im Browser",
+      "keywords": [
+        "datenschutz",
+        "alles",
+        "bleibt",
+        "browser",
+        "equalizer",
+        "online",
+        "band",
+        "kompressor"
+      ],
+      "public_url": "https://kodinitools.com/blog/equalizer-19-band/",
+      "content": "Der Equalizer verarbeitet Audio vollständig lokal mit der Web Audio API Ihres Browsers. Es wird keine Datei auf einen Server geladen, auch nicht beim Export. Das macht das Tool auch für unveröffentlichte Aufnahmen und vertrauliche Interviews geeignet.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/de/equalizer-19-band.html"
+        }
+      ]
+    },
+    {
+      "id": "equalizer-19.anleitung.blog-equalizer-19-band-1.en",
+      "tool_id": "equalizer-19",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Online Equalizer: Use a 19-Band EQ with Compressor Free in Your Browser",
+      "keywords": [
+        "online",
+        "equalizer",
+        "band",
+        "compressor",
+        "free",
+        "browser"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/19-band-equalizer/",
+      "content": "Too little bass, harsh highs, a podcast that sounds muffled — often all it takes is a targeted frequency correction. The KodiniTools 19-Band EQ Pro brings a full equalizer with compressor into your browser. Load your audio file, hear the changes in real time, and export the result directly as WAV or WebM. No installation, no upload.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/en/19-band-equalizer.html"
+        }
+      ]
+    },
+    {
+      "id": "equalizer-19.anleitung.blog-equalizer-19-band-2.en",
+      "tool_id": "equalizer-19",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Online Equalizer: Use a 19-Band EQ with Compressor Free in Your Browser: What Makes a 19-Band Equalizer Different",
+      "keywords": [
+        "makes",
+        "band",
+        "equalizer",
+        "different",
+        "online",
+        "compressor",
+        "free",
+        "browser"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/19-band-equalizer/",
+      "content": "Simple equalizers offer three to five controls: bass, mids, treble. That is enough for rough corrections, but not for targeted work. The 19-Band EQ Pro splits the audible spectrum from 20 Hz to 20 kHz into 19 narrow bands. You can tame a boomy area at 135 Hz without losing the sub-bass, or lift speech intelligibility around 2 to 3 kHz without making sibilants sharper.\nRange\nBands\nEffect\nSub-bass | 20, 30, 45 Hz | Weight and foundation, felt rather than heard\nBass | 63, 90, 135 Hz | Warmth, kick, bass guitar — boominess often lives here\nLow mids | 200, 300, 450 Hz | Body of voices and instruments, too much sounds muddy\nMids | 630, 900 Hz, 1.4 kHz | Presence, nasal character when overdone\nHigh mids | 2, 3, 4.5 kHz | Speech intelligibility, drum attack\nTreble | 6.3, 9, 13.5, 20 kHz | Brilliance, air, sibilance when exaggerated",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/en/19-band-equalizer.html"
+        }
+      ]
+    },
+    {
+      "id": "equalizer-19.anleitung.blog-equalizer-19-band-3.en",
+      "tool_id": "equalizer-19",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Online Equalizer: Use a 19-Band EQ with Compressor Free in Your Browser: Presets as a Starting Point",
+      "keywords": [
+        "presets",
+        "starting",
+        "point",
+        "online",
+        "equalizer",
+        "band",
+        "compressor",
+        "free"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/19-band-equalizer/",
+      "content": "If you do not want to start from scratch, pick a preset from the dropdown, such as Rock, and fine-tune individual bands from there. Your own settings can be saved and reset with one click. The compressor comes with ready-made templates in four groups:\n- Basic: Gentle, Medium, Heavy — from soft smoothing to strong densification.\n- Genre: Rock, Pop, Electro, Jazz, Hip-Hop, Classical.\n- Instrument: Vocal, Drums, Bass, Podcast.\n- Mastering: Master and Limiter for the final polish.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/en/19-band-equalizer.html"
+        }
+      ]
+    },
+    {
+      "id": "equalizer-19.anleitung.blog-equalizer-19-band-4.en",
+      "tool_id": "equalizer-19",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Online Equalizer: Use a 19-Band EQ with Compressor Free in Your Browser: The Compressor: Even Loudness Without Pumping",
+      "keywords": [
+        "compressor",
+        "even",
+        "loudness",
+        "without",
+        "pumping",
+        "online",
+        "equalizer",
+        "band"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/19-band-equalizer/",
+      "content": "A compressor lowers loud passages and leaves quiet parts alone. The result sounds denser and louder without clipping. The 19-Band EQ Pro offers the five classic parameters:\n- Threshold: the level at which the compressor starts working, e.g. -30 dB.\n- Ratio: how much the signal is reduced. 4:1 is a solid all-round value.\n- Knee: how soft the transition into compression is.\n- Attack: how fast the compressor reacts. Short values like 3 ms catch transients.\n- Release: how fast it lets go again, around 250 ms for music.\nThe level meter shows input and output side by side in dBFS. You can see immediately how much the compressor is actually catching, and whether the signal still has headroom.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/en/19-band-equalizer.html"
+        }
+      ]
+    },
+    {
+      "id": "equalizer-19.anleitung.blog-equalizer-19-band-5.en",
+      "tool_id": "equalizer-19",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Online Equalizer: Use a 19-Band EQ with Compressor Free in Your Browser: Step by Step: Editing Audio with the Equalizer",
+      "keywords": [
+        "step",
+        "editing",
+        "audio",
+        "equalizer",
+        "online",
+        "band",
+        "compressor",
+        "free"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/19-band-equalizer/",
+      "content": "Open the 19-Band EQ Pro\nGo to kodinitools.com/equaliser19 — free, no registration.\nLoad audio files into the playlist\nAdd single files or several tracks. The playlist on the left shows name, size and order; use N and P on the keyboard to jump between tracks.\nChoose a preset and adjust the bands\nPlay the track, select a preset and fine-tune individual sliders. Every change is audible instantly, and the spectrum display below shows where the energy sits in the frequency range.\nEnable the compressor (optional)\nSwitch it on at the top right, pick a preset or set threshold, ratio, attack and release manually. The level meter keeps the result in check.\nRecord and export\nChoose WAV or WebM in the bar at the bottom, start recording and play the track. The processed version is saved directly as a file.\nTip: less is more. Cutting usually sounds more natural than boosting. If a voice sounds muffled, first gently lower the range around 200 to 450 Hz instead of boosting the highs heavily.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/en/19-band-equalizer.html"
+        }
+      ]
+    },
+    {
+      "id": "equalizer-19.anleitung.blog-equalizer-19-band-6.en",
+      "tool_id": "equalizer-19",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Online Equalizer: Use a 19-Band EQ with Compressor Free in Your Browser: Typical Use Cases",
+      "keywords": [
+        "typical",
+        "cases",
+        "online",
+        "equalizer",
+        "band",
+        "compressor",
+        "free",
+        "browser"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/19-band-equalizer/",
+      "content": "- Podcast post-production: Podcast preset, a slight lift at 2 to 3 kHz, compressor Medium — the voice sits up front and stays evenly loud.\n- Music for headphones: a bit more sub-bass at 45 to 63 Hz, highs at 9 to 13.5 kHz for brilliance.\n- Refreshing old recordings: reduce noise above 13.5 kHz, lift the mids, Limiter as the final step.\n- Matching loudness: compressor Master or Limiter to bring several tracks to a similar level.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/en/19-band-equalizer.html"
+        }
+      ]
+    },
+    {
+      "id": "equalizer-19.anleitung.blog-equalizer-19-band-7.en",
+      "tool_id": "equalizer-19",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Online Equalizer: Use a 19-Band EQ with Compressor Free in Your Browser: Privacy: Everything Stays in Your Browser",
+      "keywords": [
+        "privacy",
+        "everything",
+        "stays",
+        "browser",
+        "online",
+        "equalizer",
+        "band",
+        "compressor"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/19-band-equalizer/",
+      "content": "The equalizer processes audio entirely locally using your browser's Web Audio API. No file is uploaded to a server, not even for export. That makes the tool suitable for unreleased recordings and confidential interviews.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/en/19-band-equalizer.html"
+        }
+      ]
+    },
+    {
+      "id": "equalizer-19.anleitung.blog-equalizer-19-aufnahme-1.en",
+      "tool_id": "equalizer-19",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Record Audio in the Equalizer: Recording Source, Settings & Download in the 19-Band EQ Pro",
+      "keywords": [
+        "record",
+        "audio",
+        "equalizer",
+        "recording",
+        "source",
+        "settings",
+        "download",
+        "band"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/equalizer-19-recording/",
+      "content": "Dialing in the equalizer and compressor is one half of the job; keeping the result as a file is the other. That is why the KodiniTools 19-Band EQ Pro does not record the original file but the fully processed signal: whatever you hear ends up in the recording exactly like that. The source can be the playlist, a microphone, a line-in or your PC's own sound. This guide shows how to choose the recording source, which settings are available and how the download works.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/en/equalizer-19-recording.html"
+        }
+      ]
+    },
+    {
+      "id": "equalizer-19.anleitung.blog-equalizer-19-aufnahme-2.en",
+      "tool_id": "equalizer-19",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Record Audio in the Equalizer: Recording Source, Settings & Download in the 19-Band EQ Pro: What Exactly Gets Recorded",
+      "keywords": [
+        "exactly",
+        "gets",
+        "recorded",
+        "record",
+        "audio",
+        "equalizer",
+        "recording",
+        "source"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/equalizer-19-recording/",
+      "content": "The recorder sits at the end of the processing chain, right behind the equalizer and compressor. So the recording always contains the processed signal, never the raw source. Two practical consequences: whatever you change on the equalizer or compressor while recording is captured from that moment on. And the recording keeps running undisturbed if you bypass the compressor in between, pick a different input device or switch from the playlist to the audio input.\nRecording does not stop automatically at the end of a track; it runs until you click stop. Gaps between two tracks are recorded as silence. A red time display in the player bar counts the recording time in minutes and seconds.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/en/equalizer-19-recording.html"
+        }
+      ]
+    },
+    {
+      "id": "equalizer-19.anleitung.blog-equalizer-19-aufnahme-3.en",
+      "tool_id": "equalizer-19",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Record Audio in the Equalizer: Recording Source, Settings & Download in the 19-Band EQ Pro: Choosing the Recording Source: Playlist or …",
+      "keywords": [
+        "choosing",
+        "recording",
+        "source",
+        "playlist",
+        "audio",
+        "input",
+        "record",
+        "equalizer"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/equalizer-19-recording/",
+      "content": "The “Input source” card at the top left decides which signal runs through equalizer, compressor and recorder. Two modes are available:\nSource\nWhat is recorded\nTypical use\nPlaylist | The loaded audio files, exactly as the player plays them | Shape existing tracks and save them as a new file\nAudio input: microphone, line-in, audio interface | The live signal of the selected recording device | Record speech, instruments or a turntable straight through EQ and compressor\nAudio input: Stereo Mix or virtual audio cable | The computer's playback as an input signal | Process any application when screen sharing is not an option\nAudio input: PC audio (system audio) | The sound of a browser tab or the entire screen, via the browser's share dialog | Send YouTube, Spotify or online radio live through the equalizer and capture it\nPlaylist\nIn the default mode the files in the playlist supply the signal. Load single tracks or whole folders by click or drag & drop, start playback, and the recording captures the running track. Several tracks in a row end up in one continuous file.\nAudio Input\nThe “Audio input” switch changes to a live signal. The “Device” dropdown lists every recording device your system offers to the browser: the system default input, microphones, line-in, audio interfaces or Stereo Mix. After “Start input” the browser asks for permission once; the device names appear after that. The app remembers your choice for the next visit. The equalizer deliberately switches off the browser's voice filters (echo and noise suppression, automatic gain) so music stays unaltered, and records in stereo wherever possible.\nUnder “PC playback” there is the additional entry “PC audio (system audio)”. Since browsers cannot open output devices, this path goes through the screen-sharing dialog: choose “Entire screen” there and tick “Share system audio”. The app only uses the sound; the picture is discarded immediately. This works in Chrome and Edge on Windows; on macOS and Linux usually only the sound of a single tab can be shared. If you share a browser tab, the browser mutes that tab's original sound and you hear only the processed version, while the app stays in front.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/en/equalizer-19-recording.html"
+        }
+      ]
+    },
+    {
+      "id": "equalizer-19.anleitung.blog-equalizer-19-aufnahme-4.en",
+      "tool_id": "equalizer-19",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Record Audio in the Equalizer: Recording Source, Settings & Download in the 19-Band EQ Pro: Choosing the Recording Source: Playlist or …",
+      "keywords": [
+        "choosing",
+        "recording",
+        "source",
+        "playlist",
+        "audio",
+        "input",
+        "record",
+        "equalizer"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/equalizer-19-recording/",
+      "content": "Monitor: the “Monitor” switch sends the processed signal to your speakers. With a microphone or Stereo Mix it is off by default, because the sound would otherwise be captured again and cause feedback. Only enable it there with headphones. Recording and level meter work independently of it, even without monitoring.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/en/equalizer-19-recording.html"
+        }
+      ]
+    },
+    {
+      "id": "equalizer-19.anleitung.blog-equalizer-19-aufnahme-5.en",
+      "tool_id": "equalizer-19",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Record Audio in the Equalizer: Recording Source, Settings & Download in the 19-Band EQ Pro: Settings: Format, Bit Depth and Start Delay",
+      "keywords": [
+        "settings",
+        "format",
+        "depth",
+        "start",
+        "delay",
+        "record",
+        "audio",
+        "equalizer"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/equalizer-19-recording/",
+      "content": "All recording settings live in the player bar at the bottom of the screen, to the right of the volume control. As long as no recording is running you see the format toggle there, the bit depth for WAV, and the timer icon for the start delay.\nWAV or WebM\nWAV is uncompressed and lossless. The equalizer taps the samples right behind the processing chain and writes them to the file without any lossy intermediate step, at the sample rate of your audio system, usually 44.1 or 48 kHz. The price is file size: one minute of stereo at 44.1 kHz takes about 10 MB at 16-bit and about 16 MB at 24-bit. WebM uses the Opus codec and produces much smaller files at very good quality, ideal for voice recordings or quick sharing. If you need MP3, FLAC or AAC in the end, convert the WAV file afterwards with the Audio Converter .\nWAV Bit Depth\nSetting\nFormat\nWhen to use\n16 | 16-bit PCM, CD quality | Standard for finished tracks, smallest WAV file, plays everywhere\n24 | 24-bit PCM, studio quality | Material that will be edited further, more headroom in quiet passages\n32f | 32-bit float, lossless | Exact copy of the internal processing; levels above 0 dBFS are not clipped but preserved\nThe bit depth can still be changed after recording, as long as you have not saved the file yet: the equalizer keeps the take internally as floating-point values and converts it to the chosen depth only when saving. Your choice is remembered for future recordings.\nStart Delay\nVia the timer icon you choose whether recording starts instantly or after 3, 5 or 10 seconds. After clicking the record button, a large countdown runs in the middle of the screen. The app stays usable, so you can calmly start playback or reach for the microphone. Cancel with the button, a click on the seconds display in the bar or the Esc key. This setting is remembered too.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/en/equalizer-19-recording.html"
+        }
+      ]
+    },
+    {
+      "id": "equalizer-19.anleitung.blog-equalizer-19-aufnahme-6.en",
+      "tool_id": "equalizer-19",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Record Audio in the Equalizer: Recording Source, Settings & Download in the 19-Band EQ Pro: Step by Step: From Signal to File",
+      "keywords": [
+        "step",
+        "signal",
+        "file",
+        "record",
+        "audio",
+        "equalizer",
+        "recording",
+        "source"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/equalizer-19-recording/",
+      "content": "Open the 19-Band EQ Pro\nGo to kodinitools.com/equaliser19 — free, no registration.\nSet the recording source\nEither load tracks into the playlist, or switch to “Audio input” in the “Input source” card, pick a device and click “Start input”. The live badge in the card and the “Live input” entry in the player bar show that the signal is present.\nShape the sound\nChoose a preset, fine-tune the bands and enable the compressor if needed. The level meter shows input and output in dBFS; keep the output below 0 dBFS so the recording does not clip.\nChoose format and delay\nClick WAV or WebM in the player bar, set the bit depth for WAV, and pick the start delay via the timer icon.\nStart recording\nClick the red record button. If a countdown is running, recording begins at zero. With the playlist, start playback now; the time display counts the duration.\nStop and download\nEnd with the stop button. The green download button and “New recording” then appear. Download opens the “Download recording” dialog with the file name field; the .wav or .webm extension is added automatically.\nSave\nIn Chrome and Edge on desktop, “Save” opens the system dialog where you choose the target folder. Other browsers put the file into the default download folder. After saving, the record button is free again for the next take.\nTip: if you cancel the system dialog, the recording is kept and you can start the download again. Only “New recording” discards the take. That is also the way to go if you want to switch the format after a recording.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/en/equalizer-19-recording.html"
+        }
+      ]
+    },
+    {
+      "id": "equalizer-19.anleitung.blog-equalizer-19-aufnahme-7.en",
+      "tool_id": "equalizer-19",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Record Audio in the Equalizer: Recording Source, Settings & Download in the 19-Band EQ Pro: Typical Use Cases",
+      "keywords": [
+        "typical",
+        "cases",
+        "record",
+        "audio",
+        "equalizer",
+        "recording",
+        "source",
+        "settings"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/equalizer-19-recording/",
+      "content": "- Polishing a podcast episode: file into the playlist, Podcast preset, compressor Vocal, record as 16-bit WAV and save it as the final version.\n- Digitizing vinyl or cassette: line-in as the input, cut rumble below 45 Hz, 24-bit WAV for later editing.\n- Capturing online radio or a stream: PC audio as the input, share the screen with system audio, equalizer to taste, WebM for small files.\n- Voice recording with countdown: microphone as the input, monitoring off, 5 seconds delay so the mouse click does not end up in the recording.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/en/equalizer-19-recording.html"
+        }
+      ]
+    },
+    {
+      "id": "equalizer-19.anleitung.blog-equalizer-19-aufnahme-8.en",
+      "tool_id": "equalizer-19",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Record Audio in the Equalizer: Recording Source, Settings & Download in the 19-Band EQ Pro: If Something Does Not Work",
+      "keywords": [
+        "something",
+        "work",
+        "record",
+        "audio",
+        "equalizer",
+        "recording",
+        "source",
+        "settings"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/equalizer-19-recording/",
+      "content": "- The recording is empty or silent: with the playlist a track has to be playing, with the audio input the input has to be started. The level meter shows whether a signal is present.\n- It whistles or echoes: feedback from monitoring with a microphone or Stereo Mix over speakers. Switch monitoring off or use headphones.\n- No sound arrives with PC audio: “Share system audio” was not ticked in the share dialog, or a window was chosen instead of the entire screen. Stop sharing and start again.\n- The browser blocks the microphone: allow access in your operating system's privacy settings, then repeat “Start input”.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/en/equalizer-19-recording.html"
+        }
+      ]
+    },
+    {
+      "id": "equalizer-19.anleitung.blog-equalizer-19-aufnahme-9.en",
+      "tool_id": "equalizer-19",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Record Audio in the Equalizer: Recording Source, Settings & Download in the 19-Band EQ Pro: Privacy: The Recording Stays on Your Device",
+      "keywords": [
+        "privacy",
+        "recording",
+        "stays",
+        "device",
+        "record",
+        "audio",
+        "equalizer",
+        "source"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/equalizer-19-recording/",
+      "content": "The recording is created entirely in your browser using the Web Audio API. Neither the source files nor the take are sent to a server; that also applies to microphone and system audio signals. The file exists only where you save it.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/en/equalizer-19-recording.html"
+        }
+      ]
+    },
+    {
+      "id": "equalizer-19.faq.faq-q1.de",
+      "tool_id": "equalizer-19",
+      "lang": "de",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Was ist Equalizer 19?",
+      "keywords": [
+        "equalizer",
+        "equalizer 19",
+        "equaliser19"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/",
+      "content": "Equalizer 19 ist eine professionelle Audio-Processing-Anwendung, die vollständig im Browser läuft. Sie bietet einen 19-Band parametrischen Equalizer, einen Dynamics Processor und Aufnahmefunktionen - alles ohne Installation oder Plugins.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "3b0da9904e",
+          "path": "src/i18n/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "equalizer-19.faq.faq-q2.de",
+      "tool_id": "equalizer-19",
+      "lang": "de",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Ist die Nutzung kostenlos?",
+      "keywords": [
+        "nutzung",
+        "kostenlos",
+        "equalizer 19"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/",
+      "content": "Ja, Equalizer 19 ist vollkommen kostenlos nutzbar. Es gibt keine versteckten Kosten, keine Registrierung erforderlich und keine Werbung.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "3b0da9904e",
+          "path": "src/i18n/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "equalizer-19.faq.faq-q3.de",
+      "tool_id": "equalizer-19",
+      "lang": "de",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Werden meine Audiodateien auf einen Server hochgeladen?",
+      "keywords": [
+        "werden",
+        "meine",
+        "audiodateien",
+        "server",
+        "hochgeladen"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/",
+      "content": "Nein! Die gesamte Audio-Verarbeitung erfolgt lokal in deinem Browser. Es werden keine Daten an externe Server gesendet – deine Privatsphäre bleibt geschützt.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "3b0da9904e",
+          "path": "src/i18n/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "equalizer-19.faq.faq-eq-q1.de",
+      "tool_id": "equalizer-19",
+      "lang": "de",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Was bedeuten die 19 Bänder?",
+      "keywords": [
+        "bedeuten",
+        "bänder",
+        "equalizer 19"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/",
+      "content": "Die 19 Bänder sind logarithmisch in etwa Halboktav-Schritten verteilt und decken den gesamten Hörbereich von 20 Hz bis 20 kHz ab. Jedes Band kann um -12 bis +12 dB angepasst werden, um die Klangcharakteristik präzise zu formen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "3b0da9904e",
+          "path": "src/i18n/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "equalizer-19.faq.faq-eq-q2.de",
+      "tool_id": "equalizer-19",
+      "lang": "de",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Was bewirken die verschiedenen Presets?",
+      "keywords": [
+        "bewirken",
+        "verschiedenen",
+        "presets"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/",
+      "content": "Die Presets sind vorkonfigurierte EQ-Kurven für verschiedene Musikgenres. 'Rock' betont Mitten und Höhen, 'Bass Boost' verstärkt tiefe Frequenzen, 'V-Shape' hebt Bässe und Höhen an, während Mitten abgesenkt werden. Eigene Einstellungen kannst du über das Speichern-Symbol als Preset sichern; sie bleiben im Browser erhalten.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "3b0da9904e",
+          "path": "src/i18n/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "equalizer-19.faq.faq-eq-q3.de",
+      "tool_id": "equalizer-19",
+      "lang": "de",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Was macht der Bypass-Button?",
+      "keywords": [
+        "macht",
+        "bypass",
+        "button"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/",
+      "content": "Der Bypass-Button umgeht den Equalizer vorübergehend, sodass du den Unterschied zwischen bearbeitetem und unbearbeitetem Audio hören kannst. Das ist nützlich, um deine Einstellungen zu überprüfen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "3b0da9904e",
+          "path": "src/i18n/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "equalizer-19.faq.faq-comp-q1.de",
+      "tool_id": "equalizer-19",
+      "lang": "de",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Wofür brauche ich einen Kompressor?",
+      "keywords": [
+        "wofür",
+        "brauche",
+        "kompressor"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/",
+      "content": "Ein Kompressor reduziert den Dynamikumfang von Audio, indem er laute Signale abschwächt. Das macht den Gesamtklang gleichmäßiger und kann Musik druckvoller klingen lassen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "3b0da9904e",
+          "path": "src/i18n/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "equalizer-19.faq.faq-comp-q2.de",
+      "tool_id": "equalizer-19",
+      "lang": "de",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Was bedeuten Threshold und Ratio?",
+      "keywords": [
+        "bedeuten",
+        "threshold",
+        "ratio"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/",
+      "content": "Threshold bestimmt, ab welchem Lautstärke-Pegel die Kompression einsetzt. Ratio gibt an, wie stark komprimiert wird - bei 4:1 werden 4 dB über dem Threshold zu 1 dB am Ausgang.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "3b0da9904e",
+          "path": "src/i18n/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "equalizer-19.faq.faq-comp-q3.de",
+      "tool_id": "equalizer-19",
+      "lang": "de",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Welches Preset sollte ich verwenden?",
+      "keywords": [
+        "preset",
+        "sollte",
+        "verwenden"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/",
+      "content": "Das hängt von deinem Material ab: 'Gentle' für subtile Kompression, 'Vocal' für Sprachaufnahmen, 'Drums' für punchigen Sound, 'Master' für sanfte Gesamtkompression oder 'Limiter', um Übersteuerung zu verhindern.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "3b0da9904e",
+          "path": "src/i18n/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "equalizer-19.faq.faq-rec-q1.de",
+      "tool_id": "equalizer-19",
+      "lang": "de",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "In welchen Formaten kann ich aufnehmen?",
+      "keywords": [
+        "welchen",
+        "formaten",
+        "aufnehmen"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/",
+      "content": "Du hast die Wahl: WAV ist verlustfrei und wahlweise mit 16 Bit (CD-Qualität), 24 Bit (Studio-Qualität) oder 32 Bit Float (ohne Clipping) verfügbar. WebM mit Opus-Codec erzeugt deutlich kleinere Dateien bei sehr guter Qualität. Für MP3 und weitere Formate kannst du unseren Audio-Konverter nutzen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "3b0da9904e",
+          "path": "src/i18n/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "equalizer-19.faq.faq-rec-q2.de",
+      "tool_id": "equalizer-19",
+      "lang": "de",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Werden alle meine EQ-Einstellungen mit aufgenommen?",
+      "keywords": [
+        "werden",
+        "meine",
+        "einstellungen",
+        "aufgenommen"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/",
+      "content": "Ja! Die Aufnahme erfolgt am Ende der kompletten Verarbeitungskette – alle deine EQ-Anpassungen und Kompressor-Einstellungen sind im aufgenommenen Audio enthalten. Das gilt für die Playlist genauso wie für den Audio-Eingang (Line-In, Mikrofon, PC-Ton): Was du während der Aufnahme am Equalizer änderst, wird ab diesem Moment mit aufgenommen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "3b0da9904e",
+          "path": "src/i18n/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "equalizer-19.faq.faq-rec-q3.de",
+      "tool_id": "equalizer-19",
+      "lang": "de",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Warum höre ich nichts während der Aufnahme?",
+      "keywords": [
+        "warum",
+        "höre",
+        "nichts",
+        "während",
+        "aufnahme"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/",
+      "content": "Stell sicher, dass eine Audiodatei geladen ist und abgespielt wird. Die Aufnahme nimmt den Audio-Ausgang auf – wenn nichts abgespielt wird, wird auch nichts aufgenommen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "3b0da9904e",
+          "path": "src/i18n/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "equalizer-19.faq.faq-rec-q4.de",
+      "tool_id": "equalizer-19",
+      "lang": "de",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Wo wird meine Aufnahme gespeichert?",
+      "keywords": [
+        "meine",
+        "aufnahme",
+        "gespeichert"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/",
+      "content": "Beim Speichern vergibst du einen Dateinamen. In Browsern, die es unterstützen (z. B. Chrome und Edge am Desktop), wählst du zusätzlich den Zielordner; sonst landet die Datei im Standard-Download-Ordner deines Browsers.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "3b0da9904e",
+          "path": "src/i18n/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "equalizer-19.faq.faq-rec-q5.de",
+      "tool_id": "equalizer-19",
+      "lang": "de",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Kann ich die Aufnahme verzögert starten?",
+      "keywords": [
+        "aufnahme",
+        "verzögert",
+        "starten"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/",
+      "content": "Ja. Neben WAV/WebM in der Player-Leiste wählst du die Startverzögerung: sofort, 3, 5 oder 10 Sekunden. Nach einem Klick auf den Aufnahme-Knopf läuft ein gut sichtbarer Countdown in der Mitte des Bildschirms; die App bleibt dabei bedienbar, sodass du zum Beispiel noch die Wiedergabe starten kannst. Mit „Countdown abbrechen“, einem Klick auf die Sekundenanzeige in der Leiste oder der Esc-Taste brichst du ab. Deine Wahl bleibt gespeichert.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "3b0da9904e",
+          "path": "src/i18n/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "equalizer-19.faq.faq-rec-q6.de",
+      "tool_id": "equalizer-19",
+      "lang": "de",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Gibt es einen Offline-Export?",
+      "keywords": [
+        "offline",
+        "export",
+        "equalizer 19"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/",
+      "content": "Ja, für Titel aus der Playlist. Wähle den Titel, stelle Equalizer und Kompressor ein und klicke in der Playlist-Karte auf „Offline-Export“. Die App rechnet den Titel mit den aktuellen Einstellungen (Equalizer, Kompressor, Master-Lautstärke) schneller, als er abgespielt würde, und speichert ihn als WAV mit 16, 24 oder 32 Bit Float. Dabei läuft nichts über die Lautsprecher, und Wiedergabe und Aufnahme bleiben unberührt. Die Einstellungen gelten so, wie sie beim Klick auf „Speichern“ sind. Live-Eingänge (Mikrofon, Line-In, PC-Ton) lassen sich nicht vorausrechnen, dafür bleibt die normale Aufnahme. Titel bis 20 Minuten Länge werden unterstützt.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "3b0da9904e",
+          "path": "src/i18n/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "equalizer-19.faq.faq-tech-q1.de",
+      "tool_id": "equalizer-19",
+      "lang": "de",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Welche Browser werden unterstützt?",
+      "keywords": [
+        "browser",
+        "werden",
+        "unterstützt"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/",
+      "content": "Equalizer 19 funktioniert in allen modernen Browsern: Chrome 90+, Firefox 88+, Safari 14.1+, Edge 90+ und Opera 76+. Für beste Performance empfehlen wir Chrome oder Firefox.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "3b0da9904e",
+          "path": "src/i18n/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "equalizer-19.faq.faq-tech-q2.de",
+      "tool_id": "equalizer-19",
+      "lang": "de",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Warum muss ich erst klicken, bevor Audio funktioniert?",
+      "keywords": [
+        "warum",
+        "muss",
+        "erst",
+        "klicken",
+        "bevor",
+        "audio",
+        "funktioniert"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/",
+      "content": "Das ist eine Sicherheitsmaßnahme moderner Browser (Autoplay-Policy). Audio kann erst nach einer Benutzerinteraktion abgespielt werden, um ungewollte Geräusche zu verhindern.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "3b0da9904e",
+          "path": "src/i18n/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "equalizer-19.faq.faq-tech-q3.de",
+      "tool_id": "equalizer-19",
+      "lang": "de",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Kann ich Equalizer 19 offline nutzen?",
+      "keywords": [
+        "equalizer",
+        "offline",
+        "nutzen"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/",
+      "content": "Derzeit wird eine Internetverbindung zum Laden der Anwendung benötigt. Sobald geladen, erfolgt alle Verarbeitung jedoch lokal und benötigt keine weitere Serververbindung.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "3b0da9904e",
+          "path": "src/i18n/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "equalizer-19.faq.faq-in-q1.de",
+      "tool_id": "equalizer-19",
+      "lang": "de",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Wie bearbeite und nehme ich den Ton meines PCs auf?",
+      "keywords": [
+        "bearbeite",
+        "nehme",
+        "meines"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/",
+      "content": "Wähle in der Karte „Eingangsquelle“ die Option „Audio-Eingang“ und als Gerät „PC-Ton (Systemaudio)“. Nach einem Klick auf „Eingang starten“ öffnet sich der Freigabe-Dialog des Browsers: „Gesamter Bildschirm“ wählen und den Haken „Systemaudio teilen“ setzen. Die App verwendet nur den Ton, nicht das Bild. Alles, was über dein Standard-Ausgabegerät läuft (z. B. YouTube oder Spotify), geht dann live durch Equalizer und Kompressor und lässt sich wie gewohnt als WAV oder WebM aufnehmen. Das funktioniert in Chrome und Edge unter Windows; unter macOS und Linux kann der Browser meist nur den Ton eines einzelnen Tabs teilen. Teilst du statt des ganzen Bildschirms einen Browser-Tab (z. B. YouTube), schaltet der Browser den Originalton dieses Tabs stumm und du hörst nur noch die bearbeitete Version; die App bleibt dabei im Vordergrund. Beenden kannst du mit „Eingang stoppen“ oder „Freigabe beenden“ in der Browser-Leiste.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "3b0da9904e",
+          "path": "src/i18n/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "equalizer-19.faq.faq-in-q2.de",
+      "tool_id": "equalizer-19",
+      "lang": "de",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Welche Eingänge kann ich verwenden?",
+      "keywords": [
+        "eingänge",
+        "verwenden",
+        "equalizer 19"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/",
+      "content": "Alle Aufnahmegeräte, die dein System dem Browser bereitstellt: Line-In, Mikrofon, Audio-Interface oder „Stereomix“. Stereomix ist unter Windows oft ausgeblendet: Systemsteuerung → Sound → Registerkarte „Aufnahme“ → Rechtsklick in die Liste → „Deaktivierte Geräte anzeigen“ → „Stereomix“ per Rechtsklick aktivieren. Alternativ leitet ein virtuelles Audiokabel (z. B. VB-CABLE für Windows oder BlackHole für macOS) die Wiedergabe des PCs als Eingang weiter. Die Gerätenamen erscheinen, sobald du den Zugriff einmal erlaubt hast. Die Sprachfilter des Browsers (Echo- und Rauschunterdrückung, automatische Lautstärke) schaltet die App ab, damit Musik unverfälscht bleibt.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "3b0da9904e",
+          "path": "src/i18n/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "equalizer-19.faq.faq-in-q3.de",
+      "tool_id": "equalizer-19",
+      "lang": "de",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Was bewirkt „Mithören“?",
+      "keywords": [
+        "bewirkt",
+        "mithören",
+        "equalizer 19"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/",
+      "content": "Mit „Mithören“ hörst du den bearbeiteten Ton über deine Lautsprecher. Der Schalter ist standardmäßig aus: Bei Mikrofon oder Stereomix über Lautsprecher würde der Ton erneut aufgenommen und es entsteht eine Rückkopplung – schalte ihn dort nur mit Kopfhörern oder einem virtuellen Kabel ein. Beim PC-Ton kommt es auf die Freigabe an: Teilst du einen Browser-Tab, schaltet die App Mithören automatisch ein und der Browser den Originalton des Tabs stumm – du hörst nur die bearbeitete Version. Teilst du den ganzen Bildschirm, läuft das Original weiter über deine Lautsprecher; mit Mithören hörst du Original und bearbeitete Version gleichzeitig. Nur die bearbeitete Version zu hören, geht dann mit einem virtuellen Audiokabel. Kann der Browser seinen eigenen Ton nicht aus der Freigabe ausschließen, ist Mithören beim PC-Ton gesperrt. Aufnahme und Pegel-Meter funktionieren immer, auch ohne Mithören.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "3b0da9904e",
+          "path": "src/i18n/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "equalizer-19.faq.faq-in-q4.de",
+      "tool_id": "equalizer-19",
+      "lang": "de",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Warum wird kein Gerät gefunden?",
+      "keywords": [
+        "warum",
+        "kein",
+        "gerät",
+        "gefunden"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/",
+      "content": "Browser können nur Aufnahmegeräte öffnen – Lautsprecher und andere Ausgabegeräte (z. B. „High Definition Audio Device“) nicht. Stellt dein System kein Aufnahmegerät bereit, wählt die App automatisch „PC-Ton (Systemaudio)“ vor; damit nutzt du den Ton deines PCs über die Freigabe. Möchtest du Stereomix verwenden, aktiviere es wie unter „Welche Eingänge kann ich verwenden?“ beschrieben. Meldet die App, dass dein Betriebssystem den Zugriff blockiert, gib ihn frei: Windows unter Einstellungen → Datenschutz und Sicherheit → Mikrofon (auch für Desktop-Apps), macOS unter Systemeinstellungen → Datenschutz & Sicherheit → Mikrofon.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "3b0da9904e",
+          "path": "src/i18n/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "equalizer-19.faq.faq-q1.en",
+      "tool_id": "equalizer-19",
+      "lang": "en",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "What is Equalizer 19?",
+      "keywords": [
+        "equalizer",
+        "equalizer 19",
+        "equaliser19"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/?lang=en",
+      "content": "Equalizer 19 is a professional audio processing application that runs entirely in your browser. It offers a 19-band parametric equalizer, a dynamics processor, and recording capabilities - all without installation or plugins.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "3b0da9904e",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "equalizer-19.faq.faq-q2.en",
+      "tool_id": "equalizer-19",
+      "lang": "en",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Is it free to use?",
+      "keywords": [
+        "free",
+        "equalizer 19",
+        "equaliser19"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/?lang=en",
+      "content": "Yes, Equalizer 19 is completely free to use. There are no hidden costs, no registration required, and no advertisements.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "3b0da9904e",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "equalizer-19.faq.faq-q3.en",
+      "tool_id": "equalizer-19",
+      "lang": "en",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Are my audio files uploaded to a server?",
+      "keywords": [
+        "audio",
+        "files",
+        "uploaded",
+        "server"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/?lang=en",
+      "content": "No! All audio processing happens entirely locally in your browser. No data is sent to external servers. Your privacy is guaranteed.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "3b0da9904e",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "equalizer-19.faq.faq-eq-q1.en",
+      "tool_id": "equalizer-19",
+      "lang": "en",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "What do the 19 bands mean?",
+      "keywords": [
+        "bands",
+        "mean",
+        "equalizer 19"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/?lang=en",
+      "content": "The 19 bands are spaced logarithmically in roughly half-octave steps and cover the full audible range from 20 Hz to 20 kHz. Each band can be adjusted from -12 to +12 dB to precisely shape the sound character.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "3b0da9904e",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "equalizer-19.faq.faq-eq-q2.en",
+      "tool_id": "equalizer-19",
+      "lang": "en",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "What do the different presets do?",
+      "keywords": [
+        "different",
+        "presets",
+        "equalizer 19"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/?lang=en",
+      "content": "The presets are preconfigured EQ curves for different music genres. 'Rock' emphasizes mids and highs, 'Bass Boost' enhances low frequencies, 'V-Shape' boosts bass and treble while cutting mids. You can save your own settings as a preset via the save icon; they are kept in your browser.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "3b0da9904e",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "equalizer-19.faq.faq-eq-q3.en",
+      "tool_id": "equalizer-19",
+      "lang": "en",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "What does the Bypass button do?",
+      "keywords": [
+        "bypass",
+        "button",
+        "equalizer 19"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/?lang=en",
+      "content": "The Bypass button temporarily bypasses the equalizer, allowing you to hear the difference between processed and unprocessed audio. This is useful for checking your settings.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "3b0da9904e",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "equalizer-19.faq.faq-comp-q1.en",
+      "tool_id": "equalizer-19",
+      "lang": "en",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Why do I need a compressor?",
+      "keywords": [
+        "need",
+        "compressor",
+        "equalizer 19"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/?lang=en",
+      "content": "A compressor reduces the dynamic range of audio by attenuating loud signals. This makes the overall sound more consistent and can make music sound more powerful.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "3b0da9904e",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "equalizer-19.faq.faq-comp-q2.en",
+      "tool_id": "equalizer-19",
+      "lang": "en",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "What do Threshold and Ratio mean?",
+      "keywords": [
+        "threshold",
+        "ratio",
+        "mean"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/?lang=en",
+      "content": "Threshold determines at what volume level compression begins. Ratio indicates how much compression is applied - at 4:1, 4 dB above the threshold becomes 1 dB at the output.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "3b0da9904e",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "equalizer-19.faq.faq-comp-q3.en",
+      "tool_id": "equalizer-19",
+      "lang": "en",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Which preset should I use?",
+      "keywords": [
+        "preset",
+        "should",
+        "equalizer 19"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/?lang=en",
+      "content": "It depends on your material: 'Gentle' for subtle compression, 'Vocal' for voice recordings, 'Drums' for punchy sound, 'Master' for gentle overall compression, or 'Limiter' to prevent clipping.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "3b0da9904e",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "equalizer-19.faq.faq-rec-q1.en",
+      "tool_id": "equalizer-19",
+      "lang": "en",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "What formats can I record in?",
+      "keywords": [
+        "formats",
+        "record",
+        "equalizer 19"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/?lang=en",
+      "content": "You can choose: WAV is lossless and available at 16-bit (CD quality), 24-bit (studio quality) or 32-bit float (no clipping). WebM with the Opus codec produces much smaller files at very good quality. For MP3 and other formats you can use our Audio Converter.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "3b0da9904e",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "equalizer-19.faq.faq-rec-q2.en",
+      "tool_id": "equalizer-19",
+      "lang": "en",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Are all my EQ settings recorded?",
+      "keywords": [
+        "settings",
+        "recorded",
+        "equalizer 19"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/?lang=en",
+      "content": "Yes! Recording happens after the complete audio processing chain - all your EQ adjustments and compressor settings will be included in the recorded audio. This applies to the playlist as well as to the audio input (line-in, microphone, PC audio): whatever you change on the equalizer while recording is captured from that moment on.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "3b0da9904e",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "equalizer-19.faq.faq-rec-q3.en",
+      "tool_id": "equalizer-19",
+      "lang": "en",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Why don't I hear anything during recording?",
+      "keywords": [
+        "hear",
+        "anything",
+        "during",
+        "recording"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/?lang=en",
+      "content": "Make sure an audio file is loaded and playing. The recording captures the audio output - if nothing is playing, nothing will be recorded.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "3b0da9904e",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "equalizer-19.faq.faq-rec-q4.en",
+      "tool_id": "equalizer-19",
+      "lang": "en",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Where is my recording saved?",
+      "keywords": [
+        "recording",
+        "saved",
+        "equalizer 19"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/?lang=en",
+      "content": "When saving, you choose a file name. In browsers that support it (e.g. Chrome and Edge on desktop) you can also pick the target folder; otherwise the file goes to your browser’s default download folder.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "3b0da9904e",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "equalizer-19.faq.faq-rec-q5.en",
+      "tool_id": "equalizer-19",
+      "lang": "en",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Can I start recording with a delay?",
+      "keywords": [
+        "start",
+        "recording",
+        "delay"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/?lang=en",
+      "content": "Yes. Next to WAV/WebM in the player bar you choose the start delay: instant, 3, 5 or 10 seconds. After clicking the record button a clearly visible countdown runs in the middle of the screen; the app stays usable, so you can still start playback, for example. Cancel with “Cancel countdown”, a click on the seconds display in the bar or the Esc key. Your choice is remembered.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "3b0da9904e",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "equalizer-19.faq.faq-rec-q6.en",
+      "tool_id": "equalizer-19",
+      "lang": "en",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Is there an offline export?",
+      "keywords": [
+        "offline",
+        "export",
+        "equalizer 19"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/?lang=en",
+      "content": "Yes, for tracks from the playlist. Select the track, set the equalizer and compressor, and click “Offline export” in the playlist card. The app renders the track with the current settings (equalizer, compressor, master volume) faster than it would play and saves it as WAV with 16, 24 or 32-bit float. Nothing is played through the speakers, and playback and recording are not affected. The settings apply as they are when you click “Save”. Live inputs (microphone, line-in, PC sound) cannot be pre-rendered; the normal recording stays for those. Tracks up to 20 minutes long are supported.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "3b0da9904e",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "equalizer-19.faq.faq-tech-q1.en",
+      "tool_id": "equalizer-19",
+      "lang": "en",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Which browsers are supported?",
+      "keywords": [
+        "browsers",
+        "supported",
+        "equalizer 19"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/?lang=en",
+      "content": "Equalizer 19 works in all modern browsers: Chrome 90+, Firefox 88+, Safari 14.1+, Edge 90+, and Opera 76+. For best performance, we recommend Chrome or Firefox.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "3b0da9904e",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "equalizer-19.faq.faq-tech-q2.en",
+      "tool_id": "equalizer-19",
+      "lang": "en",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Why do I need to click before audio works?",
+      "keywords": [
+        "need",
+        "click",
+        "before",
+        "audio",
+        "works"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/?lang=en",
+      "content": "This is a security measure in modern browsers (Autoplay Policy). Audio can only be played after user interaction to prevent unwanted sounds.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "3b0da9904e",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "equalizer-19.faq.faq-tech-q3.en",
+      "tool_id": "equalizer-19",
+      "lang": "en",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Can I use Equalizer 19 offline?",
+      "keywords": [
+        "equalizer",
+        "offline",
+        "equalizer 19"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/?lang=en",
+      "content": "Currently, an internet connection is required to load the application. Once loaded, however, all processing happens locally and requires no further server connection.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "3b0da9904e",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "equalizer-19.faq.faq-in-q1.en",
+      "tool_id": "equalizer-19",
+      "lang": "en",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "How do I process and record my PC’s audio?",
+      "keywords": [
+        "process",
+        "record",
+        "audio"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/?lang=en",
+      "content": "In the “Input source” card choose “Audio input” and select “PC audio (system audio)” as device. After clicking “Start input” the browser’s share dialog opens: choose “Entire screen” and tick “Share system audio”. The app only uses the sound, not the picture. Everything playing through your default output device (e.g. YouTube or Spotify) then runs live through equalizer and compressor and can be recorded as WAV or WebM as usual. This works in Chrome and Edge on Windows; on macOS and Linux the browser can usually only share a single tab’s sound. If you share a browser tab (e.g. YouTube) instead of the entire screen, the browser mutes that tab’s original sound and you hear only the processed version; the app stays in front. Stop it with “Stop input” or “Stop sharing” in the browser bar.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "3b0da9904e",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "equalizer-19.faq.faq-in-q2.en",
+      "tool_id": "equalizer-19",
+      "lang": "en",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Which inputs can I use?",
+      "keywords": [
+        "inputs",
+        "equalizer 19",
+        "equaliser19"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/?lang=en",
+      "content": "All recording devices your system offers to the browser: line-in, microphone, audio interface or “Stereo Mix”. On Windows Stereo Mix is often hidden: Control Panel → Sound → “Recording” tab → right-click the list → “Show Disabled Devices” → right-click “Stereo Mix” → Enable. Alternatively a virtual audio cable (e.g. VB-CABLE for Windows or BlackHole for macOS) passes your PC’s playback on as an input. Device names appear once you have allowed access. The app switches off the browser’s voice filters (echo and noise suppression, automatic gain) so music stays unaltered.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "3b0da9904e",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "equalizer-19.faq.faq-in-q3.en",
+      "tool_id": "equalizer-19",
+      "lang": "en",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "What does “Monitor” do?",
+      "keywords": [
+        "monitor",
+        "equalizer 19",
+        "equaliser19"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/?lang=en",
+      "content": "With “Monitor” you hear the processed sound through your speakers. It is off by default: with a microphone or Stereo Mix over speakers the sound would be captured again and cause feedback – only enable it with headphones or a virtual cable there. With PC audio it depends on what you share: with a browser tab the app turns monitoring on automatically and the browser mutes the tab’s original sound – you hear only the processed version. With the entire screen the original keeps playing through your speakers; with monitoring you hear original and processed sound at the same time. Hearing only the processed version then requires a virtual audio cable. If the browser cannot exclude its own sound from the capture, monitoring is locked for PC audio. Recording and level meters always work, even without monitoring.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "3b0da9904e",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "equalizer-19.faq.faq-in-q4.en",
+      "tool_id": "equalizer-19",
+      "lang": "en",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Why is no device found?",
+      "keywords": [
+        "device",
+        "found",
+        "equalizer 19"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/?lang=en",
+      "content": "Browsers can only open recording devices – not speakers or other output devices (e.g. “High Definition Audio Device”). If your system offers no recording device, the app preselects “PC audio (system audio)”, which uses your PC’s sound via sharing. To use Stereo Mix, enable it as described under “Which inputs can I use?”. If the app reports that your operating system blocks access, allow it: on Windows under Settings → Privacy & security → Microphone (including desktop apps), on macOS under System Settings → Privacy & Security → Microphone.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "3b0da9904e",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    }
+  ]
+}

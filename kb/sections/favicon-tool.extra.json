@@ -1,0 +1,213 @@
+{
+  "tool_id": "favicon-tool",
+  "sections": [
+    {
+      "id": "favicon-tool.ueberblick.formate.de",
+      "tool_id": "favicon-tool",
+      "lang": "de",
+      "topic": "ueberblick",
+      "status": "entwurf",
+      "title": "Favicon-Generator: Formate, Größen und Paketinhalt",
+      "keywords": [
+        "favicon",
+        "formate",
+        "ico",
+        "png",
+        "svg",
+        "größen",
+        "paket"
+      ],
+      "public_url": "https://kodinitools.com/favicon-tool/",
+      "content": "Quelle: ein Bild (PNG, JPG, WebP, GIF, BMP oder SVG, höchstens 10 MB) oder Text bzw. ein Emoji.\nEinzelne Datei: ICO, PNG, WebP, GIF, BMP oder SVG.\n- favicon.ico enthält als einzelne Datei standardmäßig die Größen 16, 32, 48 und 64 px; wählbar sind 16, 24, 32, 48, 64, 128 und 256 px.\n- Bei PNG, WebP, GIF und BMP werden mehrere Größen als ZIP geliefert.\n- GIF kennt nur ganz oder gar nicht transparente Pixel; weiche Kanten werden hart. BMP hat keine Transparenz; transparente Flächen werden weiß bzw. in der Hintergrundfarbe gefüllt.\n- SVG ist skalierbar und immer eine Datei. Ein hochgeladenes SVG bleibt ohne Gestaltung als Vektorgrafik erhalten, sonst wird das Bild eingebettet.\nKomplettes Favicon-Paket (ZIP): favicon.ico (16, 32, 48 px), PNG 16 und 32 px, Apple-Touch-Icon 180 px, Android-Icons 192 und 512 px (auch maskable), site.webmanifest, HTML-Code und bei SVG-Quelle favicon.svg.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Favicon-Tool",
+          "commit": "f33378e28e",
+          "path": "src/locales/de.ts",
+          "lines": "6-55"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "f33378e28e",
+          "path": "src/locales/en.ts"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "f33378e28e",
+          "path": "favicon_core.py",
+          "lines": "18-20"
+        }
+      ]
+    },
+    {
+      "id": "favicon-tool.ueberblick.formate.en",
+      "tool_id": "favicon-tool",
+      "lang": "en",
+      "topic": "ueberblick",
+      "status": "entwurf",
+      "title": "Favicon Generator: formats, sizes and package contents",
+      "keywords": [
+        "favicon",
+        "formats",
+        "ico",
+        "png",
+        "svg",
+        "sizes",
+        "package"
+      ],
+      "public_url": "https://kodinitools.com/favicon-tool/?lang=en",
+      "content": "Source: an image (PNG, JPG, WebP, GIF, BMP or SVG, up to 10 MB) or text or an emoji.\nSingle file: ICO, PNG, WebP, GIF, BMP or SVG.\n- As a single file, favicon.ico contains the sizes 16, 32, 48 and 64 px by default; 16, 24, 32, 48, 64, 128 and 256 px can be chosen.\n- For PNG, WebP, GIF and BMP, several sizes are delivered as a ZIP.\n- GIF only knows fully transparent or opaque pixels; soft edges become hard. BMP has no transparency; transparent areas are filled with white or the background colour.\n- SVG is scalable and always one file. An uploaded SVG stays a vector graphic if you apply no styling; otherwise the image is embedded.\nComplete favicon package (ZIP): favicon.ico (16, 32, 48 px), PNG 16 and 32 px, Apple touch icon 180 px, Android icons 192 and 512 px (also maskable), site.webmanifest, HTML code and, for an SVG source, favicon.svg.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Favicon-Tool",
+          "commit": "f33378e28e",
+          "path": "src/locales/de.ts",
+          "lines": "6-55"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "f33378e28e",
+          "path": "src/locales/en.ts"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "f33378e28e",
+          "path": "favicon_core.py",
+          "lines": "18-20"
+        }
+      ]
+    },
+    {
+      "id": "favicon-tool.bedienung.text-emoji.de",
+      "tool_id": "favicon-tool",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Ein Favicon aus Text oder Emoji erstellen und prüfen",
+      "keywords": [
+        "favicon",
+        "text",
+        "emoji",
+        "buchstabe",
+        "vorschau",
+        "gestaltung"
+      ],
+      "public_url": "https://kodinitools.com/favicon-tool/app",
+      "content": "1. Wählen Sie bei „Quelle“ die Option „Text / Emoji“.\n2. Geben Sie einen Text oder ein Emoji ein, zum Beispiel „K“ oder 🚀, und wählen Sie „Textfarbe“ und „Schrift“.\n3. Unter „Gestaltung“ stellen Sie „Hintergrundfarbe“, „Innenabstand“ und „Eckenradius“ ein; „Zurücksetzen“ stellt den Ausgangswert wieder her.\n4. Die „Live-Vorschau“ zeigt das Icon in Originalgrößen, in hellen und dunklen Browser-Tabs und auf dem Startbildschirm.\n5. Laden Sie eine einzelne Datei oder mit „Paket herunterladen (ZIP)“ das komplette Paket. Den HTML-Code für Ihre Website übernehmen Sie mit „Kopieren“.\nKann eine Schrift nicht geladen werden, verwendet das Tool automatisch die Systemschrift.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Favicon-Tool",
+          "commit": "f33378e28e",
+          "path": "src/locales/de.ts",
+          "lines": "8-60"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "f33378e28e",
+          "path": "src/locales/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "favicon-tool.bedienung.text-emoji.en",
+      "tool_id": "favicon-tool",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Create and check a favicon from text or an emoji",
+      "keywords": [
+        "favicon",
+        "text",
+        "emoji",
+        "letter",
+        "preview",
+        "styling"
+      ],
+      "public_url": "https://kodinitools.com/favicon-tool/app?lang=en",
+      "content": "1. Under “Source”, choose “Text / Emoji”.\n2. Enter text or an emoji, for example “K” or 🚀, and choose text colour and font.\n3. Under styling, set background colour, padding and corner radius; “Reset” restores the default.\n4. The live preview shows the icon in its original sizes, in light and dark browser tabs and on the home screen.\n5. Download a single file, or the complete package with the ZIP download. Copy the HTML code for your website with “Copy”.\nIf a font cannot be loaded, the tool falls back to the system font.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Favicon-Tool",
+          "commit": "f33378e28e",
+          "path": "src/locales/de.ts",
+          "lines": "8-60"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "f33378e28e",
+          "path": "src/locales/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "favicon-tool.fehler.meldungen.de",
+      "tool_id": "favicon-tool",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "Fehlermeldungen im Favicon-Generator",
+      "keywords": [
+        "fehler",
+        "zu groß",
+        "vorschau",
+        "zeitüberschreitung",
+        "größe"
+      ],
+      "public_url": "https://kodinitools.com/favicon-tool/app",
+      "content": "- „Datei zu groß (max. 10 MB).“: Verwenden Sie ein kleineres Bild.\n- „Vorschau nicht möglich – Datei ist evtl. kein gültiges Bild.“: Die Datei ist beschädigt oder kein unterstütztes Bildformat.\n- „Mindestens eine Größe auswählen.“: Wählen Sie unter „Größen (px)“ mindestens eine Größe.\n- „Bitte Text oder Emoji eingeben.“: Im Modus „Text / Emoji“ fehlt der Inhalt.\n- „Zeitüberschreitung – bitte erneut versuchen.“ oder „Konvertierung fehlgeschlagen“: Versuchen Sie es erneut, eventuell mit einem kleineren Bild.\n- „Kopieren nicht möglich – bitte manuell markieren.“: Markieren Sie den HTML-Code und kopieren Sie ihn selbst.",
+      "facts": [
+        "favicon-tool.max_mb"
+      ],
+      "provenance": [
+        {
+          "repo": "Favicon-Tool",
+          "commit": "f33378e28e",
+          "path": "src/locales/de.ts",
+          "lines": "16-74"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "f33378e28e",
+          "path": "src/locales/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "favicon-tool.fehler.meldungen.en",
+      "tool_id": "favicon-tool",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "Error messages in the Favicon Generator",
+      "keywords": [
+        "error",
+        "too large",
+        "preview",
+        "timeout",
+        "size"
+      ],
+      "public_url": "https://kodinitools.com/favicon-tool/app?lang=en",
+      "content": "- “File too large (max. 10 MB).”: use a smaller image.\n- “Preview not possible – the file may not be a valid image.”: the file is damaged or not a supported image format.\n- “Select at least one size.”: choose at least one size.\n- “Please enter text or an emoji.”: the content is missing in text/emoji mode.\n- “Timeout – please try again.” or “Conversion failed”: try again, possibly with a smaller image.\n- “Copying not possible – please select manually.”: select the HTML code and copy it yourself.",
+      "facts": [
+        "favicon-tool.max_mb"
+      ],
+      "provenance": [
+        {
+          "repo": "Favicon-Tool",
+          "commit": "f33378e28e",
+          "path": "src/locales/de.ts",
+          "lines": "16-74"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "f33378e28e",
+          "path": "src/locales/en.ts"
+        }
+      ]
+    }
+  ]
+}

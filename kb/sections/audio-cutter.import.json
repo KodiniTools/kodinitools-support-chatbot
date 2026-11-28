@@ -1,0 +1,285 @@
+{
+  "tool_id": "audio-cutter",
+  "sections": [
+    {
+      "id": "audio-cutter.anleitung.blog-audio-schneiden-online-1.de",
+      "tool_id": "audio-cutter",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Audio schneiden online: Millisekunden-genau kürzen, trimmen & exportieren",
+      "keywords": [
+        "audio",
+        "schneiden",
+        "online",
+        "millisekunden",
+        "genau",
+        "kürzen",
+        "trimmen",
+        "exportieren"
+      ],
+      "public_url": "https://kodinitools.com/blog/audio-schneiden-online/",
+      "content": "Ein Klingelton aus dem Refrain, die Stille am Anfang einer Aufnahme, ein Sample aus einem langen Mitschnitt: Oft braucht es nur einen sauberen Schnitt. Der KodiniTools Audio-Schneider erledigt das im Browser, auf die Millisekunde genau. Sie sehen die Wellenform, setzen Start und Ende, hören die Auswahl vorab und exportieren das Ergebnis. Ohne Installation, ohne Registrierung, ohne Upload.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/de/audio-schneiden-online.html"
+        }
+      ]
+    },
+    {
+      "id": "audio-cutter.anleitung.blog-audio-schneiden-online-2.de",
+      "tool_id": "audio-cutter",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Audio schneiden online: Millisekunden-genau kürzen, trimmen & exportieren: Was den Audio-Schneider ausmacht",
+      "keywords": [
+        "audio",
+        "schneider",
+        "ausmacht",
+        "schneiden",
+        "online",
+        "millisekunden",
+        "genau",
+        "kürzen"
+      ],
+      "public_url": "https://kodinitools.com/blog/audio-schneiden-online/",
+      "content": "- Millisekunden-genau: Start und Ende lassen sich als Zeit oder direkt in Millisekunden eingeben. Tasten für ±1, ±10 und ±100 ms verschieben die Marker ohne Zittern mit der Maus.\n- Wellenform mit Zoom: Ziehen zum Markieren, Ränder ziehen zum Feinjustieren, Mausrad zum Zoomen, Shift+Mausrad zum Verschieben. Die Anzeige zeigt Gesamtdauer, Auswahl, Cursorposition und Restdauer.\n- Vorschau: Die Auswahl vor dem Schnitt anhören, mit „Marker folgen\" wandert der Abspielpunkt sichtbar mit.\n- Fade-In und Fade-Out: Ein- und Ausblenden in Millisekunden, damit der Schnitt nicht knackt.\n- Mehrfach schneiden: Jeder Schnitt wirkt auf den bearbeiteten Puffer. Rückgängig und Wiederholen sichern jeden Schritt ab.\n- Browser oder Server: Standard ist die Verarbeitung lokal im Browser. Für sehr grosse Dateien lässt sich auf serverseitige Verarbeitung umschalten.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/de/audio-schneiden-online.html"
+        }
+      ]
+    },
+    {
+      "id": "audio-cutter.anleitung.blog-audio-schneiden-online-3.de",
+      "tool_id": "audio-cutter",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Audio schneiden online: Millisekunden-genau kürzen, trimmen & exportieren: Schritt-für-Schritt: Audiodatei schneiden",
+      "keywords": [
+        "schritt",
+        "audiodatei",
+        "schneiden",
+        "audio",
+        "online",
+        "millisekunden",
+        "genau",
+        "kürzen"
+      ],
+      "public_url": "https://kodinitools.com/blog/audio-schneiden-online/",
+      "content": "Audio-Schneider öffnen\nBesuchen Sie kodinitools.com/audio-cutter – kostenlos, keine Registrierung.\nDatei laden\nAudiodatei auswählen. Oben erscheinen Dateiname, Abtastrate, Kanäle und Länge, darunter die Wellenform.\nAuswahl setzen\nIn der Wellenform den gewünschten Bereich aufziehen. Für Präzision die Werte unter „Start\" und „Ende\" tippen oder mit den ms-Tasten nachjustieren. Die Statuszeile zeigt, ob die Auswahl gültig ist.\nVorschau und Fades\n„Vorschau\" spielt nur die Auswahl ab. Bei Bedarf Fade-In und Fade-Out in Millisekunden eintragen, etwa 20 ms gegen Knacken oder 500 ms für weiche Übergänge.\nSchneiden und exportieren\nAktion wählen, „Schneiden\" anklicken, bei Bedarf weitere Schnitte setzen. Dann Verarbeitung und Format wählen und „Exportieren\" drücken. Erst schneiden, dann exportieren.\nTipp für exakte Schnitte: Zoomen Sie mit dem Mausrad in die Wellenform, bis einzelne Wellen sichtbar sind, und setzen Sie den Marker auf einen Nulldurchgang. Zusammen mit einem kurzen Fade von 5 bis 10 ms ist der Schnitt garantiert unhörbar.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/de/audio-schneiden-online.html"
+        }
+      ]
+    },
+    {
+      "id": "audio-cutter.anleitung.blog-audio-schneiden-online-4.de",
+      "tool_id": "audio-cutter",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Audio schneiden online: Millisekunden-genau kürzen, trimmen & exportieren: Typische Anwendungsfälle",
+      "keywords": [
+        "typische",
+        "anwendungsfälle",
+        "audio",
+        "schneiden",
+        "online",
+        "millisekunden",
+        "genau",
+        "kürzen"
+      ],
+      "public_url": "https://kodinitools.com/blog/audio-schneiden-online/",
+      "content": "- Klingeltöne: 20 bis 30 Sekunden aus dem Lieblingssong, mit Fade-Out am Ende.\n- Podcasts und Interviews: Vorlauf, Versprecher oder Pausen entfernen, mehrere Schnitte hintereinander.\n- Samples und Loops: Einzelne Schläge oder Takte millisekundengenau herausschneiden.\n- Sprachnachrichten und Aufnahmen: Nur den relevanten Teil weitergeben statt der ganzen Datei.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/de/audio-schneiden-online.html"
+        }
+      ]
+    },
+    {
+      "id": "audio-cutter.anleitung.blog-audio-schneiden-online-5.de",
+      "tool_id": "audio-cutter",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Audio schneiden online: Millisekunden-genau kürzen, trimmen & exportieren: Datenschutz: Privacy First",
+      "keywords": [
+        "datenschutz",
+        "privacy",
+        "first",
+        "audio",
+        "schneiden",
+        "online",
+        "millisekunden",
+        "genau"
+      ],
+      "public_url": "https://kodinitools.com/blog/audio-schneiden-online/",
+      "content": "Im Browser-Modus wird die Datei vollständig lokal verarbeitet, es findet kein Upload statt. Nur wenn Sie bewusst auf serverseitige Verarbeitung umschalten, wird die Datei für den Schnitt übertragen. Für Sprachaufnahmen, Interviews und unveröffentlichte Musik ist der Browser-Modus die richtige Wahl.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/de/audio-schneiden-online.html"
+        }
+      ],
+      "review_note": "Text behauptet reine Browser-Verarbeitung; laut Code verarbeitet das Tool teilweise auf dem Server."
+    },
+    {
+      "id": "audio-cutter.anleitung.blog-audio-schneiden-online-1.en",
+      "tool_id": "audio-cutter",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Cut Audio Online: Trim & Export with Millisecond Precision",
+      "keywords": [
+        "audio",
+        "online",
+        "trim",
+        "export",
+        "millisecond",
+        "precision"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/cut-audio-online/",
+      "content": "A ringtone from the chorus, the silence at the start of a recording, a sample from a long session: often all you need is one clean cut. The KodiniTools Audio Cutter does it in the browser, accurate to the millisecond. You see the waveform, set start and end, preview the selection and export the result. No installation, no registration, no upload.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/en/cut-audio-online.html"
+        }
+      ]
+    },
+    {
+      "id": "audio-cutter.anleitung.blog-audio-schneiden-online-2.en",
+      "tool_id": "audio-cutter",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Cut Audio Online: Trim & Export with Millisecond Precision: What Sets the Audio Cutter Apart",
+      "keywords": [
+        "sets",
+        "audio",
+        "cutter",
+        "apart",
+        "online",
+        "trim",
+        "export",
+        "millisecond"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/cut-audio-online/",
+      "content": "- Millisecond precision: start and end can be entered as time or directly in milliseconds. Buttons for ±1, ±10 and ±100 ms nudge the markers without mouse jitter.\n- Waveform with zoom: drag to select, drag the edges to fine-tune, wheel to zoom, Shift+wheel to pan. The display shows total duration, selection, cursor position and remaining time.\n- Preview: listen to the selection before cutting; with \"Follow marker\" the play position moves visibly along.\n- Fade-in and fade-out: fade in and out in milliseconds so the cut does not click.\n- Cut repeatedly: every cut applies to the edited buffer. Undo and redo protect every step.\n- Browser or server: processing runs locally in the browser by default. For very large files you can switch to server-side processing.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/en/cut-audio-online.html"
+        }
+      ]
+    },
+    {
+      "id": "audio-cutter.anleitung.blog-audio-schneiden-online-3.en",
+      "tool_id": "audio-cutter",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Cut Audio Online: Trim & Export with Millisecond Precision: Step by Step: Cutting an Audio File",
+      "keywords": [
+        "step",
+        "cutting",
+        "audio",
+        "file",
+        "online",
+        "trim",
+        "export",
+        "millisecond"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/cut-audio-online/",
+      "content": "Open the Audio Cutter\nGo to kodinitools.com/audio-cutter — free, no registration.\nLoad a file\nSelect an audio file. File name, sample rate, channels and length appear at the top, the waveform below.\nSet the selection\nDrag across the waveform to mark the range you want. For precision, type the values under \"Start\" and \"End\" or nudge them with the ms buttons. The status line shows whether the selection is valid.\nPreview and fades\n\"Preview\" plays only the selection. If needed, enter fade-in and fade-out in milliseconds, about 20 ms against clicks or 500 ms for soft transitions.\nCut and export\nChoose the action, click \"Cut\", add further cuts if needed. Then pick processing and format and press \"Export\". Cut first, then export.\nTip for exact cuts: zoom into the waveform with the mouse wheel until individual waves are visible and place the marker on a zero crossing. Together with a short fade of 5 to 10 ms the cut is guaranteed to be inaudible.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/en/cut-audio-online.html"
+        }
+      ]
+    },
+    {
+      "id": "audio-cutter.anleitung.blog-audio-schneiden-online-4.en",
+      "tool_id": "audio-cutter",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Cut Audio Online: Trim & Export with Millisecond Precision: Typical Use Cases",
+      "keywords": [
+        "typical",
+        "cases",
+        "audio",
+        "online",
+        "trim",
+        "export",
+        "millisecond",
+        "precision"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/cut-audio-online/",
+      "content": "- Ringtones: 20 to 30 seconds from your favorite song, with a fade-out at the end.\n- Podcasts and interviews: remove lead-in, slips or pauses, several cuts in a row.\n- Samples and loops: cut out single hits or bars with millisecond accuracy.\n- Voice messages and recordings: pass on only the relevant part instead of the whole file.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/en/cut-audio-online.html"
+        }
+      ]
+    },
+    {
+      "id": "audio-cutter.anleitung.blog-audio-schneiden-online-5.en",
+      "tool_id": "audio-cutter",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Cut Audio Online: Trim & Export with Millisecond Precision: Privacy First",
+      "keywords": [
+        "privacy",
+        "first",
+        "audio",
+        "online",
+        "trim",
+        "export",
+        "millisecond",
+        "precision"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/cut-audio-online/",
+      "content": "In browser mode the file is processed entirely locally; there is no upload. Only if you deliberately switch to server-side processing is the file transferred for the cut. For voice recordings, interviews and unreleased music, browser mode is the right choice.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/en/cut-audio-online.html"
+        }
+      ],
+      "review_note": "Text behauptet reine Browser-Verarbeitung; laut Code verarbeitet das Tool teilweise auf dem Server."
+    }
+  ]
+}

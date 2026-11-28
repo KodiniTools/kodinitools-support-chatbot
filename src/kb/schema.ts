@@ -14,7 +14,7 @@ export type Lang = (typeof LANGS)[number];
 export const PROCESSING = ['browser', 'server', 'hybrid'] as const;
 export type Processing = (typeof PROCESSING)[number];
 
-export const TOPICS = ['ueberblick', 'bedienung', 'technik', 'fehler'] as const;
+export const TOPICS = ['ueberblick', 'bedienung', 'anleitung', 'faq', 'technik', 'fehler'] as const;
 export type Topic = (typeof TOPICS)[number];
 
 export const STATUS = ['entwurf', 'freigegeben', 'zu_pruefen'] as const;
