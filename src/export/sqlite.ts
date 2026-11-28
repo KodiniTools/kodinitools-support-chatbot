@@ -133,6 +133,8 @@ export async function exportSqlite(
     insMeta.run('overview_url_en', manifest.site.overview_url.en);
     insMeta.run('contact_url_de', manifest.site.contact_url.de);
     insMeta.run('contact_url_en', manifest.site.contact_url.en);
+    // Sperrliste für die Antwortprüfung im Chat-Server (keine Geheimnisse, nur Begriffe).
+    insMeta.run('forbidden_terms', JSON.stringify(manifest.forbidden_terms));
 
     return { sections: n, tools: published.length, aliases: aliasCount, skipped };
   } finally {

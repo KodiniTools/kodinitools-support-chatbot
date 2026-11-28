@@ -114,6 +114,11 @@ export class KbIndex {
     this.db.close();
   }
 
+  /** Wert aus der meta-Tabelle der Exportdatei (z. B. version, forbidden_terms). */
+  metaValue(key: string): string | undefined {
+    return this.meta.get(key);
+  }
+
   toolInfo(toolId: string, lang: Lang): ToolInfo | null {
     const t = this.tools.get(toolId);
     if (!t) return null;

@@ -64,11 +64,17 @@ const SYNONYMS: Record<Lang, Record<string, string[]>> = {
     handy: ['smartphon', 'mobil', 'tablet'],
     smartphon: ['handy', 'mobil'],
     gratis: ['kostenlos'],
+    jpg: ['jpeg'],
+    jpeg: ['jpg'],
+    heic: ['heif'],
   },
   en: {
     phone: ['smartphon', 'mobil', 'tablet'],
     cellphone: ['smartphon', 'mobil'],
     smartphone: ['mobil'],
+    jpg: ['jpeg'],
+    jpeg: ['jpg'],
+    heic: ['heif'],
   },
 };
 
