@@ -6,7 +6,7 @@
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "ueberblick",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Was ist der Text-Manager im Audio-Visualizer?",
       "keywords": [
         "text-manager",
@@ -53,14 +53,19 @@
           "path": "src/components/sticky-player-bar/PlayerBarControls.vue",
           "lines": "264-281"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "e2e04ed80a420efdc75289b0eaa3082d9007e7e8b7dd60dedd66da05550a4e72",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.ueberblick.text-manager.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "ueberblick",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "What is the Text Manager in the Audio Visualizer?",
       "keywords": [
         "text manager",
@@ -105,14 +110,19 @@
           "path": "src/components/sticky-player-bar/PlayerBarControls.vue",
           "lines": "264-281"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "a9e9e5ee52906bbd0295816489d370cc79398f2811b1a07e4f224077fd73470e",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.text-hinzufuegen.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Text im Audio-Visualizer hinzufügen",
       "keywords": [
         "text hinzufügen",
@@ -166,14 +176,19 @@
           "path": "src/composables/textManager/useTextEditorWithChar.ts",
           "lines": "15-65"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "29669aa866294f2f40bbd7db9590d1d27d63ba62b189f124665e655288bf4ed5",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.text-hinzufuegen.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Add text in the Audio Visualizer",
       "keywords": [
         "add text",
@@ -227,14 +242,19 @@
           "path": "src/composables/textManager/useTextEditorWithChar.ts",
           "lines": "15-65"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "c5f1d79f36551a56e8acb2bc097aa2cfab97d6b886fce24153bb166c47264c8f",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.text-bearbeiten.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Text bearbeiten, verschieben, duplizieren und löschen",
       "keywords": [
         "text bearbeiten",
@@ -281,14 +301,19 @@
           "commit": "3b48bf1da9",
           "path": "src/components/text-manager/TextDirectoryPanel.vue"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "be263c3bdfa90637554e09a2b090c024c3564790a2729cb9a211424098bca195",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.text-bearbeiten.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Edit, move, duplicate and delete text",
       "keywords": [
         "edit text",
@@ -335,14 +360,19 @@
           "commit": "3b48bf1da9",
           "path": "src/components/text-manager/TextDirectoryPanel.vue"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "8c26e50ff17183c809366599f8e9a71123b3712d8e4e1893c5fbdcde6371e397",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.text-stil.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Schrift, Größe, Farbe und Position eines Textes einstellen",
       "keywords": [
         "schriftart",
@@ -397,14 +427,19 @@
           "commit": "3b48bf1da9",
           "path": "src/components/text-manager/text-new-form"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "fea4bda263ef2f872c9703eec5617456f01dab96dd0c6a94fbc81358fe34ebf2",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.text-stil.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Set font, size, color and position of a text",
       "keywords": [
         "font",
@@ -457,14 +492,19 @@
           "commit": "3b48bf1da9",
           "path": "src/components/text-manager/text-new-form"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "fb4f135a1356cfe51a3cb440a567117c6e54f2a683ed7cadeade62ef3058d999",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.text-animationen.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Text-Animationen: Schreibmaschine, Fade, Skalierung und Slide",
       "keywords": [
         "text-animation",
@@ -518,14 +558,19 @@
           "commit": "3b48bf1da9",
           "path": "src/lib/displayDuration.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "4a5c39ec7d283c9d913f33185532476974d128492bb5191b9a8c9876c8b88177",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.text-animationen.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Text animations: typewriter, fade, scale and slide",
       "keywords": [
         "text animation",
@@ -574,14 +619,19 @@
           "commit": "3b48bf1da9",
           "path": "src/lib/displayDuration.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "dd3b82faaec0d17f256af4486ab26ba816e7db8753f697ad78bc02d305640e38",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.text-verzeichnis.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Text-Verzeichnis: alle Texte verwalten und nacheinander abspielen",
       "keywords": [
         "text-verzeichnis",
@@ -628,14 +678,19 @@
           "commit": "3b48bf1da9",
           "path": "src/lib/textSequenceSettings.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "758ee9f1aeebbb4c6388350a53e353cf9e1715cb4e2d5e9e9c8937adb9fa4bc8",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.text-verzeichnis.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Text Directory: manage all texts and play them in sequence",
       "keywords": [
         "text directory",
@@ -682,14 +737,19 @@
           "commit": "3b48bf1da9",
           "path": "src/lib/textSequenceSettings.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "57f4849e5eacd2358502ae113c691472e4822dcb9e7249d08091bb4c85154e68",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.text-mehrfachauswahl.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Texte gemeinsam bearbeiten und ausrichten (Mehrfachauswahl)",
       "keywords": [
         "texte ausrichten",
@@ -724,14 +784,19 @@
           "commit": "3b48bf1da9",
           "path": "src/components/text-manager/TextMultiEditPanel.vue"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "7e55c997e7e7486f4e329f7d0baf84ee6692266495ba3a9f2f6249d0663f02de",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.text-mehrfachauswahl.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Edit and align several texts at once",
       "keywords": [
         "multiple texts",
@@ -765,14 +830,19 @@
           "commit": "3b48bf1da9",
           "path": "src/components/text-manager/TextMultiEditPanel.vue"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "3444c048f4bc39ce71d4f195eb0113e453e494313cbb1e4fa51bdea00de53e5c",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.text-audio-reaktiv.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Text auf die Musik reagieren lassen (Audio-Reaktiv)",
       "keywords": [
         "audio-reaktiv",
@@ -821,14 +891,19 @@
           "commit": "3b48bf1da9",
           "path": "src/composables/audioReactive/useAudioReactiveTarget.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "887f857a02ba949b638b13c2f84c3f3ea4173891318bc9b4fbb7fe19a221ea02",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.text-audio-reaktiv.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Make text react to the music (audio reactive)",
       "keywords": [
         "audio reactive",
@@ -876,14 +951,19 @@
           "commit": "3b48bf1da9",
           "path": "src/composables/audioReactive/useAudioReactiveTarget.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "8c60144e2b1b27d3fb9d630a26e7c60f3456a20a9e98928f970e316164873b17",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.text-standard.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Text-Einstellungen als Standard speichern",
       "keywords": [
         "als standard speichern",
@@ -930,14 +1010,19 @@
           "path": "src/composables/useNewTextSettings.ts",
           "lines": "20-100"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "02586b65c6558c69873550366773ea3a08c620bd41f2cd2a81105c6303dbd894",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.text-standard.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Save text settings as default",
       "keywords": [
         "save as default",
@@ -984,14 +1069,19 @@
           "path": "src/composables/useNewTextSettings.ts",
           "lines": "20-100"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "8b112b0adbdc6dc72d2517c9dfafdec90c21fcf1111e4fc442682578b749b80b",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.faq.text-im-video.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "faq",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Erscheinen Texte im Video, im Projekt und an Beat-Markern?",
       "keywords": [
         "text im video",
@@ -1034,14 +1124,19 @@
           "commit": "3b48bf1da9",
           "path": "src/lib/displayDuration.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "deae9498fe3d1a42ffd68a6c534a6480dbcec03ddcc76fdce90d0c10a144a265",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.faq.text-im-video.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "faq",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Do texts appear in the video, in the project and at beat markers?",
       "keywords": [
         "text in video",
@@ -1083,14 +1178,19 @@
           "commit": "3b48bf1da9",
           "path": "src/lib/displayDuration.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "cf9f6d964c63e7ee275ec6962223a4c11b9b1c3914d532d25924b12d128d467f",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.fehler.text-probleme.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "fehler",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Text-Manager: häufige Probleme und Lösungen",
       "keywords": [
         "text verschwindet",
@@ -1146,14 +1246,19 @@
           "path": "src/lib/textDefaults.ts",
           "lines": "170-225"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "3249fae6459c337228408838826bfa461826b7516cb8fc37c183248c480b5902",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.fehler.text-probleme.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "fehler",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Text Manager: common problems and solutions",
       "keywords": [
         "text disappears",
@@ -1209,7 +1314,12 @@
           "path": "src/lib/textDefaults.ts",
           "lines": "170-225"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "ee85c0df0c6675442ac2466597b232bd06ab8b3a60f17d2cb7ef4fa1eaa3f36b",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     }
   ]
 }
