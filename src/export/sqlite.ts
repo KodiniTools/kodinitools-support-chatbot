@@ -2,11 +2,13 @@
  * Export der freigegebenen Abschnitte in eine SQLite-Datei mit FTS5-Index.
  * Enthält nur Besucherfelder: keine Nachweise, keine Prüfnotizen, keine Repo-Namen.
  * Laufzeit-Server lesen ausschließlich diese Datei.
+ * sections_fts enthält gefalteten Text (fold); gesucht wird über src/search/index.ts.
  */
 import { rm } from 'node:fs/promises';
 import { DatabaseSync } from 'node:sqlite';
 import { isApproved } from '../kb/load.js';
 import type { Manifest, Section } from '../kb/schema.js';
+import { fold } from '../search/text.js';
 
 export interface ExportOptions {
   /** Nur für Tests und die Vorschau: Entwürfe mit exportieren. Im Betrieb immer false. */
@@ -56,7 +58,7 @@ export async function exportSqlite(
         topic TEXT NOT NULL, title TEXT NOT NULL, keywords TEXT NOT NULL, content TEXT NOT NULL, public_url TEXT NOT NULL
       );
       CREATE VIRTUAL TABLE sections_fts USING fts5(
-        title, keywords, content,
+        title, keywords, content, tool_terms,
         id UNINDEXED, tool_id UNINDEXED, lang UNINDEXED, topic UNINDEXED,
         tokenize = 'unicode61 remove_diacritics 2'
       );
@@ -88,7 +90,11 @@ export async function exportSqlite(
 
     const insSec = db.prepare('INSERT INTO sections VALUES (?, ?, ?, ?, ?, ?, ?, ?)');
     const insFts = db.prepare(
-      'INSERT INTO sections_fts (title, keywords, content, id, tool_id, lang, topic) VALUES (?, ?, ?, ?, ?, ?, ?)',
+      'INSERT INTO sections_fts (title, keywords, content, tool_terms, id, tool_id, lang, topic) VALUES (?, ?, ?, ?, ?, ?, ?, ?)',
+    );
+    // Name und Aliase des Tools je Abschnitt: „Video“ in der Frage stärkt so alle Videokonverter-Abschnitte.
+    const toolTerms = new Map(
+      published.map((t) => [t.tool_id, fold([t.name.de, t.name.en, ...t.aliases].join(' | '))]),
     );
     const skipped: string[] = [];
     let n = 0;
@@ -104,7 +110,17 @@ export async function exportSqlite(
       // Suchbegriffe zusätzlich in ae/oe/ue-Schreibweise, damit „groesse“ auch „Größe“ findet.
       const kw = [...new Set(s.keywords.flatMap((k) => [k, normalizeAlias(k)]))].join(' | ');
       insSec.run(s.id, s.tool_id, s.lang, s.topic, s.title, kw, s.content, s.public_url);
-      insFts.run(s.title, kw, s.content, s.id, s.tool_id, s.lang, s.topic);
+      // Der Suchindex enthält gefalteten Text (siehe search/text.ts), die Tabelle sections den Originaltext.
+      insFts.run(
+        fold(s.title),
+        fold(kw),
+        fold(s.content),
+        toolTerms.get(s.tool_id) ?? '',
+        s.id,
+        s.tool_id,
+        s.lang,
+        s.topic,
+      );
       n++;
     }
     db.exec('COMMIT');

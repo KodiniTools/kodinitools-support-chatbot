@@ -1,0 +1,809 @@
+{
+  "tool_id": "playlist-generator",
+  "sections": [
+    {
+      "id": "playlist-generator.anleitung.blog-wiedergabeliste-erstellen-1.de",
+      "tool_id": "playlist-generator",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Wiedergabeliste erstellen: M3U, PLS & XSPF kostenlos im Browser generieren",
+      "keywords": [
+        "wiedergabeliste",
+        "erstellen",
+        "xspf",
+        "kostenlos",
+        "browser",
+        "generieren"
+      ],
+      "public_url": "https://kodinitools.com/blog/wiedergabeliste-erstellen/",
+      "content": "Eine Wiedergabeliste von Hand zu schreiben ist mühsam: Dateinamen abtippen, Pfade prüfen, auf die richtige Syntax achten. Der KodiniTools Wiedergabeliste Generator nimmt Ihnen das ab. Sie ziehen Ihre Audiodateien in den Browser, legen die Reihenfolge fest und speichern die fertige Playlist in dem Format, das Ihr Player versteht – ohne Installation, ohne Registrierung.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/de/wiedergabeliste-erstellen.html"
+        }
+      ]
+    },
+    {
+      "id": "playlist-generator.anleitung.blog-wiedergabeliste-erstellen-2.de",
+      "tool_id": "playlist-generator",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Wiedergabeliste erstellen: M3U, PLS & XSPF kostenlos im Browser generieren: Was macht ein Wiedergabeliste Generator?",
+      "keywords": [
+        "macht",
+        "wiedergabeliste",
+        "generator",
+        "erstellen",
+        "xspf",
+        "kostenlos",
+        "browser",
+        "generieren"
+      ],
+      "public_url": "https://kodinitools.com/blog/wiedergabeliste-erstellen/",
+      "content": "Eine Playlist-Datei enthält keine Musik, sondern nur Verweise auf Audiodateien – in einer festgelegten Reihenfolge. Mediaplayer wie VLC, Winamp oder Foobar2000 lesen diese Datei und spielen die Titel nacheinander ab. Der Generator erzeugt genau diese Datei automatisch aus den Dateien, die Sie hinzufügen: mit korrekten Dateinamen, sauberer Syntax und optionalen Metadaten wie Titel und Dauer.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/de/wiedergabeliste-erstellen.html"
+        }
+      ]
+    },
+    {
+      "id": "playlist-generator.anleitung.blog-wiedergabeliste-erstellen-3.de",
+      "tool_id": "playlist-generator",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Wiedergabeliste erstellen: M3U, PLS & XSPF kostenlos im Browser generieren: Unterstützte Playlist-Formate im Überblick",
+      "keywords": [
+        "unterstützte",
+        "playlist",
+        "formate",
+        "überblick",
+        "wiedergabeliste",
+        "erstellen",
+        "xspf",
+        "kostenlos"
+      ],
+      "public_url": "https://kodinitools.com/blog/wiedergabeliste-erstellen/",
+      "content": "Format\nTyp\nIdealer Einsatz\nM3U | Textliste | Standard für VLC, Winamp und fast alle Player\nM3U8 | Textliste (UTF-8) | Dateinamen mit Umlauten oder Sonderzeichen\nPLS | INI-Struktur | Winamp, Streaming-Clients, ältere Player\nXSPF | XML | VLC, offener Standard mit Metadaten\nCUE | Cue-Sheet | Brennprogramme, Track-Marker\nTXT / CSV | Text / Tabelle | Dokumentation, Excel, Übersichten\nJSON | Strukturierte Daten | Eigene Apps, Web-Player, Skripte\nWelches Format wählen? Im Zweifel M3U – es funktioniert praktisch überall. Enthalten Ihre Dateinamen Umlaute oder Sonderzeichen, ist M3U8 die sicherere Wahl. Für VLC mit Zusatzinformationen eignet sich XSPF.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/de/wiedergabeliste-erstellen.html"
+        }
+      ]
+    },
+    {
+      "id": "playlist-generator.anleitung.blog-wiedergabeliste-erstellen-4.de",
+      "tool_id": "playlist-generator",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Wiedergabeliste erstellen: M3U, PLS & XSPF kostenlos im Browser generieren: Schritt-für-Schritt: Wiedergabeliste erstellen",
+      "keywords": [
+        "schritt",
+        "wiedergabeliste",
+        "erstellen",
+        "xspf",
+        "kostenlos",
+        "browser",
+        "generieren"
+      ],
+      "public_url": "https://kodinitools.com/blog/wiedergabeliste-erstellen/",
+      "content": "Wiedergabeliste Generator öffnen\nBesuchen Sie kodinitools.com/playlist_generator – kostenlos, keine Registrierung.\nAudiodateien hinzufügen\nEinzelne Dateien oder ganze Ordner auswählen, per Drag & Drop ablegen oder mit Strg+V einfügen. Die interaktive Trackliste zeigt sofort Anzahl, Gesamtgrösse und Gesamtdauer.\nAbspielreihenfolge festlegen\nAlphabetisch, nach Datum, zufällig oder manuell – bei manueller Sortierung ziehen Sie die Titel einfach an die gewünschte Position. Einzelne Tracks lassen sich per Häkchen abwählen oder entfernen.\nWiedergabeliste benennen & Format wählen\nNamen vergeben und rechts das Vorschau-Format anklicken. Die Vorschau aktualisiert sich live – Sie sehen exakt, was in der Datei landet.\nSpeichern oder kopieren\nMit „Speichern unter…\" laden Sie die Playlist-Datei herunter. Alternativ kopieren Sie den Inhalt in die Zwischenablage, etwa für einen eigenen Player.\nWichtig für M3U und XSPF: Speichern Sie die Playlist-Datei im selben Ordner wie Ihre Audiodateien. Nur so finden VLC, Winamp und Co. die Titel, da die Liste relative Dateinamen enthält.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/de/wiedergabeliste-erstellen.html"
+        }
+      ]
+    },
+    {
+      "id": "playlist-generator.anleitung.blog-wiedergabeliste-erstellen-5.de",
+      "tool_id": "playlist-generator",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Wiedergabeliste erstellen: M3U, PLS & XSPF kostenlos im Browser generieren: Vor dem Speichern anhören",
+      "keywords": [
+        "speichern",
+        "anhören",
+        "wiedergabeliste",
+        "erstellen",
+        "xspf",
+        "kostenlos",
+        "browser",
+        "generieren"
+      ],
+      "public_url": "https://kodinitools.com/blog/wiedergabeliste-erstellen/",
+      "content": "Der integrierte Player am unteren Rand spielt die Trackliste direkt ab – mit Vor/Zurück, Stopp, Wiederholung und Lautstärkeregler. So prüfen Sie die Reihenfolge, bevor Sie die Playlist exportieren, und sortieren bei Bedarf noch einmal um.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/de/wiedergabeliste-erstellen.html"
+        }
+      ]
+    },
+    {
+      "id": "playlist-generator.anleitung.blog-wiedergabeliste-erstellen-6.de",
+      "tool_id": "playlist-generator",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Wiedergabeliste erstellen: M3U, PLS & XSPF kostenlos im Browser generieren: Datenschutz: Alles bleibt im Browser",
+      "keywords": [
+        "datenschutz",
+        "alles",
+        "bleibt",
+        "browser",
+        "wiedergabeliste",
+        "erstellen",
+        "xspf",
+        "kostenlos"
+      ],
+      "public_url": "https://kodinitools.com/blog/wiedergabeliste-erstellen/",
+      "content": "Der Generator verarbeitet Ihre Dateien lokal im Browser. Es wird nichts hochgeladen – weder die Audiodateien noch die Dateinamen. Das macht das Tool auch für grosse Sammlungen mit mehreren hundert Titeln praktikabel: Es gibt keine Upload-Wartezeit und keine Grössenlimits durch einen Server.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/de/wiedergabeliste-erstellen.html"
+        }
+      ]
+    },
+    {
+      "id": "playlist-generator.anleitung.blog-wiedergabeliste-erstellen-7.de",
+      "tool_id": "playlist-generator",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Wiedergabeliste erstellen: M3U, PLS & XSPF kostenlos im Browser generieren: Typische Anwendungsfälle",
+      "keywords": [
+        "typische",
+        "anwendungsfälle",
+        "wiedergabeliste",
+        "erstellen",
+        "xspf",
+        "kostenlos",
+        "browser",
+        "generieren"
+      ],
+      "public_url": "https://kodinitools.com/blog/wiedergabeliste-erstellen/",
+      "content": "- Party oder Veranstaltung: Musik-Ordner hinzufügen, zufällig mischen, als M3U in VLC laden.\n- DJ-Sets und Radioshows: Manuelle Reihenfolge mit Drag & Drop, Export als CUE oder PLS.\n- Hörbücher und Podcasts: Kapitel alphabetisch oder nach Datum sortieren, damit nichts durcheinandergerät.\n- Archiv und Dokumentation: Titelübersicht als CSV für Excel oder als JSON für eigene Anwendungen exportieren.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/de/wiedergabeliste-erstellen.html"
+        }
+      ]
+    },
+    {
+      "id": "playlist-generator.anleitung.blog-wiedergabeliste-erstellen-1.en",
+      "tool_id": "playlist-generator",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "How to Create a Playlist: Generate M3U, PLS & XSPF Free in Your Browser",
+      "keywords": [
+        "create",
+        "playlist",
+        "generate",
+        "xspf",
+        "free",
+        "browser"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/create-playlist-m3u/",
+      "content": "Writing a playlist by hand is tedious: typing file names, checking paths, getting the syntax right. The KodiniTools Audio Playlist Generator does it for you. Drop your audio files into the browser, set the order, and save the finished playlist in the format your player understands — no installation, no registration.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/en/create-playlist-m3u.html"
+        }
+      ]
+    },
+    {
+      "id": "playlist-generator.anleitung.blog-wiedergabeliste-erstellen-2.en",
+      "tool_id": "playlist-generator",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "How to Create a Playlist: Generate M3U, PLS & XSPF Free in Your Browser: What Does a Playlist Generator Do?",
+      "keywords": [
+        "playlist",
+        "generator",
+        "create",
+        "generate",
+        "xspf",
+        "free",
+        "browser"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/create-playlist-m3u/",
+      "content": "A playlist file contains no music — only references to audio files in a defined order. Media players such as VLC, Winamp or Foobar2000 read this file and play the tracks one after another. The generator builds exactly this file automatically from the files you add: correct file names, clean syntax, and optional metadata such as title and duration.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/en/create-playlist-m3u.html"
+        }
+      ]
+    },
+    {
+      "id": "playlist-generator.anleitung.blog-wiedergabeliste-erstellen-3.en",
+      "tool_id": "playlist-generator",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "How to Create a Playlist: Generate M3U, PLS & XSPF Free in Your Browser: Supported Playlist Formats at a Glance",
+      "keywords": [
+        "supported",
+        "playlist",
+        "formats",
+        "glance",
+        "create",
+        "generate",
+        "xspf",
+        "free"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/create-playlist-m3u/",
+      "content": "Format\nType\nBest for\nM3U | Text list | Standard for VLC, Winamp and almost every player\nM3U8 | Text list (UTF-8) | File names with accents or special characters\nPLS | INI structure | Winamp, streaming clients, older players\nXSPF | XML | VLC, open standard with metadata\nCUE | Cue sheet | Burning software, track markers\nTXT / CSV | Text / table | Documentation, Excel, overviews\nJSON | Structured data | Custom apps, web players, scripts\nWhich format should you pick? When in doubt, M3U — it works practically everywhere. If your file names contain accents or special characters, M3U8 is the safer choice. For VLC with extra information, use XSPF.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/en/create-playlist-m3u.html"
+        }
+      ]
+    },
+    {
+      "id": "playlist-generator.anleitung.blog-wiedergabeliste-erstellen-4.en",
+      "tool_id": "playlist-generator",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "How to Create a Playlist: Generate M3U, PLS & XSPF Free in Your Browser: Step by Step: Creating a Playlist",
+      "keywords": [
+        "step",
+        "creating",
+        "playlist",
+        "create",
+        "generate",
+        "xspf",
+        "free",
+        "browser"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/create-playlist-m3u/",
+      "content": "Open the Playlist Generator\nGo to kodinitools.com/playlist_generator — free, no registration.\nAdd audio files\nSelect individual files or entire folders, drag and drop them, or paste with Ctrl+V. The interactive track list immediately shows the number of tracks, total size and total duration.\nSet the playback order\nAlphabetical, by date, random or manual — in manual mode simply drag the tracks to the position you want. Individual tracks can be unchecked or removed.\nName the playlist & choose a format\nEnter a name and click the preview format on the right. The preview updates live — you see exactly what ends up in the file.\nSave or copy\nUse \"Save As…\" to download the playlist file. Alternatively, copy the content to the clipboard, for example for your own player.\nImportant for M3U and XSPF: Save the playlist file in the same folder as your audio files. Only then can VLC, Winamp and others find the tracks, because the list contains relative file names.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/en/create-playlist-m3u.html"
+        }
+      ]
+    },
+    {
+      "id": "playlist-generator.anleitung.blog-wiedergabeliste-erstellen-5.en",
+      "tool_id": "playlist-generator",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "How to Create a Playlist: Generate M3U, PLS & XSPF Free in Your Browser: Listen Before You Save",
+      "keywords": [
+        "listen",
+        "before",
+        "save",
+        "create",
+        "playlist",
+        "generate",
+        "xspf",
+        "free"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/create-playlist-m3u/",
+      "content": "The built-in player at the bottom plays the track list directly — with previous/next, stop, repeat and a volume slider. Check the order before exporting the playlist and reorder if needed.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/en/create-playlist-m3u.html"
+        }
+      ]
+    },
+    {
+      "id": "playlist-generator.anleitung.blog-wiedergabeliste-erstellen-6.en",
+      "tool_id": "playlist-generator",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "How to Create a Playlist: Generate M3U, PLS & XSPF Free in Your Browser: Privacy: Everything Stays in Your Browser",
+      "keywords": [
+        "privacy",
+        "everything",
+        "stays",
+        "browser",
+        "create",
+        "playlist",
+        "generate",
+        "xspf"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/create-playlist-m3u/",
+      "content": "The generator processes your files locally in the browser. Nothing is uploaded — neither the audio files nor the file names. This also makes the tool practical for large collections with several hundred tracks: no upload waiting time and no size limits imposed by a server.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/en/create-playlist-m3u.html"
+        }
+      ]
+    },
+    {
+      "id": "playlist-generator.anleitung.blog-wiedergabeliste-erstellen-7.en",
+      "tool_id": "playlist-generator",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "How to Create a Playlist: Generate M3U, PLS & XSPF Free in Your Browser: Typical Use Cases",
+      "keywords": [
+        "typical",
+        "cases",
+        "create",
+        "playlist",
+        "generate",
+        "xspf",
+        "free",
+        "browser"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/create-playlist-m3u/",
+      "content": "- Parties and events: add the music folder, shuffle randomly, load as M3U in VLC.\n- DJ sets and radio shows: manual order via drag and drop, export as CUE or PLS.\n- Audiobooks and podcasts: sort chapters alphabetically or by date so nothing gets mixed up.\n- Archives and documentation: export the track overview as CSV for Excel or as JSON for your own applications.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/en/create-playlist-m3u.html"
+        }
+      ]
+    },
+    {
+      "id": "playlist-generator.faq.faq-q1-title.de",
+      "tool_id": "playlist-generator",
+      "lang": "de",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Was ist eine M3U-Datei?",
+      "keywords": [
+        "datei",
+        "playlist generator",
+        "playlist-generator"
+      ],
+      "public_url": "https://kodinitools.com/playlist_generator/",
+      "content": "Eine M3U-Datei ist eine einfache Textdatei, die die Pfade zu Audio- oder Videodateien auflistet. Sie wird von vielen Mediaplayern (z.B. VLC, Winamp, iTunes) verwendet, um Wiedergabelisten zu organisieren und abzuspielen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "playlist-generator.faq.faq-q9-title.de",
+      "tool_id": "playlist-generator",
+      "lang": "de",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Was ist eine XSPF-Datei?",
+      "keywords": [
+        "xspf",
+        "datei",
+        "playlist generator"
+      ],
+      "public_url": "https://kodinitools.com/playlist_generator/",
+      "content": "XSPF (XML Shareable Wiedergabeliste Format) ist ein moderner, offener Standard für Wiedergabelisten. Im Gegensatz zu M3U ist sie im XML-Format strukturiert, was sie flexibler macht. Sie wird von vielen Playern wie VLC unterstützt und ist ideal, um Wiedergabelisten zwischen verschiedenen Programmen und Systemen auszutauschen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "playlist-generator.faq.faq-q2-title.de",
+      "tool_id": "playlist-generator",
+      "lang": "de",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Welche Audioformate werden unterstützt?",
+      "keywords": [
+        "audioformate",
+        "werden",
+        "unterstützt"
+      ],
+      "public_url": "https://kodinitools.com/playlist_generator/",
+      "content": "Der Generator unterstützt die gängigsten Audioformate: .mp3 , .wav und .flac . Andere Dateitypen werden ignoriert. ZIP-Archive werden direkt im Browser entpackt und die enthaltenen Audiodateien übernommen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "playlist-generator.faq.faq-q3-title.de",
+      "tool_id": "playlist-generator",
+      "lang": "de",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Werden meine Dateien irgendwo hochgeladen?",
+      "keywords": [
+        "werden",
+        "meine",
+        "dateien",
+        "irgendwo",
+        "hochgeladen"
+      ],
+      "public_url": "https://kodinitools.com/playlist_generator/",
+      "content": "Nein, absolut nicht. Die gesamte Verarbeitung geschieht ausschliesslich lokal in Ihrem Browser. Ihre Audio-Dateien verlassen zu keinem Zeitpunkt Ihren Computer.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "playlist-generator.faq.faq-q4-title.de",
+      "tool_id": "playlist-generator",
+      "lang": "de",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Warum sind die Pfade in der Wiedergabeliste nur die Dateinamen?",
+      "keywords": [
+        "warum",
+        "pfade",
+        "wiedergabeliste",
+        "dateinamen"
+      ],
+      "public_url": "https://kodinitools.com/playlist_generator/",
+      "content": "Das Tool verwendet bewusst relative Pfade (nur den Dateinamen). Darum müssen Sie die Wiedergabeliste-Datei im selben Ordner wie Ihre Musik speichern. Dadurch funktioniert die Wiedergabeliste auch dann noch, wenn Sie den gesamten Ordner auf einen anderen Computer verschieben.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "playlist-generator.faq.faq-q5-title.de",
+      "tool_id": "playlist-generator",
+      "lang": "de",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Wofür ist das JSON-Format gut?",
+      "keywords": [
+        "wofür",
+        "json",
+        "format"
+      ],
+      "public_url": "https://kodinitools.com/playlist_generator/",
+      "content": "JSON ist ein Datenformat, das oft von Entwicklern oder in Webanwendungen verwendet wird. Sie könnten eine JSON-Wiedergabeliste z.B. nutzen, um die Trackliste auf einer Webseite dynamisch anzuzeigen oder in einem eigenen Softwareprojekt zu verarbeiten. Für normale Mediaplayer sind M3U oder XSPF die bessere Wahl.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "playlist-generator.faq.faq-q6-title.de",
+      "tool_id": "playlist-generator",
+      "lang": "de",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Welche Browser werden unterstützt?",
+      "keywords": [
+        "browser",
+        "werden",
+        "unterstützt"
+      ],
+      "public_url": "https://kodinitools.com/playlist_generator/",
+      "content": "Der Audio Wiedergabeliste Generator funktioniert in allen modernen Browsern (Chrome, Firefox, Safari, Edge). Die Speicherfunktion nutzt die File System Access API und ist am besten in Chrome und Edge verfügbar.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "playlist-generator.faq.faq-q7-title.de",
+      "tool_id": "playlist-generator",
+      "lang": "de",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Ist der Generator kostenlos?",
+      "keywords": [
+        "generator",
+        "kostenlos",
+        "playlist generator"
+      ],
+      "public_url": "https://kodinitools.com/playlist_generator/",
+      "content": "Ja, der Audio Wiedergabeliste Generator ist vollständig kostenlos und erfordert keine Registrierung. Wenn Ihnen das Tool gefällt, können Sie uns gerne mit einer kleinen Spende unterstützen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "playlist-generator.faq.faq-q8-title.de",
+      "tool_id": "playlist-generator",
+      "lang": "de",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Kann ich den Generator offline nutzen?",
+      "keywords": [
+        "generator",
+        "offline",
+        "nutzen"
+      ],
+      "public_url": "https://kodinitools.com/playlist_generator/",
+      "content": "Da die gesamte Verarbeitung lokal in Ihrem Browser stattfindet, benötigen Sie nur für den ersten Zugriff eine Internetverbindung. Sobald die Seite geladen ist, können Sie auch ohne Internet Wiedergabelisten erstellen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "playlist-generator.faq.faq-q1-title.en",
+      "tool_id": "playlist-generator",
+      "lang": "en",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "What is an M3U file?",
+      "keywords": [
+        "file",
+        "playlist generator",
+        "playlist-generator"
+      ],
+      "public_url": "https://kodinitools.com/playlist_generator/?lang=en",
+      "content": "An M3U file is a plain text file that lists the paths to audio or video files. It is used by many media players (e.g., VLC, Winamp, iTunes) to organize and play playlists.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "playlist-generator.faq.faq-q9-title.en",
+      "tool_id": "playlist-generator",
+      "lang": "en",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "What is an XSPF file?",
+      "keywords": [
+        "xspf",
+        "file",
+        "playlist generator"
+      ],
+      "public_url": "https://kodinitools.com/playlist_generator/?lang=en",
+      "content": "XSPF (XML Shareable Playlist Format) is a modern, open standard for playlists. Unlike M3U, it is structured in XML format, which makes it more flexible. It is supported by many players like VLC and is ideal for sharing playlists between different programs and systems.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "playlist-generator.faq.faq-q2-title.en",
+      "tool_id": "playlist-generator",
+      "lang": "en",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Which audio formats are supported?",
+      "keywords": [
+        "audio",
+        "formats",
+        "supported"
+      ],
+      "public_url": "https://kodinitools.com/playlist_generator/?lang=en",
+      "content": "The generator supports the most common audio formats: .mp3 , .wav , and .flac . Other file types will be ignored. ZIP archives are extracted right in the browser and the audio files inside are added.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "playlist-generator.faq.faq-q3-title.en",
+      "tool_id": "playlist-generator",
+      "lang": "en",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Are my files uploaded anywhere?",
+      "keywords": [
+        "files",
+        "uploaded",
+        "anywhere"
+      ],
+      "public_url": "https://kodinitools.com/playlist_generator/?lang=en",
+      "content": "No, absolutely not. All processing happens exclusively locally in your browser. Your audio files never leave your computer.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "playlist-generator.faq.faq-q4-title.en",
+      "tool_id": "playlist-generator",
+      "lang": "en",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Why are the paths in the playlist just the filenames?",
+      "keywords": [
+        "paths",
+        "playlist",
+        "just",
+        "filenames"
+      ],
+      "public_url": "https://kodinitools.com/playlist_generator/?lang=en",
+      "content": "The tool intentionally uses relative paths (just the filename). This is why you need to save the playlist file in the same folder as your music. This allows the playlist to work even if you move the entire folder to another computer.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "playlist-generator.faq.faq-q5-title.en",
+      "tool_id": "playlist-generator",
+      "lang": "en",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "What is the JSON format good for?",
+      "keywords": [
+        "json",
+        "format",
+        "good"
+      ],
+      "public_url": "https://kodinitools.com/playlist_generator/?lang=en",
+      "content": "JSON is a data format often used by developers or in web applications. You could use a JSON playlist to dynamically display the track list on a website or to process it in your own software project. For regular media players, M3U or XSPF is the better choice.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "playlist-generator.faq.faq-q6-title.en",
+      "tool_id": "playlist-generator",
+      "lang": "en",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Which browsers are supported?",
+      "keywords": [
+        "browsers",
+        "supported",
+        "playlist generator"
+      ],
+      "public_url": "https://kodinitools.com/playlist_generator/?lang=en",
+      "content": "The Audio Playlist Generator works in all modern browsers (Chrome, Firefox, Safari, Edge). The save function uses the File System Access API and works best in Chrome and Edge.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "playlist-generator.faq.faq-q7-title.en",
+      "tool_id": "playlist-generator",
+      "lang": "en",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Is the generator free?",
+      "keywords": [
+        "generator",
+        "free",
+        "playlist generator"
+      ],
+      "public_url": "https://kodinitools.com/playlist_generator/?lang=en",
+      "content": "Yes, the Audio Playlist Generator is completely free and requires no registration. If you like the tool, feel free to support us with a small donation.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "playlist-generator.faq.faq-q8-title.en",
+      "tool_id": "playlist-generator",
+      "lang": "en",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Can I use the generator offline?",
+      "keywords": [
+        "generator",
+        "offline",
+        "playlist generator"
+      ],
+      "public_url": "https://kodinitools.com/playlist_generator/?lang=en",
+      "content": "Since all processing takes place locally in your browser, you only need an internet connection for the initial access. Once the page is loaded, you can create playlists even without internet.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    }
+  ]
+}

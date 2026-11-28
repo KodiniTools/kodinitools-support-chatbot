@@ -34,8 +34,9 @@ def sec(tool, topic, slug, url_path, de, en, provenance, facts=(), note=None):
         res.append(s)
     return res
 
-def write(tool, sections):
+def write(tool, sections, suffix=''):
+    """suffix='.extra' schreibt <tool>.extra.json (Ergänzungen neben der Erstfassung)."""
     os.makedirs(OUT, exist_ok=True)
-    with open(os.path.join(OUT, f'{tool}.json'), 'w', encoding='utf8') as f:
+    with open(os.path.join(OUT, f'{tool}{suffix}.json'), 'w', encoding='utf8') as f:
         json.dump({'tool_id': tool, 'sections': sections}, f, ensure_ascii=False, indent=2)
         f.write('\n')

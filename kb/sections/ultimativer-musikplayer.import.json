@@ -1,0 +1,564 @@
+{
+  "tool_id": "ultimativer-musikplayer",
+  "sections": [
+    {
+      "id": "ultimativer-musikplayer.anleitung.blog-ultimativer-musikplayer-1.de",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Ultimativer Musikplayer: Lokale Musik im Browser abspielen mit Visualizer",
+      "keywords": [
+        "ultimativer",
+        "musikplayer",
+        "lokale",
+        "musik",
+        "browser",
+        "abspielen",
+        "visualizer"
+      ],
+      "public_url": "https://kodinitools.com/blog/ultimativer-musikplayer/",
+      "content": "Eine Musiksammlung auf der Festplatte, aber kein Player installiert, oder einer, der mit Werbung, Konto-Zwang und Cloud-Sync nervt? Der Ultimative Musikplayer von KodiniTools spielt lokale Audiodateien direkt im Browser ab. Ordner hineinziehen, Play drücken, fertig. Dazu gibt es Shuffle, Repeat und einen Visualizer, der den Takt sichtbar macht.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/de/ultimativer-musikplayer.html"
+        }
+      ]
+    },
+    {
+      "id": "ultimativer-musikplayer.anleitung.blog-ultimativer-musikplayer-2.de",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Ultimativer Musikplayer: Lokale Musik im Browser abspielen mit Visualizer: Was der Musikplayer bietet",
+      "keywords": [
+        "musikplayer",
+        "bietet",
+        "ultimativer",
+        "lokale",
+        "musik",
+        "browser",
+        "abspielen",
+        "visualizer"
+      ],
+      "public_url": "https://kodinitools.com/blog/ultimativer-musikplayer/",
+      "content": "- Dateien und Ordner laden: Einzelne Titel oder ganze Ordner per Drag & Drop ablegen, über die Buttons auswählen oder mit Strg+V einfügen. Ein Ordner wird komplett als Playlist übernommen.\n- Playlist-Verwaltung: Die Leiste unten zeigt den aktuellen Titel und die Position in der Liste, etwa „Titel 3 von 25\". Mit Vor und Zurück springen Sie durch die Sammlung.\n- Shuffle und Repeat: Zufällige Reihenfolge für Abwechslung, Wiederholung für Dauerbetrieb bei Party oder Arbeit.\n- Visualizer: Ein LED-Equalizer reagiert live auf die Musik. Im Dropdown lassen sich weitere Darstellungen wählen, ein Regler daneben passt die Anzeige an.\n- Transport und Lautstärke: Play, Pause, Stopp, Fortschrittsbalken mit verstrichener und verbleibender Zeit sowie Lautstärkeregler mit Stummschaltung.\n- Formate: Alle gängigen Audioformate, die der Browser abspielen kann, darunter MP3, WAV, OGG, FLAC und M4A.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/de/ultimativer-musikplayer.html"
+        }
+      ]
+    },
+    {
+      "id": "ultimativer-musikplayer.anleitung.blog-ultimativer-musikplayer-3.de",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Ultimativer Musikplayer: Lokale Musik im Browser abspielen mit Visualizer: Schritt-für-Schritt: Musik im Browser abspielen",
+      "keywords": [
+        "schritt",
+        "musik",
+        "browser",
+        "abspielen",
+        "ultimativer",
+        "musikplayer",
+        "lokale",
+        "visualizer"
+      ],
+      "public_url": "https://kodinitools.com/blog/ultimativer-musikplayer/",
+      "content": "Musikplayer öffnen\nBesuchen Sie kodinitools.com/ultimativer-musikplayer – kostenlos, keine Registrierung.\nDateien oder Ordner hinzufügen\nMusik in die gestrichelte Fläche ziehen oder „Dateien auswählen\" bzw. „Ordner auswählen\" anklicken. Die Titel landen sofort in der Playlist, der erste startet.\nWiedergabe steuern\nMit den Tasten in der Leiste unten pausieren, stoppen oder zum nächsten Titel springen. Der Fortschrittsbalken lässt sich anklicken, um innerhalb eines Titels zu springen.\nShuffle oder Repeat aktivieren\nDie beiden äusseren Tasten der Transportgruppe schalten Zufallswiedergabe und Wiederholung ein und aus.\nVisualizer anpassen\nUnter dem Visualizer den gewünschten Modus im Dropdown wählen und mit dem Regler die Darstellung feinjustieren.\nTipp für grosse Sammlungen: Legen Sie Ihre Musik in Unterordnern nach Genre oder Stimmung ab. Ein Ordner pro Anlass, per „Ordner auswählen\" geladen, ersetzt das manuelle Zusammenstellen einer Playlist. Wer Playlists als Datei braucht, findet im Wiedergabeliste Generator das passende Werkzeug.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/de/ultimativer-musikplayer.html"
+        }
+      ]
+    },
+    {
+      "id": "ultimativer-musikplayer.anleitung.blog-ultimativer-musikplayer-4.de",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Ultimativer Musikplayer: Lokale Musik im Browser abspielen mit Visualizer: Wann ein Browser-Player die bessere Wahl ist",
+      "keywords": [
+        "wann",
+        "browser",
+        "player",
+        "bessere",
+        "wahl",
+        "ultimativer",
+        "musikplayer",
+        "lokale"
+      ],
+      "public_url": "https://kodinitools.com/blog/ultimativer-musikplayer/",
+      "content": "- Fremder Rechner: Im Büro, in der Schule oder bei Freunden Musik von USB-Stick oder Download-Ordner abspielen, ohne etwas zu installieren.\n- Hintergrundmusik: Ein Tab mit dem Player läuft neben der Arbeit, ohne dass eine separate App Ressourcen belegt.\n- Party und Veranstaltung: Ordner laden, Shuffle und Repeat an, Visualizer auf den Beamer.\n- Schnelles Vorhören: Downloads, Aufnahmen oder Exporte aus anderen KodiniTools sofort prüfen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/de/ultimativer-musikplayer.html"
+        }
+      ]
+    },
+    {
+      "id": "ultimativer-musikplayer.anleitung.blog-ultimativer-musikplayer-5.de",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Ultimativer Musikplayer: Lokale Musik im Browser abspielen mit Visualizer: Datenschutz: Musik bleibt auf Ihrem Gerät",
+      "keywords": [
+        "datenschutz",
+        "musik",
+        "bleibt",
+        "ihrem",
+        "gerät",
+        "ultimativer",
+        "musikplayer",
+        "lokale"
+      ],
+      "public_url": "https://kodinitools.com/blog/ultimativer-musikplayer/",
+      "content": "Der Player liest die Dateien direkt aus dem Browser, es wird nichts hochgeladen. Weder Titel noch Dateinamen verlassen Ihren Rechner. Das gilt auch für den Visualizer, der die Audiodaten lokal über die Web Audio API analysiert.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/de/ultimativer-musikplayer.html"
+        }
+      ]
+    },
+    {
+      "id": "ultimativer-musikplayer.anleitung.blog-ultimativer-musikplayer-1.en",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Ultimate Music Player: Play Local Music in Your Browser with a Visualizer",
+      "keywords": [
+        "ultimate",
+        "music",
+        "player",
+        "play",
+        "local",
+        "browser",
+        "visualizer"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/ultimate-music-player/",
+      "content": "A music collection on your hard drive but no player installed, or one that nags you with ads, forced accounts and cloud sync? The KodiniTools Ultimate Music Player plays local audio files directly in your browser. Drop a folder in, press play, done. Shuffle, repeat and a visualizer that makes the beat visible are included.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/en/ultimate-music-player.html"
+        }
+      ]
+    },
+    {
+      "id": "ultimativer-musikplayer.anleitung.blog-ultimativer-musikplayer-2.en",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Ultimate Music Player: Play Local Music in Your Browser with a Visualizer: What the Music Player Offers",
+      "keywords": [
+        "music",
+        "player",
+        "offers",
+        "ultimate",
+        "play",
+        "local",
+        "browser",
+        "visualizer"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/ultimate-music-player/",
+      "content": "- Load files and folders: drop single tracks or entire folders, pick them via the buttons, or paste with Ctrl+V. A folder is taken over as a complete playlist.\n- Playlist management: the bar at the bottom shows the current track and its position in the list, such as \"Track 3 of 25\". Previous and next jump through the collection.\n- Shuffle and repeat: random order for variety, repeat for continuous playback at a party or while working.\n- Visualizer: an LED equalizer reacts live to the music. The dropdown offers further display modes, and a slider next to it adjusts the display.\n- Transport and volume: play, pause, stop, a progress bar with elapsed and remaining time, plus a volume slider with mute.\n- Formats: all common audio formats your browser can play, including MP3, WAV, OGG, FLAC and M4A.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/en/ultimate-music-player.html"
+        }
+      ]
+    },
+    {
+      "id": "ultimativer-musikplayer.anleitung.blog-ultimativer-musikplayer-3.en",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Ultimate Music Player: Play Local Music in Your Browser with a Visualizer: Step by Step: Playing Music in the Browser",
+      "keywords": [
+        "step",
+        "playing",
+        "music",
+        "browser",
+        "ultimate",
+        "player",
+        "play",
+        "local"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/ultimate-music-player/",
+      "content": "Open the Music Player\nGo to kodinitools.com/ultimativer-musikplayer — free, no registration.\nAdd files or a folder\nDrag music into the dashed area or click \"Select Files\" or \"Select Folder\". The tracks appear in the playlist immediately and the first one starts.\nControl playback\nUse the buttons in the bar at the bottom to pause, stop or skip to the next track. Click the progress bar to jump within a track.\nEnable shuffle or repeat\nThe two outer buttons of the transport group toggle random playback and repeat.\nAdjust the visualizer\nBelow the visualizer, choose the mode in the dropdown and fine-tune the display with the slider.\nTip for large collections: keep your music in subfolders by genre or mood. One folder per occasion, loaded via \"Select Folder\", replaces assembling a playlist by hand. If you need playlists as files, the Playlist Generator is the right tool.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/en/ultimate-music-player.html"
+        }
+      ]
+    },
+    {
+      "id": "ultimativer-musikplayer.anleitung.blog-ultimativer-musikplayer-4.en",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Ultimate Music Player: Play Local Music in Your Browser with a Visualizer: When a Browser Player Is the Better Choice",
+      "keywords": [
+        "browser",
+        "player",
+        "better",
+        "choice",
+        "ultimate",
+        "music",
+        "play",
+        "local"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/ultimate-music-player/",
+      "content": "- Someone else's computer: play music from a USB stick or download folder at the office, at school or at a friend's place without installing anything.\n- Background music: a tab with the player runs alongside your work without a separate app taking up resources.\n- Parties and events: load a folder, turn on shuffle and repeat, put the visualizer on the projector.\n- Quick preview: check downloads, recordings or exports from other KodiniTools right away.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/en/ultimate-music-player.html"
+        }
+      ]
+    },
+    {
+      "id": "ultimativer-musikplayer.anleitung.blog-ultimativer-musikplayer-5.en",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Ultimate Music Player: Play Local Music in Your Browser with a Visualizer: Privacy: Music Stays on Your Device",
+      "keywords": [
+        "privacy",
+        "music",
+        "stays",
+        "device",
+        "ultimate",
+        "player",
+        "play",
+        "local"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/ultimate-music-player/",
+      "content": "The player reads files directly in the browser; nothing is uploaded. Neither tracks nor file names leave your computer. The same applies to the visualizer, which analyzes the audio locally via the Web Audio API.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/en/ultimate-music-player.html"
+        }
+      ]
+    },
+    {
+      "id": "ultimativer-musikplayer.faq.faq-formats-question.de",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "de",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Welche Audio-Formate werden unterstützt?",
+      "keywords": [
+        "audio",
+        "formate",
+        "werden",
+        "unterstützt"
+      ],
+      "public_url": "https://kodinitools.com/ultimativer-musikplayer/",
+      "content": "Unser Player unterstützt alle gängigen Audio-Formate: MP3, WAV, FLAC, M4A, OGG, AAC und WebM. Die Unterstützung hängt von Ihrem Browser ab, aber moderne Browser unterstützen fast alle Formate.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "a395d07b33",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js"
+        }
+      ]
+    },
+    {
+      "id": "ultimativer-musikplayer.faq.faq-free-question.de",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "de",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Ist der Musikplayer kostenlos?",
+      "keywords": [
+        "musikplayer",
+        "kostenlos",
+        "ultimativer musikplayer"
+      ],
+      "public_url": "https://kodinitools.com/ultimativer-musikplayer/",
+      "content": "Ja, der Player ist vollständig kostenlos und Open Source. Es gibt keine versteckten Kosten, keine Registrierung erforderlich und keine Werbung.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "a395d07b33",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js"
+        }
+      ]
+    },
+    {
+      "id": "ultimativer-musikplayer.faq.faq-visualization-question.de",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "de",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Wie funktioniert die Audio-Visualisierung?",
+      "keywords": [
+        "funktioniert",
+        "audio",
+        "visualisierung"
+      ],
+      "public_url": "https://kodinitools.com/ultimativer-musikplayer/",
+      "content": "Die Visualisierung analysiert in Echtzeit die Frequenzen Ihrer Musik und erstellt dynamische, visuelle Effekte. Sie können zwischen 10 verschiedenen Modi wählen und die Intensität anpassen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "a395d07b33",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js"
+        }
+      ]
+    },
+    {
+      "id": "ultimativer-musikplayer.faq.faq-mobile-question.de",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "de",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Funktioniert der Player auf Mobilgeräten?",
+      "keywords": [
+        "funktioniert",
+        "player",
+        "mobilgeräten"
+      ],
+      "public_url": "https://kodinitools.com/ultimativer-musikplayer/",
+      "content": "Ja, der Player ist vollständig responsiv und funktioniert perfekt auf Smartphones und Tablets. Alle Funktionen sind für Touch-Bedienung optimiert.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "a395d07b33",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js"
+        }
+      ]
+    },
+    {
+      "id": "ultimativer-musikplayer.faq.faq-privacy-question.de",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "de",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Werden meine Dateien irgendwo gespeichert?",
+      "keywords": [
+        "werden",
+        "meine",
+        "dateien",
+        "irgendwo",
+        "gespeichert"
+      ],
+      "public_url": "https://kodinitools.com/ultimativer-musikplayer/",
+      "content": "Nein, alle Ihre Audio-Dateien bleiben lokal auf Ihrem Gerät. Es werden keine Dateien auf unsere Server hochgeladen. Der Player respektiert vollständig Ihre Privatsphäre.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "a395d07b33",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js"
+        }
+      ]
+    },
+    {
+      "id": "ultimativer-musikplayer.faq.faq-upload-limit-question.de",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "de",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Gibt es ein Limit für die Anzahl der Musikdateien?",
+      "keywords": [
+        "limit",
+        "anzahl",
+        "musikdateien"
+      ],
+      "public_url": "https://kodinitools.com/ultimativer-musikplayer/",
+      "content": "Nein, es gibt keine feste Begrenzung. Sie können so viele Titel hinzufügen, wie Sie möchten. Bei sehr großen Playlists kann die Leistung jedoch von den Fähigkeiten Ihres Geräts abhängen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "a395d07b33",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js"
+        }
+      ]
+    },
+    {
+      "id": "ultimativer-musikplayer.faq.faq-formats-question.en",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "en",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Which audio formats are supported?",
+      "keywords": [
+        "audio",
+        "formats",
+        "supported"
+      ],
+      "public_url": "https://kodinitools.com/ultimativer-musikplayer/?lang=en",
+      "content": "Our player supports all common audio formats: MP3, WAV, FLAC, M4A, OGG, AAC and WebM. Support depends on your browser, but modern browsers support almost all formats.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "a395d07b33",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js"
+        }
+      ]
+    },
+    {
+      "id": "ultimativer-musikplayer.faq.faq-free-question.en",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "en",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Is the music player free?",
+      "keywords": [
+        "music",
+        "player",
+        "free"
+      ],
+      "public_url": "https://kodinitools.com/ultimativer-musikplayer/?lang=en",
+      "content": "Yes, the player is completely free and open source. There are no hidden costs, no registration required and no advertising.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "a395d07b33",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js"
+        }
+      ]
+    },
+    {
+      "id": "ultimativer-musikplayer.faq.faq-visualization-question.en",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "en",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "How does audio visualization work?",
+      "keywords": [
+        "audio",
+        "visualization",
+        "work"
+      ],
+      "public_url": "https://kodinitools.com/ultimativer-musikplayer/?lang=en",
+      "content": "The visualization analyzes the frequencies of your music in real time and creates dynamic visual effects. You can choose between 10 different modes and adjust the intensity.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "a395d07b33",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js"
+        }
+      ]
+    },
+    {
+      "id": "ultimativer-musikplayer.faq.faq-mobile-question.en",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "en",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Does the player work on mobile devices?",
+      "keywords": [
+        "player",
+        "work",
+        "mobile",
+        "devices"
+      ],
+      "public_url": "https://kodinitools.com/ultimativer-musikplayer/?lang=en",
+      "content": "Yes, the player is fully responsive and works perfectly on smartphones and tablets. All functions are optimized for touch operation.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "a395d07b33",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js"
+        }
+      ]
+    },
+    {
+      "id": "ultimativer-musikplayer.faq.faq-privacy-question.en",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "en",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Are my files stored anywhere?",
+      "keywords": [
+        "files",
+        "stored",
+        "anywhere"
+      ],
+      "public_url": "https://kodinitools.com/ultimativer-musikplayer/?lang=en",
+      "content": "No, all your audio files remain local on your device. No files are uploaded to our servers. The player fully respects your privacy.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "a395d07b33",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js"
+        }
+      ]
+    },
+    {
+      "id": "ultimativer-musikplayer.faq.faq-upload-limit-question.en",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "en",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Is there a limit to the number of music files?",
+      "keywords": [
+        "limit",
+        "number",
+        "music",
+        "files"
+      ],
+      "public_url": "https://kodinitools.com/ultimativer-musikplayer/?lang=en",
+      "content": "No, there is no fixed limit. You can add as many tracks as you like. However, with very large playlists, performance may depend on the capabilities of your device.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "a395d07b33",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js"
+        }
+      ]
+    }
+  ]
+}

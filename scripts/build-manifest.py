@@ -17,7 +17,7 @@ def tool(tid,de,en,repo,proc,urls,aliases,files,facts=()):
     T.append({'tool_id':tid,'published':True,'name':{'de':de,'en':en},'repo':repo,'processing':proc,**urls,'aliases':aliases,'allowed_files':files,'facts':list(facts)})
 
 tool('startseite','KodiniTools Startseite','KodiniTools home page','Kodinitools-Home',None,u('/'),
- ['startseite','kodinitools','homepage','home page','übersicht','alle tools','all tools'],
+ ['startseite','kodinitools','homepage','home page','übersicht','alle tools','all tools','tools','ihre tools','your tools'],
  ['src/locales/de.json','src/locales/en.json','src/content/toolCatalog.ts'])
 A='Audiokonverter'
 tool('audiokonverter','Audio-Konverter','Audio Converter',A,'hybrid',u('/audiokonverter/','/audiokonverter/app'),
@@ -84,7 +84,7 @@ tool('bilder-batchbearbeitung','Batch Bildbearbeitung','Batch Image Editor',Ba,'
   fact('bilder-batchbearbeitung.svg_max_mb','Höchstgröße pro Bild für SVG-Export in MB','20',rc(Ba,'backend/main.py',r'MAX_FILE_SIZE = (\d+) \* 1024'))])
 Co='Collage-Maker'
 tool('collage-maker','Fotocollage','Photo Collage',Co,'browser',u('/collagemaker/','/collagemaker/editor'),
- ['fotocollage','collage','collage maker','collagemaker','photo collage','collage erstellen'],
+ ['fotocollage','collage','collage maker','collagemaker','photo collage','collage erstellen','collage-maker'],
  ['src/i18n/de.ts','src/i18n/en.ts','src/components/ImageUploader.vue','src/components/ExportControls.vue'],
  [fact('collage-maker.max_image_mb','Höchstgröße pro Bild in MB','50',rc(Co,'src/components/ImageUploader.vue',r'file\.size <= (\d+) \* 1024 \* 1024'))])
 tool('color-extractor','Kodini Farbextraktor','Kodini Color Extractor','Kodini-Color-Extractor','browser',u('/kodini-color-extractor/','/kodini-color-extractor/app'),
@@ -123,7 +123,7 @@ tool('alarmtool','Alarmtool','Alarm Tool','Alarmtool','browser',u('/alarmtool/',
 m={'schema_version':1,
  'site':{'overview_url':{'de':f'{K}/','en':f'{K}/?lang=en'},'contact_url':{'de':f'{K}/kontaktformular/','en':f'{K}/kontaktformular/?lang=en'}},
  'excluded_tools':['video-cutter'],
- 'forbidden_terms':['pdf-editor-privat','Video-Cutter','Video schneiden','Basic Auth','Gemini','Lyria','dcraw','vtracer','FastAPI','Express'],
+ 'forbidden_terms':['pdf-editor-privat','Video-Cutter','Video schneiden','Basic Auth','Gemini','Lyria','dcraw','vtracer','FastAPI','Express','Administrator','administrator','Ramic'],
  'repos':[{'name':n,'github':f'kodinitools/{g}','branch':'main'} for n,g in repos],
  'tools':T}
 json.dump(m,open('kb/sources.json','w'),ensure_ascii=False,indent=2); open('kb/sources.json','a').write('\n')

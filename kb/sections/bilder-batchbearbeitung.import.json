@@ -1,0 +1,2415 @@
+{
+  "tool_id": "bilder-batchbearbeitung",
+  "sections": [
+    {
+      "id": "bilder-batchbearbeitung.anleitung.blog-bilder-batch-verkleinern-1.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Mehrere Bilder gleichzeitig verkleinern: Batch-Bearbeitung leicht gemacht",
+      "keywords": [
+        "mehrere",
+        "bilder",
+        "gleichzeitig",
+        "verkleinern",
+        "batch",
+        "bearbeitung",
+        "leicht",
+        "gemacht"
+      ],
+      "public_url": "https://kodinitools.com/blog/bilder-batch-verkleinern/",
+      "content": "Ob Onlineshop, Webseite oder E-Mail-Newsletter: Bilder müssen oft auf einheitliche Abmessungen gebracht werden. Das einzeln zu tun ist zeitraubend – bei 50 Produktfotos kann das Stunden dauern. Mit Batch-Bildbearbeitung erledigen Sie 100+ Bilder in wenigen Minuten.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/de/bilder-batch-verkleinern.html"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.anleitung.blog-bilder-batch-verkleinern-2.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Mehrere Bilder gleichzeitig verkleinern: Batch-Bearbeitung leicht gemacht: Wann brauche ich Batch-Bildbearbeitung?",
+      "keywords": [
+        "wann",
+        "brauche",
+        "batch",
+        "bildbearbeitung",
+        "mehrere",
+        "bilder",
+        "gleichzeitig",
+        "verkleinern"
+      ],
+      "public_url": "https://kodinitools.com/blog/bilder-batch-verkleinern/",
+      "content": "- Onlineshop: Produktfotos auf einheitliche Grösse bringen (z.B. 800×800px für quadratische Thumbnails)\n- Website: Bilder komprimieren und skalieren für schnelle Ladezeiten\n- Portfolio / Blog: Viele Fotos gleichzeitig auf Webauflösung exportieren\n- Social Media: Bilder auf Plattform-Standards bringen\n- Archivierung: Grosse RAW-Fotos verkleinern und JPEG-Kopien erstellen\n- Druckerei: Mehrere Bilder auf einheitliche DPI vorbereiten",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/de/bilder-batch-verkleinern.html"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.anleitung.blog-bilder-batch-verkleinern-3.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Mehrere Bilder gleichzeitig verkleinern: Batch-Bearbeitung leicht gemacht: Schritt-für-Schritt: Bilder gleichzeitig verkleinern mit …",
+      "keywords": [
+        "schritt",
+        "bilder",
+        "gleichzeitig",
+        "verkleinern",
+        "kodinitools",
+        "mehrere",
+        "batch",
+        "bearbeitung"
+      ],
+      "public_url": "https://kodinitools.com/blog/bilder-batch-verkleinern/",
+      "content": "Batch Bildbearbeitung öffnen\nBesuchen Sie kodinitools.com/bilderseriebearbeiten – funktioniert auf Windows, Mac, iOS und Android.\nBilder hochladen\nWählen Sie eine beliebige Anzahl Bilder (JPG, PNG, WebP, GIF) – auch 100+ Dateien sind kein Problem. Einfach per Drag & Drop.\nZielgrösse definieren\nGeben Sie Breite und/oder Höhe in Pixel ein. Option „Seitenverhältnis beibehalten\" verhindert verzerrte Bilder.\nAusgabeformat wählen (optional)\nGleichzeitig können Sie das Format konvertieren – z.B. alle JPGs zu WebP für bessere Web-Performance.\nExportieren\nKlicken auf „Alle konvertieren\" – alle Bilder werden als ZIP-Datei heruntergeladen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/de/bilder-batch-verkleinern.html"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.anleitung.blog-bilder-batch-verkleinern-4.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Mehrere Bilder gleichzeitig verkleinern: Batch-Bearbeitung leicht gemacht: Empfohlene Bildgrössen nach Plattform",
+      "keywords": [
+        "empfohlene",
+        "bildgrössen",
+        "plattform",
+        "mehrere",
+        "bilder",
+        "gleichzeitig",
+        "verkleinern",
+        "batch"
+      ],
+      "public_url": "https://kodinitools.com/blog/bilder-batch-verkleinern/",
+      "content": "Plattform / Zweck\nEmpfohlene Grösse\nFormat\nWebseite Vollbild | Max. 1920px Breite | WebP\nWebseite Fliesstext | Max. 800px Breite | WebP / JPG\nOnlineshop Produktbild | 800×800px | JPG / WebP\nInstagram Feed | 1080×1080px | JPG\nPinterest | 1000×1500px | JPG\nE-Mail Newsletter | Max. 600px Breite | JPG\nDrucken A4 (300 DPI) | 2480×3508px | JPG / TIFF",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/de/bilder-batch-verkleinern.html"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.anleitung.blog-bilder-batch-verkleinern-5.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Mehrere Bilder gleichzeitig verkleinern: Batch-Bearbeitung leicht gemacht: Weitere Funktionen der Batch-Bearbeitung",
+      "keywords": [
+        "weitere",
+        "funktionen",
+        "batch",
+        "bearbeitung",
+        "mehrere",
+        "bilder",
+        "gleichzeitig",
+        "verkleinern"
+      ],
+      "public_url": "https://kodinitools.com/blog/bilder-batch-verkleinern/",
+      "content": "Automatisches Umbenennen\nDateinamen lassen sich automatisch anpassen – z.B. produkt-001.jpg , produkt-002.jpg . Das spart Zeit beim Onlineshop-Upload und verbessert die SEO durch sprechende Dateinamen.\nPDF-Export\nAlle Bilder als mehrseitiges PDF zusammenfassen – ideal für Portfolios, Präsentationen oder Druckereiaufträge.\nFormat-Konvertierung in einem Schritt\nSkalieren und konvertieren in einem Durchgang: z.B. 50 PNG-Bilder auf 800px verkleinern und gleichzeitig zu WebP konvertieren.\nProfi-Tipp für Onlineshops: Einheitliche Bildgrössen verbessern nicht nur die Ladezeit, sondern auch das visuelle Erscheinungsbild. Quadratische Produktfotos (1:1) sehen in allen Shop-Systemen am besten aus.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/de/bilder-batch-verkleinern.html"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.anleitung.blog-bilder-batch-verkleinern-6.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Mehrere Bilder gleichzeitig verkleinern: Batch-Bearbeitung leicht gemacht: Wie viel Zeit spare ich wirklich?",
+      "keywords": [
+        "viel",
+        "zeit",
+        "spare",
+        "wirklich",
+        "mehrere",
+        "bilder",
+        "gleichzeitig",
+        "verkleinern"
+      ],
+      "public_url": "https://kodinitools.com/blog/bilder-batch-verkleinern/",
+      "content": "Ein Bild manuell in Photoshop verkleinern dauert etwa 30–60 Sekunden. Bei 100 Bildern macht das 50–100 Minuten. Mit KodiniTools Batch-Bearbeitung: unter 2 Minuten – inklusive Upload und Download.\nWelches Format und welche Größe passen? Bildformate im Vergleich →",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/de/bilder-batch-verkleinern.html"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.anleitung.blog-einzelbild-editor-1.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Einzelbild-Editor: Ein Foto gezielt bearbeiten, vergleichen & exportieren",
+      "keywords": [
+        "einzelbild",
+        "editor",
+        "foto",
+        "gezielt",
+        "bearbeiten",
+        "vergleichen",
+        "exportieren"
+      ],
+      "public_url": "https://kodinitools.com/blog/einzelbild-editor/",
+      "content": "Die Stapelbearbeitung von KodiniTools ist für viele Bilder auf einmal gebaut. Manchmal braucht aber genau ein Foto eine Sonderbehandlung: ein schiefer Horizont, ein zu dunkles Motiv, ein Titel, der aufs Bild soll, oder ein Zuschnitt fürs Profilbild. Dafür gibt es den Einzelbild-Editor. Er öffnet ein Bild aus Ihrer Serie in einem eigenen Fenster, zeigt jede Änderung live mit Vorher-Nachher-Vergleich und exportiert das Ergebnis direkt als Datei. Alles läuft im Browser, ohne Installation und ohne Upload.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/de/einzelbild-editor.html"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.anleitung.blog-einzelbild-editor-2.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Einzelbild-Editor: Ein Foto gezielt bearbeiten, vergleichen & exportieren: So öffnen Sie den Editor",
+      "keywords": [
+        "öffnen",
+        "editor",
+        "einzelbild",
+        "foto",
+        "gezielt",
+        "bearbeiten",
+        "vergleichen",
+        "exportieren"
+      ],
+      "public_url": "https://kodinitools.com/blog/einzelbild-editor/",
+      "content": "Laden Sie Ihre Bilder in Bilderserie bearbeiten . Jede Bildkarte in der Galerie hat eine Schaltfläche mit dem Zauberstab-Symbol („Bearbeiten und Exportieren\"). Ein Klick darauf öffnet den Editor für genau dieses Bild. Links sehen Sie die Vorschau mit Abmessungen und geschätzter Dateigrösse, rechts alle Werkzeuge untereinander, oben die Schaltflächen für Rückgängig und Wiederholen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/de/einzelbild-editor.html"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.anleitung.blog-einzelbild-editor-3.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Einzelbild-Editor: Ein Foto gezielt bearbeiten, vergleichen & exportieren: Die Funktionen im Überblick",
+      "keywords": [
+        "funktionen",
+        "überblick",
+        "einzelbild",
+        "editor",
+        "foto",
+        "gezielt",
+        "bearbeiten",
+        "vergleichen"
+      ],
+      "public_url": "https://kodinitools.com/blog/einzelbild-editor/",
+      "content": "Bereich\nWas Sie einstellen können\nVergleich | Vorher, Vergleich (verschiebbare Trennlinie), Nachher\nDateiname | Neuer Name für Speichern und Export\nText | Mehrere Textebenen, 19 Schriftarten, Grösse, Farbe, Stil, Ausrichtung, Deckkraft, Umrandung, Schatten\nFilter | 8 Presets und 11 Regler von Helligkeit bis Deckkraft\nAuf mehrere Bilder anwenden | Aktuellen Look auf alle oder die ausgewählten Bilder übertragen\nZuschneiden | Frei, 1:1, 4:3 oder 16:9\nTransformationen | −90°, 180°, +90°, horizontal und vertikal spiegeln, Begradigen von −45° bis 45°\nGrösse ändern | Breite und Höhe bis 5000 px, Seitenverhältnis koppeln\nExportieren | PNG, JPEG, WebP oder PDF als Einzeldatei",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/de/einzelbild-editor.html"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.anleitung.blog-einzelbild-editor-4.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Einzelbild-Editor: Ein Foto gezielt bearbeiten, vergleichen & exportieren: Vorher, Vergleich, Nachher",
+      "keywords": [
+        "vorher",
+        "vergleich",
+        "nachher",
+        "einzelbild",
+        "editor",
+        "foto",
+        "gezielt",
+        "bearbeiten"
+      ],
+      "public_url": "https://kodinitools.com/blog/einzelbild-editor/",
+      "content": "Über der Vorschau sitzen drei Schalter. „Nachher\" zeigt das bearbeitete Bild, „Vorher\" das Original. Im Modus „Vergleich\" liegen beide übereinander: links das Original, rechts das Ergebnis. Die Trennlinie ziehen Sie mit der Maus oder dem Finger an die Stelle, die Sie prüfen möchten, etwa an eine Hautpartie nach einer Farbkorrektur oder an den Himmel nach mehr Kontrast. Ein Klick auf die Vorschau öffnet das Bild zusätzlich in einer Grossansicht.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/de/einzelbild-editor.html"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.anleitung.blog-einzelbild-editor-5.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Einzelbild-Editor: Ein Foto gezielt bearbeiten, vergleichen & exportieren: Filter und Presets",
+      "keywords": [
+        "filter",
+        "presets",
+        "einzelbild",
+        "editor",
+        "foto",
+        "gezielt",
+        "bearbeiten",
+        "vergleichen"
+      ],
+      "public_url": "https://kodinitools.com/blog/einzelbild-editor/",
+      "content": "Mit den Presets erhalten Sie einen fertigen Look per Klick: Original, S/W, Vintage, Warm, Kühl, Vivid, Matt und Noir . Jedes Preset setzt nur die passenden Regler, zum Beispiel „Vintage\" mit Sepia, wärmerer Farbtemperatur und leichter Vignette. Danach können Sie jeden Wert von Hand weiter anpassen.\n- Helligkeit, Kontrast, Sättigung: jeweils 0 bis 200 %, Standard 100 %.\n- Vibrance: −100 bis 100. Verstärkt vor allem blasse Farben und lässt bereits kräftige weitgehend in Ruhe.\n- Wärme: −100 bis 100. Negativ wirkt kühler und bläulicher, positiv wärmer und gelblicher.\n- Farbton: −180° bis 180°, verschiebt alle Farben im Farbkreis.\n- Graustufen, Sepia, Vignette: jeweils 0 bis 100 %.\n- Weichzeichner: 0 bis 20 px in halben Pixelschritten.\n- Deckkraft: 0 bis 100 %, praktisch für PNG oder WebP mit Transparenz.\nJeder Regler hat ein Zahlenfeld für exakte Werte und einen eigenen Zurücksetzen-Knopf. „Filter zurücksetzen\" stellt alle Regler auf einmal auf den Ausgangswert.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/de/einzelbild-editor.html"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.anleitung.blog-einzelbild-editor-6.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Einzelbild-Editor: Ein Foto gezielt bearbeiten, vergleichen & exportieren: Einen Look auf die ganze Serie übertragen",
+      "keywords": [
+        "look",
+        "ganze",
+        "serie",
+        "übertragen",
+        "einzelbild",
+        "editor",
+        "foto",
+        "gezielt"
+      ],
+      "public_url": "https://kodinitools.com/blog/einzelbild-editor/",
+      "content": "Sobald mehr als ein Bild geladen ist, erscheint der Bereich „Auf mehrere Bilder anwenden\". Damit übertragen Sie die aktuellen Filter samt Preset auf alle Bilder oder nur auf die Auswahl . So lässt sich ein Look an einem Foto sorgfältig abstimmen und danach auf die ganze Serie anwenden. Zuschnitt, Grösse und Text bleiben dabei bewusst bildspezifisch, denn sie passen in der Regel nur zu einem Motiv.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/de/einzelbild-editor.html"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.anleitung.blog-einzelbild-editor-7.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Einzelbild-Editor: Ein Foto gezielt bearbeiten, vergleichen & exportieren: Text auf das Bild setzen",
+      "keywords": [
+        "text",
+        "bild",
+        "setzen",
+        "einzelbild",
+        "editor",
+        "foto",
+        "gezielt",
+        "bearbeiten"
+      ],
+      "public_url": "https://kodinitools.com/blog/einzelbild-editor/",
+      "content": "Mit „Text hinzufügen\" legen Sie eine neue Textebene an. Sie tippen den Text in ein mehrzeiliges Feld und ziehen ihn in der Vorschau an die gewünschte Stelle. Es sind beliebig viele Textebenen möglich, jede mit eigener Gestaltung:\n- Schrift: 6 Systemschriften wie Arial, Georgia oder Impact und 13 eigene Schriften wie Clash Display, Satoshi oder Zodiak.\n- Grösse und Stil: 6 bis 300 px, fett, kursiv, links, zentriert oder rechts ausgerichtet.\n- Farbe und Deckkraft: freie Farbwahl, Deckkraft 0 bis 100 %.\n- Umrandung: Farbe und Breite bis 20 px, damit heller Text auch auf hellem Grund lesbar bleibt.\n- Schatten: Farbe, Deckkraft, Weichzeichner bis 30 px und Versatz von −20 bis 20 px in beide Richtungen.\nBeim Speichern wird der Text in voller Auflösung in das Bild eingebrannt.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/de/einzelbild-editor.html"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.anleitung.blog-einzelbild-editor-8.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Einzelbild-Editor: Ein Foto gezielt bearbeiten, vergleichen & exportieren: Zuschneiden, Drehen, Begradigen",
+      "keywords": [
+        "zuschneiden",
+        "drehen",
+        "begradigen",
+        "einzelbild",
+        "editor",
+        "foto",
+        "gezielt",
+        "bearbeiten"
+      ],
+      "public_url": "https://kodinitools.com/blog/einzelbild-editor/",
+      "content": "„Zuschneiden starten\" legt einen Rahmen über das Bild, den Sie an den Ecken und Kanten anpassen. Das Seitenverhältnis ist frei oder fest auf 1:1 (Profilbild, Instagram), 4:3 (klassisches Foto) oder 16:9 (Titelbild, Video-Thumbnail). Mit „Zuschnitt anwenden\" wird der Ausschnitt übernommen.\nUnter „Transformationen\" drehen Sie das Bild um −90°, 180° oder +90° und spiegeln es horizontal oder vertikal. Der Regler „Begradigen\" dreht stufenlos zwischen −45° und 45°. Damit richten Sie einen schiefen Horizont oder eine gekippte Hauswand gerade aus und bestätigen mit „Anwenden\".",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/de/einzelbild-editor.html"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.anleitung.blog-einzelbild-editor-9.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Einzelbild-Editor: Ein Foto gezielt bearbeiten, vergleichen & exportieren: Grösse ändern und exportieren",
+      "keywords": [
+        "grösse",
+        "ändern",
+        "exportieren",
+        "einzelbild",
+        "editor",
+        "foto",
+        "gezielt",
+        "bearbeiten"
+      ],
+      "public_url": "https://kodinitools.com/blog/einzelbild-editor/",
+      "content": "Unter „Grösse ändern\" geben Sie Breite und Höhe in Pixeln ein, bis 5000 px pro Seite. Das Kettensymbol koppelt beide Werte, damit nichts verzerrt wird. „Ursprungsgröße\" stellt die Originalmasse wieder her. Die Vorschau zeigt dabei die geschätzte neue Dateigrösse.\nUnter „Exportieren\" wählen Sie PNG, JPEG, WebP oder PDF und laden das Bild mit „Als Datei herunterladen\" direkt herunter. Der Export enthält alle aktuellen Filter und verwendet den Namen aus dem Feld „Dateiname\".",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/de/einzelbild-editor.html"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.anleitung.blog-einzelbild-editor-10.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Einzelbild-Editor: Ein Foto gezielt bearbeiten, vergleichen & exportieren: Rückgängig, Zurücksetzen und Speichern",
+      "keywords": [
+        "rückgängig",
+        "zurücksetzen",
+        "speichern",
+        "einzelbild",
+        "editor",
+        "foto",
+        "gezielt",
+        "bearbeiten"
+      ],
+      "public_url": "https://kodinitools.com/blog/einzelbild-editor/",
+      "content": "- Rückgängig und Wiederholen: über die Schaltflächen oder per Strg+Z und Strg+Y (auf dem Mac Cmd+Z und Cmd+Y).\n- Zurücksetzen: stellt Bild, Filter und Dateiname auf den Ausgangszustand zurück.\n- Änderungen übernehmen: wendet die neue Grösse an und schaltet die Vorschau auf „Nachher\", damit Sie das Endergebnis prüfen können.\n- Speichern: erscheint danach anstelle von „Änderungen übernehmen\" und schreibt das Ergebnis in die Bildkarte der Serie zurück. Beim späteren Export der ganzen Serie ist es dann enthalten.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/de/einzelbild-editor.html"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.anleitung.blog-einzelbild-editor-11.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Einzelbild-Editor: Ein Foto gezielt bearbeiten, vergleichen & exportieren: Schritt-für-Schritt: Ein Foto bearbeiten",
+      "keywords": [
+        "schritt",
+        "foto",
+        "bearbeiten",
+        "einzelbild",
+        "editor",
+        "gezielt",
+        "vergleichen",
+        "exportieren"
+      ],
+      "public_url": "https://kodinitools.com/blog/einzelbild-editor/",
+      "content": "Bilder laden\nÖffnen Sie kodinitools.com/bilderseriebearbeiten und ziehen Sie Ihre Bilder per Drag & Drop in die Ablage.\nEditor öffnen\nKlicken Sie auf der gewünschten Bildkarte auf das Zauberstab-Symbol.\nBearbeiten\nPreset wählen, Regler feinjustieren, bei Bedarf zuschneiden, begradigen und Text hinzufügen. Im Modus „Vergleich\" prüfen Sie das Ergebnis am Original.\nÜbernehmen und speichern\n„Änderungen übernehmen\" klicken, das Ergebnis prüfen und mit „Speichern\" in die Serie zurückschreiben.\nExportieren\nEntweder direkt im Editor als Einzeldatei herunterladen oder später zusammen mit der ganzen Serie als ZIP exportieren.\nTipp für einheitliche Serien: Stimmen Sie den Look am schwierigsten Foto der Serie ab, zum Beispiel am dunkelsten oder am farbstichigsten. Übertragen Sie die Filter danach mit „Alle Bilder\" auf die ganze Serie und korrigieren Sie nur noch einzelne Ausreisser im Editor.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/de/einzelbild-editor.html"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.anleitung.blog-einzelbild-editor-12.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Einzelbild-Editor: Ein Foto gezielt bearbeiten, vergleichen & exportieren: Datenschutz: Privacy First",
+      "keywords": [
+        "datenschutz",
+        "privacy",
+        "first",
+        "einzelbild",
+        "editor",
+        "foto",
+        "gezielt",
+        "bearbeiten"
+      ],
+      "public_url": "https://kodinitools.com/blog/einzelbild-editor/",
+      "content": "Der Editor arbeitet vollständig lokal mit dem Canvas Ihres Browsers. Filter, Text, Zuschnitt und Export werden auf Ihrem Gerät berechnet, auch das PDF entsteht dort. Kein Bild wird auf einen Server hochgeladen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/de/einzelbild-editor.html"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.anleitung.blog-pdf-aus-bildern-erstellen-1.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "PDF aus Bildern erstellen: Designer, Vorlagen, Wasserzeichen und Passwortschutz",
+      "keywords": [
+        "bildern",
+        "erstellen",
+        "designer",
+        "vorlagen",
+        "wasserzeichen",
+        "passwortschutz"
+      ],
+      "public_url": "https://kodinitools.com/blog/pdf-aus-bildern-erstellen/",
+      "content": "Fotos für einen Kunden, ein Portfolio für eine Bewerbung, die Bilder einer Baustellenbegehung: Oft sollen viele Bilder als ein einziges, sauber gestaltetes Dokument verschickt werden. Die Stapelbearbeitung von KodiniTools exportiert Ihre Bilderserie direkt als PDF. Sie wählen Seitenformat und Layout, setzen Kopf- und Fusszeile, ein Wasserzeichen und auf Wunsch ein Passwort. Im eingebauten PDF-Designer gestalten Sie dazu eine Startseite und beliebig viele Kommentarseiten mit Texten, Bildern, Formen und Vorlagen. Alles läuft im Browser, ohne Installation, ohne Registrierung, ohne Upload.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/de/pdf-aus-bildern-erstellen.html"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.anleitung.blog-pdf-aus-bildern-erstellen-2.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "PDF aus Bildern erstellen: Designer, Vorlagen, Wasserzeichen und Passwortschutz: Alle Funktionen im Überblick",
+      "keywords": [
+        "funktionen",
+        "überblick",
+        "bildern",
+        "erstellen",
+        "designer",
+        "vorlagen",
+        "wasserzeichen",
+        "passwortschutz"
+      ],
+      "public_url": "https://kodinitools.com/blog/pdf-aus-bildern-erstellen/",
+      "content": "Bereich\nWas Sie einstellen können\nBilder | Alle Bilder oder nur die ausgewählten, mit Bildkommentar unter jedem Bild\nSeitenformat | A4, A5, A3, US Letter, Quadrat (210 × 210 mm) oder benutzerdefiniert von 50 bis 1000 mm; Hoch- oder Querformat\nLayout | 1, 2, 4, 6 oder 9 Bilder pro Seite, Einpassen oder Füllen, Seitenrand 0 bis 40 mm\nKopf- und Fusszeile | Freier Text mit Platzhaltern, Seitenzahlen\nLesezeichen | Inhaltsverzeichnis im PDF-Viewer für Startseite, Kommentarseiten und Bilder\nWasserzeichen | Text und optional Logo auf allen Seiten, mit Position, Kachelmodus, Drehung und Deckkraft\nPasswortschutz | Passwort zum Öffnen, Drucken erlauben oder sperren\nStartseite | Eigene Gestaltung im Designer, sonst eine automatische Titelseite\nKommentarseiten | Beliebig viele Seiten mit Texten, Bildern und Formen\nDesigner | Vorlagen, Formen, Seitenhintergrund, Platzhalter, Rich-Text, Rückgängig, Hilfslinien, Mehrfachauswahl\nAusgabe | PDF speichern oder direkt auf dem Gerät drucken",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/de/pdf-aus-bildern-erstellen.html"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.anleitung.blog-pdf-aus-bildern-erstellen-3.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "PDF aus Bildern erstellen: Designer, Vorlagen, Wasserzeichen und Passwortschutz: Schritt-für-Schritt: Bilder als PDF exportieren",
+      "keywords": [
+        "schritt",
+        "bilder",
+        "exportieren",
+        "bildern",
+        "erstellen",
+        "designer",
+        "vorlagen",
+        "wasserzeichen"
+      ],
+      "public_url": "https://kodinitools.com/blog/pdf-aus-bildern-erstellen/",
+      "content": "Bilderserie bearbeiten öffnen\nBesuchen Sie kodinitools.com/bilderseriebearbeiten – kostenlos, keine Registrierung.\nBilder laden\nDateien per Drag & Drop, über „Dateien auswählen“ oder „Ordner auswählen“ laden. Wer nur einen Teil exportieren möchte, markiert die gewünschten Bilder in der Galerie.\nPDF-Export öffnen\nIn der Statusleiste auf das PDF-Symbol klicken und „Alle Bilder als PDF exportieren“ oder „Auswahl als PDF exportieren“ wählen. Es öffnen sich die PDF-Einstellungen.\nSeite und Layout festlegen\nAusrichtung, Seitenformat, Seitenrand, Bilder pro Seite und Bildanpassung wählen. Optional Kopf- und Fusszeile, Seitenzahlen, Lesezeichen, Wasserzeichen, Passwort und Autor eintragen.\nStartseite und Kommentarseiten gestalten\n„Eigene Startseite gestalten“ aktivieren und auf „Startseite gestalten“ klicken. Für zusätzliche Seiten „Kommentarseite hinzufügen“ aktivieren und „Kommentarseite gestalten“ öffnen. Mit „Speichern“ übernehmen Sie das Layout.\nExportieren oder drucken\n„Exportieren“ erzeugt das PDF in Ihrem Browser und speichert es. „Drucken“ erstellt das PDF und schickt es direkt an den Drucker dieses Geräts. Ein Fortschrittsbalken zeigt den Stand, der Export lässt sich jederzeit abbrechen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/de/pdf-aus-bildern-erstellen.html"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.anleitung.blog-pdf-aus-bildern-erstellen-4.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "PDF aus Bildern erstellen: Designer, Vorlagen, Wasserzeichen und Passwortschutz: Seitenformat und Layout",
+      "keywords": [
+        "seitenformat",
+        "layout",
+        "bildern",
+        "erstellen",
+        "designer",
+        "vorlagen",
+        "wasserzeichen",
+        "passwortschutz"
+      ],
+      "public_url": "https://kodinitools.com/blog/pdf-aus-bildern-erstellen/",
+      "content": "Neben A4 stehen A5, A3, US Letter und ein Quadrat mit 210 × 210 mm zur Wahl, etwa für Fotobücher. Unter „Benutzerdefiniert“ geben Sie Breite und Höhe in Millimetern ein, jeweils von 50 bis 1000 mm. Der Seitenrand lässt sich von 0 bis 40 mm einstellen, Standard sind 10 mm. Start- und Kommentarseiten werden bei jedem Format proportional eingepasst, Ihr Layout bleibt also erhalten.\nPro Seite passen 1, 2, 4, 6 oder 9 Bilder . So wird aus 90 Fotos ein Kontaktbogen mit 10 Seiten statt eines PDFs mit 90 Seiten. Die Bildanpassung entscheidet, wie ein Bild seine Zelle füllt:\n- Einpassen (ganzes Bild): Das Bild wird vollständig gezeigt, freie Flächen bleiben weiss.\n- Füllen (Ränder beschnitten): Das Bild füllt die Zelle komplett, überstehende Ränder werden abgeschnitten. Ideal für ein ruhiges, gleichmässiges Raster.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/de/pdf-aus-bildern-erstellen.html"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.anleitung.blog-pdf-aus-bildern-erstellen-5.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "PDF aus Bildern erstellen: Designer, Vorlagen, Wasserzeichen und Passwortschutz: Bildkommentare statt Dateinamen",
+      "keywords": [
+        "bildkommentare",
+        "statt",
+        "dateinamen",
+        "bildern",
+        "erstellen",
+        "designer",
+        "vorlagen",
+        "wasserzeichen"
+      ],
+      "public_url": "https://kodinitools.com/blog/pdf-aus-bildern-erstellen/",
+      "content": "Im Einzelbild-Editor gibt es das Feld „Bildkommentar (PDF)“. Was Sie dort eintragen, erscheint im PDF zentriert unter dem Bild, auch mehrzeilig und auch im Raster mit mehreren Bildern pro Seite. Dateinamen wie „IMG_4711.jpg“ tauchen im PDF nicht mehr auf. Der Kommentar wird auch beim PDF-Download direkt aus dem Einzelbild-Editor mitgegeben.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/de/pdf-aus-bildern-erstellen.html"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.anleitung.blog-pdf-aus-bildern-erstellen-6.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "PDF aus Bildern erstellen: Designer, Vorlagen, Wasserzeichen und Passwortschutz: Kopfzeile, Fusszeile, Seitenzahlen und Lesezeichen",
+      "keywords": [
+        "kopfzeile",
+        "fusszeile",
+        "seitenzahlen",
+        "lesezeichen",
+        "bildern",
+        "erstellen",
+        "designer",
+        "vorlagen"
+      ],
+      "public_url": "https://kodinitools.com/blog/pdf-aus-bildern-erstellen/",
+      "content": "Kopf- und Fusszeile nehmen je bis zu 120 Zeichen auf und verstehen Platzhalter, die beim Export ersetzt werden:\n- {page} und {total} : aktuelle Seite und Gesamtzahl, z. B. „Seite {page} von {total}“.\n- {title} : Titel des Dokuments, standardmässig „Bildersammlung“.\n- {date} : Datum des Exports.\nMit „Seitenzahlen anzeigen“ nummeriert das Tool die Seiten automatisch. Die Startseite bleibt immer ohne Kopf- und Fusszeile. „Lesezeichen erstellen“ ist standardmässig aktiv und legt im PDF-Viewer ein Inhaltsverzeichnis an: Startseite, jede Kommentarseite und jedes Bild, beim Bild ergänzt um die erste Zeile seines Kommentars.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/de/pdf-aus-bildern-erstellen.html"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.anleitung.blog-pdf-aus-bildern-erstellen-7.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "PDF aus Bildern erstellen: Designer, Vorlagen, Wasserzeichen und Passwortschutz: Wasserzeichen im PDF",
+      "keywords": [
+        "wasserzeichen",
+        "bildern",
+        "erstellen",
+        "designer",
+        "vorlagen",
+        "passwortschutz"
+      ],
+      "public_url": "https://kodinitools.com/blog/pdf-aus-bildern-erstellen/",
+      "content": "Das PDF-Wasserzeichen nutzt dieselben Regler wie das Wasserzeichen für Bilder: Text, Schriftart, Schriftgrösse, fett und kursiv, Farbe, Deckkraft, Drehung und Position. Zur Wahl stehen Mitte, die vier Ecken und „Kachel (wiederholt)“, das den Text über die ganze Seite verteilt. Voreingestellt ist ein dezentes Grau mit 25 % Deckkraft. Zusätzlich können Sie ein Logo hochladen. Es nimmt ein Viertel der Seitenbreite ein, behält bei PNG seine Transparenz und wird nicht mitgedreht. Das Wasserzeichen liegt auf allen Seiten des PDFs.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/de/pdf-aus-bildern-erstellen.html"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.anleitung.blog-pdf-aus-bildern-erstellen-9.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "PDF aus Bildern erstellen: Designer, Vorlagen, Wasserzeichen und Passwortschutz: Direkt drucken",
+      "keywords": [
+        "direkt",
+        "drucken",
+        "bildern",
+        "erstellen",
+        "designer",
+        "vorlagen",
+        "wasserzeichen",
+        "passwortschutz"
+      ],
+      "public_url": "https://kodinitools.com/blog/pdf-aus-bildern-erstellen/",
+      "content": "Neben „Exportieren“ steht der Knopf „Drucken“. Er erstellt das PDF und druckt es auf dem Gerät, an dem Sie gerade sitzen. Der Weg passt sich dem Gerät an: Im Desktop-Browser öffnet sich der Druckdialog direkt, auf iPhone und iPad öffnet sich das PDF in einem neuen Tab und lässt sich über „Teilen → Drucken“ ausgeben. Wo der Browser kein PDF anzeigen kann, etwa auf vielen Android-Geräten, wird das PDF gespeichert und Sie drucken es aus der Datei. Beim Drucken entfällt der Passwortschutz, denn das PDF verlässt Ihr Gerät nicht.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/de/pdf-aus-bildern-erstellen.html"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.anleitung.blog-pdf-aus-bildern-erstellen-10.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "PDF aus Bildern erstellen: Designer, Vorlagen, Wasserzeichen und Passwortschutz: Der PDF-Designer für Start- und Kommentarseiten (Teil 1)",
+      "keywords": [
+        "designer",
+        "start",
+        "kommentarseiten",
+        "bildern",
+        "erstellen",
+        "vorlagen",
+        "wasserzeichen",
+        "passwortschutz"
+      ],
+      "public_url": "https://kodinitools.com/blog/pdf-aus-bildern-erstellen/",
+      "content": "Start- und Kommentarseiten entstehen im selben Designer. Die Startseite ist eine einzelne Seite, die Kommentarseiten können beliebig viele sein. Ohne gestaltete Startseite erzeugt das Tool automatisch eine schlichte Titelseite mit Titel, Bildanzahl, Datum und Autor.\nTexte mit Rich-Text, Schriften und Platzhaltern\n- 14 Schriften: darunter Helvetica, Clash Display, General Sans, Hind, Satoshi, Tanker und Zodiak. Die Schriften werden ins PDF eingebettet, der Text bleibt echter, durchsuchbarer und kopierbarer Text.\n- Grösse, Farbe, Ausrichtung: 10 bis 72 px, freie Farbe, linksbündig, zentriert oder rechtsbündig, Deckkraft pro Element.\n- Fett und kursiv im Text: Einzelne Wörter markieren und mit Strg+B oder Strg+I auszeichnen, oder direkt **fett** und *kursiv* schreiben. Ein Sternchen selbst schreiben Sie als \\*.\n- Platzhalter: {title}, {date}, {images} und {author} werden beim Export durch Titel, Datum, Bildanzahl und Autor ersetzt. Eine Vorlage passt so zu jedem Export.\n- Direkt bearbeiten: Doppelklick auf einen Text im Canvas.\nBilder, Formen und Seitenhintergrund\n- Bilder: Logo, Titelfoto oder Unterschrift hochladen, Grösse und Position frei wählen. Die Deckkraft wird ins PDF übernommen.\n- Formen: Rechteck, Kreis oder Ellipse und Linie, mit Füllfarbe oder ohne Füllung, Randfarbe, Randstärke, Eckenradius und Deckkraft. Formen landen als Vektoren im PDF und bleiben in jeder Vergrösserung scharf.\n- Seitenhintergrund: eine Farbe oder ein Bild über die ganze Seite.\n- Ebenen: Mit „Vorne“ und „Hinten“ legen Sie Text über ein Bild oder eine Form.\nVorlagen\nFünf Vorlagen sind mitgeliefert: Fotobuch, Bericht und Portfolio für die Startseite, Notiz und Zwei Spalten für Kommentarseiten. Eine Vorlage füllt die Seite mit fertig angeordneten Elementen, die Sie danach frei anpassen. Eigene Layouts speichern Sie mit Namen als Vorlage im Browser. Über „Vorlagen exportieren“ und „Vorlagen importieren“ nehmen Sie sie als Datei auf einen anderen Rechner mit oder teilen sie im Team.\nPräzise arbeiten\n- Rückgängig und Wiederholen: Strg+Z und Strg+Y oder die Knöpfe in der Seitenleiste.\n- Hilfslinien und Einrasten: Elemente rasten an Seitenrändern, Seitenmitte und anderen Elementen ein. Mit gedrückter Alt-Taste ziehen Sie frei.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/de/pdf-aus-bildern-erstellen.html"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.anleitung.blog-pdf-aus-bildern-erstellen-11.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "PDF aus Bildern erstellen: Designer, Vorlagen, Wasserzeichen und Passwortschutz: Der PDF-Designer für Start- und Kommentarseiten (Teil 2)",
+      "keywords": [
+        "designer",
+        "start",
+        "kommentarseiten",
+        "bildern",
+        "erstellen",
+        "vorlagen",
+        "wasserzeichen",
+        "passwortschutz"
+      ],
+      "public_url": "https://kodinitools.com/blog/pdf-aus-bildern-erstellen/",
+      "content": "- Mehrfachauswahl: Umschalt+Klick oder Strg+A, dann gemeinsam verschieben, duplizieren (Strg+D), kopieren und einfügen (Strg+C/V) oder löschen. Pfeiltasten verschieben in kleinen Schritten.\n- Anordnen: Links, rechts, oben, unten oder mittig ausrichten, an der Seite oder an der Auswahl. Ab drei Elementen gleichmässig horizontal oder vertikal verteilen.\n- Seiten verwalten: Kommentarseiten als Miniaturen per Ziehen sortieren, duplizieren oder löschen.\n- Vorschau: zeigt die fertige Seite ohne Rahmen und Anfasser.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/de/pdf-aus-bildern-erstellen.html"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.anleitung.blog-pdf-aus-bildern-erstellen-12.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "PDF aus Bildern erstellen: Designer, Vorlagen, Wasserzeichen und Passwortschutz: Aufbau des fertigen PDFs",
+      "keywords": [
+        "aufbau",
+        "fertigen",
+        "pdfs",
+        "bildern",
+        "erstellen",
+        "designer",
+        "vorlagen",
+        "wasserzeichen"
+      ],
+      "public_url": "https://kodinitools.com/blog/pdf-aus-bildern-erstellen/",
+      "content": "Das PDF folgt immer demselben Aufbau: zuerst die Startseite oder die automatische Titelseite, dann die Kommentarseiten, danach die Bilder im gewählten Layout. Titel, Autor und Sprache stehen zusätzlich in den Dokumenteigenschaften des PDFs. Jedes Bild wird auf höchstens 1920 px Kantenlänge skaliert und als JPEG eingebettet, transparente PNGs erhalten dabei einen weissen Hintergrund. Die Bilder werden parallel im Hintergrund aufbereitet, damit die Seite auch bei grossen Serien bedienbar bleibt.\nTipp für einen Kontaktbogen: Querformat, 6 Bilder pro Seite, „Füllen“ und 5 mm Seitenrand. In die Fusszeile „Seite {page} von {total} · {date}“ und als Startseite die Vorlage „Portfolio“. So entsteht in einer Minute ein Dokument, das sich gut zur Bildauswahl an Kunden schicken lässt.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/de/pdf-aus-bildern-erstellen.html"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.anleitung.blog-pdf-aus-bildern-erstellen-13.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "PDF aus Bildern erstellen: Designer, Vorlagen, Wasserzeichen und Passwortschutz: Typische Anwendungsfälle",
+      "keywords": [
+        "typische",
+        "anwendungsfälle",
+        "bildern",
+        "erstellen",
+        "designer",
+        "vorlagen",
+        "wasserzeichen",
+        "passwortschutz"
+      ],
+      "public_url": "https://kodinitools.com/blog/pdf-aus-bildern-erstellen/",
+      "content": "- Fotografen: Eine Auswahl aus dem Shooting als Kontaktbogen mit Startseite, Logo-Wasserzeichen und Passwort an Kunden schicken.\n- Bewerbungen und Portfolios: Arbeitsproben mit gestalteter Startseite, Beschreibungen auf Kommentarseiten und Lesezeichen zum schnellen Springen.\n- Handwerk und Bau: Fotos einer Begehung oder Schadensaufnahme mit Bildkommentaren, Seitenzahlen und Datum in der Fusszeile.\n- Immobilien: Objektfotos mit Titelbild, Kurzbeschreibung und Firmenlogo als einfaches Exposé.\n- Privat: Urlaubsfotos im quadratischen Format als Fotobuch-PDF, direkt am Heimdrucker ausgedruckt.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/de/pdf-aus-bildern-erstellen.html"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.anleitung.blog-pdf-aus-bildern-erstellen-14.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "PDF aus Bildern erstellen: Designer, Vorlagen, Wasserzeichen und Passwortschutz: Datenschutz: Privacy First",
+      "keywords": [
+        "datenschutz",
+        "privacy",
+        "first",
+        "bildern",
+        "erstellen",
+        "designer",
+        "vorlagen",
+        "wasserzeichen"
+      ],
+      "public_url": "https://kodinitools.com/blog/pdf-aus-bildern-erstellen/",
+      "content": "Das PDF entsteht vollständig in Ihrem Browser. Bilder, Texte, Logos und Passwörter werden lokal auf Ihrem Gerät verarbeitet und nicht auf einen Server hochgeladen. Eigene Vorlagen liegen nur im Speicher Ihres Browsers. So bleiben auch vertrauliche Unterlagen wie Kundenfotos oder Schadensdokumentationen bei Ihnen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/de/pdf-aus-bildern-erstellen.html"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.anleitung.blog-wasserzeichen-mehrere-bilder-1.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Wasserzeichen für mehrere Bilder gleichzeitig: Hunderte Fotos in einem Durchgang schützen",
+      "keywords": [
+        "wasserzeichen",
+        "mehrere",
+        "bilder",
+        "gleichzeitig",
+        "hunderte",
+        "fotos",
+        "durchgang",
+        "schützen"
+      ],
+      "public_url": "https://kodinitools.com/blog/wasserzeichen-mehrere-bilder/",
+      "content": "Ein Shooting mit 300 Bildern, eine Produktserie für den Shop, Vorschaubilder für Kunden: Jedes einzelne Foto von Hand mit einem Wasserzeichen zu versehen, dauert Stunden. Die Stapelbearbeitung von KodiniTools erledigt das in einem Durchgang. Sie geben den Text einmal ein, stellen Schrift, Farbe, Deckkraft und Position ein, und das Wasserzeichen erscheint sofort auf allen ausgewählten Bildern. Ohne Installation, ohne Registrierung, ohne Upload.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/de/wasserzeichen-mehrere-bilder.html"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.anleitung.blog-wasserzeichen-mehrere-bilder-2.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Wasserzeichen für mehrere Bilder gleichzeitig: Hunderte Fotos in einem Durchgang schützen: Was die Wasserzeichen-Funktion ausmacht",
+      "keywords": [
+        "wasserzeichen",
+        "funktion",
+        "ausmacht",
+        "mehrere",
+        "bilder",
+        "gleichzeitig",
+        "hunderte",
+        "fotos"
+      ],
+      "public_url": "https://kodinitools.com/blog/wasserzeichen-mehrere-bilder/",
+      "content": "- Ein Wasserzeichen, alle Bilder: Der Text wird einmal eingegeben und auf jedes ausgewählte Bild gelegt. Ob 12 oder 300 Bilder, der Aufwand bleibt gleich.\n- Live-Vorschau: Jede Änderung wird sofort auf die Auswahl angewendet. Sie sehen in der Galerie, wie das Wasserzeichen auf hellen und dunklen Motiven wirkt, bevor Sie exportieren.\n- Volle Gestaltung: 14 Schriftarten von Helvetica bis Zodiak, Schriftgrösse von 10 bis 200 px, fett und kursiv, freie Farbwahl, Deckkraft von 0 bis 100 % und Drehung von −180° bis 180°.\n- Sechs Positionen: Mitte, oben links, oben rechts, unten links, unten rechts oder Kachel. Im Kachelmodus wiederholt sich der Text über das ganze Bild, ideal als Kopierschutz.\n- Passt sich der Auflösung an: Die Schriftgrösse bezieht sich auf das Originalbild. Die Vorschaukachel zeigt das Wasserzeichen verkleinert, der Export enthält es in voller Auflösung.\n- Kombinierbar: Wasserzeichen, Filter, Rahmen, Grössenänderung und Umbenennen lassen sich im selben Durchgang anwenden.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/de/wasserzeichen-mehrere-bilder.html"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.anleitung.blog-wasserzeichen-mehrere-bilder-3.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Wasserzeichen für mehrere Bilder gleichzeitig: Hunderte Fotos in einem Durchgang schützen: Schritt-für-Schritt: Wasserzeichen auf …",
+      "keywords": [
+        "schritt",
+        "wasserzeichen",
+        "hunderte",
+        "bilder",
+        "setzen",
+        "mehrere",
+        "gleichzeitig",
+        "fotos"
+      ],
+      "public_url": "https://kodinitools.com/blog/wasserzeichen-mehrere-bilder/",
+      "content": "Bilderserie bearbeiten öffnen\nBesuchen Sie kodinitools.com/bilderseriebearbeiten – kostenlos, keine Registrierung.\nBilder laden\nDateien per Drag & Drop in den Bereich ziehen, „Dateien auswählen\" oder gleich „Ordner auswählen\" anklicken. Auch Ctrl+V aus der Zwischenablage funktioniert. JPEG, PNG, WebP, BMP und GIF werden unterstützt.\nBilder auswählen\nMit „Alle umschalten\" in der Leiste „Auswahl\" markieren Sie alle Bilder auf einmal, oder Sie klicken einzelne Bilder an. Die Stapelbearbeitung zeigt oben links, wie viele Bilder ausgewählt sind.\nWasserzeichen gestalten\nIm Panel „Stapelbearbeitung\" den Reiter „Wasserzeichen\" öffnen, „Wasserzeichen aktivieren\" anhaken und den Text eintippen, etwa „© Mein Name\". Dann Schriftart, Schriftgrösse, Farbe, Deckkraft, Drehung und Position einstellen. Die Galerie aktualisiert sich bei jeder Änderung.\nExportieren\nÜber „Speichern…\" das Zielformat und die Qualität wählen. Mehrere Bilder landen als ZIP-Archiv auf Ihrem Rechner, jedes mit eingebranntem Wasserzeichen. Alternativ lassen sich die Bilder direkt als PDF exportieren.\nTipp für ein dezentes, aber wirksames Wasserzeichen: Weisser Text mit 30 bis 50 % Deckkraft funktioniert auf den meisten Fotos. Für Kundenvorschauen, die nicht ungefragt weiterverwendet werden sollen, wählen Sie „Kachel\" mit −30° Drehung: Der Text liegt dann über dem ganzen Motiv und lässt sich nicht einfach wegschneiden.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/de/wasserzeichen-mehrere-bilder.html"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.anleitung.blog-wasserzeichen-mehrere-bilder-4.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Wasserzeichen für mehrere Bilder gleichzeitig: Hunderte Fotos in einem Durchgang schützen: Typische Anwendungsfälle",
+      "keywords": [
+        "typische",
+        "anwendungsfälle",
+        "wasserzeichen",
+        "mehrere",
+        "bilder",
+        "gleichzeitig",
+        "hunderte",
+        "fotos"
+      ],
+      "public_url": "https://kodinitools.com/blog/wasserzeichen-mehrere-bilder/",
+      "content": "- Fotografen: Vorschaubilder eines Shootings zur Auswahl an Kunden geben, ohne die unmarkierten Originale herauszugeben.\n- Onlineshops und Marktplätze: Produktfotos mit Markenname oder Logo-Schriftzug kennzeichnen, damit sie nicht in fremden Angeboten auftauchen.\n- Immobilien und Architektur: Objektfotos für Exposés mit Firmenname versehen, bevor sie an Portale gehen.\n- Social Media und Blogs: Eigene Grafiken und Fotos mit Handle oder URL signieren, damit die Quelle beim Teilen erhalten bleibt.\n- Agenturen und Kreative: Entwürfe und Layouts als „Entwurf\" oder „Vertraulich\" kennzeichnen, bevor sie zur Freigabe verschickt werden.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/de/wasserzeichen-mehrere-bilder.html"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.anleitung.blog-wasserzeichen-mehrere-bilder-5.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Wasserzeichen für mehrere Bilder gleichzeitig: Hunderte Fotos in einem Durchgang schützen: Datenschutz: Privacy First",
+      "keywords": [
+        "datenschutz",
+        "privacy",
+        "first",
+        "wasserzeichen",
+        "mehrere",
+        "bilder",
+        "gleichzeitig",
+        "hunderte"
+      ],
+      "public_url": "https://kodinitools.com/blog/wasserzeichen-mehrere-bilder/",
+      "content": "Alle Bilder werden ausschliesslich lokal in Ihrem Browser verarbeitet. Das Wasserzeichen wird per Canvas direkt auf Ihrem Rechner gezeichnet, und auch das ZIP-Archiv entsteht dort. Kein Bild verlässt Ihr Gerät. Für Kundenfotos, unveröffentlichte Produktserien und vertrauliche Entwürfe ist das die richtige Wahl.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/de/wasserzeichen-mehrere-bilder.html"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.anleitung.blog-bilder-batch-verkleinern-1.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "How to Resize Multiple Images at Once: Batch Editing Made Easy",
+      "keywords": [
+        "resize",
+        "multiple",
+        "images",
+        "once",
+        "batch",
+        "editing",
+        "made",
+        "easy"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/batch-resize-images/",
+      "content": "Whether it's an online store, a website, or an email newsletter: images often need to be brought to consistent dimensions. Doing this one by one is time-consuming — with 50 product photos it can take hours. With batch image editing, you can process 100+ images in just a few minutes.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/en/batch-resize-images.html"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.anleitung.blog-bilder-batch-verkleinern-2.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "How to Resize Multiple Images at Once: Batch Editing Made Easy: When Do I Need Batch Image Editing?",
+      "keywords": [
+        "need",
+        "batch",
+        "image",
+        "editing",
+        "resize",
+        "multiple",
+        "images",
+        "once"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/batch-resize-images/",
+      "content": "- Online store: Standardize product photos to a uniform size (e.g. 800×800px for square thumbnails)\n- Website: Compress and scale images for fast loading times\n- Portfolio / Blog: Export many photos at once to web resolution\n- Social media: Bring images to platform-specific standards\n- Archiving: Reduce large RAW photos and create JPEG copies\n- Print: Prepare multiple images to a consistent DPI",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/en/batch-resize-images.html"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.anleitung.blog-bilder-batch-verkleinern-3.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "How to Resize Multiple Images at Once: Batch Editing Made Easy: Step-by-Step: Resize Multiple Images with KodiniTools",
+      "keywords": [
+        "step",
+        "resize",
+        "multiple",
+        "images",
+        "kodinitools",
+        "once",
+        "batch",
+        "editing"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/batch-resize-images/",
+      "content": "Open Batch Image Editor\nVisit kodinitools.com/bilderseriebearbeiten — works on Windows, Mac, iOS and Android.\nUpload your images\nSelect any number of images (JPG, PNG, WebP, GIF) — even 100+ files are no problem. Drag & drop supported.\nDefine target size\nEnter width and/or height in pixels. The \"Keep aspect ratio\" option prevents distorted images.\nChoose output format (optional)\nYou can also convert the format at the same time — e.g. convert all JPGs to WebP for better web performance.\nExport\nClick \"Convert all\" — all images are downloaded as a ZIP file.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/en/batch-resize-images.html"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.anleitung.blog-bilder-batch-verkleinern-4.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "How to Resize Multiple Images at Once: Batch Editing Made Easy: Recommended Image Sizes by Platform",
+      "keywords": [
+        "recommended",
+        "image",
+        "sizes",
+        "platform",
+        "resize",
+        "multiple",
+        "images",
+        "once"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/batch-resize-images/",
+      "content": "Platform / Purpose\nRecommended Size\nFormat\nWebsite full-width | Max. 1920px wide | WebP\nWebsite inline | Max. 800px wide | WebP / JPG\nOnline store product | 800×800px | JPG / WebP\nInstagram Feed | 1080×1080px | JPG\nPinterest | 1000×1500px | JPG\nEmail newsletter | Max. 600px wide | JPG\nPrint A4 (300 DPI) | 2480×3508px | JPG / TIFF",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/en/batch-resize-images.html"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.anleitung.blog-bilder-batch-verkleinern-5.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "How to Resize Multiple Images at Once: Batch Editing Made Easy: Additional Batch Editing Features",
+      "keywords": [
+        "additional",
+        "batch",
+        "editing",
+        "features",
+        "resize",
+        "multiple",
+        "images",
+        "once"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/batch-resize-images/",
+      "content": "Automatic Renaming\nFile names can be automatically adjusted — e.g. product-001.jpg , product-002.jpg . This saves time when uploading to an online store and improves SEO through descriptive file names.\nPDF Export\nCombine all images into a multi-page PDF — ideal for portfolios, presentations or print orders.\nFormat Conversion in One Step\nScale and convert in one pass: e.g. resize 50 PNG images to 800px wide while simultaneously converting to WebP.\nPro tip for online stores: Consistent image sizes not only improve load times but also the visual appearance. Square product photos (1:1) look best across all shop systems.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/en/batch-resize-images.html"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.anleitung.blog-bilder-batch-verkleinern-6.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "How to Resize Multiple Images at Once: Batch Editing Made Easy: How Much Time Do I Actually Save?",
+      "keywords": [
+        "much",
+        "time",
+        "actually",
+        "save",
+        "resize",
+        "multiple",
+        "images",
+        "once"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/batch-resize-images/",
+      "content": "Resizing one image manually in Photoshop takes about 30–60 seconds. For 100 images that's 50–100 minutes. With KodiniTools batch editing: under 2 minutes — including upload and download.\nWhich format and size fit best? Image formats compared →",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/en/batch-resize-images.html"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.anleitung.blog-pdf-aus-bildern-erstellen-1.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Create a PDF from Images: Designer, Templates, Watermark and Password Protection",
+      "keywords": [
+        "create",
+        "images",
+        "designer",
+        "templates",
+        "watermark",
+        "password",
+        "protection"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/create-pdf-from-images/",
+      "content": "Photos for a client, a portfolio for a job application, the pictures from a site inspection: many images often need to go out as one single, neatly designed document. The KodiniTools batch editor exports your image series directly as a PDF. You choose the page size and layout, add a header and footer, a watermark and, if you like, a password. In the built-in PDF designer you create a cover page and as many comment pages as you need, with texts, images, shapes and templates. Everything runs in your browser — no installation, no sign-up, no upload.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/en/create-pdf-from-images.html"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.anleitung.blog-pdf-aus-bildern-erstellen-2.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Create a PDF from Images: Designer, Templates, Watermark and Password Protection: All features at a glance",
+      "keywords": [
+        "features",
+        "glance",
+        "create",
+        "images",
+        "designer",
+        "templates",
+        "watermark",
+        "password"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/create-pdf-from-images/",
+      "content": "Area\nWhat you can set\nImages | All images or only the selected ones, with an image comment below each image\nPage size | A4, A5, A3, US Letter, square (210 × 210 mm) or custom from 50 to 1000 mm; portrait or landscape\nLayout | 1, 2, 4, 6 or 9 images per page, fit or fill, page margin 0 to 40 mm\nHeader and footer | Free text with placeholders, page numbers\nBookmarks | Table of contents in the PDF viewer for cover, comment pages and images\nWatermark | Text and optional logo on every page, with position, tile mode, rotation and opacity\nPassword protection | Password to open, allow or block printing\nCover page | Your own design in the designer, otherwise an automatic title page\nComment pages | Any number of pages with texts, images and shapes\nDesigner | Templates, shapes, page background, placeholders, rich text, undo, guides, multi-select\nOutput | Save the PDF or print it directly on your device",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/en/create-pdf-from-images.html"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.anleitung.blog-pdf-aus-bildern-erstellen-3.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Create a PDF from Images: Designer, Templates, Watermark and Password Protection: Step by step: export images as a PDF",
+      "keywords": [
+        "step",
+        "export",
+        "images",
+        "create",
+        "designer",
+        "templates",
+        "watermark",
+        "password"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/create-pdf-from-images/",
+      "content": "Open the image series editor\nGo to kodinitools.com/bilderseriebearbeiten — free, no sign-up.\nLoad images\nLoad files via drag & drop, “Select Files” or “Select Folder”. To export only some of them, select the images you want in the gallery.\nOpen the PDF export\nIn the status bar, click the PDF icon and choose “Export all images as PDF” or “Export selection as PDF”. The PDF settings open.\nSet page and layout\nChoose orientation, page size, page margin, images per page and image fit. Optionally add a header and footer, page numbers, bookmarks, a watermark, a password and the author.\nDesign the cover and comment pages\nEnable “Design Custom Front Page” and click “Design Front Page”. For extra pages, enable “Add Comment Page” and open “Design Comment Page”. “Save” keeps your layout.\nExport or print\n“Export” creates the PDF in your browser and saves it. “Print” creates the PDF and sends it straight to this device's printer. A progress bar shows how far along it is, and you can cancel the export at any time.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/en/create-pdf-from-images.html"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.anleitung.blog-pdf-aus-bildern-erstellen-4.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Create a PDF from Images: Designer, Templates, Watermark and Password Protection: Page size and layout",
+      "keywords": [
+        "page",
+        "size",
+        "layout",
+        "create",
+        "images",
+        "designer",
+        "templates",
+        "watermark"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/create-pdf-from-images/",
+      "content": "Besides A4 you can choose A5, A3, US Letter and a 210 × 210 mm square , for example for photo books. Under “Custom” you enter width and height in millimeters, each from 50 to 1000 mm. The page margin ranges from 0 to 40 mm, with 10 mm as the default. Cover and comment pages are scaled proportionally to every size, so your layout stays intact.\nEach page holds 1, 2, 4, 6 or 9 images . That turns 90 photos into a 10-page contact sheet instead of a 90-page PDF. The image fit decides how an image fills its cell:\n- Fit (whole image): the whole image is shown, empty areas stay white.\n- Fill (edges cropped): the image fills the cell completely, overhanging edges are cropped. Ideal for a calm, even grid.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/en/create-pdf-from-images.html"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.anleitung.blog-pdf-aus-bildern-erstellen-5.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Create a PDF from Images: Designer, Templates, Watermark and Password Protection: Image comments instead of file names",
+      "keywords": [
+        "image",
+        "comments",
+        "instead",
+        "file",
+        "names",
+        "create",
+        "images",
+        "designer"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/create-pdf-from-images/",
+      "content": "The single image editor has an “Image comment (PDF)” field. Whatever you enter there appears centered below the image in the PDF, across several lines if needed and also in grids with several images per page. File names like “IMG_4711.jpg” no longer show up in the PDF. The comment is also included when you download a PDF straight from the single image editor.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/en/create-pdf-from-images.html"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.anleitung.blog-pdf-aus-bildern-erstellen-6.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Create a PDF from Images: Designer, Templates, Watermark and Password Protection: Header, footer, page numbers and bookmarks",
+      "keywords": [
+        "header",
+        "footer",
+        "page",
+        "numbers",
+        "bookmarks",
+        "create",
+        "images",
+        "designer"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/create-pdf-from-images/",
+      "content": "Header and footer each take up to 120 characters and understand placeholders that are replaced on export:\n- {page} and {total} : current page and total, e.g. “Page {page} of {total}”.\n- {title} : the document title, “Image collection” by default.\n- {date} : the export date.\n“Show page numbers” numbers the pages automatically. The cover page never gets a header or footer. “Create bookmarks” is on by default and adds a table of contents in the PDF viewer: the cover, every comment page and every image, with the first line of its comment added to each image.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/en/create-pdf-from-images.html"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.anleitung.blog-pdf-aus-bildern-erstellen-7.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Create a PDF from Images: Designer, Templates, Watermark and Password Protection: Watermark in the PDF",
+      "keywords": [
+        "watermark",
+        "create",
+        "images",
+        "designer",
+        "templates",
+        "password",
+        "protection"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/create-pdf-from-images/",
+      "content": "The PDF watermark uses the same controls as the image watermark: text, font, font size, bold and italic, color, opacity, rotation and position. You can choose center, the four corners and “Tile (repeated)”, which spreads the text across the whole page. The default is a subtle gray at 25 % opacity. You can also upload a logo . It takes up a quarter of the page width, keeps its transparency as a PNG and is not rotated. The watermark appears on every page of the PDF.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/en/create-pdf-from-images.html"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.anleitung.blog-pdf-aus-bildern-erstellen-8.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Create a PDF from Images: Designer, Templates, Watermark and Password Protection: Password protection and printing rights",
+      "keywords": [
+        "password",
+        "protection",
+        "printing",
+        "rights",
+        "create",
+        "images",
+        "designer",
+        "templates"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/create-pdf-from-images/",
+      "content": "With “Protect PDF with a password”, the document can only be opened with the password. Use 1 to 32 characters, ASCII only (no umlauts or emoji). “Allow printing” decides whether recipients may print the PDF. An invalid password blocks the export instead of silently creating an unprotected PDF. The password is neither stored nor logged.\nGood to know: The tool uses standard PDF encryption (RC4, 40-bit), which every PDF viewer can open. It prevents casual opening, for example of a forwarded email, but not targeted attacks. Write the password down: without it, the PDF cannot be opened.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/en/create-pdf-from-images.html"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.anleitung.blog-pdf-aus-bildern-erstellen-9.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Create a PDF from Images: Designer, Templates, Watermark and Password Protection: Print directly",
+      "keywords": [
+        "print",
+        "directly",
+        "create",
+        "images",
+        "designer",
+        "templates",
+        "watermark",
+        "password"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/create-pdf-from-images/",
+      "content": "Next to “Export” there is a “Print” button. It creates the PDF and prints it on the device you are using. The route adapts to the device: in a desktop browser the print dialog opens right away, on iPhone and iPad the PDF opens in a new tab and prints via “Share → Print”. Where the browser cannot display PDFs, as on many Android devices, the PDF is saved and you print it from the file. Printing skips the password protection, because the PDF never leaves your device.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/en/create-pdf-from-images.html"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.anleitung.blog-pdf-aus-bildern-erstellen-10.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Create a PDF from Images: Designer, Templates, Watermark and Password Protection: The PDF designer for cover and comment pages (part 1)",
+      "keywords": [
+        "designer",
+        "cover",
+        "comment",
+        "pages",
+        "create",
+        "images",
+        "templates",
+        "watermark"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/create-pdf-from-images/",
+      "content": "Cover and comment pages are made in the same designer. The cover is a single page, comment pages can be as many as you like. Without a designed cover, the tool automatically creates a simple title page with title, image count, date and author.\nText with rich text, fonts and placeholders\n- 14 fonts: including Helvetica, Clash Display, General Sans, Hind, Satoshi, Tanker and Zodiak. The fonts are embedded in the PDF, so the text stays real, searchable and copyable text.\n- Size, color, alignment: 10 to 72 px, any color, left, centered or right, opacity per element.\n- Bold and italic inside a text: select single words and press Ctrl+B or Ctrl+I, or type **bold** and *italic* directly. To write an asterisk itself, use \\*.\n- Placeholders: {title}, {date}, {images} and {author} are replaced with title, date, image count and author on export, so one template fits every export.\n- Edit in place: double-click a text on the canvas.\nImages, shapes and page background\n- Images: upload a logo, cover photo or signature and set size and position freely. Opacity is carried over into the PDF.\n- Shapes: rectangle, circle or ellipse and line, with fill color or no fill, stroke color, stroke width, corner radius and opacity. Shapes end up as vectors in the PDF and stay sharp at any zoom level.\n- Page background: a color or an image across the whole page.\n- Layers: use “Front” and “Back” to place text on top of an image or shape.\nTemplates\nFive templates are built in: Photo book, Report and Portfolio for the cover, Note and Two columns for comment pages. A template fills the page with ready-arranged elements that you can then adjust freely. Save your own layouts as named templates in your browser. With “Export templates” and “Import templates” you take them to another computer as a file or share them with your team.\nWork precisely\n- Undo and redo: Ctrl+Z and Ctrl+Y or the buttons in the sidebar.\n- Guides and snapping: elements snap to page edges, the page center and other elements. Hold Alt to drag freely.\n- Multi-select: Shift+click or Ctrl+A, then move, duplicate (Ctrl+D), copy and paste (Ctrl+C/V) or delete together. Arrow keys move in small steps.\n- Arrange: align left, right, top, bottom or centered, to the page or to the selection. Distribute evenly horizontally or vertically from three elements.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/en/create-pdf-from-images.html"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.anleitung.blog-pdf-aus-bildern-erstellen-11.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Create a PDF from Images: Designer, Templates, Watermark and Password Protection: The PDF designer for cover and comment pages (part 2)",
+      "keywords": [
+        "designer",
+        "cover",
+        "comment",
+        "pages",
+        "create",
+        "images",
+        "templates",
+        "watermark"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/create-pdf-from-images/",
+      "content": "- Manage pages: reorder comment pages as thumbnails by dragging, duplicate or delete them.\n- Preview: shows the finished page without frames and handles.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/en/create-pdf-from-images.html"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.anleitung.blog-pdf-aus-bildern-erstellen-12.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Create a PDF from Images: Designer, Templates, Watermark and Password Protection: Structure of the finished PDF",
+      "keywords": [
+        "structure",
+        "finished",
+        "create",
+        "images",
+        "designer",
+        "templates",
+        "watermark",
+        "password"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/create-pdf-from-images/",
+      "content": "The PDF always follows the same structure: first the cover or the automatic title page, then the comment pages, then the images in the chosen layout. Title, author and language are also stored in the PDF's document properties. Every image is scaled to at most 1920 px on the longest side and embedded as JPEG; transparent PNGs get a white background. Images are prepared in parallel in the background, so the page stays responsive even with large series.\nTip for a contact sheet: landscape, 6 images per page, “Fill” and a 5 mm margin. Put “Page {page} of {total} · {date}” in the footer and use the “Portfolio” template as the cover. In a minute you have a document that works well for letting clients pick their images.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/en/create-pdf-from-images.html"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.anleitung.blog-pdf-aus-bildern-erstellen-13.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Create a PDF from Images: Designer, Templates, Watermark and Password Protection: Typical use cases",
+      "keywords": [
+        "typical",
+        "cases",
+        "create",
+        "images",
+        "designer",
+        "templates",
+        "watermark",
+        "password"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/create-pdf-from-images/",
+      "content": "- Photographers: send a selection from a shoot to clients as a contact sheet with a cover, logo watermark and password.\n- Applications and portfolios: work samples with a designed cover, descriptions on comment pages and bookmarks for quick navigation.\n- Trades and construction: photos of an inspection or damage report with image comments, page numbers and the date in the footer.\n- Real estate: property photos with a cover image, short description and company logo as a simple brochure.\n- Personal: vacation photos in a square format as a photo book PDF, printed straight on your home printer.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/en/create-pdf-from-images.html"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.anleitung.blog-pdf-aus-bildern-erstellen-14.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Create a PDF from Images: Designer, Templates, Watermark and Password Protection: Privacy first",
+      "keywords": [
+        "privacy",
+        "first",
+        "create",
+        "images",
+        "designer",
+        "templates",
+        "watermark",
+        "password"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/create-pdf-from-images/",
+      "content": "The PDF is created entirely in your browser. Images, texts, logos and passwords are processed locally on your device and are not uploaded to a server. Your own templates live only in your browser's storage. Confidential material such as client photos or damage reports stays with you.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/en/create-pdf-from-images.html"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.anleitung.blog-einzelbild-editor-1.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Single Image Editor: Edit, Compare & Export One Photo in Detail",
+      "keywords": [
+        "single",
+        "image",
+        "editor",
+        "edit",
+        "compare",
+        "export",
+        "photo",
+        "detail"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/single-image-editor/",
+      "content": "The KodiniTools batch editor is built for many images at once. Sometimes, though, a single photo needs special treatment: a tilted horizon, a subject that is too dark, a title that should go on the image, or a crop for a profile picture. That is what the single image editor is for. It opens one image from your series in its own window, shows every change live with a before/after comparison and exports the result straight to a file. Everything runs in your browser, with no installation and no upload.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/en/single-image-editor.html"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.anleitung.blog-einzelbild-editor-2.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Single Image Editor: Edit, Compare & Export One Photo in Detail: How to open the editor",
+      "keywords": [
+        "open",
+        "editor",
+        "single",
+        "image",
+        "edit",
+        "compare",
+        "export",
+        "photo"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/single-image-editor/",
+      "content": "Load your images into the image series editor . Every image card in the gallery has a button with a magic wand icon (“Edit and Export”). Clicking it opens the editor for exactly that image. On the left you see the preview with its dimensions and estimated file size, on the right all tools stacked below each other, and at the top the undo and redo buttons.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/en/single-image-editor.html"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.anleitung.blog-einzelbild-editor-3.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Single Image Editor: Edit, Compare & Export One Photo in Detail: Features at a glance",
+      "keywords": [
+        "features",
+        "glance",
+        "single",
+        "image",
+        "editor",
+        "edit",
+        "compare",
+        "export"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/single-image-editor/",
+      "content": "Section\nWhat you can adjust\nCompare | Before, Compare (draggable divider), After\nFile name | New name for saving and export\nText | Multiple text layers, 19 fonts, size, color, style, alignment, opacity, stroke, shadow\nFilters | 8 presets and 11 sliders from brightness to opacity\nApply to multiple images | Copy the current look to all or the selected images\nCrop | Free, 1:1, 4:3 or 16:9\nTransformations | −90°, 180°, +90°, flip horizontally and vertically, straighten from −45° to 45°\nResize | Width and height up to 5000 px, linked aspect ratio\nExport | PNG, JPEG, WebP or PDF as a single file",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/en/single-image-editor.html"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.anleitung.blog-einzelbild-editor-4.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Single Image Editor: Edit, Compare & Export One Photo in Detail: Before, Compare, After",
+      "keywords": [
+        "before",
+        "compare",
+        "single",
+        "image",
+        "editor",
+        "edit",
+        "export",
+        "photo"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/single-image-editor/",
+      "content": "Three toggles sit above the preview. “After” shows the edited image, “Before” the original. In “Compare” mode both are layered: the original on the left, the result on the right. Drag the divider with your mouse or finger to the spot you want to check, such as skin tones after a color correction or the sky after adding contrast. Clicking the preview also opens the image in a large view.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/en/single-image-editor.html"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.anleitung.blog-einzelbild-editor-5.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Single Image Editor: Edit, Compare & Export One Photo in Detail: Filters and presets",
+      "keywords": [
+        "filters",
+        "presets",
+        "single",
+        "image",
+        "editor",
+        "edit",
+        "compare",
+        "export"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/single-image-editor/",
+      "content": "Presets give you a finished look in one click: Original, B&W, Vintage, Warm, Cool, Vivid, Matte and Noir . Each preset only sets the relevant sliders, for example “Vintage” with sepia, a warmer color temperature and a light vignette. Afterwards you can fine-tune every value by hand.\n- Brightness, contrast, saturation: 0 to 200 % each, default 100 %.\n- Vibrance: −100 to 100. Boosts mainly muted colors and leaves already strong ones largely untouched.\n- Warmth: −100 to 100. Negative looks cooler and bluer, positive warmer and more yellow.\n- Hue: −180° to 180°, shifts all colors around the color wheel.\n- Grayscale, sepia, vignette: 0 to 100 % each.\n- Blur: 0 to 20 px in half-pixel steps.\n- Opacity: 0 to 100 %, handy for PNG or WebP with transparency.\nEvery slider has a number field for exact values and its own reset button. “Reset filters” returns all sliders to their default values at once.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/en/single-image-editor.html"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.anleitung.blog-einzelbild-editor-6.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Single Image Editor: Edit, Compare & Export One Photo in Detail: Apply one look to the whole series",
+      "keywords": [
+        "apply",
+        "look",
+        "whole",
+        "series",
+        "single",
+        "image",
+        "editor",
+        "edit"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/single-image-editor/",
+      "content": "As soon as more than one image is loaded, the section “Apply to multiple images” appears. It copies the current filters, including the preset, to all images or only to the selection . That way you can carefully tune a look on one photo and then apply it to the whole series. Crop, size and text deliberately stay per-image, because they usually only fit one subject.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/en/single-image-editor.html"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.anleitung.blog-einzelbild-editor-7.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Single Image Editor: Edit, Compare & Export One Photo in Detail: Add text to the image",
+      "keywords": [
+        "text",
+        "image",
+        "single",
+        "editor",
+        "edit",
+        "compare",
+        "export",
+        "photo"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/single-image-editor/",
+      "content": "“Add text” creates a new text layer. You type the text into a multi-line field and drag it to the right spot in the preview. You can add as many text layers as you like, each with its own styling:\n- Font: 6 system fonts such as Arial, Georgia or Impact and 13 custom fonts such as Clash Display, Satoshi or Zodiak.\n- Size and style: 6 to 300 px, bold, italic, aligned left, center or right.\n- Color and opacity: any color, opacity 0 to 100 %.\n- Stroke: color and width up to 20 px, so light text stays readable on a light background.\n- Shadow: color, opacity, blur up to 30 px and offset from −20 to 20 px in both directions.\nWhen you save, the text is burned into the image at full resolution.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/en/single-image-editor.html"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.anleitung.blog-einzelbild-editor-8.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Single Image Editor: Edit, Compare & Export One Photo in Detail: Crop, rotate, straighten",
+      "keywords": [
+        "crop",
+        "rotate",
+        "straighten",
+        "single",
+        "image",
+        "editor",
+        "edit",
+        "compare"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/single-image-editor/",
+      "content": "“Start cropping” places a frame over the image that you adjust at its corners and edges. The aspect ratio is free or locked to 1:1 (profile picture, Instagram), 4:3 (classic photo) or 16:9 (cover image, video thumbnail). “Apply crop” commits the selection.\nUnder “Transformations” you rotate the image by −90°, 180° or +90° and flip it horizontally or vertically. The “Straighten” slider rotates smoothly between −45° and 45°. Use it to level a tilted horizon or a leaning building facade and confirm with “Apply”.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/en/single-image-editor.html"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.anleitung.blog-einzelbild-editor-9.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Single Image Editor: Edit, Compare & Export One Photo in Detail: Resize and export",
+      "keywords": [
+        "resize",
+        "export",
+        "single",
+        "image",
+        "editor",
+        "edit",
+        "compare",
+        "photo"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/single-image-editor/",
+      "content": "Under “Resize” you enter width and height in pixels, up to 5000 px per side. The chain icon links both values so nothing gets distorted. “Original size” restores the original dimensions. The preview shows the estimated new file size as you go.\nUnder “Export” you choose PNG, JPEG, WebP or PDF and download the image directly with “Download as file”. The export includes all current filters and uses the name from the “File name” field.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/en/single-image-editor.html"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.anleitung.blog-einzelbild-editor-10.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Single Image Editor: Edit, Compare & Export One Photo in Detail: Undo, reset and save",
+      "keywords": [
+        "undo",
+        "reset",
+        "save",
+        "single",
+        "image",
+        "editor",
+        "edit",
+        "compare"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/single-image-editor/",
+      "content": "- Undo and redo: via the buttons or with Ctrl+Z and Ctrl+Y (Cmd+Z and Cmd+Y on a Mac).\n- Reset: returns image, filters and file name to their initial state.\n- Apply changes: applies the new size and switches the preview to “After” so you can check the final result.\n- Save: then replaces “Apply changes” and writes the result back to the image card in your series. It is included when you later export the whole series.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/en/single-image-editor.html"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.anleitung.blog-einzelbild-editor-11.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Single Image Editor: Edit, Compare & Export One Photo in Detail: Step by step: edit a photo",
+      "keywords": [
+        "step",
+        "edit",
+        "photo",
+        "single",
+        "image",
+        "editor",
+        "compare",
+        "export"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/single-image-editor/",
+      "content": "Load images\nOpen kodinitools.com/bilderseriebearbeiten and drag your images into the drop zone.\nOpen the editor\nClick the magic wand icon on the image card you want to edit.\nEdit\nPick a preset, fine-tune the sliders, and crop, straighten or add text as needed. In “Compare” mode you check the result against the original.\nApply and save\nClick “Apply changes”, check the result and write it back to the series with “Save”.\nExport\nEither download it right away from the editor as a single file, or export it later together with the whole series as a ZIP.\nTip for consistent series: Tune the look on the most difficult photo of the series, for example the darkest one or the one with the strongest color cast. Then copy the filters to the whole series with “All images” and only fix individual outliers in the editor.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/en/single-image-editor.html"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.anleitung.blog-einzelbild-editor-12.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Single Image Editor: Edit, Compare & Export One Photo in Detail: Privacy first",
+      "keywords": [
+        "privacy",
+        "first",
+        "single",
+        "image",
+        "editor",
+        "edit",
+        "compare",
+        "export"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/single-image-editor/",
+      "content": "The editor works entirely locally with your browser's canvas. Filters, text, crop and export are computed on your device, and the PDF is created there as well. No image is uploaded to a server.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/en/single-image-editor.html"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.anleitung.blog-wasserzeichen-mehrere-bilder-1.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Watermark Multiple Images at Once: Protect Hundreds of Photos in One Pass",
+      "keywords": [
+        "watermark",
+        "multiple",
+        "images",
+        "once",
+        "protect",
+        "hundreds",
+        "photos",
+        "pass"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/watermark-multiple-images/",
+      "content": "A shoot with 300 pictures, a product series for the shop, preview images for clients: watermarking every single photo by hand takes hours. KodiniTools Batch Edit does it in one pass. You enter the text once, set font, color, opacity and position, and the watermark appears immediately on every selected image. No installation, no registration, no upload.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/en/watermark-multiple-images.html"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.anleitung.blog-wasserzeichen-mehrere-bilder-2.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Watermark Multiple Images at Once: Protect Hundreds of Photos in One Pass: What Sets the Watermark Feature Apart",
+      "keywords": [
+        "sets",
+        "watermark",
+        "feature",
+        "apart",
+        "multiple",
+        "images",
+        "once",
+        "protect"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/watermark-multiple-images/",
+      "content": "- One watermark, all images: the text is entered once and placed on every selected image. Whether 12 or 300 images, the effort stays the same.\n- Live preview: every change is applied to the selection immediately. You see in the gallery how the watermark looks on light and dark subjects before you export.\n- Full control over the design: 14 fonts from Helvetica to Zodiak, font size from 10 to 200 px, bold and italic, any color, opacity from 0 to 100 % and rotation from −180° to 180°.\n- Six positions: center, top left, top right, bottom left, bottom right or tile. In tile mode the text repeats across the whole image, ideal as copy protection.\n- Scales with resolution: the font size refers to the original image. The preview thumbnail shows the watermark scaled down; the export contains it at full resolution.\n- Combinable: watermark, filters, borders, resizing and renaming can all be applied in the same pass.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/en/watermark-multiple-images.html"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.anleitung.blog-wasserzeichen-mehrere-bilder-3.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Watermark Multiple Images at Once: Protect Hundreds of Photos in One Pass: Step by Step: Watermarking Hundreds of Images",
+      "keywords": [
+        "step",
+        "watermarking",
+        "hundreds",
+        "images",
+        "watermark",
+        "multiple",
+        "once",
+        "protect"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/watermark-multiple-images/",
+      "content": "Open the batch image editor\nGo to kodinitools.com/bilderseriebearbeiten — free, no registration.\nLoad images\nDrag and drop files into the area, click \"Select Files\" or simply \"Select Folder\". Ctrl+V from the clipboard works too. JPEG, PNG, WebP, BMP and GIF are supported.\nSelect images\nUse \"Toggle All\" in the \"Selection\" bar to mark all images at once, or click individual images. The Batch Edit panel shows at the top left how many images are selected.\nDesign the watermark\nIn the \"Batch Edit\" panel open the \"Watermark\" tab, tick \"Enable watermark\" and type the text, for example \"© My Name\". Then set font, font size, color, opacity, rotation and position. The gallery updates with every change.\nExport\nChoose the target format and quality via \"Save As…\". Multiple images land on your computer as a ZIP archive, each with the watermark burned in. Alternatively, export the images directly as a PDF.\nTip for a subtle yet effective watermark: white text at 30 to 50 % opacity works on most photos. For client previews that must not be reused without permission, choose \"Tile\" with −30° rotation: the text then covers the whole subject and cannot simply be cropped away.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/en/watermark-multiple-images.html"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.anleitung.blog-wasserzeichen-mehrere-bilder-4.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Watermark Multiple Images at Once: Protect Hundreds of Photos in One Pass: Typical Use Cases",
+      "keywords": [
+        "typical",
+        "cases",
+        "watermark",
+        "multiple",
+        "images",
+        "once",
+        "protect",
+        "hundreds"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/watermark-multiple-images/",
+      "content": "- Photographers: hand preview images of a shoot to clients for selection without giving away the unmarked originals.\n- Online shops and marketplaces: mark product photos with a brand name or logo lettering so they do not show up in other people's listings.\n- Real estate and architecture: add the company name to property photos for exposés before they go to listing portals.\n- Social media and blogs: sign your own graphics and photos with a handle or URL so the source stays attached when shared.\n- Agencies and creatives: label drafts and layouts as \"Draft\" or \"Confidential\" before sending them for approval.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/en/watermark-multiple-images.html"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.anleitung.blog-wasserzeichen-mehrere-bilder-5.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Watermark Multiple Images at Once: Protect Hundreds of Photos in One Pass: Privacy First",
+      "keywords": [
+        "privacy",
+        "first",
+        "watermark",
+        "multiple",
+        "images",
+        "once",
+        "protect",
+        "hundreds"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/watermark-multiple-images/",
+      "content": "All images are processed entirely locally in your browser. The watermark is drawn via canvas directly on your computer, and the ZIP archive is created there as well. No image ever leaves your device. For client photos, unreleased product series and confidential drafts, this is the right choice.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/blog/en/watermark-multiple-images.html"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.faq.faq-q1-question.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Wie füge ich Bilder hinzu?",
+      "keywords": [
+        "füge",
+        "bilder",
+        "hinzu"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/",
+      "content": "Sie können Bilder einfach per Drag-and-Drop in den markierten Bereich ziehen oder auf die Schaltfläche \"Dateien auswählen\" klicken, um sie von Ihrem Gerät hochzuladen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "2639559528",
+          "path": "src/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.faq.faq-q2-question.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Wie kann ich ein einzelnes Bild bearbeiten?",
+      "keywords": [
+        "einzelnes",
+        "bild",
+        "bearbeiten"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/",
+      "content": "Klicken Sie auf die Zauberstab-Schaltfläche ( ) auf einer Bildkarte. Es öffnet sich ein Fenster mit allen Bearbeitungsoptionen wie Drehen, Spiegeln, Größe ändern oder Filter anwenden.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "2639559528",
+          "path": "src/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.faq.faq-q3-question.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Wie speichere ich die bearbeiteten Bilder?",
+      "keywords": [
+        "speichere",
+        "bearbeiteten",
+        "bilder"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/",
+      "content": "Wählen Sie die gewünschten Bilder durch einen Klick auf die Karten aus. Über dem Raster erscheint dann die Export-Leiste. Klicken Sie dort auf \"Speichern…\", um die Bilder als JPG, PNG oder WebP zu speichern, auch in mehreren Formaten gleichzeitig.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "2639559528",
+          "path": "src/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.faq.faq-q4-question.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Welche Bildformate werden unterstützt?",
+      "keywords": [
+        "bildformate",
+        "werden",
+        "unterstützt"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/",
+      "content": "Sie können die gängigsten Formate wie JPEG, PNG, WebP, GIF, BMP und AVIF laden, abhängig von der Unterstützung Ihres Browsers, außerdem ZIP-Archive mit Bildern. Speichern lassen sich die Bilder als JPG, PNG, WebP, SVG, PDF oder ZIP.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "2639559528",
+          "path": "src/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.faq.faq-q5-question.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Kann ich mehrere Bilder gleichzeitig als ZIP-Datei herunterladen?",
+      "keywords": [
+        "mehrere",
+        "bilder",
+        "gleichzeitig",
+        "datei",
+        "herunterladen"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/",
+      "content": "Ja. Wählen Sie die Bilder aus, die Sie exportieren möchten, und klicken Sie dann in der Export-Leiste auf \"ZIP\". Alle ausgewählten Bilder werden in einer einzigen ZIP-Datei zusammengefasst.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "2639559528",
+          "path": "src/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.faq.faq-q6-question.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Wie erstelle ich eine PDF-Datei aus meinen Bildern?",
+      "keywords": [
+        "erstelle",
+        "datei",
+        "meinen",
+        "bildern"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/",
+      "content": "Wählen Sie mindestens ein Bild aus. In der Export-Leiste exportieren Sie dann entweder nur die Auswahl (\"PDF (Auswahl)\") oder alle Bilder (\"PDF (alle Bilder)\"). In den PDF-Einstellungen können Sie Seitenformat und Layout anpassen sowie Start- und Kommentarseiten gestalten.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "2639559528",
+          "path": "src/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.faq.faq-q7-question.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Was passiert, wenn ich das Browserfenster schließe?",
+      "keywords": [
+        "passiert",
+        "browserfenster",
+        "schließe"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/",
+      "content": "Ihre Bilderserie wird lokal in Ihrem Browser zwischengespeichert und beim nächsten Öffnen wiederhergestellt. Sie verlässt dabei nie Ihr Gerät. Wenn Sie die Browserdaten löschen oder ein privates Fenster verwenden, geht sie verloren. Speichern Sie Ihre bearbeiteten Bilder daher rechtzeitig.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "2639559528",
+          "path": "src/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.faq.faq-q8-question.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Wie entferne ich Bilder aus der Liste?",
+      "keywords": [
+        "entferne",
+        "bilder",
+        "liste"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/",
+      "content": "Um ein einzelnes Bild zu entfernen, klicken Sie auf das rote X-Symbol auf der Bildkarte. Um mehrere Bilder zu löschen, wählen Sie diese aus und klicken Sie auf die Schaltfläche \"Löschen\" in der Werkzeugleiste.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "2639559528",
+          "path": "src/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.faq.faq-q1-question.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "How do I add images?",
+      "keywords": [
+        "images",
+        "batch bildbearbeitung",
+        "bilder batchbearbeitung"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/?lang=en",
+      "content": "You can simply drag and drop images into the designated area or click the \"Select Files\" button to upload them from your device.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "2639559528",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.faq.faq-q2-question.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "How can I edit a single image?",
+      "keywords": [
+        "edit",
+        "single",
+        "image"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/?lang=en",
+      "content": "Click the magic wand button ( ) on an image card. A window will open with all editing options.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "2639559528",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.faq.faq-q3-question.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "How do I save the edited images?",
+      "keywords": [
+        "save",
+        "edited",
+        "images"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/?lang=en",
+      "content": "Select the desired images by clicking on their cards. The export bar then appears above the grid. Click \"Save As…\" there to save the images as JPG, PNG or WebP, in several formats at once if you like.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "2639559528",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.faq.faq-q4-question.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Which image formats are supported?",
+      "keywords": [
+        "image",
+        "formats",
+        "supported"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/?lang=en",
+      "content": "You can load the most common formats such as JPEG, PNG, WebP, GIF, BMP and AVIF, depending on your browser's capabilities, as well as ZIP archives containing images. Images can be saved as JPG, PNG, WebP, SVG, PDF or ZIP.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "2639559528",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.faq.faq-q5-question.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Can I download multiple images as a ZIP file?",
+      "keywords": [
+        "download",
+        "multiple",
+        "images",
+        "file"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/?lang=en",
+      "content": "Yes. Select the images you want to export and click \"ZIP\" in the export bar. All selected images are combined into a single ZIP file.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "2639559528",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.faq.faq-q6-question.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "How do I create a PDF file from my images?",
+      "keywords": [
+        "create",
+        "file",
+        "images"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/?lang=en",
+      "content": "Select at least one image. In the export bar you can then export either only the selection (\"PDF (selection)\") or all images (\"PDF (all images)\"). In the PDF settings you can adjust page format and layout and design cover and comment pages.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "2639559528",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.faq.faq-q7-question.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "What happens if I close the browser window?",
+      "keywords": [
+        "happens",
+        "close",
+        "browser",
+        "window"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/?lang=en",
+      "content": "Your image series is cached locally in your browser and restored the next time you open the app. It never leaves your device. If you clear your browser data or use a private window, it is lost, so save your edited images in good time.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "2639559528",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.faq.faq-q8-question.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "How do I remove images from the list?",
+      "keywords": [
+        "remove",
+        "images",
+        "list"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/?lang=en",
+      "content": "Click the red X icon on individual cards or use the \"Delete\" button for multiple selections.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "2639559528",
+          "path": "src/locales/en.json"
+        }
+      ]
+    }
+  ]
+}

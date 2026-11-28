@@ -179,13 +179,19 @@ write('moderner-musikplayer',
  sec('moderner-musikplayer','bedienung','radio','/modernermusikplayer/',
   ('KodiniTools Radio im Modernen Musikplayer hören', ['radio','hören','abspielen','einschalten','musik'],
    '''1. Öffnen Sie den Modernen Musikplayer.
-2. Klicken Sie auf „Radio einschalten“. Mit „Radio ausschalten“ beenden Sie die Wiedergabe.
-3. Sie können zum nächsten oder vorherigen Titel springen, mischen, wiederholen, suchen und die Lautstärke einstellen.'''),
+2. Klicken Sie auf „Radio einschalten“. Sie steigen live an der aktuellen Stelle der Sendung ein; alle Hörer hören dasselbe. Mit „Radio ausschalten“ beenden Sie die Wiedergabe.
+3. Angezeigt werden der laufende Titel mit Künstler und die Restzeit. Die Lautstärke stellen Sie mit dem Regler ein, „Stumm“ schaltet den Ton ab.
+4. Ist der „Sendeplan“ eingeblendet, sehen Sie dort, was „Jetzt“ läuft, was „Als Nächstes“ kommt und die kommenden Sendungen.
+Titel auswählen, vor- oder zurückspringen, spulen oder mischen können Hörer nicht; das Programm wird zentral zusammengestellt.
+Das Aussehen wählen Sie oben unter „Theme“: Hell, Dunkel oder System. Die Wahl merkt sich Ihr Browser.'''),
   ('Listen to KodiniTools Radio in the Modern Music Player', ['radio','listen','play','turn on','music'],
    '''1. Open the Modern Music Player.
-2. Click “Turn radio on”. “Turn radio off” stops playback.
-3. You can skip to the next or previous track, shuffle, repeat, search and set the volume.'''),
-  prov(R,'src/locales/de.json','src/locales/en.json'))
+2. Click “Turn radio on”. You join the broadcast live at its current position; all listeners hear the same. “Turn radio off” stops playback.
+3. The current track with artist and the remaining time are shown. Set the volume with the slider; “Mute” turns the sound off.
+4. If the “Schedule” is shown, it lists what plays “Now”, what comes “Up next” and the upcoming shows.
+Listeners cannot pick tracks, skip, seek or shuffle; the programme is put together centrally.
+Choose the look at the top under “Theme”: Light, Dark or System. Your browser remembers the choice.'''),
+  prov(R,'src/locales/de.json','src/locales/en.json','src/stores/player.ts:36,118-150,380-386','src/components/player/PlayerControls.vue','src/components/ScheduleBoard.vue','src/components/PlayerNavigation.vue:15-22'))
  + sec('moderner-musikplayer','technik','eigene-dateien','/modernermusikplayer/',
   ('Kann ich im Modernen Musikplayer eigene Dateien abspielen?', ['eigene dateien','hochladen','upload','server','radio'],
    '''Nein. Der Moderne Musikplayer spielt das KodiniTools Radio, das vom KodiniTools-Server gestreamt wird. Eigene Dateien können Besucher dort nicht hochladen.

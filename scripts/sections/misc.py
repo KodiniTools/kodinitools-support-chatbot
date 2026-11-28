@@ -143,19 +143,19 @@ The image can be up to 10 MB. “Request timed out – please try again.”: pro
 Gal = 'Kodini-Bildergalerie'
 write('bildergalerie',
  sec('bildergalerie','bedienung','herunterladen-kaufen','/bildergalerie/',
-  ('Bilder aus der Bildergalerie herunterladen oder kaufen', ['galerie','herunterladen','kaufen','lizenz','kostenlos','bild'],
+  ('Bilder aus der Bildergalerie ansehen, kaufen und herunterladen', ['galerie','herunterladen','kaufen','lizenz','kostenlos','bild','ansicht'],
    '''1. Öffnen Sie die Bildergalerie und wählen Sie eine Kategorie.
 2. Öffnen Sie ein Bild in der Großansicht.
-3. Kostenlose Bilder laden Sie mit „Herunterladen“. Sie dürfen sie privat und nicht kommerziell nutzen, auch verändert und ohne Namensnennung.
-4. Bei kostenpflichtigen Bildern klicken Sie auf „Kaufen · {Preis}“, bestätigen den Hinweis zum Widerrufsrecht und bezahlen. Danach laden Sie das Original mit „Original herunterladen“; der Download ist 30 Tage lang und höchstens 20 Mal möglich. Gekaufte Bilder dürfen privat und kommerziell genutzt, aber nicht weitergegeben oder weiterverkauft werden.
-Bilder lassen sich auch direkt an Fotocollage, Bildkonverter, Batch Bildbearbeitung oder Farbextraktor übergeben.'''),
-  ('Download or buy images from the gallery', ['gallery','download','buy','license','free','image'],
+3. Bilder ohne Preis sind nur zur Ansicht; Besucher können sie nicht herunterladen. Sie lassen sich aber an andere KodiniTools übergeben (siehe unten).
+4. Bei kostenpflichtigen Bildern klicken Sie auf „Kaufen · {Preis}“, bestätigen den Hinweis zum Widerrufsrecht und bezahlen. Danach laden Sie das Original mit „Original herunterladen“; der Download ist 30 Tage lang und höchstens 20 Mal möglich. Gekaufte Bilder dürfen privat und kommerziell genutzt werden, auch verändert, aber die Bilddatei darf nicht weitergegeben oder weiterverkauft werden.
+Bilder ohne Preis lassen sich direkt an Fotocollage, Bildkonverter, Batch Bildbearbeitung oder Farbextraktor übergeben; verkäufliche Bilder nicht.'''),
+  ('View, buy and download images from the gallery', ['gallery','download','buy','license','free','image','view only'],
    '''1. Open the gallery and pick a category.
 2. Open an image in the large view.
-3. Free images: download them with “Download”. You may use them privately and non-commercially, also modified and without attribution.
-4. Paid images: click “Buy · {price}”, confirm the note on the right of withdrawal and pay. Afterwards you download the original; downloading is possible for 30 days and up to 20 times. Purchased images may be used privately and commercially, but the file may not be passed on or resold.
-Images can also be handed directly to Photo Collage, Image Converter, Batch Image Editor or Color Extractor.'''),
-  prov(Gal,'src/i18n/locales/de.ts:130,449-540','src/i18n/locales/en.ts:450','backend/api/orders.php:8,19-20'),
+3. Images without a price are view-only; visitors cannot download them. You can, however, hand them over to other KodiniTools (see below).
+4. Paid images: click “Buy · {price}”, confirm the note on the right of withdrawal and pay. Afterwards you download the original; downloading is possible for 30 days and up to 20 times. Purchased images may be used privately and commercially, also modified, but the file may not be passed on or resold.
+Images without a price can be handed directly to Photo Collage, Image Converter, Batch Image Editor or Color Extractor; images for sale cannot.'''),
+  prov(Gal,'src/i18n/locales/de.ts:81,130,449-540','src/i18n/locales/en.ts:450','src/components/ImageViewer.vue:134,1162-1188','src/lib/toolHandoff.ts:105','backend/api/orders.php:8,19-20'),
   facts=['bildergalerie.download_days','bildergalerie.max_downloads'])
  + sec('bildergalerie','technik','zahlung','/bildergalerie/',
   ('Bildergalerie: Probleme beim Kauf', ['kauf','zahlung','bezahlt','download','abgelaufen','abgebrochen'],

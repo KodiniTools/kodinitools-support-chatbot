@@ -1,0 +1,586 @@
+{
+  "schema_version": 1,
+  "blog": {
+    "repo": "Kodinitools-Home",
+    "dir": {
+      "de": "src/content/blog/de",
+      "en": "src/content/blog/en"
+    },
+    "url": {
+      "de": "https://kodinitools.com/blog/",
+      "en": "https://kodinitools.com/en/blog/"
+    },
+    "fallback_tool": "startseite"
+  },
+  "faq": [
+    {
+      "tool_id": "startseite",
+      "repo": "Kodinitools-Home",
+      "de": {
+        "file": "src/locales/de.json"
+      },
+      "en": {
+        "file": "src/locales/en.json"
+      }
+    },
+    {
+      "tool_id": "alarmtool",
+      "repo": "Alarmtool",
+      "de": {
+        "file": "src/i18n/de.ts"
+      },
+      "en": {
+        "file": "src/i18n/en.ts"
+      }
+    },
+    {
+      "tool_id": "audio-normalizer",
+      "repo": "Audio-Normalizer",
+      "de": {
+        "file": "src/locales/de.json"
+      },
+      "en": {
+        "file": "src/locales/en.json"
+      }
+    },
+    {
+      "tool_id": "audiokonverter",
+      "repo": "Audiokonverter",
+      "de": {
+        "file": "src/locales/de.ts"
+      },
+      "en": {
+        "file": "src/locales/en.ts"
+      }
+    },
+    {
+      "tool_id": "audiokonverter",
+      "repo": "Audiokonverter",
+      "de": {
+        "file": "index.html"
+      },
+      "en": {
+        "file": "index.html"
+      }
+    },
+    {
+      "tool_id": "bilder-batchbearbeitung",
+      "repo": "Bilder-Batchbearbeitung",
+      "de": {
+        "file": "src/locales/de.json"
+      },
+      "en": {
+        "file": "src/locales/en.json"
+      }
+    },
+    {
+      "tool_id": "bildkonverter",
+      "repo": "Bildkonverter",
+      "de": {
+        "file": "src/i18n/de.ts"
+      },
+      "en": {
+        "file": "src/i18n/en.ts"
+      }
+    },
+    {
+      "tool_id": "collage-maker",
+      "repo": "Collage-Maker",
+      "de": {
+        "file": "src/i18n/de.ts"
+      },
+      "en": {
+        "file": "src/i18n/en.ts"
+      }
+    },
+    {
+      "tool_id": "equalizer-19",
+      "repo": "Equalizer-19",
+      "de": {
+        "file": "src/i18n/de.ts"
+      },
+      "en": {
+        "file": "src/i18n/en.ts"
+      }
+    },
+    {
+      "tool_id": "color-extractor",
+      "repo": "Kodini-Color-Extractor",
+      "de": {
+        "file": "src/i18n/translations.ts"
+      },
+      "en": {
+        "file": "src/i18n/translations.ts"
+      }
+    },
+    {
+      "tool_id": "mp3-konverter",
+      "repo": "MP3-Konverter",
+      "de": {
+        "file": "src/locales/de.json"
+      },
+      "en": {
+        "file": "src/locales/en.json"
+      }
+    },
+    {
+      "tool_id": "moderner-musikplayer",
+      "repo": "Moderner-Musikplayer",
+      "de": {
+        "file": "src/locales/de.json"
+      },
+      "en": {
+        "file": "src/locales/en.json"
+      }
+    },
+    {
+      "tool_id": "playlist-generator",
+      "repo": "Playlist-Generator",
+      "de": {
+        "file": "src/i18n/de.ts"
+      },
+      "en": {
+        "file": "src/i18n/en.ts"
+      }
+    },
+    {
+      "tool_id": "playliste-konverter",
+      "repo": "Playliste-Konverter",
+      "filter": ".",
+      "de": {
+        "file": "faq.html"
+      },
+      "en": {
+        "file": "faq.html"
+      }
+    },
+    {
+      "tool_id": "playliste-konverter",
+      "repo": "Playliste-Konverter",
+      "de": {
+        "file": "index.html"
+      },
+      "en": {
+        "file": "index.html"
+      }
+    },
+    {
+      "tool_id": "ultimativer-musikplayer",
+      "repo": "Ultimativer-Musikplayer",
+      "de": {
+        "file": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js"
+      },
+      "en": {
+        "file": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js"
+      }
+    },
+    {
+      "tool_id": "videokonverter",
+      "repo": "Videokonverter",
+      "de": {
+        "file": "frontend/js/i18n.js"
+      },
+      "en": {
+        "file": "frontend/js/i18n.js"
+      }
+    },
+    {
+      "tool_id": "text-editor",
+      "repo": "Text-Editor",
+      "de": {
+        "file": "src/i18n/messages.ts"
+      },
+      "en": {
+        "file": "src/i18n/messages.ts"
+      }
+    },
+    {
+      "tool_id": "visualizer",
+      "repo": "Visualizer",
+      "de": {
+        "file": "src/lib/i18n/de.ts"
+      },
+      "en": {
+        "file": "src/lib/i18n/en.ts"
+      }
+    },
+    {
+      "tool_id": "interaktiver-audioequalizer",
+      "repo": "Interaktiver-Audioequalizer",
+      "filter": ".",
+      "de": {
+        "file": "src/components/FAQSection.vue",
+        "root": "arr0"
+      },
+      "en": {
+        "file": "src/components/FAQSection.vue",
+        "root": "arr1"
+      }
+    }
+  ],
+  "skip": [],
+  "checked": [
+    {
+      "id": "audio-cutter.anleitung.blog-audio-schneiden-online-5.de",
+      "verdict": "ok",
+      "reason": "Stimmt mit dem Code überein: Der Browser-Modus ist voreingestellt; der Server-Modus wird nur bei bewusster Umschaltung genutzt (src/stores/audioCutter.ts:57,244).",
+      "source_hash": "11c3fa1d22b5"
+    },
+    {
+      "id": "audio-cutter.anleitung.blog-audio-schneiden-online-5.en",
+      "verdict": "ok",
+      "reason": "Stimmt mit dem Code überein: Der Browser-Modus ist voreingestellt; der Server-Modus wird nur bei bewusster Umschaltung genutzt (src/stores/audioCutter.ts:57,244).",
+      "source_hash": "01bc23d4c8b8"
+    },
+    {
+      "id": "bilder-batchbearbeitung.anleitung.blog-einzelbild-editor-12.de",
+      "verdict": "ok",
+      "reason": "Stimmt: Einzelbild-Editor, PDF-Export, Wasserzeichen und Zwischenspeicher laufen im Browser; nur der SVG-Export nutzt den Server (backend/main.py: nur /api/convert-svg*).",
+      "source_hash": "1b1ac5b3c9e1"
+    },
+    {
+      "id": "bilder-batchbearbeitung.anleitung.blog-einzelbild-editor-12.en",
+      "verdict": "ok",
+      "reason": "Stimmt: Einzelbild-Editor, PDF-Export, Wasserzeichen und Zwischenspeicher laufen im Browser; nur der SVG-Export nutzt den Server (backend/main.py: nur /api/convert-svg*).",
+      "source_hash": "fde3fd381fde"
+    },
+    {
+      "id": "bilder-batchbearbeitung.anleitung.blog-pdf-aus-bildern-erstellen-14.de",
+      "verdict": "ok",
+      "reason": "Stimmt: Einzelbild-Editor, PDF-Export, Wasserzeichen und Zwischenspeicher laufen im Browser; nur der SVG-Export nutzt den Server (backend/main.py: nur /api/convert-svg*).",
+      "source_hash": "4369c70a264a"
+    },
+    {
+      "id": "bilder-batchbearbeitung.anleitung.blog-pdf-aus-bildern-erstellen-14.en",
+      "verdict": "ok",
+      "reason": "Stimmt: Einzelbild-Editor, PDF-Export, Wasserzeichen und Zwischenspeicher laufen im Browser; nur der SVG-Export nutzt den Server (backend/main.py: nur /api/convert-svg*).",
+      "source_hash": "afd47eab2e75"
+    },
+    {
+      "id": "bilder-batchbearbeitung.anleitung.blog-pdf-aus-bildern-erstellen-9.en",
+      "verdict": "ok",
+      "reason": "Stimmt: Einzelbild-Editor, PDF-Export, Wasserzeichen und Zwischenspeicher laufen im Browser; nur der SVG-Export nutzt den Server (backend/main.py: nur /api/convert-svg*).",
+      "source_hash": "3bd47ce23e65"
+    },
+    {
+      "id": "bilder-batchbearbeitung.anleitung.blog-wasserzeichen-mehrere-bilder-5.de",
+      "verdict": "ok",
+      "reason": "Stimmt: Einzelbild-Editor, PDF-Export, Wasserzeichen und Zwischenspeicher laufen im Browser; nur der SVG-Export nutzt den Server (backend/main.py: nur /api/convert-svg*).",
+      "source_hash": "4ebe50a7ec04"
+    },
+    {
+      "id": "bilder-batchbearbeitung.anleitung.blog-wasserzeichen-mehrere-bilder-5.en",
+      "verdict": "ok",
+      "reason": "Stimmt: Einzelbild-Editor, PDF-Export, Wasserzeichen und Zwischenspeicher laufen im Browser; nur der SVG-Export nutzt den Server (backend/main.py: nur /api/convert-svg*).",
+      "source_hash": "03f117d17d67"
+    },
+    {
+      "id": "bilder-batchbearbeitung.faq.faq-q7-question.de",
+      "verdict": "ok",
+      "reason": "Stimmt: Einzelbild-Editor, PDF-Export, Wasserzeichen und Zwischenspeicher laufen im Browser; nur der SVG-Export nutzt den Server (backend/main.py: nur /api/convert-svg*).",
+      "source_hash": "6dd6d5b00eaf"
+    },
+    {
+      "id": "bilder-batchbearbeitung.faq.faq-q7-question.en",
+      "verdict": "ok",
+      "reason": "Stimmt: Einzelbild-Editor, PDF-Export, Wasserzeichen und Zwischenspeicher laufen im Browser; nur der SVG-Export nutzt den Server (backend/main.py: nur /api/convert-svg*).",
+      "source_hash": "d99d23817f8d"
+    },
+    {
+      "id": "bildkonverter.anleitung.blog-jpg-zu-webp-konvertieren-6.de",
+      "verdict": "ok",
+      "reason": "Beispielrechnung bzw. typische Dateigröße, kein Limit des Tools.",
+      "source_hash": "2264cadf4612"
+    },
+    {
+      "id": "bildkonverter.anleitung.blog-jpg-zu-webp-konvertieren-6.en",
+      "verdict": "ok",
+      "reason": "Beispielrechnung bzw. typische Dateigröße, kein Limit des Tools.",
+      "source_hash": "f281da5fdf6f"
+    },
+    {
+      "id": "bildkonverter.anleitung.blog-tiff-in-jpg-umwandeln-2.de",
+      "verdict": "ok",
+      "reason": "Beispielrechnung bzw. typische Dateigröße, kein Limit des Tools.",
+      "source_hash": "304080892df2"
+    },
+    {
+      "id": "bildkonverter.anleitung.blog-tiff-in-jpg-umwandeln-2.en",
+      "verdict": "ok",
+      "reason": "Beispielrechnung bzw. typische Dateigröße, kein Limit des Tools.",
+      "source_hash": "7e68c3165bd2"
+    },
+    {
+      "id": "visualizer.anleitung.blog-musik-video-tiktok-4.de",
+      "verdict": "ok",
+      "reason": "TikTok-Empfehlung, kein Limit des Visualizers.",
+      "source_hash": "1c2288d0d4ef"
+    },
+    {
+      "id": "visualizer.anleitung.blog-musik-video-tiktok-4.en",
+      "verdict": "ok",
+      "reason": "TikTok-Empfehlung, kein Limit des Visualizers.",
+      "source_hash": "d6b42e3b5e79"
+    },
+    {
+      "id": "visualizer.anleitung.blog-visualizer-effekte-9.de",
+      "verdict": "ok",
+      "reason": "Stimmt: Analyse, Effekte und WebM-Aufnahme im Browser; MP4-, GIF- und HQ-Export über den Server, Löschung nach 1 Stunde (server/routes/api.js).",
+      "source_hash": "ad06598dfc90"
+    },
+    {
+      "id": "visualizer.anleitung.blog-visualizer-effekte-9.en",
+      "verdict": "ok",
+      "reason": "Stimmt: Analyse, Effekte und WebM-Aufnahme im Browser; MP4-, GIF- und HQ-Export über den Server, Löschung nach 1 Stunde (server/routes/api.js).",
+      "source_hash": "7f43b7943c38"
+    },
+    {
+      "id": "audiokonverter.faq.faq-questions-privacy-q.de",
+      "verdict": "korrigiert",
+      "reason": "Text: Ergebnis wird nach der Konvertierung gelöscht. Code: Original wird nach der Umwandlung gelöscht, das Ergebnis spätestens nach 6 Stunden; Grenze für den Browser ist „bis 20 MB“ (WasmAudioService.ts:7,23; backend/server.js).",
+      "source_hash": "b4bc5e3bcb5e",
+      "content": "Dateien bis 20 MB werden direkt in Ihrem Browser umgewandelt und verlassen Ihr Gerät nicht. Größere Dateien werden auf den KodiniTools-Server übertragen und dort umgewandelt. Die Originaldatei wird nach der Umwandlung gelöscht, das Ergebnis spätestens nach 6 Stunden automatisch entfernt."
+    },
+    {
+      "id": "audiokonverter.faq.faq-questions-privacy-q.en",
+      "verdict": "korrigiert",
+      "reason": "Text: Ergebnis wird nach der Konvertierung gelöscht. Code: Original wird nach der Umwandlung gelöscht, das Ergebnis spätestens nach 6 Stunden; Grenze für den Browser ist „bis 20 MB“ (WasmAudioService.ts:7,23; backend/server.js).",
+      "source_hash": "9e973a05b464",
+      "content": "Files up to 20 MB are converted directly in your browser and do not leave your device. Larger files are sent to the KodiniTools server and converted there. The original is deleted after conversion, the result is removed automatically after 6 hours at the latest."
+    },
+    {
+      "id": "bildkonverter.faq.faq-items-privacy-question.de",
+      "verdict": "korrigiert",
+      "reason": "Text: GIF pauschal serverseitig, Löschung „spätestens innerhalb von 15 Minuten“; EN nennt „HAIC“ und keine RAW-Formate; SVG-Speichern fehlt. Code: GIF/TIFF/HEIF/SVG nur beim Speichern auf dem Server, Öffnen von TIFF/HEIC/RAW auf dem Server; Upload nur im Arbeitsspeicher, sofort gelöscht (backend-deploy/routes/convert.js:12,153,222; src/utils/conversionUtils.ts).",
+      "source_hash": "689b5283624a",
+      "content": "Das hängt vom Format ab:\n- Im Browser, ohne Upload: Öffnen von JPEG, PNG, WebP, GIF, BMP und SVG sowie Speichern als JPEG, PNG, WebP, AVIF, BMP oder PDF. Ihre Bilder verlassen dabei Ihr Gerät nicht.\n- Auf dem KodiniTools-Server: Öffnen von TIFF, HEIC/HEIF und Kamera-RAW (zum Beispiel CR2, CR3, NEF, ARW, DNG, RAF, ORF, RW2, PEF) sowie Speichern als TIFF, HEIF, GIF oder SVG, weil der Browser diese Formate nicht selbst verarbeiten kann.\nFür die Server-Schritte wird das Bild hochgeladen (bis 300 MB), nur im Arbeitsspeicher verarbeitet und direkt nach der Umwandlung gelöscht. Es wird nicht gespeichert."
+    },
+    {
+      "id": "bildkonverter.faq.faq-items-privacy-question.en",
+      "verdict": "korrigiert",
+      "reason": "Text: GIF pauschal serverseitig, Löschung „spätestens innerhalb von 15 Minuten“; EN nennt „HAIC“ und keine RAW-Formate; SVG-Speichern fehlt. Code: GIF/TIFF/HEIF/SVG nur beim Speichern auf dem Server, Öffnen von TIFF/HEIC/RAW auf dem Server; Upload nur im Arbeitsspeicher, sofort gelöscht (backend-deploy/routes/convert.js:12,153,222; src/utils/conversionUtils.ts).",
+      "source_hash": "4a694d8c3d11",
+      "content": "It depends on the format:\n- In your browser, without upload: opening JPEG, PNG, WebP, GIF, BMP and SVG, and saving as JPEG, PNG, WebP, AVIF, BMP or PDF. Your images do not leave your device.\n- On the KodiniTools server: opening TIFF, HEIC/HEIF and camera RAW (for example CR2, CR3, NEF, ARW, DNG, RAF, ORF, RW2, PEF), and saving as TIFF, HEIF, GIF or SVG, because the browser cannot process these formats itself.\nFor the server steps the image is uploaded (up to 300 MB), processed in memory only and deleted right after conversion. It is not stored."
+    },
+    {
+      "id": "visualizer.faq.faq-items-3-question.de",
+      "verdict": "korrigiert",
+      "reason": "Text: Audiodateien werden niemals hochgeladen. Code: „Zu MP4 konvertieren“ und der GIF-Export laden die Aufnahme mit Ton hoch, der HQ-Export lädt Einzelbilder und die Tonspur hoch; Löschung nach 1 Stunde (server/routes/api.js:201,707,1098; src/lib/frameExportApi.ts:57).",
+      "source_hash": "f8f024e3e82f",
+      "content": "Für die Visualisierung nicht: Audio-Analyse, Effekte und die Aufnahme als WebM laufen in Ihrem Browser. Wenn Sie „Zu MP4 konvertieren“, den GIF-Export oder den HQ-Export nutzen, wird die Aufnahme (beim HQ-Export die Einzelbilder und die Tonspur) an den KodiniTools-Server übertragen und dort nach 1 Stunde automatisch gelöscht. Mit dem direkten WebM-Download bleibt alles im Browser."
+    },
+    {
+      "id": "visualizer.faq.faq-items-3-question.en",
+      "verdict": "korrigiert",
+      "reason": "Text: Audiodateien werden niemals hochgeladen. Code: „Zu MP4 konvertieren“ und der GIF-Export laden die Aufnahme mit Ton hoch, der HQ-Export lädt Einzelbilder und die Tonspur hoch; Löschung nach 1 Stunde (server/routes/api.js:201,707,1098; src/lib/frameExportApi.ts:57).",
+      "source_hash": "eae333defcad",
+      "content": "Not for the visualization: audio analysis, effects and the WebM recording run in your browser. If you use MP4 conversion, the GIF export or the HQ export, the recording (for the HQ export, the rendered frames and the audio track) is sent to the KodiniTools server and deleted there automatically after 1 hour. With the direct WebM download everything stays in the browser."
+    },
+    {
+      "id": "visualizer.anleitung.blog-musik-video-tiktok-3.de",
+      "verdict": "korrigiert",
+      "reason": "Text: Export als MP4 wird direkt heruntergeladen, Datei bleibt lokal. Code: Aufnahme entsteht im Browser als WebM; für MP4 wird sie an den Server übertragen und umgewandelt (server/routes/api.js:201).",
+      "source_hash": "411228fc54f3",
+      "content": "1. Öffnen Sie den Audio-Visualizer, ohne Download und ohne Konto.\n2. Laden Sie Ihre Audiodatei. Die Visualisierung läuft in Ihrem Browser.\n3. Wählen Sie einen Visualizer-Stil, zum Beispiel Balken, Wellenform oder Kreis.\n4. Stellen Sie das Format 9:16 (1080×1920 px) für TikTok und Instagram Reels ein.\n5. Passen Sie Farben, Hintergrund und Animation an.\n6. Nehmen Sie das Video auf. Die Aufnahme entsteht im Browser als WebM und lässt sich direkt herunterladen. Für eine MP4-Datei klicken Sie auf „Zu MP4 konvertieren“: Dafür wird die Aufnahme an den KodiniTools-Server übertragen, umgewandelt und nach 1 Stunde automatisch gelöscht."
+    },
+    {
+      "id": "visualizer.anleitung.blog-musik-video-tiktok-3.en",
+      "verdict": "korrigiert",
+      "reason": "Text: Export als MP4 wird direkt heruntergeladen, Datei bleibt lokal. Code: Aufnahme entsteht im Browser als WebM; für MP4 wird sie an den Server übertragen und umgewandelt (server/routes/api.js:201).",
+      "source_hash": "ce8631d73505",
+      "content": "1. Open the Audio Visualizer, no download and no account.\n2. Load your audio file. The visualization runs in your browser.\n3. Choose a visualizer style, for example bars, waveform or circle.\n4. Set the 9:16 format (1080×1920 px) for TikTok and Instagram Reels.\n5. Adjust colours, background and animation.\n6. Record the video. The recording is created in the browser as WebM and can be downloaded directly. For an MP4 file, use MP4 conversion: the recording is sent to the KodiniTools server, converted and deleted automatically after 1 hour."
+    },
+    {
+      "id": "startseite.faq.faq-questions-q1-question.de",
+      "verdict": "korrigiert",
+      "reason": "Text: Alle Tools 100 % kostenlos, Finanzierung nur durch Spenden. Code: Die Tools sind kostenlos, in der Bildergalerie werden aber Bilder verkauft (Kauf über Zahlungsanbieter, backend/api/orders.php).",
+      "source_hash": "086e1e3508a7",
+      "content": "Ja, alle Tools auf KodiniTools sind kostenlos nutzbar, ohne versteckte Kosten, Premium-Versionen oder Abonnements. Kostenpflichtig sind nur einzelne Bilder in der Bildergalerie, die Sie kaufen können."
+    },
+    {
+      "id": "startseite.faq.faq-questions-q1-question.en",
+      "verdict": "korrigiert",
+      "reason": "Text: Alle Tools 100 % kostenlos, Finanzierung nur durch Spenden. Code: Die Tools sind kostenlos, in der Bildergalerie werden aber Bilder verkauft (Kauf über Zahlungsanbieter, backend/api/orders.php).",
+      "source_hash": "c2d858dbd38b",
+      "content": "Yes, all tools on KodiniTools are free to use, with no hidden costs, premium versions or subscriptions. The only paid items are individual images in the Image Gallery, which you can buy."
+    },
+    {
+      "id": "startseite.faq.faq-questions-q19-question.de",
+      "verdict": "korrigiert",
+      "reason": "Text: Alle Bilder kostenlos herunterladbar, privat und nicht kommerziell. Code: Bilder ohne Preis sind nur zur Ansicht; herunterladen kann man nur gekaufte Bilder, diese auch kommerziell nutzen; verkäufliche Bilder lassen sich nicht übergeben (src/components/ImageViewer.vue:134,1180-1188; src/lib/toolHandoff.ts:105).",
+      "source_hash": "bdae31746c00",
+      "content": "Die Bildergalerie zeigt nach Kategorien sortierte Bilder, die meisten mit KI erstellt und mit „KI“ gekennzeichnet. Bilder ohne Preis sind nur zur Ansicht; Sie können sie aber direkt an die Fotocollage, den Bildkonverter, die Batch-Bildbearbeitung oder den Farbextraktor übergeben. Bilder mit Preis können Sie kaufen und danach herunterladen; gekaufte Bilder dürfen privat und kommerziell genutzt, aber nicht weitergegeben oder weiterverkauft werden."
+    },
+    {
+      "id": "startseite.faq.faq-questions-q19-question.en",
+      "verdict": "korrigiert",
+      "reason": "Text: Alle Bilder kostenlos herunterladbar, privat und nicht kommerziell. Code: Bilder ohne Preis sind nur zur Ansicht; herunterladen kann man nur gekaufte Bilder, diese auch kommerziell nutzen; verkäufliche Bilder lassen sich nicht übergeben (src/components/ImageViewer.vue:134,1180-1188; src/lib/toolHandoff.ts:105).",
+      "source_hash": "a225c5bb0c33",
+      "content": "The Image Gallery shows images sorted by category, most of them created with AI and marked “AI”. Images without a price are view-only, but you can hand them straight to Photo Collage, the Image Converter, the Batch Image Editor or the Color Extractor. Images with a price can be bought and then downloaded; purchased images may be used privately and commercially, but not passed on or resold."
+    },
+    {
+      "id": "startseite.faq.faq-questions-q21-question.de",
+      "verdict": "korrigiert",
+      "reason": "Text: Umwandlung läuft komplett im Browser. Code: Der Favicon-Generator erstellt die Icons auf dem Server; das Bild wird hochgeladen und nur im Arbeitsspeicher verarbeitet (main.py, favicon_core.py).",
+      "source_hash": "ab5bc01dd766",
+      "content": "Mit dem Favicon-Generator: Bild hochladen (PNG, JPG, WebP, GIF, BMP oder SVG, bis 10 MB) oder Text bzw. Emoji eingeben und das komplette Paket erhalten: favicon.ico (16, 32, 48 px), PNG in 16 und 32 px, Apple-Touch-Icon 180 px, Android-Icons 192 und 512 px (auch maskable), site.webmanifest und den passenden HTML-Code. Bei einer SVG-Quelle gibt es zusätzlich favicon.svg. Die Icons werden auf dem KodiniTools-Server erstellt; Ihr Bild wird dafür hochgeladen, nur im Arbeitsspeicher verarbeitet und nicht dauerhaft gespeichert."
+    },
+    {
+      "id": "startseite.faq.faq-questions-q21-question.en",
+      "verdict": "korrigiert",
+      "reason": "Text: Umwandlung läuft komplett im Browser. Code: Der Favicon-Generator erstellt die Icons auf dem Server; das Bild wird hochgeladen und nur im Arbeitsspeicher verarbeitet (main.py, favicon_core.py).",
+      "source_hash": "92b3b74d2147",
+      "content": "With the Favicon Generator: upload an image (PNG, JPG, WebP, GIF, BMP or SVG, up to 10 MB) or enter text or an emoji, and get the complete package: favicon.ico (16, 32, 48 px), PNG at 16 and 32 px, Apple touch icon 180 px, Android icons 192 and 512 px (also maskable), site.webmanifest and the matching HTML code. With an SVG source you also get favicon.svg. The icons are created on the KodiniTools server; your image is uploaded for this, processed in memory only and not stored permanently."
+    },
+    {
+      "id": "startseite.faq.faq-questions-q23-question.de",
+      "verdict": "korrigiert",
+      "reason": "Text: bis zu 50 Tracks, Ausgabe MP3 oder WebM, Löschung nach dem Download. Code: keine 50er-Grenze (500 MB pro Datei, 5 GB pro Playlist, 200 Dateien pro Upload-Anfrage), Ausgabe MP3, WebM oder OGG, Löschung nach dem Download, spätestens nach 1 Stunde (server/config.js:18-27,53).",
+      "source_hash": "208ac9981397",
+      "content": "Mit dem Wiedergabelisten-Konverter: Audiodateien (MP3, WAV, FLAC, M4A, AAC, OGG oder Opus) per Drag-and-Drop hochladen, die Reihenfolge festlegen und alles in eine einzige MP3-, WebM- oder OGG-Datei umwandeln. Erlaubt sind bis 500 MB pro Datei und 5 GB pro Playlist. Die Verarbeitung läuft auf dem KodiniTools-Server mit Fortschrittsanzeige; die Dateien werden nach dem Download gelöscht, spätestens nach 1 Stunde."
+    },
+    {
+      "id": "startseite.faq.faq-questions-q23-question.en",
+      "verdict": "korrigiert",
+      "reason": "Text: bis zu 50 Tracks, Ausgabe MP3 oder WebM, Löschung nach dem Download. Code: keine 50er-Grenze (500 MB pro Datei, 5 GB pro Playlist, 200 Dateien pro Upload-Anfrage), Ausgabe MP3, WebM oder OGG, Löschung nach dem Download, spätestens nach 1 Stunde (server/config.js:18-27,53).",
+      "source_hash": "a0938f28b1be",
+      "content": "With the Audio Playlist Converter: drag and drop audio files (MP3, WAV, FLAC, M4A, AAC, OGG or Opus), set their order and convert everything into a single MP3, WebM or OGG file. Up to 500 MB per file and 5 GB per playlist are allowed. Processing runs on the KodiniTools server with a progress display; the files are deleted after download, at the latest after 1 hour."
+    },
+    {
+      "id": "collage-maker.anleitung.blog-fotocollage-erstellen-5.de",
+      "verdict": "korrigiert",
+      "reason": "Text: je nach Layout bis zu 9 Bilder pro Collage. Code: keine Obergrenze für die Anzahl der Bilder; die größte Rastervorlage hat 3×3 Felder; Eingabe PNG, JPG/JPEG, WebP bis 50 MB pro Bild (src/components/ImageUploader.vue:90; public/templates/default-templates.json).",
+      "source_hash": "599bd2f99aff",
+      "content": "Werden meine Fotos auf einen Server hochgeladen?\nNein. Die Fotocollage verarbeitet alle Bilder in Ihrem Browser. Ihre Fotos verlassen Ihr Gerät nicht.\nKann ich die Collage drucken lassen?\nJa. Exportieren Sie die Collage in hoher Auflösung (für A4 bei 300 DPI mindestens 2480×3508 px) und geben Sie die Datei bei einem Druckdienst Ihrer Wahl in Auftrag.\nWelche Bildformate werden unterstützt?\nPNG, JPG/JPEG und WebP, bis 50 MB pro Bild.\nWie viele Bilder kann ich verwenden?\nDie Anzahl ist nicht begrenzt. Die größte Rastervorlage hat 3×3 Felder; weitere Bilder platzieren Sie frei auf der Leinwand.\nTipp: Ein weißer Abstand von 2 bis 5 px zwischen den Bildern wirkt ruhig und modern, ein schwarzer Hintergrund ohne Abstand eher dramatisch."
+    },
+    {
+      "id": "collage-maker.anleitung.blog-fotocollage-erstellen-5.en",
+      "verdict": "korrigiert",
+      "reason": "Text: je nach Layout bis zu 9 Bilder pro Collage. Code: keine Obergrenze für die Anzahl der Bilder; die größte Rastervorlage hat 3×3 Felder; Eingabe PNG, JPG/JPEG, WebP bis 50 MB pro Bild (src/components/ImageUploader.vue:90; public/templates/default-templates.json).",
+      "source_hash": "80f39ca98908",
+      "content": "Are my photos uploaded to a server?\nNo. Photo Collage processes all images in your browser. Your photos do not leave your device.\nCan I have the collage printed?\nYes. Export the collage in high resolution (for A4 at 300 DPI at least 2480×3508 px) and order the print from a print service of your choice.\nWhich image formats are supported?\nPNG, JPG/JPEG and WebP, up to 50 MB per image.\nHow many images can I use?\nThere is no limit. The largest grid template has 3×3 slots; place further images freely on the canvas.\nTip: a white gap of 2 to 5 px between the images looks calm and modern, a black background without gaps looks more dramatic."
+    },
+    {
+      "id": "mp3-konverter.faq.faq-q1-question.de",
+      "verdict": "korrigiert",
+      "reason": "Text: Dateien werden unmittelbar nach der Konvertierung gelöscht. Code: Die hochgeladene Quelldatei wird nach der Umwandlung gelöscht; das Ergebnis bleibt auf dem Server, bis Sie es speichern oder verwerfen oder die Seite verlassen, spätestens 60 Minuten (backend/server.js:41-42,242,250-295; src/stores/converter.js:395-510).",
+      "source_hash": "a8d0ee5634c2",
+      "content": "Ihre Dateien werden auf den KodiniTools-Server hochgeladen und dort umgewandelt. Die hochgeladene Datei wird direkt nach der Umwandlung gelöscht. Das Ergebnis wird gelöscht, sobald Sie es speichern oder verwerfen oder die Seite verlassen, spätestens nach 60 Minuten."
+    },
+    {
+      "id": "mp3-konverter.faq.faq-q1-question.en",
+      "verdict": "korrigiert",
+      "reason": "Text: Dateien werden unmittelbar nach der Konvertierung gelöscht. Code: Die hochgeladene Quelldatei wird nach der Umwandlung gelöscht; das Ergebnis bleibt auf dem Server, bis Sie es speichern oder verwerfen oder die Seite verlassen, spätestens 60 Minuten (backend/server.js:41-42,242,250-295; src/stores/converter.js:395-510).",
+      "source_hash": "6570a8512956",
+      "content": "Your files are uploaded to the KodiniTools server and converted there. The uploaded file is deleted right after the conversion. The result is deleted as soon as you save or discard it or leave the page, at the latest after 60 minutes."
+    },
+    {
+      "id": "mp3-konverter.faq.faq-q2-question.de",
+      "verdict": "korrigiert",
+      "reason": "Text: Ausgabe als MP3. Code: Ausgabe wahlweise MP3 oder AAC, 128 bis 320 kbps (src/stores/converter.js:106-110; src/components/converter/ConversionOptions.vue).",
+      "source_hash": "3e9ebf77e3c7",
+      "content": "Eingangsformate sind z. B. MP3, WAV, OGG, M4A, FLAC, AAC und WMA. Ausgegeben wird wahlweise als MP3 oder AAC mit 128, 192, 256 oder 320 kbps."
+    },
+    {
+      "id": "mp3-konverter.faq.faq-q2-question.en",
+      "verdict": "korrigiert",
+      "reason": "Text: Ausgabe als MP3. Code: Ausgabe wahlweise MP3 oder AAC, 128 bis 320 kbps (src/stores/converter.js:106-110; src/components/converter/ConversionOptions.vue).",
+      "source_hash": "5fb6cd9fd8ae",
+      "content": "Input formats include MP3, WAV, OGG, M4A, FLAC, AAC and WMA. Output is MP3 or AAC at 128, 192, 256 or 320 kbps."
+    },
+    {
+      "id": "mp3-konverter.faq.faq-q3-question.de",
+      "verdict": "korrigiert",
+      "reason": "Text: Größe hängt vom Arbeitsspeicher ab. Code: Umwandlung auf dem Server, nicht im Browser; die Oberfläche nennt 100 MB pro Datei (src/locales/de.json converter.upload.formats; Server-Grenze 300 MB, backend/server.js:44 – Abweichung siehe Inventar).",
+      "source_hash": "3357585959c4",
+      "content": "Ja. Pro Datei sind bis zu 100 MB vorgesehen. Die Umwandlung läuft auf dem Server, daher spielt der Arbeitsspeicher Ihres Geräts keine Rolle."
+    },
+    {
+      "id": "mp3-konverter.faq.faq-q3-question.en",
+      "verdict": "korrigiert",
+      "reason": "Text: Größe hängt vom Arbeitsspeicher ab. Code: Umwandlung auf dem Server, nicht im Browser; die Oberfläche nennt 100 MB pro Datei (src/locales/de.json converter.upload.formats; Server-Grenze 300 MB, backend/server.js:44 – Abweichung siehe Inventar).",
+      "source_hash": "608cba4aa51a",
+      "content": "Yes. Up to 100 MB per file are intended. The conversion runs on the server, so the memory of your device does not matter."
+    },
+    {
+      "id": "mp3-konverter.faq.faq-q4-question.de",
+      "verdict": "ok",
+      "reason": "stimmt: keine Anmeldung, keine kostenpflichtigen Funktionen im Code.",
+      "source_hash": "ced0271c114a"
+    },
+    {
+      "id": "mp3-konverter.faq.faq-q4-question.en",
+      "verdict": "ok",
+      "reason": "stimmt: keine Anmeldung, keine kostenpflichtigen Funktionen im Code.",
+      "source_hash": "cec8094e293a"
+    },
+    {
+      "id": "mp3-konverter.faq.faq-q5-question.de",
+      "verdict": "korrigiert",
+      "reason": "Text: Dateien werden unmittelbar nach der Konvertierung gelöscht. Code: Die hochgeladene Quelldatei wird nach der Umwandlung gelöscht; das Ergebnis bleibt auf dem Server, bis Sie es speichern oder verwerfen oder die Seite verlassen, spätestens 60 Minuten (backend/server.js:41-42,242,250-295; src/stores/converter.js:395-510).",
+      "source_hash": "9aaf06cc62c7",
+      "content": "Nur vorübergehend. Die hochgeladene Datei wird direkt nach der Umwandlung gelöscht. Das Ergebnis bleibt auf dem Server, bis Sie es speichern oder verwerfen oder die Seite verlassen, höchstens 60 Minuten."
+    },
+    {
+      "id": "mp3-konverter.faq.faq-q5-question.en",
+      "verdict": "korrigiert",
+      "reason": "Text: Dateien werden unmittelbar nach der Konvertierung gelöscht. Code: Die hochgeladene Quelldatei wird nach der Umwandlung gelöscht; das Ergebnis bleibt auf dem Server, bis Sie es speichern oder verwerfen oder die Seite verlassen, spätestens 60 Minuten (backend/server.js:41-42,242,250-295; src/stores/converter.js:395-510).",
+      "source_hash": "47d52762f438",
+      "content": "Only temporarily. The uploaded file is deleted right after the conversion. The result stays on the server until you save or discard it or leave the page, for at most 60 minutes."
+    },
+    {
+      "id": "moderner-musikplayer.faq.landingfaq1question.de",
+      "verdict": "korrigiert",
+      "reason": "Text: Playlist wählen, Track anklicken, vor- und zurückspulen. Code: Hörer sind immer im Radiomodus; sie schalten nur das Radio ein oder aus und steigen live in die laufende Sendung ein; Spulen ist im Radiomodus gesperrt, Titelwahl gibt es nur im Adminbereich (src/stores/player.ts:36,118-150,380-386; src/components/player/PlayerControls.vue:30-48).",
+      "source_hash": "c9ce47711f7d",
+      "content": "Öffnen Sie den Player und klicken Sie auf „Radio einschalten“. Sie steigen live an der aktuellen Stelle der Sendung ein; alle Hörer hören dasselbe Programm. Die Lautstärke stellen Sie mit dem Regler ein. Mit „Radio ausschalten“ beenden Sie die Wiedergabe."
+    },
+    {
+      "id": "moderner-musikplayer.faq.landingfaq1question.en",
+      "verdict": "korrigiert",
+      "reason": "Text: Playlist wählen, Track anklicken, vor- und zurückspulen. Code: Hörer sind immer im Radiomodus; sie schalten nur das Radio ein oder aus und steigen live in die laufende Sendung ein; Spulen ist im Radiomodus gesperrt, Titelwahl gibt es nur im Adminbereich (src/stores/player.ts:36,118-150,380-386; src/components/player/PlayerControls.vue:30-48).",
+      "source_hash": "42d62e37dcee",
+      "content": "Open the player and click “Turn radio on”. You join the broadcast live at its current position; all listeners hear the same programme. Set the volume with the slider. “Turn radio off” stops playback."
+    },
+    {
+      "id": "moderner-musikplayer.faq.landingfaq3question.de",
+      "verdict": "korrigiert",
+      "reason": "Text: Play/Pause, Vor/Zurück, Shuffle, Repeat, Fortschrittsbalken zum Springen. Code: Hörer haben Radio ein/aus, Lautstärke und Stumm; Restzeit statt Fortschrittsregler; Vor/Zurück, Shuffle und Repeat fehlen in der Hörer-Ansicht (src/components/AudioPlayer.vue; src/components/player/*.vue).",
+      "source_hash": "08e92190825b",
+      "content": "- Radio einschalten und ausschalten\n- Lautstärke einstellen und stumm schalten\n- Laufenden Titel, Künstler und Restzeit sehen\n- Sendeplan mit „Jetzt“, „Als Nächstes“ und kommenden Sendungen, sofern eingeblendet\nTitel auswählen, springen, spulen oder mischen ist für Hörer nicht vorgesehen; das Programm wird zentral zusammengestellt."
+    },
+    {
+      "id": "moderner-musikplayer.faq.landingfaq3question.en",
+      "verdict": "korrigiert",
+      "reason": "Text: Play/Pause, Vor/Zurück, Shuffle, Repeat, Fortschrittsbalken zum Springen. Code: Hörer haben Radio ein/aus, Lautstärke und Stumm; Restzeit statt Fortschrittsregler; Vor/Zurück, Shuffle und Repeat fehlen in der Hörer-Ansicht (src/components/AudioPlayer.vue; src/components/player/*.vue).",
+      "source_hash": "03d09f840b7a",
+      "content": "- Turn the radio on and off\n- Set the volume and mute\n- See the current track, artist and remaining time\n- Schedule with “Now”, “Up next” and upcoming shows, if shown\nListeners cannot pick tracks, skip, seek or shuffle; the programme is put together centrally."
+    },
+    {
+      "id": "moderner-musikplayer.faq.landingfaq5question.de",
+      "verdict": "korrigiert",
+      "reason": "Text: 🌙/☀️-Symbol oben rechts wechselt hell/dunkel. Code: Auswahlfeld „Theme“ in der Navigationsleiste mit Hell, Dunkel und System; Wahl wird im Browser gespeichert (src/components/PlayerNavigation.vue:15-22; src/stores/theme.ts:24-44).",
+      "source_hash": "ea37bd2a12a1",
+      "content": "Wählen Sie oben in der Navigationsleiste unter „Theme“ zwischen Hell, Dunkel und System. Bei System folgt der Player der Einstellung Ihres Geräts. Ihre Wahl speichert der Browser und lädt sie beim nächsten Besuch."
+    },
+    {
+      "id": "moderner-musikplayer.faq.landingfaq5question.en",
+      "verdict": "korrigiert",
+      "reason": "Text: 🌙/☀️-Symbol oben rechts wechselt hell/dunkel. Code: Auswahlfeld „Theme“ in der Navigationsleiste mit Hell, Dunkel und System; Wahl wird im Browser gespeichert (src/components/PlayerNavigation.vue:15-22; src/stores/theme.ts:24-44).",
+      "source_hash": "2a2b46c7c524",
+      "content": "In the navigation bar at the top, choose Light, Dark or System under “Theme”. With System the player follows your device setting. Your browser saves the choice and loads it on your next visit."
+    },
+    {
+      "id": "moderner-musikplayer.faq.landingfaq6question.de",
+      "verdict": "ok",
+      "reason": "stimmt: responsives Layout, Web-App-Manifest vorhanden (index.html:81, public/site.webmanifest).",
+      "source_hash": "00ba731966e8"
+    },
+    {
+      "id": "moderner-musikplayer.faq.landingfaq6question.en",
+      "verdict": "ok",
+      "reason": "stimmt: responsives Layout, Web-App-Manifest vorhanden (index.html:81, public/site.webmanifest).",
+      "source_hash": "00bbab364011"
+    }
+  ]
+}

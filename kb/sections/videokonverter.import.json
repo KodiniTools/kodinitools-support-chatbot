@@ -1,0 +1,97 @@
+{
+  "tool_id": "videokonverter",
+  "sections": [
+    {
+      "id": "videokonverter.faq.faquploadquestion.de",
+      "tool_id": "videokonverter",
+      "lang": "de",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Welche Videos kann ich hochladen?",
+      "keywords": [
+        "videos",
+        "hochladen",
+        "videokonverter"
+      ],
+      "public_url": "https://kodinitools.com/videokonverter/",
+      "content": "MP4, WebM, AVI, MOV, MKV, FLV, WMV und TS mit bis zu 5 GB pro Datei.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "ce1f3bf871",
+          "path": "frontend/js/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "videokonverter.faq.faqserverquestion.de",
+      "tool_id": "videokonverter",
+      "lang": "de",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Wo werden Videos konvertiert?",
+      "keywords": [
+        "werden",
+        "videos",
+        "konvertiert"
+      ],
+      "public_url": "https://kodinitools.com/videokonverter/",
+      "content": "Die Videos werden zur Konvertierung auf den Server hochgeladen und dort mit FFmpeg verarbeitet.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "ce1f3bf871",
+          "path": "frontend/js/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "videokonverter.faq.faquploadquestion.en",
+      "tool_id": "videokonverter",
+      "lang": "en",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Which video formats can I upload?",
+      "keywords": [
+        "video",
+        "formats",
+        "upload"
+      ],
+      "public_url": "https://kodinitools.com/videokonverter/?lang=en",
+      "content": "MP4, WebM, AVI, MOV, MKV, FLV, WMV and TS up to 5 GB per file.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "ce1f3bf871",
+          "path": "frontend/js/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "videokonverter.faq.faqserverquestion.en",
+      "tool_id": "videokonverter",
+      "lang": "en",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Where are videos converted?",
+      "keywords": [
+        "videos",
+        "converted",
+        "videokonverter"
+      ],
+      "public_url": "https://kodinitools.com/videokonverter/?lang=en",
+      "content": "Videos are uploaded to the server and converted there with FFmpeg.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "ce1f3bf871",
+          "path": "frontend/js/i18n.js"
+        }
+      ]
+    }
+  ]
+}

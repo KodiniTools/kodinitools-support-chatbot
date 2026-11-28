@@ -23,7 +23,10 @@
     "dcraw",
     "vtracer",
     "FastAPI",
-    "Express"
+    "Express",
+    "Administrator",
+    "administrator",
+    "Ramic"
   ],
   "repos": [
     {
@@ -158,7 +161,10 @@
         "home page",
         "übersicht",
         "alle tools",
-        "all tools"
+        "all tools",
+        "tools",
+        "ihre tools",
+        "your tools"
       ],
       "allowed_files": [
         "src/locales/de.json",
@@ -796,7 +802,8 @@
         "collage maker",
         "collagemaker",
         "photo collage",
-        "collage erstellen"
+        "collage erstellen",
+        "collage-maker"
       ],
       "allowed_files": [
         "src/i18n/de.ts",

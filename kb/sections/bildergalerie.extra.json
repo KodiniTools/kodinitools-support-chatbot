@@ -1,0 +1,247 @@
+{
+  "tool_id": "bildergalerie",
+  "sections": [
+    {
+      "id": "bildergalerie.bedienung.ansehen-slideshow.de",
+      "tool_id": "bildergalerie",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Bildergalerie durchsuchen und als Slideshow ansehen",
+      "keywords": [
+        "galerie",
+        "kategorie",
+        "slideshow",
+        "ansicht",
+        "vollbild",
+        "unterkategorie"
+      ],
+      "public_url": "https://kodinitools.com/bildergalerie/",
+      "content": "- Wählen Sie auf der Übersicht eine Kategorie. Innerhalb einer Kategorie filtern Sie nach Unterkategorien („Alle“ zeigt alles, „Filter aufheben“ setzt zurück).\n- Mit „Ansicht“ wechseln Sie zwischen „Rasteransicht“ und „Listenansicht“. Bei vielen Bildern blättern Sie mit „Zurück“ und „Weiter“.\n- Ein Klick auf ein Bild öffnet die Großansicht mit „Bildinformationen“ wie Format und Auflösung.\n- „Slideshow starten“ zeigt die Bilder nacheinander: ← und → blättern, Leertaste startet oder pausiert, F schaltet Vollbild ein, Esc schließt.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Bildergalerie",
+          "commit": "cb1fd70003",
+          "path": "src/i18n/locales/de.ts",
+          "lines": "40-80,104-106,143-159"
+        },
+        {
+          "repo": "Kodini-Bildergalerie",
+          "commit": "cb1fd70003",
+          "path": "src/i18n/locales/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "bildergalerie.bedienung.ansehen-slideshow.en",
+      "tool_id": "bildergalerie",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Browse the gallery and view it as a slideshow",
+      "keywords": [
+        "gallery",
+        "category",
+        "slideshow",
+        "view",
+        "fullscreen",
+        "subcategory"
+      ],
+      "public_url": "https://kodinitools.com/bildergalerie/?lang=en",
+      "content": "- Choose a category on the overview. Within a category you can filter by subcategory (“All” shows everything, clearing the filter resets it).\n- Switch between grid and list view. With many images, page through with “Previous” and “Next”.\n- Clicking an image opens the large view with image information such as format and resolution.\n- “Start slideshow” shows the images one after another: ← and → navigate, Space plays or pauses, F toggles fullscreen, Esc closes.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Bildergalerie",
+          "commit": "cb1fd70003",
+          "path": "src/i18n/locales/de.ts",
+          "lines": "40-80,104-106,143-159"
+        },
+        {
+          "repo": "Kodini-Bildergalerie",
+          "commit": "cb1fd70003",
+          "path": "src/i18n/locales/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "bildergalerie.bedienung.uebergabe.de",
+      "tool_id": "bildergalerie",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Bilder aus der Galerie in anderen KodiniTools bearbeiten",
+      "keywords": [
+        "übergeben",
+        "merken",
+        "collage",
+        "bildkonverter",
+        "batch",
+        "farben",
+        "senden"
+      ],
+      "public_url": "https://kodinitools.com/bildergalerie/",
+      "content": "Bilder ohne Preis können Sie direkt in anderen KodiniTools öffnen: „Im Collage Maker öffnen“, „Im Bildkonverter öffnen“, „In der Batchbearbeitung öffnen“ oder „Im Color Extractor öffnen“.\nFür mehrere Bilder klicken Sie in der Großansicht auf „Für mehrere Bilder merken“. Die gemerkten Bilder senden Sie gesammelt mit „An {Tool} senden“; höchstens 20 Bilder pro Übergabe.\n- Verkäufliche Bilder können nicht an andere Tools übergeben werden.\n- „Der Browser erlaubt keine Übergabe“: Ihr Browser sperrt den Speicher, zum Beispiel im privaten Modus.\n- „Die Bilder sind zusammen zu groß für die Übergabe“: Wählen Sie weniger Bilder aus.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Bildergalerie",
+          "commit": "cb1fd70003",
+          "path": "src/i18n/locales/de.ts",
+          "lines": "134-136,160-193"
+        },
+        {
+          "repo": "Kodini-Bildergalerie",
+          "commit": "cb1fd70003",
+          "path": "src/i18n/locales/en.ts"
+        },
+        {
+          "repo": "Kodini-Bildergalerie",
+          "commit": "cb1fd70003",
+          "path": "src/lib/toolHandoff.ts",
+          "lines": "74,105"
+        }
+      ]
+    },
+    {
+      "id": "bildergalerie.bedienung.uebergabe.en",
+      "tool_id": "bildergalerie",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Edit gallery images in other KodiniTools",
+      "keywords": [
+        "hand over",
+        "remember",
+        "collage",
+        "image converter",
+        "batch",
+        "colors",
+        "send"
+      ],
+      "public_url": "https://kodinitools.com/bildergalerie/?lang=en",
+      "content": "Images without a price can be opened directly in other KodiniTools: Collage Maker, Image Converter, Batch Editor or Color Extractor.\nFor several images, click “Remember for several images” in the large view. Send the remembered images together to a tool; up to 20 images per hand-over.\n- Images for sale cannot be handed over to other tools.\n- “The browser does not allow the hand-over”: your browser blocks storage, for example in private mode.\n- “The images are too large together”: select fewer images.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Bildergalerie",
+          "commit": "cb1fd70003",
+          "path": "src/i18n/locales/de.ts",
+          "lines": "134-136,160-193"
+        },
+        {
+          "repo": "Kodini-Bildergalerie",
+          "commit": "cb1fd70003",
+          "path": "src/i18n/locales/en.ts"
+        },
+        {
+          "repo": "Kodini-Bildergalerie",
+          "commit": "cb1fd70003",
+          "path": "src/lib/toolHandoff.ts",
+          "lines": "74,105"
+        }
+      ]
+    },
+    {
+      "id": "bildergalerie.ueberblick.lizenz.de",
+      "tool_id": "bildergalerie",
+      "lang": "de",
+      "topic": "ueberblick",
+      "status": "entwurf",
+      "title": "Bildergalerie: Was darf ich mit den Bildern tun?",
+      "keywords": [
+        "lizenz",
+        "nutzung",
+        "kommerziell",
+        "rechte",
+        "weitergeben",
+        "agb"
+      ],
+      "public_url": "https://kodinitools.com/bildergalerie/",
+      "content": "- Bilder ohne Preis sind nur zur Ansicht. Herunterladen können Besucher nur Bilder mit Preis, nach dem Kauf.\n- Gekaufte Bilder: private und kommerzielle Nutzung ist erlaubt, auch verändert. Die Bilddatei darf nicht weitergegeben oder weiterverkauft werden. Es gelten die AGB der Bildergalerie.\n- Käufer sehen vor dem Kauf eine Vorschau mit Wasserzeichen; das Original gibt es nach der Zahlung.\n- Verkauft werden Bilder im Format JPEG, PNG oder WebP.\nAGB, Widerrufsbelehrung, Impressum und Datenschutz finden Sie im Fußbereich der Galerie.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Bildergalerie",
+          "commit": "cb1fd70003",
+          "path": "src/i18n/locales/de.ts",
+          "lines": "81,449-466,489-490,527-536"
+        },
+        {
+          "repo": "Kodini-Bildergalerie",
+          "commit": "cb1fd70003",
+          "path": "src/i18n/locales/en.ts"
+        },
+        {
+          "repo": "Kodini-Bildergalerie",
+          "commit": "cb1fd70003",
+          "path": "src/components/ImageViewer.vue",
+          "lines": "134,1180-1188"
+        },
+        {
+          "repo": "Kodini-Bildergalerie",
+          "commit": "cb1fd70003",
+          "path": "src/lib/legal.ts",
+          "lines": "147"
+        },
+        {
+          "repo": "Kodini-Bildergalerie",
+          "commit": "cb1fd70003",
+          "path": "backend/api/media.php",
+          "lines": "65-150"
+        }
+      ]
+    },
+    {
+      "id": "bildergalerie.ueberblick.lizenz.en",
+      "tool_id": "bildergalerie",
+      "lang": "en",
+      "topic": "ueberblick",
+      "status": "entwurf",
+      "title": "Gallery: what may I do with the images?",
+      "keywords": [
+        "license",
+        "usage",
+        "commercial",
+        "rights",
+        "pass on",
+        "terms"
+      ],
+      "public_url": "https://kodinitools.com/bildergalerie/?lang=en",
+      "content": "- Images without a price are view-only. Visitors can only download images with a price, after buying them.\n- Purchased images: private and commercial use is allowed, also modified. The image file may not be passed on or resold. The gallery’s terms apply.\n- Before buying you see a watermarked preview; you get the original after payment.\n- Images are sold as JPEG, PNG or WebP.\nTerms, withdrawal policy, imprint and privacy policy are linked in the gallery footer.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Bildergalerie",
+          "commit": "cb1fd70003",
+          "path": "src/i18n/locales/de.ts",
+          "lines": "81,449-466,489-490,527-536"
+        },
+        {
+          "repo": "Kodini-Bildergalerie",
+          "commit": "cb1fd70003",
+          "path": "src/i18n/locales/en.ts"
+        },
+        {
+          "repo": "Kodini-Bildergalerie",
+          "commit": "cb1fd70003",
+          "path": "src/components/ImageViewer.vue",
+          "lines": "134,1180-1188"
+        },
+        {
+          "repo": "Kodini-Bildergalerie",
+          "commit": "cb1fd70003",
+          "path": "src/lib/legal.ts",
+          "lines": "147"
+        },
+        {
+          "repo": "Kodini-Bildergalerie",
+          "commit": "cb1fd70003",
+          "path": "backend/api/media.php",
+          "lines": "65-150"
+        }
+      ]
+    }
+  ]
+}

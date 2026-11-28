@@ -1,0 +1,402 @@
+{
+  "tool_id": "pdf-editor",
+  "sections": [
+    {
+      "id": "pdf-editor.ueberblick.funktionen.de",
+      "tool_id": "pdf-editor",
+      "lang": "de",
+      "topic": "ueberblick",
+      "status": "entwurf",
+      "title": "Was kann der PDF-Editor?",
+      "keywords": [
+        "pdf",
+        "funktionen",
+        "zusammenführen",
+        "unterschreiben",
+        "bearbeiten",
+        "seiten",
+        "drucken"
+      ],
+      "public_url": "https://kodinitools.com/pdf-editor/",
+      "content": "Der PDF-Editor bearbeitet PDFs direkt im Browser, kostenlos und ohne Anmeldung:\n- Seiten organisieren: mehrere PDFs zusammenführen, Seiten per Ziehen sortieren, drehen und löschen.\n- Inhalte ergänzen: Text einfügen, vorhandene Textzeilen ändern („Text bearbeiten“), Bilder (PNG, JPEG, WebP, GIF) einfügen, Bereiche markieren oder abdecken.\n- Unterschreiben: eine Signatur zeichnen oder als Bild laden und auf der Seite platzieren.\n- Neues Dokument: leere Seiten in A4, A5, A3, US Letter oder US Legal, hoch oder quer, anlegen und selbst gestalten.\n- Scan oder Foto als neue Seite übernehmen; auf Handy und Tablet öffnet sich dafür die Kamera.\n- Ausgabe: „Exportieren“, „Drucken“ oder „Teilen“, jeweils für alle Seiten, nur markierte Seiten oder nur die aktuelle Seite.\nHinweis: „Abdecken“ verdeckt nur optisch; der Inhalt darunter bleibt in der PDF auslesbar.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "PDF-EDITOR",
+          "commit": "2c6d4a9144",
+          "path": "src/i18n/locales/de.ts",
+          "lines": "16-29,93-173,209-228"
+        },
+        {
+          "repo": "PDF-EDITOR",
+          "commit": "2c6d4a9144",
+          "path": "src/i18n/locales/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "pdf-editor.ueberblick.funktionen.en",
+      "tool_id": "pdf-editor",
+      "lang": "en",
+      "topic": "ueberblick",
+      "status": "entwurf",
+      "title": "What can the PDF Editor do?",
+      "keywords": [
+        "pdf",
+        "features",
+        "merge",
+        "sign",
+        "edit",
+        "pages",
+        "print"
+      ],
+      "public_url": "https://kodinitools.com/pdf-editor/?lang=en",
+      "content": "The PDF Editor edits PDFs right in your browser, free and without sign-up:\n- Organise pages: merge several PDFs, sort pages by dragging, rotate and delete them.\n- Add content: insert text, change existing text lines (“Edit text”), insert images (PNG, JPEG, WebP, GIF), highlight or cover areas.\n- Sign: draw a signature or load it as an image and place it on the page.\n- New document: create blank pages in A4, A5, A3, US Letter or US Legal, portrait or landscape, and design them yourself.\n- Add a scan or photo as a new page; on phones and tablets the camera opens for this.\n- Output: “Export”, “Print” or “Share”, each for all pages, only marked pages or only the current page.\nNote: “Cover” only hides content visually; the content underneath can still be read from the PDF.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "PDF-EDITOR",
+          "commit": "2c6d4a9144",
+          "path": "src/i18n/locales/de.ts",
+          "lines": "16-29,93-173,209-228"
+        },
+        {
+          "repo": "PDF-EDITOR",
+          "commit": "2c6d4a9144",
+          "path": "src/i18n/locales/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "pdf-editor.bedienung.unterschreiben.de",
+      "tool_id": "pdf-editor",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Eine PDF unterschreiben",
+      "keywords": [
+        "unterschreiben",
+        "signatur",
+        "unterschrift",
+        "signieren",
+        "pdf"
+      ],
+      "public_url": "https://kodinitools.com/pdf-editor/app",
+      "content": "1. Öffnen Sie die PDF mit „PDF öffnen“.\n2. Wählen Sie das Werkzeug „Signatur“ (Taste S).\n3. Zeichnen Sie Ihre Unterschrift mit Maus, Stift oder Finger, oder laden Sie mit „Bild hochladen“ ein Bild Ihrer Unterschrift (PNG oder JPEG, höchstens 5 MB). „Leeren“ setzt das Feld zurück, „Übernehmen“ speichert die Signatur.\n4. Klicken Sie auf die Stelle der Seite, an der die Signatur stehen soll. Mit „Verschieben“ (Taste V) ändern Sie danach Position und Größe.\n5. Eine neue Signatur zeichnen Sie mit Umschalt+S.\n6. Speichern Sie die PDF mit „Exportieren“ (Strg+S).\nDie Signatur ist eine eingefügte Grafik, keine qualifizierte elektronische Signatur.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "PDF-EDITOR",
+          "commit": "2c6d4a9144",
+          "path": "src/i18n/locales/de.ts",
+          "lines": "141-142,172-173,230-237"
+        },
+        {
+          "repo": "PDF-EDITOR",
+          "commit": "2c6d4a9144",
+          "path": "src/i18n/locales/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "pdf-editor.bedienung.unterschreiben.en",
+      "tool_id": "pdf-editor",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Sign a PDF",
+      "keywords": [
+        "sign",
+        "signature",
+        "pdf",
+        "draw signature"
+      ],
+      "public_url": "https://kodinitools.com/pdf-editor/app?lang=en",
+      "content": "1. Open the PDF with “Open PDF”.\n2. Choose the “Signature” tool (key S).\n3. Draw your signature with mouse, pen or finger, or load an image of it with “Upload image” (PNG or JPEG, up to 5 MB). “Clear” resets the field, “Apply” keeps the signature.\n4. Click the spot on the page where the signature should go. Use “Move” (key V) afterwards to change position and size.\n5. Press Shift+S to draw a new signature.\n6. Save the PDF with “Export” (Ctrl+S).\nThe signature is an inserted graphic, not a qualified electronic signature.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "PDF-EDITOR",
+          "commit": "2c6d4a9144",
+          "path": "src/i18n/locales/de.ts",
+          "lines": "141-142,172-173,230-237"
+        },
+        {
+          "repo": "PDF-EDITOR",
+          "commit": "2c6d4a9144",
+          "path": "src/i18n/locales/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "pdf-editor.bedienung.text.de",
+      "tool_id": "pdf-editor",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Text in eine PDF einfügen oder ändern",
+      "keywords": [
+        "text",
+        "einfügen",
+        "ändern",
+        "schrift",
+        "pdf",
+        "bearbeiten"
+      ],
+      "public_url": "https://kodinitools.com/pdf-editor/app",
+      "content": "- Neuen Text einfügen: Werkzeug „Text“ (Taste T) wählen und auf die Seite klicken.\n- Vorhandenen Text ändern: Werkzeug „Text bearbeiten“ (Taste E) wählen und die Textzeile anklicken.\n- Format: Für ausgewählten Text stellen Sie Schrift, Größe, Textfarbe, Fett, Kursiv und die Ausrichtung (links, zentriert, rechts) ein.\n- Position: Die Position lässt sich in Millimetern eingeben (X ab linkem, Y ab oberem Seitenrand). Pfeiltasten verschieben ein ausgewähltes Element, Strg+D dupliziert es, Entf löscht es.\n- „Rückgängig“ (Strg+Z) und „Wiederholen“ (Strg+Y) stehen jederzeit bereit.\nMeldet der Export „Die Schrift konnte nicht geladen werden“, prüfen Sie die Internetverbindung und exportieren Sie erneut; bei „nicht in das PDF eingebettet“ wählen Sie eine andere Schrift.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "PDF-EDITOR",
+          "commit": "2c6d4a9144",
+          "path": "src/i18n/locales/de.ts",
+          "lines": "69-72,111-147,161-167"
+        },
+        {
+          "repo": "PDF-EDITOR",
+          "commit": "2c6d4a9144",
+          "path": "src/i18n/locales/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "pdf-editor.bedienung.text.en",
+      "tool_id": "pdf-editor",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Add or change text in a PDF",
+      "keywords": [
+        "text",
+        "insert",
+        "change",
+        "font",
+        "pdf",
+        "edit"
+      ],
+      "public_url": "https://kodinitools.com/pdf-editor/app?lang=en",
+      "content": "- Add new text: choose the “Text” tool (key T) and click on the page.\n- Change existing text: choose “Edit text” (key E) and click the text line.\n- Format: for selected text you set font, size, text colour, bold, italic and alignment (left, centre, right).\n- Position: you can enter the position in millimetres (X from the left, Y from the top edge). Arrow keys move a selected element, Ctrl+D duplicates it, Delete removes it.\n- “Undo” (Ctrl+Z) and “Redo” (Ctrl+Y) are always available.\nIf export reports that the font could not be loaded, check your internet connection and export again; if it could not be embedded, choose a different font.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "PDF-EDITOR",
+          "commit": "2c6d4a9144",
+          "path": "src/i18n/locales/de.ts",
+          "lines": "69-72,111-147,161-167"
+        },
+        {
+          "repo": "PDF-EDITOR",
+          "commit": "2c6d4a9144",
+          "path": "src/i18n/locales/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "pdf-editor.bedienung.exportieren-drucken-teilen.de",
+      "tool_id": "pdf-editor",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "PDF exportieren, drucken oder teilen",
+      "keywords": [
+        "exportieren",
+        "speichern",
+        "drucken",
+        "teilen",
+        "seiten",
+        "auswahl"
+      ],
+      "public_url": "https://kodinitools.com/pdf-editor/app",
+      "content": "- „Exportieren“ (Strg+S), „Drucken“ (Strg+P) und „Teilen“ fragen jeweils: „Alle Seiten“, „Nur markierte Seiten“ oder „Nur aktuelle Seite“.\n- Seiten markieren Sie in der Seitenleiste per Häkchen (Taste M, alle mit Strg+A).\n- Drucken: Es wird mit allen Änderungen gedruckt; Drucker, Papierformat und Ausrichtung wählen Sie danach im Druckdialog des Browsers.\n- Teilen: Es öffnet sich das Teilen-Menü Ihres Geräts (z. B. Mail, Messenger, AirDrop). Die PDF wird dabei nicht hochgeladen. Kann der Browser nicht direkt teilen, wird die PDF heruntergeladen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "PDF-EDITOR",
+          "commit": "2c6d4a9144",
+          "path": "src/i18n/locales/de.ts",
+          "lines": "152-158,175-207,248-249"
+        },
+        {
+          "repo": "PDF-EDITOR",
+          "commit": "2c6d4a9144",
+          "path": "src/i18n/locales/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "pdf-editor.bedienung.exportieren-drucken-teilen.en",
+      "tool_id": "pdf-editor",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Export, print or share a PDF",
+      "keywords": [
+        "export",
+        "save",
+        "print",
+        "share",
+        "pages",
+        "selection"
+      ],
+      "public_url": "https://kodinitools.com/pdf-editor/app?lang=en",
+      "content": "- “Export” (Ctrl+S), “Print” (Ctrl+P) and “Share” each ask: “All pages”, “Only marked pages” or “Only current page”.\n- Mark pages in the sidebar with the checkbox (key M, all with Ctrl+A).\n- Print: everything is printed with your changes; choose printer, paper size and orientation afterwards in the browser’s print dialog.\n- Share: your device’s share menu opens (for example mail, messenger, AirDrop). The PDF is not uploaded. If the browser cannot share directly, the PDF is downloaded instead.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "PDF-EDITOR",
+          "commit": "2c6d4a9144",
+          "path": "src/i18n/locales/de.ts",
+          "lines": "152-158,175-207,248-249"
+        },
+        {
+          "repo": "PDF-EDITOR",
+          "commit": "2c6d4a9144",
+          "path": "src/i18n/locales/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "pdf-editor.fehler.meldungen.de",
+      "tool_id": "pdf-editor",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "Fehlermeldungen im PDF-Editor",
+      "keywords": [
+        "fehler",
+        "verschlüsselt",
+        "passwort",
+        "zu groß",
+        "öffnen",
+        "bild"
+      ],
+      "public_url": "https://kodinitools.com/pdf-editor/app",
+      "content": "- „Die PDF ist verschlüsselt bzw. geschützt und kann nicht bearbeitet werden.“ oder „Die PDF ist passwortgeschützt.“: Geschützte PDFs lassen sich nicht bearbeiten. Heben Sie den Schutz vorher in dem Programm auf, mit dem die PDF erstellt wurde.\n- „Datei ist zu groß (max. 100 MB).“: Die PDF überschreitet 100 MB.\n- „Keine PDF- oder Bilddatei.“ oder „Die Datei ist keine gültige PDF oder beschädigt.“: Die Datei ist keine PDF oder defekt.\n- Bilder: „Nur PNG, JPEG, WebP oder GIF werden unterstützt.“ und „Das Bild ist zu groß (max. 20 MB).“\n- Signatur-Bilder: nur PNG oder JPEG, höchstens 5 MB.\n- „Teilen war nicht möglich. Die PDF wurde stattdessen heruntergeladen.“: Ihr Browser unterstützt das direkte Teilen nicht.",
+      "facts": [
+        "pdf-editor.max_pdf_mb",
+        "pdf-editor.max_image_mb",
+        "pdf-editor.max_signature_mb"
+      ],
+      "provenance": [
+        {
+          "repo": "PDF-EDITOR",
+          "commit": "2c6d4a9144",
+          "path": "src/i18n/locales/de.ts",
+          "lines": "46-76,235-236"
+        },
+        {
+          "repo": "PDF-EDITOR",
+          "commit": "2c6d4a9144",
+          "path": "src/i18n/locales/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "pdf-editor.fehler.meldungen.en",
+      "tool_id": "pdf-editor",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "Error messages in the PDF Editor",
+      "keywords": [
+        "error",
+        "encrypted",
+        "protected",
+        "too large",
+        "open",
+        "image"
+      ],
+      "public_url": "https://kodinitools.com/pdf-editor/app?lang=en",
+      "content": "- “The PDF is encrypted or protected and cannot be edited.” or “The PDF is password protected.”: protected PDFs cannot be edited. Remove the protection first in the program that created the PDF.\n- “File is too large (max. 100 MB).”: the PDF exceeds 100 MB.\n- “Not a PDF or image file.” or “The file is not a valid PDF or is damaged.”: the file is not a PDF or is broken.\n- Images: only PNG, JPEG, WebP or GIF, up to 20 MB.\n- Signature images: only PNG or JPEG, up to 5 MB.\n- “Sharing was not possible. The PDF was downloaded instead.”: your browser does not support direct sharing.",
+      "facts": [
+        "pdf-editor.max_pdf_mb",
+        "pdf-editor.max_image_mb",
+        "pdf-editor.max_signature_mb"
+      ],
+      "provenance": [
+        {
+          "repo": "PDF-EDITOR",
+          "commit": "2c6d4a9144",
+          "path": "src/i18n/locales/de.ts",
+          "lines": "46-76,235-236"
+        },
+        {
+          "repo": "PDF-EDITOR",
+          "commit": "2c6d4a9144",
+          "path": "src/i18n/locales/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "pdf-editor.bedienung.tastenkuerzel.de",
+      "tool_id": "pdf-editor",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Tastenkürzel im PDF-Editor",
+      "keywords": [
+        "tastenkürzel",
+        "shortcuts",
+        "tastatur",
+        "kürzel"
+      ],
+      "public_url": "https://kodinitools.com/pdf-editor/app",
+      "content": "Die Übersicht öffnen Sie mit ? oder F1. Auf dem Mac gilt ⌘ statt Strg.\n- Datei: O oder Strg+O öffnen/hinzufügen, F Scan/Foto, N neues Dokument bzw. neue Seite, Strg+S exportieren, Strg+P oder P drucken.\n- Werkzeuge: V Verschieben, E Text bearbeiten, T Text, H Markieren, A Abdecken, S Signatur, Umschalt+S Signatur neu, B Bild.\n- Auswahl: Pfeiltasten verschieben, Strg+D duplizieren, Entf löschen, Esc Auswahl aufheben.\n- Seiten: Alt+↑/↓ verschieben, Umschalt+L/R drehen, Umschalt+Entf löschen, M markieren, Strg+A alle markieren.\n- Ansicht: Strg+Z rückgängig, Strg+Y wiederholen, + und − zoomen, 0 für 100 %.\nBuchstaben-Kürzel wirken nicht, solange ein Eingabefeld aktiv ist; Esc verlässt das Feld.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "PDF-EDITOR",
+          "commit": "2c6d4a9144",
+          "path": "src/i18n/locales/de.ts",
+          "lines": "93-173,248-306"
+        },
+        {
+          "repo": "PDF-EDITOR",
+          "commit": "2c6d4a9144",
+          "path": "src/i18n/locales/en.ts"
+        },
+        {
+          "repo": "PDF-EDITOR",
+          "commit": "2c6d4a9144",
+          "path": "src/components/ShortcutHelp.vue"
+        }
+      ]
+    },
+    {
+      "id": "pdf-editor.bedienung.tastenkuerzel.en",
+      "tool_id": "pdf-editor",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Keyboard shortcuts in the PDF Editor",
+      "keywords": [
+        "keyboard shortcuts",
+        "shortcuts",
+        "keys",
+        "hotkeys"
+      ],
+      "public_url": "https://kodinitools.com/pdf-editor/app?lang=en",
+      "content": "Open the overview with ? or F1. On a Mac use ⌘ instead of Ctrl.\n- File: O or Ctrl+O open/add, F scan/photo, N new document or new page, Ctrl+S export, Ctrl+P or P print.\n- Tools: V move, E edit text, T text, H highlight, A cover, S signature, Shift+S new signature, B image.\n- Selection: arrow keys move, Ctrl+D duplicate, Delete remove, Esc deselect.\n- Pages: Alt+↑/↓ move, Shift+L/R rotate, Shift+Delete remove, M mark, Ctrl+A mark all.\n- View: Ctrl+Z undo, Ctrl+Y redo, + and − zoom, 0 for 100 %.\nLetter shortcuts do not work while an input field is active; Esc leaves the field.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "PDF-EDITOR",
+          "commit": "2c6d4a9144",
+          "path": "src/i18n/locales/de.ts",
+          "lines": "93-173,248-306"
+        },
+        {
+          "repo": "PDF-EDITOR",
+          "commit": "2c6d4a9144",
+          "path": "src/i18n/locales/en.ts"
+        },
+        {
+          "repo": "PDF-EDITOR",
+          "commit": "2c6d4a9144",
+          "path": "src/components/ShortcutHelp.vue"
+        }
+      ]
+    }
+  ]
+}
