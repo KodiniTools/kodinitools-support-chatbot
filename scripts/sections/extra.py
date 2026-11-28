@@ -43,8 +43,7 @@ Die Signatur ist eine eingefügte Grafik, keine qualifizierte elektronische Sign
 5. Press Shift+S to draw a new signature.
 6. Save the PDF with “Export” (Ctrl+S).
 The signature is an inserted graphic, not a qualified electronic signature.'''),
-  prov(P, f'{PL[0]}:141-142,172-173,230-237', PL[1]),
-  note='Satz zur qualifizierten Signatur ist eine Einordnung, kein UI-Text; bitte bestätigen.')
+  prov(P, f'{PL[0]}:141-142,172-173,230-237', PL[1]))
  + sec('pdf-editor', 'bedienung', 'text', '/pdf-editor/app',
   ('Text in eine PDF einfügen oder ändern', ['text','einfügen','ändern','schrift','pdf','bearbeiten'],
    '''- Neuen Text einfügen: Werkzeug „Text“ (Taste T) wählen und auf die Seite klicken.
@@ -210,6 +209,6 @@ AGB, Widerrufsbelehrung, Impressum und Datenschutz finden Sie im Fußbereich der
 - Before buying you see a watermarked preview; you get the original after payment.
 - Images are sold as JPEG, PNG or WebP.
 Terms, withdrawal policy, imprint and privacy policy are linked in the gallery footer.'''),
-  prov(G, f'{GL[0]}:81,449-466,489-490,527-536', GL[1], 'src/components/ImageViewer.vue:134,1180-1188', 'src/lib/legal.ts:147'),
-  note='„Vorschau mit Wasserzeichen“ stammt aus dem Admin-Hinweis zum Verkauf; bitte bestätigen, dass Besucher das so sehen.'),
+  prov(G, f'{GL[0]}:81,449-466,489-490,527-536', GL[1], 'src/components/ImageViewer.vue:134,1180-1188', 'src/lib/legal.ts:147',
+       'backend/api/media.php:65-150')),
  suffix='.extra')

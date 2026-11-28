@@ -394,7 +394,7 @@
         "sicher"
       ],
       "public_url": "https://kodinitools.com/audiokonverter/",
-      "content": "Ja! Kleine Dateien (unter 20 MB) werden direkt in deinem Browser konvertiert und verlassen nie dein Gerät. Größere Dateien werden sicher auf dem Server verarbeitet und nach der Konvertierung automatisch gelöscht.",
+      "content": "Dateien bis 20 MB werden direkt in Ihrem Browser umgewandelt und verlassen Ihr Gerät nicht. Größere Dateien werden auf den KodiniTools-Server übertragen und dort umgewandelt. Die Originaldatei wird nach der Umwandlung gelöscht, das Ergebnis spätestens nach 6 Stunden automatisch entfernt.",
       "facts": [],
       "provenance": [
         {
@@ -402,8 +402,7 @@
           "commit": "c8c8a868b9",
           "path": "src/locales/de.ts"
         }
-      ],
-      "review_note": "Text behauptet reine Browser-Verarbeitung; laut Code verarbeitet das Tool teilweise auf dem Server."
+      ]
     },
     {
       "id": "audiokonverter.faq.faq-questions-batch-q.de",
@@ -488,7 +487,7 @@
         "audiokonverter"
       ],
       "public_url": "https://kodinitools.com/audiokonverter/?lang=en",
-      "content": "Yes! Small files (under 20 MB) are converted directly in your browser and never leave your device. Larger files are securely processed on our server and automatically deleted after conversion.",
+      "content": "Files up to 20 MB are converted directly in your browser and do not leave your device. Larger files are sent to the KodiniTools server and converted there. The original is deleted after conversion, the result is removed automatically after 6 hours at the latest.",
       "facts": [],
       "provenance": [
         {
@@ -496,8 +495,7 @@
           "commit": "c8c8a868b9",
           "path": "src/locales/en.ts"
         }
-      ],
-      "review_note": "Text behauptet reine Browser-Verarbeitung; laut Code verarbeitet das Tool teilweise auf dem Server."
+      ]
     },
     {
       "id": "audiokonverter.faq.faq-questions-batch-q.en",

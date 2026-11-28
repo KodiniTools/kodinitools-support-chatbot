@@ -13,7 +13,7 @@ import { z } from 'zod';
 import { contentHash } from '../kb/load.js';
 import { checkKnowledgeBase } from '../kb/rules.js';
 import type { Lang, Manifest, Section, Tool } from '../kb/schema.js';
-import type { RepoReader } from './repo.js';
+import { sha256, type RepoReader } from './repo.js';
 import { findQaPairs, flattenJson, flattenScript, pickRoot, type FlatStrings } from './strings.js';
 
 // ---------- Konfiguration ----------
@@ -39,6 +39,24 @@ export const FaqSourceSchema = z.object({
 });
 export type FaqSource = z.infer<typeof FaqSourceSchema>;
 
+/**
+ * Ergebnis einer Prüfung am Code. `ok`: Text stimmt, Prüfhinweis entfällt. `korrigiert`: Der
+ * Website-Text weicht vom Code ab; der Bot nutzt `content` (Stand Code), bis die Website angepasst
+ * ist. `source_hash` (sha256 des Quelltexts, 12 Zeichen) erkennt spätere Änderungen der Quelle.
+ */
+export const CheckSchema = z
+  .object({
+    id: z.string().regex(/\.(de|en)$/),
+    verdict: z.enum(['ok', 'korrigiert']),
+    reason: z.string().min(1),
+    source_hash: z.string().regex(/^[0-9a-f]{12}$/),
+    content: z.string().min(20).max(2500).optional(),
+  })
+  .refine((c) => c.verdict !== 'korrigiert' || c.content, {
+    message: 'verdict „korrigiert“ braucht content',
+  });
+export type Check = z.infer<typeof CheckSchema>;
+
 export const TextSourcesSchema = z.object({
   schema_version: z.literal(1),
   blog: z
@@ -53,6 +71,8 @@ export const TextSourcesSchema = z.object({
   faq: z.array(FaqSourceSchema).default([]),
   /** Abschnitts-IDs ohne Sprachendung (z. B. `favicon-tool.faq.q3`), die nie übernommen werden. */
   skip: z.array(z.string()).default([]),
+  /** Am Code geprüfte Abschnitte (volle ID mit Sprache). */
+  checked: z.array(CheckSchema).default([]),
 });
 export type TextSources = z.infer<typeof TextSourcesSchema>;
 
@@ -68,11 +88,30 @@ export interface Dropped {
   reason: string;
 }
 
+export interface Contradiction {
+  id: string;
+  title: string;
+  reason: string;
+  /** Quelle hat sich seit der Prüfung geändert. */
+  stale: boolean;
+}
+
 export interface ImportResult {
   sections: Section[];
   dropped: Dropped[];
   missing: string[];
+  /** Website-Texte, die laut Code falsch sind (Bot nutzt die Korrektur). */
+  contradictions: Contradiction[];
+  /** Am Code geprüft und bestätigt. */
+  confirmed: string[];
+  /** Prüfeinträge ohne passenden Abschnitt. */
+  unusedChecks: string[];
+  /** sha256-Kurzwert des Quelltexts je Abschnitt (für neue Prüfeinträge). */
+  sourceHashes: Map<string, string>;
 }
+
+/** Kurzwert eines Quelltexts für `checked[].source_hash`. */
+export const sourceHash = (content: string): string => sha256(content).slice(0, 12);
 
 const MAX_CONTENT = 2400;
 
@@ -487,6 +526,11 @@ export async function importTexts(
 
   const prevById = new Map(previous.map((s) => [s.id, s]));
   const skip = new Set(sources.skip);
+  const checks = new Map(sources.checked.map((c) => [c.id, c]));
+  const usedChecks = new Set<string>();
+  const contradictions: Contradiction[] = [];
+  const confirmed: string[] = [];
+  const sourceHashes = new Map<string, string>();
   const usedIds = new Set<string>();
   const seenText = new Set<string>();
   const candidates: Section[] = [];
@@ -510,7 +554,22 @@ export async function importTexts(
     usedIds.add(id);
 
     const tool = manifest.tools.find((t) => t.tool_id === d.tool_id);
-    const hints = reviewHints(`${d.title}\n${d.content}`, tool);
+    let hints = reviewHints(`${d.title}\n${d.content}`, tool);
+    let content = d.content.slice(0, MAX_CONTENT);
+    const srcHash = sourceHash(content);
+    sourceHashes.set(id, srcHash);
+    const check = checks.get(id);
+    if (check) {
+      usedChecks.add(id);
+      const stale = check.source_hash !== srcHash;
+      hints = stale
+        ? ['Quelltext hat sich seit der Prüfung am Code geändert; Prüfung wiederholen.']
+        : [];
+      if (check.verdict === 'korrigiert' && check.content) {
+        content = check.content;
+        contradictions.push({ id, title: d.title, reason: check.reason, stale });
+      } else if (!stale) confirmed.push(id);
+    }
     const s: Section = {
       id,
       tool_id: d.tool_id,
@@ -520,7 +579,7 @@ export async function importTexts(
       title: clampTitle(d.title),
       keywords: keywordsFor(d.keywordSource, tool),
       public_url: d.public_url,
-      content: d.content.slice(0, MAX_CONTENT),
+      content,
       facts: [],
       provenance: d.provenance,
       ...(hints.length ? { review_note: hints.join(' ') } : {}),
@@ -529,7 +588,6 @@ export async function importTexts(
     if (prev && contentHash(prev) === contentHash(s)) {
       s.status = prev.status;
       if (prev.approved) s.approved = prev.approved;
-      if (prev.review_note && !s.review_note) s.review_note = prev.review_note;
     }
     candidates.push(s);
   }
@@ -547,7 +605,8 @@ export async function importTexts(
     else if (otherIds.has(s.id)) dropped.push({ id: s.id, reason: 'ID bereits von Hand gepflegt' });
     else sections.push(s);
   }
-  return { sections, dropped, missing };
+  const unusedChecks = [...checks.keys()].filter((k) => !usedChecks.has(k));
+  return { sections, dropped, missing, contradictions, confirmed, unusedChecks, sourceHashes };
 }
 
 export function renderImportReport(
@@ -570,7 +629,8 @@ export function renderImportReport(
   const L: string[] = [`# Textimport – ${date}`, ''];
   L.push(
     `- Übernommene Abschnitte: ${result.sections.length} (neu ${added.length}, geändert ${changed.length}, entfallen ${removed.length})`,
-    `- Mit Prüfhinweis: ${noted.length}`,
+    `- Am Code geprüft: ${result.confirmed.length} bestätigt, ${result.contradictions.length} Widersprüche (nach Code korrigiert)`,
+    `- Offene Prüfhinweise: ${noted.length}`,
     `- Verworfen: ${result.dropped.length}`,
     `- Fehlende Quellen: ${result.missing.length}`,
     '',
@@ -579,9 +639,28 @@ export function renderImportReport(
   );
   for (const [t, n] of [...byTool].sort()) L.push(`- ${t}: ${n}`);
   L.push('');
+  if (result.contradictions.length) {
+    L.push(
+      '## Widersprüche: Website-Text weicht vom Code ab',
+      '',
+      'Der Bot antwortet nach dem Code (korrigierter Text in kb/text-sources.json). Der Text auf der Website wird später angepasst.',
+      '',
+    );
+    for (const c of result.contradictions)
+      L.push(`- ${c.id} – „${c.title}“: ${c.reason}${c.stale ? ' (Quelle seither geändert)' : ''}`);
+    L.push('');
+  }
   if (noted.length) {
-    L.push('## Prüfhinweise (mögliche Widersprüche zum Code)', '');
-    for (const s of noted) L.push(`- ${s.id} – „${s.title}“: ${s.review_note}`);
+    L.push('## Prüfhinweise (noch nicht am Code geprüft)', '');
+    for (const s of noted)
+      L.push(
+        `- ${s.id} – „${s.title}“: ${s.review_note} (source_hash ${result.sourceHashes.get(s.id) ?? '–'})`,
+      );
+    L.push('');
+  }
+  if (result.unusedChecks.length) {
+    L.push('## Prüfeinträge ohne Abschnitt', '');
+    for (const id of result.unusedChecks) L.push(`- ${id}`);
     L.push('');
   }
   if (result.dropped.length) {

@@ -295,8 +295,7 @@
           "commit": "252ea346bf",
           "path": "src/content/blog/de/jpg-zu-webp-konvertieren.html"
         }
-      ],
-      "review_note": "Größenangabe 4 MB ist nicht durch einen geprüften Fakt belegt."
+      ]
     },
     {
       "id": "bildkonverter.anleitung.blog-tiff-in-jpg-umwandeln-1.de",
@@ -345,8 +344,7 @@
           "commit": "252ea346bf",
           "path": "src/content/blog/de/tiff-in-jpg-umwandeln.html"
         }
-      ],
-      "review_note": "Größenangabe 100 MB ist nicht durch einen geprüften Fakt belegt."
+      ]
     },
     {
       "id": "bildkonverter.anleitung.blog-tiff-in-jpg-umwandeln-3.de",
@@ -605,8 +603,7 @@
           "commit": "252ea346bf",
           "path": "src/content/blog/en/convert-tiff-to-jpg.html"
         }
-      ],
-      "review_note": "Größenangabe 100 MB ist nicht durch einen geprüften Fakt belegt."
+      ]
     },
     {
       "id": "bildkonverter.anleitung.blog-tiff-in-jpg-umwandeln-3.en",
@@ -840,8 +837,7 @@
           "commit": "252ea346bf",
           "path": "src/content/blog/en/jpg-to-webp-converter.html"
         }
-      ],
-      "review_note": "Größenangabe 4 MB ist nicht durch einen geprüften Fakt belegt."
+      ]
     },
     {
       "id": "bildkonverter.faq.faq-items-formats-question.de",
@@ -880,7 +876,7 @@
         "privat"
       ],
       "public_url": "https://kodinitools.com/bildkonverter/",
-      "content": "Ja, absolut. Der Schutz Ihrer Daten hat für uns höchste Priorität. Um transparent zu sein, hängt der genaue Prozess vom gewählten Dateiformat ab:\nFür die meisten Formate: Wenn Sie gängige Formate wie JPG, PNG, WEBP und PDF konvertieren, findet die gesamte Verarbeitung zu 100% lokal in Ihrem Webbrowser statt. Ihre Bilder verlassen Ihr Gerät zu keinem Zeitpunkt. Dies ist die schnellste und privateste Methode, die wir für die Mehrheit unserer Formate anbieten.\nFür Spezialformate: Für komplexe Formate wie TIFF, GIF, HEIC und Kamera-RAW (CR2, NEF, ARW, DNG u. a.) ist eine serverseitige Verarbeitung auf unseren Servern nötig, da Browser diese Umwandlung (noch) nicht lokal durchführen können.\nUnser Datenschutz-Versprechen für diese Server-Verarbeitung:\n1. Sicherer Upload: Ihre Datei wird SSL-verschlüsselt auf unseren Server übertragen.\n2. Standort Deutschland: Unser Server steht in Deutschland und arbeitet streng nach DSGVO-Richtlinien.\n3. Keine Speicherung: Ihre Datei wird ausschließlich für den automatisierten Konvertierungsprozess genutzt und unmittelbar (spätestens innerhalb von 15 Minuten) nach der erfolgreichen Konvertierung dauerhaft gelöscht.\n4. Keine Einsicht: Weder das Original noch die konvertierte Datei wird von uns gespeichert, analysiert oder eingesehen.",
+      "content": "Das hängt vom Format ab:\n- Im Browser, ohne Upload: Öffnen von JPEG, PNG, WebP, GIF, BMP und SVG sowie Speichern als JPEG, PNG, WebP, AVIF, BMP oder PDF. Ihre Bilder verlassen dabei Ihr Gerät nicht.\n- Auf dem KodiniTools-Server: Öffnen von TIFF, HEIC/HEIF und Kamera-RAW (zum Beispiel CR2, CR3, NEF, ARW, DNG, RAF, ORF, RW2, PEF) sowie Speichern als TIFF, HEIF, GIF oder SVG, weil der Browser diese Formate nicht selbst verarbeiten kann.\nFür die Server-Schritte wird das Bild hochgeladen (bis 300 MB), nur im Arbeitsspeicher verarbeitet und direkt nach der Umwandlung gelöscht. Es wird nicht gespeichert.",
       "facts": [],
       "provenance": [
         {
@@ -888,8 +884,7 @@
           "commit": "4b55cf25ec",
           "path": "src/i18n/de.ts"
         }
-      ],
-      "review_note": "Text behauptet reine Browser-Verarbeitung; laut Code verarbeitet das Tool teilweise auf dem Server."
+      ]
     },
     {
       "id": "bildkonverter.faq.faq-items-filters-question.de",
@@ -1021,7 +1016,7 @@
         "private"
       ],
       "public_url": "https://kodinitools.com/bildkonverter/?lang=en",
-      "content": "Yes, absolutely. Protecting your data is our top priority. To be transparent, the exact process depends on the file format you choose:\nFor most formats: When you convert common formats like JPG, PNG, WEBP, and PDF, all processing happens 100% locally in your web browser. Your images never leave your device. This is the fastest and most private method we offer for the majority of our formats.\nFor specialized formats: For complex formats like TIFF, GIF, and HAIC, server-side processing on our servers is necessary, as browsers cannot (yet) perform these conversions locally.\nOur privacy promise for this server processing:\n1. Secure upload: Your file is transferred to our server with SSL encryption.\n2. Location Germany: Our server is located in Germany and operates strictly according to GDPR regulations.\n3. No storage: Your file is used exclusively for the automated conversion process and permanently deleted immediately (at the latest within 15 minutes) after successful conversion.\n4. No inspection: Neither the original nor the converted file is stored, analyzed, or viewed by us.",
+      "content": "It depends on the format:\n- In your browser, without upload: opening JPEG, PNG, WebP, GIF, BMP and SVG, and saving as JPEG, PNG, WebP, AVIF, BMP or PDF. Your images do not leave your device.\n- On the KodiniTools server: opening TIFF, HEIC/HEIF and camera RAW (for example CR2, CR3, NEF, ARW, DNG, RAF, ORF, RW2, PEF), and saving as TIFF, HEIF, GIF or SVG, because the browser cannot process these formats itself.\nFor the server steps the image is uploaded (up to 300 MB), processed in memory only and deleted right after conversion. It is not stored.",
       "facts": [],
       "provenance": [
         {
@@ -1029,8 +1024,7 @@
           "commit": "4b55cf25ec",
           "path": "src/i18n/en.ts"
         }
-      ],
-      "review_note": "Text behauptet reine Browser-Verarbeitung; laut Code verarbeitet das Tool teilweise auf dem Server."
+      ]
     },
     {
       "id": "bildkonverter.faq.faq-items-filters-question.en",

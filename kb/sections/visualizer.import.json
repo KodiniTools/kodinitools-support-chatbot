@@ -73,7 +73,7 @@
         "kostenlos"
       ],
       "public_url": "https://kodinitools.com/blog/musik-video-tiktok/",
-      "content": "Audio Visualizer öffnen\nBesuchen Sie kodinitools.com/visualizer – kein Download, kein Account.\nAudiodatei hochladen\nUnterstützt werden MP3, WAV, OGG und M4A. Die Datei bleibt lokal auf Ihrem Gerät.\nVisualizer-Stil auswählen\nWählen Sie zwischen Balken-Visualizer, Wellenform oder Kreis-Animation – je nach Musikstil.\nFormat auf 9:16 einstellen\nTikTok und Instagram Reels sind vertikal. Wählen Sie 9:16 (1080×1920px) für das beste Ergebnis.\nFarben & Design anpassen\nPassen Sie Farben, Hintergrund und Animationsgeschwindigkeit an Ihr Branding oder Ihren Musikstil an.\nAls MP4 exportieren\nKlicken auf „Export als MP4\" – das Video wird direkt auf Ihren Computer heruntergeladen.",
+      "content": "1. Öffnen Sie den Audio-Visualizer, ohne Download und ohne Konto.\n2. Laden Sie Ihre Audiodatei. Die Visualisierung läuft in Ihrem Browser.\n3. Wählen Sie einen Visualizer-Stil, zum Beispiel Balken, Wellenform oder Kreis.\n4. Stellen Sie das Format 9:16 (1080×1920 px) für TikTok und Instagram Reels ein.\n5. Passen Sie Farben, Hintergrund und Animation an.\n6. Nehmen Sie das Video auf. Die Aufnahme entsteht im Browser als WebM und lässt sich direkt herunterladen. Für eine MP4-Datei klicken Sie auf „Zu MP4 konvertieren“: Dafür wird die Aufnahme an den KodiniTools-Server übertragen, umgewandelt und nach 1 Stunde automatisch gelöscht.",
       "facts": [],
       "provenance": [
         {
@@ -81,8 +81,7 @@
           "commit": "252ea346bf",
           "path": "src/content/blog/de/musik-video-tiktok.html"
         }
-      ],
-      "review_note": "Text behauptet reine Browser-Verarbeitung; laut Code verarbeitet das Tool teilweise auf dem Server."
+      ]
     },
     {
       "id": "visualizer.anleitung.blog-musik-video-tiktok-4.de",
@@ -110,8 +109,7 @@
           "commit": "252ea346bf",
           "path": "src/content/blog/de/musik-video-tiktok.html"
         }
-      ],
-      "review_note": "Größenangabe 287,6 MB ist nicht durch einen geprüften Fakt belegt."
+      ]
     },
     {
       "id": "visualizer.anleitung.blog-musik-video-tiktok-5.de",
@@ -419,8 +417,7 @@
           "commit": "252ea346bf",
           "path": "src/content/blog/de/visualizer-effekte.html"
         }
-      ],
-      "review_note": "Text behauptet reine Browser-Verarbeitung; laut Code verarbeitet das Tool teilweise auf dem Server."
+      ]
     },
     {
       "id": "visualizer.anleitung.blog-musik-video-tiktok-1.en",
@@ -492,7 +489,7 @@
         "free"
       ],
       "public_url": "https://kodinitools.com/en/blog/music-video-tiktok-free/",
-      "content": "Open the Audio Visualizer\nVisit kodinitools.com/visualizer — no download, no account.\nUpload your audio file\nSupports MP3, WAV, OGG and M4A. The file stays locally on your device.\nChoose a visualizer style\nChoose between bar visualizer, waveform or circle animation — depending on your music style.\nSet format to 9:16\nTikTok and Instagram Reels are vertical. Select 9:16 (1080×1920px) for the best result.\nCustomize colors & design\nAdjust colors, background and animation speed to match your branding or music style.\nExport as MP4\nClick \"Export as MP4\" — the video is downloaded directly to your computer.",
+      "content": "1. Open the Audio Visualizer, no download and no account.\n2. Load your audio file. The visualization runs in your browser.\n3. Choose a visualizer style, for example bars, waveform or circle.\n4. Set the 9:16 format (1080×1920 px) for TikTok and Instagram Reels.\n5. Adjust colours, background and animation.\n6. Record the video. The recording is created in the browser as WebM and can be downloaded directly. For an MP4 file, use MP4 conversion: the recording is sent to the KodiniTools server, converted and deleted automatically after 1 hour.",
       "facts": [],
       "provenance": [
         {
@@ -500,8 +497,7 @@
           "commit": "252ea346bf",
           "path": "src/content/blog/en/music-video-tiktok-free.html"
         }
-      ],
-      "review_note": "Text behauptet reine Browser-Verarbeitung; laut Code verarbeitet das Tool teilweise auf dem Server."
+      ]
     },
     {
       "id": "visualizer.anleitung.blog-musik-video-tiktok-4.en",
@@ -529,8 +525,7 @@
           "commit": "252ea346bf",
           "path": "src/content/blog/en/music-video-tiktok-free.html"
         }
-      ],
-      "review_note": "Größenangabe 287.6 MB ist nicht durch einen geprüften Fakt belegt."
+      ]
     },
     {
       "id": "visualizer.anleitung.blog-musik-video-tiktok-5.en",
@@ -838,8 +833,7 @@
           "commit": "252ea346bf",
           "path": "src/content/blog/en/visualizer-effects.html"
         }
-      ],
-      "review_note": "Text behauptet reine Browser-Verarbeitung; laut Code verarbeitet das Tool teilweise auf dem Server."
+      ]
     },
     {
       "id": "visualizer.faq.faq-items-0-question.de",
@@ -926,7 +920,7 @@
         "hochgeladen"
       ],
       "public_url": "https://kodinitools.com/visualizer/",
-      "content": "Nein, alle Verarbeitung findet lokal in deinem Browser statt. Deine Audiodateien werden niemals auf unsere Server hochgeladen - deine Daten bleiben privat.",
+      "content": "Für die Visualisierung nicht: Audio-Analyse, Effekte und die Aufnahme als WebM laufen in Ihrem Browser. Wenn Sie „Zu MP4 konvertieren“, den GIF-Export oder den HQ-Export nutzen, wird die Aufnahme (beim HQ-Export die Einzelbilder und die Tonspur) an den KodiniTools-Server übertragen und dort nach 1 Stunde automatisch gelöscht. Mit dem direkten WebM-Download bleibt alles im Browser.",
       "facts": [],
       "provenance": [
         {
@@ -934,8 +928,7 @@
           "commit": "3b48bf1da9",
           "path": "src/lib/i18n/de.ts"
         }
-      ],
-      "review_note": "Text behauptet reine Browser-Verarbeitung; laut Code verarbeitet das Tool teilweise auf dem Server."
+      ]
     },
     {
       "id": "visualizer.faq.faq-items-4-question.de",
@@ -1090,7 +1083,7 @@
         "server"
       ],
       "public_url": "https://kodinitools.com/visualizer/?lang=en",
-      "content": "No, all processing takes place locally in your browser. Your audio files are never uploaded to our servers - your data remains private.",
+      "content": "Not for the visualization: audio analysis, effects and the WebM recording run in your browser. If you use MP4 conversion, the GIF export or the HQ export, the recording (for the HQ export, the rendered frames and the audio track) is sent to the KodiniTools server and deleted there automatically after 1 hour. With the direct WebM download everything stays in the browser.",
       "facts": [],
       "provenance": [
         {
@@ -1098,8 +1091,7 @@
           "commit": "3b48bf1da9",
           "path": "src/lib/i18n/en.ts"
         }
-      ],
-      "review_note": "Text behauptet reine Browser-Verarbeitung; laut Code verarbeitet das Tool teilweise auf dem Server."
+      ]
     },
     {
       "id": "visualizer.faq.faq-items-4-question.en",

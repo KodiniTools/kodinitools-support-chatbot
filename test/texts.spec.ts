@@ -7,6 +7,7 @@ import {
   htmlToBlocks,
   importTexts,
   reviewHints,
+  sourceHash,
   splitContent,
   TextSourcesSchema,
   type TextReader,
@@ -186,5 +187,43 @@ describe('importTexts', () => {
     );
     expect(r.missing).toEqual(['Demo-Repo/fehlt.json']);
     expect(r.sections.some((s) => s.id.startsWith('demo.faq.faq-q1'))).toBe(false);
+  });
+
+  it('wendet Code-Prüfungen an: Korrektur ersetzt den Text, geänderte Quelle wird gemeldet', async () => {
+    const original = 'Dateien bis 100 MB werden im Browser verarbeitet.';
+    const checked = {
+      ...sources,
+      checked: [
+        {
+          id: 'demo.faq.faq-q1.de',
+          verdict: 'korrigiert' as const,
+          reason: 'Code: Server',
+          source_hash: sourceHash(original),
+          content: 'Dateien bis 100 MB werden auf dem Server verarbeitet.',
+        },
+        {
+          id: 'demo.faq.faq-q1.en',
+          verdict: 'ok' as const,
+          reason: 'stimmt',
+          source_hash: '000000000000',
+        },
+        { id: 'demo.faq.weg.de', verdict: 'ok' as const, reason: 'x', source_hash: '000000000000' },
+      ],
+    };
+    const r = await importTexts(m, checked, reader(files));
+    const de = r.sections.find((s) => s.id === 'demo.faq.faq-q1.de');
+    const en = r.sections.find((s) => s.id === 'demo.faq.faq-q1.en');
+    expect(de?.content).toBe('Dateien bis 100 MB werden auf dem Server verarbeitet.');
+    expect(de?.review_note).toBeUndefined();
+    expect(r.contradictions).toEqual([
+      {
+        id: 'demo.faq.faq-q1.de',
+        title: 'Wie groß darf eine Datei sein?',
+        reason: 'Code: Server',
+        stale: false,
+      },
+    ]);
+    expect(en?.review_note).toMatch(/geändert/);
+    expect(r.unusedChecks).toEqual(['demo.faq.weg.de']);
   });
 });
