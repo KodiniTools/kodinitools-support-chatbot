@@ -32,6 +32,8 @@ npm run kb:check -- --repos /pfad --mark --save-state  # Abweichende Abschnitte 
 npm run kb:import-texts -- --repos /pfad             # FAQ- und Blog-Texte neu übernehmen -> out/textimport-<datum>.md
 npm run kb:approve -- <abschnitt-id|tool_id> --by kodini
 npm run kb:export                                    # nur freigegebene Abschnitte -> out/kb.sqlite
+npm run kb:search -- "Wie groß darf ein Video sein?" --lang de [--page videokonverter] [--db out/kb.sqlite]
+npm run kb:search-eval                               # Testfragen aus kb/search-questions.json (inkl. Entwürfe)
 npm test && npm run typecheck && npm run lint
 ```
 
@@ -44,6 +46,16 @@ npm test && npm run typecheck && npm run lint
 3. Betroffene Abschnitte werden angepasst. Jede Textänderung macht eine frühere Freigabe ungültig (Hash).
 4. Kodini gibt frei (`kb:approve`).
 5. `kb:export` erzeugt die SQLite-Datei für den Chat-Server. Sie enthält keine Nachweise, Prüfnotizen oder Repo-Namen.
+
+## Suche (src/search)
+
+Der Chat-Server sucht in `kb.sqlite` (nur Lesezugriff):
+
+1. **Tool-Erkennung** über Namen und Aliase; bei überlappenden Aliasen gewinnt der längere („Moderner Musikplayer“ vor „Musikplayer“). Allgemeine Begriffe wie „Tools“ oder „KodiniTools“ führen zuerst zur Startseite.
+2. **Volltextsuche** (FTS5, BM25). Index und Anfrage werden gleich gefaltet (Größe = Groesse = Grösse = Grosse), Stoppwörter entfallen, Wörter werden leicht gestemmt und als Präfix gesucht. Name und Aliase des Tools sind je Abschnitt mitindexiert. Treffer werden mit der Abdeckung der Suchbegriffe gewichtet (seltene Begriffe zählen mehr).
+3. **Ergebnis:** `answer` (Abschnitte eines oder mehrerer genannter Tools), `clarify` (ohne genanntes Tool liegen mehrere Tools gleichauf, der Bot fragt nach dem Tool) oder `none` (nichts passt; der Bot verweist auf Übersicht und Kontaktformular). Auf einer Tool-Seite (`pageTool`) gilt eine Frage ohne Tool-Namen diesem Tool.
+
+`kb/search-questions.json` enthält DE/EN-Testfragen mit erwartetem Ergebnis. `npm test` prüft sie gegen die aktuelle Wissensbasis.
 
 ## Regeln für Besuchertexte
 

@@ -17,7 +17,7 @@ def tool(tid,de,en,repo,proc,urls,aliases,files,facts=()):
     T.append({'tool_id':tid,'published':True,'name':{'de':de,'en':en},'repo':repo,'processing':proc,**urls,'aliases':aliases,'allowed_files':files,'facts':list(facts)})
 
 tool('startseite','KodiniTools Startseite','KodiniTools home page','Kodinitools-Home',None,u('/'),
- ['startseite','kodinitools','homepage','home page','übersicht','alle tools','all tools'],
+ ['startseite','kodinitools','homepage','home page','übersicht','alle tools','all tools','tools','ihre tools','your tools'],
  ['src/locales/de.json','src/locales/en.json','src/content/toolCatalog.ts'])
 A='Audiokonverter'
 tool('audiokonverter','Audio-Konverter','Audio Converter',A,'hybrid',u('/audiokonverter/','/audiokonverter/app'),

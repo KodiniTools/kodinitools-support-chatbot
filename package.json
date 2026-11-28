@@ -13,6 +13,8 @@
     "kb:approve": "tsx src/cli/kb.ts approve",
     "kb:export": "tsx src/cli/kb.ts export",
     "kb:import-texts": "tsx src/cli/kb.ts import-texts",
+    "kb:search": "tsx src/cli/kb.ts search",
+    "kb:search-eval": "tsx src/cli/kb.ts search-eval",
     "test": "vitest run",
     "typecheck": "tsc --noEmit",
     "lint": "eslint .",

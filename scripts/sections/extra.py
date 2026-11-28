@@ -218,12 +218,12 @@ V = 'Videokonverter'
 VI = 'frontend/js/i18n.js'
 write('videokonverter',
  sec('videokonverter', 'bedienung', 'mehrere-videos', '/videokonverter/app/',
-  ('Mehrere Videos nacheinander umwandeln', ['mehrere','warteschlange','stapel','qualität','fortschritt','videos'],
+  ('Mehrere Videos nacheinander umwandeln', ['mehrere','gleichzeitig','warteschlange','stapel','qualität','fortschritt','videos'],
    '''Sie können mehrere Videos auf einmal in das Upload-Feld ziehen oder auswählen. Jedes Video erscheint als eigener Eintrag in der „Konvertierungswarteschlange“:
 - Für jeden Eintrag wählen Sie „Format:“ und „Qualität:“ (Niedrig, Mittel, Hoch oder Ultra) getrennt. Eine höhere Stufe ergibt ein besseres Bild und eine größere Datei.
 - Der Status zeigt den Ablauf: „Hochladen…“ mit Prozentangabe, „Bereit zur Konvertierung“, „Konvertierung…“ mit Fortschritt und schließlich „Fertig“.
 - Mit „Herunterladen“ speichern Sie das Ergebnis; danach verschwindet der Eintrag aus der Liste. Mit „Entfernen“ nehmen Sie ein Video aus der Liste.'''),
-  ('Convert several videos one after another', ['several','queue','batch','quality','progress','videos'],
+  ('Convert several videos one after another', ['several','simultaneously','at once','queue','batch','quality','progress','videos'],
    '''You can drag several videos into the upload area at once or select them. Each video appears as its own entry in the “Conversion Queue”:
 - For each entry you choose “Format:” and “Quality:” (Low, Medium, High or Ultra) separately. A higher level gives a better picture and a larger file.
 - The status shows the progress: “Uploading...” with a percentage, “Ready to convert”, “Converting...” with progress and finally “Completed”.

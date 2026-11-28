@@ -5,6 +5,7 @@ import { DatabaseSync } from 'node:sqlite';
 import { afterAll, describe, expect, it } from 'vitest';
 import { exportSqlite, normalizeAlias } from '../src/export/sqlite.js';
 import { contentHash } from '../src/kb/load.js';
+import { fold } from '../src/search/text.js';
 import { manifest, section } from './fixtures.js';
 
 const dirs: string[] = [];
@@ -42,12 +43,15 @@ describe('exportSqlite', () => {
     db.close();
   });
 
-  it('findet Abschnitte per FTS5 auch ohne Umlaute', async () => {
+  it('indexiert gefalteten Text, damit Größe/Groesse/Grosse gleich gefunden werden', async () => {
     const { db } = await exportTo([section()], true);
-    const hit = db
-      .prepare("SELECT id FROM sections_fts WHERE sections_fts MATCH ? AND lang = 'de'")
-      .all('groesse');
-    expect(hit).toHaveLength(1);
+    const find = (q: string) =>
+      db
+        .prepare("SELECT id FROM sections_fts WHERE sections_fts MATCH ? AND lang = 'de'")
+        .all(fold(q));
+    for (const q of ['Größe', 'groesse', 'grosse']) expect(find(q)).toHaveLength(1);
+    const title = db.prepare('SELECT title FROM sections').get() as { title: string };
+    expect(title.title).toBe('Wie groß darf eine Datei sein?');
     const alias = db.prepare('SELECT tool_id FROM aliases WHERE alias = ?').get('groessenrechner');
     expect(alias).toEqual({ tool_id: 'demo' });
     db.close();
