@@ -34,4 +34,12 @@ export default tseslint.config(
     },
     rules: { '@typescript-eslint/no-this-alias': 'off' },
   },
+  {
+    // PM2-Konfiguration (CommonJS)
+    files: ['deploy/**/*.cjs'],
+    languageOptions: {
+      sourceType: 'commonjs',
+      globals: { module: 'writable', __dirname: 'readonly' },
+    },
+  },
 );

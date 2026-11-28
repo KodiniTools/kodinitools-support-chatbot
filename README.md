@@ -97,6 +97,10 @@ Ohne `ANTHROPIC_API_KEY` läuft der Server im Vorschaumodus: Er gibt die gefunde
 - Nie: Video-Cutter, private PDF-Editor-Variante, Admin-Funktionen, Ports, Pfade, Konfiguration, Zugangsdaten, Repo-Links, externe Links.
 - Importierte FAQ- und Blog-Texte bleiben im Wortlaut der Quelle (teils „du“). Sie dienen dem Bot als Wissen; seine Antworten formuliert er selbst in der Sie-Form.
 
+## Betrieb auf dem Server
+
+Einrichtung, Aktualisierung und Rücknahme auf dem VPS: [deploy/DEPLOY.md](deploy/DEPLOY.md) (PM2-Konfiguration `deploy/ecosystem.config.cjs`, NGINX-Ausschnitt `deploy/nginx-chat-api.conf`).
+
 ## Widget (widget/)
 
 `widget/kodini-chat.js` ist ein einzelnes Skript ohne Build und ohne Abhängigkeiten (Web Component mit Shadow DOM). Einbindung später über das globale Partial, nur mit Freigabe:
