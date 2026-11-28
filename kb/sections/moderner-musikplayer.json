@@ -6,7 +6,7 @@
       "tool_id": "moderner-musikplayer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "KodiniTools Radio im Modernen Musikplayer hören",
       "keywords": [
         "radio",
@@ -51,14 +51,19 @@
           "path": "src/components/PlayerNavigation.vue",
           "lines": "15-22"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "ff76667f95a6a103f5986fee14abbe1279918e1c8cc6e942bd983737a9cbc07b",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "moderner-musikplayer.bedienung.radio.en",
       "tool_id": "moderner-musikplayer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Listen to KodiniTools Radio in the Modern Music Player",
       "keywords": [
         "radio",
@@ -103,14 +108,19 @@
           "path": "src/components/PlayerNavigation.vue",
           "lines": "15-22"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "9ccda26b0f1a0bb98484818f95734925ebe7ec9e39fce10180847b7ad8feb0dd",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "moderner-musikplayer.technik.eigene-dateien.de",
       "tool_id": "moderner-musikplayer",
       "lang": "de",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Kann ich im Modernen Musikplayer eigene Dateien abspielen?",
       "keywords": [
         "eigene dateien",
@@ -133,14 +143,19 @@
           "commit": "f5628622d3",
           "path": "src/components/admin"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "0012ce17b112cc12446e9ef25662b3c7cb75b249ff930e3b5dc78ebeba5da44a",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "moderner-musikplayer.technik.eigene-dateien.en",
       "tool_id": "moderner-musikplayer",
       "lang": "en",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Can I play my own files in the Modern Music Player?",
       "keywords": [
         "own files",
@@ -162,7 +177,12 @@
           "commit": "f5628622d3",
           "path": "src/components/admin"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "201c10982d00f4adc4ad3f1882b333c284550cec9c7739668926c41e8c495aee",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     }
   ]
 }

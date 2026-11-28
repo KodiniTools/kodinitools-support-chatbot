@@ -10,6 +10,7 @@ import { existsSync } from 'node:fs';
 import path from 'node:path';
 import { loadConfig } from '../chat/config.js';
 import { createChatServer } from '../chat/http.js';
+import { MissLog } from '../chat/misses.js';
 import { AnthropicAdapter, ExtractiveAdapter } from '../chat/model.js';
 import { ChatService } from '../chat/service.js';
 import { StateStore } from '../chat/state.js';
@@ -25,16 +26,26 @@ async function main(): Promise<void> {
   const index = KbIndex.open(kbFile);
   const forbidden = JSON.parse(index.metaValue('forbidden_terms') ?? '[]') as string[];
   const state = await StateStore.open(path.resolve(config.stateFile), config.defaultBudgetUsd);
+  const misses = await MissLog.open(path.resolve(config.missLogFile), config.missLogDays);
+  // Abgelaufene Einträge auch ohne neue Fragen stündlich entfernen.
+  setInterval(() => misses.prune(), 60 * 60_000).unref();
   const adapter = config.apiKey ? new AnthropicAdapter(config.apiKey) : new ExtractiveAdapter();
   if (!config.apiKey) console.warn('Kein ANTHROPIC_API_KEY: Vorschaumodus ohne Modell.');
   if (index.metaValue('includes_drafts') === 'true')
     console.warn('Achtung: Die Wissensbasis enthält Entwürfe (nur für Tests und Vorschau).');
 
-  const service = new ChatService({ index, state, adapter, forbiddenTerms: forbidden });
+  const service = new ChatService({
+    index,
+    state,
+    adapter,
+    forbiddenTerms: forbidden,
+    misses,
+  });
   const server = createChatServer({
     config,
     service,
     state,
+    misses,
     kbVersion: index.metaValue('version') ?? 'unbekannt',
     modelAvailable: Boolean(config.apiKey),
   });
@@ -44,7 +55,7 @@ async function main(): Promise<void> {
 
   const shutdown = (): void => {
     server.close(() => {
-      void state.flush().then(() => {
+      void Promise.all([state.flush(), misses.flush()]).then(() => {
         index.close();
         process.exit(0);
       });

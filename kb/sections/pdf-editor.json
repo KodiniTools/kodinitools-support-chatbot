@@ -6,7 +6,7 @@
       "tool_id": "pdf-editor",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Bereiche in einer PDF abdecken (schwärzen)",
       "keywords": [
         "schwärzen",
@@ -33,14 +33,19 @@
           "path": "src/i18n/locales/en.ts",
           "lines": "89,131-135,152,165-166,175-179"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "14cd5f75fd7f657913060c074a83db173dc2b19653881302d8aa3971809656b0",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "pdf-editor.bedienung.abdecken.en",
       "tool_id": "pdf-editor",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Cover (black out) areas in a PDF",
       "keywords": [
         "redact",
@@ -67,14 +72,19 @@
           "path": "src/i18n/locales/en.ts",
           "lines": "89,131-135,152,165-166,175-179"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "f7a959720cebdb7dffc03cd76456c409c66d568dbf3a13f0c810ad142363d2b4",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "pdf-editor.bedienung.zusammenfuegen.de",
       "tool_id": "pdf-editor",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Mehrere PDFs zusammenfügen und Seiten ordnen",
       "keywords": [
         "zusammenfügen",
@@ -107,14 +117,19 @@
           "path": "README.md",
           "lines": "1-30"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "bc71c60357014b546a98ede4f724949d2053f2111698646a5128b2b570aa9baf",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "pdf-editor.bedienung.zusammenfuegen.en",
       "tool_id": "pdf-editor",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Merge several PDFs and arrange pages",
       "keywords": [
         "merge",
@@ -147,14 +162,19 @@
           "path": "README.md",
           "lines": "1-30"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "2b2ca9463500c45437199b0a65a071338caa4b3f25310c57056cf7b6e3f419b0",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "pdf-editor.technik.verarbeitung.de",
       "tool_id": "pdf-editor",
       "lang": "de",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Wird meine PDF hochgeladen? Größenlimits",
       "keywords": [
         "upload",
@@ -205,14 +225,19 @@
           "path": "src/components/SignatureDialog.vue",
           "lines": "9"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "60e27b4f13e1aef05f19683b26fb31328ad2e54cd324de9f20a32c099daa23ee",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "pdf-editor.technik.verarbeitung.en",
       "tool_id": "pdf-editor",
       "lang": "en",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Is my PDF uploaded? Size limits",
       "keywords": [
         "upload",
@@ -263,7 +288,12 @@
           "path": "src/components/SignatureDialog.vue",
           "lines": "9"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "5baf8de854aba68504ca4f62dfdfe584ec7ecd0d1b4e3239db861c6b00ebadbf",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     }
   ]
 }

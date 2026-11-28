@@ -6,7 +6,7 @@
       "tool_id": "text-editor",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Texte im Texteditor öffnen, speichern und exportieren",
       "keywords": [
         "öffnen",
@@ -33,14 +33,19 @@
           "path": "src/components/EditorToolbar.vue",
           "lines": "547-561"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "eb8292c58310623ddbb057b884e5ce8cdd72d692b3bcec6f36f4984f1cb32635",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "text-editor.bedienung.speichern.en",
       "tool_id": "text-editor",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Open, save and export texts in the Text Editor",
       "keywords": [
         "open",
@@ -67,14 +72,19 @@
           "path": "src/components/EditorToolbar.vue",
           "lines": "547-561"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "d11bc664c6594698c096c049eb77de621f576f16f1476f99d4c74287afb1cd6c",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "text-editor.technik.speicherort.de",
       "tool_id": "text-editor",
       "lang": "de",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Texteditor: Wo werden meine Texte gespeichert?",
       "keywords": [
         "gespeichert",
@@ -94,14 +104,19 @@
           "path": "README.md",
           "lines": "2-4"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "51d9661cadc0d850bb988bd3fdab1ae07c4a17d80a829774fbeac6ca70e7843c",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "text-editor.technik.speicherort.en",
       "tool_id": "text-editor",
       "lang": "en",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Text Editor: where are my texts stored?",
       "keywords": [
         "stored",
@@ -121,7 +136,12 @@
           "path": "README.md",
           "lines": "2-4"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "d258d1ba0101c80c3b543b28cae3d617a84808a59c1cc0e3529c02ff25f4d9b2",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     }
   ]
 }

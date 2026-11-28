@@ -6,7 +6,7 @@
       "tool_id": "favicon-tool",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Ein Favicon für eine Website erstellen",
       "keywords": [
         "favicon",
@@ -37,14 +37,19 @@
           "path": "src/lib/constants.ts",
           "lines": "1-3"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "849e3b51e0183ec690081430956c6a485b28b99f932e33f779eca2537fea9415",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "favicon-tool.bedienung.paket.en",
       "tool_id": "favicon-tool",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Create a favicon for a website",
       "keywords": [
         "favicon",
@@ -75,14 +80,19 @@
           "path": "src/lib/constants.ts",
           "lines": "1-3"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "fa4a61737fb97c74fa7612734ec66b70cc8319a4dacf15008c32f19231afd859",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "favicon-tool.technik.verarbeitung.de",
       "tool_id": "favicon-tool",
       "lang": "de",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Favicon-Generator: Wird mein Bild hochgeladen?",
       "keywords": [
         "upload",
@@ -117,14 +127,19 @@
           "path": "src/lib/constants.ts",
           "lines": "1"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "4a07a591f8bc5ffe6702419369bd7507d6093e7bf3aba6b6dcb6574b6fada3fe",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "favicon-tool.technik.verarbeitung.en",
       "tool_id": "favicon-tool",
       "lang": "en",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Favicon Generator: is my image uploaded?",
       "keywords": [
         "upload",
@@ -159,7 +174,12 @@
           "path": "src/lib/constants.ts",
           "lines": "1"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "c1734681480ef36b920ec58249cd7de767ebb4160f844db6f12bf89165e445c1",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     }
   ]
 }

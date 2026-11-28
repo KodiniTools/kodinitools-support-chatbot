@@ -6,7 +6,7 @@
       "tool_id": "alarmtool",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Einen Alarmton erstellen und als Datei speichern",
       "keywords": [
         "alarm",
@@ -32,14 +32,19 @@
           "commit": "8fd921d99f",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "4fd414107935e3350b57bb13f4dbd4af3111afe8da3d2d1e0501502e0282d1ef",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "alarmtool.bedienung.aufnehmen.en",
       "tool_id": "alarmtool",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Create an alarm sound and save it as a file",
       "keywords": [
         "alarm",
@@ -65,14 +70,19 @@
           "commit": "8fd921d99f",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "19f7c5af7f93eabc252a369395456896f81212de02fd60ab52081cf6f244eba8",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "alarmtool.technik.verarbeitung.de",
       "tool_id": "alarmtool",
       "lang": "de",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Alarmtool: Upload und gespeicherte Einstellungen",
       "keywords": [
         "upload",
@@ -97,14 +107,19 @@
           "commit": "8fd921d99f",
           "path": "CONTEXT.md"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "0f73ae56f3c81befa3128139e8ce70e23a1841df0c8cfb706bbf1fb6d171d4b3",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "alarmtool.technik.verarbeitung.en",
       "tool_id": "alarmtool",
       "lang": "en",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Alarm Tool: upload and saved settings",
       "keywords": [
         "upload",
@@ -129,7 +144,12 @@
           "commit": "8fd921d99f",
           "path": "CONTEXT.md"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "d9ac3996feb16a366859b391cbd0571ca03a2c8bfb215450ae9bafe44a8f6956",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     }
   ]
 }

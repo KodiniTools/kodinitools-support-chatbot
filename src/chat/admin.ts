@@ -4,6 +4,7 @@
  */
 import { randomBytes, scryptSync, timingSafeEqual } from 'node:crypto';
 import { MODEL_IDS, MODELS } from './config.js';
+import type { MissEntry } from './misses.js';
 import type { MonthStats } from './state.js';
 
 export const ADMIN_USER = 'kodini';
@@ -44,6 +45,8 @@ export interface AdminView {
   kbVersion: string;
   modelAvailable: boolean;
   basePath: string;
+  /** null = Protokoll abgeschaltet. */
+  misses: { days: number; entries: MissEntry[] } | null;
 }
 
 const usd = (n: number): string => `${n.toFixed(2)} $`;
@@ -54,6 +57,28 @@ function table(title: string, rec: Record<string, number>): string {
     .map(([k, v]) => `<tr><td>${esc(k)}</td><td>${v}</td></tr>`)
     .join('');
   return `<h2>${esc(title)}</h2>${rows ? `<table>${rows}</table>` : '<p>–</p>'}`;
+}
+
+/** Zeitpunkt in Schweizer Zeit, z. B. „28.11.2026, 20:15“. */
+const when = (iso: string): string =>
+  new Date(iso).toLocaleString('de-CH', {
+    timeZone: 'Europe/Zurich',
+    dateStyle: 'short',
+    timeStyle: 'short',
+  });
+
+function missSection(m: AdminView['misses']): string {
+  if (!m)
+    return '<h2>Fragen ohne Treffer</h2><p class="note">Protokoll abgeschaltet (MISS_LOG_DAYS=0).</p>';
+  const rows = m.entries
+    .map(
+      (e) =>
+        `<li><span class="note">${esc(when(e.at))} · ${esc(e.lang)} · ${esc(e.page ?? 'ohne Tool-Seite')}</span><br>${esc(e.q)}</li>`,
+    )
+    .join('');
+  return `<h2>Fragen ohne Treffer (${m.entries.length}, letzte ${m.days} Tage)</h2>
+<p class="note">Nur Fragetext, Sprache und Tool-Seite, ohne IP-Adresse und Verlauf. E-Mail-Adressen und lange Nummern sind unkenntlich gemacht. Einträge werden nach ${m.days} Tagen automatisch gelöscht.</p>
+${rows ? `<ul class="misses">${rows}</ul><button type="button" id="clear">Protokoll leeren</button> <span id="clearmsg" class="note" role="status"></span>` : '<p>–</p>'}`;
 }
 
 export function renderAdmin(v: AdminView, nonce: string): string {
@@ -78,6 +103,7 @@ table{border-collapse:collapse;width:100%}td{border-bottom:1px solid var(--line)
 label{display:block;margin:.6rem 0 .2rem}select,input{font:inherit;padding:.35rem;width:100%;max-width:420px}
 button{margin-top:1rem;font:inherit;padding:.45rem 1rem;background:var(--btn);color:var(--btnfg);border:0;border-radius:6px;cursor:pointer}
 .note{color:var(--muted)}.warn{color:#c2410c}
+.misses{list-style:none;padding:0;margin:0}.misses li{padding:.45rem 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
 </style></head><body>
 <h1>Chat-Assistent – Verwaltung</h1>
 ${warn}
@@ -94,7 +120,8 @@ ${warn}
 <tr><td>Tokens Cache gelesen / geschrieben</td><td>${s.tokens.cache_read} / ${s.tokens.cache_write}</td></tr>
 </table>
 ${table('Ergebnisse', s.results)}${table('Fehlerarten', s.errors)}${table('Tools', s.tools)}
-<p class="note">Wissensbasis: ${esc(v.kbVersion)}. Es werden keine Fragen oder Antworten gespeichert, nur diese Zähler.</p>
+${missSection(v.misses)}
+<p class="note">Wissensbasis: ${esc(v.kbVersion)}. Antworten werden nicht gespeichert. Fragen werden nur gespeichert, wenn die Wissensbasis nichts dazu enthält (Liste oben).</p>
 <script nonce="${nonce}">
 document.getElementById('f').addEventListener('submit', async (e) => {
   e.preventDefault();
@@ -106,6 +133,14 @@ document.getElementById('f').addEventListener('submit', async (e) => {
     body: JSON.stringify({ model: document.getElementById('model').value, budget_usd: Number(document.getElementById('budget').value) }),
   });
   msg.textContent = res.ok ? 'Gespeichert.' : 'Fehler beim Speichern (' + res.status + ').';
+});
+const clear = document.getElementById('clear');
+if (clear) clear.addEventListener('click', async () => {
+  const msg = document.getElementById('clearmsg');
+  const res = await fetch('${v.basePath}/admin/misses/clear', {
+    method: 'POST', credentials: 'same-origin', headers: { 'x-requested-with': 'fetch' },
+  });
+  if (res.ok) location.reload(); else msg.textContent = 'Fehler (' + res.status + ').';
 });
 </script>
 </body></html>`;

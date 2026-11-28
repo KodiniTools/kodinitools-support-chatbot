@@ -8,6 +8,7 @@ import { checkBasicAuth, hashPassword, verifyPassword } from '../src/chat/admin.
 import { AnswerGuard, findForbidden, sanitizeLinks } from '../src/chat/guard.js';
 import { createChatServer } from '../src/chat/http.js';
 import { detectLang } from '../src/chat/lang.js';
+import { maskPersonal, MAX_MISSES, MissLog } from '../src/chat/misses.js';
 import { ModelError, type ModelAdapter, type ModelRequest } from '../src/chat/model.js';
 import { buildUserMessage, escapeData } from '../src/chat/prompt.js';
 import { RateLimiter } from '../src/chat/ratelimit.js';
@@ -338,16 +339,19 @@ describe('HTTP', () => {
   let server: Server;
   let url = '';
   let state: StateStore;
+  let misses: MissLog;
   const hash = hashPassword('richtig-langes-passwort');
   const auth = `Basic ${Buffer.from('kodini:richtig-langes-passwort').toString('base64')}`;
 
   beforeAll(async () => {
     state = await StateStore.open(null, 25);
+    misses = await MissLog.open(null, 30);
     const service = new ChatService({
       index,
       state,
       adapter: new FakeModel(['Antwort ', 'aus Test.']),
       forbiddenTerms: [],
+      misses,
     });
     server = createChatServer({
       config: {
@@ -358,6 +362,7 @@ describe('HTTP', () => {
       },
       service,
       state,
+      misses,
       kbVersion: 't',
       modelAvailable: true,
       limiter: new RateLimiter(3, 100),
@@ -386,6 +391,33 @@ describe('HTTP', () => {
     expect(body).toContain('event: meta');
     expect(body).toContain('"text":"Antwort "');
     expect(body).toContain('event: done');
+  });
+
+  it('zeigt Fragen ohne Treffer auf der Admin-Seite und leert das Protokoll', async () => {
+    await (
+      await ask({ question: 'Wie backe ich <b>Apfelkuchen</b>?', page_tool: 'videokonverter' })
+    ).text();
+    const page = await (await fetch(`${url}/admin`, { headers: { authorization: auth } })).text();
+    expect(page).toContain('Fragen ohne Treffer (1, letzte 30 Tage)');
+    expect(page).toContain('Wie backe ich &#60;b&#62;Apfelkuchen&#60;/b&#62;?');
+    expect(page).not.toContain('<b>Apfelkuchen');
+
+    const clear = (headers: Record<string, string>) =>
+      fetch(`${url}/admin/misses/clear`, {
+        method: 'POST',
+        headers: { authorization: auth, ...headers },
+      });
+    expect((await clear({})).status).toBe(403);
+    expect(
+      (
+        await fetch(`${url}/admin/misses/clear`, {
+          method: 'POST',
+          headers: { 'x-requested-with': 'fetch' },
+        })
+      ).status,
+    ).toBe(401);
+    expect((await clear({ 'x-requested-with': 'fetch' })).status).toBe(200);
+    expect(misses.list()).toHaveLength(0);
   });
 
   it('lehnt zu lange Fragen, fremde Origins und zu viele Anfragen ab', async () => {
@@ -446,5 +478,78 @@ describe('Erfundene Links', () => {
     ]);
     const r = await run(model, 'Wann wird mein Video beim Videokonverter gelöscht?');
     expect(r.text).toBe('Siehe Kontakt oder [Formular](https://kodinitools.com/kontaktformular/).');
+  });
+});
+
+describe('Protokoll ohne Treffer', () => {
+  it('speichert nur Fragen ohne Treffer, ohne Verlauf', async () => {
+    const log = await MissLog.open(null, 30);
+    const state = await StateStore.open(null, 25);
+    const service = new ChatService({
+      index,
+      state,
+      adapter: new FakeModel(['Antwort.']),
+      forbiddenTerms: [],
+      misses: log,
+    });
+    const ask = (question: string) =>
+      service.handle(
+        { question, pageTool: 'videokonverter', history: [{ q: 'Vorherige Frage', a: 'Alt' }] },
+        () => undefined,
+        new AbortController().signal,
+      );
+    expect(await ask('Wann wird mein Video beim Videokonverter gelöscht?')).toBe('answer');
+    expect(await ask('Wie backe ich einen Apfelkuchen?')).toBe('none');
+    const entries = log.list();
+    expect(entries).toHaveLength(1);
+    expect(entries[0]).toMatchObject({
+      q: 'Wie backe ich einen Apfelkuchen?',
+      lang: 'de',
+      page: 'videokonverter',
+    });
+    expect(JSON.stringify(entries)).not.toContain('Vorherige Frage');
+  });
+
+  it('macht E-Mail-Adressen und lange Nummern unkenntlich', () => {
+    expect(maskPersonal('Ich bin max.muster@example.ch, Tel. +41 79 123 45 67, Datei 500 MB')).toBe(
+      'Ich bin [E-Mail], Tel. [Nummer], Datei 500 MB',
+    );
+    expect(maskPersonal('Bestellung 12345678 und Version 2.1')).toBe(
+      'Bestellung [Nummer] und Version 2.1',
+    );
+  });
+
+  it('löscht Einträge nach Ablauf, begrenzt die Menge und schreibt die Datei', async () => {
+    const file = path.join(await tmp(), 'misses.json');
+    let now = new Date('2026-11-01T10:00:00Z');
+    const log = await MissLog.open(file, 30, () => now);
+    log.add({ q: 'alt', lang: 'de', page: null });
+    now = new Date('2026-11-20T10:00:00Z');
+    log.add({ q: 'neu', lang: 'en', page: 'bildkonverter' });
+    await log.flush();
+    expect(JSON.parse(await readFile(file, 'utf8')).entries).toHaveLength(2);
+
+    now = new Date('2026-12-05T10:00:00Z');
+    const again = await MissLog.open(file, 30, () => now);
+    expect(again.list().map((e) => e.q)).toEqual(['neu']);
+    await again.flush();
+    expect(JSON.parse(await readFile(file, 'utf8')).entries).toHaveLength(1);
+
+    for (let i = 0; i < MAX_MISSES + 5; i++) again.add({ q: `f${i}`, lang: 'de', page: null });
+    expect(again.list()).toHaveLength(MAX_MISSES);
+    expect(again.list()[0]!.q).toBe(`f${MAX_MISSES + 4}`);
+  });
+
+  it('ist mit 0 Tagen abgeschaltet und leert eine vorhandene Datei', async () => {
+    const file = path.join(await tmp(), 'misses.json');
+    const on = await MissLog.open(file, 30);
+    on.add({ q: 'Frage', lang: 'de', page: null });
+    await on.flush();
+    const off = await MissLog.open(file, 0);
+    off.add({ q: 'noch eine', lang: 'de', page: null });
+    await off.flush();
+    expect(off.enabled).toBe(false);
+    expect(off.list()).toHaveLength(0);
+    expect(JSON.parse(await readFile(file, 'utf8')).entries).toHaveLength(0);
   });
 });

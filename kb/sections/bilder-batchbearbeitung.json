@@ -6,7 +6,7 @@
       "tool_id": "bilder-batchbearbeitung",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Viele Bilder auf einmal bearbeiten und speichern",
       "keywords": [
         "viele bilder",
@@ -39,14 +39,19 @@
           "path": "src/components/ExportSettingsModal.vue",
           "lines": "417-419"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "2c79c7ee058a96de3d546764ebce9306a2e947ea996a58428dc541ec1b268712",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.bedienung.exportieren.en",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Edit and save many images at once",
       "keywords": [
         "many images",
@@ -79,14 +84,19 @@
           "path": "src/components/ExportSettingsModal.vue",
           "lines": "417-419"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "f26122b6da1dc68f696884325612e83c8b59347c295b20ea603eb96a42c0df1f",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.technik.verarbeitung.de",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "de",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Batch Bildbearbeitung: Upload und Grenzen",
       "keywords": [
         "upload",
@@ -123,14 +133,19 @@
           "path": "src/lib/features/import-zip.ts",
           "lines": "10-11"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "42fe024bc132a6339d2b7fc8773050c85ac059096befface5c1359315380d16c",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.technik.verarbeitung.en",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "en",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Batch Image Editor: upload and limits",
       "keywords": [
         "upload",
@@ -167,7 +182,12 @@
           "path": "src/lib/features/import-zip.ts",
           "lines": "10-11"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "2d68653ab5546003c799f46422ed1ee5e382d53ac28357022463aca1a6713b0b",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     }
   ]
 }

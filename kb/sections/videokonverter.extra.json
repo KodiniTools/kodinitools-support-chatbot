@@ -6,7 +6,7 @@
       "tool_id": "videokonverter",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Mehrere Videos nacheinander umwandeln",
       "keywords": [
         "mehrere",
@@ -39,14 +39,19 @@
           "path": "frontend/app/index.html",
           "lines": "101"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "8a2f0d30d4e5044e01dba7ba39622b32a3457bb985960a7b11b35fa23630f2e2",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "videokonverter.bedienung.mehrere-videos.en",
       "tool_id": "videokonverter",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Convert several videos one after another",
       "keywords": [
         "several",
@@ -80,14 +85,19 @@
           "path": "frontend/app/index.html",
           "lines": "101"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "eacdbc11a085b8a10b89980bba7f9d04b82a641bf15996383da464ccea8e9319",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "videokonverter.fehler.meldungen.de",
       "tool_id": "videokonverter",
       "lang": "de",
       "topic": "fehler",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Fehlermeldungen im Videokonverter",
       "keywords": [
         "fehler",
@@ -121,14 +131,19 @@
           "commit": "ce1f3bf871",
           "path": "backend/src/routes/convert.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "1a26df5a72af161cb5d784791ec7e5abc6123dd8592bf362c7d26149b245633e",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "videokonverter.fehler.meldungen.en",
       "tool_id": "videokonverter",
       "lang": "en",
       "topic": "fehler",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Error messages in the Video Converter",
       "keywords": [
         "error",
@@ -162,7 +177,12 @@
           "commit": "ce1f3bf871",
           "path": "backend/src/routes/convert.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "aaf21ea8b47bcd872e15f7f1da8639a6758be3255b54e43b106df649d9a931ae",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     }
   ]
 }

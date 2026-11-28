@@ -6,7 +6,7 @@
       "tool_id": "startseite",
       "lang": "de",
       "topic": "ueberblick",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Was ist KodiniTools?",
       "keywords": [
         "kodinitools",
@@ -35,14 +35,19 @@
           "commit": "252ea346bf",
           "path": "src/content/toolCatalog.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "c96a2fe8a1177b761fa68b6c308f7250c2b7f9ecd985bc2dfe865e0dc39c2700",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "startseite.ueberblick.kodinitools.en",
       "tool_id": "startseite",
       "lang": "en",
       "topic": "ueberblick",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "What is KodiniTools?",
       "keywords": [
         "kodinitools",
@@ -71,14 +76,19 @@
           "commit": "252ea346bf",
           "path": "src/content/toolCatalog.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "29d6f47373e3f7f27406a83841fab9eb098309f5b8fc39909187bac9f4f15aea",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "startseite.technik.browser-oder-server.de",
       "tool_id": "startseite",
       "lang": "de",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Welche Tools arbeiten im Browser, welche auf dem Server?",
       "keywords": [
         "browser",
@@ -86,7 +96,13 @@
         "upload",
         "datenschutz",
         "hochgeladen",
-        "lokal"
+        "lokal",
+        "laufen",
+        "läuft",
+        "verarbeitung",
+        "verarbeitet",
+        "alle tools",
+        "übersicht"
       ],
       "public_url": "https://kodinitools.com/",
       "content": "Nur im Browser, ohne Upload: Audio-Normalizer, 19-Band EQ Pro, Interaktiver Audio-Equalizer, Wiedergabelisten-Generator, Musikplayer, Alarmtool, Fotocollage, Kodini Farbextraktor, Texteditor und PDF-Editor.\nTeils Browser, teils Server: Audio-Konverter (ab 20 MB Server), Audio-Schneider (Server-Modus nur für manche Formate), Audio-Visualizer (MP4-, GIF- und HQ-Export), Bildkonverter (Öffnen von TIFF, HEIC und RAW, Speichern als TIFF, HEIF, GIF und SVG) und Batch Bildbearbeitung (nur SVG-Export).\nAuf dem Server: MP3-Konverter, Wiedergabelisten-Konverter, Videokonverter und Favicon-Generator. Der Moderne Musikplayer streamt das KodiniTools Radio vom Server, die Bildergalerie liefert ihre Bilder vom Server.\nHochgeladene Dateien werden nach der Verarbeitung automatisch gelöscht; die genauen Fristen nenne ich Ihnen je Tool.",
@@ -102,14 +118,19 @@
           "commit": "252ea346bf",
           "path": "src/locales/de.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "f209cba6bcf1e2fb0d10ed545a51330cb583b315afb37a620683c16fae7182b1",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "startseite.technik.browser-oder-server.en",
       "tool_id": "startseite",
       "lang": "en",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Which tools work in the browser and which on the server?",
       "keywords": [
         "browser",
@@ -117,7 +138,13 @@
         "upload",
         "privacy",
         "uploaded",
-        "local"
+        "local",
+        "run",
+        "runs",
+        "processing",
+        "processed",
+        "all tools",
+        "overview"
       ],
       "public_url": "https://kodinitools.com/?lang=en",
       "content": "Browser only, no upload: Audio Normalizer, 19-Band EQ Pro, Interactive Audio Equalizer, Audio Playlist Generator, Music Player, Alarm Tool, Photo Collage, Kodini Color Extractor, Text Editor and PDF Editor.\nPartly browser, partly server: Audio Converter (server from 20 MB), Audio Cutter (server mode only for some formats), Audio Visualizer (MP4, GIF and HQ export), Image Converter (opening TIFF, HEIC and RAW, saving as TIFF, HEIF, GIF and SVG) and Batch Image Editor (SVG export only).\nOn the server: MP3 Converter, Playlist to WebM Converter, Video Converter and Favicon Generator. The Modern Music Player streams KodiniTools Radio from the server, and the gallery serves its images from the server.\nUploaded files are deleted automatically after processing; I can tell you the exact times per tool.",
@@ -133,7 +160,12 @@
           "commit": "252ea346bf",
           "path": "src/locales/de.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "08f49a09108460eda30474c282d278333bf8671eb2fe2c46d483fbcbfdb973c2",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     }
   ]
 }

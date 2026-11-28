@@ -6,7 +6,7 @@
       "tool_id": "ultimativer-musikplayer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Eigene Musik im Musikplayer abspielen",
       "keywords": [
         "abspielen",
@@ -31,14 +31,19 @@
           "commit": "a395d07b33",
           "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "afd27ab58eb396289a4e9b17fbc7322a567a636b62a6754e3f8a516596c3be80",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "ultimativer-musikplayer.bedienung.abspielen.en",
       "tool_id": "ultimativer-musikplayer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Play your own music in the Music Player",
       "keywords": [
         "play",
@@ -63,14 +68,19 @@
           "commit": "a395d07b33",
           "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "da5cf593e9d80a606c20db2c50047a28aa0bf1e8dcf3b9a08badd10b0c457b91",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "ultimativer-musikplayer.technik.verarbeitung.de",
       "tool_id": "ultimativer-musikplayer",
       "lang": "de",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Musikplayer: Werden meine Dateien hochgeladen?",
       "keywords": [
         "upload",
@@ -95,14 +105,19 @@
           "path": "src/components/vue/ultimativer-musikplayer/AudioUploader.vue",
           "lines": "42"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "a93197fdc8b34c0e6ce1dc65794ebe99210313b62a26310145e93ab62614171f",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "ultimativer-musikplayer.technik.verarbeitung.en",
       "tool_id": "ultimativer-musikplayer",
       "lang": "en",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Music Player: are my files uploaded?",
       "keywords": [
         "upload",
@@ -127,7 +142,12 @@
           "path": "src/components/vue/ultimativer-musikplayer/AudioUploader.vue",
           "lines": "42"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "a4677838626ff27845348eebd7448b1f7c5b82dca2ae37a0068262146090035e",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     }
   ]
 }

@@ -2,7 +2,8 @@
   "schema_version": 1,
   "questions": [
     { "q": "Ist KodiniTools wirklich kostenlos?", "lang": "de", "expect": "answer", "tool": "startseite" },
-    { "q": "Welche Tools laufen im Browser und welche auf dem Server?", "lang": "de", "expect": "answer", "tool": "startseite" },
+    { "q": "Welche Tools laufen im Browser und welche auf dem Server?", "lang": "de", "expect": "answer", "tool": "startseite", "hit": "startseite.technik.browser-oder-server.de" },
+    { "q": "Which tools run in the browser and which on the server?", "lang": "en", "expect": "answer", "tool": "startseite", "hit": "startseite.technik.browser-oder-server.en" },
     { "q": "Wie groß darf ein Video beim Videokonverter sein?", "lang": "de", "expect": "answer", "tool": "videokonverter", "hit": "videokonverter.technik.verarbeitung" },
     { "q": "Wann wird mein Video gelöscht?", "lang": "de", "page": "videokonverter", "expect": "answer", "tool": "videokonverter", "hit": "videokonverter.technik.verarbeitung" },
     { "q": "Was bedeutet Datei zu groß?", "lang": "de", "page": "videokonverter", "expect": "answer", "tool": "videokonverter", "hit": "videokonverter.fehler.meldungen" },

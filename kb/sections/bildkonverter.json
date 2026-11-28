@@ -6,7 +6,7 @@
       "tool_id": "bildkonverter",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Ein Bild in ein anderes Format umwandeln",
       "keywords": [
         "bild",
@@ -34,14 +34,19 @@
           "path": "src/i18n/en.ts",
           "lines": "32,219"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "ca6ebc16acc7ae47a4c0fca2acb71e219f988ab5b907bc66254cf348c4ddafdb",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "bildkonverter.bedienung.umwandeln.en",
       "tool_id": "bildkonverter",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Convert an image to another format",
       "keywords": [
         "image",
@@ -68,14 +73,19 @@
           "path": "src/i18n/en.ts",
           "lines": "32,219"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "02ec85ff5d474c4ddbeaa23ffc317dc98392865428c40d156039fc26392012af",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "bildkonverter.technik.verarbeitung.de",
       "tool_id": "bildkonverter",
       "lang": "de",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Bildkonverter: Welche Formate werden hochgeladen?",
       "keywords": [
         "upload",
@@ -118,14 +128,19 @@
           "path": "src/utils/exportUtils.ts",
           "lines": "339,362,384,476"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "74ffc29a71ded7ad0ecd04e2930268e963d922d04efb2de3794fd35669f8a663",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "bildkonverter.technik.verarbeitung.en",
       "tool_id": "bildkonverter",
       "lang": "en",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Image Converter: which formats are uploaded?",
       "keywords": [
         "upload",
@@ -168,7 +183,12 @@
           "path": "src/utils/exportUtils.ts",
           "lines": "339,362,384,476"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "1453b8ab748eef5b5b035085ff8446ee43a316fd80788ae1c5b207f68f497227",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     }
   ]
 }

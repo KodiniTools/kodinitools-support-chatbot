@@ -6,7 +6,7 @@
       "tool_id": "mp3-konverter",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Funktionen des MP3-Konverters",
       "keywords": [
         "funktionen",
@@ -43,14 +43,19 @@
           "path": "src/stores/converter.js",
           "lines": "395-430"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "6c3db46510154911c7c86d3eba28d1415d2b6760598fb72c4e5019979347c721",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "mp3-konverter.bedienung.funktionen.en",
       "tool_id": "mp3-konverter",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "MP3 Converter features",
       "keywords": [
         "features",
@@ -87,14 +92,19 @@
           "path": "src/stores/converter.js",
           "lines": "395-430"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "52fdbc632809dbdf615f0555cad87a35b2bba12d9f73cf97e33ebf9d4c566c31",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "mp3-konverter.fehler.meldungen.de",
       "tool_id": "mp3-konverter",
       "lang": "de",
       "topic": "fehler",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Fehlermeldungen im MP3-Konverter",
       "keywords": [
         "fehler",
@@ -125,14 +135,19 @@
           "path": "backend/server.js",
           "lines": "40-55,236-242"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "771f44fb40523fdf2dc14f1b891350dd0d8899d78634cf05e98afb04325648a0",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "mp3-konverter.fehler.meldungen.en",
       "tool_id": "mp3-konverter",
       "lang": "en",
       "topic": "fehler",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Error messages in the MP3 Converter",
       "keywords": [
         "error",
@@ -163,7 +178,12 @@
           "path": "backend/server.js",
           "lines": "40-55,236-242"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "10d9f0746605c313338ad98db9469a1dfb2438dc6a1f1a939917b8f808a568c5",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     }
   ]
 }

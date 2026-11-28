@@ -6,7 +6,7 @@
       "tool_id": "playlist-generator",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Eine Wiedergabeliste (zum Beispiel M3U) erstellen",
       "keywords": [
         "wiedergabeliste",
@@ -43,14 +43,19 @@
           "path": "src/stores/playlist.ts",
           "lines": "23-35,100"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "7c344dc587733e0961d49d5d009e1164c6de780abea5d9c26b53e71648107cd4",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "playlist-generator.bedienung.erstellen.en",
       "tool_id": "playlist-generator",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Create a playlist (for example M3U)",
       "keywords": [
         "playlist",
@@ -86,14 +91,19 @@
           "path": "src/stores/playlist.ts",
           "lines": "23-35,100"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "9c660ed71c4e7d0819ddffce2258b779e101b5bfd7f440c21044f56647a004a3",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "playlist-generator.technik.formate.de",
       "tool_id": "playlist-generator",
       "lang": "de",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Wiedergabelisten-Generator: Formate und Datenschutz",
       "keywords": [
         "formate",
@@ -116,14 +126,19 @@
           "path": "src/stores/playlist.ts",
           "lines": "23-35,437-447"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "a4c475eb640c2e0ee5ba1fc465ff849aa2d5e9b22e62e0c9dda232927ec66e51",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "playlist-generator.technik.formate.en",
       "tool_id": "playlist-generator",
       "lang": "en",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Audio Playlist Generator: formats and privacy",
       "keywords": [
         "formats",
@@ -146,7 +161,12 @@
           "path": "src/stores/playlist.ts",
           "lines": "23-35,437-447"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "fafcd8c82a3d5a1e21838a74930fcc18e150dee099ce357e9c6c482e36e604a4",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     }
   ]
 }

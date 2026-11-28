@@ -6,7 +6,7 @@
       "tool_id": "equalizer-19",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Mit dem 19-Band EQ Pro bearbeiten und das Ergebnis speichern",
       "keywords": [
         "equalizer",
@@ -39,14 +39,19 @@
           "path": "src/utils/offlineRender.ts",
           "lines": "13"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "d673a19063871b89bdbcd60aa4b030203407ff7d1b9fea967dcafbfa5dc5c5fe",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "equalizer-19.bedienung.aufnehmen-exportieren.en",
       "tool_id": "equalizer-19",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Edit with the 19-Band EQ Pro and save the result",
       "keywords": [
         "equalizer",
@@ -79,14 +84,19 @@
           "path": "src/utils/offlineRender.ts",
           "lines": "13"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "dac0d967c47cbde6aa1fa6c2117e63bf2b5a1fe6944d5148ae4ef9752804fd87",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "equalizer-19.technik.verarbeitung.de",
       "tool_id": "equalizer-19",
       "lang": "de",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Arbeitet der 19-Band EQ Pro im Browser?",
       "keywords": [
         "browser",
@@ -119,14 +129,19 @@
           "commit": "3b0da9904e",
           "path": "src/i18n/de.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "b2a2df0ee50490ed512d30faea36ab432ca4e42719aa6aac0933d88a6aadd591",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "equalizer-19.technik.verarbeitung.en",
       "tool_id": "equalizer-19",
       "lang": "en",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Does the 19-Band EQ Pro run in the browser?",
       "keywords": [
         "browser",
@@ -159,7 +174,12 @@
           "commit": "3b0da9904e",
           "path": "src/i18n/de.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "f3a0fa54993016c76e3ba06f11ee806288bbfd1990c90f3951a0cc967b759914",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     }
   ]
 }

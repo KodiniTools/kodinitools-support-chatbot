@@ -6,7 +6,7 @@
       "tool_id": "playliste-konverter",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Mehrere Audiodateien zu einer Datei zusammenfügen",
       "keywords": [
         "zusammenfügen",
@@ -39,14 +39,19 @@
           "path": "src/stores/converter.ts",
           "lines": "73-74"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "c66526161f1647d56f49073039664d5fae1cd766fc1d7980616e1a3e9cdc190e",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "playliste-konverter.bedienung.zusammenfuegen.en",
       "tool_id": "playliste-konverter",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Join several audio files into one file",
       "keywords": [
         "join",
@@ -80,14 +85,19 @@
           "path": "src/stores/converter.ts",
           "lines": "73-74"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "cf15ffd5a4613b083f889cde6fa5dc11fbcd50d2633709ae83fb3da1e24190a5",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "playliste-konverter.technik.verarbeitung.de",
       "tool_id": "playliste-konverter",
       "lang": "de",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Wiedergabelisten-Konverter: Upload, Grenzen und Löschung",
       "keywords": [
         "upload",
@@ -127,14 +137,19 @@
           "path": "index.html",
           "lines": "227,348"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "ab724e88ced53839c6f9808c41620888afb89eba984a0249b35bf828b6ba18ed",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "playliste-konverter.technik.verarbeitung.en",
       "tool_id": "playliste-konverter",
       "lang": "en",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Playlist to WebM Converter: upload, limits and deletion",
       "keywords": [
         "upload",
@@ -174,7 +189,12 @@
           "path": "index.html",
           "lines": "227,348"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "1f379656937ada0fdfd583fadbd804a49c37a66257dc3ed8917e694a58ecebe6",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     }
   ]
 }

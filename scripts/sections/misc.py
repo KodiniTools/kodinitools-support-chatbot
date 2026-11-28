@@ -251,12 +251,12 @@ Many tools work right in your browser. Some process files on the KodiniTools ser
 You will find all tools in the overview on the home page.'''),
   prov(H,'src/locales/de.json','src/locales/en.json','src/content/toolCatalog.ts'))
  + sec('startseite','technik','browser-oder-server','/',
-  ('Welche Tools arbeiten im Browser, welche auf dem Server?', ['browser','server','upload','datenschutz','hochgeladen','lokal'],
+  ('Welche Tools arbeiten im Browser, welche auf dem Server?', ['browser','server','upload','datenschutz','hochgeladen','lokal','laufen','läuft','verarbeitung','verarbeitet','alle tools','übersicht'],
    '''Nur im Browser, ohne Upload: Audio-Normalizer, 19-Band EQ Pro, Interaktiver Audio-Equalizer, Wiedergabelisten-Generator, Musikplayer, Alarmtool, Fotocollage, Kodini Farbextraktor, Texteditor und PDF-Editor.
 Teils Browser, teils Server: Audio-Konverter (ab 20 MB Server), Audio-Schneider (Server-Modus nur für manche Formate), Audio-Visualizer (MP4-, GIF- und HQ-Export), Bildkonverter (Öffnen von TIFF, HEIC und RAW, Speichern als TIFF, HEIF, GIF und SVG) und Batch Bildbearbeitung (nur SVG-Export).
 Auf dem Server: MP3-Konverter, Wiedergabelisten-Konverter, Videokonverter und Favicon-Generator. Der Moderne Musikplayer streamt das KodiniTools Radio vom Server, die Bildergalerie liefert ihre Bilder vom Server.
 Hochgeladene Dateien werden nach der Verarbeitung automatisch gelöscht; die genauen Fristen nenne ich Ihnen je Tool.'''),
-  ('Which tools work in the browser and which on the server?', ['browser','server','upload','privacy','uploaded','local'],
+  ('Which tools work in the browser and which on the server?', ['browser','server','upload','privacy','uploaded','local','run','runs','processing','processed','all tools','overview'],
    '''Browser only, no upload: Audio Normalizer, 19-Band EQ Pro, Interactive Audio Equalizer, Audio Playlist Generator, Music Player, Alarm Tool, Photo Collage, Kodini Color Extractor, Text Editor and PDF Editor.
 Partly browser, partly server: Audio Converter (server from 20 MB), Audio Cutter (server mode only for some formats), Audio Visualizer (MP4, GIF and HQ export), Image Converter (opening TIFF, HEIC and RAW, saving as TIFF, HEIF, GIF and SVG) and Batch Image Editor (SVG export only).
 On the server: MP3 Converter, Playlist to WebM Converter, Video Converter and Favicon Generator. The Modern Music Player streams KodiniTools Radio from the server, and the gallery serves its images from the server.

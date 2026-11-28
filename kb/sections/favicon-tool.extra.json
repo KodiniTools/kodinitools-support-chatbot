@@ -6,7 +6,7 @@
       "tool_id": "favicon-tool",
       "lang": "de",
       "topic": "ueberblick",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Favicon-Generator: Formate, Größen und Paketinhalt",
       "keywords": [
         "favicon",
@@ -38,14 +38,19 @@
           "path": "favicon_core.py",
           "lines": "18-20"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "28130a961af507e5e54c10a8f99683d2dd53c73656a7ff82101bd23001631a58",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "favicon-tool.ueberblick.formate.en",
       "tool_id": "favicon-tool",
       "lang": "en",
       "topic": "ueberblick",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Favicon Generator: formats, sizes and package contents",
       "keywords": [
         "favicon",
@@ -77,14 +82,19 @@
           "path": "favicon_core.py",
           "lines": "18-20"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "732c8cc572c888505a982444619ac690121f92742a4f8ea82501089c138e2500",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "favicon-tool.bedienung.text-emoji.de",
       "tool_id": "favicon-tool",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Ein Favicon aus Text oder Emoji erstellen und prüfen",
       "keywords": [
         "favicon",
@@ -109,14 +119,19 @@
           "commit": "f33378e28e",
           "path": "src/locales/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "4c1e3455dc45072a90341fe32ff2cca073c05341b7205dbacd413265ff20a299",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "favicon-tool.bedienung.text-emoji.en",
       "tool_id": "favicon-tool",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Create and check a favicon from text or an emoji",
       "keywords": [
         "favicon",
@@ -141,14 +156,19 @@
           "commit": "f33378e28e",
           "path": "src/locales/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "ee1d9db949d660569828b71149cb17d9cc59ec42564ff3cc3a3065e89f5ba05e",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "favicon-tool.fehler.meldungen.de",
       "tool_id": "favicon-tool",
       "lang": "de",
       "topic": "fehler",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Fehlermeldungen im Favicon-Generator",
       "keywords": [
         "fehler",
@@ -174,14 +194,19 @@
           "commit": "f33378e28e",
           "path": "src/locales/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "f7dc89506c489f438bd354b388b97371dca7fc6f2d98e12d7273523a1ca52cda",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "favicon-tool.fehler.meldungen.en",
       "tool_id": "favicon-tool",
       "lang": "en",
       "topic": "fehler",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Error messages in the Favicon Generator",
       "keywords": [
         "error",
@@ -207,7 +232,12 @@
           "commit": "f33378e28e",
           "path": "src/locales/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "2a9fedab9012a2a010ee6acae823549a1dd02c5ffb3f014118cfcad7689d03d2",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     }
   ]
 }

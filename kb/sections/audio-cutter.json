@@ -6,7 +6,7 @@
       "tool_id": "audio-cutter",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Einen Teil einer Audiodatei ausschneiden",
       "keywords": [
         "schneiden",
@@ -31,14 +31,19 @@
           "commit": "bed9af2e28",
           "path": "src/i18n/locales/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "6254279bf58bcfefdd98431ed9f3a9a1a27d92f067aa9f02c5131b50ef470fa2",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "audio-cutter.bedienung.schneiden.en",
       "tool_id": "audio-cutter",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Cut a part out of an audio file",
       "keywords": [
         "cut",
@@ -62,14 +67,19 @@
           "commit": "bed9af2e28",
           "path": "src/i18n/locales/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "8036e7e892dd062119626b60c3a9481fbce0d98e762c54e0e472104397e9f596",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "audio-cutter.technik.verarbeitung.de",
       "tool_id": "audio-cutter",
       "lang": "de",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Wird beim Audio-Schneider etwas hochgeladen? Welche Formate?",
       "keywords": [
         "upload",
@@ -112,14 +122,19 @@
           "commit": "bed9af2e28",
           "path": "README.md"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "3214a61728db7c1416be9935cf94c349217e8cb7d849d7e05aa8e23e67a78a47",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "audio-cutter.technik.verarbeitung.en",
       "tool_id": "audio-cutter",
       "lang": "en",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Does the Audio Cutter upload anything? Which formats?",
       "keywords": [
         "upload",
@@ -162,7 +177,12 @@
           "commit": "bed9af2e28",
           "path": "README.md"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "1a5cb45062bec2abbb05197336987f0aaed6c9ccb36b8bd038f89b02aac5758a",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     }
   ]
 }

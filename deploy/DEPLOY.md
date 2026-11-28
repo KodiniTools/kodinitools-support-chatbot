@@ -1,0 +1,115 @@
+# Chat-Server auf dem VPS einrichten
+
+Für das Web-Terminal des Hostinger-VPS (Ubuntu). Jeder Block lässt sich so, wie er ist, kopieren und einfügen.
+Annahmen (in Schritt 0 geprüft):
+
+- Repository-Verzeichnis: `/var/www/kodini-chat`
+- Webroot der Website: `/var/www/kodinitools.com`
+- Der Chat-Server läuft auf Port 8795 und ist nur lokal erreichbar. NGINX leitet `/chat-api/` dorthin weiter.
+
+## 0. Prüfen
+
+```bash
+node -v; npm -v; pm2 -v; nginx -v
+ss -ltnp | grep -E ':8795\b' || echo "Port 8795 frei"
+grep -rlE "server_name[^;]*kodinitools\.com" /etc/nginx/sites-enabled/ /etc/nginx/conf.d/ 2>/dev/null
+grep -rhE "^\s*root " /etc/nginx/sites-enabled/ 2>/dev/null | sort -u
+```
+
+Voraussetzung: Node **22.13 oder neuer**. Bei einer älteren Version erst klären, wie die anderen Tools Node nutzen, und nicht einfach aktualisieren.
+
+## 1. Code holen und Wissensbasis exportieren
+
+```bash
+cd /var/www
+git clone https://github.com/KodiniTools/kodinitools-support-chatbot.git kodini-chat
+cd kodini-chat
+npm ci --omit=dev
+npm run kb:export
+```
+
+`kb:export` übernimmt nur freigegebene Abschnitte und meldet die Anzahl. Steht dort 0 Abschnitte, ist die Wissensbasis noch nicht freigegeben.
+
+## 2. Einstellungen (.env)
+
+Admin-Passwort festlegen. Die Eingabe bleibt unsichtbar. Ausgegeben wird der Hash für `ADMIN_PASSWORD_HASH`:
+
+```bash
+read -s -p "Admin-Passwort: " P; echo; printf '%s' "$P" | npm run --silent chat:admin-hash; unset P
+```
+
+```bash
+cp .env.example .env
+chmod 600 .env
+nano .env
+```
+
+In `nano` diese Werte setzen, dann mit Strg+O speichern und mit Strg+X schließen:
+
+- `ANTHROPIC_API_KEY=` der Schlüssel aus der Anthropic Console
+- `ADMIN_PASSWORD_HASH=` die Ausgabe von oben (beginnt mit `scrypt$`)
+- `TRUST_PROXY=true`
+
+Die übrigen Werte bleiben wie sie sind.
+
+## 3. Starten mit PM2
+
+```bash
+pm2 start deploy/ecosystem.config.cjs
+pm2 save
+curl -s http://127.0.0.1:8795/chat-api/health; echo
+```
+
+Erwartet wird `{"ok":true,"kb":"…"}`. Bei einem Fehler zeigt `pm2 logs kodini-chat --lines 30` die Ursache.
+
+## 4. Widget-Datei ausliefern
+
+```bash
+mkdir -p /var/www/kodinitools.com/chat-widget
+cp widget/kodini-chat.js /var/www/kodinitools.com/chat-widget/
+```
+
+## 5. NGINX
+
+Die Datei aus Schritt 0 öffnen, also den `server`-Block von kodinitools.com mit `listen 443`:
+
+```bash
+nano /etc/nginx/sites-enabled/<datei-aus-schritt-0>
+```
+
+Innerhalb dieses `server { … }`-Blocks, zum Beispiel direkt unter `server_name`, diese Zeile einfügen:
+
+```nginx
+include /var/www/kodini-chat/deploy/nginx-chat-api.conf;
+```
+
+Danach prüfen und neu laden. Bei einem Fehler in `nginx -t` nicht neu laden:
+
+```bash
+nginx -t && systemctl reload nginx
+curl -s https://kodinitools.com/chat-api/health; echo
+curl -sI https://kodinitools.com/chat-widget/kodini-chat.js | head -1
+```
+
+Die Admin-Seite liegt dann unter `https://kodinitools.com/chat-api/admin` mit dem Nutzer `kodini`.
+
+Sichtbar wird der Chat erst, wenn das Skript im globalen Partial eingebunden ist. Das ist ein eigener Schritt.
+
+## Aktualisieren
+
+```bash
+cd /var/www/kodini-chat
+git pull
+npm ci --omit=dev
+npm run kb:export -- --out out/kb.new.sqlite && mv out/kb.new.sqlite out/kb.sqlite
+pm2 reload kodini-chat
+cp widget/kodini-chat.js /var/www/kodinitools.com/chat-widget/
+```
+
+## Zurücknehmen
+
+```bash
+pm2 delete kodini-chat && pm2 save
+```
+
+Danach die `include`-Zeile in NGINX entfernen und `nginx -t && systemctl reload nginx` ausführen.

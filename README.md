@@ -77,7 +77,7 @@ Ohne `ANTHROPIC_API_KEY` läuft der Server im Vorschaumodus: Er gibt die gefunde
 
 - `POST /chat-api/chat` mit `{ "question": "…", "lang": "de", "page_tool": "videokonverter", "history": [{ "q": "…", "a": "…" }] }`. Antwort als Server-Sent Events: `meta` (Ergebnisart, Tool mit Verarbeitungsort, Quellen), `delta` (Textteil), `replace` (Antwort ersetzen, z. B. nach Prüfungstreffer oder Fehler), `done`. Der Verlauf liegt nur im Browser (sessionStorage) und wird als Daten mitgeschickt.
 - `GET /chat-api/health`
-- `GET /chat-api/admin` (Basic Auth, Nutzer `kodini`): Modellwahl Opus/Sonnet/Haiku, Monatsbudget, Zähler des Monats.
+- `GET /chat-api/admin` (Basic Auth, Nutzer `kodini`): Modellwahl Opus/Sonnet/Haiku, Monatsbudget, Zähler des Monats, Fragen ohne Treffer mit Knopf „Protokoll leeren“ (`POST /chat-api/admin/misses/clear`).
 
 **Ablauf je Frage**
 
@@ -86,7 +86,8 @@ Ohne `ANTHROPIC_API_KEY` läuft der Server im Vorschaumodus: Er gibt die gefunde
 3. Budget: Die geschätzten Kosten werden vor dem Aufruf reserviert. Reicht das Monatsbudget (Standard 25 $) nicht, kommt eine Hinweisantwort mit Startseite und Kontaktformular.
 4. Modell (Standard Claude Sonnet 5.5, auf der Admin-Seite umstellbar, `effort: low`, Zeitlimit 20 s): fester, zwischengespeicherter Systemtext; Tool-Angaben, Abschnitte, Verlauf und Frage stehen als gekennzeichnete Daten in der Nachricht.
 5. Antwortprüfung beim Streamen: Text geht nur bis zur letzten Wortgrenze raus. Links zu anderen Domains als kodinitools.com werden entfernt. Gesperrte Begriffe aus dem Manifest und interne Details (Ports, Pfade, Infrastruktur, Zugangsdaten, E-Mail) brechen die Antwort ab und ersetzen sie.
-6. Zähler: Fragen, Ergebnisart, Tool, Fehlerart, Tokens, Kosten je Monat in `STATE_FILE`. Fragen und Antworten werden nicht gespeichert.
+6. Zähler: Fragen, Ergebnisart, Tool, Fehlerart, Tokens, Kosten je Monat in `STATE_FILE`. Antworten werden nicht gespeichert.
+7. Fragen ohne Treffer: Fragetext, Sprache, Tool-Seite und Zeit in `MISS_LOG_FILE`, ohne IP-Adresse und Verlauf. E-Mail-Adressen und Ziffernfolgen ab 6 Stellen werden vorher unkenntlich gemacht. Löschung nach `MISS_LOG_DAYS` Tagen (Standard 30, stündliche Prüfung), höchstens 2.000 Einträge. Gehört in die Datenschutzerklärung.
 
 ## Regeln für Besuchertexte
 
@@ -95,3 +96,22 @@ Ohne `ANTHROPIC_API_KEY` läuft der Server im Vorschaumodus: Er gibt die gefunde
 - Je Tool transparent: was im Browser, was auf dem Server passiert.
 - Nie: Video-Cutter, private PDF-Editor-Variante, Admin-Funktionen, Ports, Pfade, Konfiguration, Zugangsdaten, Repo-Links, externe Links.
 - Importierte FAQ- und Blog-Texte bleiben im Wortlaut der Quelle (teils „du“). Sie dienen dem Bot als Wissen; seine Antworten formuliert er selbst in der Sie-Form.
+
+## Betrieb auf dem Server
+
+Einrichtung, Aktualisierung und Rücknahme auf dem VPS: [deploy/DEPLOY.md](deploy/DEPLOY.md) (PM2-Konfiguration `deploy/ecosystem.config.cjs`, NGINX-Ausschnitt `deploy/nginx-chat-api.conf`).
+
+## Widget (widget/)
+
+`widget/kodini-chat.js` ist ein einzelnes Skript ohne Build und ohne Abhängigkeiten (Web Component mit Shadow DOM). Einbindung später über das globale Partial, nur mit Freigabe:
+
+```html
+<script
+  src="/chat-widget/kodini-chat.js"
+  data-api="/chat-api"
+  data-tool="videokonverter"
+  defer
+></script>
+```
+
+Vorschau ohne Server: `npx tsx scripts/build-widget-preview.ts <chat-eval-bericht.md …>` erzeugt `widget/preview/vorschau.html` aus `widget/preview/template.html`. Die aufgezeichneten Antworten laufen dabei durch den echten Chat-Dienst (Tool-Angaben, Quellen, Antwortprüfung).

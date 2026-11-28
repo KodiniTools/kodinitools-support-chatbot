@@ -6,7 +6,7 @@
       "tool_id": "interaktiver-audioequalizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Musik mit dem Interaktiven Audio-Equalizer anhören",
       "keywords": [
         "equalizer",
@@ -36,14 +36,19 @@
           "commit": "51b33f1096",
           "path": "src/stores/presets.js"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "4f9bdafc1e5f45d3f786ff28e1600da5fdf4e9a1a0153f736ed90da1e4382d99",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "interaktiver-audioequalizer.bedienung.anhoeren.en",
       "tool_id": "interaktiver-audioequalizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Listen to music with the Interactive Audio Equalizer",
       "keywords": [
         "equalizer",
@@ -73,14 +78,19 @@
           "commit": "51b33f1096",
           "path": "src/stores/presets.js"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "1eb86a70f3098caf3d480ab4012e0781824ee24555ad1d12e55f499df3444cff",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "interaktiver-audioequalizer.technik.verarbeitung.de",
       "tool_id": "interaktiver-audioequalizer",
       "lang": "de",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Interaktiver Audio-Equalizer: Upload, Export und Unterschied zum 19-Band EQ Pro",
       "keywords": [
         "upload",
@@ -106,14 +116,19 @@
           "path": "src/composables/useAudioEqualizer.js",
           "lines": "15-31"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "f0422d31929bece6d50df246190c8209e47b341c78106579f4b6c014a7105a69",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "interaktiver-audioequalizer.technik.verarbeitung.en",
       "tool_id": "interaktiver-audioequalizer",
       "lang": "en",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Interactive Audio Equalizer: upload, export and difference to the 19-Band EQ Pro",
       "keywords": [
         "upload",
@@ -139,7 +154,12 @@
           "path": "src/composables/useAudioEqualizer.js",
           "lines": "15-31"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "09f976b9b357ff4e949d540d5eb69c7b4d0e4066622c78d47875ac85f36e8068",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     }
   ]
 }
