@@ -309,7 +309,7 @@
               if (data) {
                 try {
                   onEvent(JSON.parse(data));
-                } catch (e) {
+                } catch {
                   /* unvollständiges Ereignis ignorieren */
                 }
               }
@@ -328,14 +328,14 @@
     try {
       var v = JSON.parse(sessionStorage.getItem(STORE_KEY) || 'null');
       return v && Array.isArray(v.turns) ? v : { turns: [], open: false };
-    } catch (e) {
+    } catch {
       return { turns: [], open: false };
     }
   }
   function save(state) {
     try {
       sessionStorage.setItem(STORE_KEY, JSON.stringify({ turns: state.turns.slice(-20), open: state.open }));
-    } catch (e) {
+    } catch {
       /* Speicher nicht verfügbar: Verlauf gilt nur bis zum Neuladen */
     }
   }
@@ -458,7 +458,7 @@
     if (a === 'de' || a === 'en') return a;
     try {
       if (new URLSearchParams(location.search).get('lang') === 'en') return 'en';
-    } catch (e) {
+    } catch {
       /* ohne URL-Zugriff weiter mit html lang */
     }
     return /^en/i.test(document.documentElement.lang || '') ? 'en' : 'de';

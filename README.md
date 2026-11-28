@@ -101,7 +101,12 @@ Ohne `ANTHROPIC_API_KEY` läuft der Server im Vorschaumodus: Er gibt die gefunde
 `widget/kodini-chat.js` ist ein einzelnes Skript ohne Build und ohne Abhängigkeiten (Web Component mit Shadow DOM). Einbindung später über das globale Partial, nur mit Freigabe:
 
 ```html
-<script src="/chat-widget/kodini-chat.js" data-api="/chat-api" data-tool="videokonverter" defer></script>
+<script
+  src="/chat-widget/kodini-chat.js"
+  data-api="/chat-api"
+  data-tool="videokonverter"
+  defer
+></script>
 ```
 
 Vorschau ohne Server: `npx tsx scripts/build-widget-preview.ts <chat-eval-bericht.md …>` erzeugt `widget/preview/vorschau.html` aus `widget/preview/template.html`. Die aufgezeichneten Antworten laufen dabei durch den echten Chat-Dienst (Tool-Angaben, Quellen, Antwortprüfung).
