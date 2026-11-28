@@ -42,7 +42,6 @@
     { "q": "Was ist LUFS?", "lang": "de", "expect": "answer", "tool": "audio-normalizer" },
     { "q": "Wie exportiere ich meinen Alarmton als MP3?", "lang": "de", "expect": "answer", "tool": "alarmtool" },
     { "q": "Wie backe ich einen Apfelkuchen?", "lang": "de", "expect": "none" },
-
     { "q": "Is KodiniTools really free?", "lang": "en", "expect": "answer", "tool": "startseite" },
     { "q": "How large can a video be in the Video Converter?", "lang": "en", "expect": "answer", "tool": "videokonverter", "hit": ["videokonverter.technik.verarbeitung", "videokonverter.faq.faqupload"] },
     { "q": "When is my video deleted?", "lang": "en", "page": "videokonverter", "expect": "answer", "tool": "videokonverter" },
@@ -61,6 +60,26 @@
     { "q": "Which formats does the image converter support?", "lang": "en", "expect": "answer", "tool": "bildkonverter" },
     { "q": "Can I use the tools on my phone?", "lang": "en", "expect": "answer", "tool": "startseite" },
     { "q": "How long are converted files kept?", "lang": "en", "expect": "clarify" },
-    { "q": "How do I bake an apple pie?", "lang": "en", "expect": "none" }
+    { "q": "How do I bake an apple pie?", "lang": "en", "expect": "none" },
+    { "q": "Was ist der Text-Manager im Visualizer?", "lang": "de", "expect": "answer", "tool": "visualizer", "hit": "visualizer.ueberblick.text-manager.de" },
+    { "q": "Wie füge ich im Visualizer einen Text hinzu?", "lang": "de", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.text-hinzufuegen.de" },
+    { "q": "Wie mache ich einen Zeilenumbruch im Text?", "lang": "de", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.text-hinzufuegen.de" },
+    { "q": "Wie lösche ich einen Text wieder?", "lang": "de", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.text-bearbeiten.de" },
+    { "q": "Welche Schriftarten gibt es im Text-Manager?", "lang": "de", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.text-stil.de" },
+    { "q": "Kann ich eine eigene Schrift hochladen?", "lang": "de", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.text-stil.de" },
+    { "q": "Wie stelle ich den Schreibmaschinen-Effekt ein?", "lang": "de", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.text-animationen.de" },
+    { "q": "Wie lange kann ein Text maximal angezeigt werden?", "lang": "de", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.text-animationen.de" },
+    { "q": "Wie spiele ich alle Texte nacheinander ab?", "lang": "de", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.text-verzeichnis.de" },
+    { "q": "Wie richte ich mehrere Texte gleichzeitig aus?", "lang": "de", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.text-mehrfachauswahl.de" },
+    { "q": "Wie lasse ich den Text zum Bass pulsieren?", "lang": "de", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.text-audio-reaktiv.de" },
+    { "q": "Wie speichere ich meine Text-Einstellungen als Standard?", "lang": "de", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.text-standard.de" },
+    { "q": "Ist der Text auch im exportierten Video zu sehen?", "lang": "de", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.faq.text-im-video.de" },
+    { "q": "Mein Text verschwindet nach ein paar Sekunden, warum?", "lang": "de", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.fehler.text-probleme.de" },
+    { "q": "How do I add text in the visualizer?", "lang": "en", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.text-hinzufuegen.en" },
+    { "q": "Which fonts are available in the Text Manager?", "lang": "en", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.text-stil.en" },
+    { "q": "How do I set the typewriter effect?", "lang": "en", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.text-animationen.en" },
+    { "q": "How can I play all texts in sequence?", "lang": "en", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.text-verzeichnis.en" },
+    { "q": "How do I make the text react to the bass?", "lang": "en", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.text-audio-reaktiv.en" },
+    { "q": "My text disappears after a few seconds, why?", "lang": "en", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.fehler.text-probleme.en" }
   ]
 }

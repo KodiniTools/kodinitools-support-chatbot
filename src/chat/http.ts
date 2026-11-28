@@ -280,7 +280,9 @@ export function createChatServer(deps: HttpDeps): Server {
 
   return createServer((req, res) => {
     const url = new URL(req.url ?? '/', 'http://localhost');
-    const route = `${req.method ?? 'GET'} ${url.pathname}`;
+    // Ein Schrägstrich am Ende zählt nicht („/admin/“ wie „/admin“).
+    const pathname = url.pathname.length > 1 ? url.pathname.replace(/\/+$/, '') : url.pathname;
+    const route = `${req.method ?? 'GET'} ${pathname}`;
     const handle = async (): Promise<void> => {
       switch (route) {
         case `POST ${base}/chat`:

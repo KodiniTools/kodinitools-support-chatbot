@@ -1,0 +1,1325 @@
+{
+  "tool_id": "visualizer",
+  "sections": [
+    {
+      "id": "visualizer.ueberblick.text-manager.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "ueberblick",
+      "status": "freigegeben",
+      "title": "Was ist der Text-Manager im Audio-Visualizer?",
+      "keywords": [
+        "text-manager",
+        "textmanager",
+        "text manager",
+        "text",
+        "schrift",
+        "titel",
+        "liedtext",
+        "lyrics",
+        "beschriftung",
+        "öffnen",
+        "wo"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app",
+      "content": "Mit dem Text-Manager legen Sie Texte auf den Canvas des Audio-Visualizers, etwa Titel, Interpret oder Liedzeilen. Die Texte sind Teil des Bildes und erscheinen damit auch in der Aufnahme.\nSo öffnen Sie ihn: Klicken Sie in der Player-Leiste auf „Text-Manager“. Das Fenster lässt sich am Kopf verschieben und mit dem Kreuz schließen.\nDas können Sie dort tun:\n- Texte anlegen, auch mehrzeilig, ohne Effekt oder mit Schreibmaschinen-, Fade-, Skalierungs- oder Slide-Effekt.\n- Schriftart, Größe, Farbe, Deckkraft, Ausrichtung, Abstände, Kontur, Schatten, Rotation und Position einstellen.\n- Im „Text-Verzeichnis“ alle Texte sehen, auswählen und nacheinander abspielen.\n- Mehrere Texte gemeinsam bearbeiten und ausrichten.\n- Einstellungen „Als Standard speichern“, damit neue Texte gleich so aussehen.\nDie Reaktion eines Textes auf die Musik stellen Sie im eigenen Fenster „Audio-Reaktiv (Text)“ in der Player-Leiste ein.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "1849-2142"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/lib/i18n/en.ts",
+          "lines": "1846-2139"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/components/TextManagerPanel.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/components/sticky-player-bar/TextManagerPopover.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/components/sticky-player-bar/PlayerBarControls.vue",
+          "lines": "264-281"
+        }
+      ],
+      "approved": {
+        "hash": "e2e04ed80a420efdc75289b0eaa3082d9007e7e8b7dd60dedd66da05550a4e72",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.ueberblick.text-manager.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "ueberblick",
+      "status": "freigegeben",
+      "title": "What is the Text Manager in the Audio Visualizer?",
+      "keywords": [
+        "text manager",
+        "textmanager",
+        "text",
+        "font",
+        "title",
+        "lyrics",
+        "caption",
+        "open",
+        "where"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app?lang=en",
+      "content": "With the Text Manager you place texts on the canvas of the Audio Visualizer, for example title, artist or lyric lines. The texts are part of the picture, so they also appear in the recording.\nHow to open it: click “Text manager” in the player bar. You can drag the window by its header and close it with the cross.\nWhat you can do there:\n- Create texts, also multi-line, without effect or with a typewriter, fade, scale or slide effect.\n- Set font, size, color, opacity, alignment, spacing, outline, shadow, rotation and position.\n- See all texts in the “Text Directory”, select them and play them one after another.\n- Edit and align several texts together.\n- “Save as default” so that new texts look the same right away.\nHow a text reacts to the music is set in the separate “Audio reactive (text)” window in the player bar.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "1849-2142"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/lib/i18n/en.ts",
+          "lines": "1846-2139"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/components/TextManagerPanel.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/components/sticky-player-bar/TextManagerPopover.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/components/sticky-player-bar/PlayerBarControls.vue",
+          "lines": "264-281"
+        }
+      ],
+      "approved": {
+        "hash": "a9e9e5ee52906bbd0295816489d370cc79398f2811b1a07e4f224077fd73470e",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.bedienung.text-hinzufuegen.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Text im Audio-Visualizer hinzufügen",
+      "keywords": [
+        "text hinzufügen",
+        "text einfügen",
+        "neuer text",
+        "text-manager",
+        "mehrzeilig",
+        "zeilenumbruch",
+        "bereichsauswahl",
+        "auto-umbruch",
+        "tippen",
+        "schreiben"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app",
+      "content": "1. Öffnen Sie in der Player-Leiste den „Text-Manager“ und klicken Sie auf „Neuen Text hinzufügen“.\n2. Geben Sie den Text ein. Enter erzeugt eine neue Zeile. Zeilenumbrüche aus eingefügtem Text werden erkannt; die Anzeige „… Zeilen erkannt“ bestätigt das.\n3. Stellen Sie unter „Text-Stil“ Schriftart, Größe, Farbe und Ausrichtung ein.\n4. Fügen Sie den Text ein:\n   - „Ohne Effekt zum Canvas hinzufügen“ setzt den Text ohne Animation.\n   - Mit Animation: den Knopf der gewünschten Animation nutzen, zum Beispiel „Mit Schreibmaschinen-Effekt hinzufügen“ oder „Mit Fade-Effekt hinzufügen“.\n„Abbrechen“ oder die Esc-Taste schließt das Formular.\nWeitere Wege:\n- „Mit Bereichsauswahl hinzufügen“: Ziehen Sie zuerst ein Rechteck auf dem Canvas. Der Text wird in diesem Bereich platziert.\n- Direkt tippen: Ist auf dem Canvas nichts ausgewählt, legt ein getipptes Zeichen sofort einen neuen Text an und öffnet den Text-Manager zum Weiterschreiben. Ausgenommen sind die Tasten M, R, P, G, ? und die Leertaste, weil sie Kürzel sind.\n- „Auto-Umbruch“ erscheint bei einzeiligem Text mit mehr als 60 Zeichen und bricht ihn in Zeilen von höchstens etwa 50 Zeichen um.\nOhne eigene Einstellungen ist ein neuer Text rot (#ff0000), Arial, Größe 48, zentriert und steht in der Mitte des Canvas.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "1849-2142"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/lib/i18n/en.ts",
+          "lines": "1846-2139"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/components/text-manager/TextNewForm.vue",
+          "lines": "85-130,389-413"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/composables/useNewTextSettings.ts",
+          "lines": "20-100"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/lib/keyboard/shortcutRules.ts",
+          "lines": "42,78-94"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/composables/textManager/useTextEditorWithChar.ts",
+          "lines": "15-65"
+        }
+      ],
+      "approved": {
+        "hash": "29669aa866294f2f40bbd7db9590d1d27d63ba62b189f124665e655288bf4ed5",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.bedienung.text-hinzufuegen.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Add text in the Audio Visualizer",
+      "keywords": [
+        "add text",
+        "insert text",
+        "new text",
+        "text manager",
+        "multi-line",
+        "line break",
+        "area selection",
+        "auto-wrap",
+        "type",
+        "write"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app?lang=en",
+      "content": "1. Open the “Text manager” in the player bar and click “Add new text”.\n2. Enter the text. Enter starts a new line. Line breaks in pasted text are recognized; the note “… lines detected” confirms this.\n3. Under “Text Style” set font, size, color and alignment.\n4. Add the text:\n   - “Add to canvas without effect” places the text without animation.\n   - With animation: use the button of the animation you want, for example “Add with typewriter effect” or “Add with fade effect”.\n“Cancel” or the Esc key closes the form.\nOther ways:\n- “Add with area selection”: first drag a rectangle on the canvas. The text is placed in that area.\n- Just type: if nothing is selected on the canvas, a typed character immediately creates a new text and opens the Text Manager so you can keep writing. The keys M, R, P, G, ? and the space bar are excluded because they are shortcuts.\n- “Auto-wrap” appears for single-line text with more than 60 characters and wraps it into lines of about 50 characters at most.\nWithout your own settings a new text is red (#ff0000), Arial, size 48, centered and sits in the middle of the canvas.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "1849-2142"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/lib/i18n/en.ts",
+          "lines": "1846-2139"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/components/text-manager/TextNewForm.vue",
+          "lines": "85-130,389-413"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/composables/useNewTextSettings.ts",
+          "lines": "20-100"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/lib/keyboard/shortcutRules.ts",
+          "lines": "42,78-94"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/composables/textManager/useTextEditorWithChar.ts",
+          "lines": "15-65"
+        }
+      ],
+      "approved": {
+        "hash": "c5f1d79f36551a56e8acb2bc097aa2cfab97d6b886fce24153bb166c47264c8f",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.bedienung.text-bearbeiten.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Text bearbeiten, verschieben, duplizieren und löschen",
+      "keywords": [
+        "text bearbeiten",
+        "text ändern",
+        "text verschieben",
+        "text löschen",
+        "text duplizieren",
+        "kopieren",
+        "rückgängig",
+        "tastenkürzel",
+        "pfeiltasten",
+        "entf"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app",
+      "content": "Klicken Sie auf einen Text im Canvas oder wählen Sie ihn im „Text-Verzeichnis“ des Text-Managers. Darunter erscheinen seine Einstellungen: Text, Position, Abstände und Kontur, Schatten, Rotation und Animationen. Änderungen wirken sofort.\n- Verschieben: den Text mit der Maus ziehen oder die Pfeiltasten nutzen; mit Umschalt in großen Schritten.\n- Größe ändern: der Regler „Größe“ im Text-Manager.\n- Die Kürzel gelten, solange der Cursor nicht in einem Eingabefeld steht.\n- Duplizieren: Strg+D (Mac: Cmd+D). Kopieren und Einfügen: Strg+C und Strg+V.\n- Löschen: Entf oder die Rücktaste, oder der Knopf „Text löschen“.\n- Auswahl aufheben: Esc.\n- Rückgängig: Strg+Z. Wiederholen: Strg+Umschalt+Z oder Strg+Y.\nWichtig: Ein vom Canvas gelöschter Text bleibt mit seinen Einstellungen im „Text-Verzeichnis“ (Kennzeichen „Nicht auf Canvas“). Dort holen Sie ihn mit „Zurück auf den Canvas“ zurück oder entfernen ihn mit „Endgültig aus dem Verzeichnis löschen“.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "1849-2142"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/lib/i18n/en.ts",
+          "lines": "1846-2139"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/components/text-manager/TextEditPanel.vue",
+          "lines": "1-56"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/lib/keyboard/shortcutRules.ts",
+          "lines": "96-165"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/components/text-manager/TextDirectoryPanel.vue"
+        }
+      ],
+      "approved": {
+        "hash": "be263c3bdfa90637554e09a2b090c024c3564790a2729cb9a211424098bca195",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.bedienung.text-bearbeiten.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Edit, move, duplicate and delete text",
+      "keywords": [
+        "edit text",
+        "change text",
+        "move text",
+        "delete text",
+        "duplicate text",
+        "copy",
+        "undo",
+        "shortcuts",
+        "arrow keys",
+        "delete key"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app?lang=en",
+      "content": "Click a text on the canvas or select it in the “Text Directory” of the Text Manager. Its settings appear below: text, position, spacing and outline, shadow, rotation and animations. Changes take effect immediately.\n- Move: drag the text with the mouse or use the arrow keys; with Shift in large steps.\n- Resize: the “Size” slider in the Text Manager.\n- The shortcuts work as long as the cursor is not in an input field.\n- Duplicate: Ctrl+D (Mac: Cmd+D). Copy and paste: Ctrl+C and Ctrl+V.\n- Delete: Delete or Backspace, or the “Delete text” button.\n- Deselect: Esc.\n- Undo: Ctrl+Z. Redo: Ctrl+Shift+Z or Ctrl+Y.\nImportant: a text deleted from the canvas stays with its settings in the “Text Directory” (badge “Not on canvas”). There you bring it back with “Put back on canvas” or remove it with “Delete permanently from directory”.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "1849-2142"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/lib/i18n/en.ts",
+          "lines": "1846-2139"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/components/text-manager/TextEditPanel.vue",
+          "lines": "1-56"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/lib/keyboard/shortcutRules.ts",
+          "lines": "96-165"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/components/text-manager/TextDirectoryPanel.vue"
+        }
+      ],
+      "approved": {
+        "hash": "8c26e50ff17183c809366599f8e9a71123b3712d8e4e1893c5fbdcde6371e397",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.bedienung.text-stil.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Schrift, Größe, Farbe und Position eines Textes einstellen",
+      "keywords": [
+        "schriftart",
+        "schriftgröße",
+        "textfarbe",
+        "deckkraft",
+        "fett",
+        "kursiv",
+        "ausrichtung",
+        "kontur",
+        "schatten",
+        "rotation",
+        "position",
+        "buchstabenabstand",
+        "zeilenabstand",
+        "font",
+        "größe"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app",
+      "content": "Die Einstellungen finden Sie im Text-Manager beim neuen Text unter „Text-Stil“ und beim ausgewählten Text darunter.\n- „Schriftart“: Systemschriften (Arial, Helvetica, Times New Roman, Georgia, Courier New, Verdana, Impact, Comic Sans MS, Trebuchet MS) und die mitgelieferten Schriften unter „Eigene Schriften“, etwa Satoshi, Supreme, Switzer, GeneralSans, ClashDisplay, Zodiak, Author, Alpino, Chillax, Ranade, Hind, Telma und Tanker. Eigene Schriftdateien lassen sich nicht hochladen.\n- „Größe“: 12 bis 200.\n- „Automatisch an Canvas anpassen“ mit „Rand-Abstand“ 0 bis 30.\n- „Textfarbe“ per Farbwähler oder Hex-Wert, „Deckkraft“ 0 bis 100 %.\n- „Stil“: „Fett“ und „Kursiv“. „Ausrichtung“: „Links“, „Mitte“, „Rechts“.\n- „Buchstabenabstand“ −20 bis 50, „Zeilenabstand“ 100 bis 300 %.\n- „Text-Kontur“ mit „Konturfarbe“ und „Konturstärke“ 1 bis 100.\n- „Schatten“: „Schattenfarbe“, „Schatten-Unschärfe“ 0 bis 50, „Schatten X“ und „Schatten Y“ je −50 bis 50.\n- Rotation: −180 bis 180 Grad.\n- „Position“: Regler für X und Y, Felder in Pixeln und die „Schnellauswahl“ mit neun Stellen von „Oben Links“ über „Zentrum“ bis „Unten Rechts“. Mit „Bereich auf Canvas markieren“ legen Sie die Stelle durch ein gezogenes Rechteck fest.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "1849-2142"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/lib/i18n/en.ts",
+          "lines": "1846-2139"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/composables/useTextFonts.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/lib/fonts.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/components/text-manager/text-edit"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/components/text-manager/text-new-form"
+        }
+      ],
+      "approved": {
+        "hash": "fea4bda263ef2f872c9703eec5617456f01dab96dd0c6a94fbc81358fe34ebf2",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.bedienung.text-stil.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Set font, size, color and position of a text",
+      "keywords": [
+        "font",
+        "font size",
+        "text color",
+        "opacity",
+        "bold",
+        "italic",
+        "alignment",
+        "outline",
+        "shadow",
+        "rotation",
+        "position",
+        "letter spacing",
+        "line height"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app?lang=en",
+      "content": "You find the settings in the Text Manager under “Text Style” for a new text and below a selected text.\n- “Font”: system fonts (Arial, Helvetica, Times New Roman, Georgia, Courier New, Verdana, Impact, Comic Sans MS, Trebuchet MS) and the bundled fonts under “Custom fonts”, such as Satoshi, Supreme, Switzer, GeneralSans, ClashDisplay, Zodiak, Author, Alpino, Chillax, Ranade, Hind, Telma and Tanker. You cannot upload your own font files.\n- “Size”: 12 to 200.\n- “Auto-fit to canvas” with “Edge padding” 0 to 30.\n- “Text Color” by color picker or hex value, “Opacity” 0 to 100 %.\n- “Style”: “Bold” and “Italic”. “Alignment”: “Left”, “Center”, “Right”.\n- “Letter spacing” −20 to 50, “Line height” 100 to 300 %.\n- “Text outline” with “Outline Color” and “Outline Width” 1 to 100.\n- “Shadow”: “Shadow Color”, “Shadow Blur” 0 to 50, “Shadow X” and “Shadow Y” each −50 to 50.\n- Rotation: −180 to 180 degrees.\n- “Position”: sliders for X and Y, pixel fields and the “Quick select” with nine spots from “Top left” through “Center” to “Bottom right”. With “Mark area on canvas” you set the place by dragging a rectangle.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "1849-2142"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/lib/i18n/en.ts",
+          "lines": "1846-2139"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/composables/useTextFonts.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/lib/fonts.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/components/text-manager/text-edit"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/components/text-manager/text-new-form"
+        }
+      ],
+      "approved": {
+        "hash": "fb4f135a1356cfe51a3cb440a567117c6e54f2a683ed7cadeade62ef3058d999",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.bedienung.text-animationen.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Text-Animationen: Schreibmaschine, Fade, Skalierung und Slide",
+      "keywords": [
+        "text-animation",
+        "animation",
+        "wie lange",
+        "maximal",
+        "angezeigt",
+        "sekunden",
+        "schreibmaschine",
+        "typewriter",
+        "fade",
+        "einblenden",
+        "ausblenden",
+        "skalierung",
+        "zoom",
+        "slide",
+        "anzeigedauer",
+        "loop",
+        "cursor",
+        "permanent"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app",
+      "content": "Ein Text kann vier Animationen bekommen. Beim neuen Text wählen Sie sie über den Knopf „Mit … hinzufügen“, beim ausgewählten Text im Bereich „Text-Animation“.\n- „Schreibmaschinen-Effekt“: „Geschwindigkeit“ 10 bis 200 ms je Buchstabe (Standard 50; niedrig = schneller), „Start-Verzögerung“, „Blinkender Cursor anzeigen“ mit vier Cursor-Zeichen.\n- „Einblend-Effekt (Fade)“: „Einblenden“, „Ausblenden“ oder „Ein- und Ausblenden“.\n- „Skalierungs-Effekt (Scale)“: „Reinzoomen“, „Rauszoomen“ oder „Rein und Raus“, „Start-Größe“ und „End-Größe“ von 0 bis 300 % (100 % = normal).\n- „Hereingleit-Effekt (Slide)“: von links, rechts, oben oder unten; „Distanz“ 10 bis 1000 (100 % = vom Rand des Canvas).\nFür Fade, Skalierung und Slide gilt: „Dauer“ 100 bis 20 000 ms (Standard 1000), „Start-Verzögerung“ bis 20 000 ms und der Verlauf „Linear“, „Ease“, „Ease In“ oder „Ease Out“.\nFür alle Animationen:\n- „Permanent anzeigen“ ist eingeschaltet; der Text bleibt dann stehen. Schalten Sie es aus, legt „Anzeigedauer“ fest, wie lange er sichtbar bleibt: 500 bis 120 000 ms, also höchstens 2 Minuten (Standard 5000 ms).\n- „Animation wiederholen (Loop)“ mit „Pause zwischen Wiederholungen“ (Standard 1000 ms).\n- „Neustart“ beziehungsweise „Animation neu starten“ im Text-Verzeichnis spielt die Animation erneut ab.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "1849-2142"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/lib/i18n/en.ts",
+          "lines": "1846-2139"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/composables/useNewTextSettings.ts",
+          "lines": "40-95"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/components/text-manager/text-animations"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/lib/displayDuration.ts"
+        }
+      ],
+      "approved": {
+        "hash": "4a5c39ec7d283c9d913f33185532476974d128492bb5191b9a8c9876c8b88177",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.bedienung.text-animationen.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Text animations: typewriter, fade, scale and slide",
+      "keywords": [
+        "text animation",
+        "animation",
+        "typewriter",
+        "fade",
+        "fade in",
+        "fade out",
+        "scale",
+        "zoom",
+        "slide",
+        "display duration",
+        "loop",
+        "cursor",
+        "permanent"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app?lang=en",
+      "content": "A text can have four animations. For a new text you choose them with the “Add with …” button, for a selected text in the “Text animation” area.\n- “Typewriter Effect”: “Speed” 10 to 200 ms per character (default 50; low = faster), “Start Delay”, “Show blinking cursor” with four cursor characters.\n- “Fade Effect”: “Fade In”, “Fade Out” or “Fade In and Out”.\n- “Scale Effect”: “Zoom In”, “Zoom Out” or “Zoom In and Out”, “Start Size” and “End Size” from 0 to 300 % (100 % = normal).\n- “Slide Effect”: from left, right, top or bottom; “Distance” 10 to 1000 (100 % = from the canvas edge).\nFor fade, scale and slide: “Duration” 100 to 20,000 ms (default 1000), “Start Delay” up to 20,000 ms and the curve “Linear”, “Ease”, “Ease In” or “Ease Out”.\nFor all animations:\n- “Display permanently” is switched on; the text then stays. If you switch it off, “Display Duration” sets how long it remains visible: 500 to 120,000 ms, so 2 minutes at most (default 5000 ms).\n- “Repeat animation (Loop)” with “Pause between repetitions” (default 1000 ms).\n- “Restart”, or “Restart animation” in the Text Directory, plays the animation again.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "1849-2142"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/lib/i18n/en.ts",
+          "lines": "1846-2139"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/composables/useNewTextSettings.ts",
+          "lines": "40-95"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/components/text-manager/text-animations"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/lib/displayDuration.ts"
+        }
+      ],
+      "approved": {
+        "hash": "dd3b82faaec0d17f256af4486ab26ba816e7db8753f697ad78bc02d305640e38",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.bedienung.text-verzeichnis.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Text-Verzeichnis: alle Texte verwalten und nacheinander abspielen",
+      "keywords": [
+        "text-verzeichnis",
+        "verzeichnis",
+        "textliste",
+        "alle texte",
+        "nacheinander",
+        "abspielen",
+        "reihenfolge",
+        "globale anzeigedauer",
+        "ausgeblendet",
+        "nicht auf canvas",
+        "wiedergabe"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app",
+      "content": "Das „Text-Verzeichnis“ im Text-Manager listet alle Texte, auch ausgeblendete (Kennzeichen „Ausgeblendet“) und vom Canvas gelöschte („Nicht auf Canvas“). Ein Klick auf einen Eintrag wählt den Text aus.\nJe Eintrag gibt es:\n- „Animation neu starten“.\n- „Zurück auf den Canvas“ für Texte, die nicht mehr auf dem Canvas liegen.\n- „Endgültig aus dem Verzeichnis löschen“. Erst damit ist der Text samt Einstellungen entfernt, auch aus dem Beat-Marker.\nAlle Texte der Reihe nach zeigen:\n1. Klicken Sie auf „Alle Texte nacheinander abspielen“. Es ist jeweils nur der aktuelle Text sichtbar; Texte, die nicht auf dem Canvas liegen, werden übersprungen.\n2. Jeder Text bleibt so lange stehen, wie seine Animation und seine „Anzeigedauer“ vorgeben; ein Text ohne Animation etwa 4 Sekunden.\n3. Mit „Globale Anzeigedauer“ gilt stattdessen für jeden Text dieselbe Dauer, einstellbar von 500 bis 120 000 ms.\n4. „Wiedergabe stoppen“ beendet den Ablauf; danach sind die Texte wieder wie vorher sichtbar.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "1849-2142"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/lib/i18n/en.ts",
+          "lines": "1846-2139"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/components/text-manager/TextDirectoryPanel.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/composables/textManager/useTextSequence.ts",
+          "lines": "7-95"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/lib/textSequenceSettings.ts"
+        }
+      ],
+      "approved": {
+        "hash": "758ee9f1aeebbb4c6388350a53e353cf9e1715cb4e2d5e9e9c8937adb9fa4bc8",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.bedienung.text-verzeichnis.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Text Directory: manage all texts and play them in sequence",
+      "keywords": [
+        "text directory",
+        "directory",
+        "text list",
+        "all texts",
+        "in sequence",
+        "play",
+        "order",
+        "global display duration",
+        "hidden",
+        "not on canvas",
+        "playback"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app?lang=en",
+      "content": "The “Text Directory” in the Text Manager lists all texts, including hidden ones (badge “Hidden”) and those deleted from the canvas (“Not on canvas”). Clicking an entry selects the text.\nEach entry offers:\n- “Restart animation”.\n- “Put back on canvas” for texts that are no longer on the canvas.\n- “Delete permanently from directory”. Only this removes the text with its settings, also from the beat marker.\nShow all texts one after another:\n1. Click “Play all texts in sequence”. Only the current text is visible at a time; texts that are not on the canvas are skipped.\n2. Each text stays as long as its animation and its “Display Duration” specify; a text without animation about 4 seconds.\n3. With “Global display duration” the same duration applies to every text instead, adjustable from 500 to 120,000 ms.\n4. “Stop playback” ends the run; afterwards the texts are visible as before.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "1849-2142"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/lib/i18n/en.ts",
+          "lines": "1846-2139"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/components/text-manager/TextDirectoryPanel.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/composables/textManager/useTextSequence.ts",
+          "lines": "7-95"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/lib/textSequenceSettings.ts"
+        }
+      ],
+      "approved": {
+        "hash": "57f4849e5eacd2358502ae113c691472e4822dcb9e7249d08091bb4c85154e68",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.bedienung.text-mehrfachauswahl.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Texte gemeinsam bearbeiten und ausrichten (Mehrfachauswahl)",
+      "keywords": [
+        "texte ausrichten",
+        "mehrfachauswahl",
+        "alle texte",
+        "ausrichten",
+        "zentrieren",
+        "gleichzeitig",
+        "shift",
+        "umschalt",
+        "alle löschen",
+        "gemeinsam"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app",
+      "content": "1. Klicken Sie den ersten Text an und fügen Sie weitere mit Umschalt+Klick hinzu. „Alle“ wählt sämtliche Texte, „Auswahl aufheben“ löst die Auswahl.\n2. Der Text-Manager zeigt „… Texte ausgewählt“. Ziehen bewegt alle ausgewählten Texte gemeinsam.\n3. Unter „Stil für alle“ setzen Sie „Farbe“, „Schriftgröße“ (4 bis 400), „Deckkraft“ und „Schriftart“ mit „Anwenden“ für alle.\n4. Unter „Position (alle)“ richten Sie aus: „Linksbündig“, „Horizontal zentrieren“, „Rechtsbündig“, „Oben ausrichten“, „Vertikal zentrieren“, „Unten ausrichten“. Die Pfeile verschieben alle in kleinen Schritten.\n5. „Audio-Einstellungen kopieren“ überträgt die Audio-Reaktiv-Einstellungen des aktiven Textes auf die übrigen.\n6. „Alle … löschen“ entfernt die ausgewählten Texte.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "2020-2050"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/lib/i18n/en.ts",
+          "lines": "1846-2139"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/components/text-manager/TextMultiEditPanel.vue"
+        }
+      ],
+      "approved": {
+        "hash": "7e55c997e7e7486f4e329f7d0baf84ee6692266495ba3a9f2f6249d0663f02de",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.bedienung.text-mehrfachauswahl.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Edit and align several texts at once",
+      "keywords": [
+        "multiple texts",
+        "multi-select",
+        "all texts",
+        "align",
+        "center",
+        "at once",
+        "shift",
+        "delete all",
+        "together"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app?lang=en",
+      "content": "1. Click the first text and add more with Shift+click. “All” selects every text, “Clear selection” removes the selection.\n2. The Text Manager shows “… texts selected”. Dragging moves all selected texts together.\n3. Under “Style for all” set “Color”, “Font size” (4 to 400), “Opacity” and “Font” for all with “Apply”.\n4. Under “Position (all)” you align: “Align left”, “Center horizontally”, “Align right”, “Align top”, “Center vertically”, “Align bottom”. The arrows nudge all in small steps.\n5. “Copy audio settings” copies the audio reactive settings of the active text to the others.\n6. “Delete all …” removes the selected texts.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "2020-2050"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/lib/i18n/en.ts",
+          "lines": "1846-2139"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/components/text-manager/TextMultiEditPanel.vue"
+        }
+      ],
+      "approved": {
+        "hash": "3444c048f4bc39ce71d4f195eb0113e453e494313cbb1e4fa51bdea00de53e5c",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.bedienung.text-audio-reaktiv.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Text auf die Musik reagieren lassen (Audio-Reaktiv)",
+      "keywords": [
+        "audio-reaktiv",
+        "audioreaktiv",
+        "text reagiert",
+        "musik",
+        "bass",
+        "beat",
+        "pulsieren",
+        "leuchten",
+        "wackeln",
+        "strobe",
+        "glitch",
+        "effekte",
+        "preset",
+        "takt"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app",
+      "content": "1. Wählen Sie einen Text aus und öffnen Sie in der Player-Leiste „Audio-Reaktiv (Text)“. Ohne ausgewählten Text erscheint der Hinweis „Bitte wähle zuerst einen Text aus“.\n2. „Audio-Quelle“: „Bass (Kick/Drums)“, „Mid (Vocals/Melodie)“, „Treble (Hi-Hats/Höhen)“, „Volume (Gesamt)“, „Dynamisch (Auto-Blend)“ oder eine Onset-Variante, die auf Beats anspricht.\n3. Schalten Sie unter „Effekte auswählen“ einen oder mehrere Effekte ein: Farbrotation, Helligkeit, Pulsieren, Leuchten, Wackeln, Hüpfen, Pendeln, Blinken, Verzerrung, Strobe, RGB-Glitch, 3D-Perspektive, Welle, Rotation, Elastic und Beat-Puls. Mehrere Effekte lassen sich kombinieren.\n4. Feinabstimmung: „Glättung“ (niedrig = schnelle Reaktion), dazu unter „Erweiterte Einstellungen“ „Schwellenwert“ (ignoriert leise Signale), „Attack“, „Release“ und „Beat-Boost“.\n5. Die „Reaktions-Presets“ „Punchy“, „Smooth“, „Subtle“ und „Extrem“ setzen passende Werte auf einmal.\n„Effekte speichern“ merkt sich die Effekte, „Effekte laden“ wendet sie auf den ausgewählten Text an. „Alle Effekte zurücksetzen“ schaltet alles ab.\nDie Effekte sind nur sichtbar, während Audio läuft. Strobe löst erst oberhalb von 60 % Pegel aus.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "2057-2141"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/lib/i18n/en.ts",
+          "lines": "1846-2139"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/components/text-manager/TextAudioReactivePanel.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/components/sticky-player-bar/TextAudioReactivePopover.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/composables/audioReactive/useAudioReactiveTarget.ts"
+        }
+      ],
+      "approved": {
+        "hash": "887f857a02ba949b638b13c2f84c3f3ea4173891318bc9b4fbb7fe19a221ea02",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.bedienung.text-audio-reaktiv.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Make text react to the music (audio reactive)",
+      "keywords": [
+        "audio reactive",
+        "text reacts",
+        "music",
+        "bass",
+        "beat",
+        "pulsate",
+        "glow",
+        "shake",
+        "strobe",
+        "glitch",
+        "effects",
+        "preset",
+        "rhythm"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app?lang=en",
+      "content": "1. Select a text and open “Audio reactive (text)” in the player bar. Without a selected text you see the note “Please select a text first”.\n2. “Audio Source”: “Bass (Kick/Drums)”, “Mid (Vocals/Melody)”, “Treble (Hi-Hats/Highs)”, “Volume (Overall)”, “Dynamic (Auto-Blend)” or an onset variant that responds to beats.\n3. Under “Select Effects” switch on one or more effects: Color Rotation, Brightness, Pulsate, Glow, Shake, Bounce, Swing, Blink, Distortion, Strobe, RGB Glitch, 3D Perspective, Wave, Rotation, Elastic and Beat Pulse. Several effects can be combined.\n4. Fine-tuning: “Smoothing” (low = fast reaction), plus under “Advanced Settings” “Threshold” (ignores quiet signals), “Attack”, “Release” and “Beat Boost”.\n5. The “Reaction presets” “Punchy”, “Smooth”, “Subtle” and “Extreme” set suitable values at once.\n“Save effects” remembers the effects, “Load effects” applies them to the selected text. “Reset all effects” switches everything off.\nThe effects are only visible while audio is playing. Strobe only triggers above 60 % level.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "2057-2141"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/lib/i18n/en.ts",
+          "lines": "1846-2139"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/components/text-manager/TextAudioReactivePanel.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/components/sticky-player-bar/TextAudioReactivePopover.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/composables/audioReactive/useAudioReactiveTarget.ts"
+        }
+      ],
+      "approved": {
+        "hash": "8c60144e2b1b27d3fb9d630a26e7c60f3456a20a9e98928f970e316164873b17",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.bedienung.text-standard.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Text-Einstellungen als Standard speichern",
+      "keywords": [
+        "als standard speichern",
+        "standard",
+        "voreinstellung",
+        "vorlage",
+        "zurücksetzen",
+        "werkseinstellungen",
+        "gespeichert",
+        "merken",
+        "neue texte"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app",
+      "content": "Damit neue Texte gleich im gewünschten Stil erscheinen:\n1. Stellen Sie einen Text ein, entweder im Formular für einen neuen Text oder an einem ausgewählten Text.\n2. Klicken Sie auf „Als Standard speichern“. Die Meldung „Einstellungen als Standard für neue Texte gespeichert“ bestätigt das.\nDer Standard gilt für neue Texte aus dem Formular und für Texte, die Sie direkt auf dem Canvas tippen.\nZurück zu den Ausgangswerten: „Zurücksetzen“ im Formular oder „Standard zurücksetzen“ beim ausgewählten Text. Die Ausgangswerte sind Arial, Größe 48, Rot (#ff0000), zentriert, Deckkraft 100 %.\nGespeichert wird der Standard im Browser auf Ihrem Gerät, nicht auf dem Server. Er gilt daher nur in diesem Browser und geht verloren, wenn Sie die Websitedaten löschen oder ein privates Fenster nutzen. Bereits vorhandene Texte ändert der Standard nicht.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "1849-2142"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/lib/i18n/en.ts",
+          "lines": "1846-2139"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/lib/textDefaults.ts",
+          "lines": "170-225"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/components/text-manager/TextEditPanel.vue",
+          "lines": "14-50"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/composables/useNewTextSettings.ts",
+          "lines": "20-100"
+        }
+      ],
+      "approved": {
+        "hash": "02586b65c6558c69873550366773ea3a08c620bd41f2cd2a81105c6303dbd894",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.bedienung.text-standard.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Save text settings as default",
+      "keywords": [
+        "save as default",
+        "default",
+        "preset",
+        "template",
+        "reset",
+        "factory settings",
+        "saved",
+        "remember",
+        "new texts"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app?lang=en",
+      "content": "So that new texts appear in the style you want right away:\n1. Set up a text, either in the form for a new text or on a selected text.\n2. Click “Save as default”. The message “Settings saved as default for new texts” confirms it.\nThe default applies to new texts from the form and to texts you type directly on the canvas.\nBack to the initial values: “Reset” in the form or “Reset default” on the selected text. The initial values are Arial, size 48, red (#ff0000), centered, opacity 100 %.\nThe default is stored in the browser on your device, not on the server. It therefore applies only in this browser and is lost if you clear the site data or use a private window. Existing texts are not changed by the default.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "1849-2142"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/lib/i18n/en.ts",
+          "lines": "1846-2139"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/lib/textDefaults.ts",
+          "lines": "170-225"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/components/text-manager/TextEditPanel.vue",
+          "lines": "14-50"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/composables/useNewTextSettings.ts",
+          "lines": "20-100"
+        }
+      ],
+      "approved": {
+        "hash": "8b112b0adbdc6dc72d2517c9dfafdec90c21fcf1111e4fc442682578b749b80b",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.faq.text-im-video.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "faq",
+      "status": "freigegeben",
+      "title": "Erscheinen Texte im Video, im Projekt und an Beat-Markern?",
+      "keywords": [
+        "text im video",
+        "export",
+        "aufnahme",
+        "projekt speichern",
+        "projekt-datei",
+        "beat-marker",
+        "marker",
+        "zeitpunkt",
+        "liedtext",
+        "lyrics",
+        "untertitel",
+        "gespeichert"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app",
+      "content": "- Im Video: Ja. Texte liegen auf dem Canvas und werden so aufgenommen, wie sie dort zu sehen sind, samt Animationen und Audio-Reaktiv-Effekten. Was während der Aufnahme ausgeblendet ist, fehlt auch im Video.\n- Im Projekt: Ja. „Projekt-Datei speichern“ sichert Texte zusammen mit Bildern, Videos, Audio, Formen, Markern und allen Einstellungen in einer Datei. Mit „Projekt-Datei öffnen“ laden Sie alles wieder.\n- An Beat-Markern: Einem Marker lässt sich im Beat-Marker-Fenster unter „Text“ ein Text zuweisen. Er erscheint dann zum Marker-Zeitpunkt auf dem Canvas. So lassen sich etwa Liedzeilen passend zur Musik einblenden. Auch Texte mit dem Kennzeichen „Nicht auf Canvas“ stehen dort zur Wahl.\n- Zeitlich begrenzt: Schalten Sie in der Animation „Permanent anzeigen“ aus und stellen Sie die „Anzeigedauer“ ein (höchstens 2 Minuten).\nEine feste Höchstzahl an Texten gibt es nicht. Eine Funktion, die Liedtexte automatisch aus der Musik erkennt oder Untertitel-Dateien einliest, gibt es nicht.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "1080-1083,1855-1856,2692-2697"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/lib/i18n/en.ts",
+          "lines": "1846-2139"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/composables/textManager/useTextSequence.ts",
+          "lines": "39-45"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/lib/displayDuration.ts"
+        }
+      ],
+      "approved": {
+        "hash": "deae9498fe3d1a42ffd68a6c534a6480dbcec03ddcc76fdce90d0c10a144a265",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.faq.text-im-video.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "faq",
+      "status": "freigegeben",
+      "title": "Do texts appear in the video, in the project and at beat markers?",
+      "keywords": [
+        "text in video",
+        "export",
+        "recording",
+        "save project",
+        "project file",
+        "beat marker",
+        "marker",
+        "timing",
+        "lyrics",
+        "subtitles",
+        "saved"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app?lang=en",
+      "content": "- In the video: yes. Texts are on the canvas and are recorded as they are shown there, including animations and audio reactive effects. Whatever is hidden during recording is also missing in the video.\n- In the project: yes. “Save project file” stores texts together with images, videos, audio, shapes, markers and all settings in one file. With “Open project file” you load everything again.\n- At beat markers: in the beat marker window you can assign a text to a marker under “Text”. It then appears on the canvas at the marker time. This way you can show lyric lines in time with the music. Texts with the badge “Not on canvas” are available there too.\n- Time-limited: switch off “Display permanently” in the animation and set the “Display Duration” (2 minutes at most).\nThere is no fixed maximum number of texts. There is no function that detects lyrics from the music automatically or reads subtitle files.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "1080-1083,1855-1856,2692-2697"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/lib/i18n/en.ts",
+          "lines": "1846-2139"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/composables/textManager/useTextSequence.ts",
+          "lines": "39-45"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/lib/displayDuration.ts"
+        }
+      ],
+      "approved": {
+        "hash": "cf9f6d964c63e7ee275ec6962223a4c11b9b1c3914d532d25924b12d128d467f",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.fehler.text-probleme.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "Text-Manager: häufige Probleme und Lösungen",
+      "keywords": [
+        "text verschwindet",
+        "verschwindet",
+        "sekunden",
+        "text weg",
+        "text nicht sichtbar",
+        "knopf grau",
+        "funktioniert nicht",
+        "auto-umbruch fehlt",
+        "text erscheint beim tippen",
+        "kein preset gespeichert",
+        "problem",
+        "fehler",
+        "hilfe"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app",
+      "content": "- Der Knopf zum Hinzufügen reagiert nicht: Das Textfeld ist leer. Geben Sie zuerst Text ein.\n- Der Text verschwindet nach kurzer Zeit: In der Animation ist „Permanent anzeigen“ ausgeschaltet. Schalten Sie es ein oder erhöhen Sie die „Anzeigedauer“.\n- Der Text ist nicht mehr auf dem Canvas: Er steht noch im „Text-Verzeichnis“ mit „Nicht auf Canvas“. „Zurück auf den Canvas“ holt ihn zurück. Ein versehentliches Löschen nimmt auch Strg+Z zurück.\n- Der Text ist nicht zu sehen: Prüfen Sie „Deckkraft“, die Textfarbe gegenüber dem Hintergrund und die Position. Die „Schnellauswahl“ „Zentrum“ setzt ihn in die Mitte. Läuft „Alle Texte nacheinander abspielen“, ist immer nur ein Text sichtbar; „Wiedergabe stoppen“ beendet das.\n- Beim Tippen entsteht ungewollt ein Text: Ist nichts ausgewählt, legt ein getipptes Zeichen einen neuen Text an. Löschen Sie ihn mit Entf.\n- „Auto-Umbruch“ fehlt: Der Knopf erscheint nur bei einzeiligem Text mit mehr als 60 Zeichen.\n- Eingefügter Text steht in einer Zeile: Drücken Sie an den gewünschten Stellen Enter.\n- „Bitte wähle zuerst einen Text aus“: Für Audio-Reaktiv muss ein Text ausgewählt sein.\n- „Kein Preset gespeichert“ bei „Effekte laden“: Speichern Sie zuerst mit „Effekte speichern“. „Keine Effekte zum Speichern“ heißt, dass am Text kein Effekt eingeschaltet ist.\n- Der Text reagiert nicht auf die Musik: Die Effekte wirken nur, während Audio läuft. Senken Sie den „Schwellenwert“ oder wählen Sie eine andere „Audio-Quelle“.\n- Der gespeicherte Standard ist weg: Er liegt im Browser und geht mit dem Löschen der Websitedaten verloren.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "1849-2142"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/lib/i18n/en.ts",
+          "lines": "1846-2139"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/components/text-manager/TextNewForm.vue",
+          "lines": "85-100"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/components/text-manager/text-animations/AnimationDisplayControls.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/lib/keyboard/shortcutRules.ts",
+          "lines": "78-94"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/lib/textDefaults.ts",
+          "lines": "170-225"
+        }
+      ],
+      "approved": {
+        "hash": "3249fae6459c337228408838826bfa461826b7516cb8fc37c183248c480b5902",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.fehler.text-probleme.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "Text Manager: common problems and solutions",
+      "keywords": [
+        "text disappears",
+        "disappears",
+        "seconds",
+        "text gone",
+        "text not visible",
+        "button greyed out",
+        "not working",
+        "auto-wrap missing",
+        "text appears when typing",
+        "no preset saved",
+        "problem",
+        "error",
+        "help"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app?lang=en",
+      "content": "- The add button does not respond: the text field is empty. Enter text first.\n- The text disappears after a short time: “Display permanently” is switched off in the animation. Switch it on or increase the “Display Duration”.\n- The text is no longer on the canvas: it is still in the “Text Directory” with “Not on canvas”. “Put back on canvas” brings it back. Ctrl+Z also undoes an accidental deletion.\n- The text cannot be seen: check “Opacity”, the text color against the background and the position. The “Quick select” spot “Center” puts it in the middle. While “Play all texts in sequence” is running, only one text is visible at a time; “Stop playback” ends that.\n- A text is created unintentionally while typing: if nothing is selected, a typed character creates a new text. Delete it with the Delete key.\n- “Auto-wrap” is missing: the button only appears for single-line text with more than 60 characters.\n- Pasted text is in one line: press Enter where you want the breaks.\n- “Please select a text first”: a text must be selected for audio reactive.\n- “No preset saved” on “Load effects”: save first with “Save effects”. “No effects to save” means no effect is switched on for the text.\n- The text does not react to the music: the effects only work while audio is playing. Lower the “Threshold” or choose another “Audio Source”.\n- The saved default is gone: it is stored in the browser and is lost when the site data is cleared.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "1849-2142"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/lib/i18n/en.ts",
+          "lines": "1846-2139"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/components/text-manager/TextNewForm.vue",
+          "lines": "85-100"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/components/text-manager/text-animations/AnimationDisplayControls.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/lib/keyboard/shortcutRules.ts",
+          "lines": "78-94"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/lib/textDefaults.ts",
+          "lines": "170-225"
+        }
+      ],
+      "approved": {
+        "hash": "ee85c0df0c6675442ac2466597b232bd06ab8b3a60f17d2cb7ef4fa1eaa3f36b",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
+    }
+  ]
+}
