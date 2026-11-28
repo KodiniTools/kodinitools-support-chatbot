@@ -1,0 +1,269 @@
+{
+  "tool_id": "pdf-editor",
+  "sections": [
+    {
+      "id": "pdf-editor.bedienung.abdecken.de",
+      "tool_id": "pdf-editor",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Bereiche in einer PDF abdecken (schwärzen)",
+      "keywords": [
+        "schwärzen",
+        "abdecken",
+        "verdecken",
+        "zensieren",
+        "unkenntlich",
+        "weiß",
+        "schwarz"
+      ],
+      "public_url": "https://kodinitools.com/pdf-editor/app",
+      "content": "1. Öffnen Sie den PDF-Editor und klicken Sie auf „PDF öffnen“ (oder Strg+O).\n2. Wählen Sie das Werkzeug „Abdecken“ (Taste A).\n3. Wählen Sie die „Abdeckfarbe“: „Weiß“ oder „Schwarz“.\n4. Ziehen Sie mit der Maus einen Rahmen über den Bereich, der verdeckt werden soll.\n5. Klicken Sie auf „Exportieren“ (Strg+S) und wählen Sie „Alle Seiten“, „Nur markierte Seiten“ oder „Nur aktuelle Seite“.\nWichtig: „Abdecken“ wirkt nur optisch. Der Inhalt darunter bleibt in der PDF auslesbar, etwa durch Kopieren oder Text-Suche. Für vertrauliche Daten ist das kein sicheres Schwärzen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "PDF-EDITOR",
+          "commit": "2c6d4a9144",
+          "path": "src/i18n/locales/de.ts",
+          "lines": "93,136-140,157-158,170-171,180-184"
+        },
+        {
+          "repo": "PDF-EDITOR",
+          "commit": "2c6d4a9144",
+          "path": "src/i18n/locales/en.ts",
+          "lines": "89,131-135,152,165-166,175-179"
+        }
+      ]
+    },
+    {
+      "id": "pdf-editor.bedienung.abdecken.en",
+      "tool_id": "pdf-editor",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Cover (black out) areas in a PDF",
+      "keywords": [
+        "redact",
+        "black out",
+        "cover",
+        "hide",
+        "censor",
+        "white",
+        "black"
+      ],
+      "public_url": "https://kodinitools.com/pdf-editor/app?lang=en",
+      "content": "1. Open the PDF Editor and click “Open PDF” (or Ctrl+O).\n2. Select the “Cover” tool (key A).\n3. Pick the “Cover colour”: “White” or “Black”.\n4. Drag a box over the area you want to hide.\n5. Click “Export” (Ctrl+S) and choose “All pages”, “Marked pages only” or “Current page only”.\nImportant: “Cover” works visually only. The content underneath stays readable in the PDF, for example by copying or text search. It is not a secure redaction for confidential data.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "PDF-EDITOR",
+          "commit": "2c6d4a9144",
+          "path": "src/i18n/locales/de.ts",
+          "lines": "93,136-140,157-158,170-171,180-184"
+        },
+        {
+          "repo": "PDF-EDITOR",
+          "commit": "2c6d4a9144",
+          "path": "src/i18n/locales/en.ts",
+          "lines": "89,131-135,152,165-166,175-179"
+        }
+      ]
+    },
+    {
+      "id": "pdf-editor.bedienung.zusammenfuegen.de",
+      "tool_id": "pdf-editor",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Mehrere PDFs zusammenfügen und Seiten ordnen",
+      "keywords": [
+        "zusammenfügen",
+        "mergen",
+        "seiten",
+        "drehen",
+        "löschen",
+        "sortieren",
+        "scan"
+      ],
+      "public_url": "https://kodinitools.com/pdf-editor/app",
+      "content": "1. Klicken Sie auf „PDF öffnen“ und wählen Sie mehrere PDF-Dateien gleichzeitig aus, oder fügen Sie später weitere mit „PDF hinzufügen“ an.\n2. Ordnen Sie die Seiten in der Seitenleiste per Ziehen; Seiten können Sie auch drehen und löschen.\n3. Fotos oder Scans (JPEG, PNG, WebP, GIF) fügen Sie mit „Scan / Foto“ als A4-Seite ein.\n4. Klicken Sie auf „Exportieren“, um die neue PDF zu speichern.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "PDF-EDITOR",
+          "commit": "2c6d4a9144",
+          "path": "src/i18n/locales/de.ts",
+          "lines": "93-97,241"
+        },
+        {
+          "repo": "PDF-EDITOR",
+          "commit": "2c6d4a9144",
+          "path": "src/i18n/locales/en.ts",
+          "lines": "89"
+        },
+        {
+          "repo": "PDF-EDITOR",
+          "commit": "2c6d4a9144",
+          "path": "README.md",
+          "lines": "1-30"
+        }
+      ]
+    },
+    {
+      "id": "pdf-editor.bedienung.zusammenfuegen.en",
+      "tool_id": "pdf-editor",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Merge several PDFs and arrange pages",
+      "keywords": [
+        "merge",
+        "combine",
+        "pages",
+        "rotate",
+        "delete",
+        "reorder",
+        "scan"
+      ],
+      "public_url": "https://kodinitools.com/pdf-editor/app?lang=en",
+      "content": "1. Click “Open PDF” and select several PDF files at once, or add more later.\n2. Arrange the pages in the sidebar by dragging; you can also rotate and delete pages.\n3. Add photos or scans (JPEG, PNG, WebP, GIF) as an A4 page via the scan/photo button.\n4. Click “Export” to save the new PDF.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "PDF-EDITOR",
+          "commit": "2c6d4a9144",
+          "path": "src/i18n/locales/de.ts",
+          "lines": "93-97,241"
+        },
+        {
+          "repo": "PDF-EDITOR",
+          "commit": "2c6d4a9144",
+          "path": "src/i18n/locales/en.ts",
+          "lines": "89"
+        },
+        {
+          "repo": "PDF-EDITOR",
+          "commit": "2c6d4a9144",
+          "path": "README.md",
+          "lines": "1-30"
+        }
+      ]
+    },
+    {
+      "id": "pdf-editor.technik.verarbeitung.de",
+      "tool_id": "pdf-editor",
+      "lang": "de",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Wird meine PDF hochgeladen? Größenlimits",
+      "keywords": [
+        "upload",
+        "hochgeladen",
+        "server",
+        "browser",
+        "datenschutz",
+        "sicher",
+        "größe",
+        "limit",
+        "100 mb"
+      ],
+      "public_url": "https://kodinitools.com/pdf-editor/",
+      "content": "Nein. Der PDF-Editor arbeitet vollständig in Ihrem Browser. Ihre PDFs, Bilder und Signaturen werden nicht auf einen Server hochgeladen. Auch „Teilen“ nutzt nur das Teilen-Menü Ihres Geräts, ohne Upload.\nLimits: PDF-Dateien bis 100 MB, Bilder bis 20 MB, Signatur-Bilder bis 5 MB.",
+      "facts": [
+        "pdf-editor.max_pdf_mb",
+        "pdf-editor.max_image_mb",
+        "pdf-editor.max_signature_mb"
+      ],
+      "provenance": [
+        {
+          "repo": "PDF-EDITOR",
+          "commit": "2c6d4a9144",
+          "path": "README.md",
+          "lines": "1-30"
+        },
+        {
+          "repo": "PDF-EDITOR",
+          "commit": "2c6d4a9144",
+          "path": "src/i18n/locales/de.ts",
+          "lines": "155-156"
+        },
+        {
+          "repo": "PDF-EDITOR",
+          "commit": "2c6d4a9144",
+          "path": "src/stores/document.ts",
+          "lines": "29"
+        },
+        {
+          "repo": "PDF-EDITOR",
+          "commit": "2c6d4a9144",
+          "path": "src/lib/image.ts",
+          "lines": "4"
+        },
+        {
+          "repo": "PDF-EDITOR",
+          "commit": "2c6d4a9144",
+          "path": "src/components/SignatureDialog.vue",
+          "lines": "9"
+        }
+      ]
+    },
+    {
+      "id": "pdf-editor.technik.verarbeitung.en",
+      "tool_id": "pdf-editor",
+      "lang": "en",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Is my PDF uploaded? Size limits",
+      "keywords": [
+        "upload",
+        "uploaded",
+        "server",
+        "browser",
+        "privacy",
+        "safe",
+        "size",
+        "limit",
+        "100 mb"
+      ],
+      "public_url": "https://kodinitools.com/pdf-editor/?lang=en",
+      "content": "No. The PDF Editor runs entirely in your browser. Your PDFs, images and signatures are not uploaded to a server. “Share” only uses your device's share menu, without an upload.\nLimits: PDF files up to 100 MB, images up to 20 MB, signature images up to 5 MB.",
+      "facts": [
+        "pdf-editor.max_pdf_mb",
+        "pdf-editor.max_image_mb",
+        "pdf-editor.max_signature_mb"
+      ],
+      "provenance": [
+        {
+          "repo": "PDF-EDITOR",
+          "commit": "2c6d4a9144",
+          "path": "README.md",
+          "lines": "1-30"
+        },
+        {
+          "repo": "PDF-EDITOR",
+          "commit": "2c6d4a9144",
+          "path": "src/i18n/locales/de.ts",
+          "lines": "155-156"
+        },
+        {
+          "repo": "PDF-EDITOR",
+          "commit": "2c6d4a9144",
+          "path": "src/stores/document.ts",
+          "lines": "29"
+        },
+        {
+          "repo": "PDF-EDITOR",
+          "commit": "2c6d4a9144",
+          "path": "src/lib/image.ts",
+          "lines": "4"
+        },
+        {
+          "repo": "PDF-EDITOR",
+          "commit": "2c6d4a9144",
+          "path": "src/components/SignatureDialog.vue",
+          "lines": "9"
+        }
+      ]
+    }
+  ]
+}

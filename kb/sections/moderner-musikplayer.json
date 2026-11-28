@@ -1,0 +1,124 @@
+{
+  "tool_id": "moderner-musikplayer",
+  "sections": [
+    {
+      "id": "moderner-musikplayer.bedienung.radio.de",
+      "tool_id": "moderner-musikplayer",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "KodiniTools Radio im Modernen Musikplayer hören",
+      "keywords": [
+        "radio",
+        "hören",
+        "abspielen",
+        "einschalten",
+        "musik"
+      ],
+      "public_url": "https://kodinitools.com/modernermusikplayer/",
+      "content": "1. Öffnen Sie den Modernen Musikplayer.\n2. Klicken Sie auf „Radio einschalten“. Mit „Radio ausschalten“ beenden Sie die Wiedergabe.\n3. Sie können zum nächsten oder vorherigen Titel springen, mischen, wiederholen, suchen und die Lautstärke einstellen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Moderner-Musikplayer",
+          "commit": "f5628622d3",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Moderner-Musikplayer",
+          "commit": "f5628622d3",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "moderner-musikplayer.bedienung.radio.en",
+      "tool_id": "moderner-musikplayer",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Listen to KodiniTools Radio in the Modern Music Player",
+      "keywords": [
+        "radio",
+        "listen",
+        "play",
+        "turn on",
+        "music"
+      ],
+      "public_url": "https://kodinitools.com/modernermusikplayer/?lang=en",
+      "content": "1. Open the Modern Music Player.\n2. Click “Turn radio on”. “Turn radio off” stops playback.\n3. You can skip to the next or previous track, shuffle, repeat, search and set the volume.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Moderner-Musikplayer",
+          "commit": "f5628622d3",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Moderner-Musikplayer",
+          "commit": "f5628622d3",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "moderner-musikplayer.technik.eigene-dateien.de",
+      "tool_id": "moderner-musikplayer",
+      "lang": "de",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Kann ich im Modernen Musikplayer eigene Dateien abspielen?",
+      "keywords": [
+        "eigene dateien",
+        "hochladen",
+        "upload",
+        "server",
+        "radio"
+      ],
+      "public_url": "https://kodinitools.com/modernermusikplayer/",
+      "content": "Nein. Der Moderne Musikplayer spielt das KodiniTools Radio, das vom KodiniTools-Server gestreamt wird. Eigene Dateien können Besucher dort nicht hochladen.\nFür Ihre eigene Musik nutzen Sie den Musikplayer; er spielt Ihre Dateien lokal im Browser ab.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Moderner-Musikplayer",
+          "commit": "f5628622d3",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Moderner-Musikplayer",
+          "commit": "f5628622d3",
+          "path": "src/components/admin"
+        }
+      ]
+    },
+    {
+      "id": "moderner-musikplayer.technik.eigene-dateien.en",
+      "tool_id": "moderner-musikplayer",
+      "lang": "en",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Can I play my own files in the Modern Music Player?",
+      "keywords": [
+        "own files",
+        "upload",
+        "server",
+        "radio"
+      ],
+      "public_url": "https://kodinitools.com/modernermusikplayer/?lang=en",
+      "content": "No. The Modern Music Player plays KodiniTools Radio, streamed from the KodiniTools server. Visitors cannot upload their own files there.\nFor your own music, use the Music Player; it plays your files locally in the browser.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Moderner-Musikplayer",
+          "commit": "f5628622d3",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Moderner-Musikplayer",
+          "commit": "f5628622d3",
+          "path": "src/components/admin"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "tool_id": "visualizer",
+  "sections": [
+    {
+      "id": "visualizer.bedienung.video-erstellen.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Aus Musik ein Video mit Visualisierung erstellen",
+      "keywords": [
+        "musikvideo",
+        "visualisierung",
+        "video",
+        "tiktok",
+        "reel",
+        "youtube",
+        "mp4",
+        "gif",
+        "webm"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app",
+      "content": "1. Öffnen Sie den Audio-Visualizer und laden Sie eine Audiodatei; optional ein Bild oder Video als Hintergrund. Auch das Mikrofon ist als Quelle möglich.\n2. Wählen Sie eine Visualisierung und das Format, etwa TikTok/Reel/Story (1080×1920), Post (1080×1080) oder YouTube (1920×1080).\n3. Speichern Sie das Ergebnis auf einem dieser Wege:\n   - Aufnahme in Echtzeit, danach „Video herunterladen“ (WebM).\n   - „MP4 speichern“ für eine MP4-Datei.\n   - „Offline exportieren“ erstellt MP4 schneller als in Echtzeit (nur in Chrome und Edge).\n   - „Als GIF exportieren“ für ein animiertes GIF.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/lib/i18n/de.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/lib/i18n/en.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/components/FileUploadPanel.vue",
+          "lines": "67"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "README.md"
+        }
+      ]
+    },
+    {
+      "id": "visualizer.bedienung.video-erstellen.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Create a video with visualization from music",
+      "keywords": [
+        "music video",
+        "visualization",
+        "video",
+        "tiktok",
+        "reel",
+        "youtube",
+        "mp4",
+        "gif",
+        "webm"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app?lang=en",
+      "content": "1. Open the Audio Visualizer and load an audio file; optionally an image or video as background. The microphone also works as a source.\n2. Pick a visualization and a format, such as TikTok/Reel/Story (1080×1920), Post (1080×1080) or YouTube (1920×1080).\n3. Save the result in one of these ways:\n   - Record in real time, then “Download Video” (WebM).\n   - “Save MP4” for an MP4 file.\n   - “Export offline” creates MP4 faster than real time (Chrome and Edge only).\n   - “Export as GIF” for an animated GIF.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/lib/i18n/de.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/lib/i18n/en.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/components/FileUploadPanel.vue",
+          "lines": "67"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "README.md"
+        }
+      ]
+    },
+    {
+      "id": "visualizer.technik.verarbeitung.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Audio-Visualizer: Was läuft im Browser, was auf dem Server?",
+      "keywords": [
+        "upload",
+        "server",
+        "browser",
+        "mp4",
+        "gif",
+        "gelöscht",
+        "größe",
+        "limit"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/",
+      "content": "Der Audio-Visualizer arbeitet gemischt:\n- Im Browser: die Visualisierung, die Echtzeit-Aufnahme als WebM und der „Offline exportieren“-Export als MP4 (Chrome und Edge).\n- Auf dem KodiniTools-Server: „MP4 speichern“ (Umwandlung der Aufnahme), „Als GIF exportieren“ und der Export in hoher Qualität. Dafür wird die Datei hochgeladen, höchstens 5 GB.\nDateien auf dem Server werden nach 1 Stunde automatisch gelöscht.",
+      "facts": [
+        "visualizer.upload_max_gb",
+        "visualizer.cleanup_min"
+      ],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "server/routes/api.js",
+          "lines": "58,114,201,707,1042"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "1264-1290"
+        }
+      ]
+    },
+    {
+      "id": "visualizer.technik.verarbeitung.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Audio Visualizer: what runs in the browser, what on the server?",
+      "keywords": [
+        "upload",
+        "server",
+        "browser",
+        "mp4",
+        "gif",
+        "deleted",
+        "size",
+        "limit"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/?lang=en",
+      "content": "The Audio Visualizer works in two ways:\n- In the browser: the visualization, real-time recording as WebM and “Export offline” as MP4 (Chrome and Edge).\n- On the KodiniTools server: “Save MP4” (converting the recording), “Export as GIF” and the high-quality export. For these the file is uploaded, up to 5 GB.\nFiles on the server are deleted automatically after 1 hour.",
+      "facts": [
+        "visualizer.upload_max_gb",
+        "visualizer.cleanup_min"
+      ],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "server/routes/api.js",
+          "lines": "58,114,201,707,1042"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "3b48bf1da9",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "1264-1290"
+        }
+      ]
+    }
+  ]
+}

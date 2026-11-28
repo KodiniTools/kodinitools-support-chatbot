@@ -1,0 +1,125 @@
+{
+  "tool_id": "color-extractor",
+  "sections": [
+    {
+      "id": "color-extractor.bedienung.palette.de",
+      "tool_id": "color-extractor",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Die Farbpalette eines Bildes herausfinden",
+      "keywords": [
+        "farben",
+        "palette",
+        "hex",
+        "rgb",
+        "kopieren",
+        "bild"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/app",
+      "content": "1. Öffnen Sie den Kodini Farbextraktor und laden Sie ein Bild hoch, per Klick, Drag & Drop oder mit Strg+V.\n2. Stellen Sie die „Anzahl Farben“ ein (1 bis 20). Die Farbpunkte auf dem Bild können Sie verschieben, um andere Farben aufzunehmen.\n3. Wählen Sie das „Format“ (zum Beispiel HEX, RGB oder HSL). Ein Klick auf eine Farbe kopiert den Wert.\n4. Unter „Export“: „In Zwischenablage kopieren“ für die ganze Palette oder „Als Bild herunterladen“.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "5a900644f8",
+          "path": "src/i18n/translations.ts",
+          "lines": "7-18,346-358"
+        }
+      ]
+    },
+    {
+      "id": "color-extractor.bedienung.palette.en",
+      "tool_id": "color-extractor",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Find the colour palette of an image",
+      "keywords": [
+        "colors",
+        "palette",
+        "hex",
+        "rgb",
+        "copy",
+        "image"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/app?lang=en",
+      "content": "1. Open the Kodini Color Extractor and upload an image by clicking, drag and drop or Ctrl+V.\n2. Set the “Number of colors” (1 to 20). You can move the color points on the image to pick other colors.\n3. Choose the “Format” (for example HEX, RGB or HSL). Clicking a color copies its value.\n4. Under “Export”: “Copy to clipboard” for the whole palette or “Download as Image”.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "5a900644f8",
+          "path": "src/i18n/translations.ts",
+          "lines": "7-18,346-358"
+        }
+      ]
+    },
+    {
+      "id": "color-extractor.technik.formate.de",
+      "tool_id": "color-extractor",
+      "lang": "de",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Farbextraktor: Exportformate und Datenschutz",
+      "keywords": [
+        "export",
+        "css",
+        "scss",
+        "tailwind",
+        "json",
+        "upload",
+        "browser"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/",
+      "content": "Der Kodini Farbextraktor läuft vollständig in Ihrem Browser; das Bild wird nicht hochgeladen.\nFarbwerte gibt es als HEX, RGB, RGBA, HSL, HSLA, CSS-Variablen, SCSS, Tailwind und Design-Tokens (JSON). Die Palette als Bild speichern Sie als PNG, JPG oder WebP.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "5a900644f8",
+          "path": "src/lib/core/paletteExport.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "5a900644f8",
+          "path": "CONTEXT.md",
+          "lines": "135-138"
+        }
+      ]
+    },
+    {
+      "id": "color-extractor.technik.formate.en",
+      "tool_id": "color-extractor",
+      "lang": "en",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Color Extractor: export formats and privacy",
+      "keywords": [
+        "export",
+        "css",
+        "scss",
+        "tailwind",
+        "json",
+        "upload",
+        "browser"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/?lang=en",
+      "content": "The Kodini Color Extractor runs entirely in your browser; the image is not uploaded.\nColor values are available as HEX, RGB, RGBA, HSL, HSLA, CSS variables, SCSS, Tailwind and design tokens (JSON). You can save the palette as an image in PNG, JPG or WebP.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "5a900644f8",
+          "path": "src/lib/core/paletteExport.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "5a900644f8",
+          "path": "CONTEXT.md",
+          "lines": "135-138"
+        }
+      ]
+    }
+  ]
+}

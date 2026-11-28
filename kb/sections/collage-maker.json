@@ -1,0 +1,165 @@
+{
+  "tool_id": "collage-maker",
+  "sections": [
+    {
+      "id": "collage-maker.bedienung.erstellen.de",
+      "tool_id": "collage-maker",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Eine Fotocollage erstellen",
+      "keywords": [
+        "collage",
+        "layout",
+        "bilder",
+        "pdf",
+        "drucken",
+        "herunterladen"
+      ],
+      "public_url": "https://kodinitools.com/collagemaker/editor",
+      "content": "1. Öffnen Sie die Fotocollage und klicken Sie auf „Bilder auswählen“ oder „Ordner auswählen“.\n2. Wählen Sie unter „Layout“ eine Anordnung, etwa Freestyle, Grid 2×2, Grid 3×3 oder Magazin, und passen Sie Bilder, Text und Leinwand an.\n3. Speichern Sie mit „Herunterladen“ als PNG, JPEG, WebP oder PDF oder drucken Sie mit „Drucken“.\nEigene Vorlagen können Sie im Browser speichern.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Collage-Maker",
+          "commit": "96c297b33a",
+          "path": "src/i18n/de.ts",
+          "lines": "269-283"
+        },
+        {
+          "repo": "Collage-Maker",
+          "commit": "96c297b33a",
+          "path": "src/i18n/en.ts",
+          "lines": "268-269"
+        },
+        {
+          "repo": "Collage-Maker",
+          "commit": "96c297b33a",
+          "path": "src/components/ExportControls.vue",
+          "lines": "53-57"
+        }
+      ]
+    },
+    {
+      "id": "collage-maker.bedienung.erstellen.en",
+      "tool_id": "collage-maker",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Create a photo collage",
+      "keywords": [
+        "collage",
+        "layout",
+        "images",
+        "pdf",
+        "print",
+        "download"
+      ],
+      "public_url": "https://kodinitools.com/collagemaker/editor?lang=en",
+      "content": "1. Open the Photo Collage and click “Select Images” or “Select Folder”.\n2. Choose an arrangement under “Layout”, such as Freestyle, Grid 2×2, Grid 3×3 or Magazine, and adjust images, text and canvas.\n3. Save with “Download” as PNG, JPEG, WebP or PDF, or print with “Print”.\nYou can save your own templates in the browser.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Collage-Maker",
+          "commit": "96c297b33a",
+          "path": "src/i18n/de.ts",
+          "lines": "269-283"
+        },
+        {
+          "repo": "Collage-Maker",
+          "commit": "96c297b33a",
+          "path": "src/i18n/en.ts",
+          "lines": "268-269"
+        },
+        {
+          "repo": "Collage-Maker",
+          "commit": "96c297b33a",
+          "path": "src/components/ExportControls.vue",
+          "lines": "53-57"
+        }
+      ]
+    },
+    {
+      "id": "collage-maker.technik.verarbeitung.de",
+      "tool_id": "collage-maker",
+      "lang": "de",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Fotocollage: Upload und Bildgröße",
+      "keywords": [
+        "upload",
+        "browser",
+        "größe",
+        "50 mb",
+        "datenschutz",
+        "formate"
+      ],
+      "public_url": "https://kodinitools.com/collagemaker/",
+      "content": "Die Fotocollage läuft vollständig in Ihrem Browser; Ihre Bilder werden nicht hochgeladen.\nPro Bild sind bis zu 50 MB möglich (zum Beispiel PNG, JPG, WebP). Die Leinwand kann 10 bis 8.000 Pixel groß sein.",
+      "facts": [
+        "collage-maker.max_image_mb"
+      ],
+      "provenance": [
+        {
+          "repo": "Collage-Maker",
+          "commit": "96c297b33a",
+          "path": "src/components/ImageUploader.vue",
+          "lines": "90"
+        },
+        {
+          "repo": "Collage-Maker",
+          "commit": "96c297b33a",
+          "path": "src/composables/useCanvasSettings.ts",
+          "lines": "20-21"
+        },
+        {
+          "repo": "Collage-Maker",
+          "commit": "96c297b33a",
+          "path": "CONTEXT.md",
+          "lines": "42"
+        }
+      ]
+    },
+    {
+      "id": "collage-maker.technik.verarbeitung.en",
+      "tool_id": "collage-maker",
+      "lang": "en",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Photo Collage: upload and image size",
+      "keywords": [
+        "upload",
+        "browser",
+        "size",
+        "50 mb",
+        "privacy",
+        "formats"
+      ],
+      "public_url": "https://kodinitools.com/collagemaker/?lang=en",
+      "content": "The Photo Collage runs entirely in your browser; your images are not uploaded.\nEach image can be up to 50 MB (for example PNG, JPG, WebP). The canvas can be 10 to 8,000 pixels.",
+      "facts": [
+        "collage-maker.max_image_mb"
+      ],
+      "provenance": [
+        {
+          "repo": "Collage-Maker",
+          "commit": "96c297b33a",
+          "path": "src/components/ImageUploader.vue",
+          "lines": "90"
+        },
+        {
+          "repo": "Collage-Maker",
+          "commit": "96c297b33a",
+          "path": "src/composables/useCanvasSettings.ts",
+          "lines": "20-21"
+        },
+        {
+          "repo": "Collage-Maker",
+          "commit": "96c297b33a",
+          "path": "CONTEXT.md",
+          "lines": "42"
+        }
+      ]
+    }
+  ]
+}

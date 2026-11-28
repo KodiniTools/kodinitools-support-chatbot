@@ -1,0 +1,133 @@
+{
+  "tool_id": "ultimativer-musikplayer",
+  "sections": [
+    {
+      "id": "ultimativer-musikplayer.bedienung.abspielen.de",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Eigene Musik im Musikplayer abspielen",
+      "keywords": [
+        "abspielen",
+        "musik",
+        "ordner",
+        "playlist",
+        "equalizer",
+        "visualizer"
+      ],
+      "public_url": "https://kodinitools.com/ultimativer-musikplayer/app/",
+      "content": "1. Öffnen Sie den Musikplayer und klicken Sie auf „Dateien auswählen“ oder „Ordner auswählen“, oder legen Sie Dateien und Ordner im Feld ab.\n2. Die Titel erscheinen in der Wiedergabeliste; dort können Sie suchen, mischen und wiederholen.\n3. Mit dem Equalizer passen Sie den Klang an, die Visualisierung bietet 10 Modi.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "a395d07b33",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js",
+          "lines": "14,48-50"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "a395d07b33",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js"
+        }
+      ]
+    },
+    {
+      "id": "ultimativer-musikplayer.bedienung.abspielen.en",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Play your own music in the Music Player",
+      "keywords": [
+        "play",
+        "music",
+        "folder",
+        "playlist",
+        "equalizer",
+        "visualizer"
+      ],
+      "public_url": "https://kodinitools.com/ultimativer-musikplayer/app/?lang=en",
+      "content": "1. Open the Music Player and click “Select Files” or “Select Folder”, or drop files and folders onto the area.\n2. The tracks appear in the playlist, where you can search, shuffle and repeat.\n3. The equalizer adjusts the sound; the visualization offers 10 modes.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "a395d07b33",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js",
+          "lines": "14,48-50"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "a395d07b33",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js"
+        }
+      ]
+    },
+    {
+      "id": "ultimativer-musikplayer.technik.verarbeitung.de",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "de",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Musikplayer: Werden meine Dateien hochgeladen?",
+      "keywords": [
+        "upload",
+        "browser",
+        "lokal",
+        "datenschutz",
+        "export"
+      ],
+      "public_url": "https://kodinitools.com/ultimativer-musikplayer/",
+      "content": "Nein. Ihre Audiodateien bleiben lokal; der Musikplayer spielt sie direkt in Ihrem Browser ab. Er ist ein reiner Player und speichert keine bearbeiteten Dateien.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "a395d07b33",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js",
+          "lines": "34"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "a395d07b33",
+          "path": "src/components/vue/ultimativer-musikplayer/AudioUploader.vue",
+          "lines": "42"
+        }
+      ]
+    },
+    {
+      "id": "ultimativer-musikplayer.technik.verarbeitung.en",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "en",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Music Player: are my files uploaded?",
+      "keywords": [
+        "upload",
+        "browser",
+        "local",
+        "privacy",
+        "export"
+      ],
+      "public_url": "https://kodinitools.com/ultimativer-musikplayer/?lang=en",
+      "content": "No. Your audio files stay local; the Music Player plays them right in your browser. It is a player only and does not save processed files.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "a395d07b33",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js",
+          "lines": "34"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "a395d07b33",
+          "path": "src/components/vue/ultimativer-musikplayer/AudioUploader.vue",
+          "lines": "42"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "tool_id": "alarmtool",
+  "sections": [
+    {
+      "id": "alarmtool.bedienung.aufnehmen.de",
+      "tool_id": "alarmtool",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Einen Alarmton erstellen und als Datei speichern",
+      "keywords": [
+        "alarm",
+        "alarmton",
+        "aufnahme",
+        "mp3",
+        "wav",
+        "download",
+        "preset"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/app/",
+      "content": "1. Öffnen Sie das Alarmtool und wählen Sie ein Alarm-Preset; mit „Abspielen“ hören Sie es an. Klang, Wellenform und Filter können Sie anpassen.\n2. Starten Sie den Alarm, wählen Sie unter „Dauer:“ 30 Sekunden bis 5 Minuten und bei Bedarf unter „Umwandeln in:“ MP3 oder WAV.\n3. Klicken Sie auf „Aufnahme starten“. Nach der gewählten Dauer erscheint „Download“.\nTastenkürzel: Leertaste startet und pausiert, Esc stoppt, M schaltet stumm, L wiederholt.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/de.ts",
+          "lines": "145-171"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "alarmtool.bedienung.aufnehmen.en",
+      "tool_id": "alarmtool",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Create an alarm sound and save it as a file",
+      "keywords": [
+        "alarm",
+        "alarm sound",
+        "recording",
+        "mp3",
+        "wav",
+        "download",
+        "preset"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/app/?lang=en",
+      "content": "1. Open the Alarm Tool and pick an alarm preset; “Play” lets you listen to it. You can adjust sound, waveform and filter.\n2. Start the alarm, choose a duration from 30 seconds to 5 minutes and, if you like, MP3 or WAV under “Convert to:”.\n3. Click “Start Recording”. After the chosen duration, “Download” appears.\nShortcuts: Space starts and pauses, Esc stops, M mutes, L loops.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/de.ts",
+          "lines": "145-171"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "alarmtool.technik.verarbeitung.de",
+      "tool_id": "alarmtool",
+      "lang": "de",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Alarmtool: Upload und gespeicherte Einstellungen",
+      "keywords": [
+        "upload",
+        "browser",
+        "einstellungen",
+        "speichern",
+        "json",
+        "datenschutz"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/",
+      "content": "Das Alarmtool erzeugt alle Töne in Ihrem Browser; es wird nichts hochgeladen.\nIhre Einstellungen können Sie im Browser speichern und laden oder als JSON-Datei exportieren und wieder importieren, etwa für ein anderes Gerät. Gespeicherte Einstellungen gehen verloren, wenn Sie die Browserdaten löschen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/SettingsPanel.vue",
+          "lines": "28"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "CONTEXT.md"
+        }
+      ]
+    },
+    {
+      "id": "alarmtool.technik.verarbeitung.en",
+      "tool_id": "alarmtool",
+      "lang": "en",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Alarm Tool: upload and saved settings",
+      "keywords": [
+        "upload",
+        "browser",
+        "settings",
+        "save",
+        "json",
+        "privacy"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/?lang=en",
+      "content": "The Alarm Tool generates all sounds in your browser; nothing is uploaded.\nYou can save and load your settings in the browser or export them as a JSON file and import them again, for example on another device. Saved settings are lost if you clear your browser data.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/SettingsPanel.vue",
+          "lines": "28"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "CONTEXT.md"
+        }
+      ]
+    }
+  ]
+}

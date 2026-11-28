@@ -1,0 +1,33 @@
+{
+  "name": "kodinitools-support-chatbot",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Support-Chatbot für kodinitools.com – Wissensbasis, Importwerkzeug und (ab Etappe 3) Chat-Server",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "kb:validate": "tsx src/cli/kb.ts validate",
+    "kb:check": "tsx src/cli/kb.ts check",
+    "kb:approve": "tsx src/cli/kb.ts approve",
+    "kb:export": "tsx src/cli/kb.ts export",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "format": "prettier --write ."
+  },
+  "dependencies": {
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.5",
+    "@types/node": "^22.20.7",
+    "eslint": "^9.39.5",
+    "prettier": "^3.10.1",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.74.0",
+    "vitest": "^3.2.7"
+  }
+}

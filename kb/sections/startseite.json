@@ -1,0 +1,139 @@
+{
+  "tool_id": "startseite",
+  "sections": [
+    {
+      "id": "startseite.ueberblick.kodinitools.de",
+      "tool_id": "startseite",
+      "lang": "de",
+      "topic": "ueberblick",
+      "status": "entwurf",
+      "title": "Was ist KodiniTools?",
+      "keywords": [
+        "kodinitools",
+        "tools",
+        "kostenlos",
+        "anmeldung",
+        "konto",
+        "übersicht"
+      ],
+      "public_url": "https://kodinitools.com/",
+      "content": "KodiniTools bietet kostenlose Online-Werkzeuge für Audio, Bilder, Video und Texte, ohne Installation und ohne Benutzerkonto. Dazu gehören zum Beispiel Audio-Konverter, Audio-Schneider, Equalizer, Bildkonverter, Fotocollage, PDF-Editor und Texteditor.\nViele Tools arbeiten direkt in Ihrem Browser. Einige verarbeiten Dateien auf dem KodiniTools-Server; welches Tool was tut, erkläre ich Ihnen gern für das jeweilige Tool.\nAlle Tools finden Sie in der Übersicht auf der Startseite.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/locales/en.json"
+        },
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/toolCatalog.ts"
+        }
+      ]
+    },
+    {
+      "id": "startseite.ueberblick.kodinitools.en",
+      "tool_id": "startseite",
+      "lang": "en",
+      "topic": "ueberblick",
+      "status": "entwurf",
+      "title": "What is KodiniTools?",
+      "keywords": [
+        "kodinitools",
+        "tools",
+        "free",
+        "sign up",
+        "account",
+        "overview"
+      ],
+      "public_url": "https://kodinitools.com/?lang=en",
+      "content": "KodiniTools offers free online tools for audio, images, video and text, with no installation and no user account. They include, for example, the Audio Converter, Audio Cutter, equalizers, Image Converter, Photo Collage, PDF Editor and Text Editor.\nMany tools work right in your browser. Some process files on the KodiniTools server; I can explain for each tool what happens where.\nYou will find all tools in the overview on the home page.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/locales/en.json"
+        },
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/toolCatalog.ts"
+        }
+      ]
+    },
+    {
+      "id": "startseite.technik.browser-oder-server.de",
+      "tool_id": "startseite",
+      "lang": "de",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Welche Tools arbeiten im Browser, welche auf dem Server?",
+      "keywords": [
+        "browser",
+        "server",
+        "upload",
+        "datenschutz",
+        "hochgeladen",
+        "lokal"
+      ],
+      "public_url": "https://kodinitools.com/",
+      "content": "Nur im Browser, ohne Upload: Audio-Normalizer, 19-Band EQ Pro, Interaktiver Audio-Equalizer, Wiedergabelisten-Generator, Musikplayer, Alarmtool, Fotocollage, Kodini Farbextraktor, Texteditor und PDF-Editor.\nTeils Browser, teils Server: Audio-Konverter (ab 20 MB Server), Audio-Schneider (Server-Modus nur für manche Formate), Audio-Visualizer (MP4-, GIF- und HQ-Export), Bildkonverter (Öffnen von TIFF, HEIC und RAW, Speichern als TIFF, HEIF, GIF und SVG) und Batch Bildbearbeitung (nur SVG-Export).\nAuf dem Server: MP3-Konverter, Wiedergabelisten-Konverter, Videokonverter und Favicon-Generator. Der Moderne Musikplayer streamt das KodiniTools Radio vom Server, die Bildergalerie liefert ihre Bilder vom Server.\nHochgeladene Dateien werden nach der Verarbeitung automatisch gelöscht; die genauen Fristen nenne ich Ihnen je Tool.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/toolCatalog.ts"
+        },
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "startseite.technik.browser-oder-server.en",
+      "tool_id": "startseite",
+      "lang": "en",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Which tools work in the browser and which on the server?",
+      "keywords": [
+        "browser",
+        "server",
+        "upload",
+        "privacy",
+        "uploaded",
+        "local"
+      ],
+      "public_url": "https://kodinitools.com/?lang=en",
+      "content": "Browser only, no upload: Audio Normalizer, 19-Band EQ Pro, Interactive Audio Equalizer, Audio Playlist Generator, Music Player, Alarm Tool, Photo Collage, Kodini Color Extractor, Text Editor and PDF Editor.\nPartly browser, partly server: Audio Converter (server from 20 MB), Audio Cutter (server mode only for some formats), Audio Visualizer (MP4, GIF and HQ export), Image Converter (opening TIFF, HEIC and RAW, saving as TIFF, HEIF, GIF and SVG) and Batch Image Editor (SVG export only).\nOn the server: MP3 Converter, Playlist to WebM Converter, Video Converter and Favicon Generator. The Modern Music Player streams KodiniTools Radio from the server, and the gallery serves its images from the server.\nUploaded files are deleted automatically after processing; I can tell you the exact times per tool.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/content/toolCatalog.ts"
+        },
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "252ea346bf",
+          "path": "src/locales/de.json"
+        }
+      ]
+    }
+  ]
+}

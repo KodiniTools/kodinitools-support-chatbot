@@ -1,0 +1,152 @@
+{
+  "tool_id": "playlist-generator",
+  "sections": [
+    {
+      "id": "playlist-generator.bedienung.erstellen.de",
+      "tool_id": "playlist-generator",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Eine Wiedergabeliste (zum Beispiel M3U) erstellen",
+      "keywords": [
+        "wiedergabeliste",
+        "playlist",
+        "m3u",
+        "erstellen",
+        "speichern",
+        "sortieren"
+      ],
+      "public_url": "https://kodinitools.com/playlist_generator/app",
+      "content": "1. Öffnen Sie den Wiedergabelisten-Generator und klicken Sie auf „Dateien hinzufügen“ oder „Ordner hinzufügen“ (auch ZIP-Archive und vorhandene Listen im Format M3U, M3U8, PLS oder XSPF sind möglich).\n2. Sortieren Sie die Titel alphabetisch, nach Datum, Interpret, zufällig oder von Hand.\n3. Wählen Sie das Ausgabeformat, zum Beispiel M3U.\n4. Klicken Sie auf „Speichern“ oder kopieren Sie die Liste mit „Kopieren“.\nWichtig für M3U und XSPF: Speichern Sie die Wiedergabeliste im selben Ordner wie Ihre Audiodateien, damit Mediaplayer wie VLC die Titel finden.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/de.ts",
+          "lines": "119-160"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/en.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/components/PlaylistConfig.vue",
+          "lines": "48,58"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/stores/playlist.ts",
+          "lines": "23-35,100"
+        }
+      ]
+    },
+    {
+      "id": "playlist-generator.bedienung.erstellen.en",
+      "tool_id": "playlist-generator",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Create a playlist (for example M3U)",
+      "keywords": [
+        "playlist",
+        "m3u",
+        "create",
+        "save",
+        "sort"
+      ],
+      "public_url": "https://kodinitools.com/playlist_generator/app?lang=en",
+      "content": "1. Open the Audio Playlist Generator and click “Add Files” or “Add Folder” (ZIP archives and existing M3U, M3U8, PLS or XSPF lists also work).\n2. Sort the tracks alphabetically, by date, by artist, randomly or by hand.\n3. Choose the output format, for example M3U.\n4. Click “Save As...” or copy the list with “Copy”.\nImportant for M3U and XSPF: save the playlist in the same folder as your audio files so that media players such as VLC can find the tracks.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/de.ts",
+          "lines": "119-160"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/en.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/components/PlaylistConfig.vue",
+          "lines": "48,58"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/stores/playlist.ts",
+          "lines": "23-35,100"
+        }
+      ]
+    },
+    {
+      "id": "playlist-generator.technik.formate.de",
+      "tool_id": "playlist-generator",
+      "lang": "de",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Wiedergabelisten-Generator: Formate und Datenschutz",
+      "keywords": [
+        "formate",
+        "m3u",
+        "m3u8",
+        "pls",
+        "xspf",
+        "csv",
+        "json",
+        "upload",
+        "browser"
+      ],
+      "public_url": "https://kodinitools.com/playlist_generator/",
+      "content": "Der Wiedergabelisten-Generator läuft vollständig in Ihrem Browser und lädt nichts hoch. Er erzeugt nur die Listendatei; Ihre Audiodateien werden nicht verändert oder umgewandelt.\nAusgabeformate: M3U (Standard), M3U8, PLS, TXT, CUE, CSV, JSON, XSPF, YouTube-Kapitel (TXT), Markdown und BBCode.\nMöchten Sie mehrere Titel zu einer einzigen Audiodatei zusammenfügen, nutzen Sie den Wiedergabelisten-Konverter.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/stores/playlist.ts",
+          "lines": "23-35,437-447"
+        }
+      ]
+    },
+    {
+      "id": "playlist-generator.technik.formate.en",
+      "tool_id": "playlist-generator",
+      "lang": "en",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Audio Playlist Generator: formats and privacy",
+      "keywords": [
+        "formats",
+        "m3u",
+        "m3u8",
+        "pls",
+        "xspf",
+        "csv",
+        "json",
+        "upload",
+        "browser"
+      ],
+      "public_url": "https://kodinitools.com/playlist_generator/?lang=en",
+      "content": "The Audio Playlist Generator runs entirely in your browser and uploads nothing. It only creates the list file; your audio files are not changed or converted.\nOutput formats: M3U (default), M3U8, PLS, TXT, CUE, CSV, JSON, XSPF, YouTube chapters (TXT), Markdown and BBCode.\nTo join several tracks into a single audio file, use the Playlist to WebM Converter.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/stores/playlist.ts",
+          "lines": "23-35,437-447"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "tool_id": "audio-cutter",
+  "sections": [
+    {
+      "id": "audio-cutter.bedienung.schneiden.de",
+      "tool_id": "audio-cutter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Einen Teil einer Audiodatei ausschneiden",
+      "keywords": [
+        "schneiden",
+        "kürzen",
+        "ausschneiden",
+        "auswahl",
+        "exportieren",
+        "trimmen"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app",
+      "content": "1. Öffnen Sie den Audio-Schneider und ziehen Sie eine Datei in das Feld, klicken Sie auf „auswählen“ oder fügen Sie sie mit Strg+V ein.\n2. Markieren Sie den Bereich in der Wellenform oder geben Sie Start und Ende als Zeit ein (Minuten:Sekunden.Millisekunden).\n3. Wählen Sie „Auswahl behalten“ (nur den Bereich behalten) oder „Auswahl entfernen“ (Bereich löschen, Rest verbinden).\n4. Klicken Sie auf „Schneiden“. Sie können mehrmals schneiden und Schritte rückgängig machen.\n5. Klicken Sie auf „Exportieren“ und danach auf „{Dateiname} herunterladen“.\nHinweis „Erst schneiden, dann exportieren.“: Es wurde noch kein Schnitt ausgeführt.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "bed9af2e28",
+          "path": "src/i18n/locales/de.ts",
+          "lines": "57,139-152"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "bed9af2e28",
+          "path": "src/i18n/locales/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "audio-cutter.bedienung.schneiden.en",
+      "tool_id": "audio-cutter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Cut a part out of an audio file",
+      "keywords": [
+        "cut",
+        "trim",
+        "selection",
+        "export",
+        "shorten"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app?lang=en",
+      "content": "1. Open the Audio Cutter and drop a file onto the area, click “browse” or paste it with Ctrl+V.\n2. Mark the range in the waveform or enter start and end as a time (minutes:seconds.milliseconds).\n3. Choose “Keep selection” (keep only the range) or “Remove selection” (delete the range and join the rest).\n4. Click “Cut”. You can cut several times and undo steps.\n5. Click “Export”, then “Download {file name}”.\nThe note “Cut first, then export.” means no cut has been made yet.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "bed9af2e28",
+          "path": "src/i18n/locales/de.ts",
+          "lines": "57,139-152"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "bed9af2e28",
+          "path": "src/i18n/locales/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "audio-cutter.technik.verarbeitung.de",
+      "tool_id": "audio-cutter",
+      "lang": "de",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Wird beim Audio-Schneider etwas hochgeladen? Welche Formate?",
+      "keywords": [
+        "upload",
+        "browser",
+        "server",
+        "lokal",
+        "formate",
+        "wav",
+        "mp3",
+        "flac",
+        "ogg",
+        "größe"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/",
+      "content": "Standardmäßig schneidet der Audio-Schneider sample-genau direkt in Ihrem Browser, ohne Upload.\n- Export im Browser: WAV (16 Bit, 24 Bit oder 32 Bit Float), MP3 (voreingestellt 192 kbps) und FLAC. AAC (M4A) und Opus (WebM) nur, wenn Ihr Browser die nötige Kodierung unterstützt.\n- Für manche Formate wie OGG gibt es einen Server-Modus. Dabei wird die Datei auf den KodiniTools-Server übertragen (bis 300 MB) und nach der Verarbeitung sofort gelöscht. Die Meldung „Dieses Format ist nur im Server-Modus verfügbar.“ weist darauf hin.\nIm Browser-Modus hängt die mögliche Dateigröße vom Arbeitsspeicher Ihres Geräts ab.",
+      "facts": [
+        "audio-cutter.server_max_mb"
+      ],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "bed9af2e28",
+          "path": "src/stores/audioCutter.ts",
+          "lines": "57-65"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "bed9af2e28",
+          "path": "server/index.js",
+          "lines": "17,76"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "bed9af2e28",
+          "path": "src/i18n/locales/de.ts",
+          "lines": "59,173-189"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "bed9af2e28",
+          "path": "README.md"
+        }
+      ]
+    },
+    {
+      "id": "audio-cutter.technik.verarbeitung.en",
+      "tool_id": "audio-cutter",
+      "lang": "en",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Does the Audio Cutter upload anything? Which formats?",
+      "keywords": [
+        "upload",
+        "browser",
+        "server",
+        "local",
+        "formats",
+        "wav",
+        "mp3",
+        "flac",
+        "ogg",
+        "size"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/?lang=en",
+      "content": "By default the Audio Cutter cuts sample-accurately right in your browser, without an upload.\n- Export in the browser: WAV (16-bit, 24-bit or 32-bit float), MP3 (192 kbps preset) and FLAC. AAC (M4A) and Opus (WebM) only if your browser supports the required encoding.\n- For some formats such as OGG there is a server mode. The file is then sent to the KodiniTools server (up to 300 MB) and deleted right after processing.\nIn browser mode, the possible file size depends on your device's memory.",
+      "facts": [
+        "audio-cutter.server_max_mb"
+      ],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "bed9af2e28",
+          "path": "src/stores/audioCutter.ts",
+          "lines": "57-65"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "bed9af2e28",
+          "path": "server/index.js",
+          "lines": "17,76"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "bed9af2e28",
+          "path": "src/i18n/locales/de.ts",
+          "lines": "59,173-189"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "bed9af2e28",
+          "path": "README.md"
+        }
+      ]
+    }
+  ]
+}

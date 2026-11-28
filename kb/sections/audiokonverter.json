@@ -1,0 +1,400 @@
+{
+  "tool_id": "audiokonverter",
+  "sections": [
+    {
+      "id": "audiokonverter.bedienung.mehrere-dateien.de",
+      "tool_id": "audiokonverter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Mehrere Audiodateien auf einmal umwandeln",
+      "keywords": [
+        "mehrere dateien",
+        "ordner",
+        "zip",
+        "mp3",
+        "umwandeln",
+        "konvertieren",
+        "herunterladen"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/app",
+      "content": "1. Öffnen Sie den Audio-Konverter.\n2. Klicken Sie auf „Dateien wählen“ oder „Ordner wählen“, oder ziehen Sie die Dateien in das Upload-Feld. Auch ein ZIP-Archiv mit Audiodateien ist möglich; es wird automatisch entpackt.\n3. Wählen Sie unter „Einstellungen“ das „Format“ (zum Beispiel MP3) und die „Qualität“ (Niedrig, Mittel, Hoch, Maximum).\n4. Klicken Sie auf „Konvertieren“. Mit „Abbrechen“ stoppen Sie den Vorgang.\n5. Laden Sie die Ergebnisse einzeln mit „Download“, alle mit „Alle laden“ oder gesammelt mit „ZIP Download“ herunter.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "c8c8a868b9",
+          "path": "src/locales/de.ts",
+          "lines": "14-17,38-78"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "c8c8a868b9",
+          "path": "src/locales/en.ts",
+          "lines": "16-19,41-76"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "c8c8a868b9",
+          "path": "src/components/ConversionSettings.vue",
+          "lines": "12-20"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.bedienung.mehrere-dateien.en",
+      "tool_id": "audiokonverter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Convert several audio files at once",
+      "keywords": [
+        "multiple files",
+        "folder",
+        "zip",
+        "mp3",
+        "convert",
+        "download"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/app?lang=en",
+      "content": "1. Open the Audio Converter.\n2. Click “Choose files” or “Choose folder”, or drop the files onto the upload area. A ZIP archive with audio files also works; it is unpacked automatically.\n3. Under settings, pick the “Format” (for example MP3) and the “Quality”.\n4. Click “Convert”. “Cancel” stops the process.\n5. Download the results one by one with “Download”, all at once with “Download All”, or bundled with “ZIP Download”.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "c8c8a868b9",
+          "path": "src/locales/de.ts",
+          "lines": "14-17,38-78"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "c8c8a868b9",
+          "path": "src/locales/en.ts",
+          "lines": "16-19,41-76"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "c8c8a868b9",
+          "path": "src/components/ConversionSettings.vue",
+          "lines": "12-20"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.ueberblick.formate.de",
+      "tool_id": "audiokonverter",
+      "lang": "de",
+      "topic": "ueberblick",
+      "status": "entwurf",
+      "title": "Welche Formate kann der Audio-Konverter?",
+      "keywords": [
+        "formate",
+        "eingabe",
+        "ausgabe",
+        "mp3",
+        "wav",
+        "flac",
+        "ogg",
+        "aac",
+        "m4a",
+        "opus",
+        "aiff",
+        "wma",
+        "webm"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/",
+      "content": "Eingabe: MP3, WAV, FLAC, OGG, AAC, M4A, OPUS, AIFF, WMA und WEBM (zum Beispiel Browser-Aufnahmen) sowie ZIP-Archive mit solchen Dateien.\nAusgabe: MP3, WAV, FLAC, OGG, AAC, M4A, OPUS, AIFF und WMA.\nDie „Qualität“ wählen Sie in vier Stufen: Niedrig, Mittel, Hoch, Maximum. Verlustfreie Formate wie WAV, FLAC und AIFF eignen sich für Bearbeitung und Archiv, MP3 für maximale Kompatibilität.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "c8c8a868b9",
+          "path": "src/components/FileUpload.vue",
+          "lines": "14"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "c8c8a868b9",
+          "path": "src/components/ConversionSettings.vue",
+          "lines": "12-20"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "c8c8a868b9",
+          "path": "src/locales/de.ts",
+          "lines": "15,51-57"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "c8c8a868b9",
+          "path": "src/locales/en.ts",
+          "lines": "195-197"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.ueberblick.formate.en",
+      "tool_id": "audiokonverter",
+      "lang": "en",
+      "topic": "ueberblick",
+      "status": "entwurf",
+      "title": "Which formats does the Audio Converter support?",
+      "keywords": [
+        "formats",
+        "input",
+        "output",
+        "mp3",
+        "wav",
+        "flac",
+        "ogg",
+        "aac",
+        "m4a",
+        "opus",
+        "aiff",
+        "wma",
+        "webm"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/?lang=en",
+      "content": "Input: MP3, WAV, FLAC, OGG, AAC, M4A, OPUS, AIFF, WMA and WEBM (for example browser recordings), plus ZIP archives containing such files.\nOutput: MP3, WAV, FLAC, OGG, AAC, M4A, OPUS, AIFF and WMA.\nYou choose the “Quality” in four levels. Lossless formats such as WAV, FLAC and AIFF suit editing and archiving; MP3 offers the widest compatibility.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "c8c8a868b9",
+          "path": "src/components/FileUpload.vue",
+          "lines": "14"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "c8c8a868b9",
+          "path": "src/components/ConversionSettings.vue",
+          "lines": "12-20"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "c8c8a868b9",
+          "path": "src/locales/de.ts",
+          "lines": "15,51-57"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "c8c8a868b9",
+          "path": "src/locales/en.ts",
+          "lines": "195-197"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.technik.verarbeitung.de",
+      "tool_id": "audiokonverter",
+      "lang": "de",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Wo werden meine Audiodateien verarbeitet? Größenlimits",
+      "keywords": [
+        "upload",
+        "hochgeladen",
+        "server",
+        "browser",
+        "lokal",
+        "datenschutz",
+        "größe",
+        "limit",
+        "300 mb",
+        "gelöscht"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/",
+      "content": "Der Audio-Konverter arbeitet gemischt:\n- Dateien bis 20 MB werden direkt in Ihrem Browser umgewandelt und nicht hochgeladen. In der Dateiliste steht dann „Lokal“.\n- Größere Dateien werden zur Umwandlung auf den KodiniTools-Server übertragen; in der Liste steht dann „Server“. Auch wenn die Umwandlung im Browser auf Ihrem Gerät nicht starten kann, übernimmt der Server.\n- Auf dem Server wird die Originaldatei nach der Umwandlung gelöscht, das Ergebnis spätestens nach 6 Stunden automatisch entfernt.\nLimits: höchstens 300 MB pro Datei; ZIP-Archive höchstens 500 MB, 1.000 Einträge und 2 GB entpackt.",
+      "facts": [
+        "audiokonverter.max_file_mb",
+        "audiokonverter.local_threshold_mb",
+        "audiokonverter.result_ttl_h"
+      ],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "c8c8a868b9",
+          "path": "src/services/WasmAudioService.ts",
+          "lines": "7,23"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "c8c8a868b9",
+          "path": "src/stores/audioStore.ts",
+          "lines": "103"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "c8c8a868b9",
+          "path": "src/utils/audioFiles.ts",
+          "lines": "2"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "c8c8a868b9",
+          "path": "src/utils/unzipAudio.ts",
+          "lines": "21-25"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "c8c8a868b9",
+          "path": "backend/server.js",
+          "lines": "53-58,376-382,496-509"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "c8c8a868b9",
+          "path": "src/locales/de.ts",
+          "lines": "95"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "c8c8a868b9",
+          "path": "src/locales/en.ts",
+          "lines": "97-98"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.technik.verarbeitung.en",
+      "tool_id": "audiokonverter",
+      "lang": "en",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Where are my audio files processed? Size limits",
+      "keywords": [
+        "upload",
+        "uploaded",
+        "server",
+        "browser",
+        "local",
+        "privacy",
+        "size",
+        "limit",
+        "300 mb",
+        "deleted"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/?lang=en",
+      "content": "The Audio Converter works in two ways:\n- Files up to 20 MB are converted right in your browser and are not uploaded. The file list then shows “Local”.\n- Larger files are sent to the KodiniTools server for conversion; the list then shows “Server”. The server also takes over if browser conversion cannot start on your device.\n- On the server, the original is deleted after conversion and the result is removed automatically after 6 hours at the latest.\nLimits: up to 300 MB per file; ZIP archives up to 500 MB, 1,000 entries and 2 GB unpacked.",
+      "facts": [
+        "audiokonverter.max_file_mb",
+        "audiokonverter.local_threshold_mb",
+        "audiokonverter.result_ttl_h"
+      ],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "c8c8a868b9",
+          "path": "src/services/WasmAudioService.ts",
+          "lines": "7,23"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "c8c8a868b9",
+          "path": "src/stores/audioStore.ts",
+          "lines": "103"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "c8c8a868b9",
+          "path": "src/utils/audioFiles.ts",
+          "lines": "2"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "c8c8a868b9",
+          "path": "src/utils/unzipAudio.ts",
+          "lines": "21-25"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "c8c8a868b9",
+          "path": "backend/server.js",
+          "lines": "53-58,376-382,496-509"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "c8c8a868b9",
+          "path": "src/locales/de.ts",
+          "lines": "95"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "c8c8a868b9",
+          "path": "src/locales/en.ts",
+          "lines": "97-98"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.fehler.meldungen.de",
+      "tool_id": "audiokonverter",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "Fehlermeldungen im Audio-Konverter",
+      "keywords": [
+        "fehler",
+        "zu groß",
+        "archiv",
+        "zip",
+        "nicht unterstützt",
+        "verschlüsselt"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/app",
+      "content": "- „Zu groß (max. 300MB)“: Die Datei überschreitet 300 MB. Teilen Sie die Aufnahme oder verwenden Sie ein komprimiertes Format.\n- „Archiv zu groß (max. 500MB)“ oder „Archiv enthält zu viele Einträge (max. 1000)“: Teilen Sie das ZIP-Archiv in mehrere kleinere auf.\n- „Kein gültiges oder ein verschlüsseltes ZIP-Archiv“: Passwortgeschützte ZIP-Dateien werden nicht unterstützt; entpacken Sie die Dateien vorher selbst.\n- „Enthält keine unterstützten Audiodateien“: Im Archiv liegen keine Dateien in einem der unterstützten Formate.",
+      "facts": [
+        "audiokonverter.max_file_mb"
+      ],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "c8c8a868b9",
+          "path": "src/locales/de.ts",
+          "lines": "22-30,120"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "c8c8a868b9",
+          "path": "src/locales/en.ts",
+          "lines": "122"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.fehler.meldungen.en",
+      "tool_id": "audiokonverter",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "Error messages in the Audio Converter",
+      "keywords": [
+        "error",
+        "too large",
+        "archive",
+        "zip",
+        "not supported",
+        "encrypted"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/app?lang=en",
+      "content": "- “Too large (max. 300MB)”: the file exceeds 300 MB. Split the recording or use a compressed format.\n- “Archive too large (max. 500MB)” or “Archive has too many entries (max. 1000)”: split the ZIP archive into smaller ones.\n- “Not a valid ZIP archive, or it is encrypted”: password-protected ZIP files are not supported; unpack the files yourself first.\n- “Contains no supported audio files”: the archive contains no files in a supported format.",
+      "facts": [
+        "audiokonverter.max_file_mb"
+      ],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "c8c8a868b9",
+          "path": "src/locales/de.ts",
+          "lines": "22-30,120"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "c8c8a868b9",
+          "path": "src/locales/en.ts",
+          "lines": "122"
+        }
+      ]
+    }
+  ]
+}
