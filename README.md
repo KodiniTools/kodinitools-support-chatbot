@@ -84,7 +84,7 @@ Ohne `ANTHROPIC_API_KEY` läuft der Server im Vorschaumodus: Er gibt die gefunde
 1. Prüfung: höchstens 500 Zeichen, 10 Fragen je Minute und 60 je Tag pro Adresse (nur als Tageshash im Speicher), erlaubter Origin.
 2. Suche. Rückfrage oder kein Treffer: feste Antwort ohne Modellaufruf. Nennt eine Folgefrage kein Tool, gilt das zuletzt genannte.
 3. Budget: Die geschätzten Kosten werden vor dem Aufruf reserviert. Reicht das Monatsbudget (Standard 25 $) nicht, kommt eine Hinweisantwort mit Startseite und Kontaktformular.
-4. Modell (Standard Claude Opus 5.5, `effort: low`, Zeitlimit 20 s): fester, zwischengespeicherter Systemtext; Tool-Angaben, Abschnitte, Verlauf und Frage stehen als gekennzeichnete Daten in der Nachricht.
+4. Modell (Standard Claude Sonnet 5.5, auf der Admin-Seite umstellbar, `effort: low`, Zeitlimit 20 s): fester, zwischengespeicherter Systemtext; Tool-Angaben, Abschnitte, Verlauf und Frage stehen als gekennzeichnete Daten in der Nachricht.
 5. Antwortprüfung beim Streamen: Text geht nur bis zur letzten Wortgrenze raus. Links zu anderen Domains als kodinitools.com werden entfernt. Gesperrte Begriffe aus dem Manifest und interne Details (Ports, Pfade, Infrastruktur, Zugangsdaten, E-Mail) brechen die Antwort ab und ersetzen sie.
 6. Zähler: Fragen, Ergebnisart, Tool, Fehlerart, Tokens, Kosten je Monat in `STATE_FILE`. Fragen und Antworten werden nicht gespeichert.
 

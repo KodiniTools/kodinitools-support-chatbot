@@ -227,12 +227,12 @@ describe('Chat-Ablauf', () => {
       tools: [{ name: 'Videokonverter', processing: 'server' }],
     });
     expect(model.calls[0]!.user).toContain('spätestens nach 15 Minuten');
-    expect(model.calls[0]!.model).toBe('claude-opus-5-5');
+    expect(model.calls[0]!.model).toBe('claude-sonnet-5-5');
     const m = r.state.month();
     expect(m.results.answer).toBe(1);
     expect(m.tools.videokonverter).toBe(1);
     expect(m.cost_usd).toBeCloseTo(
-      costOf('claude-opus-5-5', { input: 1000, output: 200, cacheRead: 0, cacheWrite: 0 }),
+      costOf('claude-sonnet-5-5', { input: 1000, output: 200, cacheRead: 0, cacheWrite: 0 }),
     );
   });
 

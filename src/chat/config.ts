@@ -44,7 +44,8 @@ export const MODELS = {
 >;
 export type ModelId = keyof typeof MODELS;
 export const MODEL_IDS = Object.keys(MODELS) as [ModelId, ...ModelId[]];
-export const DEFAULT_MODEL: ModelId = 'claude-opus-5-5';
+/** Kodini 2026-11-28: Sonnet als Standard (Modelltest); Opus und Haiku auf der Admin-Seite wählbar. */
+export const DEFAULT_MODEL: ModelId = 'claude-sonnet-5-5';
 
 const bool = z
   .enum(['true', 'false', '1', '0'])
