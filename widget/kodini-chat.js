@@ -21,10 +21,10 @@
 
   var T = {
     de: {
-      open: 'Hilfe',
-      openLabel: 'Hilfe-Chat öffnen',
-      title: 'Hilfe zu KodiniTools',
-      sub: 'Antworten aus der Tool-Hilfe',
+      open: 'Kodini fragen',
+      openLabel: 'Chat mit Kodini öffnen',
+      title: 'Kodini',
+      sub: 'Hilfe zu KodiniTools',
       close: 'Chat schließen',
       reset: 'Neuer Chat',
       placeholder: 'Ihre Frage zu den Tools …',
@@ -35,7 +35,8 @@
       note: 'Der Assistent beantwortet Fragen zur Bedienung und führt keine Aktionen aus. Bitte geben Sie keine persönlichen Daten ein.',
       privacy: 'Datenschutz',
       privacyUrl: 'https://kodinitools.com/datenschutz/',
-      hello: 'Guten Tag! Ich beantworte Fragen zu den Tools von KodiniTools, zum Beispiel zur Bedienung oder dazu, ob Ihre Dateien im Browser bleiben.',
+      hello: 'Guten Tag, ich bin Kodini. Ich beantworte Fragen zu den Tools von KodiniTools, zum Beispiel zur Bedienung oder dazu, ob Ihre Dateien im Browser bleiben.',
+      limit: 'Höchstens 500 Zeichen',
       tooLong: 'Bitte höchstens 500 Zeichen.',
       network: 'Die Verbindung zum Assistenten ist fehlgeschlagen. Bitte versuchen Sie es noch einmal.',
       stopped: 'Antwort abgebrochen.',
@@ -44,16 +45,12 @@
         server: 'Verarbeitung auf dem Server',
         hybrid: 'Teils im Browser, teils auf dem Server',
       },
-      suggest: {
-        home: ['Ist KodiniTools kostenlos?', 'Welche Tools laufen im Browser?', 'Funktionieren die Tools auf dem Handy?'],
-        tool: ['Werden meine Dateien hochgeladen?', 'Wann werden meine Dateien gelöscht?', 'Welche Formate werden unterstützt?'],
-      },
     },
     en: {
-      open: 'Help',
-      openLabel: 'Open help chat',
-      title: 'KodiniTools help',
-      sub: 'Answers from the tool help',
+      open: 'Ask Kodini',
+      openLabel: 'Open chat with Kodini',
+      title: 'Kodini',
+      sub: 'KodiniTools help',
       close: 'Close chat',
       reset: 'New chat',
       placeholder: 'Your question about the tools …',
@@ -64,7 +61,8 @@
       note: 'The assistant answers questions about using the tools and does not perform any actions. Please do not enter personal data.',
       privacy: 'Privacy',
       privacyUrl: 'https://kodinitools.com/datenschutz/?lang=en',
-      hello: 'Hello! I answer questions about the KodiniTools tools, for example how to use them or whether your files stay in your browser.',
+      hello: 'Hello, I am Kodini. I answer questions about the KodiniTools tools, for example how to use them or whether your files stay in your browser.',
+      limit: 'At most 500 characters',
       tooLong: 'Please use at most 500 characters.',
       network: 'The connection to the assistant failed. Please try again.',
       stopped: 'Answer stopped.',
@@ -72,10 +70,6 @@
         browser: 'Runs in your browser only',
         server: 'Processed on the server',
         hybrid: 'Partly in the browser, partly on the server',
-      },
-      suggest: {
-        home: ['Is KodiniTools free?', 'Which tools run in the browser?', 'Do the tools work on a phone?'],
-        tool: ['Are my files uploaded?', 'When are my files deleted?', 'Which formats are supported?'],
       },
     },
   };
@@ -273,7 +267,9 @@
     '.send:hover{background:var(--grad-h)}.send:disabled{opacity:.45;cursor:not-allowed}',
     '.send.stop{background:var(--s3);border-color:var(--line);color:var(--fg)}',
     '.meta{display:flex;justify-content:space-between;gap:12px;margin-top:8px;font-size:12px;color:var(--fg2)}',
-    '.meta a{color:var(--fg2)}.count.over{color:var(--err)}',
+    '.meta a{color:var(--fg2)}',
+    '.limit{display:flex;justify-content:space-between;gap:12px;margin:0 6px 6px;font-size:12px;color:var(--fg2)}',
+    '.count{font-variant-numeric:tabular-nums}.count.over{color:var(--err)}',
     '.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}',
   ].join('');
 
@@ -379,10 +375,10 @@
           '<button class="icon" data-act="reset" title="' + esc(t.reset) + '" aria-label="' + esc(t.reset) + '">' + ICON.reset + '</button>' +
           '<button class="icon" data-act="close" title="' + esc(t.close) + '" aria-label="' + esc(t.close) + '">' + ICON.close + '</button></header>' +
           '<div class="log" role="log" aria-live="polite" aria-relevant="additions"></div>' +
-          '<form class="foot"><div class="row"><label class="sr" for="kc-q">' + esc(t.placeholder) + '</label>' +
+          '<form class="foot"><div class="limit"><span>' + esc(t.limit) + '</span><span class="count"></span></div><div class="row"><label class="sr" for="kc-q">' + esc(t.placeholder) + '</label>' +
           '<textarea id="kc-q" rows="1" maxlength="' + (LIMIT + 50) + '" placeholder="' + esc(t.placeholder) + '"></textarea>' +
           '<button class="send" type="submit"></button></div>' +
-          '<div class="meta"><span>' + esc(t.note) + ' <a href="' + t.privacyUrl + '" target="_blank" rel="noopener">' + esc(t.privacy) + '</a></span><span class="count" aria-live="polite"></span></div></form>' +
+          '<div class="meta"><span>' + esc(t.note) + ' <a href="' + t.privacyUrl + '" target="_blank" rel="noopener">' + esc(t.privacy) + '</a></span></div></form>' +
           '</section>'
         : '<button class="launch" data-act="open" aria-expanded="false" aria-label="' + esc(t.openLabel) + '">' + ICON.chat + '<span>' + esc(t.open) + '</span></button>');
     this.bind();
@@ -453,7 +449,7 @@
     q.style.height = 'auto';
     q.style.height = Math.min(q.scrollHeight, 120) + 'px';
     var count = this.$('.count');
-    count.textContent = n > LIMIT ? t.tooLong : n > LIMIT - 100 ? n + ' / ' + LIMIT : '';
+    count.textContent = n > LIMIT ? t.tooLong : n + ' / ' + LIMIT;
     count.classList.toggle('over', n > LIMIT);
     var send = this.$('.send');
     send.textContent = this.busy ? t.stop : t.send;
@@ -472,12 +468,6 @@
       html += '<div class="msg user">' + esc(turn.q) + '</div>';
       html += self.answerHtml(turn);
     });
-    if (!this.state.turns.length) {
-      var list = this.getAttribute('tool') ? t.suggest.tool : t.suggest.home;
-      html += '<div class="chips">' + list.map(function (s) {
-        return '<button type="button" class="chip" data-q="' + esc(s) + '">' + esc(s) + '</button>';
-      }).join('') + '</div>';
-    }
     log.innerHTML = html;
     log.querySelectorAll('[data-q]').forEach(function (b) {
       b.addEventListener('click', function () {

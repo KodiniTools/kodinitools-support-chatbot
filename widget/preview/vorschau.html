@@ -35,12 +35,11 @@
   .seg { display: inline-flex; flex-wrap: wrap; border: 1px solid var(--line); border-radius: 999px; padding: 3px; background: var(--card); gap: 2px; }
   .seg button { border: 0; background: none; color: var(--fg2); font: inherit; font-size: 14px; padding: 6px 14px; border-radius: 999px; cursor: pointer; }
   .seg button[aria-pressed="true"] { background: var(--grad); color: #fff; }
-  .seg button:focus-visible, .chip:focus-visible, .q:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+  .seg button:focus-visible, .chip:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
   .scen { display: flex; flex-wrap: wrap; gap: 8px; }
   .chip { border: 1px solid var(--line); background: var(--card); color: var(--fg); font: inherit; font-size: 14px; padding: 6px 14px; border-radius: 999px; cursor: pointer; }
   .chip:hover { border-color: var(--gold); }
-  .main { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 20px; align-items: start; }
-  @media (max-width: 980px) { .main { grid-template-columns: minmax(0, 1fr); } }
+  .main { display: grid; grid-template-columns: minmax(0, 1fr); gap: 20px; }
   .stage { display: grid; grid-template-columns: minmax(0, 1fr); justify-items: center; }
   .device { position: relative; width: 100%; height: 720px; border: 1px solid var(--line); border-radius: 16px; overflow: hidden; background: var(--page); transition: width .25s; }
   .device.phone { width: 390px; max-width: 100%; height: 760px; border-radius: 28px; }
@@ -57,20 +56,12 @@
   .hero p { color: var(--fg2); font-size: 17px; margin: 0; }
   .tool { margin: 8px 32px; height: 240px; border: 1px dashed var(--line); border-radius: 16px; display: grid; place-items: center; color: var(--fg2); font-size: 14px; text-align: center; padding: 16px; }
   .device.phone .tool { margin: 8px 18px; }
-  aside { display: grid; gap: 14px; }
-  .box { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 16px; display: grid; gap: 10px; }
-  .box p, .box li { color: var(--fg2); font-size: 14px; margin: 0; }
-  .box ul { margin: 0; padding-left: 18px; display: grid; gap: 6px; }
-  .qs { display: grid; gap: 6px; max-height: 360px; overflow-y: auto; padding-right: 4px; }
-  .q { text-align: left; border: 1px solid transparent; background: var(--s2); color: var(--fg); font: inherit; font-size: 14px; padding: 8px 12px; border-radius: 12px; cursor: pointer; }
-  .q:hover { border-color: var(--gold); }
-  .q small { display: block; color: var(--fg2); font-size: 12px; }
 </style>
 
 <div class="wrap">
   <header>
-    <h1>Vorschau Hilfe-Chat</h1>
-    <p class="lead">So erscheint der Assistent auf den Tool-Seiten und der Startseite. Die Antworten stammen aus dem Testlauf mit Claude Sonnet 5.5 und laufen hier durch dieselbe Antwortprüfung wie auf dem Server. Es wird nichts gesendet.</p>
+    <h1>Vorschau Kodini</h1>
+    <p class="lead">So erscheint Kodini auf den Tool-Seiten und der Startseite. Stellen Sie im Chat eine Frage oder wählen Sie eine Situation. Die Antworten stammen aus dem Testlauf mit Claude Sonnet 5.5, es wird nichts gesendet.</p>
   </header>
 
   <div class="controls">
@@ -99,24 +90,6 @@
         <div class="tool" id="tool-box"></div>
       </div>
     </div>
-    <aside>
-      <div class="box">
-        <h2>Beispielfragen</h2>
-        <p>Antworten aus dem Testlauf. Andere Fragen kennt nur der echte Server.</p>
-        <div class="qs" id="qs"></div>
-      </div>
-      <div class="box">
-        <h2>Was festgelegt ist</h2>
-        <ul>
-          <li>Eigenes Skript für alle Tools, ohne Build und ohne Abhängigkeiten. Stile sind gekapselt und wirken nicht auf das Tool.</li>
-          <li>Hell und dunkel folgen der Seite, Sprache folgt <code>?lang=en</code>.</li>
-          <li>Bei jeder Antwort steht, ob das Tool im Browser oder auf dem Server arbeitet.</li>
-          <li>Höchstens 500 Zeichen, Enter sendet, Umschalt+Enter macht eine neue Zeile, Esc schließt.</li>
-          <li>Der Verlauf bleibt nur in diesem Tab und verschwindet beim Schließen des Browsers. Keine Cookies.</li>
-          <li>Auf dem Handy öffnet der Chat als Vollbild.</li>
-        </ul>
-      </div>
-    </aside>
   </div>
 </div>
 
@@ -144,10 +117,10 @@
 
   var T = {
     de: {
-      open: 'Hilfe',
-      openLabel: 'Hilfe-Chat öffnen',
-      title: 'Hilfe zu KodiniTools',
-      sub: 'Antworten aus der Tool-Hilfe',
+      open: 'Kodini fragen',
+      openLabel: 'Chat mit Kodini öffnen',
+      title: 'Kodini',
+      sub: 'Hilfe zu KodiniTools',
       close: 'Chat schließen',
       reset: 'Neuer Chat',
       placeholder: 'Ihre Frage zu den Tools …',
@@ -158,7 +131,8 @@
       note: 'Der Assistent beantwortet Fragen zur Bedienung und führt keine Aktionen aus. Bitte geben Sie keine persönlichen Daten ein.',
       privacy: 'Datenschutz',
       privacyUrl: 'https://kodinitools.com/datenschutz/',
-      hello: 'Guten Tag! Ich beantworte Fragen zu den Tools von KodiniTools, zum Beispiel zur Bedienung oder dazu, ob Ihre Dateien im Browser bleiben.',
+      hello: 'Guten Tag, ich bin Kodini. Ich beantworte Fragen zu den Tools von KodiniTools, zum Beispiel zur Bedienung oder dazu, ob Ihre Dateien im Browser bleiben.',
+      limit: 'Höchstens 500 Zeichen',
       tooLong: 'Bitte höchstens 500 Zeichen.',
       network: 'Die Verbindung zum Assistenten ist fehlgeschlagen. Bitte versuchen Sie es noch einmal.',
       stopped: 'Antwort abgebrochen.',
@@ -167,16 +141,12 @@
         server: 'Verarbeitung auf dem Server',
         hybrid: 'Teils im Browser, teils auf dem Server',
       },
-      suggest: {
-        home: ['Ist KodiniTools kostenlos?', 'Welche Tools laufen im Browser?', 'Funktionieren die Tools auf dem Handy?'],
-        tool: ['Werden meine Dateien hochgeladen?', 'Wann werden meine Dateien gelöscht?', 'Welche Formate werden unterstützt?'],
-      },
     },
     en: {
-      open: 'Help',
-      openLabel: 'Open help chat',
-      title: 'KodiniTools help',
-      sub: 'Answers from the tool help',
+      open: 'Ask Kodini',
+      openLabel: 'Open chat with Kodini',
+      title: 'Kodini',
+      sub: 'KodiniTools help',
       close: 'Close chat',
       reset: 'New chat',
       placeholder: 'Your question about the tools …',
@@ -187,7 +157,8 @@
       note: 'The assistant answers questions about using the tools and does not perform any actions. Please do not enter personal data.',
       privacy: 'Privacy',
       privacyUrl: 'https://kodinitools.com/datenschutz/?lang=en',
-      hello: 'Hello! I answer questions about the KodiniTools tools, for example how to use them or whether your files stay in your browser.',
+      hello: 'Hello, I am Kodini. I answer questions about the KodiniTools tools, for example how to use them or whether your files stay in your browser.',
+      limit: 'At most 500 characters',
       tooLong: 'Please use at most 500 characters.',
       network: 'The connection to the assistant failed. Please try again.',
       stopped: 'Answer stopped.',
@@ -195,10 +166,6 @@
         browser: 'Runs in your browser only',
         server: 'Processed on the server',
         hybrid: 'Partly in the browser, partly on the server',
-      },
-      suggest: {
-        home: ['Is KodiniTools free?', 'Which tools run in the browser?', 'Do the tools work on a phone?'],
-        tool: ['Are my files uploaded?', 'When are my files deleted?', 'Which formats are supported?'],
       },
     },
   };
@@ -396,7 +363,9 @@
     '.send:hover{background:var(--grad-h)}.send:disabled{opacity:.45;cursor:not-allowed}',
     '.send.stop{background:var(--s3);border-color:var(--line);color:var(--fg)}',
     '.meta{display:flex;justify-content:space-between;gap:12px;margin-top:8px;font-size:12px;color:var(--fg2)}',
-    '.meta a{color:var(--fg2)}.count.over{color:var(--err)}',
+    '.meta a{color:var(--fg2)}',
+    '.limit{display:flex;justify-content:space-between;gap:12px;margin:0 6px 6px;font-size:12px;color:var(--fg2)}',
+    '.count{font-variant-numeric:tabular-nums}.count.over{color:var(--err)}',
     '.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}',
   ].join('');
 
@@ -502,10 +471,10 @@
           '<button class="icon" data-act="reset" title="' + esc(t.reset) + '" aria-label="' + esc(t.reset) + '">' + ICON.reset + '</button>' +
           '<button class="icon" data-act="close" title="' + esc(t.close) + '" aria-label="' + esc(t.close) + '">' + ICON.close + '</button></header>' +
           '<div class="log" role="log" aria-live="polite" aria-relevant="additions"></div>' +
-          '<form class="foot"><div class="row"><label class="sr" for="kc-q">' + esc(t.placeholder) + '</label>' +
+          '<form class="foot"><div class="limit"><span>' + esc(t.limit) + '</span><span class="count"></span></div><div class="row"><label class="sr" for="kc-q">' + esc(t.placeholder) + '</label>' +
           '<textarea id="kc-q" rows="1" maxlength="' + (LIMIT + 50) + '" placeholder="' + esc(t.placeholder) + '"></textarea>' +
           '<button class="send" type="submit"></button></div>' +
-          '<div class="meta"><span>' + esc(t.note) + ' <a href="' + t.privacyUrl + '" target="_blank" rel="noopener">' + esc(t.privacy) + '</a></span><span class="count" aria-live="polite"></span></div></form>' +
+          '<div class="meta"><span>' + esc(t.note) + ' <a href="' + t.privacyUrl + '" target="_blank" rel="noopener">' + esc(t.privacy) + '</a></span></div></form>' +
           '</section>'
         : '<button class="launch" data-act="open" aria-expanded="false" aria-label="' + esc(t.openLabel) + '">' + ICON.chat + '<span>' + esc(t.open) + '</span></button>');
     this.bind();
@@ -576,7 +545,7 @@
     q.style.height = 'auto';
     q.style.height = Math.min(q.scrollHeight, 120) + 'px';
     var count = this.$('.count');
-    count.textContent = n > LIMIT ? t.tooLong : n > LIMIT - 100 ? n + ' / ' + LIMIT : '';
+    count.textContent = n > LIMIT ? t.tooLong : n + ' / ' + LIMIT;
     count.classList.toggle('over', n > LIMIT);
     var send = this.$('.send');
     send.textContent = this.busy ? t.stop : t.send;
@@ -595,12 +564,6 @@
       html += '<div class="msg user">' + esc(turn.q) + '</div>';
       html += self.answerHtml(turn);
     });
-    if (!this.state.turns.length) {
-      var list = this.getAttribute('tool') ? t.suggest.tool : t.suggest.home;
-      html += '<div class="chips">' + list.map(function (s) {
-        return '<button type="button" class="chip" data-q="' + esc(s) + '">' + esc(s) + '</button>';
-      }).join('') + '</div>';
-    }
     log.innerHTML = html;
     log.querySelectorAll('[data-q]').forEach(function (b) {
       b.addEventListener('click', function () {
@@ -738,8 +701,8 @@
     { id: 'bildkonverter', de: ['Bildkonverter', 'Bild', 'Bilder *umwandeln*', 'JPG, PNG, WebP, HEIC, RAW und mehr.'], en: ['Image Converter', 'Image', 'Convert *images*', 'JPG, PNG, WebP, HEIC, RAW and more.'] },
   ];
   var MSG = {
-    de: { limited: 'Sie haben in kurzer Zeit viele Fragen gestellt. Bitte versuchen Sie es gleich noch einmal.', blocked: 'Diese Frage kann ich hier leider nicht beantworten. Bitte nutzen Sie das [Kontaktformular](https://kodinitools.com/kontaktformular/).', unknown: 'In dieser Vorschau sind nur die Beispielfragen rechts hinterlegt. Im Betrieb sucht der Assistent in der ganzen Wissensbasis und antwortet dann.', tool: 'Hier steht das Tool' },
-    en: { limited: 'You have asked many questions in a short time. Please try again in a moment.', blocked: 'Unfortunately I cannot answer this question here. Please use the [contact form](https://kodinitools.com/kontaktformular/?lang=en).', unknown: 'This preview only contains the example questions on the right. In operation, the assistant searches the whole knowledge base and answers.', tool: 'The tool goes here' },
+    de: { limited: 'Sie haben in kurzer Zeit viele Fragen gestellt. Bitte versuchen Sie es gleich noch einmal.', blocked: 'Diese Frage kann ich hier leider nicht beantworten. Bitte nutzen Sie das [Kontaktformular](https://kodinitools.com/kontaktformular/).', unknown: 'Zu dieser Frage gibt es in der Vorschau keine aufgezeichnete Antwort. Im Betrieb sucht Kodini in der ganzen Wissensbasis und antwortet dann.', tool: 'Hier steht das Tool' },
+    en: { limited: 'You have asked many questions in a short time. Please try again in a moment.', blocked: 'Unfortunately I cannot answer this question here. Please use the [contact form](https://kodinitools.com/kontaktformular/?lang=en).', unknown: 'There is no recorded answer to this question in the preview. In operation, Kodini searches the whole knowledge base and answers.', tool: 'The tool goes here' },
   };
   var S = { page: 'videokonverter', lang: 'de', device: 'desktop', force: null };
   var frame = document.getElementById('frame');
@@ -816,24 +779,6 @@
     chat.setAttribute('lang', S.lang);
     seg('page', S.page);
     seg('lang', S.lang);
-    renderQs();
-  }
-  function renderQs() {
-    var box = document.getElementById('qs');
-    box.innerHTML = '';
-    D.items.filter(function (it) { return it.lang === S.lang; }).forEach(function (it) {
-      var b = document.createElement('button');
-      b.className = 'q';
-      var p = PAGES.find(function (x) { return x.id === (it.page || ''); });
-      b.innerHTML = '';
-      b.appendChild(document.createTextNode(it.q));
-      if (it.page && p) { var s = document.createElement('small'); s.textContent = (S.lang === 'de' ? 'auf der Seite ' : 'on page ') + p[S.lang][0]; b.appendChild(s); }
-      b.addEventListener('click', function () {
-        if (it.page && PAGES.some(function (x) { return x.id === it.page; })) { S.page = it.page; renderPage(); }
-        ask(it.q);
-      });
-      box.appendChild(b);
-    });
   }
   function ask(q) {
     if (!chat.state.open) chat.act('open');
