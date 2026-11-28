@@ -56,6 +56,10 @@ const EnvSchema = z.object({
   ANTHROPIC_API_KEY: z.string().min(1).optional(),
   KB_FILE: z.string().default('out/kb.sqlite'),
   STATE_FILE: z.string().default('out/chat-state.json'),
+  /** Protokoll der Fragen ohne Treffer (nur Text, Sprache, Tool-Seite, Zeit). */
+  MISS_LOG_FILE: z.string().default('out/chat-misses.json'),
+  /** Aufbewahrung in Tagen; 0 schaltet das Protokoll ab und leert die Datei. */
+  MISS_LOG_DAYS: z.coerce.number().int().min(0).max(90).default(30),
   HOST: z.string().default('127.0.0.1'),
   PORT: z.coerce.number().int().min(1).max(65535).default(8787),
   BASE_PATH: z
@@ -78,6 +82,8 @@ export interface ChatConfig {
   apiKey: string | undefined;
   kbFile: string;
   stateFile: string;
+  missLogFile: string;
+  missLogDays: number;
   host: string;
   port: number;
   basePath: string;
@@ -96,6 +102,8 @@ export function loadConfig(env: NodeJS.ProcessEnv = process.env): ChatConfig {
     apiKey: e.ANTHROPIC_API_KEY,
     kbFile: e.KB_FILE,
     stateFile: e.STATE_FILE,
+    missLogFile: e.MISS_LOG_FILE,
+    missLogDays: e.MISS_LOG_DAYS,
     host: e.HOST,
     port: e.PORT,
     basePath: e.BASE_PATH,

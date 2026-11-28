@@ -5,6 +5,7 @@
  *   GET  {base}/health          Lebenszeichen
  *   GET  {base}/admin           Verwaltungsseite (Basic Auth)
  *   POST {base}/admin/settings  Modell und Budget speichern (Basic Auth + X-Requested-With)
+ *   POST {base}/admin/misses/clear  Protokoll der Fragen ohne Treffer leeren (wie settings)
  */
 import { randomBytes } from 'node:crypto';
 import { createServer, type IncomingMessage, type Server, type ServerResponse } from 'node:http';
@@ -13,6 +14,7 @@ import { LANGS } from '../kb/schema.js';
 import { checkBasicAuth, renderAdmin } from './admin.js';
 import { LIMITS, MODEL_IDS, type ChatConfig } from './config.js';
 import { texts } from './messages.js';
+import type { MissLog } from './misses.js';
 import { RateLimiter } from './ratelimit.js';
 import type { ChatEvent, ChatService } from './service.js';
 import { monthKey, type StateStore } from './state.js';
@@ -48,6 +50,7 @@ export interface HttpDeps {
   config: Pick<ChatConfig, 'basePath' | 'adminPasswordHash' | 'trustProxy' | 'allowedOrigins'>;
   service: ChatService;
   state: StateStore;
+  misses?: MissLog | undefined;
   kbVersion: string;
   modelAvailable: boolean;
   limiter?: RateLimiter;
@@ -233,6 +236,9 @@ export function createChatServer(deps: HttpDeps): Server {
         kbVersion: deps.kbVersion,
         modelAvailable: deps.modelAvailable,
         basePath: base,
+        misses: deps.misses?.enabled
+          ? { days: deps.misses.days, entries: deps.misses.list() }
+          : null,
       },
       nonce,
     );
@@ -245,12 +251,23 @@ export function createChatServer(deps: HttpDeps): Server {
     res.end(html);
   }
 
-  async function adminSettings(req: IncomingMessage, res: ServerResponse): Promise<void> {
-    if (!adminAuth(req, res)) return;
-    // Schutz gegen Formular-CSRF: einfache Formulare können diesen Header nicht setzen.
+  /** Schutz gegen Formular-CSRF: einfache Formulare können diesen Header nicht setzen. */
+  function checkAdminWrite(req: IncomingMessage): void {
     if (req.headers['x-requested-with'] !== 'fetch') throw new HttpError(403, 'Header fehlt');
     if (req.headers.origin && !config.allowedOrigins.includes(req.headers.origin))
       throw new HttpError(403, 'Origin nicht erlaubt');
+  }
+
+  function adminClearMisses(req: IncomingMessage, res: ServerResponse): void {
+    if (!adminAuth(req, res)) return;
+    checkAdminWrite(req);
+    deps.misses?.clear();
+    sendJson(res, 200, { cleared: true });
+  }
+
+  async function adminSettings(req: IncomingMessage, res: ServerResponse): Promise<void> {
+    if (!adminAuth(req, res)) return;
+    checkAdminWrite(req);
     const parsed = SettingsSchema.safeParse(await readBody(req, 1024));
     if (!parsed.success) throw new HttpError(400, 'ungültige Einstellungen');
     const s = parsed.data;
@@ -286,6 +303,8 @@ export function createChatServer(deps: HttpDeps): Server {
           return adminPage(req, res);
         case `POST ${base}/admin/settings`:
           return adminSettings(req, res);
+        case `POST ${base}/admin/misses/clear`:
+          return adminClearMisses(req, res);
         default:
           return sendJson(res, 404, { error: 'not_found' });
       }

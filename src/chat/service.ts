@@ -8,6 +8,7 @@ import { LIMITS, MODELS, type ModelId } from './config.js';
 import { AnswerGuard, urlKey } from './guard.js';
 import { detectLang } from './lang.js';
 import { texts, type Links } from './messages.js';
+import type { MissLog } from './misses.js';
 import { mapError, ModelError, type ModelAdapter } from './model.js';
 import { buildUserMessage, SYSTEM_PROMPT, type HistoryTurn } from './prompt.js';
 import type { StateStore, Usage } from './state.js';
@@ -45,6 +46,8 @@ export interface ChatServiceDeps {
   /** null = kein Modell verfügbar (z. B. kein API-Schlüssel). */
   adapter: ModelAdapter | null;
   forbiddenTerms: readonly string[];
+  /** Optional: protokolliert Fragen ohne Treffer für die Pflege der Wissensbasis. */
+  misses?: MissLog | undefined;
 }
 
 /** Grobe Kostenschätzung vor dem Aufruf: ca. 3,5 Zeichen je Token, volle Ausgabelänge. */
@@ -120,7 +123,10 @@ export class ChatService {
         result.candidates.map(publicTool),
       );
     }
-    if (result.kind === 'none') return finish('none', t.none(links), null);
+    if (result.kind === 'none') {
+      this.deps.misses?.add({ q: req.question, lang, page: req.pageTool });
+      return finish('none', t.none(links), null);
+    }
 
     const tool = result.tools[0]?.tool_id ?? null;
     const adapter = this.deps.adapter;
