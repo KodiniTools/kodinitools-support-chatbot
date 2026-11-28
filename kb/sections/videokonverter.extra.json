@@ -1,0 +1,165 @@
+{
+  "tool_id": "videokonverter",
+  "sections": [
+    {
+      "id": "videokonverter.bedienung.mehrere-videos.de",
+      "tool_id": "videokonverter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Mehrere Videos nacheinander umwandeln",
+      "keywords": [
+        "mehrere",
+        "warteschlange",
+        "stapel",
+        "qualität",
+        "fortschritt",
+        "videos"
+      ],
+      "public_url": "https://kodinitools.com/videokonverter/app/",
+      "content": "Sie können mehrere Videos auf einmal in das Upload-Feld ziehen oder auswählen. Jedes Video erscheint als eigener Eintrag in der „Konvertierungswarteschlange“:\n- Für jeden Eintrag wählen Sie „Format:“ und „Qualität:“ (Niedrig, Mittel, Hoch oder Ultra) getrennt. Eine höhere Stufe ergibt ein besseres Bild und eine größere Datei.\n- Der Status zeigt den Ablauf: „Hochladen…“ mit Prozentangabe, „Bereit zur Konvertierung“, „Konvertierung…“ mit Fortschritt und schließlich „Fertig“.\n- Mit „Herunterladen“ speichern Sie das Ergebnis; danach verschwindet der Eintrag aus der Liste. Mit „Entfernen“ nehmen Sie ein Video aus der Liste.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "ce1f3bf871",
+          "path": "frontend/js/i18n.js",
+          "lines": "30-56"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "ce1f3bf871",
+          "path": "frontend/js/converter.js",
+          "lines": "340-375,480-540"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "ce1f3bf871",
+          "path": "frontend/app/index.html",
+          "lines": "101"
+        }
+      ]
+    },
+    {
+      "id": "videokonverter.bedienung.mehrere-videos.en",
+      "tool_id": "videokonverter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Convert several videos one after another",
+      "keywords": [
+        "several",
+        "queue",
+        "batch",
+        "quality",
+        "progress",
+        "videos"
+      ],
+      "public_url": "https://kodinitools.com/videokonverter/app/?lang=en",
+      "content": "You can drag several videos into the upload area at once or select them. Each video appears as its own entry in the “Conversion Queue”:\n- For each entry you choose “Format:” and “Quality:” (Low, Medium, High or Ultra) separately. A higher level gives a better picture and a larger file.\n- The status shows the progress: “Uploading...” with a percentage, “Ready to convert”, “Converting...” with progress and finally “Completed”.\n- “Download” saves the result; the entry then disappears from the list. “Remove” takes a video off the list.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "ce1f3bf871",
+          "path": "frontend/js/i18n.js",
+          "lines": "30-56"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "ce1f3bf871",
+          "path": "frontend/js/converter.js",
+          "lines": "340-375,480-540"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "ce1f3bf871",
+          "path": "frontend/app/index.html",
+          "lines": "101"
+        }
+      ]
+    },
+    {
+      "id": "videokonverter.fehler.meldungen.de",
+      "tool_id": "videokonverter",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "Fehlermeldungen im Videokonverter",
+      "keywords": [
+        "fehler",
+        "zu groß",
+        "upload",
+        "fehlgeschlagen",
+        "getrennt",
+        "keine videodatei"
+      ],
+      "public_url": "https://kodinitools.com/videokonverter/app/",
+      "content": "- „Keine Videodatei“: Die Datei hat kein unterstütztes Videoformat (MP4, WebM, AVI, MOV, MKV, FLV, WMV oder TS).\n- „Datei zu groß. Max: 5 GB“: Das Video überschreitet 5 GB.\n- „Upload fehlgeschlagen“ oder „Upload abgebrochen“: Die Übertragung wurde unterbrochen. Prüfen Sie die Internetverbindung und laden Sie das Video erneut hoch.\n- „Konvertierung fehlgeschlagen“: Die Datei ist möglicherweise beschädigt oder enthält ein ungewöhnliches Format. Versuchen Sie ein anderes Zielformat oder eine andere Quelldatei.\n- „Download fehlgeschlagen“: Laden Sie das Ergebnis erneut herunter. Nicht heruntergeladene Ergebnisse werden nach 15 Minuten gelöscht.\n- „Getrennt“: Die Live-Verbindung für die Fortschrittsanzeige ist unterbrochen. Laden Sie die Seite neu.\n- Pro 15 Minuten sind höchstens 10 Uploads, 20 Umwandlungen und 30 Downloads möglich. Danach warten Sie kurz und versuchen es erneut.",
+      "facts": [
+        "videokonverter.max_gb",
+        "videokonverter.cleanup_min"
+      ],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "ce1f3bf871",
+          "path": "frontend/js/i18n.js",
+          "lines": "31-62"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "ce1f3bf871",
+          "path": "backend/src/config.ts",
+          "lines": "10-50"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "ce1f3bf871",
+          "path": "backend/src/routes/convert.ts"
+        }
+      ]
+    },
+    {
+      "id": "videokonverter.fehler.meldungen.en",
+      "tool_id": "videokonverter",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "Error messages in the Video Converter",
+      "keywords": [
+        "error",
+        "too large",
+        "upload",
+        "failed",
+        "disconnected",
+        "not a video"
+      ],
+      "public_url": "https://kodinitools.com/videokonverter/app/?lang=en",
+      "content": "- “Not a video file”: the file is not in a supported video format (MP4, WebM, AVI, MOV, MKV, FLV, WMV or TS).\n- “File too large. Max: 5 GB”: the video is larger than 5 GB.\n- “Upload failed” or “Upload aborted”: the transfer was interrupted. Check your internet connection and upload the video again.\n- “Conversion failed”: the file may be damaged or use an unusual format. Try another target format or another source file.\n- “Download failed”: download the result again. Results that are not downloaded are deleted after 15 minutes.\n- “Disconnected”: the live connection for the progress display was lost. Reload the page.\n- Within 15 minutes you can make at most 10 uploads, 20 conversions and 30 downloads. After that, wait a little and try again.",
+      "facts": [
+        "videokonverter.max_gb",
+        "videokonverter.cleanup_min"
+      ],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "ce1f3bf871",
+          "path": "frontend/js/i18n.js",
+          "lines": "31-62"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "ce1f3bf871",
+          "path": "backend/src/config.ts",
+          "lines": "10-50"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "ce1f3bf871",
+          "path": "backend/src/routes/convert.ts"
+        }
+      ]
+    }
+  ]
+}

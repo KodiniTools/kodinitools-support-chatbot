@@ -1,0 +1,169 @@
+{
+  "tool_id": "mp3-konverter",
+  "sections": [
+    {
+      "id": "mp3-konverter.bedienung.funktionen.de",
+      "tool_id": "mp3-konverter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Funktionen des MP3-Konverters",
+      "keywords": [
+        "funktionen",
+        "mehrere dateien",
+        "einfügen",
+        "tastenkürzel",
+        "abbrechen",
+        "vorhören",
+        "speichern"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/app/",
+      "content": "- Mehrere Dateien: Wählen Sie mehrere Audiodateien auf einmal aus, ziehen Sie sie in das Feld oder fügen Sie sie mit Strg+V aus der Zwischenablage ein.\n- Vorhören: Die ausgewählten Dateien stehen in der „Playliste“ und lassen sich vor der Umwandlung abspielen.\n- Ausgabe: „Audio-Codec:“ MP3 oder AAC, „Bitrate:“ 128, 192, 256 oder 320 kbps.\n- Tastenkürzel: Strg+O wählt Dateien aus, Enter startet die Umwandlung, Esc leert die Liste.\n- „Abbrechen“ stoppt eine laufende Umwandlung; bereits fertige Dateien bleiben erhalten.\n- „Speichern“ öffnet, wo der Browser es unterstützt, einen Dialog für Dateiname und Speicherort; sonst landet die Datei im Download-Ordner. Danach wird das Ergebnis vom Server gelöscht. Nicht benötigte Ergebnisse können Sie verwerfen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "0795dae592",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "0795dae592",
+          "path": "src/locales/en.json"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "0795dae592",
+          "path": "src/views/ConverterView.vue",
+          "lines": "188-218"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "0795dae592",
+          "path": "src/stores/converter.js",
+          "lines": "395-430"
+        }
+      ]
+    },
+    {
+      "id": "mp3-konverter.bedienung.funktionen.en",
+      "tool_id": "mp3-konverter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "MP3 Converter features",
+      "keywords": [
+        "features",
+        "several files",
+        "paste",
+        "shortcuts",
+        "cancel",
+        "preview",
+        "save"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/app/?lang=en",
+      "content": "- Several files: select several audio files at once, drag them into the area or paste them from the clipboard with Ctrl+V.\n- Preview: the selected files are listed in the “Playlist” and can be played before converting.\n- Output: “Audio Codec:” MP3 or AAC, “Bitrate:” 128, 192, 256 or 320 kbps.\n- Shortcuts: Ctrl+O selects files, Enter starts the conversion, Esc clears the list.\n- “Cancel” stops a running conversion; files that are already done are kept.\n- “Save” opens a dialog for file name and location where the browser supports it; otherwise the file goes to your download folder. The result is then deleted from the server. You can discard results you do not need.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "0795dae592",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "0795dae592",
+          "path": "src/locales/en.json"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "0795dae592",
+          "path": "src/views/ConverterView.vue",
+          "lines": "188-218"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "0795dae592",
+          "path": "src/stores/converter.js",
+          "lines": "395-430"
+        }
+      ]
+    },
+    {
+      "id": "mp3-konverter.fehler.meldungen.de",
+      "tool_id": "mp3-konverter",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "Fehlermeldungen im MP3-Konverter",
+      "keywords": [
+        "fehler",
+        "ungültig",
+        "konvertierung",
+        "abgebrochen",
+        "zu groß"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/app/",
+      "content": "- „Bitte wählen Sie gültige Audiodateien aus“: Die Datei ist keine Audiodatei. Möglich sind z. B. MP3, WAV, OGG, M4A, FLAC, AAC und WMA.\n- „Fehler bei der Konvertierung: …“: Die Datei ist möglicherweise beschädigt, größer als 100 MB oder die Umwandlung dauerte zu lange. Versuchen Sie es mit „Erneut versuchen“ oder mit einer anderen Datei.\n- „Konvertierung abgebrochen“: Sie haben „Abbrechen“ gewählt. Bereits umgewandelte Dateien stehen weiter unter „Konvertierte Dateien“.",
+      "facts": [
+        "mp3-konverter.ui_limit"
+      ],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "0795dae592",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "0795dae592",
+          "path": "src/locales/en.json"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "0795dae592",
+          "path": "backend/server.js",
+          "lines": "40-55,236-242"
+        }
+      ]
+    },
+    {
+      "id": "mp3-konverter.fehler.meldungen.en",
+      "tool_id": "mp3-konverter",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "Error messages in the MP3 Converter",
+      "keywords": [
+        "error",
+        "invalid",
+        "conversion",
+        "cancelled",
+        "too large"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/app/?lang=en",
+      "content": "- “Please select valid audio files”: the file is not an audio file. Supported are, for example, MP3, WAV, OGG, M4A, FLAC, AAC and WMA.\n- “Conversion failed: …”: the file may be damaged, larger than 100 MB, or the conversion took too long. Use “Retry” or try another file.\n- “Conversion cancelled”: you chose “Cancel”. Files that were already converted remain under “Converted Files”.",
+      "facts": [
+        "mp3-konverter.ui_limit"
+      ],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "0795dae592",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "0795dae592",
+          "path": "src/locales/en.json"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "0795dae592",
+          "path": "backend/server.js",
+          "lines": "40-55,236-242"
+        }
+      ]
+    }
+  ]
+}

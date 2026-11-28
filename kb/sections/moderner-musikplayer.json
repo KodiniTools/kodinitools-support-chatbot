@@ -16,7 +16,7 @@
         "musik"
       ],
       "public_url": "https://kodinitools.com/modernermusikplayer/",
-      "content": "1. Öffnen Sie den Modernen Musikplayer.\n2. Klicken Sie auf „Radio einschalten“. Mit „Radio ausschalten“ beenden Sie die Wiedergabe.\n3. Sie können zum nächsten oder vorherigen Titel springen, mischen, wiederholen, suchen und die Lautstärke einstellen.",
+      "content": "1. Öffnen Sie den Modernen Musikplayer.\n2. Klicken Sie auf „Radio einschalten“. Sie steigen live an der aktuellen Stelle der Sendung ein; alle Hörer hören dasselbe. Mit „Radio ausschalten“ beenden Sie die Wiedergabe.\n3. Angezeigt werden der laufende Titel mit Künstler und die Restzeit. Die Lautstärke stellen Sie mit dem Regler ein, „Stumm“ schaltet den Ton ab.\n4. Ist der „Sendeplan“ eingeblendet, sehen Sie dort, was „Jetzt“ läuft, was „Als Nächstes“ kommt und die kommenden Sendungen.\nTitel auswählen, vor- oder zurückspringen, spulen oder mischen können Hörer nicht; das Programm wird zentral zusammengestellt.\nDas Aussehen wählen Sie oben unter „Theme“: Hell, Dunkel oder System. Die Wahl merkt sich Ihr Browser.",
       "facts": [],
       "provenance": [
         {
@@ -28,6 +28,28 @@
           "repo": "Moderner-Musikplayer",
           "commit": "f5628622d3",
           "path": "src/locales/en.json"
+        },
+        {
+          "repo": "Moderner-Musikplayer",
+          "commit": "f5628622d3",
+          "path": "src/stores/player.ts",
+          "lines": "36,118-150,380-386"
+        },
+        {
+          "repo": "Moderner-Musikplayer",
+          "commit": "f5628622d3",
+          "path": "src/components/player/PlayerControls.vue"
+        },
+        {
+          "repo": "Moderner-Musikplayer",
+          "commit": "f5628622d3",
+          "path": "src/components/ScheduleBoard.vue"
+        },
+        {
+          "repo": "Moderner-Musikplayer",
+          "commit": "f5628622d3",
+          "path": "src/components/PlayerNavigation.vue",
+          "lines": "15-22"
         }
       ]
     },
@@ -46,7 +68,7 @@
         "music"
       ],
       "public_url": "https://kodinitools.com/modernermusikplayer/?lang=en",
-      "content": "1. Open the Modern Music Player.\n2. Click “Turn radio on”. “Turn radio off” stops playback.\n3. You can skip to the next or previous track, shuffle, repeat, search and set the volume.",
+      "content": "1. Open the Modern Music Player.\n2. Click “Turn radio on”. You join the broadcast live at its current position; all listeners hear the same. “Turn radio off” stops playback.\n3. The current track with artist and the remaining time are shown. Set the volume with the slider; “Mute” turns the sound off.\n4. If the “Schedule” is shown, it lists what plays “Now”, what comes “Up next” and the upcoming shows.\nListeners cannot pick tracks, skip, seek or shuffle; the programme is put together centrally.\nChoose the look at the top under “Theme”: Light, Dark or System. Your browser remembers the choice.",
       "facts": [],
       "provenance": [
         {
@@ -58,6 +80,28 @@
           "repo": "Moderner-Musikplayer",
           "commit": "f5628622d3",
           "path": "src/locales/en.json"
+        },
+        {
+          "repo": "Moderner-Musikplayer",
+          "commit": "f5628622d3",
+          "path": "src/stores/player.ts",
+          "lines": "36,118-150,380-386"
+        },
+        {
+          "repo": "Moderner-Musikplayer",
+          "commit": "f5628622d3",
+          "path": "src/components/player/PlayerControls.vue"
+        },
+        {
+          "repo": "Moderner-Musikplayer",
+          "commit": "f5628622d3",
+          "path": "src/components/ScheduleBoard.vue"
+        },
+        {
+          "repo": "Moderner-Musikplayer",
+          "commit": "f5628622d3",
+          "path": "src/components/PlayerNavigation.vue",
+          "lines": "15-22"
         }
       ]
     },

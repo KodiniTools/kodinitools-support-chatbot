@@ -212,3 +212,73 @@ Terms, withdrawal policy, imprint and privacy policy are linked in the gallery f
   prov(G, f'{GL[0]}:81,449-466,489-490,527-536', GL[1], 'src/components/ImageViewer.vue:134,1180-1188', 'src/lib/legal.ts:147',
        'backend/api/media.php:65-150')),
  suffix='.extra')
+
+# ---------- Videokonverter ----------
+V = 'Videokonverter'
+VI = 'frontend/js/i18n.js'
+write('videokonverter',
+ sec('videokonverter', 'bedienung', 'mehrere-videos', '/videokonverter/app/',
+  ('Mehrere Videos nacheinander umwandeln', ['mehrere','warteschlange','stapel','qualität','fortschritt','videos'],
+   '''Sie können mehrere Videos auf einmal in das Upload-Feld ziehen oder auswählen. Jedes Video erscheint als eigener Eintrag in der „Konvertierungswarteschlange“:
+- Für jeden Eintrag wählen Sie „Format:“ und „Qualität:“ (Niedrig, Mittel, Hoch oder Ultra) getrennt. Eine höhere Stufe ergibt ein besseres Bild und eine größere Datei.
+- Der Status zeigt den Ablauf: „Hochladen…“ mit Prozentangabe, „Bereit zur Konvertierung“, „Konvertierung…“ mit Fortschritt und schließlich „Fertig“.
+- Mit „Herunterladen“ speichern Sie das Ergebnis; danach verschwindet der Eintrag aus der Liste. Mit „Entfernen“ nehmen Sie ein Video aus der Liste.'''),
+  ('Convert several videos one after another', ['several','queue','batch','quality','progress','videos'],
+   '''You can drag several videos into the upload area at once or select them. Each video appears as its own entry in the “Conversion Queue”:
+- For each entry you choose “Format:” and “Quality:” (Low, Medium, High or Ultra) separately. A higher level gives a better picture and a larger file.
+- The status shows the progress: “Uploading...” with a percentage, “Ready to convert”, “Converting...” with progress and finally “Completed”.
+- “Download” saves the result; the entry then disappears from the list. “Remove” takes a video off the list.'''),
+  prov(V, f'{VI}:30-56', 'frontend/js/converter.js:340-375,480-540', 'frontend/app/index.html:101'))
+ + sec('videokonverter', 'fehler', 'meldungen', '/videokonverter/app/',
+  ('Fehlermeldungen im Videokonverter', ['fehler','zu groß','upload','fehlgeschlagen','getrennt','keine videodatei'],
+   '''- „Keine Videodatei“: Die Datei hat kein unterstütztes Videoformat (MP4, WebM, AVI, MOV, MKV, FLV, WMV oder TS).
+- „Datei zu groß. Max: 5 GB“: Das Video überschreitet 5 GB.
+- „Upload fehlgeschlagen“ oder „Upload abgebrochen“: Die Übertragung wurde unterbrochen. Prüfen Sie die Internetverbindung und laden Sie das Video erneut hoch.
+- „Konvertierung fehlgeschlagen“: Die Datei ist möglicherweise beschädigt oder enthält ein ungewöhnliches Format. Versuchen Sie ein anderes Zielformat oder eine andere Quelldatei.
+- „Download fehlgeschlagen“: Laden Sie das Ergebnis erneut herunter. Nicht heruntergeladene Ergebnisse werden nach 15 Minuten gelöscht.
+- „Getrennt“: Die Live-Verbindung für die Fortschrittsanzeige ist unterbrochen. Laden Sie die Seite neu.
+- Pro 15 Minuten sind höchstens 10 Uploads, 20 Umwandlungen und 30 Downloads möglich. Danach warten Sie kurz und versuchen es erneut.'''),
+  ('Error messages in the Video Converter', ['error','too large','upload','failed','disconnected','not a video'],
+   '''- “Not a video file”: the file is not in a supported video format (MP4, WebM, AVI, MOV, MKV, FLV, WMV or TS).
+- “File too large. Max: 5 GB”: the video is larger than 5 GB.
+- “Upload failed” or “Upload aborted”: the transfer was interrupted. Check your internet connection and upload the video again.
+- “Conversion failed”: the file may be damaged or use an unusual format. Try another target format or another source file.
+- “Download failed”: download the result again. Results that are not downloaded are deleted after 15 minutes.
+- “Disconnected”: the live connection for the progress display was lost. Reload the page.
+- Within 15 minutes you can make at most 10 uploads, 20 conversions and 30 downloads. After that, wait a little and try again.'''),
+  prov(V, f'{VI}:31-62', 'backend/src/config.ts:10-50', 'backend/src/routes/convert.ts'),
+  facts=('videokonverter.max_gb', 'videokonverter.cleanup_min')),
+ suffix='.extra')
+
+# ---------- MP3-Konverter ----------
+M = 'MP3-Konverter'
+ML = ('src/locales/de.json', 'src/locales/en.json')
+write('mp3-konverter',
+ sec('mp3-konverter', 'bedienung', 'funktionen', '/mp3konverter/app/',
+  ('Funktionen des MP3-Konverters', ['funktionen','mehrere dateien','einfügen','tastenkürzel','abbrechen','vorhören','speichern'],
+   '''- Mehrere Dateien: Wählen Sie mehrere Audiodateien auf einmal aus, ziehen Sie sie in das Feld oder fügen Sie sie mit Strg+V aus der Zwischenablage ein.
+- Vorhören: Die ausgewählten Dateien stehen in der „Playliste“ und lassen sich vor der Umwandlung abspielen.
+- Ausgabe: „Audio-Codec:“ MP3 oder AAC, „Bitrate:“ 128, 192, 256 oder 320 kbps.
+- Tastenkürzel: Strg+O wählt Dateien aus, Enter startet die Umwandlung, Esc leert die Liste.
+- „Abbrechen“ stoppt eine laufende Umwandlung; bereits fertige Dateien bleiben erhalten.
+- „Speichern“ öffnet, wo der Browser es unterstützt, einen Dialog für Dateiname und Speicherort; sonst landet die Datei im Download-Ordner. Danach wird das Ergebnis vom Server gelöscht. Nicht benötigte Ergebnisse können Sie verwerfen.'''),
+  ('MP3 Converter features', ['features','several files','paste','shortcuts','cancel','preview','save'],
+   '''- Several files: select several audio files at once, drag them into the area or paste them from the clipboard with Ctrl+V.
+- Preview: the selected files are listed in the “Playlist” and can be played before converting.
+- Output: “Audio Codec:” MP3 or AAC, “Bitrate:” 128, 192, 256 or 320 kbps.
+- Shortcuts: Ctrl+O selects files, Enter starts the conversion, Esc clears the list.
+- “Cancel” stops a running conversion; files that are already done are kept.
+- “Save” opens a dialog for file name and location where the browser supports it; otherwise the file goes to your download folder. The result is then deleted from the server. You can discard results you do not need.'''),
+  prov(M, f'{ML[0]}', ML[1], 'src/views/ConverterView.vue:188-218', 'src/stores/converter.js:395-430'))
+ + sec('mp3-konverter', 'fehler', 'meldungen', '/mp3konverter/app/',
+  ('Fehlermeldungen im MP3-Konverter', ['fehler','ungültig','konvertierung','abgebrochen','zu groß'],
+   '''- „Bitte wählen Sie gültige Audiodateien aus“: Die Datei ist keine Audiodatei. Möglich sind z. B. MP3, WAV, OGG, M4A, FLAC, AAC und WMA.
+- „Fehler bei der Konvertierung: …“: Die Datei ist möglicherweise beschädigt, größer als 100 MB oder die Umwandlung dauerte zu lange. Versuchen Sie es mit „Erneut versuchen“ oder mit einer anderen Datei.
+- „Konvertierung abgebrochen“: Sie haben „Abbrechen“ gewählt. Bereits umgewandelte Dateien stehen weiter unter „Konvertierte Dateien“.'''),
+  ('Error messages in the MP3 Converter', ['error','invalid','conversion','cancelled','too large'],
+   '''- “Please select valid audio files”: the file is not an audio file. Supported are, for example, MP3, WAV, OGG, M4A, FLAC, AAC and WMA.
+- “Conversion failed: …”: the file may be damaged, larger than 100 MB, or the conversion took too long. Use “Retry” or try another file.
+- “Conversion cancelled”: you chose “Cancel”. Files that were already converted remain under “Converted Files”.'''),
+  prov(M, ML[0], ML[1], 'backend/server.js:40-55,236-242'),
+  facts=('mp3-konverter.ui_limit',)),
+ suffix='.extra')

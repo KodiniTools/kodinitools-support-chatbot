@@ -170,6 +170,17 @@ async function main(argv: string[]): Promise<number> {
       const manual = kb.files.filter((f) => !isImport(f.file)).flatMap((f) => f.data.sections);
       const result = await importTexts(kb.manifest, sources, reader, previous, manual);
 
+      await mkdir('out', { recursive: true });
+      const reportFile = path.join('out', `textimport-${today()}.md`);
+      await writeFile(reportFile, renderImportReport(today(), result, previous), 'utf8');
+      // Fehlende Quellen (z. B. falscher --repos-Pfad) dürfen keine Importdateien löschen
+      // oder überschreiben: Bericht schreiben, Wissensbasis unverändert lassen.
+      if (result.missing.length) {
+        console.error(
+          `${result.missing.length} Quellen fehlen, Wissensbasis nicht geändert. Bericht: ${reportFile}`,
+        );
+        return 2;
+      }
       const dir = path.join(KB_DIR, 'sections');
       const byTool = new Map<string, typeof result.sections>();
       for (const s of result.sections) byTool.set(s.tool_id, [...(byTool.get(s.tool_id) ?? []), s]);
@@ -183,9 +194,6 @@ async function main(argv: string[]): Promise<number> {
           'utf8',
         );
       }
-      await mkdir('out', { recursive: true });
-      const reportFile = path.join('out', `textimport-${today()}.md`);
-      await writeFile(reportFile, renderImportReport(today(), result, previous), 'utf8');
       console.log(
         `${result.sections.length} Abschnitte übernommen, ${result.dropped.length} verworfen, ${result.missing.length} Quellen fehlen. Bericht: ${reportFile}`,
       );

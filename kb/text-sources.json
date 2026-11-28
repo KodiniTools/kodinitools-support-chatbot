@@ -459,6 +459,128 @@
       "reason": "Text: je nach Layout bis zu 9 Bilder pro Collage. Code: keine Obergrenze für die Anzahl der Bilder; die größte Rastervorlage hat 3×3 Felder; Eingabe PNG, JPG/JPEG, WebP bis 50 MB pro Bild (src/components/ImageUploader.vue:90; public/templates/default-templates.json).",
       "source_hash": "80f39ca98908",
       "content": "Are my photos uploaded to a server?\nNo. Photo Collage processes all images in your browser. Your photos do not leave your device.\nCan I have the collage printed?\nYes. Export the collage in high resolution (for A4 at 300 DPI at least 2480×3508 px) and order the print from a print service of your choice.\nWhich image formats are supported?\nPNG, JPG/JPEG and WebP, up to 50 MB per image.\nHow many images can I use?\nThere is no limit. The largest grid template has 3×3 slots; place further images freely on the canvas.\nTip: a white gap of 2 to 5 px between the images looks calm and modern, a black background without gaps looks more dramatic."
+    },
+    {
+      "id": "mp3-konverter.faq.faq-q1-question.de",
+      "verdict": "korrigiert",
+      "reason": "Text: Dateien werden unmittelbar nach der Konvertierung gelöscht. Code: Die hochgeladene Quelldatei wird nach der Umwandlung gelöscht; das Ergebnis bleibt auf dem Server, bis Sie es speichern oder verwerfen oder die Seite verlassen, spätestens 60 Minuten (backend/server.js:41-42,242,250-295; src/stores/converter.js:395-510).",
+      "source_hash": "a8d0ee5634c2",
+      "content": "Ihre Dateien werden auf den KodiniTools-Server hochgeladen und dort umgewandelt. Die hochgeladene Datei wird direkt nach der Umwandlung gelöscht. Das Ergebnis wird gelöscht, sobald Sie es speichern oder verwerfen oder die Seite verlassen, spätestens nach 60 Minuten."
+    },
+    {
+      "id": "mp3-konverter.faq.faq-q1-question.en",
+      "verdict": "korrigiert",
+      "reason": "Text: Dateien werden unmittelbar nach der Konvertierung gelöscht. Code: Die hochgeladene Quelldatei wird nach der Umwandlung gelöscht; das Ergebnis bleibt auf dem Server, bis Sie es speichern oder verwerfen oder die Seite verlassen, spätestens 60 Minuten (backend/server.js:41-42,242,250-295; src/stores/converter.js:395-510).",
+      "source_hash": "6570a8512956",
+      "content": "Your files are uploaded to the KodiniTools server and converted there. The uploaded file is deleted right after the conversion. The result is deleted as soon as you save or discard it or leave the page, at the latest after 60 minutes."
+    },
+    {
+      "id": "mp3-konverter.faq.faq-q2-question.de",
+      "verdict": "korrigiert",
+      "reason": "Text: Ausgabe als MP3. Code: Ausgabe wahlweise MP3 oder AAC, 128 bis 320 kbps (src/stores/converter.js:106-110; src/components/converter/ConversionOptions.vue).",
+      "source_hash": "3e9ebf77e3c7",
+      "content": "Eingangsformate sind z. B. MP3, WAV, OGG, M4A, FLAC, AAC und WMA. Ausgegeben wird wahlweise als MP3 oder AAC mit 128, 192, 256 oder 320 kbps."
+    },
+    {
+      "id": "mp3-konverter.faq.faq-q2-question.en",
+      "verdict": "korrigiert",
+      "reason": "Text: Ausgabe als MP3. Code: Ausgabe wahlweise MP3 oder AAC, 128 bis 320 kbps (src/stores/converter.js:106-110; src/components/converter/ConversionOptions.vue).",
+      "source_hash": "5fb6cd9fd8ae",
+      "content": "Input formats include MP3, WAV, OGG, M4A, FLAC, AAC and WMA. Output is MP3 or AAC at 128, 192, 256 or 320 kbps."
+    },
+    {
+      "id": "mp3-konverter.faq.faq-q3-question.de",
+      "verdict": "korrigiert",
+      "reason": "Text: Größe hängt vom Arbeitsspeicher ab. Code: Umwandlung auf dem Server, nicht im Browser; die Oberfläche nennt 100 MB pro Datei (src/locales/de.json converter.upload.formats; Server-Grenze 300 MB, backend/server.js:44 – Abweichung siehe Inventar).",
+      "source_hash": "3357585959c4",
+      "content": "Ja. Pro Datei sind bis zu 100 MB vorgesehen. Die Umwandlung läuft auf dem Server, daher spielt der Arbeitsspeicher Ihres Geräts keine Rolle."
+    },
+    {
+      "id": "mp3-konverter.faq.faq-q3-question.en",
+      "verdict": "korrigiert",
+      "reason": "Text: Größe hängt vom Arbeitsspeicher ab. Code: Umwandlung auf dem Server, nicht im Browser; die Oberfläche nennt 100 MB pro Datei (src/locales/de.json converter.upload.formats; Server-Grenze 300 MB, backend/server.js:44 – Abweichung siehe Inventar).",
+      "source_hash": "608cba4aa51a",
+      "content": "Yes. Up to 100 MB per file are intended. The conversion runs on the server, so the memory of your device does not matter."
+    },
+    {
+      "id": "mp3-konverter.faq.faq-q4-question.de",
+      "verdict": "ok",
+      "reason": "stimmt: keine Anmeldung, keine kostenpflichtigen Funktionen im Code.",
+      "source_hash": "ced0271c114a"
+    },
+    {
+      "id": "mp3-konverter.faq.faq-q4-question.en",
+      "verdict": "ok",
+      "reason": "stimmt: keine Anmeldung, keine kostenpflichtigen Funktionen im Code.",
+      "source_hash": "cec8094e293a"
+    },
+    {
+      "id": "mp3-konverter.faq.faq-q5-question.de",
+      "verdict": "korrigiert",
+      "reason": "Text: Dateien werden unmittelbar nach der Konvertierung gelöscht. Code: Die hochgeladene Quelldatei wird nach der Umwandlung gelöscht; das Ergebnis bleibt auf dem Server, bis Sie es speichern oder verwerfen oder die Seite verlassen, spätestens 60 Minuten (backend/server.js:41-42,242,250-295; src/stores/converter.js:395-510).",
+      "source_hash": "9aaf06cc62c7",
+      "content": "Nur vorübergehend. Die hochgeladene Datei wird direkt nach der Umwandlung gelöscht. Das Ergebnis bleibt auf dem Server, bis Sie es speichern oder verwerfen oder die Seite verlassen, höchstens 60 Minuten."
+    },
+    {
+      "id": "mp3-konverter.faq.faq-q5-question.en",
+      "verdict": "korrigiert",
+      "reason": "Text: Dateien werden unmittelbar nach der Konvertierung gelöscht. Code: Die hochgeladene Quelldatei wird nach der Umwandlung gelöscht; das Ergebnis bleibt auf dem Server, bis Sie es speichern oder verwerfen oder die Seite verlassen, spätestens 60 Minuten (backend/server.js:41-42,242,250-295; src/stores/converter.js:395-510).",
+      "source_hash": "47d52762f438",
+      "content": "Only temporarily. The uploaded file is deleted right after the conversion. The result stays on the server until you save or discard it or leave the page, for at most 60 minutes."
+    },
+    {
+      "id": "moderner-musikplayer.faq.landingfaq1question.de",
+      "verdict": "korrigiert",
+      "reason": "Text: Playlist wählen, Track anklicken, vor- und zurückspulen. Code: Hörer sind immer im Radiomodus; sie schalten nur das Radio ein oder aus und steigen live in die laufende Sendung ein; Spulen ist im Radiomodus gesperrt, Titelwahl gibt es nur im Adminbereich (src/stores/player.ts:36,118-150,380-386; src/components/player/PlayerControls.vue:30-48).",
+      "source_hash": "c9ce47711f7d",
+      "content": "Öffnen Sie den Player und klicken Sie auf „Radio einschalten“. Sie steigen live an der aktuellen Stelle der Sendung ein; alle Hörer hören dasselbe Programm. Die Lautstärke stellen Sie mit dem Regler ein. Mit „Radio ausschalten“ beenden Sie die Wiedergabe."
+    },
+    {
+      "id": "moderner-musikplayer.faq.landingfaq1question.en",
+      "verdict": "korrigiert",
+      "reason": "Text: Playlist wählen, Track anklicken, vor- und zurückspulen. Code: Hörer sind immer im Radiomodus; sie schalten nur das Radio ein oder aus und steigen live in die laufende Sendung ein; Spulen ist im Radiomodus gesperrt, Titelwahl gibt es nur im Adminbereich (src/stores/player.ts:36,118-150,380-386; src/components/player/PlayerControls.vue:30-48).",
+      "source_hash": "42d62e37dcee",
+      "content": "Open the player and click “Turn radio on”. You join the broadcast live at its current position; all listeners hear the same programme. Set the volume with the slider. “Turn radio off” stops playback."
+    },
+    {
+      "id": "moderner-musikplayer.faq.landingfaq3question.de",
+      "verdict": "korrigiert",
+      "reason": "Text: Play/Pause, Vor/Zurück, Shuffle, Repeat, Fortschrittsbalken zum Springen. Code: Hörer haben Radio ein/aus, Lautstärke und Stumm; Restzeit statt Fortschrittsregler; Vor/Zurück, Shuffle und Repeat fehlen in der Hörer-Ansicht (src/components/AudioPlayer.vue; src/components/player/*.vue).",
+      "source_hash": "08e92190825b",
+      "content": "- Radio einschalten und ausschalten\n- Lautstärke einstellen und stumm schalten\n- Laufenden Titel, Künstler und Restzeit sehen\n- Sendeplan mit „Jetzt“, „Als Nächstes“ und kommenden Sendungen, sofern eingeblendet\nTitel auswählen, springen, spulen oder mischen ist für Hörer nicht vorgesehen; das Programm wird zentral zusammengestellt."
+    },
+    {
+      "id": "moderner-musikplayer.faq.landingfaq3question.en",
+      "verdict": "korrigiert",
+      "reason": "Text: Play/Pause, Vor/Zurück, Shuffle, Repeat, Fortschrittsbalken zum Springen. Code: Hörer haben Radio ein/aus, Lautstärke und Stumm; Restzeit statt Fortschrittsregler; Vor/Zurück, Shuffle und Repeat fehlen in der Hörer-Ansicht (src/components/AudioPlayer.vue; src/components/player/*.vue).",
+      "source_hash": "03d09f840b7a",
+      "content": "- Turn the radio on and off\n- Set the volume and mute\n- See the current track, artist and remaining time\n- Schedule with “Now”, “Up next” and upcoming shows, if shown\nListeners cannot pick tracks, skip, seek or shuffle; the programme is put together centrally."
+    },
+    {
+      "id": "moderner-musikplayer.faq.landingfaq5question.de",
+      "verdict": "korrigiert",
+      "reason": "Text: 🌙/☀️-Symbol oben rechts wechselt hell/dunkel. Code: Auswahlfeld „Theme“ in der Navigationsleiste mit Hell, Dunkel und System; Wahl wird im Browser gespeichert (src/components/PlayerNavigation.vue:15-22; src/stores/theme.ts:24-44).",
+      "source_hash": "ea37bd2a12a1",
+      "content": "Wählen Sie oben in der Navigationsleiste unter „Theme“ zwischen Hell, Dunkel und System. Bei System folgt der Player der Einstellung Ihres Geräts. Ihre Wahl speichert der Browser und lädt sie beim nächsten Besuch."
+    },
+    {
+      "id": "moderner-musikplayer.faq.landingfaq5question.en",
+      "verdict": "korrigiert",
+      "reason": "Text: 🌙/☀️-Symbol oben rechts wechselt hell/dunkel. Code: Auswahlfeld „Theme“ in der Navigationsleiste mit Hell, Dunkel und System; Wahl wird im Browser gespeichert (src/components/PlayerNavigation.vue:15-22; src/stores/theme.ts:24-44).",
+      "source_hash": "2a2b46c7c524",
+      "content": "In the navigation bar at the top, choose Light, Dark or System under “Theme”. With System the player follows your device setting. Your browser saves the choice and loads it on your next visit."
+    },
+    {
+      "id": "moderner-musikplayer.faq.landingfaq6question.de",
+      "verdict": "ok",
+      "reason": "stimmt: responsives Layout, Web-App-Manifest vorhanden (index.html:81, public/site.webmanifest).",
+      "source_hash": "00ba731966e8"
+    },
+    {
+      "id": "moderner-musikplayer.faq.landingfaq6question.en",
+      "verdict": "ok",
+      "reason": "stimmt: responsives Layout, Web-App-Manifest vorhanden (index.html:81, public/site.webmanifest).",
+      "source_hash": "00bbab364011"
     }
   ]
 }
