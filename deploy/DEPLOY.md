@@ -106,6 +106,14 @@ pm2 reload kodini-chat
 cp widget/kodini-chat.js /var/www/kodinitools.com/chat-widget/
 ```
 
+Bricht `git pull` wegen lokaler Änderungen an `deploy/nginx-chat-api.conf` ab (die Datei wurde bei der Ersteinrichtung auf dem Server von Hand angepasst), setzt dieser Befehl sie auf den Repository-Stand zurück. Danach `git pull` wiederholen:
+
+```bash
+git checkout -- deploy/nginx-chat-api.conf
+```
+
+Nach einer Änderung am NGINX-Ausschnitt zusätzlich `nginx -t && systemctl reload nginx` ausführen.
+
 ## Zurücknehmen
 
 ```bash
