@@ -95,7 +95,20 @@ curl -sI https://kodinitools.com/chat-widget/kodini-chat.js | head -1
 
 Die Admin-Seite liegt dann unter `https://kodinitools.com/chat-api/admin` mit dem Nutzer `kodini`.
 
-Sichtbar wird der Chat erst, wenn das Skript im globalen Partial eingebunden ist. Das ist ein eigener Schritt.
+Sichtbar wird der Chat erst mit Schritt 6.
+
+## 6. Widget im globalen Footer einbinden
+
+Die Tools binden `/partials/footer.html` per SSI ein. Das Skript hängt dort eine Zeile an (mit Sicherungskopie neben der Datei, wiederholbar):
+
+```bash
+cd /var/www/kodini-chat
+bash deploy/footer-widget.sh add
+```
+
+Mit `data-tool="auto"` erkennt das Widget das Tool aus der Adresse, und die Sprache folgt dem Umschalter der Seite. Seiten ohne dieses Footer-Partial bekommen das Widget nicht.
+
+Wieder entfernen: `bash deploy/footer-widget.sh remove`. Stand prüfen: `bash deploy/footer-widget.sh status`.
 
 ## Aktualisieren
 

@@ -7,7 +7,7 @@
  * data-api   Basis-URL des Chat-Servers (Standard /chat-api)
  * data-tool  tool_id der Seite (leer = Startseite); „auto“ nimmt den ersten Teil des Pfads
  *            (/videokonverter/ → videokonverter), der Server ordnet ihn dem Tool zu
- * data-lang  de | en (Standard: ?lang=en, sonst <html lang>, sonst de)
+ * data-lang  de | en (Standard: Sprachumschalter der Seite, sonst ?lang=en, sonst <html lang>, sonst de)
  *
  * Das Widget läuft im Shadow DOM, damit Stile der Tools und des Widgets sich nicht beeinflussen.
  * Der Verlauf liegt nur in sessionStorage dieses Tabs. Es werden keine Cookies gesetzt.
@@ -329,6 +329,17 @@
       attributes: true,
       attributeFilter: ['data-theme', 'class'],
     });
+    // Sprachumschalter der Seite: Ereignis „locale-changed“ und lang am <html>.
+    this._onLocale = function (e) {
+      var l = e && e.detail && e.detail.locale;
+      if (l === 'de' || l === 'en') self._locale = l;
+      if (!self.busy) self.render();
+    };
+    window.addEventListener('locale-changed', this._onLocale);
+    this._lo = new MutationObserver(function () {
+      if (!self.busy) self.render();
+    });
+    this._lo.observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
     if (window.matchMedia) {
       this._mq = window.matchMedia('(prefers-color-scheme: light)');
       if (this._mq.addEventListener)
@@ -342,6 +353,8 @@
     window.removeEventListener('resize', this._onResize);
     if (this._ro) this._ro.disconnect();
     if (this._mo) this._mo.disconnect();
+    if (this._lo) this._lo.disconnect();
+    window.removeEventListener('locale-changed', this._onLocale);
     if (this.busy) this.busy.abort();
   };
 
@@ -352,6 +365,7 @@
   KodiniChat.prototype.getLang = function () {
     var a = this.getAttribute('lang');
     if (a === 'de' || a === 'en') return a;
+    if (this._locale) return this._locale;
     try {
       if (new URLSearchParams(location.search).get('lang') === 'en') return 'en';
     } catch {
