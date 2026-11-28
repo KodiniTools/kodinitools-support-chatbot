@@ -22,9 +22,9 @@ Voraussetzung: Node **22.13 oder neuer**. Bei einer älteren Version erst kläre
 
 ```bash
 cd /var/www
-git clone https://github.com/KodiniTools/kodinitools-support-chatbot.git kodini-chat
+git clone -b main https://github.com/KodiniTools/kodinitools-support-chatbot.git kodini-chat
 cd kodini-chat
-npm ci --omit=dev
+npm ci
 npm run kb:export
 ```
 
@@ -100,7 +100,7 @@ Sichtbar wird der Chat erst, wenn das Skript im globalen Partial eingebunden ist
 ```bash
 cd /var/www/kodini-chat
 git pull
-npm ci --omit=dev
+npm ci
 npm run kb:export -- --out out/kb.new.sqlite && mv out/kb.new.sqlite out/kb.sqlite
 pm2 reload kodini-chat
 cp widget/kodini-chat.js /var/www/kodinitools.com/chat-widget/
