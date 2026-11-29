@@ -1323,6 +1323,7 @@
         "speichern unter",
         "herunterladen",
         "download",
+        "downloads-ordner",
         "datei speichern",
         "strg+s",
         "kopieren",
@@ -1337,10 +1338,11 @@
         "safari",
         "chrome",
         "edge",
-        "speicherdialog"
+        "speicherdialog",
+        "ordner wählen"
       ],
       "public_url": "https://kodinitools.com/playlist_generator/app",
-      "content": "Die Knöpfe stehen rechts unter der Vorschau.\n- „Speichern“ (Strg+S, ⌘+S): öffnet den Speicherdialog Ihres Systems mit dem Namen der Liste und der passenden Endung. Wählen Sie dort den Ordner, für M3U und XSPF am besten den Ordner Ihrer Musik. Das funktioniert in Chrome und Edge am Computer und in der Windows-App. In Firefox, Safari und den meisten Handy-Browsern fehlt dieser Dialog; dort erscheint „Fehler: Die Datei konnte nicht gespeichert werden.“.\n- „Kopieren“ (Strg+C, ⌘+C, wenn kein Text markiert ist): legt den Inhalt in die Zwischenablage. Das klappt in allen Browsern. Fügen Sie den Text in einen Texteditor ein und speichern Sie ihn mit der richtigen Endung, etwa „.m3u“.\n- „Teilen“: erscheint nur, wo der Browser Teilen unterstützt, vor allem am Handy. TXT, CSV, YouTube-Kapitel und BBCode werden als Datei geteilt, die anderen Formate als Text. Klappt das nicht, landet die Liste in der Zwischenablage.\nOhne Titel mit Häkchen meldet die App „Bitte erstellen Sie zuerst eine Wiedergabeliste.“.",
+      "content": "Die Knöpfe stehen rechts unter der Vorschau.\n- „Speichern“ (Strg+S, ⌘+S): speichert die Liste mit ihrem Namen und der passenden Endung, etwa „party.m3u“. In Chrome und Edge am Computer und in der Windows-App öffnet sich der Speicherdialog, in dem Sie den Ordner wählen, für M3U und XSPF am besten den Ordner Ihrer Musik. In Firefox, Safari und am Handy wird die Datei als normaler Download gespeichert, meist im Ordner „Downloads“. Verschieben Sie sie dann in den Ordner Ihrer Musik. Danach meldet die App „Wiedergabeliste gespeichert ✓“.\n- „Kopieren“ (Strg+C, ⌘+C, wenn kein Text markiert ist): legt den Inhalt in die Zwischenablage, etwa zum Einfügen in einen Texteditor oder einen Beitrag.\n- „Teilen“: erscheint nur, wo der Browser Teilen unterstützt, vor allem am Handy. TXT, CSV, YouTube-Kapitel und BBCode werden als Datei geteilt, die anderen Formate als Text. Klappt das nicht, landet die Liste in der Zwischenablage.\nOhne Titel mit Häkchen meldet die App „Bitte erstellen Sie zuerst eine Wiedergabeliste.“.",
       "facts": [],
       "provenance": [
         {
@@ -1350,8 +1352,9 @@
         },
         {
           "repo": "Playlist-Generator",
-          "commit": "ef596cb7d2",
-          "path": "src/stores/playlist.ts"
+          "commit": "5db5330",
+          "path": "src/stores/playlist.ts",
+          "note": "PR #173, noch nicht auf main"
         },
         {
           "repo": "Playlist-Generator",
@@ -1386,6 +1389,7 @@
         "save",
         "save as",
         "download",
+        "downloads folder",
         "save file",
         "ctrl+s",
         "copy",
@@ -1400,10 +1404,11 @@
         "safari",
         "chrome",
         "edge",
-        "save dialog"
+        "save dialog",
+        "choose folder"
       ],
       "public_url": "https://kodinitools.com/playlist_generator/app?lang=en",
-      "content": "The buttons are on the right below the preview.\n- “Save As...” (Ctrl+S, ⌘+S): opens your system’s save dialog with the list name and the matching extension. Choose the folder there, for M3U and XSPF ideally your music folder. This works in Chrome and Edge on a computer and in the Windows app. Firefox, Safari and most phone browsers lack this dialog; there you see “Error: The file could not be saved.”.\n- “Copy” (Ctrl+C, ⌘+C when no text is selected): puts the content on the clipboard. This works in all browsers. Paste the text into a text editor and save it with the right extension, such as “.m3u”.\n- “Share”: only appears where the browser supports sharing, mainly on phones. TXT, CSV, YouTube chapters and BBCode are shared as a file, the other formats as text. If that fails, the list is put on the clipboard.\nWithout any checked tracks the app says “Please create a playlist first.”.",
+      "content": "The buttons are on the right below the preview.\n- “Save As...” (Ctrl+S, ⌘+S): saves the list with its name and the matching extension, such as “party.m3u”. In Chrome and Edge on a computer and in the Windows app, the save dialog opens and you choose the folder, for M3U and XSPF ideally your music folder. In Firefox, Safari and on phones the file is saved as a normal download, usually in the “Downloads” folder. Then move it to your music folder. Afterwards the app shows “Playlist saved ✓”.\n- “Copy” (Ctrl+C, ⌘+C when no text is selected): puts the content on the clipboard, for example to paste it into a text editor or a post.\n- “Share”: only appears where the browser supports sharing, mainly on phones. TXT, CSV, YouTube chapters and BBCode are shared as a file, the other formats as text. If that fails, the list is put on the clipboard.\nWithout any checked tracks the app says “Please create a playlist first.”.",
       "facts": [],
       "provenance": [
         {
@@ -1413,8 +1418,9 @@
         },
         {
           "repo": "Playlist-Generator",
-          "commit": "ef596cb7d2",
-          "path": "src/stores/playlist.ts"
+          "commit": "5db5330",
+          "path": "src/stores/playlist.ts",
+          "note": "PR #173, noch nicht auf main"
         },
         {
           "repo": "Playlist-Generator",
@@ -1452,22 +1458,21 @@
         "speichern funktioniert nicht",
         "datei konnte nicht gespeichert werden",
         "speichern fehlgeschlagen",
-        "nichts passiert",
-        "firefox",
-        "safari",
-        "iphone",
-        "android",
+        "datei nicht gefunden nach speichern",
+        "wo ist die datei",
+        "downloads",
         "kopieren fehlgeschlagen",
         "bitte erstellen sie zuerst eine wiedergabeliste"
       ],
       "public_url": "https://kodinitools.com/playlist_generator/app",
-      "content": "Die Meldung erscheint meist, weil Ihr Browser den Speicherdialog nicht anbietet, den „Speichern“ nutzt. Das betrifft Firefox, Safari und die meisten Handy-Browser.\nSo kommen Sie trotzdem zu Ihrer Datei:\n1. Klicken Sie auf „Kopieren“.\n2. Öffnen Sie einen Texteditor, zum Beispiel den Kodini Texteditor, und fügen Sie den Inhalt ein.\n3. Speichern Sie die Datei mit der Endung des Formats, etwa „party.m3u“, im Ordner Ihrer Musik.\nOder öffnen Sie den Generator in Chrome oder Edge am Computer bzw. nutzen Sie die Windows-App.\nWeitere Meldungen:\n- „Bitte erstellen Sie zuerst eine Wiedergabeliste.“: Es ist kein Titel angehakt oder die Liste ist leer.\n- „Kopieren fehlgeschlagen“: Der Browser hat den Zugriff auf die Zwischenablage verweigert. Klicken Sie direkt auf „Kopieren“ statt die Tastenkombination zu nutzen, oder erlauben Sie die Zwischenablage für die Seite.\nBrechen Sie den Speicherdialog ab, erscheint keine Meldung.",
+      "content": "Die Meldung erscheint, wenn der Browser das Schreiben der Datei verweigert, etwa weil der gewählte Ordner schreibgeschützt ist, der Speicherplatz fehlt oder der Download blockiert wird.\nDas hilft:\n1. Wählen Sie im Speicherdialog einen anderen Ordner, zum Beispiel „Dokumente“, und verschieben Sie die Datei danach.\n2. Prüfen Sie, ob der Browser Downloads für die Seite blockiert, und erlauben Sie sie.\n3. Als Ausweg: „Kopieren“ klicken, den Inhalt in einen Texteditor, zum Beispiel den Kodini Texteditor, einfügen und mit der Endung des Formats speichern, etwa „party.m3u“.\nWo ist die Datei? In Firefox, Safari und am Handy speichert „Speichern“ als Download, meist im Ordner „Downloads“.\nWeitere Meldungen:\n- „Bitte erstellen Sie zuerst eine Wiedergabeliste.“: Es ist kein Titel angehakt oder die Liste ist leer.\n- „Kopieren fehlgeschlagen“: Der Browser hat den Zugriff auf die Zwischenablage verweigert. Klicken Sie direkt auf „Kopieren“ oder erlauben Sie die Zwischenablage für die Seite.\nBrechen Sie den Speicherdialog ab, erscheint keine Meldung.",
       "facts": [],
       "provenance": [
         {
           "repo": "Playlist-Generator",
-          "commit": "ef596cb7d2",
-          "path": "src/stores/playlist.ts"
+          "commit": "5db5330",
+          "path": "src/stores/playlist.ts",
+          "note": "PR #173, noch nicht auf main"
         },
         {
           "repo": "Playlist-Generator",
@@ -1505,22 +1510,21 @@
         "saving not working",
         "file could not be saved",
         "save failed",
-        "nothing happens",
-        "firefox",
-        "safari",
-        "iphone",
-        "android",
+        "file not found after saving",
+        "where is the file",
+        "downloads",
         "copy failed",
         "please create a playlist first"
       ],
       "public_url": "https://kodinitools.com/playlist_generator/app?lang=en",
-      "content": "The message usually appears because your browser does not offer the save dialog that “Save As...” uses. This affects Firefox, Safari and most phone browsers.\nHow to get your file anyway:\n1. Click “Copy”.\n2. Open a text editor, for example the Kodini Text Editor, and paste the content.\n3. Save the file with the format’s extension, such as “party.m3u”, in your music folder.\nOr open the generator in Chrome or Edge on a computer, or use the Windows app.\nOther messages:\n- “Please create a playlist first.”: no track is checked or the list is empty.\n- “Copy failed”: the browser denied access to the clipboard. Click “Copy” directly instead of using the keyboard shortcut, or allow clipboard access for the site.\nIf you cancel the save dialog, no message appears.",
+      "content": "The message appears when the browser refuses to write the file, for example because the chosen folder is read-only, there is no free space or the download is blocked.\nWhat helps:\n1. Choose another folder in the save dialog, for example “Documents”, and move the file afterwards.\n2. Check whether the browser blocks downloads for the site and allow them.\n3. As a workaround: click “Copy”, paste the content into a text editor, for example the Kodini Text Editor, and save it with the format’s extension, such as “party.m3u”.\nWhere is the file? In Firefox, Safari and on phones, “Save As...” saves as a download, usually in the “Downloads” folder.\nOther messages:\n- “Please create a playlist first.”: no track is checked or the list is empty.\n- “Copy failed”: the browser denied access to the clipboard. Click “Copy” directly or allow clipboard access for the site.\nIf you cancel the save dialog, no message appears.",
       "facts": [],
       "provenance": [
         {
           "repo": "Playlist-Generator",
-          "commit": "ef596cb7d2",
-          "path": "src/stores/playlist.ts"
+          "commit": "5db5330",
+          "path": "src/stores/playlist.ts",
+          "note": "PR #173, noch nicht auf main"
         },
         {
           "repo": "Playlist-Generator",
