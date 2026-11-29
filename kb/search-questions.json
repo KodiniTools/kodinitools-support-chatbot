@@ -729,6 +729,18 @@
     { "q": "Sind meine Einstellungen nach dem Neuladen weg?", "lang": "de", "page": "equalizer-19", "expect": "answer", "tool": "equalizer-19", "hit": "equalizer-19.technik.gespeicherte-einstellungen" },
     { "q": "Merkt sich der Equalizer meine Einstellungen?", "lang": "de", "page": "equalizer-19", "expect": "answer", "tool": "equalizer-19", "hit": "equalizer-19.technik.gespeicherte-einstellungen" },
     { "q": "Are my settings gone after a reload?", "lang": "en", "page": "equalizer-19", "expect": "answer", "tool": "equalizer-19", "hit": "equalizer-19.technik.gespeicherte-einstellungen" },
-    { "q": "Does the equalizer remember my settings?", "lang": "en", "page": "equalizer-19", "expect": "answer", "tool": "equalizer-19", "hit": "equalizer-19.technik.gespeicherte-einstellungen" }
+    { "q": "Does the equalizer remember my settings?", "lang": "en", "page": "equalizer-19", "expect": "answer", "tool": "equalizer-19", "hit": "equalizer-19.technik.gespeicherte-einstellungen" },
+    { "q": "Warum ist WebM bei der Aufnahme ausgegraut?", "lang": "de", "page": "equalizer-19", "expect": "answer", "tool": "equalizer-19", "hit": "equalizer-19.fehler.aufnahme-fehler" },
+    { "q": "Why is WebM greyed out for recording?", "lang": "en", "page": "equalizer-19", "expect": "answer", "tool": "equalizer-19", "hit": "equalizer-19.fehler.aufnahme-fehler" },
+    { "q": "Wird die Aufnahme leiser, wenn ich den Lautstärkeregler runterziehe?", "lang": "de", "page": "equalizer-19", "expect": "answer", "tool": "equalizer-19", "hit": "equalizer-19.bedienung.lautstaerke" },
+    { "q": "Does the volume slider change how loud my recording is?", "lang": "en", "page": "equalizer-19", "expect": "answer", "tool": "equalizer-19", "hit": "equalizer-19.bedienung.lautstaerke" },
+    { "q": "Nimmt die Aufnahme weiter auf, wenn ich stummschalte?", "lang": "de", "page": "equalizer-19", "expect": "answer", "tool": "equalizer-19", "hit": "equalizer-19.bedienung.lautstaerke" },
+    { "q": "Does muting stop the recording sound?", "lang": "en", "page": "equalizer-19", "expect": "answer", "tool": "equalizer-19", "hit": "equalizer-19.bedienung.lautstaerke" },
+    { "q": "Preset konnte nicht gespeichert werden, was tun?", "lang": "de", "page": "equalizer-19", "expect": "answer", "tool": "equalizer-19", "hit": "equalizer-19.bedienung.eq-presets-eigene" },
+    { "q": "The preset could not be saved, what now?", "lang": "en", "page": "equalizer-19", "expect": "answer", "tool": "equalizer-19", "hit": "equalizer-19.bedienung.eq-presets-eigene" },
+    { "q": "Was bedeutet die Meldung, dass mein Browser die Datei nicht abspielen kann?", "lang": "de", "page": "equalizer-19", "expect": "answer", "tool": "equalizer-19", "hit": "equalizer-19.fehler.wiedergabe-fehler" },
+    { "q": "What does the message that my browser cannot play this file mean?", "lang": "en", "page": "equalizer-19", "expect": "answer", "tool": "equalizer-19", "hit": "equalizer-19.fehler.wiedergabe-fehler" },
+    { "q": "Fragt die App nach, bevor meine Aufnahme verworfen wird?", "lang": "de", "page": "equalizer-19", "expect": "answer", "tool": "equalizer-19", "hit": "equalizer-19.bedienung.aufnahme-verwerfen" },
+    { "q": "Does the app ask before discarding my recording?", "lang": "en", "page": "equalizer-19", "expect": "answer", "tool": "equalizer-19", "hit": "equalizer-19.bedienung.aufnahme-verwerfen" }
   ]
 }

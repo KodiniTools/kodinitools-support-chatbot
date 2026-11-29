@@ -29,29 +29,29 @@
       "provenance": [
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/components/equalizer/EqCurveEditor.vue"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/utils/presets.ts",
           "lines": "6-16"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/stores/audioEngine.ts",
-          "lines": "132-145"
+          "lines": "153-166"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -82,29 +82,29 @@
       "provenance": [
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/components/equalizer/EqCurveEditor.vue"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/utils/presets.ts",
           "lines": "6-16"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/stores/audioEngine.ts",
-          "lines": "132-145"
+          "lines": "153-166"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -130,36 +130,37 @@
         "treble boost",
         "v-shape",
         "flat",
-        "custom"
+        "custom",
+        "benutzerdefiniert"
       ],
       "public_url": "https://kodinitools.com/equaliser19/app",
-      "content": "Die Preset-Auswahl oben in der Karte „Equalizer“ enthält unter „Integriert“ zehn Vorlagen:\n- Flat: alle Bänder auf 0 dB.\n- Rock: Bässe (bis +4 dB) und Höhen (bis +3 dB) angehoben, tiefe Mitten leicht abgesenkt.\n- Pop: Mitten leicht angehoben, Tiefbass und oberste Höhen leicht abgesenkt.\n- Jazz und Classical: Bässe und Höhen leicht angehoben.\n- Electronic: kräftiger Tiefbass (+5 dB), tiefe Mitten abgesenkt, Höhen angehoben.\n- Vocal: Tiefbass abgesenkt, Stimmbereich um 1,4 bis 2 kHz um +3 dB angehoben.\n- Bass Boost: bis +8 dB unter 200 Hz. Treble Boost: bis +4 dB ab 6,3 kHz.\n- V-Shape: Bässe und Höhen angehoben, Mitten bis −3 dB abgesenkt.\nEin Preset wirkt sofort und lässt sich danach Band für Band anpassen. Sobald Sie ein Band ändern, zeigt die Auswahl „Custom“.",
+      "content": "Die Preset-Auswahl oben in der Karte „Equalizer“ enthält unter „Integriert“ zehn Vorlagen:\n- Flat: alle Bänder auf 0 dB.\n- Rock: Bässe (bis +4 dB) und Höhen (bis +3 dB) angehoben, tiefe Mitten leicht abgesenkt.\n- Pop: Mitten leicht angehoben, Tiefbass und oberste Höhen leicht abgesenkt.\n- Jazz und Classical: Bässe und Höhen leicht angehoben.\n- Electronic: kräftiger Tiefbass (+5 dB), tiefe Mitten abgesenkt, Höhen angehoben.\n- Vocal: Tiefbass abgesenkt, Stimmbereich um 1,4 bis 2 kHz um +3 dB angehoben.\n- Bass Boost: bis +8 dB unter 200 Hz. Treble Boost: bis +4 dB ab 6,3 kHz.\n- V-Shape: Bässe und Höhen angehoben, Mitten bis −3 dB abgesenkt.\nEin Preset wirkt sofort und lässt sich danach Band für Band anpassen. Sobald Sie ein Band ändern, zeigt die Auswahl „Benutzerdefiniert“.",
       "facts": [],
       "provenance": [
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/utils/presets.ts",
           "lines": "52-63"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/components/equalizer/EqPresetControls.vue"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/components/Equalizer.vue"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -193,28 +194,28 @@
       "provenance": [
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/utils/presets.ts",
           "lines": "52-63"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/components/equalizer/EqPresetControls.vue"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/components/Equalizer.vue"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -233,35 +234,44 @@
         "eigene presets",
         "einstellung speichern",
         "speichern-symbol",
-        "papierkorb"
+        "papierkorb",
+        "preset konnte nicht gespeichert werden",
+        "speicher voll"
       ],
       "public_url": "https://kodinitools.com/equaliser19/app",
-      "content": "1. Stellen Sie die Bänder ein.\n2. Klicken Sie in der Karte „Equalizer“ auf das Speichern-Symbol („Einstellung als Preset speichern“).\n3. Geben Sie einen Namen ein (bis 32 Zeichen) und bestätigen Sie mit dem Häkchen oder der Eingabetaste. Esc bricht ab.\nIhr Preset steht danach in der Preset-Auswahl unter „Eigene Presets“. Zum Löschen wählen Sie es aus und klicken auf das Papierkorb-Symbol („Preset löschen“); es wird ohne Rückfrage entfernt.\nEigene Presets liegen im lokalen Speicher dieses Browsers auf diesem Gerät. Sie enthalten nur die 19 Equalizer-Bänder, nicht die Kompressor-Einstellungen. Lässt der Browser keinen lokalen Speicher zu (etwa in manchen privaten Fenstern), bleibt das Namensfeld offen und das Preset ist nach dem Neuladen nicht mehr da.",
+      "content": "1. Stellen Sie die Bänder ein.\n2. Klicken Sie in der Karte „Equalizer“ auf das Speichern-Symbol („Einstellung als Preset speichern“).\n3. Geben Sie einen Namen ein (bis 32 Zeichen) und bestätigen Sie mit dem Häkchen oder der Eingabetaste. Esc bricht ab.\nIhr Preset steht danach in der Preset-Auswahl unter „Eigene Presets“. Zum Löschen wählen Sie es aus und klicken auf das Papierkorb-Symbol („Preset löschen“); es wird ohne Rückfrage entfernt.\nEigene Presets liegen im lokalen Speicher dieses Browsers auf diesem Gerät. Sie enthalten nur die 19 Equalizer-Bänder, nicht die Kompressor-Einstellungen. Lässt der Browser keinen lokalen Speicher zu oder ist er voll (etwa in manchen privaten Fenstern), meldet die App „Preset konnte nicht gespeichert werden. Der Browser-Speicher ist voll oder gesperrt.“ und legt kein Preset an.",
       "facts": [],
       "provenance": [
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
-          "path": "src/composables/useCustomPresets.ts"
+          "commit": "b00391978f",
+          "path": "src/composables/useCustomPresets.ts",
+          "lines": "24-77"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
+          "path": "src/components/Equalizer.vue",
+          "lines": "70-80"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
           "path": "src/components/equalizer/EqPresetForm.vue"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/components/Equalizer.vue"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -280,35 +290,44 @@
         "my presets",
         "save settings",
         "save icon",
-        "trash"
+        "trash",
+        "preset could not be saved",
+        "storage full"
       ],
       "public_url": "https://kodinitools.com/equaliser19/app?lang=en",
-      "content": "1. Adjust the bands.\n2. In the “Equalizer” card, click the save icon (“Save as preset”).\n3. Enter a name (up to 32 characters) and confirm with the check mark or Enter. Esc cancels.\nYour preset then appears in the preset selection under “My Presets”. To delete it, select it and click the trash icon (“Delete preset”); it is removed without confirmation.\nYour presets are kept in this browser’s local storage on this device. They contain only the 19 equalizer bands, not the compressor settings. If the browser does not allow local storage (for example in some private windows), the name field stays open and the preset is gone after a reload.",
+      "content": "1. Adjust the bands.\n2. In the “Equalizer” card, click the save icon (“Save as preset”).\n3. Enter a name (up to 32 characters) and confirm with the check mark or Enter. Esc cancels.\nYour preset then appears in the preset selection under “My Presets”. To delete it, select it and click the trash icon (“Delete preset”); it is removed without confirmation.\nYour presets are kept in this browser’s local storage on this device. They contain only the 19 equalizer bands, not the compressor settings. If the browser does not allow local storage or it is full (for example in some private windows), the app reports “The preset could not be saved. Browser storage is full or blocked.” and does not create a preset.",
       "facts": [],
       "provenance": [
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
-          "path": "src/composables/useCustomPresets.ts"
+          "commit": "b00391978f",
+          "path": "src/composables/useCustomPresets.ts",
+          "lines": "24-77"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
+          "path": "src/components/Equalizer.vue",
+          "lines": "70-80"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
           "path": "src/components/equalizer/EqPresetForm.vue"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/components/Equalizer.vue"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -337,27 +356,27 @@
       "provenance": [
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/components/Equalizer.vue"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/components/equalizer/EqPresetControls.vue"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/utils/offlineRender.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -385,27 +404,27 @@
       "provenance": [
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/components/Equalizer.vue"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/components/equalizer/EqPresetControls.vue"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/utils/offlineRender.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -435,29 +454,29 @@
       "provenance": [
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/stores/audioEngine.ts",
-          "lines": "74-77"
+          "lines": "87-90"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/utils/presets.ts",
           "lines": "42-48"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/components/DynamicsProcessor.vue"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -487,29 +506,29 @@
       "provenance": [
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/stores/audioEngine.ts",
-          "lines": "74-77"
+          "lines": "87-90"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/utils/presets.ts",
           "lines": "42-48"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/components/DynamicsProcessor.vue"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -540,23 +559,23 @@
       "provenance": [
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/components/DynamicsProcessor.vue",
           "lines": "30-95"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/components/ui/UiKnob.vue"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -585,23 +604,23 @@
       "provenance": [
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/components/DynamicsProcessor.vue",
           "lines": "30-95"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/components/ui/UiKnob.vue"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -637,23 +656,23 @@
       "provenance": [
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/utils/presets.ts",
           "lines": "74-118"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/components/CompressorPresets.vue"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -689,23 +708,23 @@
       "provenance": [
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/utils/presets.ts",
           "lines": "74-118"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/components/CompressorPresets.vue"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -737,28 +756,28 @@
       "provenance": [
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/components/AudioMeter.vue"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/components/dynamics/GainReductionMeter.vue"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/stores/audioEngine.ts",
-          "lines": "381-405"
+          "lines": "421-445"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -789,28 +808,28 @@
       "provenance": [
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/components/AudioMeter.vue"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/components/dynamics/GainReductionMeter.vue"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/stores/audioEngine.ts",
-          "lines": "381-405"
+          "lines": "421-445"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -841,28 +860,28 @@
       "provenance": [
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/components/InputSource.vue"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/composables/useInputSource.ts",
           "lines": "113-125"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/composables/useInputSource.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -894,28 +913,28 @@
       "provenance": [
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/components/InputSource.vue"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/composables/useInputSource.ts",
           "lines": "113-125"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/composables/useInputSource.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -945,24 +964,24 @@
       "provenance": [
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/components/InputSource.vue",
           "lines": "128-145"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/composables/useInputSource.ts",
           "lines": "361-395"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -992,24 +1011,24 @@
       "provenance": [
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/components/InputSource.vue",
           "lines": "128-145"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/composables/useInputSource.ts",
           "lines": "361-395"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -1030,35 +1049,35 @@
         "eingang aus"
       ],
       "public_url": "https://kodinitools.com/equaliser19/app",
-      "content": "- „Eingang stoppen“ in der Karte „Eingangsquelle“ beendet den Eingang; Equalizer und Kompressor bekommen wieder die Playlist.\n- Auch ein Wechsel auf „Playlist“, ein Klick auf Abspielen, die Leertaste oder das Hinzufügen neuer Dateien beendet den Eingang; die Playlist spielt dann ab.\n- Beim PC-Ton beendet auch „Freigabe beenden“ in der Leiste des Browsers den Eingang.\n- Wenn Sie die App-Ansicht verlassen (zum Beispiel über „Zur Startseite“, „Hilfe & FAQ“ oder „Anleitung & Hilfe“), stoppt der Eingang ebenfalls.\nEine laufende Aufnahme läuft beim Wechsel zwischen Eingang und Playlist weiter; beim Verlassen der App-Ansicht geht sie verloren.",
+      "content": "- „Eingang stoppen“ in der Karte „Eingangsquelle“ beendet den Eingang; Equalizer und Kompressor bekommen wieder die Playlist.\n- Auch ein Wechsel auf „Playlist“, ein Klick auf Abspielen, die Leertaste oder das Hinzufügen neuer Dateien beendet den Eingang; die Playlist spielt dann ab.\n- Beim PC-Ton beendet auch „Freigabe beenden“ in der Leiste des Browsers den Eingang.\n- Wenn Sie die App-Ansicht verlassen (zum Beispiel über „Zur Startseite“, „Hilfe & FAQ“ oder „Anleitung & Hilfe“), stoppt der Eingang ebenfalls.\nEine laufende Aufnahme läuft beim Wechsel zwischen Eingang und Playlist weiter. Ist beim Verlassen der App-Ansicht noch eine Aufnahme ungespeichert, fragt die App vorher nach („Aufnahme verwerfen?“): „Verwerfen“ beendet sie, mit „Behalten“ bleiben Sie in der App.",
       "facts": [],
       "provenance": [
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/composables/useInputSource.ts",
           "lines": "498-512"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/stores/player.ts",
-          "lines": "58-75"
+          "lines": "78-95"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/components/StickyPlayerBar.vue",
-          "lines": "157-163"
+          "lines": "171-177"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -1079,35 +1098,35 @@
         "input off"
       ],
       "public_url": "https://kodinitools.com/equaliser19/app?lang=en",
-      "content": "- “Stop input” in the “Input source” card ends the input; the equalizer and compressor get the playlist again.\n- Switching to “Playlist”, clicking Play, pressing Space or adding new files also ends the input; the playlist then plays.\n- With PC audio, “Stop sharing” in the browser’s bar ends the input as well.\n- Leaving the app view (for example via “Back to home”, “Help & FAQ” or “Guide & help”) also stops the input.\nA running recording continues when you switch between input and playlist; when you leave the app view it is lost.",
+      "content": "- “Stop input” in the “Input source” card ends the input; the equalizer and compressor get the playlist again.\n- Switching to “Playlist”, clicking Play, pressing Space or adding new files also ends the input; the playlist then plays.\n- With PC audio, “Stop sharing” in the browser’s bar ends the input as well.\n- Leaving the app view (for example via “Back to home”, “Help & FAQ” or “Guide & help”) also stops the input.\nA running recording continues when you switch between input and playlist. If a recording is still unsaved when you leave the app view, the app asks first (“Discard recording?”): “Discard” ends it, “Keep” keeps you in the app.",
       "facts": [],
       "provenance": [
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/composables/useInputSource.ts",
           "lines": "498-512"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/stores/player.ts",
-          "lines": "58-75"
+          "lines": "78-95"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/components/StickyPlayerBar.vue",
-          "lines": "157-163"
+          "lines": "171-177"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -1137,23 +1156,23 @@
       "provenance": [
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/composables/useInputSource.ts",
           "lines": "139-170"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/composables/useInputSource.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -1184,23 +1203,23 @@
       "provenance": [
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/composables/useInputSource.ts",
           "lines": "139-170"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/composables/useInputSource.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -1229,24 +1248,24 @@
       "provenance": [
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/composables/useInputSource.ts",
           "lines": "308-355"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/composables/useInputSource.ts",
           "lines": "475-490"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -1278,24 +1297,24 @@
       "provenance": [
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/composables/useInputSource.ts",
           "lines": "308-355"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/composables/useInputSource.ts",
           "lines": "475-490"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -1324,39 +1343,45 @@
         "mitschneiden"
       ],
       "public_url": "https://kodinitools.com/equaliser19/app",
-      "content": "Die Aufnahme-Steuerung sitzt rechts in der Player-Leiste am unteren Rand.\n1. Format wählen: „WebM“ (komprimiert, Opus, voreingestellt) oder „WAV“ (unkomprimiert, verlustfrei). Bei WAV zusätzlich die Bit-Tiefe 16, 24 oder 32f (32 Bit Float); voreingestellt ist 16.\n2. Optional über das Timer-Symbol eine Startverzögerung wählen: „Sofort“, 3, 5 oder 10 s.\n3. Auf den runden Aufnahme-Knopf („Aufnahme starten“) klicken.\n4. Bei der Playlist die Wiedergabe starten; die Aufnahme startet sie nicht selbst. Beim Audio-Eingang muss der Eingang laufen.\nDie Zeitanzeige (Minuten:Sekunden) zählt mit. Aufgenommen wird der bearbeitete Klang hinter Equalizer, Kompressor und Ausgangsverstärkung, auch Stille. Bit-Tiefe und Verzögerung merkt sich der Browser; das Format steht bei jedem Öffnen wieder auf WebM.",
+      "content": "Die Aufnahme-Steuerung sitzt rechts in der Player-Leiste am unteren Rand.\n1. Format wählen: „WebM“ (komprimiert, Opus) oder „WAV“ (unkomprimiert, verlustfrei). Voreingestellt ist WebM; kann Ihr Browser kein WebM aufnehmen (etwa manche Safari-Versionen), ist WAV voreingestellt und WebM ausgegraut. Bei WAV zusätzlich die Bit-Tiefe 16, 24 oder 32f (32 Bit Float); voreingestellt ist 16.\n2. Optional über das Timer-Symbol eine Startverzögerung wählen: „Sofort“, 3, 5 oder 10 s.\n3. Auf den runden Aufnahme-Knopf („Aufnahme starten“) klicken.\n4. Bei der Playlist die Wiedergabe starten; die Aufnahme startet sie nicht selbst. Beim Audio-Eingang muss der Eingang laufen.\nDie Zeitanzeige (Minuten:Sekunden) zählt mit. Aufgenommen wird der bearbeitete Klang hinter Equalizer, Kompressor und Lautstärkeregler, auch Stille; „Stummschalten“ wirkt nur auf die Lautsprecher. Bit-Tiefe und Verzögerung merkt sich der Browser, das Format steht bei jedem Öffnen wieder auf der Voreinstellung.",
       "facts": [],
       "provenance": [
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/components/recorder/RecorderSettings.vue"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/components/RecorderControls.vue"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/composables/useOutputRecorder.ts",
-          "lines": "56-58"
+          "lines": "20-31"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
+          "path": "src/composables/useOutputRecorder.ts",
+          "lines": "67-69"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
           "path": "src/utils/wavEncoder.ts",
           "lines": "11-12"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -1385,39 +1410,45 @@
         "capture"
       ],
       "public_url": "https://kodinitools.com/equaliser19/app?lang=en",
-      "content": "The recording controls sit on the right of the player bar at the bottom.\n1. Choose the format: “WebM” (compressed, Opus, preselected) or “WAV” (uncompressed, lossless). For WAV also choose the bit depth 16, 24 or 32f (32-bit float); 16 is preselected.\n2. Optionally pick a start delay via the timer icon: “Instant”, 3, 5 or 10 s.\n3. Click the round record button (“Start recording”).\n4. With the playlist, start playback; recording does not start it by itself. With the audio input, the input must be running.\nThe time display (minutes:seconds) counts along. What is recorded is the processed sound after equalizer, compressor and output gain, including silence. The browser remembers bit depth and delay; the format is back on WebM every time you open the app.",
+      "content": "The recording controls sit on the right of the player bar at the bottom.\n1. Choose the format: “WebM” (compressed, Opus) or “WAV” (uncompressed, lossless). WebM is preselected; if your browser cannot record WebM (for example some Safari versions), WAV is preselected and WebM is greyed out. For WAV also choose the bit depth 16, 24 or 32f (32-bit float); 16 is preselected.\n2. Optionally pick a start delay via the timer icon: “Instant”, 3, 5 or 10 s.\n3. Click the round record button (“Start recording”).\n4. With the playlist, start playback; recording does not start it by itself. With the audio input, the input must be running.\nThe time display (minutes:seconds) counts along. What is recorded is the processed sound after equalizer, compressor and volume slider, including silence; “Mute” only affects the speakers. The browser remembers bit depth and delay; the format is back on the default every time you open the app.",
       "facts": [],
       "provenance": [
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/components/recorder/RecorderSettings.vue"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/components/RecorderControls.vue"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/composables/useOutputRecorder.ts",
-          "lines": "56-58"
+          "lines": "20-31"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
+          "path": "src/composables/useOutputRecorder.ts",
+          "lines": "67-69"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
           "path": "src/utils/wavEncoder.ts",
           "lines": "11-12"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -1446,23 +1477,23 @@
       "provenance": [
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/components/recorder/RecorderButtons.vue"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/composables/useOutputRecorder.ts",
-          "lines": "305-330"
+          "lines": "317-342"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -1489,23 +1520,23 @@
       "provenance": [
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/components/recorder/RecorderButtons.vue"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/composables/useOutputRecorder.ts",
-          "lines": "305-330"
+          "lines": "317-342"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -1538,29 +1569,29 @@
       "provenance": [
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/components/recorder/DownloadDialog.vue"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/utils/saveFile.ts",
           "lines": "30-40"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/components/RecorderControls.vue",
-          "lines": "160-180"
+          "lines": "175-195"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -1591,29 +1622,29 @@
       "provenance": [
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/components/recorder/DownloadDialog.vue"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/utils/saveFile.ts",
           "lines": "30-40"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/components/RecorderControls.vue",
-          "lines": "160-180"
+          "lines": "175-195"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -1633,42 +1664,50 @@
         "verworfen",
         "neu laden",
         "tab schließen",
-        "format wechseln"
+        "format wechseln",
+        "rückfrage",
+        "aufnahme verwerfen",
+        "behalten"
       ],
       "public_url": "https://kodinitools.com/equaliser19/app",
-      "content": "Bis zum Speichern liegt die Aufnahme nur im Arbeitsspeicher des Browsers. Ohne Rückfrage verworfen wird sie, wenn Sie\n- auf „Neue Aufnahme“ klicken,\n- die App-Ansicht verlassen, zum Beispiel über „Zur Startseite“, „Hilfe & FAQ“ oder den Link „Anleitung & Hilfe“ in der Karte „Eingangsquelle“, auch während die Aufnahme läuft,\n- die Seite neu laden oder den Tab schließen.\nSpeichern Sie die Aufnahme daher zuerst über „Download“. Das Format (WAV oder WebM) lässt sich erst nach „Neue Aufnahme“ wieder wählen.",
+      "content": "Bis zum Speichern liegt die Aufnahme nur im Arbeitsspeicher des Browsers. Verloren geht sie, wenn Sie\n- auf „Neue Aufnahme“ klicken und die Rückfrage „Aufnahme verwerfen?“ mit „Verwerfen“ bestätigen,\n- die App-Ansicht verlassen, zum Beispiel über „Zur Startseite“, „Hilfe & FAQ“ oder den Link „Anleitung & Hilfe“ in der Karte „Eingangsquelle“, und dieselbe Rückfrage mit „Verwerfen“ bestätigen; das gilt auch, während die Aufnahme läuft,\n- die Seite neu laden oder den Tab schließen und die Warnung des Browsers bestätigen.\nMit „Behalten“ oder Abbrechen bleibt die Aufnahme erhalten. Speichern Sie sie am besten zuerst über „Download“. Das Format (WAV oder WebM) lässt sich erst nach „Neue Aufnahme“ wieder wählen.",
       "facts": [],
       "provenance": [
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/components/RecorderControls.vue",
-          "lines": "181-185"
+          "lines": "196-244"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
+          "path": "src/components/recorder/DiscardDialog.vue"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
           "path": "src/components/recorder/RecorderSettings.vue"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/composables/useOutputRecorder.ts",
-          "lines": "372-394"
+          "lines": "384-407"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/pages/AppPage.vue"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -1688,42 +1727,50 @@
         "discarded",
         "reload",
         "close tab",
-        "change format"
+        "change format",
+        "confirmation",
+        "discard recording",
+        "keep"
       ],
       "public_url": "https://kodinitools.com/equaliser19/app?lang=en",
-      "content": "Until you save it, the recording exists only in the browser’s memory. It is discarded without confirmation when you\n- click “New recording”,\n- leave the app view, for example via “Back to home”, “Help & FAQ” or the “Guide & help” link in the “Input source” card, even while recording,\n- reload the page or close the tab.\nSo save the recording first via “Download”. The format (WAV or WebM) can only be chosen again after “New recording”.",
+      "content": "Until you save it, the recording exists only in the browser’s memory. It is lost when you\n- click “New recording” and confirm the question “Discard recording?” with “Discard”,\n- leave the app view, for example via “Back to home”, “Help & FAQ” or the “Guide & help” link in the “Input source” card, and confirm the same question with “Discard”; this also applies while recording,\n- reload the page or close the tab and confirm the browser’s warning.\nWith “Keep” or Cancel the recording is kept. Ideally save it first via “Download”. The format (WAV or WebM) can only be chosen again after “New recording”.",
       "facts": [],
       "provenance": [
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/components/RecorderControls.vue",
-          "lines": "181-185"
+          "lines": "196-244"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
+          "path": "src/components/recorder/DiscardDialog.vue"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
           "path": "src/components/recorder/RecorderSettings.vue"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/composables/useOutputRecorder.ts",
-          "lines": "372-394"
+          "lines": "384-407"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/pages/AppPage.vue"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -1744,37 +1791,50 @@
         "leer",
         "kein ton in der aufnahme",
         "webm geht nicht",
-        "safari"
+        "safari",
+        "webm ausgegraut"
       ],
       "public_url": "https://kodinitools.com/equaliser19/app",
-      "content": "- „Fehler beim Starten der Aufnahme“ (rotes Warnsymbol in der Leiste): Meist kann der Browser kein WebM mit Opus aufnehmen. Wählen Sie „WAV“ und starten Sie erneut. Erscheint der Fehler beim allerersten Klick nach dem Öffnen, klicken Sie einfach noch einmal: Die Audio-Ausgabe des Browsers startet erst mit einem Klick in der App.\n- „Download fehlgeschlagen“: Die Datei konnte nicht geschrieben werden. Die Aufnahme bleibt erhalten; klicken Sie erneut auf „Download“ und wählen Sie einen anderen Ordner oder Namen.\n- Die Datei ist still: Bei der Playlist muss ein Titel laufen, beim Audio-Eingang muss der Eingang gestartet sein. Das Pegel-Meter OUT zeigt, ob Signal ankommt. „Mithören“ beeinflusst die Aufnahme nicht.",
+      "content": "- „Fehler beim Starten der Aufnahme“ (rotes Warnsymbol in der Leiste): Die Aufnahme konnte im Browser nicht beginnen. Laden Sie die Seite neu und versuchen Sie es noch einmal; hilft das nicht, wählen Sie „WAV“ oder einen anderen Browser.\n- „WebM“ ist ausgegraut: Ihr Browser kann kein WebM aufnehmen. Nehmen Sie dann WAV.\n- „Download fehlgeschlagen“: Die Datei konnte nicht geschrieben werden. Die Aufnahme bleibt erhalten; klicken Sie erneut auf „Download“ und wählen Sie einen anderen Ordner oder Namen.\n- Die Datei ist still: Bei der Playlist muss ein Titel laufen, beim Audio-Eingang muss der Eingang gestartet sein. Das Pegel-Meter OUT zeigt, ob Signal ankommt. „Mithören“ beeinflusst die Aufnahme nicht.",
       "facts": [],
       "provenance": [
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/composables/useOutputRecorder.ts",
-          "lines": "236-245"
+          "lines": "20-31"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/composables/useOutputRecorder.ts",
-          "lines": "271-300"
+          "lines": "249-257"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
-          "path": "src/components/RecorderControls.vue"
+          "commit": "b00391978f",
+          "path": "src/composables/useOutputRecorder.ts",
+          "lines": "283-312"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
+          "path": "src/components/RecorderControls.vue",
+          "lines": "149-156"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/recorder/RecorderSettings.vue"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -1795,37 +1855,50 @@
         "empty",
         "no sound in recording",
         "webm not working",
-        "safari"
+        "safari",
+        "webm greyed out"
       ],
       "public_url": "https://kodinitools.com/equaliser19/app?lang=en",
-      "content": "- “Failed to start recording” (red warning icon in the bar): usually the browser cannot record WebM with Opus. Choose “WAV” and start again. If the error appears on the very first click after opening, just click once more: the browser’s audio output only starts with a click in the app.\n- “Download failed”: the file could not be written. The recording is kept; click “Download” again and choose another folder or name.\n- The file is silent: with the playlist a track must be playing, with the audio input the input must be started. The OUT level meter shows whether a signal arrives. “Monitor” does not affect the recording.",
+      "content": "- “Failed to start recording” (red warning icon in the bar): the recording could not begin in the browser. Reload the page and try again; if that does not help, choose “WAV” or another browser.\n- “WebM” is greyed out: your browser cannot record WebM. Use WAV instead.\n- “Download failed”: the file could not be written. The recording is kept; click “Download” again and choose another folder or name.\n- The file is silent: with the playlist a track must be playing, with the audio input the input must be started. The OUT level meter shows whether a signal arrives. “Monitor” does not affect the recording.",
       "facts": [],
       "provenance": [
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/composables/useOutputRecorder.ts",
-          "lines": "236-245"
+          "lines": "20-31"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/composables/useOutputRecorder.ts",
-          "lines": "271-300"
+          "lines": "249-257"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
-          "path": "src/components/RecorderControls.vue"
+          "commit": "b00391978f",
+          "path": "src/composables/useOutputRecorder.ts",
+          "lines": "283-312"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
+          "path": "src/components/RecorderControls.vue",
+          "lines": "149-156"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/recorder/RecorderSettings.vue"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -1861,30 +1934,30 @@
       "provenance": [
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/utils/wavEncoder.ts",
           "lines": "1-40"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/composables/useOutputRecorder.ts",
-          "lines": "118-123"
+          "lines": "131-136"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/utils/offlineRender.ts",
           "lines": "13"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -1918,30 +1991,30 @@
       "provenance": [
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/utils/wavEncoder.ts",
           "lines": "1-40"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/composables/useOutputRecorder.ts",
-          "lines": "118-123"
+          "lines": "131-136"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/utils/offlineRender.ts",
           "lines": "13"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -1964,35 +2037,41 @@
         "ohne abspielen"
       ],
       "public_url": "https://kodinitools.com/equaliser19/app",
-      "content": "1. Wählen Sie den Titel in der Playlist (ein Klick spielt ihn ab).\n2. Stellen Sie Equalizer und Kompressor ein.\n3. Klicken Sie unten in der Karte „Playlist“ auf „Offline-Export“.\n4. Prüfen Sie den Dateinamen (Vorschlag „<Titelname>-bearbeitet“) und die Bit-Tiefe (16, 24 oder 32f) und klicken Sie auf „Speichern“.\nDie App rechnet den Titel schneller als in Echtzeit mit den Einstellungen beim Klick auf „Speichern“; während der Berechnung steht „Wird berechnet …“. Dabei läuft nichts über die Lautsprecher, Wiedergabe und Aufnahme bleiben unberührt.\nGrenzen: nur Titel aus der Playlist, kein Live-Eingang; höchstens 20 Minuten (sonst Meldung „Der Titel ist zu lang für den Export (maximal 20 Minuten).“; nehmen Sie ihn dann in Echtzeit auf); Ausgabe immer WAV mit der Abtastrate Ihres Audiosystems, Mehrkanal wird Stereo. Lautstärkeregler und Stummschalten der Player-Leiste gelten für den Export nicht. Die Bit-Tiefe teilt sich der Export mit der WAV-Aufnahme.",
+      "content": "1. Wählen Sie den Titel in der Playlist (ein Klick spielt ihn ab).\n2. Stellen Sie Equalizer und Kompressor ein.\n3. Klicken Sie unten in der Karte „Playlist“ auf „Offline-Export“.\n4. Prüfen Sie den Dateinamen (Vorschlag „<Titelname>-bearbeitet“) und die Bit-Tiefe (16, 24 oder 32f) und klicken Sie auf „Speichern“.\nDie App rechnet den Titel schneller als in Echtzeit mit den Einstellungen beim Klick auf „Speichern“; während der Berechnung steht „Wird berechnet …“. Dabei läuft nichts über die Lautsprecher, Wiedergabe und Aufnahme bleiben unberührt.\nGrenzen: nur Titel aus der Playlist, kein Live-Eingang; höchstens 20 Minuten (sonst Meldung „Der Titel ist zu lang für den Export (maximal 20 Minuten).“; nehmen Sie ihn dann in Echtzeit auf); Ausgabe immer WAV mit der Abtastrate Ihres Audiosystems, Mehrkanal wird Stereo. Der Lautstärkeregler der Player-Leiste gilt auch für den Export, Stummschalten nicht. Die Bit-Tiefe teilt sich der Export mit der WAV-Aufnahme.",
       "facts": [
         "equalizer-19.offline_max_min"
       ],
       "provenance": [
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/components/OfflineExport.vue"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/composables/useOfflineExport.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
+          "path": "src/stores/audioEngine.ts",
+          "lines": "32-42"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
           "path": "src/utils/offlineRender.ts",
           "lines": "1-30"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -2014,35 +2093,41 @@
         "without playing"
       ],
       "public_url": "https://kodinitools.com/equaliser19/app?lang=en",
-      "content": "1. Select the track in the playlist (a click plays it).\n2. Set the equalizer and compressor.\n3. At the bottom of the “Playlist” card, click “Offline export”.\n4. Check the file name (suggested: “<track name>-processed”) and the bit depth (16, 24 or 32f) and click “Save”.\nThe app renders the track faster than real time with the settings at the moment you click “Save”; during rendering it shows “Rendering …”. Nothing plays through the speakers, and playback and recording are not affected.\nLimits: playlist tracks only, no live input; at most 20 minutes (otherwise the message “The track is too long to export (maximum 20 minutes).”; record it in real time instead); output is always WAV at the sample rate of your audio system, multichannel becomes stereo. The player bar’s volume slider and mute do not apply to the export. The export shares its bit depth with WAV recording.",
+      "content": "1. Select the track in the playlist (a click plays it).\n2. Set the equalizer and compressor.\n3. At the bottom of the “Playlist” card, click “Offline export”.\n4. Check the file name (suggested: “<track name>-processed”) and the bit depth (16, 24 or 32f) and click “Save”.\nThe app renders the track faster than real time with the settings at the moment you click “Save”; during rendering it shows “Rendering …”. Nothing plays through the speakers, and playback and recording are not affected.\nLimits: playlist tracks only, no live input; at most 20 minutes (otherwise the message “The track is too long to export (maximum 20 minutes).”; record it in real time instead); output is always WAV at the sample rate of your audio system, multichannel becomes stereo. The player bar’s volume slider also applies to the export; mute does not. The export shares its bit depth with WAV recording.",
       "facts": [
         "equalizer-19.offline_max_min"
       ],
       "provenance": [
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/components/OfflineExport.vue"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/composables/useOfflineExport.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
+          "path": "src/stores/audioEngine.ts",
+          "lines": "32-42"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
           "path": "src/utils/offlineRender.ts",
           "lines": "1-30"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -2070,24 +2155,24 @@
       "provenance": [
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/components/OfflineExport.vue",
           "lines": "110-125"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/utils/offlineRender.ts",
           "lines": "155-175"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -2115,24 +2200,24 @@
       "provenance": [
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/components/OfflineExport.vue",
           "lines": "110-125"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/utils/offlineRender.ts",
           "lines": "155-175"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -2165,23 +2250,23 @@
       "provenance": [
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/composables/useFileDrop.ts",
           "lines": "3-12"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/components/StickyPlayerBar.vue"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -2214,23 +2299,23 @@
       "provenance": [
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/composables/useFileDrop.ts",
           "lines": "3-12"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/components/StickyPlayerBar.vue"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -2259,23 +2344,23 @@
       "provenance": [
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/components/Playlist.vue"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/stores/playlist.ts",
           "lines": "112-136"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -2305,23 +2390,23 @@
       "provenance": [
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/components/Playlist.vue"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/stores/playlist.ts",
           "lines": "112-136"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -2353,29 +2438,29 @@
       "provenance": [
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/components/PlayerTransport.vue"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/stores/player.ts",
-          "lines": "320-340"
+          "lines": "363-383"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/utils/playbackOrder.ts",
           "lines": "1-60"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -2405,29 +2490,29 @@
       "provenance": [
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/components/PlayerTransport.vue"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/stores/player.ts",
-          "lines": "320-340"
+          "lines": "363-383"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/utils/playbackOrder.ts",
           "lines": "1-60"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -2448,42 +2533,59 @@
         "mute",
         "lautstärkeregler",
         "volume",
-        "master-lautstärke"
+        "master-lautstärke",
+        "ausgangsverstärkung",
+        "aufnahme zu laut",
+        "aufnahme zu leise",
+        "stummschalte",
+        "stumm während aufnahme"
       ],
       "public_url": "https://kodinitools.com/equaliser19/app",
-      "content": "Der Lautstärkeregler und das Lautsprecher-Symbol („Stummschalten“) rechts in der Player-Leiste, ebenso die Tasten ↑/↓ (Schritte von 5 %) und M, steuern die Wiedergabe der Playlist-Dateien. Voreingestellt sind 80 %.\n- Beim Audio-Eingang wirken sie nicht. Ob Sie den Eingang hören, steuert dort der Schalter „Mithören“.\n- Beim Offline-Export werden sie nicht angewendet.\nHinter dem Kompressor arbeitet die App zusätzlich mit einer festen Ausgangsverstärkung; einen eigenen Regler dafür gibt es nicht.",
+      "content": "Der Lautstärkeregler rechts in der Player-Leiste, ebenso die Tasten ↑/↓ (Schritte von 5 %), stellt die Ausgangsverstärkung hinter Equalizer und Kompressor ein. Voreingestellt sind 80 %.\n- Er wirkt auf die Wiedergabe der Playlist, auf den Audio-Eingang, auf Aufnahmen und auf den Offline-Export: Eine Aufnahme wird so laut, wie der Regler steht.\n- Das Lautsprecher-Symbol („Stummschalten“) und die Taste M schalten nur die Lautsprecher stumm. Eine laufende Aufnahme nimmt weiter mit Ton auf, der Offline-Export bleibt unberührt.\n- Beim Audio-Eingang entscheidet zusätzlich der Schalter „Mithören“, ob Sie den Eingang über die Lautsprecher hören.\nÜbersteuert die Aufnahme (Pegel-Meter OUT bei 0 dBFS), ziehen Sie den Regler etwas zurück.",
       "facts": [],
       "provenance": [
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/components/VolumeControl.vue"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/stores/player.ts",
-          "lines": "23"
+          "lines": "199-225"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/stores/audioEngine.ts",
-          "lines": "70"
+          "lines": "32-42"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
+          "path": "src/stores/audioEngine.ts",
+          "lines": "81-101"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/stores/audioEngine.ts",
+          "lines": "352-383"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
           "path": "src/composables/useOfflineExport.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -2502,42 +2604,60 @@
         "mute",
         "muted",
         "volume slider",
-        "master volume"
+        "master volume",
+        "output gain",
+        "recording too loud",
+        "recording too quiet",
+        "muting",
+        "mute while recording",
+        "recording sound"
       ],
       "public_url": "https://kodinitools.com/equaliser19/app?lang=en",
-      "content": "The volume slider and the speaker icon (“Mute”) on the right of the player bar, as well as the ↑/↓ keys (steps of 5 %) and M, control the playback of playlist files. The default is 80 %.\n- With the audio input they have no effect. There, the “Monitor” switch decides whether you hear the input.\n- They are not applied to the offline export.\nAfter the compressor, the app also uses a fixed output gain; there is no separate control for it.",
+      "content": "The volume slider on the right of the player bar, as well as the ↑/↓ keys (steps of 5 %), sets the output gain after the equalizer and compressor. The default is 80 %.\n- It affects playlist playback, the audio input, recordings and the offline export: a recording is as loud as the slider is set.\n- The speaker icon (“Mute”) and the M key only mute the speakers. A running recording keeps recording with sound, and the offline export is not affected.\n- With the audio input, the “Monitor” switch also decides whether you hear the input through the speakers.\nIf the recording clips (OUT level meter at 0 dBFS), pull the slider back a little.",
       "facts": [],
       "provenance": [
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/components/VolumeControl.vue"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/stores/player.ts",
-          "lines": "23"
+          "lines": "199-225"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/stores/audioEngine.ts",
-          "lines": "70"
+          "lines": "32-42"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
+          "path": "src/stores/audioEngine.ts",
+          "lines": "81-101"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/stores/audioEngine.ts",
+          "lines": "352-383"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
           "path": "src/composables/useOfflineExport.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -2567,23 +2687,23 @@
       "provenance": [
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/composables/useKeyboardShortcuts.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/components/Playlist.vue",
-          "lines": "82-110"
+          "lines": "86-114"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -2614,23 +2734,23 @@
       "provenance": [
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/composables/useKeyboardShortcuts.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/components/Playlist.vue",
-          "lines": "82-110"
+          "lines": "86-114"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -2658,28 +2778,28 @@
       "provenance": [
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/components/HistoryControls.vue"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/composables/useUndoRedo.ts",
           "lines": "46-60"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/utils/processingState.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -2705,28 +2825,28 @@
       "provenance": [
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/components/HistoryControls.vue"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/composables/useUndoRedo.ts",
           "lines": "46-60"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/utils/processingState.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -2760,32 +2880,32 @@
       "provenance": [
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/pages/AppPage.vue"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/components/ui/ThemeToggle.vue"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/composables/useTheme.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/composables/useI18n.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -2819,32 +2939,32 @@
       "provenance": [
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/pages/AppPage.vue"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/components/ui/ThemeToggle.vue"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/composables/useTheme.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/composables/useI18n.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -2873,28 +2993,28 @@
       "provenance": [
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/utils/sharedFileRepository.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/pages/AppPage.vue",
           "lines": "173-210"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/components/RelatedTools.vue"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -2924,28 +3044,28 @@
       "provenance": [
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/utils/sharedFileRepository.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/pages/AppPage.vue",
           "lines": "173-210"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/components/RelatedTools.vue"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -2965,32 +3085,46 @@
         "datei geht nicht",
         "format nicht unterstützt",
         "beschädigt",
-        "nichts zu hören"
+        "nichts zu hören",
+        "kann dein browser nicht abspielen",
+        "wiedergabe konnte nicht gestartet werden"
       ],
       "public_url": "https://kodinitools.com/equaliser19/app",
-      "content": "Kann Ihr Browser eine Datei nicht dekodieren (etwa ein seltenes Format oder eine beschädigte Datei), bleibt die Wiedergabe stumm; eine Fehlermeldung zeigt die App dabei nicht. Abhilfe:\n- Wandeln Sie die Datei mit dem Audio-Konverter in WAV oder MP3 um.\n- Prüfen Sie, ob sie in einem anderen Browser abspielt.\n- Läuft die Zeit, aber Sie hören nichts: Prüfen Sie Lautstärkeregler und Stummschalten in der Player-Leiste sowie das Pegel-Meter OUT.\nErscheint eine Datei gar nicht in der Playlist, hat die App sie nicht als Audio erkannt. Angenommen werden Dateien, die der Browser als Audio meldet oder die auf .mp3, .wav, .ogg, .flac, .aac, .m4a, .opus oder .webm enden.",
+      "content": "Kann Ihr Browser eine Datei nicht dekodieren (etwa ein seltenes Format oder eine beschädigte Datei), meldet die App „Diese Datei kann dein Browser nicht abspielen. Wähle eine andere Datei oder wandle sie zuerst um.“ Abhilfe:\n- Wandeln Sie die Datei mit dem Audio-Konverter in WAV oder MP3 um.\n- Prüfen Sie, ob sie in einem anderen Browser abspielt.\n- Meldet die App „Die Wiedergabe konnte nicht gestartet werden. Klicke erneut auf Abspielen.“, hat der Browser den Start verhindert; ein erneuter Klick auf Abspielen hilft meist.\n- Läuft die Zeit, aber Sie hören nichts: Prüfen Sie Lautstärkeregler und Stummschalten in der Player-Leiste sowie das Pegel-Meter OUT.\nErscheint eine Datei gar nicht in der Playlist, hat die App sie nicht als Audio erkannt. Angenommen werden Dateien, die der Browser als Audio meldet oder die auf .mp3, .wav, .ogg, .flac, .aac, .m4a, .opus oder .webm enden.",
       "facts": [],
       "provenance": [
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/stores/player.ts",
-          "lines": "140-150"
+          "lines": "165-173"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
+          "path": "src/stores/player.ts",
+          "lines": "322-330"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/StickyPlayerBar.vue",
+          "lines": "153-163"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
           "path": "src/composables/useFileDrop.ts",
           "lines": "3-12"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -3010,32 +3144,46 @@
         "file not working",
         "format not supported",
         "corrupt",
-        "nothing to hear"
+        "nothing to hear",
+        "browser cannot play this file",
+        "playback could not be started"
       ],
       "public_url": "https://kodinitools.com/equaliser19/app?lang=en",
-      "content": "If your browser cannot decode a file (for example a rare format or a damaged file), playback stays silent; the app does not show an error message. What helps:\n- Convert the file to WAV or MP3 with the Audio Converter.\n- Check whether it plays in another browser.\n- If the time runs but you hear nothing: check the volume slider and mute in the player bar as well as the OUT level meter.\nIf a file does not appear in the playlist at all, the app did not recognise it as audio. Accepted are files the browser reports as audio or that end in .mp3, .wav, .ogg, .flac, .aac, .m4a, .opus or .webm.",
+      "content": "If your browser cannot decode a file (for example a rare format or a damaged file), the app reports “Your browser cannot play this file. Please choose another file or convert it first.” What helps:\n- Convert the file to WAV or MP3 with the Audio Converter.\n- Check whether it plays in another browser.\n- If the app reports “Playback could not be started. Please click Play again.”, the browser prevented the start; clicking Play again usually helps.\n- If the time runs but you hear nothing: check the volume slider and mute in the player bar as well as the OUT level meter.\nIf a file does not appear in the playlist at all, the app did not recognise it as audio. Accepted are files the browser reports as audio or that end in .mp3, .wav, .ogg, .flac, .aac, .m4a, .opus or .webm.",
       "facts": [],
       "provenance": [
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/stores/player.ts",
-          "lines": "140-150"
+          "lines": "165-173"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
+          "path": "src/stores/player.ts",
+          "lines": "322-330"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/StickyPlayerBar.vue",
+          "lines": "153-163"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
           "path": "src/composables/useFileDrop.ts",
           "lines": "3-12"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -3059,43 +3207,43 @@
         "lokal gespeichert"
       ],
       "public_url": "https://kodinitools.com/equaliser19/app",
-      "content": "Im lokalen Speicher Ihres Browsers (nur auf diesem Gerät) bleiben erhalten: eigene Equalizer-Presets, die WAV-Bit-Tiefe (für Aufnahme und Offline-Export), die Startverzögerung der Aufnahme, das gewählte Eingangsgerät, Sprache und Design.\nNicht erhalten bleiben: die aktuellen Equalizer- und Kompressor-Einstellungen (danach wieder flach bzw. Kompressor-Standardwerte), die Playlist, das Aufnahmeformat (wieder WebM), der Verlauf für Rückgängig und eine nicht gespeicherte Aufnahme.\nTipp: Sichern Sie eine Equalizer-Einstellung als eigenes Preset. Kompressor-Einstellungen lassen sich nicht speichern; notieren Sie die Werte oder nutzen Sie ein Kompressor-Preset. Nichts davon wird an einen Server übertragen.",
+      "content": "Im lokalen Speicher Ihres Browsers (nur auf diesem Gerät) bleiben erhalten: eigene Equalizer-Presets, die WAV-Bit-Tiefe (für Aufnahme und Offline-Export), die Startverzögerung der Aufnahme, das gewählte Eingangsgerät, Sprache und Design.\nNicht erhalten bleiben: die aktuellen Equalizer- und Kompressor-Einstellungen (danach wieder flach bzw. Kompressor-Standardwerte), die Playlist, das Aufnahmeformat (wieder WebM, bzw. WAV, wenn der Browser kein WebM aufnehmen kann), der Verlauf für Rückgängig und eine nicht gespeicherte Aufnahme.\nTipp: Sichern Sie eine Equalizer-Einstellung als eigenes Preset. Kompressor-Einstellungen lassen sich nicht speichern; notieren Sie die Werte oder nutzen Sie ein Kompressor-Preset. Nichts davon wird an einen Server übertragen.",
       "facts": [],
       "provenance": [
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/composables/useCustomPresets.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/utils/wavSettings.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/components/RecorderControls.vue"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/composables/useInputSource.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/stores/audioEngine.ts",
-          "lines": "66-77"
+          "lines": "78-104"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -3119,43 +3267,43 @@
         "stored locally"
       ],
       "public_url": "https://kodinitools.com/equaliser19/app?lang=en",
-      "content": "Kept in your browser’s local storage (on this device only): your own equalizer presets, the WAV bit depth (for recording and offline export), the recording start delay, the selected input device, language and theme.\nNot kept: the current equalizer and compressor settings (afterwards flat again and compressor defaults), the playlist, the recording format (back to WebM), the undo history and an unsaved recording.\nTip: save an equalizer setting as your own preset. Compressor settings cannot be saved; note the values or use a compressor preset. None of this is sent to a server.",
+      "content": "Kept in your browser’s local storage (on this device only): your own equalizer presets, the WAV bit depth (for recording and offline export), the recording start delay, the selected input device, language and theme.\nNot kept: the current equalizer and compressor settings (afterwards flat again and compressor defaults), the playlist, the recording format (back to WebM, or WAV if the browser cannot record WebM), the undo history and an unsaved recording.\nTip: save an equalizer setting as your own preset. Compressor settings cannot be saved; note the values or use a compressor preset. None of this is sent to a server.",
       "facts": [],
       "provenance": [
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/composables/useCustomPresets.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/utils/wavSettings.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/components/RecorderControls.vue"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/composables/useInputSource.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/stores/audioEngine.ts",
-          "lines": "66-77"
+          "lines": "78-104"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Equalizer-19",
-          "commit": "3b0da9904e",
+          "commit": "b00391978f",
           "path": "src/i18n/en.ts"
         }
       ]
