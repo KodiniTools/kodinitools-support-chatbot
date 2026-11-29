@@ -56,7 +56,7 @@
       ],
       "approved": {
         "hash": "e2e04ed80a420efdc75289b0eaa3082d9007e7e8b7dd60dedd66da05550a4e72",
-        "date": "2026-11-28",
+        "date": "2026-11-29",
         "by": "kodini"
       }
     },
@@ -113,7 +113,7 @@
       ],
       "approved": {
         "hash": "a9e9e5ee52906bbd0295816489d370cc79398f2811b1a07e4f224077fd73470e",
-        "date": "2026-11-28",
+        "date": "2026-11-29",
         "by": "kodini"
       }
     },
@@ -179,7 +179,7 @@
       ],
       "approved": {
         "hash": "29669aa866294f2f40bbd7db9590d1d27d63ba62b189f124665e655288bf4ed5",
-        "date": "2026-11-28",
+        "date": "2026-11-29",
         "by": "kodini"
       }
     },
@@ -245,7 +245,7 @@
       ],
       "approved": {
         "hash": "c5f1d79f36551a56e8acb2bc097aa2cfab97d6b886fce24153bb166c47264c8f",
-        "date": "2026-11-28",
+        "date": "2026-11-29",
         "by": "kodini"
       }
     },
@@ -254,7 +254,7 @@
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Text bearbeiten, verschieben, duplizieren und löschen",
       "keywords": [
         "text bearbeiten",
@@ -301,14 +301,19 @@
           "commit": "273e03d64d",
           "path": "src/components/text-manager/TextDirectoryPanel.vue"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "410715c9f33b28525f20de797e9adcecf85c178661ee7777ce184170dafce763",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.text-bearbeiten.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Edit, move, duplicate and delete text",
       "keywords": [
         "edit text",
@@ -355,14 +360,19 @@
           "commit": "273e03d64d",
           "path": "src/components/text-manager/TextDirectoryPanel.vue"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "f966370b9afd8b53a6b89edf6a036fbe19e62972ad252cb4236e776dd34bd4db",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.text-stil.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Schrift, Größe, Farbe und Position eines Textes einstellen",
       "keywords": [
         "schriftart",
@@ -417,14 +427,19 @@
           "commit": "273e03d64d",
           "path": "src/components/text-manager/text-new-form"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "f19db7cfd021f99ca76a6232679687f635686315d92935c83db74f32503bd49e",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.text-stil.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Set font, size, color and position of a text",
       "keywords": [
         "font",
@@ -477,7 +492,12 @@
           "commit": "273e03d64d",
           "path": "src/components/text-manager/text-new-form"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "dca5e795e23b8e2be79549d902915c4c0305313cdbd6bd8e603c8a9e4acd9dad",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.text-animationen.de",
@@ -541,7 +561,7 @@
       ],
       "approved": {
         "hash": "4a5c39ec7d283c9d913f33185532476974d128492bb5191b9a8c9876c8b88177",
-        "date": "2026-11-28",
+        "date": "2026-11-29",
         "by": "kodini"
       }
     },
@@ -602,7 +622,7 @@
       ],
       "approved": {
         "hash": "dd3b82faaec0d17f256af4486ab26ba816e7db8753f697ad78bc02d305640e38",
-        "date": "2026-11-28",
+        "date": "2026-11-29",
         "by": "kodini"
       }
     },
@@ -661,7 +681,7 @@
       ],
       "approved": {
         "hash": "758ee9f1aeebbb4c6388350a53e353cf9e1715cb4e2d5e9e9c8937adb9fa4bc8",
-        "date": "2026-11-28",
+        "date": "2026-11-29",
         "by": "kodini"
       }
     },
@@ -720,7 +740,7 @@
       ],
       "approved": {
         "hash": "57f4849e5eacd2358502ae113c691472e4822dcb9e7249d08091bb4c85154e68",
-        "date": "2026-11-28",
+        "date": "2026-11-29",
         "by": "kodini"
       }
     },
@@ -767,7 +787,7 @@
       ],
       "approved": {
         "hash": "7e55c997e7e7486f4e329f7d0baf84ee6692266495ba3a9f2f6249d0663f02de",
-        "date": "2026-11-28",
+        "date": "2026-11-29",
         "by": "kodini"
       }
     },
@@ -813,7 +833,7 @@
       ],
       "approved": {
         "hash": "3444c048f4bc39ce71d4f195eb0113e453e494313cbb1e4fa51bdea00de53e5c",
-        "date": "2026-11-28",
+        "date": "2026-11-29",
         "by": "kodini"
       }
     },
@@ -822,7 +842,7 @@
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Text auf die Musik reagieren lassen (Audio-Reaktiv)",
       "keywords": [
         "audio-reaktiv",
@@ -871,7 +891,12 @@
           "commit": "273e03d64d",
           "path": "src/composables/audioReactive/useAudioReactiveTarget.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "446771d9a48e4321251b06a130efdefdc7bd4872aefc1c18cf52a84207188e5a",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.text-audio-reaktiv.en",
@@ -929,7 +954,7 @@
       ],
       "approved": {
         "hash": "8c60144e2b1b27d3fb9d630a26e7c60f3456a20a9e98928f970e316164873b17",
-        "date": "2026-11-28",
+        "date": "2026-11-29",
         "by": "kodini"
       }
     },
@@ -988,7 +1013,7 @@
       ],
       "approved": {
         "hash": "02586b65c6558c69873550366773ea3a08c620bd41f2cd2a81105c6303dbd894",
-        "date": "2026-11-28",
+        "date": "2026-11-29",
         "by": "kodini"
       }
     },
@@ -1047,7 +1072,7 @@
       ],
       "approved": {
         "hash": "8b112b0adbdc6dc72d2517c9dfafdec90c21fcf1111e4fc442682578b749b80b",
-        "date": "2026-11-28",
+        "date": "2026-11-29",
         "by": "kodini"
       }
     },
@@ -1102,7 +1127,7 @@
       ],
       "approved": {
         "hash": "deae9498fe3d1a42ffd68a6c534a6480dbcec03ddcc76fdce90d0c10a144a265",
-        "date": "2026-11-28",
+        "date": "2026-11-29",
         "by": "kodini"
       }
     },
@@ -1156,7 +1181,7 @@
       ],
       "approved": {
         "hash": "cf9f6d964c63e7ee275ec6962223a4c11b9b1c3914d532d25924b12d128d467f",
-        "date": "2026-11-28",
+        "date": "2026-11-29",
         "by": "kodini"
       }
     },
@@ -1165,7 +1190,7 @@
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "fehler",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Text-Manager: häufige Probleme und Lösungen",
       "keywords": [
         "text verschwindet",
@@ -1221,7 +1246,12 @@
           "path": "src/lib/textDefaults.ts",
           "lines": "170-225"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "e1d20baf7d47178990474d66372b39726767fa607c55a4772db1f11f0876767e",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.fehler.text-probleme.en",
@@ -1287,7 +1317,7 @@
       ],
       "approved": {
         "hash": "ee85c0df0c6675442ac2466597b232bd06ab8b3a60f17d2cb7ef4fa1eaa3f36b",
-        "date": "2026-11-28",
+        "date": "2026-11-29",
         "by": "kodini"
       }
     },
@@ -1296,7 +1326,7 @@
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Bild auf die Musik reagieren lassen (Audio-Reaktiv für Bilder)",
       "keywords": [
         "audio-reaktiv",
@@ -1357,14 +1387,19 @@
           "path": "src/lib/audio/audioReactiveConfig.ts",
           "lines": "330-455"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "c1aff7040e0e8374c276fb470c9ba52f6e3a57cf34c53566a92856471108ba1c",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.bild-audio-reaktiv.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Make an image react to the music (audio reactive for images)",
       "keywords": [
         "audio reactive",
@@ -1424,14 +1459,19 @@
           "path": "src/lib/audio/audioReactiveConfig.ts",
           "lines": "330-455"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "2720758e9a992436e9d2998cb96cb1cddaae2ca237f94cb445a8537edf16bec6",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.bild-audio-effekte.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Audio-Reaktiv für Bilder: Effekte und Presets",
       "keywords": [
         "audio-reaktiv",
@@ -1495,14 +1535,19 @@
           "path": "src/lib/audio/audioReactiveConfig.ts",
           "lines": "330-455"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "bcd19204dd478bfff50d70dc04f27ac20bef674dee126c57e1c808512e5780ac",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.bild-audio-effekte.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Audio reactive for images: effects and presets",
       "keywords": [
         "audio reactive",
@@ -1564,14 +1609,19 @@
           "path": "src/lib/audio/audioReactiveConfig.ts",
           "lines": "330-455"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "4e1004fcb7f74492082040435debc26754e07a481c39df3cf5a1fc41418558a8",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.bild-audio-speichern.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Audio-Reaktiv-Einstellungen eines Bildes speichern und auf andere Bilder anwenden",
       "keywords": [
         "audio-reaktiv",
@@ -1617,14 +1667,19 @@
           "commit": "273e03d64d",
           "path": "src/components/canvas-control/background/BackgroundAudioReactive.vue"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "6464d9628ef05da00d540ff5168dc4fbce9c8a1d0e6b5eb7ac181f42aafcb9ef",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.bild-audio-speichern.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Save the audio reactive settings of an image and apply them to other images",
       "keywords": [
         "audio reactive",
@@ -1670,14 +1725,19 @@
           "commit": "273e03d64d",
           "path": "src/components/canvas-control/background/BackgroundAudioReactive.vue"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "0393e2dd512629a9be81144023fc7bde01ec148a6e145a302df53db9a529f5f2",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.fehler.bild-audio-probleme.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "fehler",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Audio-Reaktiv für Bilder: häufige Probleme und Lösungen",
       "keywords": [
         "audio-reaktiv",
@@ -1736,14 +1796,19 @@
           "path": "src/lib/audio/audioReactiveConfig.ts",
           "lines": "330-455"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "f6d439eefeac18720eb7fc037466f20b14cf59ab69f9405f558c2e10fc990f79",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.fehler.bild-audio-probleme.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "fehler",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Audio reactive for images: common problems and solutions",
       "keywords": [
         "audio reactive",
@@ -1802,7 +1867,12 @@
           "path": "src/lib/audio/audioReactiveConfig.ts",
           "lines": "330-455"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "5a805f0e95dfd4908df7da92173e5cd891290304ccd96318cf5b9cbf775f9df9",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     }
   ]
 }
