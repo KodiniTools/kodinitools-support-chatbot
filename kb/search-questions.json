@@ -126,6 +126,20 @@
     { "q": "How do I put an image into a tile?", "lang": "en", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.kachel-bearbeiten.en" },
     { "q": "How can a tile react to the music?", "lang": "en", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.kachel-audio-reaktiv.en" },
     { "q": "How do I save a tile preset?", "lang": "en", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.kachel-presets.en" },
-    { "q": "My tile video does not appear", "lang": "en", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.fehler.kachel-probleme.en" }
+    { "q": "My tile video does not appear", "lang": "en", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.fehler.kachel-probleme.en" },
+    { "q": "Wie ändere ich die Hintergrundfarbe im Visualizer?", "lang": "de", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.hintergrundfarbe.de" },
+    { "q": "Wie mache ich einen Farbverlauf als Hintergrund?", "lang": "de", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.hintergrundfarbe.de" },
+    { "q": "Wie setze ich ein eigenes Bild als Hintergrund?", "lang": "de", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.hintergrundbild-setzen.de" },
+    { "q": "Wie ersetze ich das Hintergrundbild?", "lang": "de", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.hintergrundbild-ersetzen.de" },
+    { "q": "Was ist der Workspace-Hintergrund?", "lang": "de", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.workspace-hintergrund.de" },
+    { "q": "Wie entferne ich das Hintergrundbild wieder?", "lang": "de", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.hintergrund-zuruecksetzen.de" },
+    { "q": "Wie speichere ich ein Canvas-Preset?", "lang": "de", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.canvas-presets.de" },
+    { "q": "Mein Hintergrundbild ist verzerrt", "lang": "de", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.fehler.hintergrund-probleme.de" },
+    { "q": "How do I change the background color?", "lang": "en", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.hintergrundfarbe.en" },
+    { "q": "How do I use a video as the background?", "lang": "en", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.hintergrundbild-setzen.en" },
+    { "q": "How do I flip the background image?", "lang": "en", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.hintergrundbild-ersetzen.en" },
+    { "q": "How do I clear the whole canvas?", "lang": "en", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.hintergrund-zuruecksetzen.en" },
+    { "q": "What does a canvas preset contain?", "lang": "en", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.canvas-presets.en" },
+    { "q": "Please select a Social Media Workspace first", "lang": "en", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.workspace-hintergrund.en" }
   ]
 }
