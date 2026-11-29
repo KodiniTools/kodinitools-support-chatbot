@@ -140,6 +140,14 @@
     { "q": "How do I flip the background image?", "lang": "en", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.hintergrundbild-ersetzen.en" },
     { "q": "How do I clear the whole canvas?", "lang": "en", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.hintergrund-zuruecksetzen.en" },
     { "q": "What does a canvas preset contain?", "lang": "en", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.canvas-presets.en" },
-    { "q": "Please select a Social Media Workspace first", "lang": "en", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.workspace-hintergrund.en" }
+    { "q": "Please select a Social Media Workspace first", "lang": "en", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.workspace-hintergrund.en" },
+    { "q": "Wie füge ich einen Text mit Animation hinzu?", "lang": "de", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.anleitung.text-mit-animation.de" },
+    { "q": "Kann ich Fade und Slide kombinieren?", "lang": "de", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.anleitung.text-mit-animation.de" },
+    { "q": "Wann startet die Text-Animation?", "lang": "de", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.faq.text-animation-zeitpunkt.de" },
+    { "q": "Die Text-Animation ist schon vorbei, wenn ich abspiele", "lang": "de", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.faq.text-animation-zeitpunkt.de" },
+    { "q": "Warum wird nur ein Effekt übernommen?", "lang": "de", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.fehler.text-animation-probleme.de" },
+    { "q": "How do I add text with an animation?", "lang": "en", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.anleitung.text-mit-animation.en" },
+    { "q": "Can I combine several text animations?", "lang": "en", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.anleitung.text-mit-animation.en" },
+    { "q": "The text animation is already over when I press play", "lang": "en", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.fehler.text-animation-probleme.en" }
   ]
 }
