@@ -1004,7 +1004,7 @@
       "tool_id": "bildkonverter",
       "lang": "de",
       "topic": "faq",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Welche Bildformate werden unterstützt?",
       "keywords": [
         "bildformate",
@@ -1012,27 +1012,22 @@
         "unterstützt"
       ],
       "public_url": "https://kodinitools.com/bildkonverter/",
-      "content": "Der Bildkonverter öffnet PNG, JPEG, WebP, GIF, BMP, SVG, TIFF, HEIC/HEIF und Kamera-RAW-Formate (zum Beispiel CR2, CR3, NEF, ARW, DNG, RAF, ORF, RW2, PEF). Speichern können Sie als JPEG, PNG, WebP, AVIF, BMP, PDF, TIFF, HEIF, GIF oder SVG. TIFF, HEIC/HEIF und RAW werden dafür auf dem KodiniTools-Server verarbeitet.",
+      "content": "Speichern können Sie als PNG, JPG, WebP, AVIF, TIFF, GIF, PDF und SVG. Öffnen lassen sich zusätzlich BMP, TIFF und Kamera-RAW (CR2, CR3, NEF, ARW, DNG, RAF, ORF, RW2, PEF); TIFF und RAW liest unser Server. iPhone-Fotos im HEIC-Format kann der Bildkonverter nicht lesen. Stellen Sie am iPhone unter Einstellungen > Kamera > Formate „Maximale Kompatibilität“ ein, dann speichert es JPG. PDF-Seiten wandeln Sie unter „PDF zu Bild“ in JPG, PNG oder WebP um; das geschieht in Ihrem Browser.",
       "facts": [],
       "provenance": [
         {
           "repo": "Bildkonverter",
-          "commit": "4b55cf25ec",
+          "commit": "23edabb945",
           "path": "src/i18n/de.ts"
         }
-      ],
-      "approved": {
-        "hash": "4cde7c077728134425f6f4f7531633bb40af1a75fcbfdccdf7221a3f713b475b",
-        "date": "2026-11-28",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "bildkonverter.faq.faq-items-privacy-question.de",
       "tool_id": "bildkonverter",
       "lang": "de",
       "topic": "faq",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Sind meine Bilder sicher und privat?",
       "keywords": [
         "meine",
@@ -1041,20 +1036,15 @@
         "privat"
       ],
       "public_url": "https://kodinitools.com/bildkonverter/",
-      "content": "Das hängt vom Format ab:\n- Im Browser, ohne Upload: Öffnen von JPEG, PNG, WebP, GIF, BMP und SVG sowie Speichern als JPEG, PNG, WebP, AVIF, BMP oder PDF. Ihre Bilder verlassen dabei Ihr Gerät nicht.\n- Auf dem KodiniTools-Server: Öffnen von TIFF, HEIC/HEIF und Kamera-RAW (zum Beispiel CR2, CR3, NEF, ARW, DNG, RAF, ORF, RW2, PEF) sowie Speichern als TIFF, HEIF, GIF oder SVG, weil der Browser diese Formate nicht selbst verarbeiten kann.\nFür die Server-Schritte wird das Bild hochgeladen (bis 300 MB), nur im Arbeitsspeicher verarbeitet und direkt nach der Umwandlung gelöscht. Es wird nicht gespeichert.",
+      "content": "Das hängt vom Format ab:\n- Im Browser, ohne Upload: Öffnen von JPEG, PNG, WebP, AVIF, GIF, BMP und SVG sowie Speichern als PNG, JPG, WebP oder PDF. Auch „PDF zu Bild“ läuft vollständig im Browser. Ihre Dateien verlassen dabei Ihr Gerät nicht.\n- Auf dem KodiniTools-Server: Öffnen von TIFF und Kamera-RAW (zum Beispiel CR2, CR3, NEF, ARW, DNG, RAF, ORF, RW2, PEF) sowie Speichern als AVIF, TIFF, GIF oder SVG, weil der Browser diese Formate nicht selbst verarbeiten kann.\nFür die Server-Schritte wird das Bild verschlüsselt hochgeladen (bis 300 MB), nur während der Umwandlung verarbeitet und direkt danach gelöscht. Es wird nicht gespeichert.\niPhone-Fotos im HEIC-Format kann der Bildkonverter nicht lesen.",
       "facts": [],
       "provenance": [
         {
           "repo": "Bildkonverter",
-          "commit": "4b55cf25ec",
+          "commit": "23edabb945",
           "path": "src/i18n/de.ts"
         }
-      ],
-      "approved": {
-        "hash": "a4d18e1eb5fad7226754748576403af3593fdcf087f0103e06917bdf396263d5",
-        "date": "2026-11-28",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "bildkonverter.faq.faq-items-filters-question.de",
@@ -1074,7 +1064,7 @@
       "provenance": [
         {
           "repo": "Bildkonverter",
-          "commit": "4b55cf25ec",
+          "commit": "23edabb945",
           "path": "src/i18n/de.ts"
         }
       ],
@@ -1103,7 +1093,7 @@
       "provenance": [
         {
           "repo": "Bildkonverter",
-          "commit": "4b55cf25ec",
+          "commit": "23edabb945",
           "path": "src/i18n/de.ts"
         }
       ],
@@ -1131,7 +1121,7 @@
       "provenance": [
         {
           "repo": "Bildkonverter",
-          "commit": "4b55cf25ec",
+          "commit": "23edabb945",
           "path": "src/i18n/de.ts"
         }
       ],
@@ -1160,7 +1150,7 @@
       "provenance": [
         {
           "repo": "Bildkonverter",
-          "commit": "4b55cf25ec",
+          "commit": "23edabb945",
           "path": "src/i18n/de.ts"
         }
       ],
@@ -1175,7 +1165,7 @@
       "tool_id": "bildkonverter",
       "lang": "en",
       "topic": "faq",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Which image formats are supported?",
       "keywords": [
         "image",
@@ -1183,27 +1173,22 @@
         "supported"
       ],
       "public_url": "https://kodinitools.com/bildkonverter/?lang=en",
-      "content": "Our editor supports PNG, JPEG, WEBP, TIFF, HEIC/HEIF, GIF, and PDF. Camera RAW formats (CR2, CR3, NEF, ARW, DNG, RAF, ORF, RW2, PEF) are also supported – processing is done server-side.",
+      "content": "You can save as PNG, JPG, WebP, AVIF, TIFF, GIF, PDF and SVG. You can also open BMP, TIFF and camera RAW (CR2, CR3, NEF, ARW, DNG, RAF, ORF, RW2, PEF); TIFF and RAW are read on our server. The image converter cannot read iPhone photos in HEIC format. On the iPhone, choose Settings > Camera > Formats > “Most Compatible” and it saves JPG. PDF pages can be turned into JPG, PNG or WebP under “PDF to image”; this happens in your browser.",
       "facts": [],
       "provenance": [
         {
           "repo": "Bildkonverter",
-          "commit": "4b55cf25ec",
+          "commit": "23edabb945",
           "path": "src/i18n/en.ts"
         }
-      ],
-      "approved": {
-        "hash": "cea224570aa8a4f38f93b57bd37b267ee15f42713494cd0113b5e0834ca1df91",
-        "date": "2026-11-28",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "bildkonverter.faq.faq-items-privacy-question.en",
       "tool_id": "bildkonverter",
       "lang": "en",
       "topic": "faq",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Are my images safe and private?",
       "keywords": [
         "images",
@@ -1211,20 +1196,15 @@
         "private"
       ],
       "public_url": "https://kodinitools.com/bildkonverter/?lang=en",
-      "content": "It depends on the format:\n- In your browser, without upload: opening JPEG, PNG, WebP, GIF, BMP and SVG, and saving as JPEG, PNG, WebP, AVIF, BMP or PDF. Your images do not leave your device.\n- On the KodiniTools server: opening TIFF, HEIC/HEIF and camera RAW (for example CR2, CR3, NEF, ARW, DNG, RAF, ORF, RW2, PEF), and saving as TIFF, HEIF, GIF or SVG, because the browser cannot process these formats itself.\nFor the server steps the image is uploaded (up to 300 MB), processed in memory only and deleted right after conversion. It is not stored.",
+      "content": "It depends on the format:\n- In your browser, without upload: opening JPEG, PNG, WebP, AVIF, GIF, BMP and SVG, and saving as PNG, JPG, WebP or PDF. “PDF to image” also runs entirely in the browser. Your files do not leave your device.\n- On the KodiniTools server: opening TIFF and camera RAW (for example CR2, CR3, NEF, ARW, DNG, RAF, ORF, RW2, PEF), and saving as AVIF, TIFF, GIF or SVG, because the browser cannot process these formats itself.\nFor the server steps the image is uploaded over an encrypted connection (up to 300 MB), processed only during conversion and deleted right afterwards. It is not stored.\nThe image converter cannot read iPhone photos in HEIC format.",
       "facts": [],
       "provenance": [
         {
           "repo": "Bildkonverter",
-          "commit": "4b55cf25ec",
+          "commit": "23edabb945",
           "path": "src/i18n/en.ts"
         }
-      ],
-      "approved": {
-        "hash": "da574a4e3af4b93c44c99eede368b76bfdbb9bfa765131d738078128c3f142fc",
-        "date": "2026-11-28",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "bildkonverter.faq.faq-items-filters-question.en",
@@ -1244,7 +1224,7 @@
       "provenance": [
         {
           "repo": "Bildkonverter",
-          "commit": "4b55cf25ec",
+          "commit": "23edabb945",
           "path": "src/i18n/en.ts"
         }
       ],
@@ -1272,7 +1252,7 @@
       "provenance": [
         {
           "repo": "Bildkonverter",
-          "commit": "4b55cf25ec",
+          "commit": "23edabb945",
           "path": "src/i18n/en.ts"
         }
       ],
@@ -1300,7 +1280,7 @@
       "provenance": [
         {
           "repo": "Bildkonverter",
-          "commit": "4b55cf25ec",
+          "commit": "23edabb945",
           "path": "src/i18n/en.ts"
         }
       ],
@@ -1328,7 +1308,7 @@
       "provenance": [
         {
           "repo": "Bildkonverter",
-          "commit": "4b55cf25ec",
+          "commit": "23edabb945",
           "path": "src/i18n/en.ts"
         }
       ],

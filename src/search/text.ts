@@ -67,6 +67,8 @@ const SYNONYMS: Record<Lang, Record<string, string[]>> = {
     jpg: ['jpeg'],
     jpeg: ['jpg'],
     heic: ['heif'],
+    // „Wie wandle ich … um?“: trennbares Verb, der Stamm trifft „umwandeln“ sonst nicht
+    wandl: ['umwandel', 'umwandl', 'wandel', 'konvertier'],
   },
   en: {
     phone: ['smartphon', 'mobil', 'tablet'],

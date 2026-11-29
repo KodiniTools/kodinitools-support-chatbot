@@ -80,6 +80,12 @@
     { "q": "How do I set the typewriter effect?", "lang": "en", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.text-animationen.en" },
     { "q": "How can I play all texts in sequence?", "lang": "en", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.text-verzeichnis.en" },
     { "q": "How do I make the text react to the bass?", "lang": "en", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.text-audio-reaktiv.en" },
-    { "q": "My text disappears after a few seconds, why?", "lang": "en", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.fehler.text-probleme.en" }
+    { "q": "My text disappears after a few seconds, why?", "lang": "en", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.fehler.text-probleme.en" },
+    { "q": "Wie wandle ich eine PDF in PNG um?", "lang": "de", "page": "bildkonverter", "expect": "answer", "tool": "bildkonverter", "hit": "bildkonverter.bedienung.pdf-zu-bild.de" },
+    { "q": "Wird meine PDF beim Umwandeln in Bilder hochgeladen?", "lang": "de", "page": "bildkonverter", "expect": "answer", "tool": "bildkonverter", "hit": "bildkonverter.technik.pdf-zu-bild.de" },
+    { "q": "Welche DPI kann ich bei PDF zu Bild wählen?", "lang": "de", "expect": "answer", "tool": "bildkonverter", "hit": "bildkonverter.technik.pdf-zu-bild.de" },
+    { "q": "Kann der Bildkonverter HEIC-Fotos vom iPhone öffnen?", "lang": "de", "expect": "answer", "tool": "bildkonverter", "hit": "bildkonverter.technik.verarbeitung.de" },
+    { "q": "How do I convert a PDF to PNG?", "lang": "en", "page": "bildkonverter", "expect": "answer", "tool": "bildkonverter", "hit": "bildkonverter.bedienung.pdf-zu-bild.en" },
+    { "q": "Can the image converter open HEIC photos?", "lang": "en", "expect": "answer", "tool": "bildkonverter", "hit": "bildkonverter.technik.verarbeitung.en" }
   ]
 }
