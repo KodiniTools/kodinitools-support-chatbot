@@ -1326,7 +1326,7 @@
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Bild auf die Musik reagieren lassen (Audio-Reaktiv für Bilder)",
       "keywords": [
         "audio-reaktiv",
@@ -1388,14 +1388,19 @@
           "path": "src/lib/audio/audioReactiveConfig.ts",
           "lines": "330-455"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "02cf8cd22cb5c65e114e3d10149648e88c7127b539df75fbb3af7ed32b4f8721",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.bild-audio-reaktiv.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Make an image react to the music (audio reactive for images)",
       "keywords": [
         "audio reactive",
@@ -1456,14 +1461,19 @@
           "path": "src/lib/audio/audioReactiveConfig.ts",
           "lines": "330-455"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "593ff2eaa27cc30b3ceaaa1795843718cfbd6d40692dcad0f2f2dc238a57348e",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.bild-audio-effekte.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Audio-Reaktiv für Bilder: Effekte und Presets",
       "keywords": [
         "audio-reaktiv",
@@ -1526,14 +1536,19 @@
           "path": "src/lib/audio/audioReactiveConfig.ts",
           "lines": "330-455"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "1c335748684fd9a46eb7d5f0421afadab9855b21d4a39faff2ab6531a4245cf0",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.bild-audio-effekte.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Audio reactive for images: effects and presets",
       "keywords": [
         "audio reactive",
@@ -1594,14 +1609,19 @@
           "path": "src/lib/audio/audioReactiveConfig.ts",
           "lines": "330-455"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "147e6f8922135f2446c8c672f1b69e386fa3f347037020144554cf67864577ff",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.bild-audio-speichern.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Audio-Reaktiv-Einstellungen eines Bildes speichern und auf andere Bilder anwenden",
       "keywords": [
         "audio-reaktiv",
@@ -1652,14 +1672,19 @@
           "commit": "23b28a5366",
           "path": "src/lib/audioReactiveSlots.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "abc84dcb259649c835e8931f154bf0943a96caff3e80fdac2c472dca1ecf8ec9",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.bild-audio-speichern.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Save the audio reactive settings of an image and apply them to other images",
       "keywords": [
         "audio reactive",
@@ -1710,14 +1735,19 @@
           "commit": "23b28a5366",
           "path": "src/lib/audioReactiveSlots.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "d6b8d0d56b56b48f63e7011bfc7cbb29022c3a83218f27fc95e86e168cb2fb92",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.fehler.bild-audio-probleme.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "fehler",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Audio-Reaktiv für Bilder: häufige Probleme und Lösungen",
       "keywords": [
         "audio-reaktiv",
@@ -1778,14 +1808,19 @@
           "path": "src/lib/audio/audioReactiveConfig.ts",
           "lines": "330-455"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "d216ea20eeb7e518734f42099198955c7cd56ff5c9aa493a12a0d50a3064cdaa",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.fehler.bild-audio-probleme.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "fehler",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Audio reactive for images: common problems and solutions",
       "keywords": [
         "audio reactive",
@@ -1846,7 +1881,12 @@
           "path": "src/lib/audio/audioReactiveConfig.ts",
           "lines": "330-455"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "a5dd58321eeb9cd3af300eff2cb8a52e72ae283db1d1a599c287525e1c22354d",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     }
   ]
 }
