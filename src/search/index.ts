@@ -83,6 +83,9 @@ interface RawHit {
 /** Mindestanteil der Suchbegriffe im besten Treffer, sonst gilt die Frage als ohne Treffer. */
 const MIN_COVERAGE = 0.5;
 
+/** Mindestanteil des besten Treffers eines Tools am besten Treffer des führenden Tools für eine Rückfrage. */
+const MIN_BEST_HIT_RATIO = 0.85;
+
 /** Bevorzugte Themen, wenn die Anfrage nur aus dem Tool-Namen besteht. */
 const OVERVIEW_TOPICS: Topic[] = [
   'ueberblick',
@@ -273,8 +276,17 @@ export class KbIndex {
     }
 
     if (topTool !== HOME_TOOL) {
+      // Rückfrage nur, wenn auch der beste Einzeltreffer des anderen Tools nah am besten Treffer
+      // des führenden Tools liegt. Sonst genügen mehrere mittelmäßige Treffer, um einen klar
+      // passenden Abschnitt in eine Rückfrage zu ziehen.
+      const topBest = perTool.get(topTool)?.[0] ?? 0;
       const close = ranked
-        .filter(([t, s]) => t !== HOME_TOOL && s >= ratio * topScore)
+        .filter(
+          ([t, s]) =>
+            t !== HOME_TOOL &&
+            s >= ratio * topScore &&
+            (perTool.get(t)?.[0] ?? 0) >= MIN_BEST_HIT_RATIO * topBest,
+        )
         .map(([t]) => t);
       if (close.length >= 2) {
         return {

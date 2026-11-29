@@ -7060,6 +7060,2880 @@
         "date": "2026-11-29",
         "by": "kodini"
       }
+    },
+    {
+      "id": "visualizer.ueberblick.player-leiste.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "ueberblick",
+      "status": "freigegeben",
+      "title": "Player-Leiste im Audio-Visualizer: alle Knöpfe im Überblick",
+      "keywords": [
+        "player-leiste",
+        "playerleiste",
+        "leiste unten",
+        "untere leiste",
+        "sticky player",
+        "knöpfe",
+        "buttons",
+        "symbole unten",
+        "icons",
+        "welcher knopf",
+        "bedienleiste",
+        "steuerleiste",
+        "überblick"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app",
+      "content": "Die Player-Leiste sitzt fest am unteren Rand des Audio-Visualizers. Über sie erreichen Sie fast alle Funktionen. Fahren Sie mit der Maus über einen Knopf, um seinen Namen zu sehen.\nVon links nach rechts:\n- „Audio-Quelle“ (Note oder Mikrofon) und daneben der Name des Tracks.\n- Wiedergabe: „Zurück“, „Play“ bzw. „Pause“, „Stop“, „Vorwärts“ und der Wiedergabemodus.\n- Zeit, Fortschrittsbalken mit Beat-Markern, Gesamtdauer und „Lautstärke & EQ“.\n- „Rückgängig“ und „Wiederholen“.\n- Fenster-Knöpfe: „Bild-Slideshow“, „Beat-Marker“, „Playlist“, „Galerie“, „Presets“, „Audio-Reaktiv (Bild)“, „Text-Manager“, „Formen & Symbole“, „Audio-Reaktiv (Text)“, „Canvas-Format“, „Visualizer“, „Visualizer-Steuerung“, „Multi-Layer (mehrere Effekte)“, „Effekte (Post-Processing)“, „Canvas-Steuerung“, „Video“, „Screenshot“, „Projekt speichern & öffnen“.\n- Ganz rechts der rote Punkt: „Aufnahme & Export“.\nKleine Zahlen an den Knöpfen zeigen die Anzahl: Tracks in der Playlist, gesetzte Beat-Marker und Bilder der Slideshow (ab 2 Bildern).\nEin Klick auf einen Fenster-Knopf öffnet das zugehörige Fenster über der Leiste. Aktive Funktionen sind in der Leiste hervorgehoben.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/sticky-player-bar/PlayerBarControls.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/StickyPlayerBar.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/de.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "17db4d1f2cc485bc9f1a9bc6a22218ff95ff739d55a424c9197c2f10237eab6f",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.ueberblick.player-leiste.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "ueberblick",
+      "status": "freigegeben",
+      "title": "Player bar in the Audio Visualizer: all buttons at a glance",
+      "keywords": [
+        "player bar",
+        "bottom bar",
+        "sticky player",
+        "buttons",
+        "icons at the bottom",
+        "which button",
+        "toolbar",
+        "control bar",
+        "overview"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app?lang=en",
+      "content": "The player bar is fixed to the bottom edge of the Audio Visualizer. It gives you access to almost every function. Hover over a button to see its name.\nFrom left to right:\n- “Audio source” (note or microphone) with the track name next to it.\n- Playback: “Previous”, “Play” or “Pause”, “Stop”, “Next” and the play mode.\n- Time, progress bar with beat markers, total duration and “Volume & EQ”.\n- “Undo” and “Redo”.\n- Window buttons: “Image slideshow”, “Beat markers”, “Playlist”, “Gallery”, “Presets”, “Audio reactive (image)”, “Text manager”, “Shapes & symbols”, “Audio reactive (text)”, “Canvas format”, “Visualizer”, “Visualizer controls”, “Multi-Layer (multiple effects)”, “Effects (post-processing)”, “Canvas control”, “Video”, “Screenshot”, “Save & open project”.\n- On the far right the red dot: “Recording & export”.\nSmall numbers on the buttons show a count: tracks in the playlist, beat markers set and slideshow images (from 2 images).\nClicking a window button opens its window above the bar. Active functions are highlighted in the bar.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/sticky-player-bar/PlayerBarControls.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/StickyPlayerBar.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/de.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "18f460fc0cc4a051b984ab97822fb09855406329dc1c6123339a4f56c2c943a0",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.bedienung.player-fenster.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Fenster der Player-Leiste öffnen, ausblenden, schließen, verschieben und in der Größe ändern",
+      "keywords": [
+        "fenster schließen",
+        "fenster öffnen",
+        "fenster ausblenden",
+        "fenster verschieben",
+        "fenstergröße",
+        "größe ändern",
+        "doppelklick",
+        "klick daneben",
+        "popover",
+        "panel",
+        "fenster nebeneinander",
+        "fenster weg",
+        "fenster verschwunden",
+        "knopf markiert",
+        "hervorgehoben",
+        "aktiv",
+        "deaktivieren",
+        "vordergrund"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app",
+      "content": "Jeder Fenster-Knopf der Player-Leiste hat zwei Zustände: aktiv (in der Leiste hervorgehoben) und geöffnet (Fenster sichtbar).\n- Öffnen: einmal auf den Knopf klicken. Das Fenster erscheint mittig über der Leiste.\n- Ausblenden: neben die Fenster klicken, zum Beispiel auf den Canvas. Alle Fenster verschwinden, die Funktionen bleiben aktiv und die Knöpfe hervorgehoben. Ein Klick auf den Knopf holt das Fenster zurück.\n- Schließen: das X oben rechts im Fenster anklicken oder den Knopf in der Leiste doppelklicken. Der Knopf ist dann nicht mehr hervorgehoben.\n- Fenster nebeneinander: Es dürfen zwei oder mehr Fenster zugleich offen sein. Sie erscheinen leicht versetzt. Ein Klick in ein Fenster oder auf seinen Knopf holt es nach vorn; die anderen sind leicht abgedunkelt.\n- Verschieben: das Fenster an seiner Kopfzeile ziehen. Die Kopfzeile bleibt immer im sichtbaren Bereich.\n- Größe ändern: am linken, rechten oder unteren Rand oder an den unteren Ecken ziehen. Die Größe wird je Fenster im Browser gespeichert. Ein Doppelklick auf den Rand setzt sie zurück.\nSchließen beendet nur die Anzeige des Fensters. Ihre Einstellungen, etwa Texte, Marker oder der Hintergrund, bleiben erhalten.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/composables/usePlayerPopover.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/directives/popoverDrag.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/StickyPlayerBar.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/sticky-player-bar/PlayerBarControls.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/de.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "41b36617007526727fd7c5a7b017c7435d01d71f4e34cda312335cb396aa6657",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.bedienung.player-fenster.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Open, hide, close, move and resize the windows of the player bar",
+      "keywords": [
+        "close window",
+        "open window",
+        "hide window",
+        "move window",
+        "resize window",
+        "window size",
+        "double click",
+        "click outside",
+        "popover",
+        "panel",
+        "several windows",
+        "window gone",
+        "window disappeared",
+        "button highlighted",
+        "active",
+        "deactivate",
+        "bring to front"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app?lang=en",
+      "content": "Each window button in the player bar has two states: active (highlighted in the bar) and open (window visible).\n- Open: click the button once. The window appears centered above the bar.\n- Hide: click next to the windows, for example on the canvas. All windows disappear, the functions stay active and the buttons stay highlighted. Clicking the button brings the window back.\n- Close: click the X at the top right of the window or double-click the button in the bar. The button is then no longer highlighted.\n- Several windows: you can open several windows at once. They appear slightly offset. Clicking inside a window or on its button brings it to the front; the others are slightly dimmed.\n- Move: drag the window by its header. The header always stays in the visible area.\n- Resize: drag the left, right or bottom edge or the bottom corners. The size is stored per window in the browser. Double-clicking the edge resets it.\nClosing only ends the display of the window. Your settings, such as texts, markers or the background, are kept.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/composables/usePlayerPopover.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/directives/popoverDrag.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/StickyPlayerBar.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/sticky-player-bar/PlayerBarControls.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/de.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "89fdb74c08c7bba1212fb88a0933f6ce61f6e6482f1004355c148de485d3ee1b",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.bedienung.wiedergabe.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Wiedergabe steuern: Play, Pause, Stop, Zurück, Vorwärts, Wiedergabemodus und Fortschrittsbalken",
+      "keywords": [
+        "play",
+        "pause",
+        "stop",
+        "abspielen",
+        "wiedergabe",
+        "zurück",
+        "vorwärts",
+        "nächster track",
+        "vorheriger track",
+        "wiedergabemodus",
+        "zufall",
+        "zufällige reihenfolge",
+        "shuffle",
+        "wiederholen",
+        "track wiederholen",
+        "playlist wiederholen",
+        "autoplay",
+        "fortschrittsbalken",
+        "spulen",
+        "vorspulen",
+        "stelle springen",
+        "leertaste",
+        "transport"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app",
+      "content": "Die Wiedergabe steuern Sie links in der Player-Leiste. Die Knöpfe sind erst bedienbar, wenn mindestens ein Track geladen ist; vorher steht dort „Kein Track geladen“.\n- „Play“ / „Pause“ (großer Knopf): startet oder pausiert. Tastatur: Leertaste.\n- „Stop“: hält an und springt an den Anfang des Tracks.\n- „Zurück“ / „Vorwärts“: wechselt zum vorherigen oder nächsten Track der Playlist. Lief die Musik, spielt der neue Track sofort; sonst wird er nur geladen. Tastatur: Pfeil links / rechts, solange kein Objekt auf dem Canvas ausgewählt ist.\n- Wiedergabemodus (Knopf rechts daneben): Jeder Klick schaltet weiter: „Kein Autoplay“ (nach dem Track ist Schluss), „Playlist (einmal)“ (bis zum letzten Track), „Track wiederholen“, „Playlist wiederholen“, „Zufällige Reihenfolge“.\n- Fortschrittsbalken: Ein Klick springt an diese Stelle. Ist der Balken fokussiert, springen die Pfeiltasten 5 Sekunden, Pos1 und Ende an Anfang und Schluss.\n- Die Striche auf dem Balken sind Beat-Marker. Ein Klick darauf springt zum Marker.\nLinks und rechts vom Balken stehen die aktuelle Zeit und die Gesamtdauer.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/sticky-player-bar/PlayerBarControls.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/composables/usePlayMode.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/stores/playerStore.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/keyboard/shortcutRules.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/de.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "22e194c415aa15759b299dc65007180fe29ba5463eb578ea2baf4ec59d220b7f",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.bedienung.wiedergabe.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Control playback: play, pause, stop, previous, next, play mode and progress bar",
+      "keywords": [
+        "play",
+        "pause",
+        "stop",
+        "playback",
+        "previous",
+        "next",
+        "next track",
+        "previous track",
+        "play mode",
+        "shuffle",
+        "random order",
+        "repeat",
+        "repeat track",
+        "repeat all",
+        "autoplay",
+        "progress bar",
+        "seek",
+        "skip",
+        "jump to position",
+        "space bar",
+        "transport"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app?lang=en",
+      "content": "You control playback on the left of the player bar. The buttons only work once at least one track is loaded; before that it says “No track loaded”.\n- “Play” / “Pause” (large button): starts or pauses. Keyboard: space bar.\n- “Stop”: stops and jumps to the start of the track.\n- “Previous” / “Next”: switches to the previous or next track of the playlist. If music was playing, the new track plays right away; otherwise it is only loaded. Keyboard: left / right arrow, as long as no object is selected on the canvas.\n- Play mode (button to the right): each click moves on: “No autoplay” (stops after the track), “Playlist (once)” (up to the last track), “Repeat track”, “Repeat all”, “Shuffle”.\n- Progress bar: a click jumps to that position. When the bar has focus, the arrow keys jump 5 seconds, Home and End go to the start and the end.\n- The marks on the bar are beat markers. Clicking one jumps to the marker.\nThe current time and the total duration are shown to the left and right of the bar.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/sticky-player-bar/PlayerBarControls.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/composables/usePlayMode.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/stores/playerStore.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/keyboard/shortcutRules.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/de.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "47a7316f5936c7d686f72729283e692a0e112ab49fa138963a3bbca3f4d1c570",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.bedienung.audio-quelle.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Audio-Quelle wählen: Player oder Mikrofon, und worauf der Visualizer reagiert",
+      "keywords": [
+        "audio-quelle",
+        "audioquelle",
+        "mikrofon",
+        "mikro",
+        "live",
+        "live-eingang",
+        "eingang",
+        "gerät auswählen",
+        "mikrofon wechseln",
+        "player",
+        "visualizer reagiert auf",
+        "video-ton",
+        "beides",
+        "mikrofon-zugriff",
+        "zugriff verweigert",
+        "kein mikrofon"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app",
+      "content": "Die Audio-Quelle stellen Sie mit dem Knopf ganz links in der Player-Leiste ein (Note, bei Mikrofon ein Mikrofon-Symbol).\n1. Klicken Sie auf „Audio-Quelle“.\n2. Wählen Sie „Player“ (Audio-Dateien abspielen) oder „Mikrofon“ (Live-Mikrofon-Eingang).\nMit „Player“ erscheint darunter „Visualizer reagiert auf“: „Player“, „Video“ oder „Beides“. Bei „Player“ gilt: Läuft kein Track, reagiert der Visualizer auf hörbare Videos. Bei „Video“ wird der Ton aller Videos ausgewertet, die gerade hörbar laufen (nicht stumm).\nMit „Mikrofon“ fragt der Browser nach der Erlaubnis. Läuft es, steht dort „Mikrofon aktiv - lauscht...“. Sind zwei oder mehr Mikrofone angeschlossen, wählen Sie unter „Gerät auswählen“ das gewünschte.\nMögliche Meldungen: „Mikrofon-Zugriff verweigert“ (Erlaubnis im Browser für die Seite erteilen und erneut wählen), „Kein Mikrofon gefunden“ (Gerät anschließen) und „Mikrofon konnte nicht gestartet werden“ (prüfen, ob ein anderes Programm das Mikrofon belegt).",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/sticky-player-bar/AudioSourcePopover.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/composables/useAudioSourceControls.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/stores/audioSourceStore.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/de.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "b093537cfac0c7ab88eedf81166bbdd2b65c01020c35485edc0c79d0f1cec452",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.bedienung.audio-quelle.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Choose the audio source: player or microphone, and what the visualizer reacts to",
+      "keywords": [
+        "audio source",
+        "microphone",
+        "mic",
+        "live",
+        "live input",
+        "input",
+        "select device",
+        "switch microphone",
+        "player",
+        "visualizer reacts to",
+        "video sound",
+        "both",
+        "microphone access",
+        "permission denied",
+        "no microphone"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app?lang=en",
+      "content": "You set the audio source with the button on the far left of the player bar (note, or a microphone icon when the microphone is used).\n1. Click “Audio source”.\n2. Choose “Player” (play audio files) or “Microphone” (live microphone input).\nWith “Player”, “Visualizer reacts to” appears below: “Player”, “Video” or “Both”. With “Player”: if no track is playing, the visualizer reacts to audible videos. With “Video”, the sound of all videos that are currently audible (not muted) is analyzed.\nWith “Microphone” the browser asks for permission. Once it runs, it says “Microphone active - listening...”. If several microphones are connected, pick one under “Select device”.\nPossible messages: “Microphone access denied” (grant permission for the site in the browser and choose again), “No microphone found” (connect a device) and “Could not start the microphone” (check whether another program is using the microphone).",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/sticky-player-bar/AudioSourcePopover.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/composables/useAudioSourceControls.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/stores/audioSourceStore.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/de.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "ccb6e3d10c015f80d3327271767af6ccaaaeadd293128e3056839c1b98509ccd",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.bedienung.lautstaerke-eq.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Lautstärke, Stummschalten, Bass und Höhen einstellen (Lautstärke & EQ)",
+      "keywords": [
+        "lautstärke",
+        "lauter",
+        "leiser",
+        "stumm",
+        "stummschalten",
+        "ton aus",
+        "kein ton",
+        "mute",
+        "eq",
+        "equalizer",
+        "bass",
+        "höhen",
+        "klang",
+        "lautsprecher-symbol"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app",
+      "content": "Lautstärke und Klang stellen Sie im Fenster „Lautstärke & EQ“ ein. Der Knopf mit dem Lautsprecher sitzt rechts neben dem Fortschrittsbalken.\n- „Lautstärke“: Regler von 0 bis 100 %.\n- Stummschalten: Lautsprecher-Knopf im Fenster oder Umschalt+M auf der Tastatur. Bei „stumm“ zeigt der Knopf in der Leiste einen durchgestrichenen Lautsprecher.\n- „Bass“ und „Höhen“: jeweils von −12 bis +12 dB, Standard 0 dB.\nDer Browser merkt sich Lautstärke, Bass und Höhen und stellt sie beim nächsten Besuch wieder ein.\nHören Sie nichts, prüfen Sie zuerst, ob der Lautsprecher in der Leiste durchgestrichen ist, und heben Sie die Stummschaltung mit Umschalt+M auf.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/sticky-player-bar/VolumeEqPopover.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/composables/usePlayerVolumeEq.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/keyboard/shortcutRules.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/de.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "05932060cb115606e98d8d23e0ccb848a0869813f8a0ba35f113505488ab4d0e",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.bedienung.lautstaerke-eq.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Set volume, mute, bass and treble (Volume & EQ)",
+      "keywords": [
+        "volume",
+        "louder",
+        "quieter",
+        "mute",
+        "muted",
+        "no sound",
+        "sound off",
+        "eq",
+        "equalizer",
+        "bass",
+        "treble",
+        "tone",
+        "speaker icon"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app?lang=en",
+      "content": "You set volume and tone in the “Volume & EQ” window. The button with the speaker sits to the right of the progress bar.\n- “Volume”: slider from 0 to 100 %.\n- Mute: speaker button in the window or Shift+M on the keyboard. When “muted”, the button in the bar shows a crossed-out speaker.\n- “Bass” and “Treble”: each from −12 to +12 dB, default 0 dB.\nThe browser remembers volume, bass and treble and restores them on your next visit.\nIf you hear nothing, first check whether the speaker in the bar is crossed out and unmute with Shift+M.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/sticky-player-bar/VolumeEqPopover.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/composables/usePlayerVolumeEq.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/keyboard/shortcutRules.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/de.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "1680e76d47580d156fc1f4775fc89e2f1b7afb4427799d371d738a2ea4d041b3",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.bedienung.rueckgaengig-wiederholen.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Rückgängig und Wiederholen in der Player-Leiste",
+      "keywords": [
+        "rückgängig",
+        "wiederholen",
+        "undo",
+        "redo",
+        "strg+z",
+        "strg+y",
+        "schritt zurück",
+        "fehler korrigieren",
+        "versehentlich",
+        "verlauf",
+        "wiederherstellen"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app",
+      "content": "Mit den beiden Pfeil-Knöpfen vor den Fenster-Knöpfen nehmen Sie Änderungen zurück oder stellen sie wieder her.\n- „Rückgängig“: Strg+Z.\n- „Wiederholen“: Strg+Y oder Strg+Umschalt+Z.\nDer Verlauf gilt für alle Bereiche gemeinsam und merkt sich bis zu 50 Schritte. Fahren Sie mit der Maus über den Knopf, nennt der Hinweis den Schritt, der zurückgenommen oder wiederholt würde.\nIst ein Knopf grau, gibt es in dieser Richtung keinen Schritt mehr.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/sticky-player-bar/PlayerBarControls.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/stores/historyStore.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/keyboard/shortcutRules.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/de.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "2d6369a64479dcfc94ff7f00696b9dfaa0c6116913067ab0e572ff5686adcf5b",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.bedienung.rueckgaengig-wiederholen.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Undo and redo in the player bar",
+      "keywords": [
+        "undo",
+        "redo",
+        "ctrl+z",
+        "ctrl+y",
+        "step back",
+        "fix a mistake",
+        "by accident",
+        "history",
+        "restore"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app?lang=en",
+      "content": "The two arrow buttons in front of the window buttons take back changes or restore them.\n- “Undo”: Ctrl+Z.\n- “Redo”: Ctrl+Y or Ctrl+Shift+Z.\nThe history covers all areas together and keeps up to 50 steps. When you hover over the button, the hint names the step that would be undone or redone.\nIf a button is grey, there is no further step in that direction.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/sticky-player-bar/PlayerBarControls.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/stores/historyStore.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/keyboard/shortcutRules.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/de.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "b5db1255e2fea01b71722dce03c6938cacee9b86c99c62e079123dfcaf9ad4cd",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.bedienung.playlist.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Playlist im Audio-Visualizer: Tracks laden, sortieren, entfernen und Stille hinzufügen",
+      "keywords": [
+        "playlist",
+        "wiedergabeliste",
+        "tracks",
+        "titel",
+        "reihenfolge ändern",
+        "sortieren",
+        "track entfernen",
+        "alles löschen",
+        "audio laden",
+        "audio hochladen",
+        "audiodateien",
+        "ordner",
+        "stille",
+        "stille hinzufügen",
+        "ohne musik",
+        "ohne track",
+        "mp3",
+        "wav",
+        "ogg",
+        "m4a",
+        "flac",
+        "aac"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app",
+      "content": "Die Playlist öffnen Sie in der Player-Leiste mit „Playlist“. Die Zahl am Knopf zeigt die Anzahl der Tracks.\nTracks laden: im Bereich „Audiodateien“ rechts. Klicken Sie auf „Dateien“ oder „Ordner“, ziehen Sie Dateien oder einen Ordner hinein oder fügen Sie mit Strg+V ein. Angenommen werden Audiodateien wie MP3, WAV, OGG, M4A, FLAC und AAC.\nIn der Playlist:\n- Klick auf den Namen spielt den Track.\n- Am Griff links ziehen ändert die Reihenfolge.\n- Das X hinter dem Namen entfernt den Track.\n- Der Papierkorb oben („Alles löschen“) leert die Playlist nach einer Rückfrage.\nOhne Musik arbeiten: Geben Sie unten eine „Länge der Stille“ ein, zum Beispiel 4:30 oder 1:15:00, und klicken Sie auf „Stille hinzufügen“. Erlaubt sind 0:01 bis 3:00:00. So entsteht ein stiller Track, auf dem Sie Beat-Marker, Texte und Videos anordnen können.\nWie es nach einem Track weitergeht, bestimmt der Wiedergabemodus neben den Wiedergabe-Knöpfen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/sticky-player-bar/PlaylistPopover.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/SilentTrackControl.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/FileUploadPanel.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/audio/silentTrack.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/composables/usePlaylistManager.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/de.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "4ff472262cf34388c5687b3c9f69f5ac3ca0007cbdbcc15733beab1b23d8fcfb",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.bedienung.playlist.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Playlist in the Audio Visualizer: load, reorder and remove tracks and add silence",
+      "keywords": [
+        "playlist",
+        "tracks",
+        "titles",
+        "change order",
+        "reorder",
+        "remove track",
+        "delete all",
+        "load audio",
+        "upload audio",
+        "audio files",
+        "folder",
+        "silence",
+        "add silence",
+        "without music",
+        "without a track",
+        "mp3",
+        "wav",
+        "ogg",
+        "m4a",
+        "flac",
+        "aac"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app?lang=en",
+      "content": "You open the playlist with “Playlist” in the player bar. The number on the button shows how many tracks it holds.\nLoad tracks: in the “Audio Files” area on the right. Click “Files” or “Folder”, drag files or a folder into it, or paste with Ctrl+V. Audio files such as MP3, WAV, OGG, M4A, FLAC and AAC are accepted.\nIn the playlist:\n- Clicking the name plays the track.\n- Dragging the handle on the left changes the order.\n- The X after the name removes the track.\n- The bin at the top (“Delete all”) empties the playlist after a confirmation.\nWorking without music: enter a “Length of silence” at the bottom, for example 4:30 or 1:15:00, and click “Add silence”. 0:01 to 3:00:00 is allowed. This creates a silent track on which you can arrange beat markers, texts and videos.\nWhat happens after a track is decided by the play mode next to the playback buttons.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/sticky-player-bar/PlaylistPopover.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/SilentTrackControl.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/FileUploadPanel.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/audio/silentTrack.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/composables/usePlaylistManager.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/de.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "7f93c9128fdf12883f2b808a74c91c4c9493c620632af8494c7c96cd220d473a",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.bedienung.beat-marker.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Beat-Marker setzen: Visualizer, Hintergrund, Text, Bilder und Videos an einer Stelle im Track wechseln",
+      "keywords": [
+        "beat-marker",
+        "beatmarker",
+        "beat-drop",
+        "beat drop",
+        "marker",
+        "marker setzen",
+        "taste m",
+        "zeitpunkt",
+        "wechsel im track",
+        "szenenwechsel",
+        "visualizer wechseln",
+        "hintergrund wechseln",
+        "crossfade",
+        "überblendung",
+        "marker bearbeiten",
+        "marker löschen",
+        "marker deaktivieren",
+        "zeitleiste"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app",
+      "content": "Ein Beat-Marker löst an einer festen Stelle im Track einen Wechsel aus, etwa einen anderen Visualizer zum Refrain.\nMarker setzen:\n1. Laden Sie einen Track und gehen Sie an die gewünschte Stelle.\n2. Drücken Sie die Taste M oder öffnen Sie „Beat-Marker“ in der Player-Leiste und klicken Sie auf „Beat-Drop Marker setzen (M)“.\n3. Legen Sie im Formular „Neuer Marker“ fest, was passieren soll, und klicken Sie auf „Hinzufügen“.\nIm Formular: „Zeit“ (auch von Hand, z. B. 1:30.25), „Label“ (z. B. Bass Drop), „Visualizer“ mit eigenem Farbton und „Visualizer anzeigen“, „Hintergrund“, „Hintergrund-Bild“, „Hintergrund-Video“, „Text“, „Form“, „Bild auf Canvas“, „Video auf Canvas“ und „Track aus Playlist“. Was auf „-- Kein Wechsel --“ steht, bleibt unverändert.\nWeitere Bedienung:\n- Marker erscheinen als Striche auf dem Fortschrittsbalken; ein Klick springt dorthin. Die Zahl am Knopf nennt die Anzahl.\n- In der Liste bearbeiten oder löschen Sie einzelne Marker. „Alle Marker löschen“ entfernt alle.\n- Der Schalter „Marker aktiv“ schaltet alle Marker aus und wieder ein, ohne sie zu löschen.\n- „Crossfade“ blendet beim Wechsel weich über, einstellbar von 1 bis 5 Sekunden.\nLiegt an derselben Stelle schon ein Marker, weist das Formular darauf hin; beide würden zur selben Zeit auslösen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/sticky-player-bar/BeatMarkerPopover.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/composables/useBeatMarkers.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/stores/beatMarkerStore.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/sticky-player-bar/PlayerBarControls.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/de.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "38a6acc12fd27bd54e77f09170d4b71f8ec302d1728be465bef6f6678fa3d070",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.bedienung.beat-marker.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Set beat markers: switch visualizer, background, text, images and videos at a point in the song",
+      "keywords": [
+        "beat marker",
+        "beat markers",
+        "beat drop",
+        "marker",
+        "set marker",
+        "m key",
+        "point in time",
+        "change in the song",
+        "scene change",
+        "switch visualizer",
+        "switch background",
+        "crossfade",
+        "edit marker",
+        "delete marker",
+        "disable markers",
+        "timeline"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app?lang=en",
+      "content": "A beat marker triggers a change at a fixed point in the song, such as a different visualizer for the chorus.\nSet a marker:\n1. Load a track and go to the position you want.\n2. Press the M key or open “Beat markers” in the player bar and click “Set beat-drop marker (M)”.\n3. In the “New Marker” form, define what should happen and click “Add”.\nIn the form: “Time” (also by hand, e.g. 1:30.25), “Label” (e.g. Bass Drop), “Visualizer” with “Color” and “Show visualizer”, “Background”, “Background image”, “Background video”, “Text”, “Shape”, “Canvas image”, “Canvas video” and “Playlist track”. Anything left on “-- No change --” stays as it is.\nMore controls:\n- Markers appear as marks on the progress bar; a click jumps there. The number on the button gives the count.\n- In the list you edit or delete single markers. “Delete all markers” removes them all.\n- The “Markers active” switch turns all markers off and on again without deleting them.\n- “Crossfade” blends smoothly at the change, adjustable from 1 to 5 seconds.\nIf a marker already sits at the same position, the form points this out; both would fire at the same time.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/sticky-player-bar/BeatMarkerPopover.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/composables/useBeatMarkers.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/stores/beatMarkerStore.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/sticky-player-bar/PlayerBarControls.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/de.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "2dfdacc9e53d2c8ce826f28ea394bc7d7139028c667e0ef94a14041a9bbf478b",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.bedienung.bild-slideshow.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Bild-Slideshow erstellen: Bilder nacheinander einblenden",
+      "keywords": [
+        "slideshow",
+        "bild-slideshow",
+        "diashow",
+        "bilder nacheinander",
+        "bilderwechsel",
+        "bilder wechseln",
+        "anzeigedauer",
+        "einblenden",
+        "ausblenden",
+        "übergang",
+        "endlos wiederholen",
+        "slideshow starten",
+        "slideshow als hintergrund",
+        "slideshow-preset"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app",
+      "content": "Eine Bild-Slideshow zeigt Ihre Bilder nacheinander auf dem Canvas.\n1. Markieren Sie mindestens 2 Bilder: links unter „Eigene Bilder“ oder im Fenster „Galerie“. Weitere wählen Sie mit dem Kontrollkästchen, Strg+Klick oder Shift+Klick dazu.\n2. Öffnen Sie in der Player-Leiste „Bild-Slideshow“. Die Zahl am Knopf zeigt die gewählten Bilder.\n3. Klicken Sie auf „Slideshow starten“. Mit „Pause“, „Fortsetzen“ und „Stoppen“ steuern Sie den Ablauf.\nEinstellungen im Fenster:\n- „Standard für alle Bilder“: „Standard-Übergang“, „Einblenden (Dauer)“, „Anzeigedauer“ und „Ausblenden (Dauer)“. Voreingestellt sind 1 Sekunde Einblenden, 3 Sekunden Anzeige und 1 Sekunde Ausblenden.\n- „Reihenfolge (Drag & Drop)“: Bilder in die gewünschte Reihenfolge ziehen. Ein Bild kann eine eigene Anzeigedauer und einen eigenen Übergang bekommen.\n- „Endlos wiederholen“, „Hinter Visualizer rendern“ und „Position & Größe“.\n- „Slideshow als Hintergrund“: „Aus“, „Canvas“ oder „Workspace“.\n- „Slideshow-Presets“: Einstellungen unter einem Namen speichern und wieder laden.\nSind weniger als 2 Bilder markiert, steht im Fenster: „Wählen Sie mindestens 2 Bilder aus der Galerie, um eine Slideshow zu erstellen.“",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/sticky-player-bar/SlideshowPopover.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/foto-panel/useFotoSlideshow.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/foto-panel/slideshow/SlideshowTimingSettings.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/foto-panel/slideshow/SlideshowControls.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/foto-panel/slideshow/SlideshowPresets.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/de.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "124c1ce05f67e7d7eaf77ed57b0ee9354b8d673dfc0e2a924d505dd5524843e8",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.bedienung.bild-slideshow.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Create an image slideshow: show several images one after another",
+      "keywords": [
+        "slideshow",
+        "image slideshow",
+        "slide show",
+        "images one after another",
+        "image change",
+        "switch images",
+        "display duration",
+        "fade in",
+        "fade out",
+        "transition",
+        "loop forever",
+        "start slideshow",
+        "slideshow as background",
+        "slideshow preset"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app?lang=en",
+      "content": "An image slideshow shows several images one after another on the canvas.\n1. Select at least 2 images: on the left under “My Images” or in the “Gallery” window. Select several with the checkbox, Ctrl+click or Shift+click.\n2. Open “Image slideshow” in the player bar. The number on the button shows the selected images.\n3. Click “Start Slideshow”. Use “Pause”, “Resume” and “Stop” to control it.\nSettings in the window:\n- “Default for all images”: “Default transition”, “Fade in (duration)”, “Display Duration” and “Fade out (duration)”. The defaults are 1 second fade in, 3 seconds display and 1 second fade out.\n- “Order (Drag & Drop)”: drag the images into the order you want. An image can get its own display duration and its own transition.\n- “Loop Forever”, “Render behind visualizer” and “Position & Size”.\n- “Slideshow as background”: “Off”, “Canvas” or “Workspace”.\n- “Slideshow presets”: save settings under a name and load them again.\nIf fewer than 2 images are selected, the window says: “Select at least 2 images from the gallery to create a slideshow.”",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/sticky-player-bar/SlideshowPopover.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/foto-panel/useFotoSlideshow.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/foto-panel/slideshow/SlideshowTimingSettings.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/foto-panel/slideshow/SlideshowControls.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/foto-panel/slideshow/SlideshowPresets.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/de.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "f21ed5ae5ceb16f48bc909eab7b4c196b8af65013ac0c3e8724935a2f3029988",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.bedienung.galerie.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Galerie: fertige Bilder auf den Canvas legen oder als Hintergrund verwenden",
+      "keywords": [
+        "galerie",
+        "bildergalerie im visualizer",
+        "fertige bilder",
+        "stock",
+        "stockbilder",
+        "vorlagenbilder",
+        "hintergründe",
+        "elemente",
+        "muster",
+        "bild einfügen",
+        "auf canvas platzieren",
+        "als hintergrund",
+        "als workspace-hintergrund",
+        "bild ziehen"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app",
+      "content": "Die „Galerie“ in der Player-Leiste enthält fertige Bilder, die Sie ohne eigenen Upload verwenden können.\n1. Klicken Sie auf „Galerie“ und wählen Sie oben eine Kategorie, zum Beispiel „Hintergründe“, „Elemente“ oder „Muster“.\n2. Klicken Sie ein Bild an. Weitere wählen Sie mit dem Kontrollkästchen, Strg+Klick oder Shift+Klick (Bereich) dazu; „Alle auswählen“ und „Auswahl aufheben“ helfen dabei.\n3. Verwenden Sie die Auswahl:\n- „Auf Canvas platzieren“ legt die Bilder auf den Canvas. Sie können ein Bild auch einfach auf den Canvas ziehen.\n- „Als Hintergrund“ macht ein Bild zum Hintergrund.\n- „Als Workspace-Hintergrund“ füllt nur den Arbeitsbereich. Dafür muss unter „Canvas-Format“ ein Format gewählt sein, sonst erscheint „Bitte wählen Sie zuerst einen Social Media Workspace aus“.\nUnter „Platzierung“ legen Sie vorher „Effekt“, „Dauer“ und „Größe“ fest, mit denen ein Bild erscheint. Ein Doppelklick auf ein Bild öffnet die Vorschau.\nMarkierte Galerie-Bilder zählen auch für die Bild-Slideshow.\nEigene Bilder laden Sie links unter „Eigene Bilder“ hoch, nicht in der Galerie.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/sticky-player-bar/GalleryPopover.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/GalleryPanel.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/foto-panel/StockGallerySection.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/composables/useStockGallery.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/de.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "77cd21c317c2804136616a323e3c5cfe2e18137c27fdf7bbc7682cfe07f20339",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.bedienung.galerie.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Gallery: place ready-made images on the canvas or use them as a background",
+      "keywords": [
+        "gallery",
+        "image gallery in the visualizer",
+        "ready-made images",
+        "stock",
+        "stock images",
+        "template images",
+        "backgrounds",
+        "elements",
+        "patterns",
+        "insert image",
+        "place on canvas",
+        "as background",
+        "as workspace background",
+        "drag image"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app?lang=en",
+      "content": "The “Gallery” in the player bar contains ready-made images that you can use without uploading your own.\n1. Click “Gallery” and choose a category at the top, for example “Backgrounds”, “Elements” or “Patterns”.\n2. Click an image. Select several with the checkbox, Ctrl+click or Shift+click (range); “Select all” and “Deselect all” help with that.\n3. Use the selection:\n- “Place on Canvas” puts the images on the canvas. You can also simply drag an image onto the canvas.\n- “As Background” turns an image into the background.\n- “As Workspace Background” fills only the workspace. A format must be selected under “Canvas format” for this, otherwise “Please select a Social Media Workspace first” appears.\nUnder “Placement” you set the “Effect”, “Duration” and “Size” with which an image appears beforehand. Double-clicking an image opens the preview.\nSelected gallery images also count for the image slideshow.\nYou upload your own images on the left under “My Images”, not in the gallery.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/sticky-player-bar/GalleryPopover.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/GalleryPanel.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/foto-panel/StockGallerySection.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/composables/useStockGallery.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/de.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "271edbb8ea792496025741d872de01c79979ff89df7b490ef87db1763376d629",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.bedienung.presets.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Presets: fertige Vorlagen anwenden und eigene Presets speichern",
+      "keywords": [
+        "presets",
+        "preset",
+        "vorlage",
+        "vorlagen",
+        "fertige szene",
+        "design vorlage",
+        "preset anwenden",
+        "preset speichern",
+        "meine presets",
+        "preset löschen",
+        "neon dark",
+        "cosmic purple",
+        "synthwave",
+        "portrait neon",
+        "braucht ein bild"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app",
+      "content": "Ein Preset stellt Visualizer und Hintergrund mit einem Klick ein.\nVorlage anwenden: Öffnen Sie „Presets“ in der Player-Leiste und klicken Sie unter „Vorlagen“ auf eine Kachel, etwa „Neon Dark“, „Cosmic Purple“, „Ocean Waves“ oder „Synthwave“. Das aktive Preset ist markiert. Vorlagen mit dem Hinweis „Bild“ (zum Beispiel „Portrait Neon“) brauchen ein hochgeladenes Bild.\nEigenes Preset speichern:\n1. Stellen Sie Visualizer und Hintergrund so ein, wie Sie es möchten.\n2. Geben Sie im Feld „Preset-Name...“ einen Namen ein (bis 30 Zeichen; leer wird es „Preset 1“, „Preset 2“ …).\n3. Klicken Sie auf „Speichern“ oder drücken Sie Enter.\nGespeichert werden Visualizer-Typ, Farbe, Intensität, Farbtransparenz, Form, Position, Größe, die Reaktions-Einstellungen, bei Multi-Layer alle Ebenen sowie die Hintergrundfarbe.\nIhre Presets stehen unter „Meine Presets“. Ein Klick wendet eines an, das X löscht es.\nEigene Presets liegen im Browser auf Ihrem Gerät. Sie gehen verloren, wenn Sie die Websitedaten löschen.\nDaneben gibt es eigene Presets für einzelne Bereiche: Layer-Presets, Canvas-Presets, Kachel-Presets und Slideshow-Presets.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/sticky-player-bar/PresetsPopover.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/PresetPanel.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/stores/presetStore.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/data/builtInPresets.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/de.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "5c58d9aad9fce536034ecde31195d5f5b0c8baad6799bb91b20ac776e8dfadb8",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.bedienung.presets.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Presets: apply ready-made templates and save your own presets",
+      "keywords": [
+        "presets",
+        "preset",
+        "template",
+        "templates",
+        "ready-made scene",
+        "design template",
+        "apply preset",
+        "save preset",
+        "my presets",
+        "delete preset",
+        "neon dark",
+        "cosmic purple",
+        "synthwave",
+        "portrait neon",
+        "needs an image"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app?lang=en",
+      "content": "A preset sets up visualizer and background with one click.\nApply a template: open “Presets” in the player bar and click a tile under “Templates”, such as “Neon Dark”, “Cosmic Purple”, “Ocean Waves” or “Synthwave”. The active preset is highlighted. Templates marked “Image” (for example “Portrait Neon”) need an uploaded image.\nSave your own preset:\n1. Set up visualizer and background the way you want.\n2. Enter a name in the “Preset name...” field (up to 30 characters; if empty it becomes “Preset 1”, “Preset 2” …).\n3. Click “Save” or press Enter.\nSaved are visualizer type, color, intensity, color transparency, shape, position, size, the reaction settings, all layers in Multi-Layer mode and the background color.\nYour presets are listed under “My Presets”. A click applies one, the X deletes it.\nYour own presets are stored in the browser on your device. They are lost when you clear the site data.\nThere are also separate presets for single areas: layer presets, canvas presets, tile presets and slideshow presets.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/sticky-player-bar/PresetsPopover.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/PresetPanel.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/stores/presetStore.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/data/builtInPresets.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/de.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "27089e9a8edc4802147daf2a9b88204715772fc72032ee3072999823651118aa",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.bedienung.formen-symbole.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Formen & Symbole: Formen, Pfeile, Sticker einfügen und auf dem Canvas zeichnen",
+      "keywords": [
+        "formen",
+        "symbole",
+        "form einfügen",
+        "rechteck",
+        "kreis",
+        "dreieck",
+        "pfeil",
+        "pfeile",
+        "linie",
+        "linien",
+        "sticker",
+        "emoji",
+        "markieren",
+        "zeichnen",
+        "stift",
+        "textmarker",
+        "freihand",
+        "form bearbeiten",
+        "füllung",
+        "umrandung",
+        "form löschen"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app",
+      "content": "Im Fenster „Formen & Symbole“ der Player-Leiste fügen Sie grafische Elemente ein.\n1. Wählen Sie oben eine Kategorie: „Formen“, „Pfeile“, „Linien“, „Symbole“, „Markieren“, „Sticker“ oder „Zeichnen“.\n2. Klicken Sie auf eine Kachel. Die Form erscheint auf dem Canvas und steht unter „Eingefügte Formen“.\nBearbeiten: Klicken Sie die Form auf dem Canvas oder in der Liste an. Ziehen verschiebt sie, die Ecken ändern die Größe (mit Shift bleibt das Seitenverhältnis), der runde Griff dreht sie (mit Shift in 15°-Schritten).\nUnter „Form bearbeiten“ finden Sie je nach Form: „Füllung“ (auch als Verlauf), „Umrandung“ mit „Linienfarbe“, „Linienstärke“ und „Linienstil“, „Deckkraft“, „Schatten“, „Drehen“, „Horizontal spiegeln“ / „Vertikal spiegeln“, „Größe“, „Position X“ / „Position Y“, „Animation“ und „Audio-Reaktiv“. Mit „Nach vorn“ und „Nach hinten“ ändern Sie die Reihenfolge, „Duplizieren“ kopiert, „Form löschen“ entfernt die Form.\nZeichnen: In der Kategorie „Zeichnen“ wählen Sie Stift oder Textmarker und zeichnen direkt auf dem Canvas. Jeder Strich wird eine eigene Form. „Zeichnen beenden“ oder Esc beendet den Modus.\nFormen lassen sich auch an Beat-Markern einblenden.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/sticky-player-bar/ShapesPopover.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/shapes/ShapesPanel.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/shapes/ShapeAnimation.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/shapes/ShapeAudioReactive.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/de.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "beb2eb104287c5f7cb4c72818ccdbc45b2539d395aee9eb697e61f0d43c2d47c",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.bedienung.formen-symbole.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Shapes & symbols: insert shapes, arrows and stickers and draw on the canvas",
+      "keywords": [
+        "shapes",
+        "symbols",
+        "insert shape",
+        "rectangle",
+        "circle",
+        "triangle",
+        "arrow",
+        "arrows",
+        "line",
+        "lines",
+        "sticker",
+        "emoji",
+        "annotate",
+        "draw",
+        "pen",
+        "highlighter",
+        "freehand",
+        "edit shape",
+        "fill",
+        "outline",
+        "delete shape"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app?lang=en",
+      "content": "In the “Shapes & symbols” window of the player bar you insert graphic elements.\n1. Choose a category at the top: “Shapes”, “Arrows”, “Lines”, “Symbols”, “Annotate”, “Stickers” or “Draw”.\n2. Click a tile. The shape appears on the canvas and is listed under “Added shapes”.\nEdit: click the shape on the canvas or in the list. Dragging moves it, the corners resize it (Shift keeps the aspect ratio), the round handle rotates it (Shift for 15° steps).\nUnder “Edit shape” you find, depending on the shape: “Fill” (also with a gradient), “Outline” with “Line color”, “Line width” and “Line style”, “Opacity”, “Shadow”, “Rotate”, “Flip horizontally” / “Flip vertically”, “Size”, “Position X” / “Position Y”, “Animation” and “Audio-Reactive”. “Forward” and “Backward” change the stacking order, “Duplicate” copies and “Delete shape” removes the shape.\nDrawing: in the “Draw” category choose the pen or the highlighter and draw directly on the canvas. Each stroke becomes its own shape. “Stop drawing” or Esc ends the mode.\nShapes can also be revealed at beat markers.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/sticky-player-bar/ShapesPopover.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/shapes/ShapesPanel.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/shapes/ShapeAnimation.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/shapes/ShapeAudioReactive.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/de.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "bd38bca352ad5a61775f61cfafca76f2f596ca180e6f802fe3fd8be8bb992de7",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.bedienung.canvas-format.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Canvas-Format: Format für TikTok, Instagram, YouTube wählen und Raster einblenden",
+      "keywords": [
+        "canvas-format",
+        "format",
+        "seitenverhältnis",
+        "hochformat",
+        "querformat",
+        "quadratisch",
+        "9:16",
+        "16:9",
+        "1:1",
+        "tiktok",
+        "instagram",
+        "reel",
+        "story",
+        "youtube",
+        "short",
+        "facebook",
+        "linkedin",
+        "twitter",
+        "arbeitsbereich",
+        "workspace",
+        "raster",
+        "gitter",
+        "hilfslinien",
+        "am raster ausrichten",
+        "frei"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app",
+      "content": "Das Format Ihres Videos stellen Sie im Fenster „Canvas-Format“ der Player-Leiste ein (im Fenster steht die Überschrift „Steuerung“).\nFormat wählen: Klicken Sie unter „Arbeitsbereich“ auf ein Format:\n- Hochformat 9:16: „TikTok“, „IG Story“, „IG Reel“, „YT Short“.\n- Quadrat 1:1: „IG Post“.\n- Querformat 16:9: „YT Video“, „X/Twitter“, „LinkedIn“.\n- 1.91:1: „FB“ (Facebook Post).\n„Frei“ hebt das Format wieder auf. Der gewählte Arbeitsbereich (Workspace) wird auf dem Canvas angezeigt und kann einen eigenen Hintergrund bekommen.\nRaster: Schalten Sie „Raster“ auf „An“ oder drücken Sie die Taste G. Dann erscheinen „Rasterfarbe“, „Raster-Deckkraft“ (10 bis 100 %) und der Schalter „Am Raster ausrichten“, mit dem Objekte beim Verschieben einrasten.\nDas Raster ist eine Hilfe beim Anordnen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/sticky-player-bar/CanvasFormatPopover.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/ControlsPanel.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/stores/workspaceStore.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/stores/gridStore.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/keyboard/shortcutRules.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/de.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "36c22bc1be3763036faf81c968b8ef7152323c70e6923279e57761705d9537b5",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.bedienung.canvas-format.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Canvas format: choose the format for TikTok, Instagram, YouTube and show the grid",
+      "keywords": [
+        "canvas format",
+        "format",
+        "aspect ratio",
+        "portrait",
+        "landscape",
+        "square",
+        "9:16",
+        "16:9",
+        "1:1",
+        "tiktok",
+        "instagram",
+        "reel",
+        "story",
+        "youtube",
+        "short",
+        "facebook",
+        "linkedin",
+        "twitter",
+        "workspace",
+        "grid",
+        "guides",
+        "snap to grid",
+        "free"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app?lang=en",
+      "content": "You set the format of your video in the “Canvas format” window of the player bar (the window is headed “Controls”).\nChoose a format: under “Workspace”, click a format:\n- Portrait 9:16: “TikTok”, “IG Story”, “IG Reel”, “YT Short”.\n- Square 1:1: “IG Post”.\n- Landscape 16:9: “YT Video”, “X/Twitter”, “LinkedIn”.\n- 1.91:1: “FB” (Facebook post).\n“Free” removes the format again. The selected workspace is shown on the canvas and can get its own background.\nGrid: switch “Grid” to “On” or press the G key. “Grid color”, “Grid opacity” (10 to 100 %) and the “Snap to grid” switch then appear; with it, objects snap into place while you move them.\nThe grid is an aid for arranging things.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/sticky-player-bar/CanvasFormatPopover.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/ControlsPanel.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/stores/workspaceStore.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/stores/gridStore.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/keyboard/shortcutRules.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/de.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "1634069ba03d118cd2fafe30a2d01ada54c8dea738d68ee3677a01b2d5c58490",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.bedienung.visualizer-auswahl.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Visualizer auswählen: Effekt suchen, als Favorit merken, ein- und ausschalten",
+      "keywords": [
+        "visualizer auswählen",
+        "visualizer wählen",
+        "anderen visualizer wählen",
+        "anderer visualizer",
+        "anderer effekt",
+        "effekt auswählen",
+        "effekt wechseln",
+        "visualizer-typ",
+        "visualisierung",
+        "balken",
+        "spektrum",
+        "wellen",
+        "partikel",
+        "laser",
+        "led",
+        "suche",
+        "favoriten",
+        "stern",
+        "visualizer ausschalten",
+        "visualizer deaktiviert",
+        "kategorien"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app",
+      "content": "Einen anderen Visualizer wählen Sie im Fenster „Visualizer“ der Player-Leiste aus.\n1. Klicken Sie auf „Visualizer“.\n2. Klappen Sie unter „Visualizer-Typ“ eine Kategorie auf, zum Beispiel „Balken & Spektrum“, „Wellen“, „Kreise & Kugeln“, „Partikel“, „Geometrie“, „Laser“, „LED-Ziffern“ oder „3D-Objekte“, und klicken Sie auf einen Effekt. Er ist sofort auf dem Canvas zu sehen.\nHilfen:\n- „Suche“: Namen in „Visualizer suchen...“ eintippen.\n- Favoriten: Der Stern neben einem Effekt merkt ihn als Favorit. „Nur Favoriten anzeigen“ blendet die übrigen aus, „Alle anzeigen“ zeigt wieder alle.\n- „Status“ „An“ / „Aus“ schaltet den Visualizer ein oder aus. Bei „Aus“ steht dort „Visualizer deaktiviert“, und nur Hintergrund, Bilder und Texte bleiben sichtbar.\n- „Steuerung“ öffnet die „Visualizer-Steuerung“ für Aussehen, Reaktion, Position und Größe.\nUnter „Eigene Presets“ erscheinen Ihre gespeicherten Layer-Presets. Die Kategorie „Portrait (Bild)“ braucht ein hochgeladenes Bild.\nStarten Sie die Musik, um den Effekt in Bewegung zu sehen. Zwei oder mehr Effekte legen Sie mit „Multi-Layer“ übereinander.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/sticky-player-bar/VisualizerPopover.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/VisualizerPanel.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/visualizer-panel/VisualizerTypeList.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/visualizer-panel/VisualizerTypeRow.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/de.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "45790c9f7e2a52148f8b55860b5f0489b8d1e8df9ce6feb2b1ab81e1c9d25ba9",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.bedienung.visualizer-auswahl.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Choose a visualizer: search for an effect, mark it as a favorite, switch it on and off",
+      "keywords": [
+        "choose visualizer",
+        "select visualizer",
+        "choose a different visualizer",
+        "different visualizer",
+        "another visualizer",
+        "different effect",
+        "select effect",
+        "change effect",
+        "visualizer type",
+        "visualization",
+        "bars",
+        "spectrum",
+        "waves",
+        "particles",
+        "laser",
+        "led",
+        "search",
+        "favorites",
+        "star",
+        "switch off visualizer",
+        "visualizer disabled",
+        "categories"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app?lang=en",
+      "content": "You choose a different visualizer in the “Visualizer” window of the player bar.\n1. Click “Visualizer”.\n2. Under “Visualizer Type”, expand a category, for example “Bars & Spectrum”, “Waves”, “Circles & Spheres”, “Particles”, “Geometry”, “Laser”, “LED digits” or “3D Objects”, and click an effect. It is shown on the canvas right away.\nHelpers:\n- “Search”: type a name into “Search visualizers...”.\n- Favorites: the star next to an effect marks it as a favorite. “Show favorites only” hides the rest, “Show all” shows all of them again.\n- “Status” “On” / “Off” switches the visualizer on or off. With “Off” it says “Visualizer disabled”, and only background, images and texts stay visible.\n- “Controls” opens the “Visualizer controls” for color, intensity, reaction, position and size.\nYour saved layer presets appear under “My Presets”. The “Portrait (image)” category needs an uploaded image.\nStart the music to see the effect in motion. To stack several effects at once, use “Multi-Layer”.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/sticky-player-bar/VisualizerPopover.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/VisualizerPanel.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/visualizer-panel/VisualizerTypeList.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/visualizer-panel/VisualizerTypeRow.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/de.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "7919947bcc0acbb154818d58d4fc07391bc3a617fa6cc90ccb7a62d565ff7c27",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.bedienung.visualizer-steuerung.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Visualizer-Steuerung: Farbe, Intensität, Reaktion, Position und Größe des Visualizers",
+      "keywords": [
+        "visualizer-steuerung",
+        "visualizer farbe",
+        "farbe ändern",
+        "intensität",
+        "farbtransparenz",
+        "transparenz",
+        "form",
+        "kreis",
+        "reaktionsquelle",
+        "reaktionsstärke",
+        "glättung",
+        "audio-pegel",
+        "beat-verstärkung",
+        "position",
+        "größe",
+        "visualizer verschieben",
+        "visualizer kleiner",
+        "visualizer größer",
+        "zurücksetzen",
+        "led-text",
+        "countdown",
+        "uhr"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app",
+      "content": "Aussehen und Verhalten des gewählten Visualizers stellen Sie im Fenster „Visualizer-Steuerung“ der Player-Leiste ein.\n- „Farbe“, „Intensität“ und „Farbtransparenz“ bestimmen das Aussehen.\n- „Form“ begrenzt den Visualizer auf „Frei“, „1:1“, „16:9“, „2:3“ oder „Kreis“.\n- „Reaktionsquelle“ legt fest, worauf der Visualizer reagiert. Dazu gehören „Reaktionsstärke“, „Glättung“, „Audio-Pegel“, „Übergang“, „Beat-Verstärkung“ und „Phase“. Die Onset-Quellen springen nur auf Beats an und fallen dazwischen zurück.\n- „Position & Größe“: Position waagerecht und senkrecht sowie „Größe“. „Auf Standard zurücksetzen“ stellt die Ausgangslage wieder her.\nBei LED-Visualizern kommt „LED-Text“ dazu: „Text“ (A–Z, 0–9 und Leerzeichen, bis 4 Zeilen à 24 Zeichen), „Zahl“, eine Uhr mit „Zeitzone“ und „Sekunden anzeigen“ oder ein Countdown mit „Countdown bis“. Die Uhr läuft live, auch in Aufnahmen.\nWelcher Effekt läuft, wählen Sie im Fenster „Visualizer“. Ist „Multi-Layer“ eingeschaltet, stellen Sie diese Werte je Ebene im Fenster „Multi-Layer“ ein.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/sticky-player-bar/VisualizerControlsPopover.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/VisualizerControlsPanel.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/visualizer-panel/VisualizerBasicsSection.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/visualizer-panel/VisualizerReactSourceSection.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/visualizer-panel/VisualizerTransformSection.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/visualizer-panel/VisualizerLedTextSection.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/de.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "5b34a8bf23f4518ff429a5f954e96f6e3fa7f8bbe0f380fe13830944968247a3",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.bedienung.visualizer-steuerung.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Visualizer controls: color, intensity, reaction, position and size of the visualizer",
+      "keywords": [
+        "visualizer controls",
+        "visualizer color",
+        "change color",
+        "intensity",
+        "color transparency",
+        "transparency",
+        "shape",
+        "circle",
+        "reaction source",
+        "reaction strength",
+        "smoothing",
+        "audio level",
+        "beat boost",
+        "position",
+        "size",
+        "move visualizer",
+        "smaller visualizer",
+        "bigger visualizer",
+        "reset",
+        "led text",
+        "countdown",
+        "clock"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app?lang=en",
+      "content": "You set the look and behavior of the selected visualizer in the “Visualizer controls” window of the player bar.\n- “Color”, “Intensity” and “Color Transparency” define the look.\n- “Shape” limits the visualizer to “Free”, “1:1”, “16:9”, “2:3” or “Circle”.\n- “Reaction source” defines what the visualizer reacts to. It comes with “Reaction strength”, “Smoothing”, “Audio level”, “Easing”, “Beat boost” and “Phase”. The onset sources only jump on beats and settle in between.\n- “Position & Size”: horizontal and vertical position and “Size”. “Reset to default” restores the starting state.\nLED visualizers add “LED text”: “Text” (A–Z, 0–9 and spaces, up to 4 lines of 24 characters), “Number”, a clock with “Time zone” and “Show seconds”, or a countdown with “Count down to”. The clock runs live, also in recordings.\nWhich effect runs is chosen in the “Visualizer” window. In Multi-Layer mode you set these values per layer in the “Multi-Layer” window.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/sticky-player-bar/VisualizerControlsPopover.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/VisualizerControlsPanel.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/visualizer-panel/VisualizerBasicsSection.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/visualizer-panel/VisualizerReactSourceSection.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/visualizer-panel/VisualizerTransformSection.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/visualizer-panel/VisualizerLedTextSection.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/de.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "956a544b154764f546d9e99c6e47ca58416654b9a1e9a27037e10a3676858ecb",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.bedienung.effekte-post-processing.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Effekte (Post-Processing): Bloom, Bewegungsspuren, Beat-Punch und Onset-Flourishes",
+      "keywords": [
+        "effekte",
+        "post-processing",
+        "postprocessing",
+        "bloom",
+        "glühen",
+        "leuchten",
+        "glow",
+        "bewegungsspuren",
+        "nachziehen",
+        "trails",
+        "beat-punch",
+        "zoom auf beat",
+        "onset",
+        "flourishes",
+        "adaptive qualität",
+        "ruckelt",
+        "bildrate"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app",
+      "content": "Im Fenster „Effekte (Post-Processing)“ der Player-Leiste legen Sie Effekte über den gesamten Visualizer.\n- „Bloom / Glühen“: helle Stellen leuchten. Regler „Stärke“, „Schwelle“ (ab welcher Helligkeit) und „Radius“ (1 bis 32 px).\n- „Bewegungsspuren“: Bewegungen ziehen nach. Regler „Länge“.\n- „Beat-Punch“: Der Visualizer zoomt kurz auf Beats, nicht auf Dauerlautstärke. Einstellbar sind „Quelle“ (Bass, Mitten, Höhen oder Alle), „Stärke“ und „Variation“. Bei Variation 0 bewegt sich alles gleich; höhere Werte lassen Bereiche unterschiedlich stark und leicht versetzt reagieren.\n- „Onset-Flourishes“: Beat-getriggerte Effekte wie Partikel-Burst, Blüten-Pop, Grid-Punch und Orb-Pop.\n- „Adaptive Qualität“ hält die Bildrate stabil.\nJeder Effekt hat einen eigenen Schalter; die Regler erscheinen erst, wenn der Effekt eingeschaltet ist.\nIst „Multi-Layer“ eingeschaltet, kann zusätzlich jede Ebene eigene Effekte bekommen („Effekte dieses Layers“ im Fenster „Multi-Layer“).\nRuckelt die Darstellung, schalten Sie „Adaptive Qualität“ ein oder Effekte wie Bloom und Bewegungsspuren aus.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/sticky-player-bar/EffectsPopover.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/VisualizerEffectsPanel.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/de.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "50d4017a2d84e2319e23370583b29488ca73f3873b2f501af62496f32ce65f5a",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.bedienung.effekte-post-processing.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Effects (post-processing): bloom, motion trails, beat punch and onset flourishes",
+      "keywords": [
+        "effects",
+        "post-processing",
+        "postprocessing",
+        "bloom",
+        "glow",
+        "motion trails",
+        "trails",
+        "beat punch",
+        "zoom on beat",
+        "onset",
+        "flourishes",
+        "adaptive quality",
+        "stutter",
+        "frame rate"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app?lang=en",
+      "content": "In the “Effects (post-processing)” window of the player bar you apply effects to the whole visualizer.\n- “Bloom / Glow”: bright areas glow. Sliders “Strength”, “Threshold” (from which brightness) and “Radius” (1 to 32 px).\n- “Motion trails”: movements leave a trail. Slider “Length”.\n- “Beat punch”: the visualizer zooms briefly on beats, not on sustained loudness. You can set “Source” (Bass, Mid, Treble or All), “Strength” and “Variation”. With variation 0 everything moves as one; higher values make regions react with different strength and a slight offset.\n- “Onset flourishes”: beat-triggered effects such as particle burst, bloom pop, grid punch and orb pop.\n- “Adaptive quality” keeps the frame rate stable.\nEach effect has its own switch; the sliders only appear once the effect is switched on.\nIn Multi-Layer mode each layer can additionally get its own effects (“Effects for this layer” in the “Multi-Layer” window).\nIf the display stutters, switch on “Adaptive quality” or switch off effects such as bloom and motion trails.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/sticky-player-bar/EffectsPopover.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/VisualizerEffectsPanel.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/de.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "a6fb118afa2ee38128473805ac500fd2a789aa4e0dfac50130a370c932921e7d",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.bedienung.video-fenster.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Video-Fenster: eigenes Video hochladen, auf den Canvas legen oder als Hintergrund nutzen",
+      "keywords": [
+        "video",
+        "video hochladen",
+        "video einfügen",
+        "video auf canvas",
+        "video platzieren",
+        "video-hintergrund",
+        "video als hintergrund",
+        "hintergrundvideo",
+        "mp4",
+        "webm",
+        "mov",
+        "video ton",
+        "video stumm",
+        "video wiederholen",
+        "video kein bild",
+        "hevc",
+        "h.265",
+        "codec"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app",
+      "content": "Im Fenster „Video“ der Player-Leiste verwenden Sie eigene Videos.\n1. Klicken Sie auf „Video hochladen“ und wählen Sie eine Datei (MP4, WebM, MOV). Das Video bleibt im Browser und erscheint unter „Videos“.\n2. Verwenden Sie es:\n- „Platzieren“ legt es auf den Canvas. Unter „Platzierung“ wählen Sie vorher „Effekt“ (zum Beispiel „Einblenden“, „Zoom“, „Hüpfen“), „Dauer“ und „Größe“ sowie „Wiederholen“ und „Stumm“.\n- „Als Hintergrund“ macht es zum Video-Hintergrund.\n- „Workspace-Hintergrund“ füllt nur den Arbeitsbereich; dafür muss unter „Canvas-Format“ ein Format gewählt sein.\nUnter „Videos auf Canvas“ steuern Sie platzierte Videos: „Abspielen“ / „Pausieren“, „5 s zurück“ / „5 s vor“, „Lautstärke“, „Wiederholen“, „Stumm“, „Entfernen“ sowie „Alle abspielen“ / „Alle pausieren“. Ein Klick auf den Canvas wählt das oberste Element, Alt+Klick das darunterliegende. „Hinter Visualizer rendern“ legt das Video hinter den Visualizer.\nDer Ton eines nicht stummen Videos wird mit aufgenommen.\nZeigt ein Video nur Ton und kein Bild, kann Ihr Browser den Video-Codec nicht darstellen (oft HEVC/H.265). Speichern Sie es als MP4 (H.264) oder WebM und laden Sie es erneut hoch.\nVideos lassen sich auch an Beat-Markern einblenden.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/sticky-player-bar/VideoPopover.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/VideoPanel.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/video-panel/VideoUploadSection.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/video-panel/VideoPlacementControls.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/video-panel/CanvasVideosList.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/video-panel/BackgroundVideoControls.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/composables/videoPanel/useVideoGallery.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/de.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "3f77d07275c45a68caacf182d2e4297fb42231dade9c5d89d83516cd8f8286cc",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.bedienung.video-fenster.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Video window: upload your own video, place it on the canvas or use it as a background",
+      "keywords": [
+        "video",
+        "upload video",
+        "insert video",
+        "video on canvas",
+        "place video",
+        "video background",
+        "video as background",
+        "background video",
+        "mp4",
+        "webm",
+        "mov",
+        "video sound",
+        "mute video",
+        "loop video",
+        "video no picture",
+        "hevc",
+        "h.265",
+        "codec"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app?lang=en",
+      "content": "In the “Video” window of the player bar you use your own videos.\n1. Click “Upload video” and choose a file (MP4, WebM, MOV). The video stays in the browser and appears under “Videos”.\n2. Use it:\n- “Place” puts it on the canvas. Under “Placement” you first choose the “Effect” (for example “Fade”, “Zoom”, “Bounce”), “Duration” and “Size” as well as “Loop” and “Muted”.\n- “As Background” turns it into the video background.\n- “Workspace Background” fills only the workspace; a format must be selected under “Canvas format” for this.\nUnder “Videos on Canvas” you control placed videos: “Play” / “Pause”, “Back 5 s” / “Forward 5 s”, “Volume”, “Loop”, “Muted”, “Remove” and “Play all” / “Pause all”. Clicking the canvas selects the topmost element, Alt+click the one below. “Render behind visualizer” puts the video behind the visualizer.\nThe sound of a video that is not muted is recorded as well.\nIf a video only plays sound and shows no picture, your browser cannot display the video codec (often HEVC/H.265). Save it as MP4 (H.264) or WebM and upload it again.\nVideos can also be revealed at beat markers.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/sticky-player-bar/VideoPopover.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/VideoPanel.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/video-panel/VideoUploadSection.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/video-panel/VideoPlacementControls.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/video-panel/CanvasVideosList.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/video-panel/BackgroundVideoControls.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/composables/videoPanel/useVideoGallery.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/de.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "844cac576cf4e9351a63ccd5fdbfb24b34a640083e817ad8e61f073ed082ec8d",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.bedienung.screenshot.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Screenshot des Canvas erstellen und als PNG, JPG oder WebP herunterladen",
+      "keywords": [
+        "screenshot",
+        "bildschirmfoto",
+        "standbild",
+        "bild speichern",
+        "einzelbild",
+        "vorschaubild",
+        "thumbnail",
+        "png",
+        "jpg",
+        "jpeg",
+        "webp",
+        "qualität",
+        "herunterladen",
+        "canvas als bild"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app",
+      "content": "Ein Standbild des Canvas speichern Sie im Fenster „Screenshot“ der Player-Leiste.\n1. Klicken Sie auf „Screenshot“.\n2. Wählen Sie unter „Format“ PNG, JPG oder WebP.\n3. Bei JPG und WebP stellen Sie die „Qualität“ ein (10 bis 100 %, voreingestellt 90 %; „Klein“ bis „Beste“). PNG ist verlustfrei und unterstützt Transparenz.\n4. Klicken Sie auf „Screenshot aufnehmen“.\n5. Unter „Vorschau“ sehen Sie das Bild mit Dateiname, Größe und Abmessungen. Ein Doppelklick zeigt es groß. „Herunterladen“ speichert die Datei.\nDer Dateiname hat die Form „screenshot_BREITExHÖHE_Zeitstempel“ mit der Endung des Formats.\nDer Screenshot zeigt den aktuellen Inhalt des Canvas. Pausieren Sie die Musik an der gewünschten Stelle, wenn Sie einen bestimmten Moment festhalten möchten.\nTipp: PNG für verlustfreie Qualität, JPG oder WebP für kleinere Dateien.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/sticky-player-bar/ScreenshotPopover.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/ScreenshotPanel.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/composables/screenshot/useCanvasScreenshot.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/de.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "a4fb09f0206342eaf44dab6eb39b0d8e5450cd8d23d2b2a820f6dde9a92c42e0",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.bedienung.screenshot.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Take a screenshot of the canvas and download it as PNG, JPG or WebP",
+      "keywords": [
+        "screenshot",
+        "still image",
+        "save image",
+        "single frame",
+        "thumbnail",
+        "preview image",
+        "png",
+        "jpg",
+        "jpeg",
+        "webp",
+        "quality",
+        "download",
+        "canvas as image"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app?lang=en",
+      "content": "You save a still image of the canvas in the “Screenshot” window of the player bar.\n1. Click “Screenshot”.\n2. Under “Format” choose PNG, JPG or WebP.\n3. For JPG and WebP set the “Quality” (10 to 100 %, default 90 %; “Small” to “Best”). PNG is lossless and supports transparency.\n4. Click “Take Screenshot”.\n5. Under “Preview” you see the image with file name, size and dimensions. A double-click shows it large. “Download” saves the file.\nThe file name has the form “screenshot_WIDTHxHEIGHT_timestamp” with the extension of the format.\nThe screenshot shows the current content of the canvas. Pause the music at the position you want if you would like to capture a particular moment.\nTip: PNG for lossless quality, JPG or WebP for smaller files.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/sticky-player-bar/ScreenshotPopover.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/ScreenshotPanel.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/composables/screenshot/useCanvasScreenshot.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/de.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "8f4bfce1b162f9029d59cfb76f5fa901f0723b4ebddba490782712adb98271a6",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.bedienung.projekt-speichern.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Projekt speichern und später wieder öffnen (Projekt-Datei .vzproj)",
+      "keywords": [
+        "projekt",
+        "projekt speichern",
+        "projekt öffnen",
+        "projekt laden",
+        "projektdatei",
+        "projekt-datei",
+        "vzproj",
+        "weiterarbeiten",
+        "später weitermachen",
+        "arbeit sichern",
+        "zwischenspeichern",
+        "backup",
+        "anderer computer",
+        "projektname"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app",
+      "content": "Ihre Arbeit sichern Sie im Fenster „Projekt speichern & öffnen“ der Player-Leiste (rechts, vor dem Aufnahme-Knopf).\nSpeichern:\n1. Geben Sie einen „Projektname“ ein.\n2. Klicken Sie unter „Als Datei“ auf „Projekt-Datei speichern“. Sie erhalten eine Datei mit der Endung .vzproj.\nDie Datei enthält Bilder, Videos, Audio, Texte, Formen, Marker und alle Einstellungen. Sie können sie aufbewahren oder auf einem anderen Gerät öffnen.\nÖffnen:\n1. Klicken Sie auf „Projekt-Datei öffnen“ und wählen Sie die .vzproj-Datei.\n2. Bestätigen Sie „Projekt öffnen?“ mit „Fortfahren“. Das aktuelle Projekt wird ersetzt; nicht gespeicherte Änderungen gehen verloren.\nMeldungen: „Projekt gespeichert“ und „Projekt geladen“ bestätigen den Vorgang. „… Medien waren nicht mehr lesbar und fehlen im Projekt“ bedeutet, dass einzelne Bilder, Videos oder Audiodateien beim Speichern nicht mehr gelesen werden konnten; laden Sie diese erneut und speichern Sie noch einmal.\nDer Bereich „Auf dem Server“ verlangt ein Passwort und ist dem Betreiber vorbehalten. Als Besucher speichern Sie über „Als Datei“; dabei entsteht die Datei auf Ihrem Gerät.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/sticky-player-bar/ProjectPopover.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/composables/useProject.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/composables/useProjectSetup.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/project/projectArchive.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/de.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "14339eb3b9d131ff2d712ed494de6dab125d7b6589f1fdc29891697c855643d5",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.bedienung.projekt-speichern.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Save a project and open it again later (project file .vzproj)",
+      "keywords": [
+        "project",
+        "save project",
+        "open project",
+        "load project",
+        "project file",
+        "vzproj",
+        "continue working",
+        "continue later",
+        "save my work",
+        "backup",
+        "another computer",
+        "project name"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app?lang=en",
+      "content": "You save your work in the “Save & open project” window of the player bar (on the right, before the record button).\nSave:\n1. Enter a “Project name”.\n2. Under “As a file”, click “Save project file”. You get a file with the extension .vzproj.\nThe file contains images, videos, audio, texts, shapes, markers and all settings. You can keep it or open it on another device.\nOpen:\n1. Click “Open project file” and choose the .vzproj file.\n2. Confirm “Open project?” with “Continue”. The current project is replaced; unsaved changes are lost.\nMessages: “Project saved” and “Project loaded” confirm the action. “… media files could no longer be read and are missing from the project” means that single images, videos or audio files could no longer be read while saving; load them again and save once more.\nThe “On the server” area requires a password and is reserved for the operator. As a visitor you save via “As a file”; the file is created on your device.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/sticky-player-bar/ProjectPopover.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/composables/useProject.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/composables/useProjectSetup.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/project/projectArchive.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/de.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "088664a171769f16f4f6e982399e62d19ae03677f616c02850f65fd3c4ffb875",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.bedienung.aufnahme-export.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Aufnahme & Export: Video aufnehmen mit Vorbereiten, Start und Stop, Qualität und Bildrate",
+      "keywords": [
+        "aufnahme",
+        "aufnehmen",
+        "recorder",
+        "export",
+        "video exportieren",
+        "video speichern",
+        "roter punkt",
+        "vorbereiten",
+        "start",
+        "stop",
+        "pause",
+        "fortsetzen",
+        "video-qualität",
+        "bildrate",
+        "30 fps",
+        "60 fps",
+        "webm",
+        "mp4",
+        "gif",
+        "offline-export",
+        "offline exportieren",
+        "hq",
+        "mikrofon zuschalten",
+        "dateiname"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app",
+      "content": "Ihr Video nehmen Sie im Fenster „Aufnahme & Export“ auf. Der Knopf ist der rote Punkt ganz rechts in der Player-Leiste; während der Aufnahme pulsiert der Knopf und zeigt einen kleinen zusätzlichen Punkt.\nAblauf:\n1. Wählen Sie „Video-Qualität“ (Low, Med, High, V.High, Ultra, 4K, 4K+ oder Max; voreingestellt High) und „Aufnahme-Bildrate“ (30 fps als empfohlener Standard oder 60 fps für flüssigere Bewegung auf moderner Hardware).\n2. Klicken Sie auf „Vorbereiten“. Der Status wechselt von „BEREIT“ auf „VORBEREITET“.\n3. Klicken Sie auf „Start“ und spielen Sie die Musik ab. Mit „Pause“ und „Fortsetzen“ unterbrechen Sie.\n4. Klicken Sie auf „Stop“.\nDanach steht die Aufnahme als „WebM Download“ bereit. Ist „Auto-Konvertierung nach Aufnahme“ an und der Server erreichbar, wird zusätzlich eine MP4 erstellt („MP4 Download“); sonst klicken Sie auf „Zu MP4 konvertieren“. Für die MP4 wählen Sie unter „MP4 Konvertierung“ Preview, Medium, Social, High oder Highest. Optional: „GIF Export“ und „HQ Frame Export“.\nBeim Speichern legen Sie den Dateinamen fest; die Endung wird ergänzt.\n„Offline exportieren“ rendert den aktuellen Track Bild für Bild als MP4, ohne Live-Aufnahme. Lassen Sie die Seite dabei offen; der Ton bleibt währenddessen stumm. Das funktioniert in Chrome und Edge.\nWährend der Aufnahme können Sie mit „Mikrofon zuschalten“ Ihre Stimme dazunehmen.\n„Zurücksetzen“ verwirft die Vorbereitung.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/sticky-player-bar/RecorderPopover.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/RecorderPanel.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/recorder/RecorderTransportControls.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/recorder/RecorderSettingsPanel.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/recorder/RecorderOfflineExport.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/recorder/RecorderMicSource.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/composables/recorder/useRecorderSettings.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/composables/recorder/useRecorderActions.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/de.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "1822d433e36f356e619a662baee308185dfb1c117f11f8a0c470048997a29e92",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.bedienung.aufnahme-export.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Recording & export: record a video with Prepare, Start and Stop, quality and frame rate",
+      "keywords": [
+        "recording",
+        "record",
+        "recorder",
+        "export",
+        "export video",
+        "save video",
+        "red dot",
+        "prepare",
+        "start",
+        "stop",
+        "pause",
+        "resume",
+        "video quality",
+        "frame rate",
+        "30 fps",
+        "60 fps",
+        "webm",
+        "mp4",
+        "gif",
+        "offline export",
+        "export offline",
+        "hq",
+        "add microphone",
+        "file name"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app?lang=en",
+      "content": "You record your video in the “Recording & export” window. The button is the red dot on the far right of the player bar; while recording the button pulses and shows a small extra dot.\nSteps:\n1. Choose “Video Quality” (Low, Med, High, V.High, Ultra, 4K, 4K+ or Max; default High) and “Recording Frame Rate” (30 fps as the recommended default or 60 fps for smoother motion on modern hardware).\n2. Click “Prepare”. The status changes from “IDLE” to “READY”.\n3. Click “Start” and play the music. Use “Pause” and “Resume” to interrupt.\n4. Click “Stop”.\nThe recording is then available as “WebM Download”. If “Auto-convert after recording” is on and the server is reachable, an MP4 is created as well (“MP4 Download”); otherwise click “Convert to MP4”. For the MP4, choose Preview, Medium, Social, High or Highest under “MP4 Conversion”. Optional: “GIF Export” and “HQ Frame Export”.\nWhen saving you set the file name; the extension is added.\n“Export offline” renders the current track frame by frame as MP4, without live recording. Keep the page open; the sound stays muted meanwhile. This works in Chrome and Edge.\nWhile recording you can add your voice with “Add microphone”.\n“Reset” discards the preparation.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/sticky-player-bar/RecorderPopover.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/RecorderPanel.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/recorder/RecorderTransportControls.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/recorder/RecorderSettingsPanel.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/recorder/RecorderOfflineExport.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/recorder/RecorderMicSource.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/composables/recorder/useRecorderSettings.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/composables/recorder/useRecorderActions.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/de.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "32f89cb19e2bd0496caf201704ade372a2d3a8c2ba64d4ddf35715fdd436a7ae",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.fehler.player-leiste-probleme.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "Player-Leiste: häufige Probleme und Lösungen",
+      "keywords": [
+        "knopf grau",
+        "knöpfe grau",
+        "play geht nicht",
+        "play funktioniert nicht",
+        "nicht klickbar",
+        "ausgegraut",
+        "fenster verschwunden",
+        "fenster weg",
+        "fenster geht nicht zu",
+        "knopf bleibt markiert",
+        "bleibt golden",
+        "kein ton",
+        "nichts zu hören",
+        "spielt nicht weiter",
+        "nächster track startet nicht",
+        "fenster zu groß",
+        "fenster zu klein",
+        "problem",
+        "fehler"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app",
+      "content": "Die häufigsten Fragen zur Player-Leiste:\n- Play, Stop, Zurück und Vorwärts sind grau: Es ist kein Track geladen („Kein Track geladen“). Laden Sie rechts unter „Audiodateien“ eine Datei oder fügen Sie in der „Playlist“ mit „Stille hinzufügen“ einen stillen Track ein.\n- Ein Fenster ist verschwunden: Sie haben daneben geklickt. Die Funktion ist weiter aktiv; ein Klick auf den hervorgehobenen Knopf zeigt das Fenster wieder.\n- Ein Knopf bleibt hervorgehoben: Die Funktion ist aktiv, ihr Fenster nur ausgeblendet. Zum Abschalten den Knopf doppelklicken oder das Fenster öffnen und oben rechts auf das X klicken.\n- Nach dem Track ist Schluss: Der Wiedergabemodus steht auf „Kein Autoplay“. Klicken Sie den Knopf neben „Vorwärts“, bis „Playlist (einmal)“, „Playlist wiederholen“ oder „Zufällige Reihenfolge“ gewählt ist.\n- Kein Ton: Ist der Lautsprecher in der Leiste durchgestrichen, heben Sie die Stummschaltung mit Umschalt+M auf, und prüfen Sie in „Lautstärke & EQ“ die Lautstärke.\n- Pfeil links / rechts wechselt den Track nicht: Auf dem Canvas ist ein Objekt ausgewählt, dann verschieben die Pfeile das Objekt. Heben Sie die Auswahl mit Esc auf.\n- „Rückgängig“ ist grau: Es gibt keinen Schritt mehr zum Zurücknehmen.\n- Ein Fenster ist zu groß oder zu klein: An den Rändern ziehen; ein Doppelklick auf den Rand stellt die Standardgröße wieder her.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/sticky-player-bar/PlayerBarControls.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/composables/usePlayerPopover.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/directives/popoverDrag.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/sticky-player-bar/VolumeEqPopover.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/stores/playerStore.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/de.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "af9b736411ea3acfd086e6dd0d593001efd0e65a3686adbf0be9f5cca2c66a8d",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.fehler.player-leiste-probleme.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "Player bar: common problems and solutions",
+      "keywords": [
+        "button grey",
+        "buttons grey",
+        "play does not work",
+        "not clickable",
+        "greyed out",
+        "window disappeared",
+        "window gone",
+        "window will not close",
+        "button stays highlighted",
+        "stays gold",
+        "no sound",
+        "cannot hear anything",
+        "does not continue",
+        "next track does not start",
+        "window too big",
+        "window too small",
+        "problem",
+        "error"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app?lang=en",
+      "content": "The most common questions about the player bar:\n- Play, Stop, Previous and Next are grey: no track is loaded (“No track loaded”). Load a file on the right under “Audio Files” or add a silent track in the “Playlist” with “Add silence”.\n- A window has disappeared: you clicked next to it. The function is still active; clicking the highlighted button shows the window again.\n- A button stays highlighted: the function is active and its window is only hidden. To switch it off, double-click the button or open the window and click the X at the top right.\n- Playback stops after the track: the play mode is set to “No autoplay”. Click the button next to “Next” until “Playlist (once)”, “Repeat all” or “Shuffle” is selected.\n- No sound: if the speaker in the bar is crossed out, unmute with Shift+M, and check the volume in “Volume & EQ”.\n- Left / right arrow does not change the track: an object is selected on the canvas, so the arrows move the object. Clear the selection with Esc.\n- “Undo” is grey: there is no further step to take back.\n- A window is too big or too small: drag the edges; double-clicking the edge restores the default size.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/sticky-player-bar/PlayerBarControls.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/composables/usePlayerPopover.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/directives/popoverDrag.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/components/sticky-player-bar/VolumeEqPopover.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/stores/playerStore.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/de.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "718419a",
+          "path": "src/lib/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "2f20f7906ee4944c2cef227afceafa217e8013b712c2a73d39c9ef04748e2e97",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     }
   ]
 }
