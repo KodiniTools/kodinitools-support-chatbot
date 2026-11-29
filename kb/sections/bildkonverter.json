@@ -37,7 +37,7 @@
       ],
       "approved": {
         "hash": "ca6ebc16acc7ae47a4c0fca2acb71e219f988ab5b907bc66254cf348c4ddafdb",
-        "date": "2026-11-28",
+        "date": "2026-11-29",
         "by": "kodini"
       }
     },
@@ -76,7 +76,7 @@
       ],
       "approved": {
         "hash": "02ec85ff5d474c4ddbeaa23ffc317dc98392865428c40d156039fc26392012af",
-        "date": "2026-11-28",
+        "date": "2026-11-29",
         "by": "kodini"
       }
     },
@@ -85,7 +85,7 @@
       "tool_id": "bildkonverter",
       "lang": "de",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Bildkonverter: Welche Formate werden hochgeladen?",
       "keywords": [
         "avif",
@@ -130,14 +130,19 @@
           "path": "src/i18n/de.ts",
           "lines": "250-258"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "0623ae94b78bad001aa4a454b2934c370bd2c772767dcbe6f421aa65ca0dae05",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bildkonverter.technik.verarbeitung.en",
       "tool_id": "bildkonverter",
       "lang": "en",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Image Converter: which formats are uploaded?",
       "keywords": [
         "avif",
@@ -182,7 +187,12 @@
           "path": "src/i18n/de.ts",
           "lines": "250-258"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "52913bff8912ebf62a4ee7e5b97e65bb6607490d3acb9815ceb32378bdea65b4",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     }
   ]
 }
