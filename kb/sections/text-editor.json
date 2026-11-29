@@ -6,7 +6,7 @@
       "tool_id": "text-editor",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Texte im Texteditor öffnen, speichern und exportieren",
       "keywords": [
         "öffnen",
@@ -51,14 +51,19 @@
           "commit": "2f35722ea3",
           "path": "src/i18n/messages.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "242170a0d689d91100ded8cdc8b9214dae76978788b1252b4340f3aa2f68a28b",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "text-editor.bedienung.speichern.en",
       "tool_id": "text-editor",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Open, save and export texts in the Text Editor",
       "keywords": [
         "open",
@@ -103,7 +108,12 @@
           "commit": "2f35722ea3",
           "path": "src/i18n/messages.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "1d9dc57dd8a416679b0ddca8d54e822fc467ed3ef7a9daba445165b70a2a0621",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "text-editor.technik.speicherort.de",
