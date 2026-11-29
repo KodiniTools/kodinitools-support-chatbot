@@ -66,10 +66,10 @@ Erwartet wird `{"ok":true,"kb":"…"}`. Bei einem Fehler zeigt `pm2 logs kodini-
 
 ```bash
 mkdir -p /var/www/kodinitools.com/chat-widget
-cp widget/kodini-chat.js widget/test.html /var/www/kodinitools.com/chat-widget/
+cp widget/kodini-chat.js widget/test.html widget/test-dock.html /var/www/kodinitools.com/chat-widget/
 ```
 
-`test.html` ist eine nicht verlinkte Testseite (`noindex`): `https://kodinitools.com/chat-widget/test.html`.
+`test.html` ist eine nicht verlinkte Testseite (`noindex`): `https://kodinitools.com/chat-widget/test.html`. `test-dock.html` prüft die Kollisionsvermeidung mit einer festen Leiste unten.
 
 ## 5. NGINX
 
@@ -118,7 +118,7 @@ git pull
 npm ci
 npm run kb:export -- --out out/kb.new.sqlite && mv out/kb.new.sqlite out/kb.sqlite
 pm2 reload kodini-chat
-cp widget/kodini-chat.js widget/test.html /var/www/kodinitools.com/chat-widget/
+cp widget/kodini-chat.js widget/test.html widget/test-dock.html /var/www/kodinitools.com/chat-widget/
 ```
 
 Bricht `git pull` wegen lokaler Änderungen an `deploy/nginx-chat-api.conf` ab (die Datei wurde bei der Ersteinrichtung auf dem Server von Hand angepasst), setzt dieser Befehl sie auf den Repository-Stand zurück. Danach `git pull` wiederholen:

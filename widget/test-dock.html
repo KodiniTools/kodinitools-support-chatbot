@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="de" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex,nofollow" />
+    <title>Kodini Test – feste Leiste</title>
+    <style>
+      body {
+        margin: 0;
+        min-height: 200vh;
+        background: #0a1324;
+        color: #f2eee2;
+        font:
+          16px Arial,
+          sans-serif;
+        padding: 2rem;
+      }
+      .bar {
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        height: 96px;
+        background: #111d33;
+        border-top: 1px solid #223553;
+        display: flex;
+        align-items: flex-end;
+        justify-content: flex-end;
+        gap: 8px;
+        padding: 12px 16px;
+        box-sizing: border-box;
+      }
+      .bar button {
+        width: 36px;
+        height: 36px;
+        border-radius: 10px;
+        border: 1px solid #223553;
+        background: #182741;
+        color: #f2eee2;
+      }
+      .help {
+        position: fixed;
+        right: 24px;
+        bottom: 120px;
+        width: 52px;
+        height: 52px;
+        border-radius: 50%;
+        border: 0;
+        background: #8f6320;
+        color: #fff;
+        font-size: 22px;
+      }
+      body.nobar .bar,
+      body.nohelp .help {
+        display: none;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Kodini Test: feste Leiste unten</h1>
+    <p>
+      Nicht verlinkte Testseite. „Kodini fragen“ muss über der Leiste und über dem runden Knopf
+      liegen und darf keinen der Knöpfe der Leiste verdecken.
+    </p>
+    <p>
+      <button type="button" onclick="document.body.classList.toggle('nobar')">Leiste an/aus</button>
+      <button type="button" onclick="document.body.classList.toggle('nohelp')">
+        Runder Knopf an/aus
+      </button>
+    </p>
+    <div class="bar" aria-label="Player-Leiste">
+      <button>1</button><button>2</button><button>3</button><button>4</button><button>5</button
+      ><button>6</button><button>7</button><button>8</button>
+    </div>
+    <button class="help" type="button" aria-label="Hilfe">?</button>
+    <script
+      src="/chat-widget/kodini-chat.js"
+      data-api="/chat-api"
+      data-tool="visualizer"
+      defer
+    ></script>
+  </body>
+</html>

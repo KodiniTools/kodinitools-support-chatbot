@@ -8,6 +8,13 @@
  * data-tool  tool_id der Seite (leer = Startseite); „auto“ nimmt den ersten Teil des Pfads
  *            (/videokonverter/ → videokonverter), der Server ordnet ihn dem Tool zu
  * data-lang  de | en (Standard: Sprachumschalter der Seite, sonst ?lang=en, sonst <html lang>, sonst de)
+ * data-avoid CSS-Selektor für Elemente, über denen der Knopf immer liegen soll (zusätzlich zur
+ *            automatischen Erkennung), oder „off“, um die automatische Erkennung abzuschalten
+ * data-bottom fester Abstand zum unteren Rand in px (schaltet die automatische Erkennung ab)
+ *
+ * Kollisionsvermeidung: Feste oder klebende Leisten und Knöpfe der Seite (z. B. eine Player-Leiste
+ * am unteren Rand) werden erkannt; der Knopf rückt darüber. Geprüft wird beim Laden, bei Größen-
+ * änderung, beim Scrollen, bei DOM-Änderungen und alle 1,5 s, solange der Tab sichtbar ist.
  *
  * Das Widget läuft im Shadow DOM, damit Stile der Tools und des Widgets sich nicht beeinflussen.
  * Der Verlauf liegt nur in sessionStorage dieses Tabs. Es werden keine Cookies gesetzt.
@@ -205,6 +212,93 @@
     };
   }
 
+  // ---------- Kollisionsvermeidung ----------
+
+  var GAP = 12; // Abstand zwischen Knopf und erkannter Leiste
+  var BASE = 20; // Grundabstand zum Rand (wie im CSS)
+
+  /**
+   * Liefert das feste/klebende Element, zu dem `el` gehört (sich selbst oder einen Vorfahren),
+   * oder null. Live-Regionen (Toasts, Meldungen) werden ignoriert, damit der Knopf nicht springt.
+   */
+  function dockOf(el, env) {
+    for (var n = el; n && n.nodeType === 1; n = n.parentElement) {
+      if (n === env.doc.documentElement || n === env.doc.body) return null;
+      if (n.getAttribute) {
+        var role = n.getAttribute('role');
+        if (n.hasAttribute('aria-live') || role === 'alert' || role === 'status') return null;
+      }
+      var pos = env.style(n).position;
+      if (pos === 'fixed' || pos === 'sticky') return n;
+    }
+    return null;
+  }
+
+  /**
+   * Berechnet, um wie viele px der Knopf über den Grundabstand angehoben werden muss, damit er
+   * keine festen oder klebenden Elemente der Seite verdeckt.
+   *
+   * env: { doc, vw, vh, w, h, self, style(el), rect(el), hit(x, y) -> Element[], extra: Element[] }
+   *   w/h = Größe des Knopfs; self = eigenes Element (wird übersprungen).
+   * Ergebnis: 0 … 60 % der Fensterhöhe, ganzzahlig.
+   */
+  function computeLift(env) {
+    var max = Math.round(env.vh * 0.6);
+    var lift = 0;
+    var seen = [];
+    function consider(dock) {
+      if (!dock || dock === env.self || seen.indexOf(dock) >= 0) return 0;
+      seen.push(dock);
+      var r = env.rect(dock);
+      // Vollflächige Ebenen (Dialoge, Overlays) und unsichtbare Elemente nicht ausweichen.
+      if (r.width <= 0 || r.height <= 0 || r.height > env.vh * 0.5) return 0;
+      if (r.bottom <= 0 || r.top >= env.vh) return 0;
+      return Math.ceil(env.vh - r.top + GAP - BASE);
+    }
+    function grid(a, b) {
+      var n = Math.max(1, Math.ceil((b - a) / 16));
+      var out = [];
+      for (var k = 0; k <= n; k++) out.push(a + ((b - a) * k) / n);
+      return out;
+    }
+    function boxHits(l) {
+      var right = env.vw - BASE;
+      var left = right - env.w;
+      var bottom = env.vh - BASE - l;
+      var top = bottom - env.h;
+      // Raster mit höchstens 16 px Abstand, damit auch kleine runde Knöpfe getroffen werden.
+      var xs = grid(left + 2, right - 2);
+      var ys = grid(top + 2, bottom - 2);
+      if (l === 0) ys.push(env.vh - 2);
+      var need = 0;
+      xs.forEach(function (x) {
+        ys.forEach(function (y) {
+          if (x < 0 || y < 0 || x >= env.vw || y >= env.vh) return;
+          (env.hit(x, y) || []).forEach(function (el) {
+            if (el === env.self || (env.self && env.self.contains && env.self.contains(el))) return;
+            need = Math.max(need, consider(dockOf(el, env)));
+          });
+        });
+      });
+      return need;
+    }
+    // Ausdrücklich genannte Elemente: nur, wenn sie horizontal mit dem Knopf überlappen.
+    (env.extra || []).forEach(function (el) {
+      var r = env.rect(el);
+      if (r.right > env.vw - BASE - env.w && r.left < env.vw - BASE) {
+        var need = consider(el);
+        if (need > lift) lift = need;
+      }
+    });
+    // Schrittweise: über die erste Leiste, dann prüfen, ob dort ein weiterer Knopf sitzt.
+    for (var i = 0; i < 4; i++) {
+      var next = boxHits(lift);
+      if (next <= lift) break;
+      lift = next;
+    }
+    return Math.max(0, Math.min(lift, max));
+  }
+
   // ---------- Speicher (nur dieser Tab) ----------
 
   function load() {
@@ -231,9 +325,10 @@
   var CSS = [
     ':host{--bg:#0a1324;--card:#111d33;--s2:#182741;--s3:#1f3050;--line:#223553;--fg:#f2eee2;--fg2:#a7b3c4;--gold:#d4a257;--link:#6aaef5;--ok:#5fcf8a;--err:#ef6b6b;',
     '--grad:linear-gradient(180deg,#9c6c26 0%,#7a5218 45%,#4a2f0a 100%);--grad-h:linear-gradient(180deg,#8c5f1f 0%,#6a4614 45%,#402908 100%);--glow:rgba(212,162,87,.35);--soft:rgba(212,162,87,.14);--shadow:0 20px 50px rgba(0,0,0,.45);',
-    'all:initial;position:fixed;z-index:2147483000;right:calc(20px + env(safe-area-inset-right,0px));bottom:calc(20px + env(safe-area-inset-bottom,0px));font-family:Supreme,Arial,"Helvetica Neue",Helvetica,sans-serif;font-weight:400;font-size:15px;line-height:1.5;color:var(--fg)}',
+    'all:initial;position:fixed;z-index:2147483000;right:calc(20px + env(safe-area-inset-right,0px));bottom:calc(20px + var(--kc-lift,0px) + env(safe-area-inset-bottom,0px));font-family:Supreme,Arial,"Helvetica Neue",Helvetica,sans-serif;font-weight:400;font-size:15px;line-height:1.5;color:var(--fg)}',
     ':host([theme=light]){--bg:#f6f5f1;--card:#fff;--s2:#f0eee8;--s3:#e8e5dd;--line:#e2dfd7;--fg:#14213a;--fg2:#3f4a60;--gold:#c9984d;--link:#0f5aa8;--ok:#177a42;--err:#c93c3c;--glow:rgba(201,152,77,.35);--soft:rgba(201,152,77,.16);--shadow:0 18px 48px rgba(20,33,58,.12)}',
     ':host([placement=absolute]){position:absolute}',
+    '@media (prefers-reduced-motion:no-preference){:host{transition:bottom .2s ease}}',
     '*{box-sizing:border-box}',
     'button,textarea{font:inherit;color:inherit}',
     ':focus-visible{outline:2px solid var(--gold);outline-offset:3px}',
@@ -242,7 +337,7 @@
     '.launch svg{width:22px;height:22px}',
     ':host([compact]) .launch{width:56px;height:56px;padding:0;justify-content:center}',
     ':host([compact]) .launch span{display:none}',
-    '.panel{position:absolute;right:0;bottom:0;width:min(400px,calc(100vw - 40px));height:min(620px,calc(100vh - 40px));display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);overflow:hidden}',
+    '.panel{position:absolute;right:0;bottom:0;width:min(400px,calc(100vw - 40px));height:min(620px,calc(100vh - 40px - var(--kc-lift,0px)));display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);overflow:hidden}',
     ':host([placement=absolute]) .panel{width:min(400px,calc(var(--cw,400px) - 40px));height:min(620px,calc(var(--ch,620px) - 40px))}',
     ':host([compact]) .panel{position:fixed;inset:0;width:auto;height:auto;border-radius:0;border:0;padding:env(safe-area-inset-top,0px) env(safe-area-inset-right,0px) env(safe-area-inset-bottom,0px) env(safe-area-inset-left,0px)}',
     ':host([compact][placement=absolute]) .panel{position:absolute;inset:calc(-1 * var(--ch,0px) + 20px) -20px -20px calc(-1 * var(--cw,0px) + 20px)}',
@@ -314,8 +409,10 @@
     this.syncTheme();
     this.render();
     this.measure();
+    this.setupAvoid();
     this._onResize = function () {
       self.measure();
+      self.scheduleAvoid();
     };
     window.addEventListener('resize', this._onResize);
     if (window.ResizeObserver && this.parentElement) {
@@ -355,6 +452,7 @@
     if (this._mo) this._mo.disconnect();
     if (this._lo) this._lo.disconnect();
     window.removeEventListener('locale-changed', this._onLocale);
+    if (this._avoidOff) this._avoidOff();
     if (this.busy) this.busy.abort();
   };
 
@@ -396,6 +494,97 @@
       this.style.setProperty('--ch', this.parentElement.clientHeight + 'px');
     }
     this.toggleAttribute('compact', w < 600);
+  };
+
+  /** Startet die automatische Kollisionsvermeidung (siehe computeLift). */
+  KodiniChat.prototype.setupAvoid = function () {
+    var self = this;
+    var bottom = parseFloat(this.getAttribute('bottom'));
+    if (!isNaN(bottom) && bottom >= 0) {
+      this.style.setProperty('--kc-lift', Math.round(bottom - BASE) + 'px');
+      return;
+    }
+    if (this.getAttribute('avoid') === 'off' || this.getAttribute('placement') === 'absolute')
+      return;
+    if (typeof document.elementsFromPoint !== 'function') return;
+    var onScroll = function () {
+      self.scheduleAvoid();
+    };
+    window.addEventListener('scroll', onScroll, { passive: true, capture: true });
+    var mo = new MutationObserver(onScroll);
+    // Nur Einfügen/Entfernen von Knoten beobachten; Stiländerungen deckt der Takt unten ab.
+    mo.observe(document.body, { childList: true, subtree: true });
+    var timer = setInterval(function () {
+      if (!document.hidden) self.scheduleAvoid();
+    }, 1500);
+    if (document.readyState !== 'complete')
+      window.addEventListener('load', onScroll, { once: true });
+    this._avoidOff = function () {
+      window.removeEventListener('scroll', onScroll, { capture: true });
+      mo.disconnect();
+      clearInterval(timer);
+      if (self._avoidFrame) cancelAnimationFrame(self._avoidFrame);
+      if (self._avoidWait) clearTimeout(self._avoidWait);
+    };
+    this.scheduleAvoid();
+  };
+
+  KodiniChat.prototype.scheduleAvoid = function () {
+    var self = this;
+    if (!this._avoidOff || this._avoidFrame || this._avoidWait) return;
+    // Höchstens alle 200 ms messen, damit belebte Seiten nicht ausgebremst werden.
+    var wait = Math.max(0, 200 - (Date.now() - (this._avoidAt || 0)));
+    this._avoidWait = setTimeout(function () {
+      self._avoidWait = 0;
+      self._avoidFrame = requestAnimationFrame(function () {
+        self._avoidFrame = 0;
+        self._avoidAt = Date.now();
+        self.avoid();
+      });
+    }, wait);
+  };
+
+  KodiniChat.prototype.avoid = function () {
+    var self = this;
+    var btn = this.$('.launch');
+    var b = btn ? btn.getBoundingClientRect() : null;
+    var extra = [];
+    var sel = this.getAttribute('avoid');
+    if (sel) {
+      try {
+        extra = Array.prototype.slice.call(document.querySelectorAll(sel));
+      } catch {
+        /* ungültiger Selektor: nur automatische Erkennung */
+      }
+    }
+    var lift = computeLift({
+      doc: document,
+      vw: document.documentElement.clientWidth || window.innerWidth,
+      vh: window.innerHeight,
+      // Bei offenem Fenster die Knopfgröße aus dem letzten geschlossenen Zustand verwenden.
+      w: b && b.width ? b.width : this._btnW || 56,
+      h: b && b.height ? b.height : this._btnH || 56,
+      self: this,
+      extra: extra,
+      style: function (el) {
+        return getComputedStyle(el);
+      },
+      rect: function (el) {
+        return el.getBoundingClientRect();
+      },
+      hit: function (x, y) {
+        return document.elementsFromPoint(x, y);
+      },
+    });
+    if (b && b.width) {
+      this._btnW = b.width;
+      this._btnH = b.height;
+    }
+    if (lift !== this._lift) {
+      this._lift = lift;
+      self.style.setProperty('--kc-lift', lift + 'px');
+      this.toggleAttribute('lifted', lift > 0);
+    }
   };
 
   KodiniChat.prototype.render = function () {
@@ -722,11 +911,19 @@
         el.setAttribute('tool', script.getAttribute('data-tool'));
       if (script.getAttribute('data-lang'))
         el.setAttribute('lang', script.getAttribute('data-lang'));
+      ['avoid', 'bottom'].forEach(function (k) {
+        if (script.hasAttribute('data-' + k)) el.setAttribute(k, script.getAttribute('data-' + k));
+      });
       document.body.appendChild(el);
     };
     if (document.body) mount();
     else document.addEventListener('DOMContentLoaded', mount);
   }
 
-  window.KodiniChat = { renderMarkdown: renderMarkdown, pathTool: pathTool, version: '1' };
+  window.KodiniChat = {
+    renderMarkdown: renderMarkdown,
+    pathTool: pathTool,
+    computeLift: computeLift,
+    version: '2',
+  };
 })();
