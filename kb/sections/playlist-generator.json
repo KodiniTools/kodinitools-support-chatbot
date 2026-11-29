@@ -6,7 +6,7 @@
       "tool_id": "playlist-generator",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Eine Wiedergabeliste (zum Beispiel M3U) erstellen",
       "keywords": [
         "wiedergabeliste",
@@ -48,14 +48,19 @@
           "commit": "5db5330",
           "path": "src/stores/playlist.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "2fabec74b8ff0b62633a0608b4ea0d7bdefee34095f2307745ff77266253d540",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "playlist-generator.bedienung.erstellen.en",
       "tool_id": "playlist-generator",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Create a playlist (for example M3U)",
       "keywords": [
         "playlist",
@@ -96,7 +101,12 @@
           "commit": "5db5330",
           "path": "src/stores/playlist.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "3f333152efc16177776f383b8f9a8cf5bd350f84c87cbdf98c08dd292f416db4",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "playlist-generator.technik.formate.de",
