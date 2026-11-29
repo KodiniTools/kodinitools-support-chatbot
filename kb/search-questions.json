@@ -94,6 +94,16 @@
     { "q": "Mein Bild reagiert nicht auf die Musik", "lang": "de", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.fehler.bild-audio-probleme.de" },
     { "q": "How do I make an image react to the music?", "lang": "en", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.bild-audio-reaktiv.en" },
     { "q": "Which audio reactive effects are there for images?", "lang": "en", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.bild-audio-effekte.en" },
-    { "q": "My image does not react to the music", "lang": "en", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.fehler.bild-audio-probleme.en" }
+    { "q": "My image does not react to the music", "lang": "en", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.fehler.bild-audio-probleme.en" },
+    { "q": "Wie lasse ich einen Text auf die Musik reagieren?", "lang": "de", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.text-audio-reaktiv.de" },
+    { "q": "Welche Audio-Reaktiv-Effekte gibt es für Texte?", "lang": "de", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.text-audio-effekte.de" },
+    { "q": "Was bedeuten Schwellenwert, Attack und Release beim Text?", "lang": "de", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.text-audio-feinabstimmung.de" },
+    { "q": "Wie übertrage ich die Audio-Reaktiv-Einstellungen eines Textes auf andere Texte?", "lang": "de", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.text-audio-speichern.de" },
+    { "q": "Mein Text reagiert nicht auf die Musik", "lang": "de", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.fehler.text-audio-probleme.de" },
+    { "q": "How do I make a text react to the music?", "lang": "en", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.text-audio-reaktiv.en" },
+    { "q": "Which audio reactive effects are there for texts?", "lang": "en", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.text-audio-effekte.en" },
+    { "q": "What do threshold, attack and release do for text?", "lang": "en", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.text-audio-feinabstimmung.en" },
+    { "q": "How do I copy the audio reactive settings of a text to other texts?", "lang": "en", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.text-audio-speichern.en" },
+    { "q": "My text does not react to the music", "lang": "en", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.fehler.text-audio-probleme.en" }
   ]
 }
