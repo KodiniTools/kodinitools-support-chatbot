@@ -1,0 +1,4647 @@
+{
+  "tool_id": "bilder-batchbearbeitung",
+  "sections": [
+    {
+      "id": "bilder-batchbearbeitung.bedienung.bilder-laden.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Bilder in die Batch Bildbearbeitung laden: Dateien, Ordner, ZIP, Zwischenablage",
+      "keywords": [
+        "bilder laden",
+        "hochladen",
+        "hinzufügen",
+        "dateien auswählen",
+        "ordner auswählen",
+        "ordner",
+        "drag and drop",
+        "hineinziehen",
+        "zwischenablage",
+        "strg+v",
+        "einfügen",
+        "zip entpacken",
+        "importieren",
+        "ganzen ordner",
+        "ins tool laden"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app",
+      "content": "Sie haben vier Wege, Bilder zu laden:\n- „Dateien auswählen“: eine oder mehrere Bilddateien wählen.\n- „Ordner auswählen“: alle Bilder eines Ordners samt Unterordnern übernehmen.\n- „ZIP entpacken“: ein ZIP-Archiv wählen; die enthaltenen Bilder werden im Browser entpackt.\n- Ziehen: Dateien, Ordner oder ZIP-Archive in den Bereich „Bilder oder ZIP-Archive hierher ziehen oder klicken“ ziehen.\nAußerdem fügt Strg+V ein Bild aus der Zwischenablage ein (Name „clipboard-Datum-Uhrzeit“).\nNeue Bilder werden hinten an die Serie angehängt. Die Dateien werden nur im Browser gelesen und nicht hochgeladen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/DropZone.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/lib/core/image-types.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/views/AppPage.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.bedienung.bilder-laden.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Load images into the Batch Image Editor: files, folders, ZIP, clipboard",
+      "keywords": [
+        "load images",
+        "upload",
+        "add",
+        "select files",
+        "select folder",
+        "folder",
+        "drag and drop",
+        "drop",
+        "clipboard",
+        "ctrl+v",
+        "paste",
+        "extract zip",
+        "import",
+        "whole folder",
+        "add images"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app?lang=en",
+      "content": "There are four ways to load images:\n- “Select Files”: pick one or more image files.\n- “Select Folder”: add all images of a folder including subfolders.\n- “Extract ZIP”: pick a ZIP archive; the images inside are unpacked in the browser.\n- Drag: drop files, folders or ZIP archives onto the area “Drag and drop images or ZIP archives here or click”.\nCtrl+V also pastes an image from the clipboard (name “clipboard-date-time”).\nNew images are added to the end of the series. The files are only read in your browser and not uploaded.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/DropZone.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/lib/core/image-types.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/views/AppPage.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.technik.formate.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Welche Bildformate kann die Batch Bildbearbeitung öffnen und speichern?",
+      "keywords": [
+        "formate",
+        "dateiformate",
+        "jpg",
+        "jpeg",
+        "png",
+        "webp",
+        "gif",
+        "bmp",
+        "avif",
+        "heic",
+        "tiff",
+        "raw",
+        "svg",
+        "pdf",
+        "zip",
+        "unterstützt",
+        "welche formate"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app",
+      "content": "Öffnen: JPG/JPEG, PNG, WebP, GIF, BMP und AVIF sowie ZIP-Archive mit solchen Bildern. Bei GIF wird nur das erste Bild übernommen. AVIF braucht einen Browser, der AVIF anzeigen kann.\nNicht möglich: HEIC (iPhone-Fotos), TIFF, RAW-Kameraformate, SVG und PDF als Eingabe. TIFF und RAW wandeln Sie zuerst mit dem Bildkonverter um. HEIC kann auch der Bildkonverter nicht lesen: Stellen Sie am iPhone unter „Einstellungen > Kamera > Formate“ „Maximale Kompatibilität“ ein, dann speichert es JPG.\nSpeichern:\n- „Speichern…“ und „ZIP“: PNG, JPG oder WebP.\n- „PDF (Auswahl)“ / „PDF (alle Bilder)“: ein PDF mit allen Bildern.\n- „SVG“: Vektorgrafik, bei mehreren Bildern als ZIP.\n- Einzelbild-Editor („Als Datei herunterladen“): PNG, JPEG, WebP oder PDF, je nach Browser zusätzlich BMP oder GIF.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/lib/core/image-types.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/lib/core/image-processor.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/ExportSettingsModal.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/editor/EditorExportSection.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "backend/main.py"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.technik.formate.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Which image formats can the Batch Image Editor open and save?",
+      "keywords": [
+        "formats",
+        "file formats",
+        "jpg",
+        "jpeg",
+        "png",
+        "webp",
+        "gif",
+        "bmp",
+        "avif",
+        "heic",
+        "tiff",
+        "raw",
+        "svg",
+        "pdf",
+        "zip",
+        "supported",
+        "which formats"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app?lang=en",
+      "content": "Open: JPG/JPEG, PNG, WebP, GIF, BMP and AVIF as well as ZIP archives containing such images. For GIF only the first frame is used. AVIF needs a browser that can display AVIF.\nNot possible: HEIC (iPhone photos), TIFF, camera RAW formats, SVG and PDF as input. Convert TIFF and RAW with the Image Converter first. The Image Converter cannot read HEIC either: on the iPhone choose “Settings > Camera > Formats” > “Most Compatible” and it saves JPG.\nSave:\n- “Save As…” and “ZIP”: PNG, JPG or WebP.\n- “PDF (selection)” / “PDF (all images)”: one PDF with all images.\n- “SVG”: vector graphics, as a ZIP for several images.\n- Single image editor (“Download as file”): PNG, JPEG, WebP or PDF, depending on the browser also BMP or GIF.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/lib/core/image-types.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/lib/core/image-processor.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/ExportSettingsModal.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/editor/EditorExportSection.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "backend/main.py"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.fehler.bild-laedt-nicht.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "Bild erscheint nach dem Laden nicht in der Batch Bildbearbeitung",
+      "keywords": [
+        "bild fehlt",
+        "nicht geladen",
+        "lädt nicht",
+        "erscheint nicht",
+        "heic",
+        "iphone",
+        "tiff",
+        "raw",
+        "nef",
+        "cr2",
+        "dng",
+        "avif",
+        "windows",
+        "nichts passiert",
+        "keine meldung",
+        "wird nicht angezeigt",
+        "nach dem hochladen",
+        "einige dateien",
+        "ignoriert"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app",
+      "content": "Erscheint ein Bild nach dem Laden nicht im Raster, konnte der Browser die Datei nicht öffnen. Das Tool meldet dann „… Datei(en) nicht geladen: …“ mit den Dateinamen; die übrigen Dateien werden trotzdem geladen.\nHäufige Ursachen und Abhilfe:\n- TIFF oder RAW (z. B. NEF, CR2, DNG): mit dem Bildkonverter in JPG oder PNG umwandeln und dann laden.\n- HEIC-Fotos vom iPhone: Diese kann auch der Bildkonverter nicht lesen. Stellen Sie am iPhone unter „Einstellungen > Kamera > Formate“ „Maximale Kompatibilität“ ein, dann speichert es neue Fotos als JPG.\n- AVIF unter Windows: Fehlt die AV1-Erweiterung, kann der Browser AVIF eventuell nicht anzeigen. Ein aktueller Chrome, Edge oder Firefox hilft.\n- Beschädigte oder umbenannte Dateien (falsche Endung): Datei in einem Bildbetrachter prüfen und neu speichern.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/DropZone.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/stores/imageStore.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/lib/core/image-types.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.fehler.bild-laedt-nicht.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "Image does not appear after loading in the Batch Image Editor",
+      "keywords": [
+        "image missing",
+        "not loaded",
+        "does not load",
+        "not showing",
+        "heic",
+        "iphone",
+        "tiff",
+        "raw",
+        "nef",
+        "cr2",
+        "dng",
+        "avif",
+        "windows",
+        "nothing happens",
+        "no message",
+        "after uploading",
+        "ignored",
+        "skipped",
+        "some files"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app?lang=en",
+      "content": "If an image does not appear in the grid after loading, the browser could not open the file. The tool then shows “… file(s) not loaded: …” with the file names; the other files are still loaded.\nCommon causes and fixes:\n- TIFF or RAW (e.g. NEF, CR2, DNG): convert them to JPG or PNG with the Image Converter, then load them.\n- HEIC photos from an iPhone: the Image Converter cannot read them either. On the iPhone choose “Settings > Camera > Formats” > “Most Compatible” and it saves new photos as JPG.\n- AVIF on Windows: without the AV1 extension, the browser may not display AVIF. A current Chrome, Edge or Firefox helps.\n- Damaged or renamed files (wrong extension): check the file in an image viewer and save it again.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/DropZone.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/stores/imageStore.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/lib/core/image-types.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.bedienung.zip-import.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "ZIP-Archiv mit Bildern in der Batch Bildbearbeitung entpacken",
+      "keywords": [
+        "zip",
+        "zip entpacken",
+        "archiv",
+        "zip importieren",
+        "zip laden",
+        "entpacken",
+        "beschädigt",
+        "zu groß",
+        "2000",
+        "1 gb",
+        "unterordner",
+        "__macosx",
+        "zip öffnen",
+        "archiv öffnen"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app",
+      "content": "Mit „ZIP entpacken“ oder durch Hineinziehen einer ZIP-Datei übernehmen Sie alle Bilder aus dem Archiv. Das Entpacken geschieht im Browser.\n- Unterordner werden flach übernommen, die Reihenfolge folgt dem Pfad (natürlich sortiert, „2“ vor „10“).\n- Andere Dateien sowie macOS-Reste („__MACOSX“, „._datei“) und versteckte Dateien werden übersprungen.\n- Grenze: höchstens 2.000 Bilder und 1 GB entpackt pro Archiv.\nMeldungen: „… Bild(er) aus „Name“ entpackt“ bei Erfolg, „„Name“ enthält keine unterstützten Bilder“, „„Name“ konnte nicht entpackt werden. Ist das Archiv beschädigt?“ und „„Name“ ist zu groß zum Entpacken (max. 2000 Bilder bzw. 1024 MB entpackt)“. Teilen Sie zu große Archive auf mehrere ZIP-Dateien auf.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/lib/features/import-zip.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/DropZone.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.bedienung.zip-import.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Extract a ZIP archive with images in the Batch Image Editor",
+      "keywords": [
+        "zip",
+        "extract zip",
+        "archive",
+        "import zip",
+        "load zip",
+        "unzip",
+        "damaged",
+        "too large",
+        "2000",
+        "1 gb",
+        "subfolders",
+        "__macosx",
+        "open zip",
+        "how many images"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app?lang=en",
+      "content": "With “Extract ZIP” or by dropping a ZIP file you add all images from the archive. Unpacking happens in the browser.\n- Subfolders are flattened, the order follows the path (natural sort, “2” before “10”).\n- Other files as well as macOS leftovers (“__MACOSX”, “._file”) and hidden files are skipped.\n- Limit: at most 2,000 images and 1 GB unpacked per archive.\nMessages: “… image(s) extracted from “name”” on success, ““name” contains no supported images”, ““name” could not be extracted. Is the archive damaged?” and ““name” is too large to extract (max. 2000 images or 1024 MB extracted)”. Split archives that are too large into several ZIP files.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/lib/features/import-zip.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/DropZone.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.bedienung.auswaehlen.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Bilder in der Batch Bildbearbeitung auswählen und abwählen",
+      "keywords": [
+        "auswählen",
+        "auswahl",
+        "markieren",
+        "alle auswählen",
+        "abwählen",
+        "strg+a",
+        "esc",
+        "häkchen",
+        "ausgewählt",
+        "treffer auswählen",
+        "auswahl aufheben",
+        "aufheben",
+        "heben",
+        "alle bilder auswählen",
+        "wähle"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app",
+      "content": "Fast alle Werkzeuge wirken nur auf die ausgewählten Bilder. So wählen Sie aus:\n- Einzeln: auf die Bildkarte klicken, aber nicht auf das Bild selbst (das öffnet die Großansicht). Ein Häkchen oben links zeigt die Auswahl, ein zweiter Klick hebt sie auf.\n- Alle: in der Werkzeugleiste unter „Auswahl“ auf das Raster-Symbol „Alle auswählen/abwählen“ oder Strg+A. Sind schon alle gewählt, hebt derselbe Knopf die Auswahl auf.\n- Suchtreffer: in der Suche „Treffer auswählen“.\n- Esc hebt die ganze Auswahl auf.\nOben links in der Leiste sehen Sie „… Bilder“ und „… ausgewählt“. Sobald etwas ausgewählt ist, erscheinen die Export-Leiste und die Bearbeiten-Knöpfe.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/ImageCard.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/StatusBar.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/views/AppPage.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/ImageSearch.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.bedienung.auswaehlen.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Select and deselect images in the Batch Image Editor",
+      "keywords": [
+        "select",
+        "selection",
+        "mark",
+        "select all",
+        "deselect",
+        "ctrl+a",
+        "esc",
+        "check mark",
+        "selected",
+        "select matches",
+        "unselect"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app?lang=en",
+      "content": "Almost all tools work only on the selected images. To select:\n- Individually: click the image card, but not the image itself (that opens the large view). A check mark at the top left shows the selection; a second click removes it.\n- All: in the toolbar under “Selection”, click the grid icon “Select/Deselect all”, or press Ctrl+A. If everything is already selected, the same button clears the selection.\n- Search matches: “Select matches” in the search.\n- Esc clears the whole selection.\nAt the top left of the bar you see “… Images” and “… selected”. As soon as something is selected, the export bar and the edit buttons appear.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/ImageCard.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/StatusBar.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/views/AppPage.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/ImageSearch.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.bedienung.suche-ansicht.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Bilder suchen, Kachelgröße ändern und Reihenfolge sortieren",
+      "keywords": [
+        "suchen",
+        "suche",
+        "dateiname suchen",
+        "filtern",
+        "kachelgröße",
+        "ansicht",
+        "kleine darstellung",
+        "große darstellung",
+        "reihenfolge",
+        "sortieren",
+        "verschieben",
+        "ziehen",
+        "anordnen",
+        "vorschaubilder",
+        "bestimmtes bild",
+        "rastergröße"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app",
+      "content": "- Suchen: Im Feld „Nach Dateiname suchen …“ über dem Raster tippen. Es zählen der neue und der ursprüngliche Dateiname; bei mehreren Wörtern müssen alle vorkommen, Groß- und Kleinschreibung ist egal. Die Suche blendet nur aus, die Auswahl bleibt unverändert. „Treffer auswählen“ wählt alle Treffer zusätzlich aus.\n- Kachelgröße: in der Werkzeugleiste unter „Ansicht“ zwischen „Kleine“, „Mittlere“ und „Große Darstellung“ wechseln. Die Wahl wird gemerkt.\n- Reihenfolge: eine Bildkarte mit der Maus an die gewünschte Stelle ziehen. Die Reihenfolge gilt für PDF, ZIP, Speichern und die Nummerierung beim Umbenennen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/ImageSearch.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/utils/search.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/ImageGrid.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/StatusBar.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/stores/imageStore.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.bedienung.suche-ansicht.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Search images, change the tile size and reorder them",
+      "keywords": [
+        "search",
+        "find",
+        "search file name",
+        "filter",
+        "tile size",
+        "view",
+        "small view",
+        "large view",
+        "order",
+        "sort",
+        "reorder",
+        "drag",
+        "arrange",
+        "thumbnails",
+        "thumbnail size",
+        "bigger",
+        "smaller"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app?lang=en",
+      "content": "- Search: type in the field “Search by file name …” above the grid. Both the new and the original file name count; with several words all must match, case does not matter. Search only hides images, the selection stays unchanged. “Select matches” adds all matches to the selection.\n- Tile size: switch between “Small”, “Medium” and “Large view” under “View” in the toolbar. The choice is remembered.\n- Order: drag an image card with the mouse to the desired position. The order applies to PDF, ZIP, saving and the numbering when renaming.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/ImageSearch.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/utils/search.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/ImageGrid.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/StatusBar.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/stores/imageStore.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.bedienung.grossansicht.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Bild in der Batch Bildbearbeitung groß anzeigen",
+      "keywords": [
+        "großansicht",
+        "vorschau",
+        "vergrößern",
+        "groß anzeigen",
+        "vollbild",
+        "blättern",
+        "pfeiltasten",
+        "nächstes bild",
+        "zoom",
+        "ansehen",
+        "bild ansehen"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app",
+      "content": "Klicken Sie in einer Bildkarte direkt auf das Bild. Die Großansicht zeigt das Bild mit allen Bearbeitungen und seinen Dateinamen.\n- Mit den Pfeilen links und rechts oder den Pfeiltasten blättern Sie durch die Serie (bei aktiver Suche nur durch die Treffer).\n- Esc oder „Schließen“ beendet die Ansicht.\nEin Klick auf den Rand der Karte statt auf das Bild wählt das Bild dagegen aus oder ab.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/ImagePreview.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/ImageCard.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.bedienung.grossansicht.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Show an image large in the Batch Image Editor",
+      "keywords": [
+        "large view",
+        "preview",
+        "enlarge",
+        "show large",
+        "full screen",
+        "browse",
+        "arrow keys",
+        "next image",
+        "zoom",
+        "full size"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app?lang=en",
+      "content": "Click directly on the image inside an image card. The large view shows the image with all edits and its file name.\n- Use the arrows on the left and right or the arrow keys to browse the series (with an active search only through the matches).\n- Esc or “Close” ends the view.\nClicking the card’s edge instead of the image selects or deselects the image.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/ImagePreview.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/ImageCard.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.bedienung.entfernen.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Bilder aus der Batch Bildbearbeitung entfernen oder alle löschen",
+      "keywords": [
+        "entfernen",
+        "löschen",
+        "bild löschen",
+        "alle löschen",
+        "liste leeren",
+        "papierkorb",
+        "entf",
+        "neues projekt",
+        "neu starten",
+        "versehentlich gelöscht",
+        "einzelnes bild",
+        "von vorne anfangen",
+        "neu anfangen"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app",
+      "content": "- Ein Bild: auf das „✕“ („Bild entfernen“) auf der Bildkarte klicken. Das geschieht ohne Rückfrage.\n- Mehrere: Bilder auswählen und in der Werkzeugleiste auf den Papierkorb („Auswahl löschen“) klicken oder Entf drücken. Es folgt die Rückfrage „… Bild(er) wirklich löschen?“.\n- Alle: alle auswählen (Strg+A) und löschen. Nach einem Export bietet das Fenster „Export erfolgreich!“ auch „Neues Projekt“ an, das nach einer Rückfrage alle Bilder entfernt.\nVersehentlich entfernt? Strg+Z oder der Rückgängig-Pfeil unter „Verlauf“ holt die Bilder zurück, solange die Seite nicht neu geladen wurde.\nEntfernt wird nur die Kopie im Tool, Ihre Dateien auf dem Gerät bleiben unberührt.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/ImageCard.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/StatusBar.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/views/AppPage.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/WizardNavigator.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.bedienung.entfernen.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Remove images from the Batch Image Editor or delete all",
+      "keywords": [
+        "remove",
+        "delete",
+        "delete image",
+        "delete all",
+        "clear list",
+        "trash",
+        "del",
+        "new project",
+        "start over",
+        "deleted by accident",
+        "single image",
+        "start again"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app?lang=en",
+      "content": "- One image: click the “✕” (“Remove image”) on the image card. This happens without confirmation.\n- Several: select images and click the trash can (“Delete selection”) in the toolbar or press Delete. You are asked “Really delete … image(s)?”.\n- All: select all (Ctrl+A) and delete. After an export, the “Export Successful!” window also offers “New Project”, which removes all images after a confirmation.\nRemoved by accident? Ctrl+Z or the undo arrow under “History” brings the images back as long as the page has not been reloaded.\nOnly the copy in the tool is removed; your files on the device stay untouched.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/ImageCard.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/StatusBar.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/views/AppPage.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/WizardNavigator.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.bedienung.umbenennen-einzeln.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Ein einzelnes Bild in der Batch Bildbearbeitung umbenennen",
+      "keywords": [
+        "umbenennen",
+        "dateiname ändern",
+        "name ändern",
+        "doppelklick",
+        "bild umbenennen",
+        "dateiname",
+        "endung",
+        "einzelnes bild",
+        "benennen",
+        "bild benennen"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app",
+      "content": "Doppelklicken Sie auf den Dateinamen unter dem Bild, tippen Sie den neuen Namen und bestätigen Sie mit Enter (Esc bricht ab). Alternativ ändern Sie ihn im Einzelbild-Editor im Feld „Dateiname“ und klicken danach „Änderungen übernehmen“ und „Speichern“.\nSie geben den Namen ohne Endung ein; die Endung ergibt sich beim Export aus dem gewählten Format. Zeichen wie \\ / : * ? \" < > | werden durch „_“ ersetzt.\nHinweis: Die Bildkarte zeigt weiter die Endung der Originaldatei, auch wenn Sie später in einem anderen Format speichern.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/ImageCard.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/stores/imageStore.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/ImageEditor.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/lib/core/image-processor.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.bedienung.umbenennen-einzeln.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Rename a single image in the Batch Image Editor",
+      "keywords": [
+        "rename",
+        "change file name",
+        "change name",
+        "double-click",
+        "rename image",
+        "file name",
+        "extension",
+        "single image",
+        "rename one image"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app?lang=en",
+      "content": "Double-click the file name below the image, type the new name and confirm with Enter (Esc cancels). Alternatively, change it in the single image editor in the “File Name” field, then click “Apply changes” and “Save”.\nEnter the name without extension; the extension follows from the format chosen when exporting. Characters such as \\ / : * ? \" < > | are replaced with “_”.\nNote: the image card keeps showing the original file’s extension, even if you later save in another format.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/ImageCard.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/stores/imageStore.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/ImageEditor.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/lib/core/image-processor.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.bedienung.umbenennen-muster.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Viele Bilder fortlaufend umbenennen, auch mit Muster und Datum",
+      "keywords": [
+        "umbenennen",
+        "massenumbenennung",
+        "fortlaufend",
+        "nummerieren",
+        "nummer",
+        "muster",
+        "platzhalter",
+        "{n}",
+        "{n:000}",
+        "{date}",
+        "{name}",
+        "aufnahmedatum",
+        "führende nullen",
+        "seo",
+        "kleinbuchstaben",
+        "bindestrich",
+        "nummerierung",
+        "durchnummerieren",
+        "auf einmal",
+        "alle dateinamen",
+        "dateinamen"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app",
+      "content": "Bilder auswählen und in der Werkzeugleiste unter „Bearbeiten“ auf den Stift („Ausgewählte Bilder fortlaufend umbenennen“) klicken.\n- „Name oder Muster“: Ein einfacher Name wie „Urlaub“ ergibt „urlaub-1“, „urlaub-2“ usw. Mit Platzhaltern wird das Muster pro Bild ausgefüllt: {name} Originalname, {n} Nummer, {n:000} Nummer mit führenden Nullen (001), {date} Aufnahmedatum aus EXIF, sonst Dateidatum (JJJJ-MM-TT), {w}/{h} Breite/Höhe in px. Beispiel: {name}_{n:000}_{date}.\n- „Startnummer“: Beginn der Zählung, Standard 1.\n- „SEO-Optionen“: „Trennzeichen“ Bindestrich oder Unterstrich und „Kleinbuchstaben“ (beides voreingestellt: Bindestrich, klein).\nDie „Vorschau“ zeigt die neuen Namen. Doppelte Namen erhalten „-2“, „-3“. Nummeriert wird in der Reihenfolge des Rasters. „Umbenennen“ übernimmt, Strg+Z macht es rückgängig.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/BulkRenameModal.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/lib/core/rename-pattern.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/stores/imageStore.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.bedienung.umbenennen-muster.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Rename many images sequentially, also with a pattern and date",
+      "keywords": [
+        "rename",
+        "bulk rename",
+        "sequential",
+        "number",
+        "numbering",
+        "pattern",
+        "placeholder",
+        "{n}",
+        "{n:000}",
+        "{date}",
+        "{name}",
+        "capture date",
+        "leading zeros",
+        "seo",
+        "lowercase",
+        "hyphen",
+        "all files",
+        "file names",
+        "using a pattern"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app?lang=en",
+      "content": "Select images and click the pencil (“Rename selected images sequentially”) under “Edit” in the toolbar.\n- “Name or pattern”: a plain name like “Holiday” gives “holiday-1”, “holiday-2” and so on. With placeholders the pattern is filled in per image: {name} original name, {n} number, {n:000} number with leading zeros (001), {date} capture date from EXIF, otherwise file date (YYYY-MM-DD), {w}/{h} width/height in px. Example: {name}_{n:000}_{date}.\n- “Start Number”: where counting starts, default 1.\n- “SEO Options”: “Separator” hyphen or underscore and “Lowercase” (both preset: hyphen, lowercase).\nThe “Preview” shows the new names. Duplicate names get “-2”, “-3”. Numbering follows the order in the grid. “Rename” applies it; Ctrl+Z undoes it.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/BulkRenameModal.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/lib/core/rename-pattern.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/stores/imageStore.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.bedienung.drehen-zuschneiden-stapel.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Mehrere Bilder gleichzeitig drehen, spiegeln oder auf 1:1 zuschneiden",
+      "keywords": [
+        "drehen",
+        "rotieren",
+        "90 grad",
+        "spiegeln",
+        "horizontal",
+        "vertikal",
+        "seitenverhältnis",
+        "zuschneiden",
+        "quadratisch",
+        "1:1",
+        "16:9",
+        "2:3",
+        "beschneiden",
+        "alle bilder drehen",
+        "alle bilder zuschneiden",
+        "schneiden"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app",
+      "content": "Bilder auswählen und in der Werkzeugleiste unter „Bearbeiten“ klicken:\n- Drehen: „Ausgewählte Bilder 90° nach links drehen“ bzw. „… nach rechts drehen“.\n- Spiegeln: „horizontal spiegeln“ (links/rechts) oder „vertikal spiegeln“ (oben/unten).\n- Seitenverhältnis: das Zuschneide-Symbol mit Pfeil öffnet 1:1, 16:9 und 2:3. Jedes Bild wird mittig auf dieses Verhältnis zugeschnitten; der Überstand an den Seiten bzw. oben und unten fällt weg.\nEine Meldung bestätigt, wie viele Bilder geändert wurden. Strg+Z macht den Schritt rückgängig. Einen freien Zuschnitt oder 4:3 bietet der Einzelbild-Editor unter „Zuschneiden“.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/StatusBar.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/stores/imageStore.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/lib/core/image-processor.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.bedienung.drehen-zuschneiden-stapel.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Rotate, flip or crop several images to 1:1 at once",
+      "keywords": [
+        "rotate",
+        "turn",
+        "90 degrees",
+        "flip",
+        "mirror",
+        "horizontal",
+        "vertical",
+        "aspect ratio",
+        "crop",
+        "square",
+        "1:1",
+        "16:9",
+        "2:3",
+        "trim",
+        "all images"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app?lang=en",
+      "content": "Select images and click under “Edit” in the toolbar:\n- Rotate: “Rotate selected images 90° left” or “… 90° right”.\n- Flip: “Flip selected images horizontally” (left/right) or “vertically” (top/bottom).\n- Aspect ratio: the crop icon with an arrow offers 1:1, 16:9 and 2:3. Each image is cropped centrally to this ratio; the excess at the sides or at top and bottom is cut off.\nA message confirms how many images were changed. Ctrl+Z undoes the step. A free crop or 4:3 is available in the single image editor under “Crop”.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/StatusBar.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/stores/imageStore.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/lib/core/image-processor.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.bedienung.rueckgaengig-zuruecksetzen.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Bearbeitungen rückgängig machen oder Bilder auf das Original zurücksetzen",
+      "keywords": [
+        "rückgängig",
+        "wiederherstellen",
+        "strg+z",
+        "strg+y",
+        "zurücksetzen",
+        "original",
+        "radierer",
+        "verlauf",
+        "fehler korrigieren",
+        "filter entfernen",
+        "wasserzeichen entfernen",
+        "radiergummi",
+        "statusleiste",
+        "was macht"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app",
+      "content": "- Rückgängig/Wiederherstellen: die Pfeile unter „Verlauf“ oder Strg+Z bzw. Strg+Umschalt+Z oder Strg+Y. Bis zu 50 Schritte, nicht über ein Neuladen hinaus.\n- Radierer „Ausgewählte Bilder auf das Original zurücksetzen“ (Werkzeugleiste, ganz rechts): stellt die Originaldatei wieder her. Das hebt Drehen, Spiegeln, Zuschneiden, Größenänderung und gespeicherten Text auf und entfernt auch Filter, Rahmen, Schatten und Wasserzeichen. Name und Kommentar bleiben erhalten. Strg+Z macht das Zurücksetzen rückgängig.\n- Nur Filter, Rahmen und Wasserzeichen (ohne die Bildpunkte) setzen Sie in der Stapelbearbeitung mit „Zurücksetzen“ unten zurück. Im Einzelbild-Editor hilft „Filter zurücksetzen“.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/StatusBar.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/stores/imageStore.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/stores/imageHistory.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/BatchEditPanel.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/views/AppPage.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.bedienung.rueckgaengig-zuruecksetzen.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Undo edits or reset images to the original",
+      "keywords": [
+        "undo",
+        "redo",
+        "ctrl+z",
+        "ctrl+y",
+        "reset",
+        "original",
+        "eraser",
+        "history",
+        "fix mistake",
+        "remove filter",
+        "remove watermark",
+        "status bar"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app?lang=en",
+      "content": "- Undo/redo: the arrows under “History” or Ctrl+Z, Ctrl+Shift+Z or Ctrl+Y. Up to 50 steps, not across a page reload.\n- Eraser “Reset selected images to the original” (toolbar, far right): restores the original file. This removes rotating, flipping, cropping, resizing and saved text and also filters, border, shadow and watermark. Name and comment stay. Ctrl+Z undoes the reset.\n- To reset only filters, border and watermark (not the pixels), use “Reset” at the bottom of Batch Edit. In the single image editor, “Reset filters” helps.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/StatusBar.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/stores/imageStore.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/stores/imageHistory.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/BatchEditPanel.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/views/AppPage.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.bedienung.stapelbearbeitung.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Stapelbearbeitung: die linke Seitenleiste für viele Bilder",
+      "keywords": [
+        "stapelbearbeitung",
+        "seitenleiste",
+        "sidebar",
+        "panel",
+        "linke leiste",
+        "batch edit",
+        "regler",
+        "alle bilder bearbeiten",
+        "gleichzeitig bearbeiten",
+        "live",
+        "öffnen",
+        "regler-symbol"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app",
+      "content": "Die Stapelbearbeitung wendet Änderungen gleichzeitig auf alle ausgewählten Bilder an.\n1. Bilder auswählen.\n2. In der Werkzeugleiste unter „Auswahl“ auf das Regler-Symbol „Ausgewählte Bilder bearbeiten“ klicken. Links öffnet sich das Panel „Stapelbearbeitung“, das Raster zeigt nur noch die Auswahl.\n3. Reiter wählen: „Filter“, „Transformationen“ (Größe, Rand, Ecken, Schatten), „Wasserzeichen“ oder „Rezepte“. Zahlen bzw. Punkte an den Reitern zeigen, wo etwas geändert ist.\nÄnderungen wirken sofort auf die Auswahl, ein eigenes Übernehmen gibt es nicht. Unten setzt „Zurücksetzen“ Filter, Rahmen und Wasserzeichen der Auswahl zurück. Das „✕“ oben schließt das Panel; es schließt sich auch, wenn keine Bilder mehr ausgewählt sind.\nBeim Öffnen zeigen die Regler die Werte des ersten ausgewählten Bildes. Übertragen wird nur, was Sie verändern: Bewegen Sie etwa die Helligkeit, ändert sich bei allen ausgewählten Bildern nur die Helligkeit, ihre übrigen Einstellungen bleiben. Ein Preset oder Rezept setzt dagegen alle Werte.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/BatchEditPanel.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/views/AppPage.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/StatusBar.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/stores/imageStore.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.bedienung.stapelbearbeitung.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Batch Edit: the left sidebar for many images",
+      "keywords": [
+        "batch edit",
+        "sidebar",
+        "side panel",
+        "panel",
+        "left panel",
+        "sliders",
+        "edit all images",
+        "edit at once",
+        "live",
+        "open",
+        "open batch edit",
+        "slider icon"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app?lang=en",
+      "content": "Batch Edit applies changes to all selected images at the same time.\n1. Select images.\n2. In the toolbar under “Selection”, click the slider icon “Edit selected images”. The “Batch Edit” panel opens on the left and the grid shows only the selection.\n3. Pick a tab: “Filters”, “Transformations” (size, border, corners, shadow), “Watermark” or “Recipes”. Numbers or dots on the tabs show where something was changed.\nChanges apply to the selection immediately; there is no separate apply step. “Reset” at the bottom resets filters, border and watermark of the selection. The “✕” at the top closes the panel; it also closes when no images are selected any more.\nWhen opened, the sliders show the values of the first selected image. Only what you change is applied: if you move brightness, only the brightness changes in all selected images and their other settings stay. A preset or recipe, however, sets all values.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/BatchEditPanel.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/views/AppPage.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/StatusBar.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/stores/imageStore.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.bedienung.stapel-filter.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Filter und Presets für viele Bilder: Helligkeit, Kontrast, Sättigung",
+      "keywords": [
+        "filter",
+        "helligkeit",
+        "kontrast",
+        "sättigung",
+        "vibrance",
+        "wärme",
+        "farbton",
+        "transparenz",
+        "weichzeichnung",
+        "graustufen",
+        "schwarz-weiß",
+        "sepia",
+        "vignette",
+        "invertieren",
+        "presets",
+        "vintage",
+        "noir",
+        "look",
+        "filtervorlagen",
+        "gleichzeitig",
+        "bei allen bildern"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app",
+      "content": "Im Reiter „Filter“ der Stapelbearbeitung:\n- „Presets“ mit einem Klick: Original, S/W, Vintage, Warm, Kühl, Vivid, Matt, Noir. Ein Preset setzt alle Regler neu.\n- „Licht“: Helligkeit und Kontrast (0–200 %, Standard 100 %).\n- „Farbe“: Sättigung (0–200 %), Vibrance und Wärme (−100 bis 100, Standard 0), Farbton (0–360°).\n- „Effekte“: Deckkraft (0–100 %, Standard 100 %), Weichzeichner (0–20 px), Graustufen, Sepia, Vignette und Invertieren (je 0–100 %).\nDer Pfeil neben einem Regler setzt nur diesen zurück. Die Filter verändern die Originalpixel nicht; sie werden in Vorschau und Export eingerechnet und lassen sich jederzeit ändern.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/batch-edit/BatchFiltersSection.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/lib/core/filter-presets.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/lib/core/types.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.bedienung.stapel-filter.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Filters and presets for many images: brightness, contrast, saturation",
+      "keywords": [
+        "filter",
+        "brightness",
+        "contrast",
+        "saturation",
+        "vibrance",
+        "warmth",
+        "hue",
+        "opacity",
+        "blur",
+        "grayscale",
+        "black and white",
+        "sepia",
+        "vignette",
+        "invert",
+        "presets",
+        "vintage",
+        "noir",
+        "look",
+        "at once",
+        "offer",
+        "all images"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app?lang=en",
+      "content": "In the “Filters” tab of Batch Edit:\n- One-click “Presets”: Original, B&W, Vintage, Warm, Cool, Vivid, Matte, Noir. A preset sets all sliders anew.\n- “Light”: brightness and contrast (0–200 %, default 100 %).\n- “Color”: saturation (0–200 %), vibrance and warmth (−100 to 100, default 0), hue (0–360°).\n- “Effects”: opacity (0–100 %, default 100 %), blur (0–20 px), grayscale, sepia, vignette and invert (0–100 % each).\nThe arrow next to a slider resets only that slider. Filters do not change the original pixels; they are applied in the preview and export and can be changed at any time.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/batch-edit/BatchFiltersSection.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/lib/core/filter-presets.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/lib/core/types.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.bedienung.stapel-groesse.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Viele Bilder gleichzeitig verkleinern: Größe ändern in der Stapelbearbeitung",
+      "keywords": [
+        "größe ändern",
+        "verkleinern",
+        "skalieren",
+        "auflösung",
+        "pixel",
+        "breite",
+        "höhe",
+        "prozent",
+        "lange kante",
+        "einpassen",
+        "exakt",
+        "nicht vergrößern",
+        "seitenverhältnis",
+        "1920",
+        "50 prozent"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app",
+      "content": "Stapelbearbeitung öffnen, Reiter „Transformationen“, Bereich „Größe ändern“. „Modus“:\n- „Exakt“: feste Breite und Höhe. Mit „Seitenverhältnis beibehalten“ passt jedes Bild in dieses Maß, ohne verzerrt zu werden.\n- „Prozent“: alle Bilder um denselben Faktor (1–1000 %).\n- „Lange Kante“: die längere Seite bekommt die Länge, egal ob Hoch- oder Querformat (Standard 1920 px).\n- „Einpassen“: jedes Bild passt in „Max. Breite“ × „Max. Höhe“.\nBei „Lange Kante“ und „Einpassen“ bleiben mit „Nicht vergrößern“ kleinere Bilder unverändert. Höchstwert 10.000 px.\nDer Hinweis „Erstes Bild: … → … px“ zeigt das Ergebnis vorab. Anders als Filter wird die Größe erst mit „Größe anwenden“ geändert, und zwar an den Bildpunkten. „Rückgängig“ daneben nimmt die letzte Größenänderung zurück, solange danach nichts anderes geändert wurde.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/batch-edit/BatchResizeSubsection.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/composables/useBatchResize.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/lib/core/resize-modes.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/stores/imageStore.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.bedienung.stapel-groesse.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Resize many images at once: resize in Batch Edit",
+      "keywords": [
+        "resize",
+        "shrink",
+        "scale",
+        "resolution",
+        "pixels",
+        "width",
+        "height",
+        "percent",
+        "long edge",
+        "fit",
+        "exact",
+        "don't enlarge",
+        "aspect ratio",
+        "1920",
+        "50 percent"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app?lang=en",
+      "content": "Open Batch Edit, tab “Transformations”, section “Resize”. “Mode”:\n- “Exact”: fixed width and height. With “Keep aspect ratio” each image fits these dimensions without distortion.\n- “Percent”: all images by the same factor (1–1000 %).\n- “Long edge”: the longer side gets this length, portrait or landscape (default 1920 px).\n- “Fit”: each image fits within “Max. width” × “Max. height”.\nFor “Long edge” and “Fit”, “Don’t enlarge” leaves smaller images unchanged. Maximum 10,000 px.\nThe hint “First image: … → … px” shows the result in advance. Unlike filters, the size only changes with “Apply resize”, and it changes the pixels. “Undo” next to it reverts the last resize as long as nothing else was changed afterwards.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/batch-edit/BatchResizeSubsection.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/composables/useBatchResize.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/lib/core/resize-modes.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/stores/imageStore.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.bedienung.rand-ecken-schatten.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Rahmen, abgerundete Ecken und Schatten für viele Bilder",
+      "keywords": [
+        "rahmen",
+        "bildrand",
+        "rand",
+        "abgerundete ecken",
+        "ecken",
+        "radius",
+        "schatten",
+        "schlagschatten",
+        "umrandung",
+        "transparenter hintergrund",
+        "hinzufügen",
+        "schatten legen"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app",
+      "content": "Stapelbearbeitung öffnen, Reiter „Transformationen“:\n- „Bildrand“: „Breite“ 0–50 px und Farbe.\n- „Abgerundete Ecken“: „Radius“ 0–200.\n- „Schatten“: „Weichzeichnung“ 0–50, „Deckkraft“ 0–100 % (Standard 40 %), Farbe sowie „Versatz X“ und „Versatz Y“ je −25 bis 25.\nDie Einstellungen wirken sofort auf die Auswahl und sind in Vorschau, PDF, ZIP und „Speichern…“ enthalten. Damit Ecken und Schatten transparent bleiben, speichern Sie als PNG mit „Transparenter Hintergrund“. Bei JPG oder ohne Transparenz erscheint dahinter die gewählte Hintergrundfarbe (Standard Weiß).",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/batch-edit/BatchTransformControls.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/lib/core/types.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/ExportSettingsModal.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.bedienung.rand-ecken-schatten.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Border, rounded corners and shadow for many images",
+      "keywords": [
+        "border",
+        "frame",
+        "edge",
+        "rounded corners",
+        "corners",
+        "radius",
+        "shadow",
+        "drop shadow",
+        "outline",
+        "transparent background",
+        "add border",
+        "add shadow"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app?lang=en",
+      "content": "Open Batch Edit, tab “Transformations”:\n- “Border”: “Width” 0–50 px and color.\n- “Rounded Corners”: “Radius” 0–200.\n- “Shadow”: “Blur” 0–50, “Opacity” 0–100 % (default 40 %), color and “Offset X” and “Offset Y” from −25 to 25 each.\nThe settings apply to the selection immediately and are included in the preview, PDF, ZIP and “Save As…”. To keep corners and shadow transparent, save as PNG with “Transparent background”. With JPG or without transparency, the chosen background color appears behind (default white).",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/batch-edit/BatchTransformControls.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/lib/core/types.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/ExportSettingsModal.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.bedienung.wasserzeichen.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Text-Wasserzeichen auf viele Bilder gleichzeitig setzen",
+      "keywords": [
+        "wasserzeichen",
+        "copyright",
+        "text wasserzeichen",
+        "schützen",
+        "kachel",
+        "wiederholt",
+        "drehung",
+        "deckkraft",
+        "position",
+        "schriftart",
+        "stempel",
+        "hinzufügen",
+        "einfügen"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app",
+      "content": "1. Bilder auswählen und die Stapelbearbeitung öffnen.\n2. Reiter „Wasserzeichen“, „Wasserzeichen aktivieren“ anhaken.\n3. „Text“ eingeben, etwa „© Mein Name“.\n4. Einstellen: „Schriftart“ (u. a. Helvetica, Satoshi, Switzer), „Schriftgröße“ 10–200 (Standard 48), Fett/Kursiv, Farbe (Standard Weiß), „Deckkraft“ (Standard 50 %), „Drehung“ −180° bis 180° (Standard −30°) und „Position“: Mitte, Oben links, Oben rechts, Unten links, Unten rechts oder „Kachel (wiederholt)“ über das ganze Bild.\nDie Vorschau aktualisiert sich sofort. Das Wasserzeichen wird erst beim Export fest ins Bild gezeichnet, bis dahin können Sie es ändern oder mit dem Haken wieder ausschalten. Die Schriftgröße bezieht sich auf die Bildgröße, kleine und große Bilder sehen daher gleich aus.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/batch-edit/BatchWatermarkControls.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/lib/core/types.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/lib/core/custom-fonts.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.bedienung.wasserzeichen.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Add a text watermark to many images at once",
+      "keywords": [
+        "watermark",
+        "copyright",
+        "text watermark",
+        "protect",
+        "tile",
+        "repeated",
+        "rotation",
+        "opacity",
+        "position",
+        "font",
+        "stamp",
+        "add watermark"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app?lang=en",
+      "content": "1. Select images and open Batch Edit.\n2. Tab “Watermark”, tick “Enable watermark”.\n3. Enter the “Text”, for example “© My Name”.\n4. Adjust: “Font” (e.g. Helvetica, Satoshi, Switzer), “Font size” 10–200 (default 48), bold/italic, color (default white), “Opacity” (default 50 %), “Rotation” −180° to 180° (default −30°) and “Position”: Center, Top left, Top right, Bottom left, Bottom right or “Tile (repeated)” across the whole image.\nThe preview updates immediately. The watermark is only burned into the image on export; until then you can change it or switch it off with the check box. The font size relates to the image size, so small and large images look the same.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/batch-edit/BatchWatermarkControls.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/lib/core/types.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/lib/core/custom-fonts.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.bedienung.wasserzeichen-logo.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Logo als Wasserzeichen auf viele Bilder setzen",
+      "keywords": [
+        "logo",
+        "logo wasserzeichen",
+        "eigenes logo",
+        "png logo",
+        "transparenz",
+        "logo-größe",
+        "logo-position",
+        "logo ist zu groß",
+        "logo konnte nicht gelesen werden",
+        "logo verwenden"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app",
+      "content": "Im Reiter „Wasserzeichen“ der Stapelbearbeitung „Wasserzeichen aktivieren“ anhaken, dann unter „Logo“ auf „Logo auswählen …“ klicken.\n- Dateitypen: PNG, JPG, WebP, AVIF oder SVG. Empfohlen ist ein PNG mit transparentem Hintergrund. Das Logo wird auf höchstens 1024 px Kantenlänge verkleinert.\n- „Logo-Größe“: 5–100 % der kürzeren Bildseite (Standard 20 %).\n- „Logo-Deckkraft“: Standard 80 %.\n- „Logo-Position“: wie beim Text, Standard Unten rechts.\nDas Logo wird zusätzlich zum Text gezeichnet; ein Text ist nicht nötig. „Logo ersetzen …“ tauscht es, der Papierkorb entfernt es.\nMeldungen: „Bitte ein PNG-, JPG-, WebP-, AVIF- oder SVG-Logo wählen.“, „Das Logo konnte nicht gelesen werden.“, „Das Logo ist zu groß.“ Speichern Sie das Logo dann kleiner oder als PNG neu.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/batch-edit/BatchWatermarkControls.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/lib/core/watermark-logo.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.bedienung.wasserzeichen-logo.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Add a logo watermark to many images",
+      "keywords": [
+        "logo",
+        "logo watermark",
+        "own logo",
+        "png logo",
+        "transparency",
+        "logo size",
+        "logo position",
+        "logo is too large",
+        "logo could not be read",
+        "use logo",
+        "use my logo"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app?lang=en",
+      "content": "In the “Watermark” tab of Batch Edit, tick “Enable watermark”, then click “Choose logo …” under “Logo”.\n- File types: PNG, JPG, WebP, AVIF or SVG. A PNG with a transparent background is recommended. The logo is reduced to at most 1024 px on its longest edge.\n- “Logo size”: 5–100 % of the shorter image side (default 20 %).\n- “Logo opacity”: default 80 %.\n- “Logo position”: as for text, default Bottom right.\nThe logo is drawn in addition to the text; text is not required. “Replace logo …” swaps it, the trash can removes it.\nMessages: “Please choose a PNG, JPG, WebP, AVIF or SVG logo.”, “The logo could not be read.”, “The logo is too large.” In that case save the logo smaller or again as PNG.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/batch-edit/BatchWatermarkControls.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/lib/core/watermark-logo.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.bedienung.rezepte.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Rezepte: Einstellungen speichern und auf neue Bilder anwenden",
+      "keywords": [
+        "rezept",
+        "rezepte",
+        "voreinstellung",
+        "vorlage",
+        "einstellungen speichern",
+        "wiederverwenden",
+        "json",
+        "exportieren",
+        "importieren",
+        "anderer computer"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app",
+      "content": "Ein Rezept merkt sich Ihre Arbeitsschritte für die nächste Serie.\nSpeichern: Stapelbearbeitung → Reiter „Rezepte“, Namen unter „Name des Rezepts“ eingeben, „Speichern“. Erfasst werden Filter, Rahmen/Schatten, Wasserzeichen samt Logo und die Größe aus dem Panel sowie die zuletzt verwendeten Export- und Umbenennen-Einstellungen.\nAnwenden: neue Bilder auswählen, Rezept „Anwenden“. Filter, Rahmen und Wasserzeichen gelten sofort. Die Größe wird nur vorbelegt, klicken Sie dafür noch „Größe anwenden“. Format, Qualität und Zielgröße im Export- sowie die Werte im Umbenennen-Fenster werden vorausgefüllt.\nRezepte liegen im Browser (localStorage). Mit „Als JSON exportieren“ und „JSON importieren“ sichern Sie sie oder übertragen sie auf ein anderes Gerät. Meldungen: „Die Datei enthält keine gültigen Rezepte.“ und „Rezepte konnten nicht gespeichert werden (Speicher voll?).“",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/batch-edit/BatchRecipesSection.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/lib/core/recipes.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/stores/recipes.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/BatchEditPanel.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.bedienung.rezepte.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Recipes: save settings and apply them to new images",
+      "keywords": [
+        "recipe",
+        "recipes",
+        "preset",
+        "template",
+        "save settings",
+        "reuse",
+        "json",
+        "export",
+        "import",
+        "other computer"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app?lang=en",
+      "content": "A recipe remembers your steps for the next series.\nSave: Batch Edit → tab “Recipes”, enter a name under “Recipe name”, “Save”. It captures filters, border/shadow, watermark including logo and the size from the panel, plus the most recently used export and rename settings.\nApply: select new images, click “Apply” on the recipe. Filters, border and watermark apply immediately. The size is only prefilled; click “Apply resize” for it. Format, quality and target size in the export window and the values in the rename window are prefilled.\nRecipes are stored in the browser (localStorage). With “Export as JSON” and “Import JSON” you back them up or move them to another device. Messages: “The file contains no valid recipes.” and “Recipes could not be saved (storage full?).”",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/batch-edit/BatchRecipesSection.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/lib/core/recipes.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/stores/recipes.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/BatchEditPanel.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.bedienung.speichern.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Bearbeitete Bilder mit „Speichern…“ als JPG, PNG oder WebP sichern",
+      "keywords": [
+        "speichern",
+        "herunterladen",
+        "download",
+        "jpg",
+        "png",
+        "webp",
+        "qualität",
+        "ordner wählen",
+        "speicherort",
+        "transparenter hintergrund",
+        "hintergrundfarbe",
+        "kein ordner gewählt",
+        "in downloads speichern",
+        "format ändern",
+        "fragt nach ordner"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app",
+      "content": "1. Bilder auswählen, in der Export-Leiste „Speichern…“ klicken.\n2. Im Fenster „Bilder speichern“ das „Bildformat“ PNG, JPG oder WebP wählen (Standard PNG, ein Format pro Durchgang) und bei JPG und WebP die „Qualität“ (Standard 92 %). Bei PNG lässt sich „Transparenter Hintergrund“ abschalten und eine „Hintergrundfarbe“ setzen.\n3. „Exportieren“:\n   - Ein Bild: Es öffnet sich ein Speichern-Dialog mit Dateinamen.\n   - Mehrere Bilder: In Chrome und Edge am Computer wählen Sie einen Zielordner. Chrome sperrt manche Ordner (z. B. Benutzerordner, iCloud Drive); dann fragt „Kein Ordner gewählt“, ob die Bilder in den Download-Ordner sollen („In Downloads speichern“). In Firefox und Safari landen die Bilder als einzelne Downloads im Download-Ordner.\nVorhandene Dateien werden nicht überschrieben, sondern nummeriert („bild (1).png“). Für alle Bilder als eine Datei nutzen Sie „ZIP“. „Abbrechen“ im Fortschritt stoppt nach dem aktuellen Bild; gespeicherte bleiben erhalten.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/views/AppPage.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/ExportSettingsModal.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/lib/features/save-file.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.bedienung.speichern.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Save edited images as JPG, PNG or WebP with “Save As…”",
+      "keywords": [
+        "save",
+        "download",
+        "save as",
+        "jpg",
+        "png",
+        "webp",
+        "quality",
+        "choose folder",
+        "location",
+        "transparent background",
+        "background color",
+        "no folder selected",
+        "save to downloads",
+        "change format",
+        "asks for a folder"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app?lang=en",
+      "content": "1. Select images and click “Save As…” in the export bar.\n2. In the “Save Images” window choose the “Image Format” PNG, JPG or WebP (default PNG, one format per run) and for JPG and WebP the “Quality” (default 92 %). For PNG you can switch off “Transparent background” and set a “Background color”.\n3. “Export”:\n   - One image: a save dialog with the file name opens.\n   - Several images: in Chrome and Edge on a computer you choose a destination folder. Chrome blocks some folders (e.g. the home folder, iCloud Drive); “No folder selected” then asks whether to save to the download folder (“Save to Downloads”). In Firefox and Safari the images arrive as separate downloads in the download folder.\nExisting files are not overwritten but numbered (“image (1).png”). For all images in one file use “ZIP”. “Cancel” in the progress stops after the current image; saved ones are kept.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/views/AppPage.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/ExportSettingsModal.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/lib/features/save-file.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.bedienung.zip-export.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Bearbeitete Bilder als ZIP-Datei herunterladen",
+      "keywords": [
+        "zip",
+        "zip herunterladen",
+        "archiv",
+        "alle auf einmal",
+        "eine datei",
+        "zip exportieren",
+        "bearbeitet",
+        "originale",
+        "dateiname"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app",
+      "content": "Ja, das ZIP enthält die bearbeiteten Bilder, nicht die Originale.\n1. Bilder auswählen, in der Export-Leiste „ZIP“ klicken.\n2. Im Fenster „Als ZIP exportieren“: „Dateiname“ (Standard „bilder-export“), „Bildformat“ PNG, JPG oder WebP, „Qualität“, bei PNG der transparente Hintergrund, optional „Maximale Dateigröße pro Bild“ und „EXIF-Metadaten erhalten“.\n3. „Exportieren“ und Speicherort bestätigen.\nIm Archiv liegen alle ausgewählten Bilder im Ordner „bilder“, mit Filtern, Rahmen und Wasserzeichen und den neuen Namen. Erstellt wird das ZIP in Ihrem Browser. Haben mehrere Bilder denselben Namen, werden sie nummeriert („bild.png“, „bild-2.png“), nichts wird überschrieben. Punkte im Namen wie „urlaub.2024“ bleiben erhalten.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/lib/features/export-zip.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/views/AppPage.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/ExportSettingsModal.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.bedienung.zip-export.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Download edited images as a ZIP file",
+      "keywords": [
+        "zip",
+        "download zip",
+        "archive",
+        "all at once",
+        "one file",
+        "export zip",
+        "edited",
+        "originals",
+        "file name"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app?lang=en",
+      "content": "Yes, the ZIP contains the edited images, not the originals.\n1. Select images and click “ZIP” in the export bar.\n2. In the “Export as ZIP” window: “File Name” (default “bilder-export”), “Image Format” PNG, JPG or WebP, “Quality”, for PNG the transparent background, optionally “Maximum file size per image” and “Keep EXIF metadata”.\n3. Click “Export” and confirm the location.\nThe archive holds all selected images in the folder “bilder”, with filters, border and watermark and the new names. The ZIP is created in your browser. If several images have the same name they are numbered (“bild.png”, “bild-2.png”), nothing is overwritten. Dots in a name such as “holiday.2024” are kept.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/lib/features/export-zip.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/views/AppPage.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/ExportSettingsModal.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.bedienung.zielgroesse.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Maximale Dateigröße pro Bild festlegen, etwa unter 500 KB",
+      "keywords": [
+        "dateigröße",
+        "kb",
+        "mb",
+        "komprimieren",
+        "kleiner machen",
+        "maximale dateigröße",
+        "zielgröße",
+        "500 kb",
+        "1 mb",
+        "upload limit",
+        "überschreiten",
+        "200 kb",
+        "maximal",
+        "bewirkt"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app",
+      "content": "Beim Export per „Speichern…“ oder „ZIP“ kann das Tool jede Datei unter eine Höchstgröße bringen:\n1. Als „Bildformat“ JPG oder WebP wählen (für PNG nicht verfügbar).\n2. „Maximale Dateigröße pro Bild“ anhaken und unter „Höchstens“ den Wert in KB eintragen (10 bis 50.000, Standard 500).\n3. Optional „Falls nötig Abmessungen verkleinern“ anhaken.\nDie Qualität wird automatisch gesenkt, höchstens bis zum Regler „Qualität“. „Geschätzt: ≈ … pro Bild · ≈ … gesamt“ zeigt die erwartete Größe, hochgerechnet aus den ersten Bildern.\nErscheint „Die Zielgröße ist nicht bei allen Bildern erreichbar“ oder nach dem Export „… Bild(er) überschreiten trotz niedrigster Qualität … KB“, erhöhen Sie das Ziel oder lassen Sie das Verkleinern zu.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/export/ExportTargetSize.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/lib/features/target-size.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/lib/core/recipes.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/views/AppPage.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.bedienung.zielgroesse.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Set a maximum file size per image, such as under 500 KB",
+      "keywords": [
+        "file size",
+        "kb",
+        "mb",
+        "compress",
+        "make smaller",
+        "maximum file size",
+        "target size",
+        "500 kb",
+        "1 mb",
+        "upload limit",
+        "exceed",
+        "200 kb",
+        "under",
+        "keep file size"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app?lang=en",
+      "content": "When exporting with “Save As…” or “ZIP”, the tool can bring every file below a maximum size:\n1. Choose JPG or WebP as the “Image Format” (not available for PNG).\n2. Tick “Maximum file size per image” and enter the value in KB under “At most” (10 to 50,000, default 500).\n3. Optionally tick “Reduce dimensions if needed”.\nQuality is lowered automatically, never above the “Quality” slider. “Estimated: ≈ … per image · ≈ … total” shows the expected size, extrapolated from the first images.\nIf “The target size cannot be reached for every image” appears, or after the export “… image(s) exceed … KB even at the lowest quality”, raise the target or allow reducing dimensions.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/export/ExportTargetSize.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/lib/features/target-size.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/lib/core/recipes.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/views/AppPage.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.technik.exif-metadaten.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Bleiben EXIF-Daten wie Aufnahmedatum und GPS beim Export erhalten?",
+      "keywords": [
+        "exif",
+        "metadaten",
+        "gps",
+        "standort",
+        "aufnahmedatum",
+        "kamera",
+        "entfernen",
+        "behalten",
+        "datenschutz",
+        "ausrichtung",
+        "gps entfernen",
+        "fotos"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app",
+      "content": "Standardmäßig nicht: Exportierte Bilder enthalten keine EXIF-Daten, also auch keinen GPS-Standort.\nMöchten Sie Kamera, Aufnahmedatum und GPS behalten, haken Sie beim Export per „Speichern…“ oder „ZIP“ „EXIF-Metadaten erhalten (Kamera, Aufnahmedatum, GPS)“ an. Die Daten werden aus der Originaldatei in JPG, PNG und WebP übernommen. Die Ausrichtungsangabe wird zurückgesetzt, weil die Pixel schon richtig gedreht sind.\nAchtung: Mit dem Haken bleibt eine GPS-Position enthalten. Lassen Sie ihn für Bilder, die Sie veröffentlichen, aus. PDF und SVG enthalten nie EXIF-Daten der Bilder.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/lib/core/exif.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/ExportSettingsModal.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/views/AppPage.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.technik.exif-metadaten.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Are EXIF data such as capture date and GPS kept on export?",
+      "keywords": [
+        "exif",
+        "metadata",
+        "gps",
+        "location",
+        "capture date",
+        "camera",
+        "remove",
+        "keep",
+        "privacy",
+        "orientation",
+        "photos"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app?lang=en",
+      "content": "Not by default: exported images contain no EXIF data, so no GPS location either.\nIf you want to keep camera, capture date and GPS, tick “Keep EXIF metadata (camera, capture date, GPS)” when exporting with “Save As…” or “ZIP”. The data is copied from the original file into JPG, PNG and WebP. The orientation tag is reset because the pixels are already rotated correctly.\nNote: with this option a GPS location stays in the file. Leave it off for images you publish. PDF and SVG never contain the images’ EXIF data.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/lib/core/exif.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/ExportSettingsModal.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/views/AppPage.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.bedienung.svg-export.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Bilder als SVG vektorisieren: Einstellungen und Grenzen",
+      "keywords": [
+        "svg",
+        "vektor",
+        "vektorisieren",
+        "vektorgrafik",
+        "logo vektorisieren",
+        "nachzeichnen",
+        "farbmodus",
+        "schwarz-weiß",
+        "detailgrad",
+        "ultra",
+        "server",
+        "service nicht verfügbar"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app",
+      "content": "Mit „SVG“ in der Export-Leiste wandeln Sie Bilder in Vektorgrafiken um. Das klappt am besten bei Logos, Icons und einfachen Grafiken, Fotos werden sehr groß und flächig.\nEinstellungen im Fenster „Als SVG exportieren“:\n- „Farbmodus“: „Farbe“ oder „Schwarz-Weiß“.\n- „Qualität“: „Standard (Originalauflösung)“, „Hoch (schärfer)“ (Standard) oder „Ultra (maximale Schärfe)“; höhere Stufen vergrößern kleine Bilder vor dem Nachzeichnen.\n- „Detailgrad“ 1–32 (Standard 4): niedriger = mehr Details, höher = glattere Kurven.\n- „Dateiname“ für das ZIP bei mehreren Bildern.\nEin Bild ergibt eine .svg-Datei, mehrere ein ZIP. Die Umwandlung läuft auf dem KodiniTools-Server: Jedes Bild wird mit seinen Bearbeitungen als PNG hochgeladen, nach der Umwandlung sofort gelöscht. Je Bild sind bis 20 MB möglich; größere Bilder werden übersprungen und mit „… Bild(er) ohne SVG: …“ gemeldet. Große Serien schickt das Tool in Paketen zu 25 Bildern und fasst alles in einem ZIP zusammen. „Der SVG-Konvertierungsservice ist nicht verfügbar.“ bedeutet, dass der Server gerade nicht erreichbar ist; versuchen Sie es später.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/lib/features/export-svg.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/ExportSettingsModal.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/views/AppPage.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "backend/main.py"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.bedienung.svg-export.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Vectorize images as SVG: settings and limits",
+      "keywords": [
+        "svg",
+        "vector",
+        "vectorize",
+        "vector graphics",
+        "vectorize logo",
+        "trace",
+        "color mode",
+        "black and white",
+        "detail level",
+        "ultra",
+        "server",
+        "service unavailable"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app?lang=en",
+      "content": "With “SVG” in the export bar you convert images into vector graphics. This works best for logos, icons and simple graphics; photos become very large and flat.\nSettings in the “Export as SVG” window:\n- “Color mode”: “Color” or “Black & white”.\n- “Quality”: “Standard (original resolution)”, “High (sharper)” (default) or “Ultra (maximum sharpness)”; higher levels upscale small images before tracing.\n- “Detail level” 1–32 (default 4): lower = more detail, higher = smoother curves.\n- “File Name” for the ZIP with several images.\nOne image gives one .svg file, several give a ZIP. The conversion runs on the KodiniTools server: each image is uploaded as PNG with its edits and deleted right after the conversion. Each image may be up to 20 MB; larger images are skipped and reported with “… image(s) without SVG: …”. Large series are sent in packages of 25 images and combined into one ZIP. “The SVG conversion service is unavailable.” means the server cannot be reached right now; try again later.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/lib/features/export-svg.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/ExportSettingsModal.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/views/AppPage.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "backend/main.py"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.bedienung.pdf-export.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "PDF aus Bildern erstellen: Seitenformat, Bilder pro Seite, Kopf- und Fußzeile",
+      "keywords": [
+        "pdf",
+        "pdf erstellen",
+        "pdf exportieren",
+        "seitenformat",
+        "a4",
+        "a3",
+        "a5",
+        "letter",
+        "querformat",
+        "hochformat",
+        "bilder pro seite",
+        "kontaktbogen",
+        "seitenrand",
+        "einpassen",
+        "füllen",
+        "kopfzeile",
+        "fußzeile",
+        "seitenzahlen",
+        "lesezeichen",
+        "titelseite",
+        "autor",
+        "pdf aus bildern",
+        "wie viele bilder",
+        "passen",
+        "pdf-seite"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app",
+      "content": "Bilder auswählen, in der Export-Leiste „PDF (Auswahl)“ oder „PDF (alle Bilder)“ klicken. Im Fenster stellen Sie ein:\n- „Ausrichtung“ Hochformat/Querformat, „Seitenformat“ A4, A5, A3, US Letter, „Quadrat (210 × 210 mm)“ oder „Benutzerdefiniert“ (50–1000 mm).\n- „Seitenrand“ 0–40 mm (Standard 10), „Bilder pro Seite“ 1, 2, 4, 6 oder 9, „Bildanpassung“ „Einpassen (ganzes Bild)“ oder „Füllen (Ränder beschnitten)“.\n- „Kopfzeile“ und „Fußzeile“ mit Platzhaltern {page}, {total}, {title}, {date}, „Seitenzahlen anzeigen“, „Lesezeichen erstellen“ (an), „Autor (optional)“.\n„Exportieren“ fragt nach dem Speicherort und erzeugt das PDF im Browser; „Abbrechen“ im Fortschritt stoppt.\nAufbau: zuerst eine Titelseite („Bildersammlung“, Bildanzahl, Autor, Datum) oder Ihre eigene Startseite, dann die Kommentarseiten, dann die Bilder. Die Bilder werden als JPEG mit höchstens 1920 px Kantenlänge eingebettet; Transparenz wird weiß. Die Einstellungen bleiben bis zum Neuladen erhalten.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/ExportSettingsModal.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/lib/features/export-pdf.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/stores/pdfDocument.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/views/AppPage.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.bedienung.pdf-export.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Create a PDF from images: page size, images per page, header and footer",
+      "keywords": [
+        "pdf",
+        "create pdf",
+        "export pdf",
+        "page size",
+        "a4",
+        "a3",
+        "a5",
+        "letter",
+        "landscape",
+        "portrait",
+        "images per page",
+        "contact sheet",
+        "margin",
+        "fit",
+        "fill",
+        "header",
+        "footer",
+        "page numbers",
+        "bookmarks",
+        "title page",
+        "author",
+        "pdf from images",
+        "how many images",
+        "one page"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app?lang=en",
+      "content": "Select images and click “PDF (selection)” or “PDF (all images)” in the export bar. In the window you set:\n- “Orientation” portrait/landscape, “Page size” A4, A5, A3, US Letter, “Square (210 × 210 mm)” or “Custom” (50–1000 mm).\n- “Page margin” 0–40 mm (default 10), “Images per page” 1, 2, 4, 6 or 9, “Image fit” “Fit (whole image)” or “Fill (edges cropped)”.\n- “Header” and “Footer” with placeholders {page}, {total}, {title}, {date}, “Show page numbers”, “Create bookmarks” (on), “Author (optional)”.\n“Export” asks for the location and creates the PDF in the browser; “Cancel” in the progress stops it.\nStructure: first a title page (“Bildersammlung”/image collection, image count, author, date) or your own front page, then the comment pages, then the images. Images are embedded as JPEG with at most 1920 px on the long edge; transparency becomes white. The settings are kept until you reload.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/ExportSettingsModal.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/lib/features/export-pdf.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/stores/pdfDocument.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/views/AppPage.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.bedienung.pdf-passwort.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "PDF mit Passwort schützen und Drucken erlauben oder sperren",
+      "keywords": [
+        "passwort",
+        "kennwort",
+        "pdf passwort",
+        "verschlüsseln",
+        "schützen",
+        "drucken erlauben",
+        "umlaute",
+        "ungültiges passwort",
+        "rc4",
+        "sicherheit",
+        "abgelehnt",
+        "passwort ungültig",
+        "passwort geht nicht"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app",
+      "content": "Im PDF-Fenster „PDF mit Passwort schützen“ anhaken und das „Passwort zum Öffnen“ eingeben („Anzeigen“ blendet es ein).\n- Erlaubt sind 1–32 Zeichen ohne Umlaute, ß und Emojis (nur ASCII). Sonst erscheint „Bitte 1–32 Zeichen ohne Umlaute oder Sonderzeichen außerhalb von ASCII eingeben.“ und „Exportieren“ bleibt gesperrt.\n- „Drucken erlauben“ (an) legt fest, ob das geöffnete PDF gedruckt werden darf.\nDas PDF nutzt die Standard-Verschlüsselung RC4 mit 40 Bit. Sie schützt vor zufälligem Öffnen, nicht vor gezielten Angriffen. Das Passwort wird nicht gespeichert; ohne es lässt sich das PDF nicht öffnen. Bei „Drucken“ entfällt der Schutz, weil das PDF Ihr Gerät nicht verlässt.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/ExportSettingsModal.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/lib/features/export-pdf.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/stores/pdfDocument.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.bedienung.pdf-passwort.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Protect a PDF with a password and allow or block printing",
+      "keywords": [
+        "password",
+        "pdf password",
+        "encrypt",
+        "protect",
+        "allow printing",
+        "umlauts",
+        "invalid password",
+        "rc4",
+        "security",
+        "rejected"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app?lang=en",
+      "content": "In the PDF window tick “Protect PDF with a password” and enter the “Password to open” (“Show” reveals it).\n- 1–32 characters are allowed, without umlauts, ß or emoji (ASCII only). Otherwise “Please enter 1–32 characters, ASCII only (no umlauts or emoji).” appears and “Export” stays disabled.\n- “Allow printing” (on) decides whether the opened PDF may be printed.\nThe PDF uses standard RC4 encryption with 40 bits. It prevents casual opening but not targeted attacks. The password is not stored; without it the PDF cannot be opened. With “Print” the protection is skipped because the PDF never leaves your device.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/ExportSettingsModal.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/lib/features/export-pdf.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/stores/pdfDocument.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.bedienung.pdf-wasserzeichen.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Wasserzeichen auf allen PDF-Seiten",
+      "keywords": [
+        "pdf wasserzeichen",
+        "wasserzeichen pdf",
+        "vertraulich",
+        "entwurf",
+        "logo im pdf",
+        "alle seiten",
+        "seitenwasserzeichen",
+        "wasserzeichen ins pdf",
+        "pdf einfügen"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app",
+      "content": "Im PDF-Fenster gibt es einen eigenen Bereich „Wasserzeichen“. Es liegt über jeder PDF-Seite, auch über Start- und Kommentarseiten.\n- „Wasserzeichen aktivieren“, Text eingeben (z. B. „Vertraulich“), dann Schriftart, Größe, Fett/Kursiv, Farbe, Deckkraft, Drehung und Position wie in der Stapelbearbeitung. Voreingestellt ist ein dezentes Grau mit 25 % Deckkraft.\n- „Logo (optional)“: „Logo wählen“ (PNG, JPG, WebP, AVIF oder SVG), „Ersetzen“, „Entfernen“. Das Logo wird nicht gedreht.\nDas ist unabhängig vom Bild-Wasserzeichen der Stapelbearbeitung: Ein dort gesetztes Wasserzeichen steckt bereits in den Bildern und erscheint im PDF zusätzlich.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/ExportSettingsModal.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/lib/features/export-pdf.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/stores/pdfDocument.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.bedienung.pdf-wasserzeichen.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Watermark on every PDF page",
+      "keywords": [
+        "pdf watermark",
+        "watermark pdf",
+        "confidential",
+        "draft",
+        "logo in pdf",
+        "all pages",
+        "page watermark",
+        "watermark in pdf"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app?lang=en",
+      "content": "The PDF window has its own “Watermark” section. It is placed over every PDF page, including cover and comment pages.\n- “Enable watermark”, enter text (e.g. “Confidential”), then font, size, bold/italic, color, opacity, rotation and position as in Batch Edit. A subtle gray at 25 % opacity is preset.\n- “Logo (optional)”: “Choose logo” (PNG, JPG, WebP, AVIF or SVG), “Replace”, “Remove”. The logo is not rotated.\nThis is separate from the image watermark of Batch Edit: a watermark set there is already part of the images and appears in the PDF in addition.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/ExportSettingsModal.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/lib/features/export-pdf.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/stores/pdfDocument.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.bedienung.drucken.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Bilder direkt drucken",
+      "keywords": [
+        "drucken",
+        "ausdrucken",
+        "drucker",
+        "druckdialog",
+        "iphone drucken",
+        "android drucken",
+        "druckansicht"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app",
+      "content": "Bilder auswählen, „PDF (Auswahl)“ oder „PDF (alle Bilder)“ öffnen, Layout einstellen und unten „Drucken“ klicken. Das Tool erstellt das PDF und druckt es auf diesem Gerät, ohne Server:\n- Computer-Browser: Der Druckdialog öffnet sich direkt („Druckdialog geöffnet“).\n- iPhone und iPad: Das PDF öffnet sich in einem neuen Tab, dort „Teilen → Drucken“.\n- Geräte ohne PDF-Anzeige, etwa viele Android-Handys: Das PDF wird gespeichert („PDF gespeichert: Öffnen Sie die Datei, um sie zu drucken“).\nEin PDF-Passwort wird beim Drucken nicht gesetzt. Öffnet sich auf dem iPhone kein Tab, erlauben Sie Pop-ups für kodinitools.com.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/ExportSettingsModal.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/lib/features/print-pdf.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/views/AppPage.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.bedienung.drucken.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Print images directly",
+      "keywords": [
+        "print",
+        "print out",
+        "printer",
+        "print dialog",
+        "print on iphone",
+        "print on android",
+        "print view"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app?lang=en",
+      "content": "Select images, open “PDF (selection)” or “PDF (all images)”, set the layout and click “Print” at the bottom. The tool creates the PDF and prints it on this device, without a server:\n- Desktop browser: the print dialog opens directly (“Print dialog opened”).\n- iPhone and iPad: the PDF opens in a new tab; use “Share → Print” there.\n- Devices without a PDF viewer, such as many Android phones: the PDF is saved (“PDF saved: open the file to print it”).\nNo PDF password is set when printing. If no tab opens on the iPhone, allow pop-ups for kodinitools.com.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/ExportSettingsModal.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/lib/features/print-pdf.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/views/AppPage.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.bedienung.bildkommentar.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Bildunterschrift im PDF: Kommentar unter ein Bild setzen",
+      "keywords": [
+        "kommentar",
+        "bildkommentar",
+        "bildunterschrift",
+        "beschriftung",
+        "text unter bild",
+        "dateiname im pdf",
+        "untertitel",
+        "kommentar hinzufügen",
+        "bild kommentieren"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app",
+      "content": "Unter jedes Bild im PDF kann ein eigener Text.\n1. Auf der Bildkarte den Zauberstab („Bearbeiten und Exportieren“) klicken.\n2. Im Feld „Bildkommentar (PDF)“ den Text eingeben, mehrzeilig, bis 1.000 Zeichen.\n3. „Änderungen übernehmen“, dann „Speichern“.\nDer Kommentar steht zentriert unter dem Bild (11 pt bei einem Bild pro Seite). Er nimmt höchstens etwa ein Drittel der Bildzelle ein; längerer Text wird gekürzt. Den Dateinamen druckt das PDF nicht. Mit „Lesezeichen erstellen“ erscheint der Kommentar auch im Inhaltsverzeichnis des PDF-Viewers.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/ImageEditor.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/lib/features/export-pdf.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.bedienung.bildkommentar.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Image caption in the PDF: put a comment below an image",
+      "keywords": [
+        "comment",
+        "image comment",
+        "caption",
+        "label",
+        "text below image",
+        "file name in pdf",
+        "subtitle",
+        "add comment",
+        "comment on image"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app?lang=en",
+      "content": "Each image in the PDF can have its own text below it.\n1. Click the magic wand (“Edit and Export”) on the image card.\n2. Enter the text in the “Image comment (PDF)” field, multiple lines, up to 1,000 characters.\n3. Click “Apply changes”, then “Save”.\nThe comment appears centered below the image (11 pt with one image per page). It takes at most about a third of the image cell; longer text is cut off. The PDF does not print the file name. With “Create bookmarks”, the comment also appears in the PDF viewer’s table of contents.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/ImageEditor.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/lib/features/export-pdf.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.bedienung.pdf-designer.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "PDF-Designer: eigene Startseite und Kommentarseiten gestalten",
+      "keywords": [
+        "startseite",
+        "deckblatt",
+        "titelseite",
+        "kommentarseite",
+        "designer",
+        "pdf designer",
+        "pdf editor",
+        "gestalten",
+        "text hinzufügen",
+        "bild hinzufügen",
+        "formen",
+        "platzhalter",
+        "{title}",
+        "{date}",
+        "{images}",
+        "{author}",
+        "fett",
+        "kursiv",
+        "kommentarseite einfügen",
+        "startseite gestalten"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app",
+      "content": "Im PDF-Fenster „Eigene Startseite gestalten“ bzw. „Kommentarseite hinzufügen“ anhaken und „Startseite gestalten“ bzw. „Kommentarseite gestalten“ klicken.\n- „Werkzeuge“: „Text hinzufügen“, „Bild hinzufügen“ (vom Gerät), „Aus der Bildserie (…)“ für bereits geladene Bilder, „Formen“ Rechteck, Kreis, Linie, „Seite leeren“.\n- „Eigenschaften“ des gewählten Elements: Text, Schriftart, Schriftgröße, Textfarbe, Ausrichtung, Fett/Kursiv, Breite, Höhe, Deckkraft, Position, Ebene „Vorne“/„Hinten“, bei Formen Füll- und Randfarbe, Randstärke, Eckenradius. Doppelklick auf einen Text bearbeitet ihn direkt; **fett** und *kursiv* gehen im Text.\n- Platzhalter {title}, {date}, {images}, {author} werden beim Export ersetzt.\nMit „Speichern (… Elemente)“ übernehmen. Das „✕“ oder „Abbrechen“ fragt bei ungespeicherten Änderungen, ob sie verworfen werden sollen („Verwerfen“ oder „Weiter bearbeiten“). Die Startseite ersetzt die automatische Titelseite und hat keine Kopf- und Fußzeile.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/pdf-designer/PdfPageDesigner.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/pdf-designer/PdfDesignerTools.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/pdf-designer/PdfDesignerProperties.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/pdf-designer/PdfDesignerImagePicker.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/ExportSettingsModal.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.bedienung.pdf-designer.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "PDF designer: design your own front page and comment pages",
+      "keywords": [
+        "front page",
+        "cover",
+        "title page",
+        "comment page",
+        "designer",
+        "pdf designer",
+        "pdf editor",
+        "design",
+        "add text",
+        "add image",
+        "shapes",
+        "placeholders",
+        "{title}",
+        "{date}",
+        "{images}",
+        "{author}",
+        "bold",
+        "italic",
+        "add comment page"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app?lang=en",
+      "content": "In the PDF window tick “Design Custom Front Page” or “Add Comment Page” and click “Design Front Page” or “Design Comment Page”.\n- “Tools”: “Add Text”, “Add Image” (from the device), “From image series (…)” for images already loaded, “Shapes” rectangle, circle, line, “Clear Page”.\n- “Properties” of the selected element: text, font, font size, text color, alignment, bold/italic, width, height, opacity, position, layer front/back, for shapes fill and stroke color, stroke width, corner radius. Double-click a text to edit it directly; **bold** and *italic* work inside the text.\n- Placeholders {title}, {date}, {images}, {author} are replaced on export.\nApply with “Save (… elements)”. The “✕” or “Cancel” asks whether to discard unsaved changes (“Discard” or “Keep editing”). The front page replaces the automatic title page and has no header or footer.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/pdf-designer/PdfPageDesigner.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/pdf-designer/PdfDesignerTools.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/pdf-designer/PdfDesignerProperties.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/pdf-designer/PdfDesignerImagePicker.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/ExportSettingsModal.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.bedienung.pdf-designer-seiten.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "PDF-Designer: Seiten verwalten, Elemente ausrichten, Hintergrund setzen",
+      "keywords": [
+        "neue seite",
+        "seite löschen",
+        "seite duplizieren",
+        "seiten sortieren",
+        "mehrseitig",
+        "ausrichten",
+        "verteilen",
+        "zentrieren",
+        "duplizieren",
+        "hintergrund",
+        "seitenhintergrund",
+        "hintergrundbild",
+        "zoom",
+        "vorschau",
+        "tastenkürzel",
+        "frei anordnen",
+        "text",
+        "bilder platzieren"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app",
+      "content": "- Seiten (nur Kommentarseiten): „Neue Seite“, „Seite duplizieren“, „Seite löschen“ (die letzte Seite bleibt), Seiten-Miniaturen zum Sortieren ziehen, mit den Pfeilen blättern.\n- „Seitenhintergrund“: Farbe wählen, „Bild wählen“ bzw. „Bild ersetzen“, „Hintergrund entfernen“.\n- „Anordnen“: mehrere Elemente mit Umschalt+Klick wählen, dann links, mittig, rechts, oben, mittig oder unten ausrichten, „Ausrichten an der Seite“ oder „… an der Auswahl“, ab drei Elementen „Horizontal/Vertikal verteilen“, „Duplizieren“, „Löschen“.\n- Kürzel: Strg+A alles, Strg+D duplizieren, Strg+C/V kopieren/einfügen, Pfeiltasten verschieben, Alt beim Ziehen ohne Einrasten, Strg+Z/Strg+Y.\n- Zoom mit Lupe +/−, „Vorschau“ zeigt alle Seiten.\nKommentarseiten ohne eigene Fußzeile erhalten unten „Erstellt am … • Kommentarseite …“.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/pdf-designer/PdfDesignerPageToolbar.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/pdf-designer/PdfDesignerArrange.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/pdf-designer/PdfDesignerBackground.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/pdf-designer/PdfDesignerPreview.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/pdf-designer/PdfPageDesigner.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.bedienung.pdf-designer-seiten.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "PDF designer: manage pages, align elements, set the background",
+      "keywords": [
+        "new page",
+        "delete page",
+        "duplicate page",
+        "reorder pages",
+        "multi-page",
+        "align",
+        "distribute",
+        "center",
+        "duplicate",
+        "background",
+        "page background",
+        "background image",
+        "zoom",
+        "preview",
+        "shortcuts",
+        "freely arrange",
+        "text",
+        "place images"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app?lang=en",
+      "content": "- Pages (comment pages only): “New Page”, “Duplicate page”, “Delete Page” (the last page stays), drag page thumbnails to reorder, browse with the arrows.\n- “Page background”: choose a color, “Choose image” or “Replace image”, “Remove background”.\n- “Arrange”: select several elements with Shift+click, then align left, center, right, top, middle or bottom, “Align to page” or “Align to selection”, with three or more elements “Distribute horizontally/vertically”, “Duplicate”, “Delete”.\n- Shortcuts: Ctrl+A all, Ctrl+D duplicate, Ctrl+C/V copy/paste, arrow keys move, Alt while dragging without snapping, Ctrl+Z/Ctrl+Y.\n- Zoom with the magnifier +/−; “Preview” shows all pages.\nComment pages without your own footer get “Created on … • Comment page …” at the bottom.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/pdf-designer/PdfDesignerPageToolbar.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/pdf-designer/PdfDesignerArrange.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/pdf-designer/PdfDesignerBackground.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/pdf-designer/PdfDesignerPreview.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/pdf-designer/PdfPageDesigner.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.bedienung.pdf-vorlagen.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Vorlagen im PDF-Designer: Fotobuch, Bericht, eigene Vorlagen",
+      "keywords": [
+        "vorlage",
+        "vorlagen",
+        "fotobuch",
+        "bericht",
+        "portfolio",
+        "notiz",
+        "zwei spalten",
+        "eigene vorlage",
+        "vorlage speichern",
+        "vorlagen exportieren",
+        "vorlagen importieren",
+        "browser-speicher voll",
+        "pdf-startseite",
+        "startseite",
+        "deckblatt",
+        "layout",
+        "layout speichern"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app",
+      "content": "Im Designer unter „Vorlagen“:\n- „Vorlage wählen …“ → „Mitgeliefert“: Fotobuch, Bericht, Portfolio, Notiz, Zwei Spalten. „Anwenden“ setzt die Vorlage auf die aktuelle Seite; enthält sie schon Elemente, fragt das Tool, ob sie ersetzt werden sollen.\n- Eigene Vorlage: Namen unter „Name für eigene Vorlage“ eingeben und „Speichern“; sie erscheint unter „Eigene“.\n- „Vorlagen exportieren“ und „Vorlagen importieren“ (JSON-Datei) sichern oder übertragen Ihre Vorlagen.\nEigene Vorlagen liegen im Browser (localStorage). Bilder darin brauchen viel Platz; dann erscheint „Speichern nicht möglich: Der Browser-Speicher ist voll.“ Entfernen Sie alte Vorlagen oder verwenden Sie kleinere Bilder. Bei einer fremden Datei meldet das Tool „Die Datei enthält keine gültigen Vorlagen.“",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/pdf-designer/PdfDesignerTemplates.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/lib/designer/templates.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.bedienung.pdf-vorlagen.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Templates in the PDF designer: photo book, report, your own templates",
+      "keywords": [
+        "template",
+        "templates",
+        "photo book",
+        "report",
+        "portfolio",
+        "note",
+        "two columns",
+        "own template",
+        "save template",
+        "export templates",
+        "import templates",
+        "browser storage full",
+        "front page",
+        "layout",
+        "save layout"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app?lang=en",
+      "content": "In the designer under “Templates”:\n- “Choose template …” → “Built-in”: Photo book, Report, Portfolio, Note, Two columns. “Apply” puts the template on the current page; if it already has elements, the tool asks whether to replace them.\n- Your own template: enter a name under “Name for your template” and click “Save”; it appears under “My templates”.\n- “Export templates” and “Import templates” (JSON file) back up or move your templates.\nYour templates are stored in the browser (localStorage). Images in them take a lot of space; then “Could not save: browser storage is full.” appears. Remove old templates or use smaller images. For a foreign file the tool reports “The file does not contain valid templates.”",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/pdf-designer/PdfDesignerTemplates.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/lib/designer/templates.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.bedienung.einzelbild-editor.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Einzelbild-Editor öffnen, übernehmen und speichern",
+      "keywords": [
+        "einzelbild",
+        "editor",
+        "einzelnes bild bearbeiten",
+        "zauberstab",
+        "bearbeiten und exportieren",
+        "änderungen übernehmen",
+        "speichern",
+        "abbrechen",
+        "zurücksetzen",
+        "änderungen weg",
+        "nicht gespeichert",
+        "einzelnes bild"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app",
+      "content": "Für ein einzelnes Bild klicken Sie auf der Bildkarte auf den Zauberstab („Bearbeiten und Exportieren“). Links sehen Sie die Vorschau mit Abmessungen und geschätzter Dateigröße, rechts die Bereiche Dateiname, Bildkommentar, Text, Filter, Zuschneiden, Transformationen, Größe ändern und Exportieren.\nSo sichern Sie das Ergebnis in der Serie:\n1. Bearbeiten.\n2. „Änderungen übernehmen“: wendet eine neue Größe an und zeigt „Nachher“.\n3. „Speichern“ (erscheint an derselben Stelle): schreibt alles in die Bildkarte zurück.\n„Abbrechen“, das „✕“ oder ein Klick neben das Fenster schließen den Editor. Gibt es ungespeicherte Änderungen, fragt das Tool vorher, ob sie verworfen werden sollen („Verwerfen“ oder „Weiter bearbeiten“). „Zurücksetzen“ stellt Bild, Filter und Dateinamen auf das Original zurück. Strg+Z/Strg+Y wirken im Editor auf die Editor-Schritte.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/ImageEditor.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/ImageCard.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.bedienung.einzelbild-editor.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Open, apply and save in the single image editor",
+      "keywords": [
+        "single image",
+        "editor",
+        "edit one image",
+        "magic wand",
+        "edit and export",
+        "apply changes",
+        "save",
+        "cancel",
+        "reset",
+        "changes lost",
+        "not saved",
+        "edit a single image"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app?lang=en",
+      "content": "For a single image, click the magic wand (“Edit and Export”) on the image card. On the left you see the preview with dimensions and estimated file size; on the right the sections File Name, Image comment, Text, Filters, Crop, Transformations, Resize and Export.\nTo keep the result in the series:\n1. Edit.\n2. “Apply changes”: applies a new size and shows “After”.\n3. “Save” (appears in the same place): writes everything back to the image card.\n“Cancel”, the “✕” or a click outside the window close the editor. If there are unsaved changes, the tool first asks whether to discard them (“Discard” or “Keep editing”). “Reset” returns image, filters and file name to the original. Ctrl+Z/Ctrl+Y work on the editor steps inside the editor.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/ImageEditor.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/ImageCard.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.bedienung.editor-filter-vergleich.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Einzelbild-Editor: Filter, Vorher-Nachher-Vergleich und Look auf alle Bilder übertragen",
+      "keywords": [
+        "vorher",
+        "nachher",
+        "vergleich",
+        "vorher nachher",
+        "filter",
+        "presets",
+        "filter zurücksetzen",
+        "auf alle bilder anwenden",
+        "auf mehrere bilder anwenden",
+        "look übertragen",
+        "großansicht"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app",
+      "content": "- Filter: dieselben Regler und Presets wie in der Stapelbearbeitung (Helligkeit, Kontrast, Sättigung, Vibrance, Wärme, Farbton, Graustufen, Sepia, Vignette, Weichzeichner, Deckkraft, Invertieren). „Filter zurücksetzen“ stellt alle auf Standard.\n- Vergleich: Über der Vorschau „Vorher“ (Original), „Vergleich“ (Trennlinie zum Ziehen, links Original, rechts Ergebnis) und „Nachher“. Ein Klick auf das Bild öffnet die Großansicht.\n- „Auf mehrere Bilder anwenden“ (ab zwei Bildern): „Alle Bilder (…)“ oder „Auswahl (…)“ überträgt die aktuellen Filter samt Preset sofort auf diese Bilder. Zuschnitt, Größe und Text bleiben bildspezifisch.\nFür das aktuelle Bild selbst gilt der Filter erst nach „Änderungen übernehmen“ und „Speichern“.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/editor/EditorFiltersSection.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/ImageEditor.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/lib/core/filter-presets.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.bedienung.editor-filter-vergleich.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Single image editor: filters, before/after comparison and copying a look to all images",
+      "keywords": [
+        "before",
+        "after",
+        "compare",
+        "before after",
+        "filter",
+        "presets",
+        "reset filters",
+        "apply to all images",
+        "apply to multiple images",
+        "copy look",
+        "large view"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app?lang=en",
+      "content": "- Filters: the same sliders and presets as in Batch Edit (brightness, contrast, saturation, vibrance, warmth, hue, grayscale, sepia, vignette, blur, opacity, invert). “Reset filters” sets all to default.\n- Compare: above the preview “Before” (original), “Compare” (draggable divider, original left, result right) and “After”. Clicking the image opens the large view.\n- “Apply to multiple images” (with two or more images): “All images (…)” or “Selection (…)” copies the current filters including preset to these images immediately. Crop, size and text stay per image.\nFor the current image itself the filter only applies after “Apply changes” and “Save”.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/editor/EditorFiltersSection.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/ImageEditor.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/lib/core/filter-presets.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.bedienung.editor-text.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Text auf ein Bild schreiben im Einzelbild-Editor",
+      "keywords": [
+        "text",
+        "text hinzufügen",
+        "beschriften",
+        "schrift",
+        "schriftart",
+        "schriftgröße",
+        "umrandung",
+        "schatten",
+        "text verschieben",
+        "text löschen",
+        "text bearbeiten",
+        "mehrzeilig",
+        "kontur",
+        "umriss",
+        "text aufs bild"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app",
+      "content": "1. Im Editor im Bereich „Text“ auf „Text hinzufügen“ klicken.\n2. Text eingeben (mehrzeilig möglich) und auf dem Bild an die gewünschte Stelle ziehen.\n3. Einstellen: „Schriftgröße“ 6–300, „Schriftart“ (System wie Arial, Georgia, Impact oder eigene Schriften wie Satoshi), Farbe (Standard Weiß), Fett, Kursiv, Ausrichtung, „Deckkraft“, „Umrandung“ (Farbe, Breite 0–20) und „Schatten“ (Farbe, Deckkraft, Weichzeichner, Versatz X/Y).\nMehrere Textfelder sind möglich, „Text löschen“ entfernt das gewählte.\nBeim „Speichern“ wird der Text fest ins Bild gezeichnet und lässt sich danach nicht mehr bearbeiten; nur „Zurücksetzen“ auf das Original entfernt ihn. „Als Datei herunterladen“ enthält auch noch nicht übernommenen Text.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/editor/EditorTextSection.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/TextOverlay.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/ImageEditor.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/lib/core/types.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.bedienung.editor-text.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Write text on an image in the single image editor",
+      "keywords": [
+        "text",
+        "add text",
+        "caption",
+        "lettering",
+        "font",
+        "font size",
+        "stroke",
+        "shadow",
+        "move text",
+        "delete text",
+        "edit text",
+        "multi-line",
+        "outline",
+        "put text",
+        "text on image"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app?lang=en",
+      "content": "1. In the editor, click “Add text” in the “Text” section.\n2. Enter the text (multiple lines allowed) and drag it to the desired spot on the image.\n3. Adjust: “Font size” 6–300, “Font” (system fonts such as Arial, Georgia, Impact or custom fonts such as Satoshi), color (default white), bold, italic, alignment, “Opacity”, “Stroke” (color, width 0–20) and “Shadow” (color, opacity, blur, offset X/Y).\nSeveral text boxes are possible; “Delete text” removes the selected one.\nOn “Save” the text is burned into the image and can no longer be edited; only resetting to the original removes it. “Download as file” also includes text not applied yet.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/editor/EditorTextSection.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/TextOverlay.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/ImageEditor.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/lib/core/types.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.bedienung.editor-zuschneiden-drehen.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Ein Bild zuschneiden, drehen, spiegeln oder begradigen",
+      "keywords": [
+        "zuschneiden",
+        "beschneiden",
+        "ausschnitt",
+        "freier zuschnitt",
+        "4:3",
+        "1:1",
+        "16:9",
+        "drehen",
+        "180",
+        "spiegeln",
+        "begradigen",
+        "schief",
+        "horizont",
+        "winkel",
+        "einzelnes bild zuschneiden",
+        "schneiden",
+        "einzelnes bild",
+        "schiefes foto",
+        "foto begradigen"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app",
+      "content": "Im Einzelbild-Editor:\n- „Zuschneiden“: „Zuschneiden starten“, dann unter „Seitenverhältnis“ Frei, 1:1, 4:3 oder 16:9 wählen, den Rahmen an den Griffen ziehen und „Zuschnitt anwenden“ (oder „Abbrechen“).\n- „Transformationen“: „Drehen“ 90° nach links, 180° oder 90° nach rechts; „Spiegeln“ horizontal oder vertikal.\n- „Begradigen“: Regler von −45° bis 45° für schiefe Horizonte, dann „Anwenden“ oder „Zurücksetzen“.\nDanach „Änderungen übernehmen“ und „Speichern“, damit das Ergebnis in die Serie kommt. Für viele Bilder gleichzeitig gibt es Drehen, Spiegeln und 1:1/16:9/2:3 in der Werkzeugleiste.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/editor/EditorCropSection.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/editor/EditorTransformSection.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/CropTool.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/ImageEditor.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.bedienung.editor-zuschneiden-drehen.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Crop, rotate, flip or straighten an image",
+      "keywords": [
+        "crop",
+        "trim",
+        "cut out",
+        "free crop",
+        "4:3",
+        "1:1",
+        "16:9",
+        "rotate",
+        "180",
+        "flip",
+        "straighten",
+        "tilted",
+        "horizon",
+        "angle",
+        "crop single image",
+        "tilted photo"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app?lang=en",
+      "content": "In the single image editor:\n- “Crop”: “Start cropping”, choose Free, 1:1, 4:3 or 16:9 under “Aspect ratio”, drag the frame by its handles and click “Apply crop” (or “Cancel”).\n- “Transformations”: “Rotate” 90° left, 180° or 90° right; “Flip” horizontal or vertical.\n- “Straighten”: slider from −45° to 45° for tilted horizons, then “Apply” or “Reset”.\nThen click “Apply changes” and “Save” so the result goes into the series. For many images at once, rotating, flipping and 1:1/16:9/2:3 are in the toolbar.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/editor/EditorCropSection.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/editor/EditorTransformSection.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/CropTool.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/ImageEditor.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.bedienung.editor-groesse-download.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Einzelbild-Editor: Größe ändern und Bild direkt herunterladen",
+      "keywords": [
+        "größe ändern",
+        "pixel",
+        "ursprungsgröße",
+        "kettensymbol",
+        "als datei herunterladen",
+        "herunterladen",
+        "einzelnes bild speichern",
+        "pdf aus einem bild",
+        "bmp",
+        "gif",
+        "fehler beim erstellen des bildes",
+        "text fehlt",
+        "heruntergeladenen bild",
+        "heruntergeladen",
+        "direkt herunterladen"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app",
+      "content": "- „Größe ändern“: Modus „Exakt“ (Breite B und Höhe H bis 10.000 px, das Kettensymbol koppelt beide), „Prozent“, „Lange Kante“ oder „Einpassen“, optional „Nicht vergrößern“. „Ergebnis: … → … px“ zeigt die neue Größe, „Ursprungsgröße“ setzt sie zurück. Angewendet wird sie mit „Änderungen übernehmen“.\n- „Exportieren“: Format wählen (PNG, JPEG, WebP, PDF, je nach Browser auch BMP oder GIF) und „Als Datei herunterladen“. Die Datei bekommt den Namen aus „Dateiname“ und enthält Filter, Rahmen, Wasserzeichen und auch noch nicht übernommenen Text (JPEG/WebP mit 95 % Qualität). Das PDF enthält das Bild und den Bildkommentar.\nDer Download ändert nichts an der Serie; dafür braucht es „Speichern“. Bei einem Fehler erscheint „Fehler beim Erstellen des Bildes: …“; versuchen Sie dann ein anderes Format.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/editor/EditorResizeSection.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/editor/EditorExportSection.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/ImageEditor.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/lib/features/export-pdf.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.bedienung.editor-groesse-download.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Single image editor: resize and download the image directly",
+      "keywords": [
+        "resize",
+        "pixels",
+        "original size",
+        "chain icon",
+        "download as file",
+        "download",
+        "save single image",
+        "pdf from one image",
+        "bmp",
+        "gif",
+        "error creating the image",
+        "text missing",
+        "missing",
+        "downloaded image",
+        "straight from the editor"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app?lang=en",
+      "content": "- “Resize”: mode “Exact” (width W and height H up to 10,000 px, the chain icon links both), “Percent”, “Long edge” or “Fit”, optionally “Don’t enlarge”. “Result: … → … px” shows the new size, “Original size” resets it. It is applied with “Apply changes”.\n- “Export”: choose the format (PNG, JPEG, WebP, PDF, depending on the browser also BMP or GIF) and click “Download as file”. The file takes the name from “File Name” and contains filters, border, watermark and also text not applied yet (JPEG/WebP at 95 % quality). The PDF contains the image and the image comment.\nThe download does not change the series; that needs “Save”. On an error, “Error creating the image: …” appears; then try another format.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/editor/EditorResizeSection.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/editor/EditorExportSection.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/ImageEditor.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/lib/features/export-pdf.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.technik.sitzung-speicher.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Bleiben meine Bilder nach dem Neuladen erhalten? Was speichert der Browser?",
+      "keywords": [
+        "neuladen",
+        "reload",
+        "browser schließen",
+        "sitzung",
+        "wiederhergestellt",
+        "weg",
+        "verloren",
+        "indexeddb",
+        "speicher voll",
+        "privates fenster",
+        "inkognito",
+        "anderes gerät",
+        "pdf einstellungen weg",
+        "zwischengespeichert",
+        "zwischenspeicher",
+        "neu laden"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app",
+      "content": "Ja. Die Serie wird laufend im Browser-Speicher (IndexedDB) Ihres Geräts gesichert und beim nächsten Öffnen wiederhergestellt („… Bild(er) aus der letzten Sitzung wiederhergestellt“). Nichts davon geht an einen Server.\n- Gesichert: die Bilder, ihre Reihenfolge und Auswahl, Drehen/Zuschnitt/Größe, Filter, Rahmen, Wasserzeichen, Namen und Bildkommentare.\n- Nicht gesichert: der Rückgängig-Verlauf sowie die PDF-Einstellungen mit Start- und Kommentarseiten und Passwort; diese gelten nur bis zum Neuladen.\n- Rezepte und eigene Designer-Vorlagen liegen dauerhaft im localStorage.\nIm privaten Fenster, nach dem Löschen der Browserdaten oder in einem anderen Browser bzw. Gerät ist die Serie nicht da. „Sitzung konnte nicht gesichert werden (Speicher voll?)“ heißt: Der Browser-Speicher reicht nicht, nach einem Neuladen sind Änderungen weg. Exportieren Sie dann zeitnah und entfernen Sie nicht benötigte Bilder.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/lib/core/session-store.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/stores/imageStore.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/views/AppPage.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/stores/pdfDocument.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/lib/core/recipes.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/lib/designer/templates.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.technik.sitzung-speicher.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Are my images kept after reloading? What does the browser store?",
+      "keywords": [
+        "reload",
+        "refresh",
+        "close browser",
+        "session",
+        "restored",
+        "gone",
+        "lost",
+        "indexeddb",
+        "storage full",
+        "private window",
+        "incognito",
+        "other device",
+        "pdf settings gone",
+        "stored temporarily",
+        "temporarily",
+        "still there"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app?lang=en",
+      "content": "Yes. The series is saved continuously in your device’s browser storage (IndexedDB) and restored the next time you open it (“… image(s) restored from your last session”). None of it goes to a server.\n- Saved: the images, their order and selection, rotation/crop/size, filters, border, watermark, names and image comments.\n- Not saved: the undo history and the PDF settings with front and comment pages and password; they only last until you reload.\n- Recipes and your own designer templates are stored permanently in localStorage.\nIn a private window, after clearing browser data or in another browser or device, the series is not there. “Session could not be saved (storage full?)” means the browser storage is not enough and changes will be lost on reload. Export soon and remove images you do not need.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/lib/core/session-store.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/stores/imageStore.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/views/AppPage.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/stores/pdfDocument.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/lib/core/recipes.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/lib/designer/templates.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.bedienung.andere-tools.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Nach dem Export: weiter bearbeiten, neues Projekt oder Bilder an andere Tools übergeben",
+      "keywords": [
+        "export erfolgreich",
+        "weiter bearbeiten",
+        "neues projekt",
+        "mitnehmen",
+        "übergeben",
+        "bildkonverter",
+        "collage maker",
+        "color extractor",
+        "bildergalerie",
+        "bilder übernehmen",
+        "verwerfen",
+        "übertragen",
+        "weitergeben",
+        "schicken",
+        "an anderes tool"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app",
+      "content": "Nach jedem Export erscheint „Export erfolgreich!“:\n- „Weiter bearbeiten“ schließt das Fenster, die Serie bleibt.\n- „Neues Projekt“ entfernt nach einer Rückfrage alle Bilder (Strg+Z holt sie zurück).\n- Unter „Weitere KodiniTools“ öffnen Bildkonverter, Collage Maker oder Color Extractor in einem neuen Tab und übernehmen die Bilder („… Bild(er) mitnehmen“). Übergeben werden höchstens 20 Bilder, verkleinert auf 1.200 px und als JPEG. Die Bilder enthalten alle Bearbeitungen wie beim Export: Filter, Rahmen, Wasserzeichen, Drehen, Zuschnitt, Größe und gespeicherten Text.\nUmgekehrt: Kommen Bilder aus einem anderen KodiniTools-Werkzeug (z. B. der Bildergalerie), zeigt die Batch Bildbearbeitung „… Bilder bereit zur Übernahme“ mit „Bilder übernehmen“ oder „Verwerfen“. Die Übergabe läuft über den Browser-Speicher und verfällt nach 5 Minuten.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/WizardNavigator.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/lib/core/handoff.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/HandoffReceiver.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/composables/useHandoffImport.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.bedienung.andere-tools.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "After the export: keep editing, new project or pass images to other tools",
+      "keywords": [
+        "export successful",
+        "continue editing",
+        "new project",
+        "transfer",
+        "pass on",
+        "image converter",
+        "collage maker",
+        "color extractor",
+        "image gallery",
+        "import images",
+        "dismiss",
+        "send images",
+        "hand over",
+        "pass images",
+        "another tool"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app?lang=en",
+      "content": "After every export, “Export Successful!” appears:\n- “Continue Editing” closes the window; the series stays.\n- “New Project” removes all images after a confirmation (Ctrl+Z brings them back).\n- Under “More KodiniTools”, Image Converter, Collage Maker or Color Extractor open in a new tab and take over the images (“… image(s) to transfer”). At most 20 images are passed, reduced to 1,200 px and as JPEG. The images include all edits as in an export: filters, border, watermark, rotation, crop, size and saved text.\nThe other way round: if images come from another KodiniTools tool (e.g. the image gallery), the Batch Image Editor shows “… images ready to import” with “Import Images” or “Dismiss”. The transfer uses browser storage and expires after 5 minutes.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/WizardNavigator.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/lib/core/handoff.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/HandoffReceiver.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/composables/useHandoffImport.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.fehler.meldungen.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "Häufige Meldungen der Batch Bildbearbeitung und was sie bedeuten",
+      "keywords": [
+        "fehlermeldung",
+        "meldung",
+        "fehler",
+        "keine bilder ausgewählt",
+        "fehler beim exportieren",
+        "export fehlgeschlagen",
+        "konnten nicht übernommen werden",
+        "abgebrochen",
+        "export-leiste fehlt",
+        "knöpfe ausgegraut",
+        "funktioniert nicht",
+        "svg-dienst",
+        "dienst nicht verfügbar",
+        "zip zu groß",
+        "entpacken"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app",
+      "content": "- Export-Leiste oder Bearbeiten-Knöpfe fehlen bzw. sind grau: Es ist kein Bild ausgewählt. Bildkarte anklicken oder Strg+A.\n- „Keine Bilder ausgewählt.“ / „Keine Bilder zum Exportieren ausgewählt.“: zuerst Bilder auswählen.\n- „Fehler beim Exportieren. Bitte erneut versuchen.“: Der Export ist gescheitert, oft wegen zu wenig Arbeitsspeicher bei sehr vielen oder sehr großen Bildern. Weniger Bilder auf einmal exportieren, andere Tabs schließen, Browser neu starten.\n- „PDF mit … Bildern erstellt, … Bild(er) konnten nicht übernommen werden: …“: Die genannten Bilder fehlen im PDF; prüfen oder neu laden.\n- „Speichern abgebrochen: … von … Bildern gespeichert“ bzw. „PDF-Export abgebrochen“: Sie haben abgebrochen.\n- „Der SVG-Konvertierungsservice ist nicht verfügbar.“: Server nicht erreichbar, später erneut versuchen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/views/AppPage.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/StatusBar.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/lib/features/export-svg.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/ExportSettingsModal.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.fehler.meldungen.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "Common messages of the Batch Image Editor and what they mean",
+      "keywords": [
+        "error message",
+        "message",
+        "error",
+        "no images selected",
+        "export failed",
+        "could not be included",
+        "cancelled",
+        "export bar missing",
+        "buttons greyed out",
+        "not working",
+        "svg service",
+        "zip too large",
+        "extract"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app?lang=en",
+      "content": "- Export bar or edit buttons are missing or grey: no image is selected. Click an image card or press Ctrl+A.\n- “No images selected.” / “No images selected to export.”: select images first.\n- “Export failed. Please try again.”: the export did not work, often because of too little memory with very many or very large images. Export fewer images at once, close other tabs, restart the browser.\n- “PDF with … images created, … image(s) could not be included: …”: the named images are missing from the PDF; check them or load them again.\n- “Saving cancelled: … of … images saved” or “PDF export cancelled”: you cancelled.\n- “The SVG conversion service is unavailable.”: the server cannot be reached; try again later.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/views/AppPage.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/StatusBar.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/lib/features/export-svg.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/ExportSettingsModal.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.bedienung.tastenkuerzel.de",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Tastenkürzel der Batch Bildbearbeitung",
+      "keywords": [
+        "tastenkürzel",
+        "shortcuts",
+        "tastatur",
+        "strg+z",
+        "strg+y",
+        "strg+a",
+        "strg+v",
+        "entf",
+        "esc",
+        "pfeiltasten",
+        "strg+d"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app",
+      "content": "Im Bildraster (gilt nicht beim Tippen in Feldern):\n- Strg+Z rückgängig, Strg+Umschalt+Z oder Strg+Y wiederherstellen.\n- Strg+A alle auswählen, Esc Auswahl aufheben.\n- Entf oder Rücktaste: ausgewählte Bilder löschen (mit Rückfrage).\n- Strg+V: Bild aus der Zwischenablage einfügen.\nGroßansicht: Pfeiltasten blättern, Esc schließt.\nEinzelbild-Editor: Strg+Z/Strg+Y für die Editor-Schritte.\nPDF-Designer: Umschalt+Klick Mehrfachauswahl, Strg+A alles, Strg+D duplizieren, Strg+C/V kopieren/einfügen, Pfeiltasten verschieben, Alt beim Ziehen ohne Einrasten, Strg+Z/Strg+Y.\nAuf dem Mac nehmen Sie ⌘ statt Strg.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/views/AppPage.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/ImagePreview.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/ImageEditor.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/pdf-designer/PdfPageDesigner.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    },
+    {
+      "id": "bilder-batchbearbeitung.bedienung.tastenkuerzel.en",
+      "tool_id": "bilder-batchbearbeitung",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Keyboard shortcuts of the Batch Image Editor",
+      "keywords": [
+        "keyboard shortcuts",
+        "shortcuts",
+        "keyboard",
+        "ctrl+z",
+        "ctrl+y",
+        "ctrl+a",
+        "ctrl+v",
+        "delete",
+        "esc",
+        "arrow keys",
+        "ctrl+d",
+        "available"
+      ],
+      "public_url": "https://kodinitools.com/bilderseriebearbeiten/app?lang=en",
+      "content": "In the image grid (not while typing in fields):\n- Ctrl+Z undo, Ctrl+Shift+Z or Ctrl+Y redo.\n- Ctrl+A select all, Esc clear selection.\n- Delete or Backspace: delete selected images (with confirmation).\n- Ctrl+V: paste an image from the clipboard.\nLarge view: arrow keys browse, Esc closes.\nSingle image editor: Ctrl+Z/Ctrl+Y for the editor steps.\nPDF designer: Shift+click multi-select, Ctrl+A all, Ctrl+D duplicate, Ctrl+C/V copy/paste, arrow keys move, Alt while dragging without snapping, Ctrl+Z/Ctrl+Y.\nOn a Mac use ⌘ instead of Ctrl.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/views/AppPage.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/ImagePreview.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/ImageEditor.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/components/pdf-designer/PdfPageDesigner.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "0b52a3c414",
+          "path": "src/locales/en.json"
+        }
+      ]
+    }
+  ]
+}
