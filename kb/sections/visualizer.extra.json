@@ -505,7 +505,7 @@
       "lang": "de",
       "topic": "bedienung",
       "status": "freigegeben",
-      "title": "Text-Animationen: Schreibmaschine, Fade, Skalierung und Slide",
+      "title": "Text-Animationen einstellen: Schreibmaschinen-Effekt, Fade, Skalierung und Slide",
       "keywords": [
         "text-animation",
         "animation",
@@ -524,43 +524,46 @@
         "anzeigedauer",
         "loop",
         "cursor",
-        "permanent"
+        "permanent",
+        "schreibmaschinen-effekt",
+        "effekt einstellen",
+        "einstellen"
       ],
       "public_url": "https://kodinitools.com/visualizer/app",
-      "content": "Ein Text kann vier Animationen bekommen. Beim neuen Text wählen Sie sie über den Knopf „Mit … hinzufügen“, beim ausgewählten Text im Bereich „Text-Animation“.\n- „Schreibmaschinen-Effekt“: „Geschwindigkeit“ 10 bis 200 ms je Buchstabe (Standard 50; niedrig = schneller), „Start-Verzögerung“, „Blinkender Cursor anzeigen“ mit vier Cursor-Zeichen.\n- „Einblend-Effekt (Fade)“: „Einblenden“, „Ausblenden“ oder „Ein- und Ausblenden“.\n- „Skalierungs-Effekt (Scale)“: „Reinzoomen“, „Rauszoomen“ oder „Rein und Raus“, „Start-Größe“ und „End-Größe“ von 0 bis 300 % (100 % = normal).\n- „Hereingleit-Effekt (Slide)“: von links, rechts, oben oder unten; „Distanz“ 10 bis 1000 (100 % = vom Rand des Canvas).\nFür Fade, Skalierung und Slide gilt: „Dauer“ 100 bis 20 000 ms (Standard 1000), „Start-Verzögerung“ bis 20 000 ms und der Verlauf „Linear“, „Ease“, „Ease In“ oder „Ease Out“.\nFür alle Animationen:\n- „Permanent anzeigen“ ist eingeschaltet; der Text bleibt dann stehen. Schalten Sie es aus, legt „Anzeigedauer“ fest, wie lange er sichtbar bleibt: 500 bis 120 000 ms, also höchstens 2 Minuten (Standard 5000 ms).\n- „Animation wiederholen (Loop)“ mit „Pause zwischen Wiederholungen“ (Standard 1000 ms).\n- „Neustart“ beziehungsweise „Animation neu starten“ im Text-Verzeichnis spielt die Animation erneut ab.",
+      "content": "Ein Text kann vier Animationen bekommen, auch gleichzeitig. Beim neuen Text fügt der Knopf „Mit … hinzufügen“ genau eine Animation hinzu; weitere schalten Sie beim ausgewählten Text im Bereich „Text-Animation“ ein.\n- „Schreibmaschinen-Effekt“: „Geschwindigkeit“ 10 bis 200 ms je Buchstabe (Standard 50; niedrig = schneller), „Start-Verzögerung“, „Blinkender Cursor anzeigen“ mit vier Cursor-Zeichen.\n- „Einblend-Effekt (Fade)“: „Einblenden“, „Ausblenden“ oder „Ein- und Ausblenden“.\n- „Skalierungs-Effekt (Scale)“: „Reinzoomen“, „Rauszoomen“ oder „Rein und Raus“, „Start-Größe“ und „End-Größe“ von 0 bis 300 % (100 % = normal).\n- „Hereingleit-Effekt (Slide)“: „Hereinfahren“, „Herausfahren“ oder „Herein und Heraus“, von links, rechts, oben oder unten; „Distanz“ 10 bis 1000 (100 % = vom Rand des Canvas).\nFür Fade, Skalierung und Slide gilt: „Dauer“ 100 bis 20 000 ms (Standard 1000), „Start-Verzögerung“ bis 20 000 ms und der Verlauf „Linear“, „Ease“, „Ease In“ oder „Ease Out“.\nFür alle Animationen:\n- „Permanent anzeigen“ ist eingeschaltet; der Text bleibt dann stehen. Schalten Sie es aus, legt „Anzeigedauer“ fest, wie lange er sichtbar bleibt: 500 bis 120 000 ms, also höchstens 2 Minuten (Standard 5000 ms).\n- „Animation wiederholen (Loop)“ mit „Pause zwischen Wiederholungen“ (Standard 1000 ms).\n- „Neustart“ beziehungsweise „Animation neu starten“ im Text-Verzeichnis spielt die Animation erneut ab.",
       "facts": [],
       "provenance": [
         {
           "repo": "Visualizer",
-          "commit": "3b48bf1da9",
+          "commit": "8a72d16",
           "path": "src/lib/i18n/de.ts",
           "lines": "1849-2142"
         },
         {
           "repo": "Visualizer",
-          "commit": "3b48bf1da9",
+          "commit": "8a72d16",
           "path": "src/lib/i18n/en.ts",
           "lines": "1846-2139"
         },
         {
           "repo": "Visualizer",
-          "commit": "3b48bf1da9",
+          "commit": "8a72d16",
           "path": "src/composables/useNewTextSettings.ts",
           "lines": "40-95"
         },
         {
           "repo": "Visualizer",
-          "commit": "3b48bf1da9",
+          "commit": "8a72d16",
           "path": "src/components/text-manager/text-animations"
         },
         {
           "repo": "Visualizer",
-          "commit": "3b48bf1da9",
+          "commit": "8a72d16",
           "path": "src/lib/displayDuration.ts"
         }
       ],
       "approved": {
-        "hash": "4a5c39ec7d283c9d913f33185532476974d128492bb5191b9a8c9876c8b88177",
+        "hash": "f72801806163799c823a64c4812ce48fc3fe1fcada8052e56b24cfc9428ccf24",
         "date": "2026-11-29",
         "by": "kodini"
       }
@@ -588,40 +591,40 @@
         "permanent"
       ],
       "public_url": "https://kodinitools.com/visualizer/app?lang=en",
-      "content": "A text can have four animations. For a new text you choose them with the “Add with …” button, for a selected text in the “Text animation” area.\n- “Typewriter Effect”: “Speed” 10 to 200 ms per character (default 50; low = faster), “Start Delay”, “Show blinking cursor” with four cursor characters.\n- “Fade Effect”: “Fade In”, “Fade Out” or “Fade In and Out”.\n- “Scale Effect”: “Zoom In”, “Zoom Out” or “Zoom In and Out”, “Start Size” and “End Size” from 0 to 300 % (100 % = normal).\n- “Slide Effect”: from left, right, top or bottom; “Distance” 10 to 1000 (100 % = from the canvas edge).\nFor fade, scale and slide: “Duration” 100 to 20,000 ms (default 1000), “Start Delay” up to 20,000 ms and the curve “Linear”, “Ease”, “Ease In” or “Ease Out”.\nFor all animations:\n- “Display permanently” is switched on; the text then stays. If you switch it off, “Display Duration” sets how long it remains visible: 500 to 120,000 ms, so 2 minutes at most (default 5000 ms).\n- “Repeat animation (Loop)” with “Pause between repetitions” (default 1000 ms).\n- “Restart”, or “Restart animation” in the Text Directory, plays the animation again.",
+      "content": "A text can have four animations, also several at the same time. For a new text the “Add with …” button adds exactly one animation; you switch on further ones for the selected text in the “Text animation” area.\n- “Typewriter Effect”: “Speed” 10 to 200 ms per character (default 50; low = faster), “Start Delay”, “Show blinking cursor” with four cursor characters.\n- “Fade Effect”: “Fade In”, “Fade Out” or “Fade In and Out”.\n- “Scale Effect”: “Zoom In”, “Zoom Out” or “Zoom In and Out”, “Start Size” and “End Size” from 0 to 300 % (100 % = normal).\n- “Slide Effect”: “Slide in”, “Slide out” or “Slide in and out”, from left, right, top or bottom; “Distance” 10 to 1000 (100 % = from the canvas edge).\nFor fade, scale and slide: “Duration” 100 to 20,000 ms (default 1000), “Start Delay” up to 20,000 ms and the curve “Linear”, “Ease”, “Ease In” or “Ease Out”.\nFor all animations:\n- “Display permanently” is switched on; the text then stays. If you switch it off, “Display Duration” sets how long it remains visible: 500 to 120,000 ms, so 2 minutes at most (default 5000 ms).\n- “Repeat animation (Loop)” with “Pause between repetitions” (default 1000 ms).\n- “Restart”, or “Restart animation” in the Text Directory, plays the animation again.",
       "facts": [],
       "provenance": [
         {
           "repo": "Visualizer",
-          "commit": "3b48bf1da9",
+          "commit": "8a72d16",
           "path": "src/lib/i18n/de.ts",
           "lines": "1849-2142"
         },
         {
           "repo": "Visualizer",
-          "commit": "3b48bf1da9",
+          "commit": "8a72d16",
           "path": "src/lib/i18n/en.ts",
           "lines": "1846-2139"
         },
         {
           "repo": "Visualizer",
-          "commit": "3b48bf1da9",
+          "commit": "8a72d16",
           "path": "src/composables/useNewTextSettings.ts",
           "lines": "40-95"
         },
         {
           "repo": "Visualizer",
-          "commit": "3b48bf1da9",
+          "commit": "8a72d16",
           "path": "src/components/text-manager/text-animations"
         },
         {
           "repo": "Visualizer",
-          "commit": "3b48bf1da9",
+          "commit": "8a72d16",
           "path": "src/lib/displayDuration.ts"
         }
       ],
       "approved": {
-        "hash": "dd3b82faaec0d17f256af4486ab26ba816e7db8753f697ad78bc02d305640e38",
+        "hash": "9c0376b9175c4a7462a49ed2d1b2bf6c759827df8ab5566e3516a94bd21cc326",
         "date": "2026-11-29",
         "by": "kodini"
       }
@@ -5727,6 +5730,486 @@
       ],
       "approved": {
         "hash": "5a24a89fda3b804a0bb116c7fc910a15a25ee320f347037d29c9812a809dcdc3",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.anleitung.text-mit-animation.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "freigegeben",
+      "title": "Text mit Animation hinzufügen: Schritt für Schritt",
+      "keywords": [
+        "text mit animation",
+        "animierter text",
+        "text animieren",
+        "animation hinzufügen",
+        "text einblenden",
+        "text erscheinen lassen",
+        "text hereinfliegen",
+        "mit fade-effekt hinzufügen",
+        "effekte kombinieren",
+        "animationen kombinieren",
+        "kombinieren"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app",
+      "content": "1. Öffnen Sie in der Player-Leiste den „Text-Manager“ und klicken Sie auf „Neuen Text hinzufügen“.\n2. Geben Sie den Text ein und stellen Sie unter „Text-Stil“ Schrift, Größe und Farbe ein.\n3. Darunter stehen vier Animationen: „Schreibmaschinen-Effekt“, „Einblend-Effekt (Fade)“, „Skalierungs-Effekt (Scale)“ und „Hereingleit-Effekt (Slide)“. Klicken Sie bei der gewünschten Animation auf „Deaktiviert“, damit es „Aktiviert“ zeigt. Erst dann erscheinen ihre Regler, etwa Dauer, Richtung oder Start-Verzögerung.\n4. Legen Sie bei Bedarf unter „Position & Bereich“ fest, wo der Text stehen soll, oder ziehen Sie mit „Bereich auf Canvas markieren“ ein Rechteck.\n5. Klicken Sie im Bereich dieser Animation auf „Mit … hinzufügen“, zum Beispiel „Mit Fade-Effekt hinzufügen“. Der Text erscheint auf dem Canvas und die Animation läuft sofort einmal ab.\nWichtig: Jeder dieser Knöpfe fügt nur seine eigene Animation hinzu, auch wenn weitere Animationen auf „Aktiviert“ stehen. Weitere Effekte kombinieren Sie danach: Klicken Sie den Text auf dem Canvas an, öffnen Sie im Text-Manager den Bereich „Text-Animation“ und schalten Sie dort weitere Effekte ein, etwa Slide zusätzlich zu Fade. Sie laufen dann gleichzeitig.\nDas Formular merkt sich Stil und Animations-Einstellungen automatisch im Browser. Beim nächsten neuen Text sind sie wieder eingestellt.\nMit „Neustart“ neben einer Animation im Bereich „Text-Animation“ sehen Sie sie erneut. Startet die Wiedergabe bei 0:00, laufen alle Text-Animationen ohnehin von vorn.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "8a72d16",
+          "path": "src/components/text-manager/TextNewForm.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "8a72d16",
+          "path": "src/components/text-manager/text-new-form/AnimationNewSection.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "8a72d16",
+          "path": "src/components/text-manager/text-new-form/buildAnimation.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "8a72d16",
+          "path": "src/composables/useNewTextSettings.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "8a72d16",
+          "path": "src/components/text-manager/TextAnimationsPanel.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "8a72d16",
+          "path": "src/composables/useTextAnimations.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "8a72d16",
+          "path": "src/composables/useBeatMarkers.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "8a72d16",
+          "path": "src/lib/i18n/de.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "8a72d16",
+          "path": "src/lib/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "6a98040a3e98cd8a0ab39ea056ebeb82fc71481bb8d7997b0f4a9bf74b68953f",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.anleitung.text-mit-animation.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "freigegeben",
+      "title": "Add text with an animation: step by step",
+      "keywords": [
+        "text with animation",
+        "animated text",
+        "animate text",
+        "add animation",
+        "fade in text",
+        "make text appear",
+        "text fly in",
+        "add with fade effect",
+        "combine effects",
+        "combine animations",
+        "combine"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app?lang=en",
+      "content": "1. Open the “Text Manager” in the player bar and click “Add new text”.\n2. Enter the text and set font, size and color under “Text Style”.\n3. Below are four animations: “Typewriter Effect”, “Fade Effect”, “Scale Effect” and “Slide Effect”. Click “Deactivated” on the animation you want so that it shows “Activated”. Only then do its controls appear, such as duration, direction or start delay.\n4. If needed, set under “Position & area” where the text should be, or drag a rectangle with “Mark area on canvas”.\n5. Click “Add with …” in the area of that animation, for example “Add with fade effect”. The text appears on the canvas and the animation plays once right away.\nImportant: each of these buttons adds only its own animation, even if other animations are set to “Activated”. You combine several effects afterwards: click the text on the canvas, open the “Text animation” area in the Text Manager and switch on further effects there, for example slide in addition to fade. They then run at the same time.\nThe form remembers style and animation settings automatically in the browser. They are set again for the next new text.\nUse “Restart” next to an animation in the “Text animation” area to see it again. When playback starts at 0:00, all text animations start from the beginning anyway.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "8a72d16",
+          "path": "src/components/text-manager/TextNewForm.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "8a72d16",
+          "path": "src/components/text-manager/text-new-form/AnimationNewSection.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "8a72d16",
+          "path": "src/components/text-manager/text-new-form/buildAnimation.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "8a72d16",
+          "path": "src/composables/useNewTextSettings.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "8a72d16",
+          "path": "src/components/text-manager/TextAnimationsPanel.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "8a72d16",
+          "path": "src/composables/useTextAnimations.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "8a72d16",
+          "path": "src/composables/useBeatMarkers.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "8a72d16",
+          "path": "src/lib/i18n/de.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "8a72d16",
+          "path": "src/lib/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "ec9d4937b815fdf748aa41a0dbd8511d547824c39efe7d5e7a9acf658a3adb66",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.faq.text-animation-zeitpunkt.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "faq",
+      "status": "freigegeben",
+      "title": "Wann läuft eine Text-Animation ab, auch im Video?",
+      "keywords": [
+        "wann startet die animation",
+        "animation startet",
+        "animation zu früh",
+        "animation vorbei",
+        "animation im video",
+        "aufnahme",
+        "zur musik",
+        "beat-marker",
+        "marker",
+        "animation wiederholen",
+        "loop",
+        "neu starten",
+        "text verschwindet",
+        "anzeigedauer",
+        "gleichzeitig"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app",
+      "content": "- Beim Hinzufügen und beim Einschalten: Die Animation startet sofort, sobald der Text auf dem Canvas liegt oder Sie einen Effekt einschalten. Eine „Start-Verzögerung“ schiebt den Beginn nach hinten.\n- Beim Abspielen: Startet die Wiedergabe bei 0:00, laufen alle Text-Animationen von vorn. Setzen Sie die Wiedergabe mitten im Stück fort, laufen sie dagegen nicht neu.\n- Passend zur Musik: Weisen Sie den Text im Beat-Marker-Fenster unter „Text“ einem Marker zu. Er erscheint dann zum Marker-Zeitpunkt und seine Animationen beginnen genau dort. Auch beim Spulen steht die Animation an der passenden Stelle.\n- Im Video: Die Aufnahme zeigt den Canvas so, wie er gerade zu sehen ist, also auch die Animationen.\n- Wiederholen: Mit „Animation wiederholen (Loop)“ beginnt die Animation nach der „Pause zwischen Wiederholungen“ von vorn.\n- Ausblenden: Ist „Permanent anzeigen“ aus, verschwindet der Text nach Eingang und „Anzeigedauer“. Fade, Scale und Slide nutzen dafür ihren Ausgang; beim Tippen mit der Schreibmaschine blendet der Text in einer halben Sekunde aus. Haben zwei oder mehr Effekte eine Anzeigedauer, zählt die längste. Mit Loop wird der Text nicht ausgeblendet.\n- Erneut ansehen: „Neustart“ im Bereich „Text-Animation“ oder „Animation neu starten“ im „Text-Verzeichnis“.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "8a72d16",
+          "path": "src/lib/textManager/animation/timeline.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "8a72d16",
+          "path": "src/lib/textManager/animation/displayOpacity.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "8a72d16",
+          "path": "src/lib/textManager/animation/typewriter.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "8a72d16",
+          "path": "src/lib/textManager/animation/seek.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "8a72d16",
+          "path": "src/composables/useBeatMarkers.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "8a72d16",
+          "path": "src/composables/useTextAnimations.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "8a72d16",
+          "path": "src/components/text-manager/TextAnimationsPanel.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "8a72d16",
+          "path": "src/lib/i18n/de.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "8a72d16",
+          "path": "src/lib/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "ed5b5ce59f931c7aa8f36800419f30850808d0f884cf114da70db75b5e63b56c",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.faq.text-animation-zeitpunkt.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "faq",
+      "status": "freigegeben",
+      "title": "When does a text animation play, also in the video?",
+      "keywords": [
+        "when does the animation start",
+        "animation starts",
+        "animation too early",
+        "animation over",
+        "animation in video",
+        "recording",
+        "to the music",
+        "beat marker",
+        "marker",
+        "repeat animation",
+        "loop",
+        "restart",
+        "text disappears",
+        "display duration",
+        "at the same time"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app?lang=en",
+      "content": "- When adding and switching on: the animation starts right away as soon as the text is on the canvas or you switch on an effect. A “Start Delay” moves the start back.\n- During playback: when playback starts at 0:00, all text animations start from the beginning. If you resume playback in the middle of the song, they do not restart.\n- In time with the music: assign the text to a marker in the beat marker window under “Text”. It then appears at the marker time and its animations begin exactly there. When you seek, the animation is also at the matching point.\n- In the video: the recording shows the canvas as it is currently visible, including the animations.\n- Repeat: with “Repeat animation (Loop)” the animation starts again after the “Pause between repetitions”.\n- Hide: if “Display permanently” is off, the text disappears after its entrance and the “Display Duration”. Fade, scale and slide use their exit for this; with the typewriter effect the text fades out within half a second. If several effects with a display duration are active, the longest one counts. With loop, the text is not hidden.\n- Watch again: “Restart” in the “Text animation” area or “Restart animation” in the “Text Directory”.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "8a72d16",
+          "path": "src/lib/textManager/animation/timeline.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "8a72d16",
+          "path": "src/lib/textManager/animation/displayOpacity.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "8a72d16",
+          "path": "src/lib/textManager/animation/typewriter.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "8a72d16",
+          "path": "src/lib/textManager/animation/seek.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "8a72d16",
+          "path": "src/composables/useBeatMarkers.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "8a72d16",
+          "path": "src/composables/useTextAnimations.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "8a72d16",
+          "path": "src/components/text-manager/TextAnimationsPanel.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "8a72d16",
+          "path": "src/lib/i18n/de.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "8a72d16",
+          "path": "src/lib/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "32b750e56eea8567b785b8ad8f7ce2e9d883a8447b2477e94687cf558ea7f27e",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.fehler.text-animation-probleme.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "Text-Animation: häufige Probleme und Lösungen",
+      "keywords": [
+        "animation funktioniert nicht",
+        "animation fehlt",
+        "keine animation",
+        "animation nicht zu sehen",
+        "animation schon vorbei",
+        "nur ein effekt",
+        "effekte werden nicht kombiniert",
+        "regler fehlen",
+        "text verschwindet",
+        "animation wiederholt sich",
+        "einstellungen weg",
+        "problem",
+        "fehler",
+        "hilfe"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app",
+      "content": "- Die Animation ist schon vorbei: Sie läuft direkt nach dem Hinzufügen ab. Klicken Sie im Bereich „Text-Animation“ auf „Neustart“ oder starten Sie die Wiedergabe bei 0:00. Für einen festen Zeitpunkt in der Musik weisen Sie den Text einem Beat-Marker zu.\n- Beim Fortsetzen der Wiedergabe startet die Animation nicht neu: Nur ein Start bei 0:00 spielt die Animationen von vorn.\n- Es wurde nur ein Effekt übernommen: Jeder Knopf „Mit … hinzufügen“ fügt nur seine eigene Animation hinzu. Schalten Sie weitere Effekte danach beim ausgewählten Text unter „Text-Animation“ ein.\n- Die Regler einer Animation fehlen: Sie erscheinen erst, wenn die Animation auf „Aktiviert“ steht.\n- Der Text verschwindet: „Permanent anzeigen“ ist ausgeschaltet. Schalten Sie es ein oder erhöhen Sie die „Anzeigedauer“ (höchstens 2 Minuten).\n- Die Animation wiederholt sich ständig: „Animation wiederholen (Loop)“ ist eingeschaltet.\n- Nichts passiert, obwohl die Animation an ist: Prüfen Sie die „Start-Verzögerung“. Bei „Ausblenden“ oder „Rauszoomen“ ist der Text am Anfang voll sichtbar und verschwindet erst später.\n- Der Text ist bei der Wiedergabe unsichtbar und erscheint erst später: Er ist einem Beat-Marker zugewiesen und wird bis zu dessen Zeitpunkt ausgeblendet.\n- Die Formular-Einstellungen sind weg: Sie liegen im Browser und gehen mit dem Löschen der Websitedaten oder in einem privaten Fenster verloren. „Zurücksetzen“ im Formular stellt die Werkseinstellungen wieder her.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "8a72d16",
+          "path": "src/components/text-manager/TextNewForm.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "8a72d16",
+          "path": "src/components/text-manager/text-new-form/AnimationNewSection.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "8a72d16",
+          "path": "src/composables/useNewTextSettings.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "8a72d16",
+          "path": "src/components/text-manager/TextAnimationsPanel.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "8a72d16",
+          "path": "src/components/text-manager/text-animations"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "8a72d16",
+          "path": "src/lib/textManager/animation/timeline.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "8a72d16",
+          "path": "src/lib/textManager/animation/displayOpacity.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "8a72d16",
+          "path": "src/composables/useBeatMarkers.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "8a72d16",
+          "path": "src/lib/i18n/de.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "8a72d16",
+          "path": "src/lib/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "ccf8968e0bd037f4c6b0b214b8378572d6c05de062aced4d029703e420b953ed",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.fehler.text-animation-probleme.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "Text animation: common problems and solutions",
+      "keywords": [
+        "animation not working",
+        "animation missing",
+        "no animation",
+        "animation not visible",
+        "animation already over",
+        "only one effect",
+        "effects not combined",
+        "controls missing",
+        "text disappears",
+        "animation keeps repeating",
+        "settings gone",
+        "problem",
+        "error",
+        "help"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app?lang=en",
+      "content": "- The animation is already over: it plays right after the text is added. Click “Restart” in the “Text animation” area or start playback at 0:00. For a fixed point in the song, assign the text to a beat marker.\n- The animation does not restart when you resume playback: only a start at 0:00 plays the animations from the beginning.\n- Only one effect was applied: each “Add with …” button adds only its own animation. Switch on further effects afterwards for the selected text under “Text animation”.\n- The controls of an animation are missing: they only appear once the animation is set to “Activated”.\n- The text disappears: “Display permanently” is switched off. Switch it on or increase the “Display Duration” (2 minutes at most).\n- The animation keeps repeating: “Repeat animation (Loop)” is switched on.\n- Nothing happens although the animation is on: check the “Start Delay”. With “Fade out” or “Zoom Out” the text is fully visible at first and only disappears later.\n- The text is invisible during playback and only appears later: it is assigned to a beat marker and hidden until its time.\n- The form settings are gone: they are stored in the browser and are lost when you clear the site data or use a private window. “Reset to default” in the form restores the factory settings.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "8a72d16",
+          "path": "src/components/text-manager/TextNewForm.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "8a72d16",
+          "path": "src/components/text-manager/text-new-form/AnimationNewSection.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "8a72d16",
+          "path": "src/composables/useNewTextSettings.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "8a72d16",
+          "path": "src/components/text-manager/TextAnimationsPanel.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "8a72d16",
+          "path": "src/components/text-manager/text-animations"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "8a72d16",
+          "path": "src/lib/textManager/animation/timeline.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "8a72d16",
+          "path": "src/lib/textManager/animation/displayOpacity.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "8a72d16",
+          "path": "src/composables/useBeatMarkers.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "8a72d16",
+          "path": "src/lib/i18n/de.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "8a72d16",
+          "path": "src/lib/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "d7cdfbeb53a7ff3d88f6d66841fc1d165fa3b1636b0a06a52917c580fdc9f695",
         "date": "2026-11-29",
         "by": "kodini"
       }
