@@ -6,7 +6,7 @@
       "tool_id": "bildkonverter",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "PDF-Seiten als Bild speichern (PNG, JPG oder WebP)",
       "keywords": [
         "pdf",
@@ -47,14 +47,19 @@
           "path": "src/lib/pdf/pdfDocument.ts",
           "lines": "11-15,58-73"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "2f5c98d23253ccbbfdeba44ee77bf2b16efe246b2764ce46685602a0082e8c6e",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bildkonverter.bedienung.pdf-zu-bild.en",
       "tool_id": "bildkonverter",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Save PDF pages as images (PNG, JPG or WebP)",
       "keywords": [
         "pdf",
@@ -91,14 +96,19 @@
           "path": "src/lib/pdf/pdfDocument.ts",
           "lines": "11-15,58-73"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "313a094cded294fb83d70e9cd87117175a5c4ef618d57dc18389fa64393a70e0",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bildkonverter.technik.pdf-zu-bild.de",
       "tool_id": "bildkonverter",
       "lang": "de",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "PDF zu Bild: Verarbeitung, Auflösung und Fehlermeldungen",
       "keywords": [
         "pdf",
@@ -144,14 +154,19 @@
           "path": "src/lib/pdf/pdfDocument.ts",
           "lines": "11-15,58-73"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "4be3b04b276405df814cbd76b2bc7d086876f3ab853165cb78ecede434003f51",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bildkonverter.technik.pdf-zu-bild.en",
       "tool_id": "bildkonverter",
       "lang": "en",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "PDF to image: processing, resolution and error messages",
       "keywords": [
         "pdf",
@@ -193,7 +208,12 @@
           "path": "src/lib/pdf/pdfDocument.ts",
           "lines": "11-15,58-73"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "6ce45c69aec529a778ea69187271ba802eb8e7c0aec9ed8fdbb1240e41a96170",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     }
   ]
 }
