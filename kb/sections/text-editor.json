@@ -6,78 +6,104 @@
       "tool_id": "text-editor",
       "lang": "de",
       "topic": "bedienung",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Texte im Texteditor öffnen, speichern und exportieren",
       "keywords": [
         "öffnen",
         "speichern",
+        "herunterladen",
+        "speichern unter",
+        "dateiname",
+        "speicherort",
         "pdf",
         "markdown",
         "txt",
         "html",
-        "drucken"
+        "drucken",
+        "strg+s"
       ],
       "public_url": "https://kodinitools.com/texteditor/app",
-      "content": "1. Öffnen Sie den Texteditor. Mit „Öffnen“ laden Sie TXT-, Markdown- oder HTML-Dateien.\n2. Schreiben und formatieren Sie Ihren Text; mehrere Dokumente sind in Tabs möglich.\n3. Speichern Sie mit „Speichern“ (Strg+S) als TXT, Markdown oder HTML, mit „Als .txt speichern“ oder mit „Als PDF exportieren“. Drucken mit Strg+P.",
+      "content": "Als Datei sichern Sie Ihren Text über die Schaltfläche „Speichern ▾“ in der Werkzeugleiste. Sie öffnet ein Menü mit „Als .txt“, „Als .md“, „Als HTML“, „Als HTML (Quelltext)“ und „Als PDF“ sowie „Sicherung exportieren“ und „Sicherung wiederherstellen“.\nSo geht es:\n1. Mit „Öffnen“ (Strg+O) laden Sie eine TXT-, Markdown- oder HTML-Datei als neues Dokument.\n2. Wählen Sie unter „Speichern ▾“ das Format.\n3. Im Fenster „Speichern unter“ passen Sie den Dateinamen an. In Chrome und Edge am Computer wählen Sie danach mit „Speicherort wählen …“ den Ordner. In Firefox und Safari klicken Sie „Herunterladen“; die Datei landet im Download-Ordner des Browsers.\nStrg+S (Mac: ⌘+S) führt direkt zu .txt, Strg+Shift+S zu PDF. Drucken: „Drucken“ oder Strg+P.",
       "facts": [],
       "provenance": [
         {
           "repo": "Text-Editor",
           "commit": "929eeea43c",
-          "path": "src/i18n/messages.ts",
-          "lines": "237-285"
+          "path": "src/components/EditorToolbar.vue"
         },
         {
           "repo": "Text-Editor",
           "commit": "929eeea43c",
-          "path": "src/components/EditorToolbar.vue",
-          "lines": "547-561"
+          "path": "src/views/EditorView.vue"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "929eeea43c",
+          "path": "src/composables/useSaveDialog.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "929eeea43c",
+          "path": "src/utils/saveFile.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "929eeea43c",
+          "path": "src/i18n/messages.ts"
         }
-      ],
-      "approved": {
-        "hash": "eb8292c58310623ddbb057b884e5ce8cdd72d692b3bcec6f36f4984f1cb32635",
-        "date": "2026-11-28",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "text-editor.bedienung.speichern.en",
       "tool_id": "text-editor",
       "lang": "en",
       "topic": "bedienung",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Open, save and export texts in the Text Editor",
       "keywords": [
         "open",
         "save",
+        "download",
+        "save as",
+        "file name",
+        "location",
         "pdf",
         "markdown",
         "txt",
         "html",
-        "print"
+        "print",
+        "ctrl+s"
       ],
       "public_url": "https://kodinitools.com/texteditor/app?lang=en",
-      "content": "1. Open the Text Editor. “Open” loads TXT, Markdown or HTML files.\n2. Write and format your text; several documents can be open in tabs.\n3. Save with “Save” (Ctrl+S) as TXT, Markdown or HTML, with “Save as .txt” or with “Export as PDF”. Print with Ctrl+P.",
+      "content": "You save with the “Save ▾” button in the toolbar. It opens a menu with “As .txt”, “As .md”, “As HTML”, “As HTML (source)” and “As PDF”, plus “Export backup” and “Restore backup”.\nHow to do it:\n1. “Open” (Ctrl+O) loads a TXT, Markdown or HTML file as a new document.\n2. Choose the format under “Save ▾”.\n3. In the “Save as” window, adjust the file name. In Chrome and Edge on a computer you then pick the folder with “Choose location …”. In Firefox and Safari click “Download”; the file goes to the browser’s download folder.\nCtrl+S (Mac: ⌘+S) saves directly as .txt, Ctrl+Shift+S as PDF. Print: “Print” or Ctrl+P.",
       "facts": [],
       "provenance": [
         {
           "repo": "Text-Editor",
           "commit": "929eeea43c",
-          "path": "src/i18n/messages.ts",
-          "lines": "237-285"
+          "path": "src/components/EditorToolbar.vue"
         },
         {
           "repo": "Text-Editor",
           "commit": "929eeea43c",
-          "path": "src/components/EditorToolbar.vue",
-          "lines": "547-561"
+          "path": "src/views/EditorView.vue"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "929eeea43c",
+          "path": "src/composables/useSaveDialog.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "929eeea43c",
+          "path": "src/utils/saveFile.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "929eeea43c",
+          "path": "src/i18n/messages.ts"
         }
-      ],
-      "approved": {
-        "hash": "d11bc664c6594698c096c049eb77de621f576f16f1476f99d4c74287afb1cd6c",
-        "date": "2026-11-28",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "text-editor.technik.speicherort.de",
