@@ -119,7 +119,10 @@ npm ci
 npm run kb:export -- --out out/kb.new.sqlite && mv out/kb.new.sqlite out/kb.sqlite
 pm2 reload kodini-chat
 cp widget/kodini-chat.js widget/test.html widget/test-dock.html /var/www/kodinitools.com/chat-widget/
+bash deploy/footer-widget.sh add
 ```
+
+Die letzte Zeile gibt dem Skript-Eintrag im Footer eine neue Versionskennung (`?v=…`). Ohne sie nehmen Browser die alte Widget-Datei weiter aus dem Cache, und eine Änderung am Widget bleibt unsichtbar.
 
 Bricht `git pull` wegen lokaler Änderungen an `deploy/nginx-chat-api.conf` ab (die Datei wurde bei der Ersteinrichtung auf dem Server von Hand angepasst), setzt dieser Befehl sie auf den Repository-Stand zurück. Danach `git pull` wiederholen:
 
