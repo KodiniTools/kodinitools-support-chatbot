@@ -1643,7 +1643,7 @@
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Audio-Reaktiv-Einstellungen eines Bildes speichern und auf andere Bilder anwenden",
       "keywords": [
         "audio-reaktiv",
@@ -1694,14 +1694,19 @@
           "commit": "23b28a5366",
           "path": "src/lib/audioReactiveSlots.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "e1c4ba36d5b0bb61fc7645c49019e47b3922fb44720b4e035f673a1c2717a050",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.bild-audio-speichern.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Save the audio reactive settings of an image and apply them to other images",
       "keywords": [
         "audio reactive",
@@ -1752,14 +1757,19 @@
           "commit": "23b28a5366",
           "path": "src/lib/audioReactiveSlots.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "c8fe063501cd3a30b785fcaee17de739f28badcfd05b0bf55dd5dbcc3a4eec58",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.fehler.bild-audio-probleme.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "fehler",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Audio-Reaktiv für Bilder: häufige Probleme und Lösungen",
       "keywords": [
         "audio-reaktiv",
@@ -1822,14 +1832,19 @@
           "path": "src/lib/audio/audioReactiveConfig.ts",
           "lines": "330-455"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "049516ff32c9083a5e934e7de317796f7f7994701a9463a8bf12da64b40e557a",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.fehler.bild-audio-probleme.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "fehler",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Audio reactive for images: common problems and solutions",
       "keywords": [
         "audio reactive",
@@ -1892,7 +1907,12 @@
           "path": "src/lib/audio/audioReactiveConfig.ts",
           "lines": "330-455"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "1b9f5ccd2e30bffaa79596878cb0f4e8c295e6b11ab698359190b95609a77924",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.text-audio-effekte.de",
@@ -2573,7 +2593,7 @@
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Hintergrund auf die Musik reagieren lassen (Audio-Reaktiv für den Hintergrund)",
       "keywords": [
         "audio-reaktiv",
@@ -2646,14 +2666,19 @@
           "commit": "ee19491",
           "path": "src/lib/audioReactiveSlots.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "d2a84f8c54ff4c507b6c55c60516c75a1caa25010972fbb27dabb6ea771f6ed1",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.hintergrund-audio-reaktiv.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Make the background react to the music (audio reactive for the background)",
       "keywords": [
         "audio reactive",
@@ -2725,14 +2750,19 @@
           "commit": "ee19491",
           "path": "src/lib/audioReactiveSlots.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "e5d58a07dcc8bfadc70683137eb00ecf2361c62ffff2b85667e773b6b641505c",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.hintergrund-audio-effekte.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Audio-Reaktiv für den Hintergrund: Effekte, Gradient-Effekte und Presets",
       "keywords": [
         "audio-reaktiv",
@@ -2805,14 +2835,19 @@
           "commit": "ee19491",
           "path": "src/lib/audioReactiveSlots.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "197bdb0d3859bb9834882de7f714efc1a39e333eb4a33ae36a1767978c1417ce",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.hintergrund-audio-effekte.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Audio reactive for the background: effects, gradient effects and presets",
       "keywords": [
         "audio reactive",
@@ -2885,14 +2920,19 @@
           "commit": "ee19491",
           "path": "src/lib/audioReactiveSlots.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "b64cfd4085177e697f3f1c0c3a28e474c1ff8f50859af06d398f0f1d55f6e7ce",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.hintergrund-bild-audio-reaktiv.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Hintergrundbild: Audio-Reaktiv einstellen",
       "keywords": [
         "audio-reaktiv",
@@ -2978,14 +3018,19 @@
           "commit": "ee19491",
           "path": "src/lib/audioReactiveSlots.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "2afc1cd00472eab2400f7d31903cb0c4920895d9ffdeae1ee5824b82b0805f51",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.hintergrund-bild-audio-reaktiv.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Background image: setting up audio reactive",
       "keywords": [
         "audio reactive",
@@ -3071,14 +3116,19 @@
           "commit": "ee19491",
           "path": "src/lib/audioReactiveSlots.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "4b605d9279c8831a441f4e122d952849c16c43bfafa57e7a73bf9b41ebb2f92f",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.hintergrund-audio-speichern.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Audio-Reaktiv-Einstellungen des Hintergrunds speichern und wiederverwenden",
       "keywords": [
         "audio-reaktiv",
@@ -3151,14 +3201,19 @@
           "commit": "ee19491",
           "path": "src/lib/audioReactiveSlots.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "44deaa08b0a95ff0fbc4f65b68460453cfbf2fc2e4424cb60ed93688143ddeab",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.hintergrund-audio-speichern.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Save and reuse the audio reactive settings of the background",
       "keywords": [
         "audio reactive",
@@ -3231,14 +3286,19 @@
           "commit": "ee19491",
           "path": "src/lib/audioReactiveSlots.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "a00586cc594279cd3b4232bfa9ba7174148ddbfc87c2cbcfed8ddbaac0410c4f",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.fehler.hintergrund-audio-probleme.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "fehler",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Audio-Reaktiv für den Hintergrund: häufige Probleme und Lösungen",
       "keywords": [
         "audio-reaktiv",
@@ -3312,14 +3372,19 @@
           "commit": "ee19491",
           "path": "src/lib/audioReactiveSlots.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "1484a2e889394a79c61d26168b56be2af084d53a71c84466c921eca9063f2fc9",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.fehler.hintergrund-audio-probleme.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "fehler",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Audio reactive for the background: common problems and solutions",
       "keywords": [
         "audio reactive",
@@ -3393,7 +3458,12 @@
           "commit": "ee19491",
           "path": "src/lib/audioReactiveSlots.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "914089f17b1ea3c1f7d5e131c2018afd394d9b8ba1b81cc711758c1747484bb8",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     }
   ]
 }
