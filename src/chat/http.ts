@@ -15,6 +15,7 @@ import { checkBasicAuth, renderAdmin } from './admin.js';
 import { LIMITS, MODEL_IDS, type ChatConfig } from './config.js';
 import { texts } from './messages.js';
 import type { MissLog } from './misses.js';
+import type { KbStats } from '../search/index.js';
 import { RateLimiter } from './ratelimit.js';
 import type { ChatEvent, ChatService } from './service.js';
 import { monthKey, type StateStore } from './state.js';
@@ -52,6 +53,8 @@ export interface HttpDeps {
   state: StateStore;
   misses?: MissLog | undefined;
   kbVersion: string;
+  /** Umfang der geladenen Wissensbasis; fehlt er, zeigt die Verwaltungsseite nur die Version. */
+  kbStats?: KbStats | undefined;
   modelAvailable: boolean;
   limiter?: RateLimiter;
   now?: () => number;
@@ -234,6 +237,7 @@ export function createChatServer(deps: HttpDeps): Server {
         month: monthKey(new Date(now())),
         stats: state.month(monthKey(new Date(now()))),
         kbVersion: deps.kbVersion,
+        kbStats: deps.kbStats ?? null,
         modelAvailable: deps.modelAvailable,
         basePath: base,
         misses: deps.misses?.enabled

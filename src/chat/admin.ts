@@ -5,6 +5,7 @@
 import { randomBytes, scryptSync, timingSafeEqual } from 'node:crypto';
 import { MODEL_IDS, MODELS } from './config.js';
 import type { MissEntry } from './misses.js';
+import type { KbStats } from '../search/index.js';
 import type { MonthStats } from './state.js';
 
 export const ADMIN_USER = 'kodini';
@@ -43,6 +44,8 @@ export interface AdminView {
   month: string;
   stats: MonthStats;
   kbVersion: string;
+  /** null = Umfang unbekannt (nur Version anzeigen). */
+  kbStats: KbStats | null;
   modelAvailable: boolean;
   basePath: string;
   /** null = Protokoll abgeschaltet. */
@@ -79,6 +82,26 @@ function missSection(m: AdminView['misses']): string {
   return `<h2>Fragen ohne Treffer (${m.entries.length}, letzte ${m.days} Tage)</h2>
 <p class="note">Nur Fragetext, Sprache und Tool-Seite, ohne IP-Adresse und Verlauf. E-Mail-Adressen und lange Nummern sind unkenntlich gemacht. Einträge werden nach ${m.days} Tagen automatisch gelöscht.</p>
 ${rows ? `<ul class="misses">${rows}</ul><button type="button" id="clear">Protokoll leeren</button> <span id="clearmsg" class="note" role="status"></span>` : '<p>–</p>'}`;
+}
+
+const LANG_LABELS: Record<string, string> = { de: 'Deutsch', en: 'Englisch' };
+
+function kbSection(version: string, k: KbStats | null): string {
+  const rows = [`<tr><td>Version</td><td>${esc(version)}</td></tr>`];
+  if (k) {
+    const langs = Object.entries(k.byLang)
+      .map(([l, n]) => `${esc(LANG_LABELS[l] ?? l)} ${n}`)
+      .join(' · ');
+    rows.unshift(
+      `<tr><td>Abschnitte</td><td id="kb-sections">${k.sections}</td></tr>`,
+      `<tr><td>davon je Sprache</td><td>${langs || '–'}</td></tr>`,
+      `<tr><td>Tools</td><td>${k.tools}</td></tr>`,
+    );
+    if (k.exportedAt && !Number.isNaN(Date.parse(k.exportedAt)))
+      rows.push(`<tr><td>Exportiert am</td><td>${esc(when(k.exportedAt))}</td></tr>`);
+  }
+  return `<h2>Wissensbasis</h2><table>${rows.join('')}</table>
+<p class="note">Die Zahlen stammen aus der geladenen Datei und stimmen nach jedem Export mit Neustart des Dienstes.</p>`;
 }
 
 export function renderAdmin(v: AdminView, nonce: string): string {
@@ -120,8 +143,9 @@ ${warn}
 <tr><td>Tokens Cache gelesen / geschrieben</td><td>${s.tokens.cache_read} / ${s.tokens.cache_write}</td></tr>
 </table>
 ${table('Ergebnisse', s.results)}${table('Fehlerarten', s.errors)}${table('Tools', s.tools)}
+${kbSection(v.kbVersion, v.kbStats)}
 ${missSection(v.misses)}
-<p class="note">Wissensbasis: ${esc(v.kbVersion)}. Antworten werden nicht gespeichert. Fragen werden nur gespeichert, wenn die Wissensbasis nichts dazu enthält (Liste oben).</p>
+<p class="note">Antworten werden nicht gespeichert. Fragen werden nur gespeichert, wenn die Wissensbasis nichts dazu enthält (Liste oben).</p>
 <script nonce="${nonce}">
 document.getElementById('f').addEventListener('submit', async (e) => {
   e.preventDefault();

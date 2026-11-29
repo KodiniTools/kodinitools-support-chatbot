@@ -4,7 +4,13 @@ import type { Server } from 'node:http';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
-import { checkBasicAuth, hashPassword, verifyPassword } from '../src/chat/admin.js';
+import {
+  checkBasicAuth,
+  hashPassword,
+  renderAdmin,
+  verifyPassword,
+  type AdminView,
+} from '../src/chat/admin.js';
 import { AnswerGuard, findForbidden, sanitizeLinks } from '../src/chat/guard.js';
 import { createChatServer } from '../src/chat/http.js';
 import { detectLang } from '../src/chat/lang.js';
@@ -364,6 +370,7 @@ describe('HTTP', () => {
       state,
       misses,
       kbVersion: 't',
+      kbStats: index.stats(),
       modelAvailable: true,
       limiter: new RateLimiter(3, 100),
     });
@@ -427,6 +434,14 @@ describe('HTTP', () => {
     const statuses: number[] = [];
     for (let i = 0; i < 3; i++) statuses.push((await ask({ question: 'Videokonverter?' })).status);
     expect(statuses).toContain(429);
+  });
+
+  it('zeigt die Anzahl der Abschnitte der geladenen Wissensbasis', async () => {
+    const page = await (await fetch(`${url}/admin`, { headers: { authorization: auth } })).text();
+    expect(page).toContain('<td>Abschnitte</td><td id="kb-sections">2</td>');
+    expect(page).toContain('Deutsch 2');
+    expect(page).toContain('<td>Tools</td><td>2</td>');
+    expect(page).toContain('Exportiert am');
   });
 
   it('schützt die Admin-Seite und speichert Einstellungen nur mit Header', async () => {
@@ -597,5 +612,75 @@ describe('Seitenhinweis aus dem Pfad', () => {
     expect(await ask('Wie backe ich einen Apfelkuchen?', 'unbekannt')).toBe('none');
     expect(log.list().map((e) => e.page)).toEqual([null, 'mp3-konverter']);
     idx.close();
+  });
+});
+
+describe('Umfang der Wissensbasis', () => {
+  const de = (slug: string): Section =>
+    sec('videokonverter', slug, `Titel ${slug}`, `Inhalt zu ${slug}, lang genug.`);
+  const en = (slug: string): Section => ({
+    ...de(slug),
+    id: `videokonverter.technik.${slug}.en`,
+    lang: 'en',
+  });
+  const exportAndCount = async (file: string, sections: Section[]) => {
+    await exportSqlite(
+      file,
+      manifest({ tools: [tool('videokonverter', 'Videokonverter', ['videokonverter'], 'server')] }),
+      sections,
+      { includeDrafts: true, version: 'v' },
+    );
+    const idx = KbIndex.open(file);
+    try {
+      return idx.stats();
+    } finally {
+      idx.close();
+    }
+  };
+
+  it('zählt Abschnitte aus der Datei und folgt einem neuen Export', async () => {
+    const file = path.join(await tmp(), 'kb.sqlite');
+    const first = await exportAndCount(file, [de('a'), de('b'), en('a')]);
+    expect(first.sections).toBe(3);
+    expect(first.byLang).toEqual({ de: 2, en: 1 });
+    expect(first.tools).toBe(1);
+    expect(Number.isNaN(Date.parse(first.exportedAt ?? ''))).toBe(false);
+
+    // Wie beim Deploy: neue Datei exportieren, Dienst öffnet sie beim Neustart neu.
+    const second = await exportAndCount(file, [de('a'), de('b'), de('c'), en('a'), en('b')]);
+    expect(second.sections).toBe(5);
+    expect(second.byLang).toEqual({ de: 3, en: 2 });
+  });
+
+  it('zeigt ohne Umfang nur die Version und maskiert Werte', () => {
+    const view: AdminView = {
+      model: 'claude-sonnet-5-5',
+      budgetUsd: 25,
+      month: '2026-11',
+      stats: {
+        questions: 0,
+        cost_usd: 0,
+        tokens: { input: 0, output: 0, cache_read: 0, cache_write: 0 },
+        results: {},
+        errors: {},
+        tools: {},
+      },
+      kbVersion: '<v1>',
+      kbStats: null,
+      modelAvailable: true,
+      basePath: '/chat-api',
+      misses: null,
+    };
+    const plain = renderAdmin(view, 'n');
+    expect(plain).toContain('<h2>Wissensbasis</h2>');
+    expect(plain).not.toContain('kb-sections');
+    expect(plain).not.toContain('<v1>');
+
+    const full = renderAdmin(
+      { ...view, kbStats: { sections: 0, byLang: {}, tools: 0, exportedAt: 'kein Datum' } },
+      'n',
+    );
+    expect(full).toContain('id="kb-sections">0<');
+    expect(full).not.toContain('Exportiert am');
   });
 });

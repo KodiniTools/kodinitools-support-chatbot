@@ -77,7 +77,7 @@ Ohne `ANTHROPIC_API_KEY` läuft der Server im Vorschaumodus: Er gibt die gefunde
 
 - `POST /chat-api/chat` mit `{ "question": "…", "lang": "de", "page_tool": "videokonverter", "history": [{ "q": "…", "a": "…" }] }`. Antwort als Server-Sent Events: `meta` (Ergebnisart, Tool mit Verarbeitungsort, Quellen), `delta` (Textteil), `replace` (Antwort ersetzen, z. B. nach Prüfungstreffer oder Fehler), `done`. Der Verlauf liegt nur im Browser (sessionStorage) und wird als Daten mitgeschickt.
 - `GET /chat-api/health`
-- `GET /chat-api/admin` (Basic Auth, Nutzer `kodini`): Modellwahl Opus/Sonnet/Haiku, Monatsbudget, Zähler des Monats, Fragen ohne Treffer mit Knopf „Protokoll leeren“ (`POST /chat-api/admin/misses/clear`).
+- `GET /chat-api/admin` (Basic Auth, Nutzer `kodini`): Modellwahl Opus/Sonnet/Haiku, Monatsbudget, Zähler des Monats, Umfang der geladenen Wissensbasis (Abschnitte gesamt und je Sprache, Tools, Version, Exportzeit; beim Start aus `kb.sqlite` gezählt), Fragen ohne Treffer mit Knopf „Protokoll leeren“ (`POST /chat-api/admin/misses/clear`).
 
 **Ablauf je Frage**
 
