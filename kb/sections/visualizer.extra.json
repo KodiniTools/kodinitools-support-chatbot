@@ -1915,7 +1915,7 @@
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Audio-Reaktiv für Texte: Effekte und Presets",
       "keywords": [
         "audio-reaktiv",
@@ -1938,66 +1938,67 @@
         "pulse",
         "dance",
         "glitch",
-        "intensität"
+        "intensität",
+        "text-presets"
       ],
       "public_url": "https://kodinitools.com/visualizer/app",
-      "content": "Im Fenster „Audio-Reaktiv (Text)“ stehen 34 Effekte in sechs Gruppen bereit:\n- „Farb-Effekte“: Farbton, Helligkeit, Sättigung, Kontrast, Graustufen, Sepia, Invertieren.\n- „Transform-Effekte“: Skalierung, Rotation, Verzerrung, Frequenz-Split.\n- „Bewegungs-Effekte“: Schütteln, Hüpfen, Schwingen, Orbit, Acht, Welle, Spirale, Schweben.\n- „Spezial-Effekte“: Leuchten, Unschärfe, Strobe.\n- „Rhythmus-Effekte“: Beat-Puls, Zoom-Punch, BPM-Puls, Beat-Flip, Farb-Strobe, Impuls-Shake.\n- „Text-Effekte“, die es nur für Texte gibt: „Blinken“ (Deckkraft folgt dem Pegel), „Abstand“ (Buchstabenabstand wächst bis 30 Pixel), „Kontur“ (Konturstärke pulsiert bis 10 Pixel), „RGB-Glitch“ (rote und blaue Kopie verschieben sich), „3D-Perspektive“ (Kipp-Effekt) und „Elastic“ (gummiartiges Dehnen).\nMehrere Effekte lassen sich gleichzeitig einschalten. Jeder Effekt hat eine eigene „Intensität“ von 0 bis 100 und eine eigene „Quelle“. Steht die Quelle auf „Global“, folgt der Effekt der oben gewählten „Audio-Quelle“.\nDie Presets schalten passende Effekte auf einmal ein. Sie stehen im Fenster unter der Überschrift „Bild-Presets“ und gelten hier für den Text:\n- Pulse: Skalierung und Leuchten zum Bass.\n- Dance: Hüpfen, Schwingen und Rotation zu den Mitten.\n- Shake: Schütteln und Skalierung zum Bass.\n- Glow: Leuchten, Helligkeit und Farbton zur Lautstärke.\n- Strobe: Strobe und Invertieren zum Bass.\n- Glitch: Verzerrung und Schütteln zum Bass.\n- Rhythm: Beat-Puls und Leuchten zum Bass.\nEin zweiter Klick auf das aktive Preset oder „Kein Preset“ wählt das Preset ab und stellt Ihre eigenen Effekte von vorher wieder her.\nStrobe löst erst oberhalb von 60 % Pegel aus, Schütteln oberhalb von 20 %.",
+      "content": "Im Fenster „Audio-Reaktiv (Text)“ stehen 34 Effekte in sechs Gruppen bereit:\n- „Farb-Effekte“: Farbton, Helligkeit, Sättigung, Kontrast, Graustufen, Sepia, Invertieren.\n- „Transform-Effekte“: Skalierung, Rotation, Verzerrung, Frequenz-Split.\n- „Bewegungs-Effekte“: Schütteln, Hüpfen, Schwingen, Orbit, Acht, Welle, Spirale, Schweben.\n- „Spezial-Effekte“: Leuchten, Unschärfe, Strobe.\n- „Rhythmus-Effekte“: Beat-Puls, Zoom-Punch, BPM-Puls, Beat-Flip, Farb-Strobe, Impuls-Shake.\n- „Text-Effekte“, die es nur für Texte gibt: „Blinken“ (Deckkraft folgt dem Pegel), „Abstand“ (Buchstabenabstand wächst bis 30 Pixel), „Kontur“ (Konturstärke pulsiert bis 10 Pixel), „RGB-Glitch“ (rote und blaue Kopie verschieben sich), „3D-Perspektive“ (Kipp-Effekt) und „Elastic“ (gummiartiges Dehnen).\nMehrere Effekte lassen sich gleichzeitig einschalten. Jeder Effekt hat eine eigene „Intensität“ von 0 bis 100 und eine eigene „Quelle“. Steht die Quelle auf „Global“, folgt der Effekt der oben gewählten „Audio-Quelle“.\nDie Presets schalten passende Effekte auf einmal ein. Sie stehen im Fenster unter der Überschrift „Text-Presets“:\n- Pulse: Skalierung und Leuchten zum Bass.\n- Dance: Hüpfen, Schwingen und Rotation zu den Mitten.\n- Shake: Schütteln und Skalierung zum Bass.\n- Glow: Leuchten, Helligkeit und Farbton zur Lautstärke.\n- Strobe: Strobe und Invertieren zum Bass.\n- Glitch: Verzerrung und Schütteln zum Bass.\n- Rhythm: Beat-Puls und Leuchten zum Bass.\nEin zweiter Klick auf das aktive Preset oder „Kein Preset“ wählt das Preset ab und stellt Ihre eigenen Effekte von vorher wieder her.\nStrobe löst erst oberhalb von 60 % Pegel aus, Schütteln oberhalb von 20 %.",
       "facts": [],
       "provenance": [
         {
           "repo": "Visualizer",
-          "commit": "23b28a5366",
+          "commit": "8fcae51",
           "path": "src/components/text-manager/TextAudioReactivePanel.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "23b28a5366",
+          "commit": "8fcae51",
           "path": "src/components/sticky-player-bar/TextAudioReactivePopover.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "23b28a5366",
+          "commit": "8fcae51",
           "path": "src/components/foto-panel/AudioReactivePanel.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "23b28a5366",
+          "commit": "8fcae51",
           "path": "src/composables/useAudioReactiveText.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "23b28a5366",
+          "commit": "8fcae51",
           "path": "src/lib/audio/audioReactiveConfig.ts",
           "lines": "123-207,462-490"
         },
         {
           "repo": "Visualizer",
-          "commit": "23b28a5366",
+          "commit": "8fcae51",
           "path": "src/lib/textManager/audio/textEffectValues.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "23b28a5366",
+          "commit": "8fcae51",
           "path": "src/lib/i18n/de.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "23b28a5366",
+          "commit": "8fcae51",
           "path": "src/lib/i18n/en.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "8fcae51",
+          "path": "src/lib/audioReactiveSlots.ts"
         }
-      ],
-      "approved": {
-        "hash": "63be1a4620058459aec085ee4172c1ef69fd7b2c061e68d94075f751abc1d952",
-        "date": "2026-11-29",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "visualizer.bedienung.text-audio-effekte.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Audio reactive for texts: effects and presets",
       "keywords": [
         "audio reactive",
@@ -2020,59 +2021,60 @@
         "pulse",
         "dance",
         "glitch",
-        "intensity"
+        "intensity",
+        "text presets"
       ],
       "public_url": "https://kodinitools.com/visualizer/app?lang=en",
-      "content": "The “Audio reactive (text)” window offers 34 effects in six groups:\n- “Color Effects”: Hue, Brightness, Saturation, Contrast, Grayscale, Sepia, Invert.\n- “Transform Effects”: Scale, Rotation, Skew, Frequency Split.\n- “Movement Effects”: Shake, Bounce, Swing, Orbit, Figure 8, Wave, Spiral, Float.\n- “Special Effects”: Glow, Blur, Strobe.\n- “Rhythm Effects”: Beat Pulse, Zoom Punch, BPM Pulse, Beat Flip, Color Strobe, Impulse Shake.\n- “Text effects” that exist for texts only: “Blink” (opacity follows the level), “Spacing” (letter spacing grows up to 30 pixels), “Outline” (outline width pulses up to 10 pixels), “RGB Glitch” (a red and a blue copy shift apart), “3D Perspective” (tilt effect) and “Elastic” (rubber-like stretching).\nSeveral effects can be switched on at the same time. Each effect has its own “Intensity” from 0 to 100 and its own “Source”. If the source is “Global”, the effect follows the “Audio Source” chosen above.\nThe presets switch on matching effects at once. In the window they are listed under the heading “Image Presets” and apply to the text here:\n- Pulse: Scale and Glow to the bass.\n- Dance: Bounce, Swing and Rotation to the mids.\n- Shake: Shake and Scale to the bass.\n- Glow: Glow, Brightness and Hue to the volume.\n- Strobe: Strobe and Invert to the bass.\n- Glitch: Skew and Shake to the bass.\n- Rhythm: Beat Pulse and Glow to the bass.\nA second click on the active preset, or “No preset”, deselects the preset and restores your own previous effects.\nStrobe only triggers above 60 % level, Shake above 20 %.",
+      "content": "The “Audio reactive (text)” window offers 34 effects in six groups:\n- “Color Effects”: Hue, Brightness, Saturation, Contrast, Grayscale, Sepia, Invert.\n- “Transform Effects”: Scale, Rotation, Skew, Frequency Split.\n- “Movement Effects”: Shake, Bounce, Swing, Orbit, Figure 8, Wave, Spiral, Float.\n- “Special Effects”: Glow, Blur, Strobe.\n- “Rhythm Effects”: Beat Pulse, Zoom Punch, BPM Pulse, Beat Flip, Color Strobe, Impulse Shake.\n- “Text effects” that exist for texts only: “Blink” (opacity follows the level), “Spacing” (letter spacing grows up to 30 pixels), “Outline” (outline width pulses up to 10 pixels), “RGB Glitch” (a red and a blue copy shift apart), “3D Perspective” (tilt effect) and “Elastic” (rubber-like stretching).\nSeveral effects can be switched on at the same time. Each effect has its own “Intensity” from 0 to 100 and its own “Source”. If the source is “Global”, the effect follows the “Audio Source” chosen above.\nThe presets switch on matching effects at once. In the window they are listed under the heading “Text Presets”:\n- Pulse: Scale and Glow to the bass.\n- Dance: Bounce, Swing and Rotation to the mids.\n- Shake: Shake and Scale to the bass.\n- Glow: Glow, Brightness and Hue to the volume.\n- Strobe: Strobe and Invert to the bass.\n- Glitch: Skew and Shake to the bass.\n- Rhythm: Beat Pulse and Glow to the bass.\nA second click on the active preset, or “No preset”, deselects the preset and restores your own previous effects.\nStrobe only triggers above 60 % level, Shake above 20 %.",
       "facts": [],
       "provenance": [
         {
           "repo": "Visualizer",
-          "commit": "23b28a5366",
+          "commit": "8fcae51",
           "path": "src/components/text-manager/TextAudioReactivePanel.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "23b28a5366",
+          "commit": "8fcae51",
           "path": "src/components/sticky-player-bar/TextAudioReactivePopover.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "23b28a5366",
+          "commit": "8fcae51",
           "path": "src/components/foto-panel/AudioReactivePanel.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "23b28a5366",
+          "commit": "8fcae51",
           "path": "src/composables/useAudioReactiveText.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "23b28a5366",
+          "commit": "8fcae51",
           "path": "src/lib/audio/audioReactiveConfig.ts",
           "lines": "123-207,462-490"
         },
         {
           "repo": "Visualizer",
-          "commit": "23b28a5366",
+          "commit": "8fcae51",
           "path": "src/lib/textManager/audio/textEffectValues.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "23b28a5366",
+          "commit": "8fcae51",
           "path": "src/lib/i18n/de.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "23b28a5366",
+          "commit": "8fcae51",
           "path": "src/lib/i18n/en.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "8fcae51",
+          "path": "src/lib/audioReactiveSlots.ts"
         }
-      ],
-      "approved": {
-        "hash": "e38f8392aa838543326ad01ef3cbc84fca213a3b9e26885559eaeb77aea9a10a",
-        "date": "2026-11-29",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "visualizer.bedienung.text-audio-feinabstimmung.de",
@@ -2237,7 +2239,7 @@
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Audio-Reaktiv-Einstellungen eines Textes speichern und auf andere Texte übertragen",
       "keywords": [
         "audio-reaktiv",
@@ -2252,72 +2254,74 @@
         "audio-einstellungen kopieren",
         "mehrere texte",
         "gespeichert",
-        "einstellungen"
+        "einstellungen",
+        "speicherplatz",
+        "speicherplätze"
       ],
       "public_url": "https://kodinitools.com/visualizer/app",
-      "content": "Es gibt zwei Wege, die Einstellungen eines Textes für andere Texte zu übernehmen.\nSpeichern und Anwenden:\n1. Wählen Sie den fertig eingestellten Text aus und klicken Sie im Fenster „Audio-Reaktiv (Text)“ auf „Speichern“. Es erscheint „Audio-Effekte gespeichert“.\n2. Wählen Sie den anderen Text aus und klicken Sie auf „Anwenden“. Es erscheint „Audio-Effekte geladen“, und Audio-Reaktiv wird für diesen Text eingeschaltet.\nÜbernommen werden Quelle, Glättung, Verstärken, Übergang, Beat-Verstärkung, Phase, alle Effekte sowie Schwellenwert, Attack, Release und die Blinken-Einstellungen.\nFür Texte gibt es einen Speicherplatz: Ein erneutes „Speichern“ ersetzt die vorherigen Einstellungen. Die fünf Speicherplätze gibt es nur im Fenster „Audio-Reaktiv (Bild)“. Gespeichert wird im Browser auf Ihrem Gerät, nicht auf dem Server. Der Speicherplatz gilt daher nur in diesem Browser und geht verloren, wenn Sie die Websitedaten löschen. Bilder und Texte haben getrennte Speicher.\nAuf mehrere Texte auf einmal:\n1. Klicken Sie den Text mit den gewünschten Einstellungen an und fügen Sie weitere mit Umschalt+Klick hinzu.\n2. Klicken Sie im Text-Manager unter „Audio-Reaktiv (alle)“ auf „Audio-Einstellungen kopieren“. Die Einstellungen des aktiven Textes werden auf die übrigen ausgewählten Texte übertragen.\nDer Knopf ist nur aktiv, wenn Audio-Reaktiv beim aktiven Text eingeschaltet ist.\nDie Audio-Reaktiv-Einstellungen jedes Textes werden mit „Projekt-Datei speichern“ im Projekt gesichert und erscheinen in der Aufnahme so, wie sie auf dem Canvas zu sehen sind.",
+      "content": "Es gibt zwei Wege, die Einstellungen eines Textes für andere Texte zu übernehmen.\nSpeichern und Anwenden:\n1. Wählen Sie den fertig eingestellten Text aus.\n2. Wählen Sie im Fenster „Audio-Reaktiv (Text)“ unter „Speicherplatz“ einen der Plätze 1 bis 5 und klicken Sie auf „Speichern“. Es erscheint „Audio-Effekte gespeichert“.\n3. Wählen Sie den anderen Text aus, wählen Sie denselben Speicherplatz und klicken Sie auf „Anwenden“. Es erscheint „Audio-Effekte geladen“, und Audio-Reaktiv wird für diesen Text eingeschaltet.\nÜbernommen werden Quelle, Glättung, Verstärken, Übergang, Beat-Verstärkung, Phase, alle Effekte sowie Schwellenwert, Attack, Release und die Blinken-Einstellungen.\nEs gibt fünf Speicherplätze. Ein erneutes „Speichern“ ersetzt nur den gewählten Platz. „Anwenden“ ist nur bei einem belegten Platz aktiv. Gespeichert wird im Browser auf Ihrem Gerät, nicht auf dem Server. Die Speicherplätze gelten daher nur in diesem Browser und gehen verloren, wenn Sie die Websitedaten löschen. Texte und Bilder haben getrennte Speicherplätze.\nAuf mehrere Texte auf einmal:\n1. Klicken Sie den Text mit den gewünschten Einstellungen an und fügen Sie weitere mit Umschalt+Klick hinzu.\n2. Klicken Sie im Text-Manager unter „Audio-Reaktiv (alle)“ auf „Audio-Einstellungen kopieren“. Die Einstellungen des aktiven Textes werden auf die übrigen ausgewählten Texte übertragen.\nDer Knopf ist nur aktiv, wenn Audio-Reaktiv beim aktiven Text eingeschaltet ist.\nDie Audio-Reaktiv-Einstellungen jedes Textes werden mit „Projekt-Datei speichern“ im Projekt gesichert und erscheinen in der Aufnahme so, wie sie auf dem Canvas zu sehen sind.",
       "facts": [],
       "provenance": [
         {
           "repo": "Visualizer",
-          "commit": "23b28a5366",
+          "commit": "8fcae51",
           "path": "src/components/text-manager/TextAudioReactivePanel.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "23b28a5366",
+          "commit": "8fcae51",
           "path": "src/components/sticky-player-bar/TextAudioReactivePopover.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "23b28a5366",
+          "commit": "8fcae51",
           "path": "src/components/foto-panel/AudioReactivePanel.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "23b28a5366",
+          "commit": "8fcae51",
           "path": "src/composables/useAudioReactiveText.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "23b28a5366",
+          "commit": "8fcae51",
           "path": "src/lib/audio/audioReactiveConfig.ts",
           "lines": "123-207,462-490"
         },
         {
           "repo": "Visualizer",
-          "commit": "23b28a5366",
+          "commit": "8fcae51",
           "path": "src/lib/textManager/audio/textEffectValues.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "23b28a5366",
+          "commit": "8fcae51",
           "path": "src/lib/i18n/de.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "23b28a5366",
+          "commit": "8fcae51",
           "path": "src/lib/i18n/en.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "23b28a5366",
+          "commit": "8fcae51",
           "path": "src/components/text-manager/TextMultiEditPanel.vue",
           "lines": "116-127,293-301"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "8fcae51",
+          "path": "src/lib/audioReactiveSlots.ts"
         }
-      ],
-      "approved": {
-        "hash": "6164c9ab083eb96e3fd5e95c6ee8d9dba1874b62855640e4706ff7d82a7941ed",
-        "date": "2026-11-29",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "visualizer.bedienung.text-audio-speichern.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Save the audio reactive settings of a text and transfer them to other texts",
       "keywords": [
         "audio reactive",
@@ -2332,72 +2336,74 @@
         "copy audio settings",
         "several texts",
         "saved",
-        "settings"
+        "settings",
+        "storage slot",
+        "storage slots"
       ],
       "public_url": "https://kodinitools.com/visualizer/app?lang=en",
-      "content": "There are two ways to use the settings of one text for other texts.\nSave and apply:\n1. Select the text you have set up and click “Save” in the “Audio reactive (text)” window. “Audio effects saved” appears.\n2. Select the other text and click “Apply”. “Audio effects loaded” appears, and audio reactive is switched on for this text.\nSource, smoothing, amplify, easing, beat boost, phase, all effects as well as threshold, attack, release and the blink settings are transferred.\nTexts have one storage slot: saving again replaces the previous settings. The five storage slots exist only in the “Audio reactive (image)” window. The settings are stored in the browser on your device, not on the server. The slot therefore applies only in this browser and is lost if you clear the site data. Images and texts have separate storage.\nTo several texts at once:\n1. Click the text with the desired settings and add further texts with Shift+click.\n2. In the Text Manager click “Copy audio settings” under “Audio reactive (all)”. The settings of the active text are transferred to the other selected texts.\nThe button is only active if audio reactive is switched on for the active text.\nThe audio reactive settings of each text are saved in the project with “Save project file” and appear in the recording as they are shown on the canvas.",
+      "content": "There are two ways to use the settings of one text for other texts.\nSave and apply:\n1. Select the text you have set up.\n2. In the “Audio reactive (text)” window choose one of the slots 1 to 5 under “Storage slot” and click “Save”. “Audio effects saved” appears.\n3. Select the other text, choose the same storage slot and click “Apply”. “Audio effects loaded” appears, and audio reactive is switched on for this text.\nSource, smoothing, amplify, easing, beat boost, phase, all effects as well as threshold, attack, release and the blink settings are transferred.\nThere are five storage slots. Saving again replaces only the chosen slot. “Apply” is only active for a slot that is in use. The settings are stored in the browser on your device, not on the server. The slots therefore apply only in this browser and are lost if you clear the site data. Texts and images have separate storage slots.\nTo several texts at once:\n1. Click the text with the desired settings and add further texts with Shift+click.\n2. In the Text Manager click “Copy audio settings” under “Audio reactive (all)”. The settings of the active text are transferred to the other selected texts.\nThe button is only active if audio reactive is switched on for the active text.\nThe audio reactive settings of each text are saved in the project with “Save project file” and appear in the recording as they are shown on the canvas.",
       "facts": [],
       "provenance": [
         {
           "repo": "Visualizer",
-          "commit": "23b28a5366",
+          "commit": "8fcae51",
           "path": "src/components/text-manager/TextAudioReactivePanel.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "23b28a5366",
+          "commit": "8fcae51",
           "path": "src/components/sticky-player-bar/TextAudioReactivePopover.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "23b28a5366",
+          "commit": "8fcae51",
           "path": "src/components/foto-panel/AudioReactivePanel.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "23b28a5366",
+          "commit": "8fcae51",
           "path": "src/composables/useAudioReactiveText.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "23b28a5366",
+          "commit": "8fcae51",
           "path": "src/lib/audio/audioReactiveConfig.ts",
           "lines": "123-207,462-490"
         },
         {
           "repo": "Visualizer",
-          "commit": "23b28a5366",
+          "commit": "8fcae51",
           "path": "src/lib/textManager/audio/textEffectValues.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "23b28a5366",
+          "commit": "8fcae51",
           "path": "src/lib/i18n/de.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "23b28a5366",
+          "commit": "8fcae51",
           "path": "src/lib/i18n/en.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "23b28a5366",
+          "commit": "8fcae51",
           "path": "src/components/text-manager/TextMultiEditPanel.vue",
           "lines": "116-127,293-301"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "8fcae51",
+          "path": "src/lib/audioReactiveSlots.ts"
         }
-      ],
-      "approved": {
-        "hash": "fa4c0290405ecead4e0b849a7a03dcb9e076e414f0eb3763a5c731df1a4b377e",
-        "date": "2026-11-29",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "visualizer.fehler.text-audio-probleme.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "fehler",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Audio-Reaktiv für Texte: häufige Probleme und Lösungen",
       "keywords": [
         "audio-reaktiv",
@@ -2419,63 +2425,63 @@
         "hilfe"
       ],
       "public_url": "https://kodinitools.com/visualizer/app",
-      "content": "- Der Text reagiert nicht: Klicken Sie den Text auf dem Canvas an, prüfen Sie im Fenster „Audio-Reaktiv (Text)“ den Schalter „Audio-Reaktiv“ und aktivieren Sie mindestens einen Effekt oder ein Preset. Die Reaktion ist nur sichtbar, während Audio läuft.\n- Der Text reagiert nur an lauten Stellen: Senken Sie unter „Text-spezifische Einstellungen“ den „Schwellenwert“.\n- Der Balken „Audio-Pegel“ bewegt sich kaum: Wählen Sie eine andere „Audio-Quelle“, etwa „Lautstärke“ statt „Höhen“, oder erhöhen Sie den Regler „Verstärken“.\n- Die Reaktion ist zu schwach: Erhöhen Sie die „Intensität“ des Effekts, den Regler „Verstärken“ oder die „Beat-Verstärkung“, oder wählen Sie das Reaktions-Preset „Punchy“ oder „Extrem“.\n- Die Reaktion ist zu stark oder zu unruhig: Erhöhen Sie die „Glättung“, senken Sie die „Intensität“, wählen Sie „Smooth“ oder „Subtle“ oder schalten Sie Strobe, Farb-Strobe und Schütteln aus.\n- Der Text verschwindet in leisen Stellen: Der Effekt „Blinken“ ist an. Erhöhen Sie dessen „Minimum“ oder schalten Sie „Blinken“ aus.\n- Das Fenster zeigt nur einen Hinweis: Es ist kein Text ausgewählt. Klicken Sie einen Text auf dem Canvas an.\n- „Text-spezifische Einstellungen“ fehlen: Sie erscheinen erst, wenn der Schalter „Audio-Reaktiv“ eingeschaltet ist.\n- „Anwenden“ lässt sich nicht anklicken: Es wurden noch keine Einstellungen gespeichert. Klicken Sie zuerst bei einem eingestellten Text auf „Speichern“.\n- „Audio-Einstellungen kopieren“ lässt sich nicht anklicken: Beim aktiven Text ist Audio-Reaktiv ausgeschaltet.\n- Nach einem Preset sind die eigenen Effekte weg: „Kein Preset“ oder ein zweiter Klick auf das aktive Preset stellt sie wieder her.\n- Die Änderung trifft den falschen Text: Die Einstellungen gelten immer für den gerade ausgewählten Text.\n- Alles soll wieder aus sein: „Alle Effekte zurücksetzen“ schaltet sämtliche Effekte ab.",
+      "content": "- Der Text reagiert nicht: Klicken Sie den Text auf dem Canvas an, prüfen Sie im Fenster „Audio-Reaktiv (Text)“ den Schalter „Audio-Reaktiv“ und aktivieren Sie mindestens einen Effekt oder ein Preset. Die Reaktion ist nur sichtbar, während Audio läuft.\n- Der Text reagiert nur an lauten Stellen: Senken Sie unter „Text-spezifische Einstellungen“ den „Schwellenwert“.\n- Der Balken „Audio-Pegel“ bewegt sich kaum: Wählen Sie eine andere „Audio-Quelle“, etwa „Lautstärke“ statt „Höhen“, oder erhöhen Sie den Regler „Verstärken“.\n- Die Reaktion ist zu schwach: Erhöhen Sie die „Intensität“ des Effekts, den Regler „Verstärken“ oder die „Beat-Verstärkung“, oder wählen Sie das Reaktions-Preset „Punchy“ oder „Extrem“.\n- Die Reaktion ist zu stark oder zu unruhig: Erhöhen Sie die „Glättung“, senken Sie die „Intensität“, wählen Sie „Smooth“ oder „Subtle“ oder schalten Sie Strobe, Farb-Strobe und Schütteln aus.\n- Der Text verschwindet in leisen Stellen: Der Effekt „Blinken“ ist an. Erhöhen Sie dessen „Minimum“ oder schalten Sie „Blinken“ aus.\n- Das Fenster zeigt nur einen Hinweis: Es ist kein Text ausgewählt. Klicken Sie einen Text auf dem Canvas an.\n- „Text-spezifische Einstellungen“ fehlen: Sie erscheinen erst, wenn der Schalter „Audio-Reaktiv“ eingeschaltet ist.\n- „Anwenden“ lässt sich nicht anklicken: Der gewählte Speicherplatz ist leer. Wählen Sie einen belegten Platz oder klicken Sie zuerst bei einem eingestellten Text auf „Speichern“.\n- „Audio-Einstellungen kopieren“ lässt sich nicht anklicken: Beim aktiven Text ist Audio-Reaktiv ausgeschaltet.\n- Nach einem Preset sind die eigenen Effekte weg: „Kein Preset“ oder ein zweiter Klick auf das aktive Preset stellt sie wieder her.\n- Die Änderung trifft den falschen Text: Die Einstellungen gelten immer für den gerade ausgewählten Text.\n- Alles soll wieder aus sein: „Alle Effekte zurücksetzen“ schaltet sämtliche Effekte ab.",
       "facts": [],
       "provenance": [
         {
           "repo": "Visualizer",
-          "commit": "23b28a5366",
+          "commit": "8fcae51",
           "path": "src/components/text-manager/TextAudioReactivePanel.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "23b28a5366",
+          "commit": "8fcae51",
           "path": "src/components/sticky-player-bar/TextAudioReactivePopover.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "23b28a5366",
+          "commit": "8fcae51",
           "path": "src/components/foto-panel/AudioReactivePanel.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "23b28a5366",
+          "commit": "8fcae51",
           "path": "src/composables/useAudioReactiveText.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "23b28a5366",
+          "commit": "8fcae51",
           "path": "src/lib/audio/audioReactiveConfig.ts",
           "lines": "123-207,462-490"
         },
         {
           "repo": "Visualizer",
-          "commit": "23b28a5366",
+          "commit": "8fcae51",
           "path": "src/lib/textManager/audio/textEffectValues.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "23b28a5366",
+          "commit": "8fcae51",
           "path": "src/lib/i18n/de.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "23b28a5366",
+          "commit": "8fcae51",
           "path": "src/lib/i18n/en.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "8fcae51",
+          "path": "src/lib/audioReactiveSlots.ts"
         }
-      ],
-      "approved": {
-        "hash": "518f231fc514269bb6656de5f865e96c1b08ac0b238b85c420eb90cace79965d",
-        "date": "2026-11-29",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "visualizer.fehler.text-audio-probleme.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "fehler",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Audio reactive for texts: common problems and solutions",
       "keywords": [
         "audio reactive",
@@ -2497,56 +2503,56 @@
         "help"
       ],
       "public_url": "https://kodinitools.com/visualizer/app?lang=en",
-      "content": "- The text does not react: click the text on the canvas, check the “Audio-Reactive” switch in the “Audio reactive (text)” window and activate at least one effect or a preset. The reaction is only visible while audio is playing.\n- The text only reacts in loud passages: lower the “Threshold” under “Text-specific settings”.\n- The “Audio Level” bar hardly moves: choose another “Audio Source”, for example “Volume” instead of “Treble”, or raise the “Amplify” slider.\n- The reaction is too weak: raise the “Intensity” of the effect, the “Amplify” slider or the “Beat Boost”, or choose the reaction preset “Punchy” or “Extreme”.\n- The reaction is too strong or too restless: raise the “Smoothing”, lower the “Intensity”, choose “Smooth” or “Subtle”, or switch off Strobe, Color Strobe and Shake.\n- The text disappears in quiet passages: the “Blink” effect is on. Raise its “Minimum” or switch “Blink” off.\n- The window only shows a hint: no text is selected. Click a text on the canvas.\n- “Text-specific settings” are missing: they only appear once the “Audio-Reactive” switch is on.\n- “Apply” cannot be clicked: no settings have been saved yet. First click “Save” on a text you have set up.\n- “Copy audio settings” cannot be clicked: audio reactive is switched off for the active text.\n- Your own effects are gone after a preset: “No preset” or a second click on the active preset restores them.\n- The change affects the wrong text: the settings always apply to the currently selected text.\n- Everything should be off again: “Reset all effects” switches off every effect.",
+      "content": "- The text does not react: click the text on the canvas, check the “Audio-Reactive” switch in the “Audio reactive (text)” window and activate at least one effect or a preset. The reaction is only visible while audio is playing.\n- The text only reacts in loud passages: lower the “Threshold” under “Text-specific settings”.\n- The “Audio Level” bar hardly moves: choose another “Audio Source”, for example “Volume” instead of “Treble”, or raise the “Amplify” slider.\n- The reaction is too weak: raise the “Intensity” of the effect, the “Amplify” slider or the “Beat Boost”, or choose the reaction preset “Punchy” or “Extreme”.\n- The reaction is too strong or too restless: raise the “Smoothing”, lower the “Intensity”, choose “Smooth” or “Subtle”, or switch off Strobe, Color Strobe and Shake.\n- The text disappears in quiet passages: the “Blink” effect is on. Raise its “Minimum” or switch “Blink” off.\n- The window only shows a hint: no text is selected. Click a text on the canvas.\n- “Text-specific settings” are missing: they only appear once the “Audio-Reactive” switch is on.\n- “Apply” cannot be clicked: the chosen storage slot is empty. Choose a slot that is in use or first click “Save” on a text you have set up.\n- “Copy audio settings” cannot be clicked: audio reactive is switched off for the active text.\n- Your own effects are gone after a preset: “No preset” or a second click on the active preset restores them.\n- The change affects the wrong text: the settings always apply to the currently selected text.\n- Everything should be off again: “Reset all effects” switches off every effect.",
       "facts": [],
       "provenance": [
         {
           "repo": "Visualizer",
-          "commit": "23b28a5366",
+          "commit": "8fcae51",
           "path": "src/components/text-manager/TextAudioReactivePanel.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "23b28a5366",
+          "commit": "8fcae51",
           "path": "src/components/sticky-player-bar/TextAudioReactivePopover.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "23b28a5366",
+          "commit": "8fcae51",
           "path": "src/components/foto-panel/AudioReactivePanel.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "23b28a5366",
+          "commit": "8fcae51",
           "path": "src/composables/useAudioReactiveText.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "23b28a5366",
+          "commit": "8fcae51",
           "path": "src/lib/audio/audioReactiveConfig.ts",
           "lines": "123-207,462-490"
         },
         {
           "repo": "Visualizer",
-          "commit": "23b28a5366",
+          "commit": "8fcae51",
           "path": "src/lib/textManager/audio/textEffectValues.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "23b28a5366",
+          "commit": "8fcae51",
           "path": "src/lib/i18n/de.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "23b28a5366",
+          "commit": "8fcae51",
           "path": "src/lib/i18n/en.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "8fcae51",
+          "path": "src/lib/audioReactiveSlots.ts"
         }
-      ],
-      "approved": {
-        "hash": "f305eb3646d4b6e5e7e57ffd907e1a0c50165caff00ee68459b738ff10d0b5ac",
-        "date": "2026-11-29",
-        "by": "kodini"
-      }
+      ]
     }
   ]
 }
