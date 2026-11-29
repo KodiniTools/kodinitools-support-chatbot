@@ -504,7 +504,7 @@
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Text-Animationen einstellen: Schreibmaschinen-Effekt, Fade, Skalierung und Slide",
       "keywords": [
         "text-animation",
@@ -561,14 +561,19 @@
           "commit": "8a72d16",
           "path": "src/lib/displayDuration.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "f72801806163799c823a64c4812ce48fc3fe1fcada8052e56b24cfc9428ccf24",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.text-animationen.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Text animations: typewriter, fade, scale and slide",
       "keywords": [
         "text animation",
@@ -617,7 +622,12 @@
           "commit": "8a72d16",
           "path": "src/lib/displayDuration.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "9c0376b9175c4a7462a49ed2d1b2bf6c759827df8ab5566e3516a94bd21cc326",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.text-verzeichnis.de",
@@ -5729,7 +5739,7 @@
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "anleitung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Text mit Animation hinzufügen: Schritt für Schritt",
       "keywords": [
         "text mit animation",
@@ -5793,14 +5803,19 @@
           "commit": "8a72d16",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "6a98040a3e98cd8a0ab39ea056ebeb82fc71481bb8d7997b0f4a9bf74b68953f",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.anleitung.text-mit-animation.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "anleitung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Add text with an animation: step by step",
       "keywords": [
         "text with animation",
@@ -5864,14 +5879,19 @@
           "commit": "8a72d16",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "ec9d4937b815fdf748aa41a0dbd8511d547824c39efe7d5e7a9acf658a3adb66",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.faq.text-animation-zeitpunkt.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "faq",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Wann läuft eine Text-Animation ab, auch im Video?",
       "keywords": [
         "wann startet die animation",
@@ -5939,14 +5959,19 @@
           "commit": "8a72d16",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "ed5b5ce59f931c7aa8f36800419f30850808d0f884cf114da70db75b5e63b56c",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.faq.text-animation-zeitpunkt.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "faq",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "When does a text animation play, also in the video?",
       "keywords": [
         "when does the animation start",
@@ -6014,14 +6039,19 @@
           "commit": "8a72d16",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "32b750e56eea8567b785b8ad8f7ce2e9d883a8447b2477e94687cf558ea7f27e",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.fehler.text-animation-probleme.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "fehler",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Text-Animation: häufige Probleme und Lösungen",
       "keywords": [
         "animation funktioniert nicht",
@@ -6093,14 +6123,19 @@
           "commit": "8a72d16",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "ccf8968e0bd037f4c6b0b214b8378572d6c05de062aced4d029703e420b953ed",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.fehler.text-animation-probleme.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "fehler",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Text animation: common problems and solutions",
       "keywords": [
         "animation not working",
@@ -6172,7 +6207,12 @@
           "commit": "8a72d16",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "d7cdfbeb53a7ff3d88f6d66841fc1d165fa3b1636b0a06a52917c580fdc9f695",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     }
   ]
 }
