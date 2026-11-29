@@ -1344,52 +1344,53 @@
         "pulsieren",
         "bewegen",
         "audio-pegel",
-        "glättung"
+        "glättung",
+        "verstärken",
+        "kein bild ausgewählt"
       ],
       "public_url": "https://kodinitools.com/visualizer/app",
-      "content": "1. Legen Sie ein Bild auf den Canvas, zum Beispiel aus der „Galerie“ in der Player-Leiste (JPG, PNG, GIF oder WebP), und klicken Sie es an, damit es ausgewählt ist.\n2. Öffnen Sie in der Player-Leiste „Audio-Reaktiv (Bild)“ und schalten Sie „Audio-Reaktiv“ ein. Der Balken „Audio-Pegel“ zeigt, wie stark das Signal gerade ist.\n3. Wählen Sie die „Audio-Quelle“: „Bass“, „Mitten“, „Höhen“, „Lautstärke“ oder eine Onset-Variante („Bass-Onset“, „Mitten-Onset“, „Höhen-Onset“, „Alle-Onset“), die auf Beats anspricht. Voreingestellt ist „Bass“.\n4. Klicken Sie unter „Bild-Presets“ auf ein Preset oder schalten Sie unter „Effekte“ einzelne Effekte ein.\n5. Starten Sie die Musik. Das Bild reagiert nur, während Audio läuft.\nFeineinstellung:\n- „Glättung“ 0 bis 100 (Standard 50): niedrig reagiert schnell, hoch bewegt sich ruhiger.\n- „Audio-Pegel“ 0 bis 2 (Standard 1): verstärkt oder dämpft die Reaktion.\n- „Übergang“: „Linear“, „Langsamer Start“, „Langsames Ende“, „Sanft (Start und Ende)“, „Federnd“, „Elastisch“ oder „Stoß“.\n- „Beat-Verstärkung“ 1 bis 3 (Standard 1 = aus): betont erkannte Beats.\n- „Phase“ 0 bis 360 Grad: verschiebt die Reaktion, damit mehrere Bilder nicht alle gleichzeitig ausschlagen.\nDie Einstellungen gelten für das ausgewählte Bild. Jedes Bild kann eigene Einstellungen haben.",
+      "content": "1. Legen Sie ein Bild auf den Canvas, zum Beispiel aus der „Galerie“ in der Player-Leiste (JPG, PNG, GIF oder WebP), und klicken Sie es an, damit es ausgewählt ist. Ohne ausgewähltes Bild zeigt das Fenster den Hinweis „Kein Bild ausgewählt“.\n2. Öffnen Sie in der Player-Leiste „Audio-Reaktiv (Bild)“ und schalten Sie „Audio-Reaktiv“ ein. Der Balken „Audio-Pegel“ zeigt, wie stark das Signal gerade ist.\n3. Wählen Sie die „Audio-Quelle“: „Bass“, „Mitten“, „Höhen“, „Lautstärke“ oder eine Onset-Variante („Bass-Onset“, „Mitten-Onset“, „Höhen-Onset“, „Alle-Onset“), die auf Beats anspricht. Voreingestellt ist „Bass“.\n4. Klicken Sie unter „Bild-Presets“ auf ein Preset oder schalten Sie unter „Effekte“ einzelne Effekte ein.\n5. Starten Sie die Musik. Das Bild reagiert nur, während Audio läuft.\nFeineinstellung:\n- „Glättung“ 0 bis 100 (Standard 50): niedrig reagiert schnell, hoch bewegt sich ruhiger.\n- „Verstärken“ 0 bis 2 (Standard 1): verstärkt oder dämpft die Reaktion.\n- „Übergang“: „Linear“, „Langsamer Start“, „Langsames Ende“, „Sanft (Start und Ende)“, „Federnd“, „Elastisch“ oder „Stoß“.\n- „Beat-Verstärkung“ 1 bis 3 (Standard 1 = aus): betont erkannte Beats.\n- „Phase“ 0 bis 360 Grad: verschiebt die Reaktion, damit mehrere Bilder nicht alle gleichzeitig ausschlagen.\nDie Einstellungen gelten für das ausgewählte Bild. Jedes Bild kann eigene Einstellungen haben.",
       "facts": [],
       "provenance": [
         {
           "repo": "Visualizer",
-          "commit": "273e03d64d",
-          "path": "src/lib/i18n/de.ts",
-          "lines": "1184,2189,2259-2335"
+          "commit": "23b28a5366",
+          "path": "src/lib/i18n/de.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "273e03d64d",
+          "commit": "23b28a5366",
           "path": "src/lib/i18n/en.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "273e03d64d",
+          "commit": "23b28a5366",
           "path": "src/components/ImageAudioReactivePanel.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "273e03d64d",
+          "commit": "23b28a5366",
           "path": "src/components/foto-panel/AudioReactivePanel.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "273e03d64d",
+          "commit": "23b28a5366",
           "path": "src/components/foto-panel/audio-reactive/AudioReactiveMaster.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "273e03d64d",
+          "commit": "23b28a5366",
           "path": "src/composables/useImageAudioReactive.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "273e03d64d",
+          "commit": "23b28a5366",
           "path": "src/lib/audio/audioReactiveConfig.ts",
           "lines": "330-455"
         }
       ],
       "approved": {
-        "hash": "c1aff7040e0e8374c276fb470c9ba52f6e3a57cf34c53566a92856471108ba1c",
+        "hash": "02cf8cd22cb5c65e114e3d10149648e88c7127b539df75fbb3af7ed32b4f8721",
         "date": "2026-11-29",
         "by": "kodini"
       }
@@ -1416,52 +1417,53 @@
         "pulse",
         "move",
         "audio level",
-        "smoothing"
+        "smoothing",
+        "amplify",
+        "no image selected"
       ],
       "public_url": "https://kodinitools.com/visualizer/app?lang=en",
-      "content": "1. Put an image on the canvas, for example from the “Gallery” in the player bar (JPG, PNG, GIF or WebP), and click it so that it is selected.\n2. Open “Audio reactive (image)” in the player bar and switch on “Audio-Reactive”. The “Audio Level” bar shows how strong the signal currently is.\n3. Choose the “Audio Source”: “Bass”, “Mid”, “Treble”, “Volume” or an onset variant (“Bass Onset”, “Mid Onset”, “Treble Onset”, “All Onset”) that responds to beats. “Bass” is preselected.\n4. Under “Image Presets” click a preset, or switch on individual effects under “Effects”.\n5. Start the music. The image only reacts while audio is playing.\nFine-tuning:\n- “Smoothing” 0 to 100 (default 50): low reacts fast, high moves more calmly.\n- “Audio Level” 0 to 2 (default 1): amplifies or dampens the reaction.\n- “Easing”: “Linear”, “Ease In”, “Ease Out”, “Ease In/Out”, “Bounce”, “Elastic” or “Punch”.\n- “Beat Boost” 1 to 3 (default 1 = off): emphasizes detected beats.\n- “Phase” 0 to 360 degrees: shifts the reaction so that several images do not all peak at the same moment.\nThe settings apply to the selected image. Each image can have its own settings.",
+      "content": "1. Put an image on the canvas, for example from the “Gallery” in the player bar (JPG, PNG, GIF or WebP), and click it so that it is selected. Without a selected image the window shows the hint “No image selected”.\n2. Open “Audio reactive (image)” in the player bar and switch on “Audio-Reactive”. The “Audio Level” bar shows how strong the signal currently is.\n3. Choose the “Audio Source”: “Bass”, “Mid”, “Treble”, “Volume” or an onset variant (“Bass Onset”, “Mid Onset”, “Treble Onset”, “All Onset”) that responds to beats. “Bass” is preselected.\n4. Under “Image Presets” click a preset, or switch on individual effects under “Effects”.\n5. Start the music. The image only reacts while audio is playing.\nFine-tuning:\n- “Smoothing” 0 to 100 (default 50): low reacts fast, high moves more calmly.\n- “Amplify” 0 to 2 (default 1): amplifies or dampens the reaction.\n- “Easing”: “Linear”, “Ease In”, “Ease Out”, “Ease In/Out”, “Bounce”, “Elastic” or “Punch”.\n- “Beat Boost” 1 to 3 (default 1 = off): emphasizes detected beats.\n- “Phase” 0 to 360 degrees: shifts the reaction so that several images do not all peak at the same moment.\nThe settings apply to the selected image. Each image can have its own settings.",
       "facts": [],
       "provenance": [
         {
           "repo": "Visualizer",
-          "commit": "273e03d64d",
-          "path": "src/lib/i18n/de.ts",
-          "lines": "1184,2189,2259-2335"
+          "commit": "23b28a5366",
+          "path": "src/lib/i18n/de.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "273e03d64d",
+          "commit": "23b28a5366",
           "path": "src/lib/i18n/en.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "273e03d64d",
+          "commit": "23b28a5366",
           "path": "src/components/ImageAudioReactivePanel.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "273e03d64d",
+          "commit": "23b28a5366",
           "path": "src/components/foto-panel/AudioReactivePanel.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "273e03d64d",
+          "commit": "23b28a5366",
           "path": "src/components/foto-panel/audio-reactive/AudioReactiveMaster.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "273e03d64d",
+          "commit": "23b28a5366",
           "path": "src/composables/useImageAudioReactive.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "273e03d64d",
+          "commit": "23b28a5366",
           "path": "src/lib/audio/audioReactiveConfig.ts",
           "lines": "330-455"
         }
       ],
       "approved": {
-        "hash": "2720758e9a992436e9d2998cb96cb1cddaae2ca237f94cb445a8537edf16bec6",
+        "hash": "593ff2eaa27cc30b3ceaaa1795843718cfbd6d40692dcad0f2f2dc238a57348e",
         "date": "2026-11-29",
         "by": "kodini"
       }
@@ -1495,49 +1497,48 @@
         "zoom"
       ],
       "public_url": "https://kodinitools.com/visualizer/app",
-      "content": "Im Fenster „Audio-Reaktiv (Bild)“ stehen 32 Effekte in fünf Gruppen bereit:\n- „Farb-Effekte“: Farbton, Helligkeit, Sättigung, Kontrast, Graustufen, Sepia, Invertieren.\n- „Transform-Effekte“: Skalierung, Rotation, Verzerrung, Perspektive, Frequenz-Split.\n- „Bewegungs-Effekte“: Schütteln, Hüpfen, Schwingen, Orbit, Acht, Welle, Spirale, Schweben.\n- „Spezial-Effekte“: Leuchten, Rahmen, Unschärfe, Strobe, Chromatisch, Vignette-Puls.\n- „Rhythmus-Effekte“: Beat-Puls, Zoom-Punch, BPM-Puls, Beat-Flip, Farb-Strobe, Impuls-Shake.\nMehrere Effekte lassen sich gleichzeitig einschalten. Jeder Effekt hat eine eigene „Intensität“ von 0 bis 100 und eine eigene „Quelle“. Steht die Quelle auf „Global“, folgt der Effekt der oben gewählten „Audio-Quelle“; so kann zum Beispiel die Skalierung dem Bass und der Farbton den Höhen folgen.\nDie „Bild-Presets“ schalten passende Effekte auf einmal ein:\n- Pulse: Skalierung und Leuchten zum Bass.\n- Dance: Hüpfen, Schwingen und Rotation zu den Mitten.\n- Shake: Schütteln und Skalierung zum Bass.\n- Glow: Leuchten, Helligkeit und Farbton zur Lautstärke.\n- Strobe: Strobe und Invertieren zum Bass.\n- Glitch: Chromatisch, Verzerrung und Schütteln zum Bass.\n- Rhythm: Beat-Puls und Leuchten zum Bass.\nEin zweiter Klick auf das aktive Preset schaltet es und damit Audio-Reaktiv für dieses Bild wieder aus. „Kein Preset“ wählt das Preset ab und stellt Ihre eigenen Effekte von vorher wieder her.",
+      "content": "Im Fenster „Audio-Reaktiv (Bild)“ stehen 32 Effekte in fünf Gruppen bereit:\n- „Farb-Effekte“: Farbton, Helligkeit, Sättigung, Kontrast, Graustufen, Sepia, Invertieren.\n- „Transform-Effekte“: Skalierung, Rotation, Verzerrung, Perspektive, Frequenz-Split.\n- „Bewegungs-Effekte“: Schütteln, Hüpfen, Schwingen, Orbit, Acht, Welle, Spirale, Schweben.\n- „Spezial-Effekte“: Leuchten, Rahmen, Unschärfe, Strobe, Chromatisch, Vignette-Puls.\n- „Rhythmus-Effekte“: Beat-Puls, Zoom-Punch, BPM-Puls, Beat-Flip, Farb-Strobe, Impuls-Shake.\nMehrere Effekte lassen sich gleichzeitig einschalten. Jeder Effekt hat eine eigene „Intensität“ von 0 bis 100 und eine eigene „Quelle“. Steht die Quelle auf „Global“, folgt der Effekt der oben gewählten „Audio-Quelle“; so kann zum Beispiel die Skalierung dem Bass und der Farbton den Höhen folgen.\nDie „Bild-Presets“ schalten passende Effekte auf einmal ein:\n- Pulse: Skalierung und Leuchten zum Bass.\n- Dance: Hüpfen, Schwingen und Rotation zu den Mitten.\n- Shake: Schütteln und Skalierung zum Bass.\n- Glow: Leuchten, Helligkeit und Farbton zur Lautstärke.\n- Strobe: Strobe und Invertieren zum Bass.\n- Glitch: Chromatisch, Verzerrung und Schütteln zum Bass.\n- Rhythm: Beat-Puls und Leuchten zum Bass.\nEin zweiter Klick auf das aktive Preset oder „Kein Preset“ wählt das Preset ab und stellt Ihre eigenen Effekte von vorher wieder her. Der Schalter „Audio-Reaktiv“ bleibt dabei eingeschaltet.",
       "facts": [],
       "provenance": [
         {
           "repo": "Visualizer",
-          "commit": "273e03d64d",
-          "path": "src/lib/i18n/de.ts",
-          "lines": "1184,2189,2259-2335"
+          "commit": "23b28a5366",
+          "path": "src/lib/i18n/de.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "273e03d64d",
+          "commit": "23b28a5366",
           "path": "src/lib/i18n/en.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "273e03d64d",
+          "commit": "23b28a5366",
           "path": "src/components/ImageAudioReactivePanel.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "273e03d64d",
+          "commit": "23b28a5366",
           "path": "src/components/foto-panel/AudioReactivePanel.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "273e03d64d",
+          "commit": "23b28a5366",
           "path": "src/components/foto-panel/audio-reactive/AudioReactiveMaster.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "273e03d64d",
+          "commit": "23b28a5366",
           "path": "src/composables/useImageAudioReactive.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "273e03d64d",
+          "commit": "23b28a5366",
           "path": "src/lib/audio/audioReactiveConfig.ts",
           "lines": "330-455"
         }
       ],
       "approved": {
-        "hash": "bcd19204dd478bfff50d70dc04f27ac20bef674dee126c57e1c808512e5780ac",
+        "hash": "1c335748684fd9a46eb7d5f0421afadab9855b21d4a39faff2ab6531a4245cf0",
         "date": "2026-11-29",
         "by": "kodini"
       }
@@ -1569,49 +1570,48 @@
         "zoom"
       ],
       "public_url": "https://kodinitools.com/visualizer/app?lang=en",
-      "content": "The “Audio reactive (image)” window offers 32 effects in five groups:\n- “Color Effects”: Hue, Brightness, Saturation, Contrast, Grayscale, Sepia, Invert.\n- “Transform Effects”: Scale, Rotation, Skew, Perspective, Frequency Split.\n- “Movement Effects”: Shake, Bounce, Swing, Orbit, Figure 8, Wave, Spiral, Float.\n- “Special Effects”: Glow, Border, Blur, Strobe, Chromatic, Vignette Pulse.\n- “Rhythm Effects”: Beat Pulse, Zoom Punch, BPM Pulse, Beat Flip, Color Strobe, Impulse Shake.\nSeveral effects can be switched on at the same time. Each effect has its own “Intensity” from 0 to 100 and its own “Source”. If the source is “Global”, the effect follows the “Audio Source” chosen above; this way the scale can follow the bass and the hue the treble, for example.\nThe “Image Presets” switch on matching effects at once:\n- Pulse: Scale and Glow to the bass.\n- Dance: Bounce, Swing and Rotation to the mids.\n- Shake: Shake and Scale to the bass.\n- Glow: Glow, Brightness and Hue to the volume.\n- Strobe: Strobe and Invert to the bass.\n- Glitch: Chromatic, Skew and Shake to the bass.\n- Rhythm: Beat Pulse and Glow to the bass.\nA second click on the active preset switches it off, and with it audio reactive for this image. “No preset” deselects the preset and restores your own previous effects.",
+      "content": "The “Audio reactive (image)” window offers 32 effects in five groups:\n- “Color Effects”: Hue, Brightness, Saturation, Contrast, Grayscale, Sepia, Invert.\n- “Transform Effects”: Scale, Rotation, Skew, Perspective, Frequency Split.\n- “Movement Effects”: Shake, Bounce, Swing, Orbit, Figure 8, Wave, Spiral, Float.\n- “Special Effects”: Glow, Border, Blur, Strobe, Chromatic, Vignette Pulse.\n- “Rhythm Effects”: Beat Pulse, Zoom Punch, BPM Pulse, Beat Flip, Color Strobe, Impulse Shake.\nSeveral effects can be switched on at the same time. Each effect has its own “Intensity” from 0 to 100 and its own “Source”. If the source is “Global”, the effect follows the “Audio Source” chosen above; this way the scale can follow the bass and the hue the treble, for example.\nThe “Image Presets” switch on matching effects at once:\n- Pulse: Scale and Glow to the bass.\n- Dance: Bounce, Swing and Rotation to the mids.\n- Shake: Shake and Scale to the bass.\n- Glow: Glow, Brightness and Hue to the volume.\n- Strobe: Strobe and Invert to the bass.\n- Glitch: Chromatic, Skew and Shake to the bass.\n- Rhythm: Beat Pulse and Glow to the bass.\nA second click on the active preset, or “No preset”, deselects the preset and restores your own previous effects. The “Audio-Reactive” switch stays on.",
       "facts": [],
       "provenance": [
         {
           "repo": "Visualizer",
-          "commit": "273e03d64d",
-          "path": "src/lib/i18n/de.ts",
-          "lines": "1184,2189,2259-2335"
+          "commit": "23b28a5366",
+          "path": "src/lib/i18n/de.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "273e03d64d",
+          "commit": "23b28a5366",
           "path": "src/lib/i18n/en.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "273e03d64d",
+          "commit": "23b28a5366",
           "path": "src/components/ImageAudioReactivePanel.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "273e03d64d",
+          "commit": "23b28a5366",
           "path": "src/components/foto-panel/AudioReactivePanel.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "273e03d64d",
+          "commit": "23b28a5366",
           "path": "src/components/foto-panel/audio-reactive/AudioReactiveMaster.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "273e03d64d",
+          "commit": "23b28a5366",
           "path": "src/composables/useImageAudioReactive.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "273e03d64d",
+          "commit": "23b28a5366",
           "path": "src/lib/audio/audioReactiveConfig.ts",
           "lines": "330-455"
         }
       ],
       "approved": {
-        "hash": "4e1004fcb7f74492082040435debc26754e07a481c39df3cf5a1fc41418558a8",
+        "hash": "147e6f8922135f2446c8c672f1b69e386fa3f347037020144554cf67864577ff",
         "date": "2026-11-29",
         "by": "kodini"
       }
@@ -1634,42 +1634,47 @@
         "slideshow",
         "hintergrund",
         "gespeichert",
-        "einstellungen"
+        "einstellungen",
+        "speicherplatz",
+        "speicherplätze"
       ],
       "public_url": "https://kodinitools.com/visualizer/app",
-      "content": "So übernehmen Sie die Einstellungen eines Bildes für ein anderes:\n1. Wählen Sie das fertig eingestellte Bild aus und klicken Sie im Fenster „Audio-Reaktiv (Bild)“ auf „Speichern“.\n2. Wählen Sie das andere Bild aus und klicken Sie auf „Anwenden“.\nEs gibt einen Speicherplatz: Ein erneutes „Speichern“ ersetzt die vorherigen Einstellungen. Gespeichert wird im Browser auf Ihrem Gerät, nicht auf dem Server. Der Speicherplatz gilt daher nur in diesem Browser und geht verloren, wenn Sie die Websitedaten löschen.\nWeitere Stellen, die diese Einstellungen nutzen:\n- In der „Bild-Slideshow“ überträgt „Audio-Reaktive Effekte anwenden“ die gespeicherten Einstellungen auf die Bilder der Slideshow. Je Bild lässt sich die Audio-Reaktion zusätzlich auf „Standard“, „Aus“ oder „Gespeicherte Einstellungen“ stellen.\n- Ein Bild, das neu als Hintergrund gesetzt wird, übernimmt Audio-Reaktiv vom vorherigen Hintergrund-Bild. Den Hintergrund selbst stellen Sie in der „Canvas-Steuerung“ unter „Audio-Reaktiv“ ein.\nDie Audio-Reaktiv-Einstellungen jedes Bildes werden mit „Projekt-Datei speichern“ im Projekt gesichert und erscheinen in der Aufnahme so, wie sie auf dem Canvas zu sehen sind.",
+      "content": "So übernehmen Sie die Einstellungen eines Bildes für ein anderes:\n1. Wählen Sie das fertig eingestellte Bild aus.\n2. Wählen Sie im Fenster „Audio-Reaktiv (Bild)“ unter „Speicherplatz“ einen der Plätze 1 bis 5 und klicken Sie auf „Speichern“.\n3. Wählen Sie das andere Bild aus, wählen Sie denselben Speicherplatz und klicken Sie auf „Anwenden“.\nEs gibt fünf Speicherplätze. Ein erneutes „Speichern“ ersetzt nur den gewählten Platz. „Anwenden“ ist nur bei einem belegten Platz aktiv. Gespeichert wird im Browser auf Ihrem Gerät, nicht auf dem Server. Die Speicherplätze gelten daher nur in diesem Browser und gehen verloren, wenn Sie die Websitedaten löschen.\nWeitere Stellen, die diese Einstellungen nutzen:\n- In der „Bild-Slideshow“ überträgt „Audio-Reaktive Effekte anwenden“ die Einstellungen des gewählten Speicherplatzes auf die Bilder der Slideshow. Je Bild lässt sich die Audio-Reaktion zusätzlich auf „Standard“, „Aus“ oder „Gespeicherte Einstellungen“ stellen.\n- Ein Bild, das neu als Hintergrund gesetzt wird, übernimmt Audio-Reaktiv vom vorherigen Hintergrund-Bild. Den Hintergrund selbst stellen Sie in der „Canvas-Steuerung“ unter „Audio-Reaktiv“ ein.\nDie Audio-Reaktiv-Einstellungen jedes Bildes werden mit „Projekt-Datei speichern“ im Projekt gesichert und erscheinen in der Aufnahme so, wie sie auf dem Canvas zu sehen sind.",
       "facts": [],
       "provenance": [
         {
           "repo": "Visualizer",
-          "commit": "273e03d64d",
-          "path": "src/composables/useImageAudioReactive.ts",
-          "lines": "28-40,196-218"
+          "commit": "23b28a5366",
+          "path": "src/composables/useImageAudioReactive.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "273e03d64d",
+          "commit": "23b28a5366",
           "path": "src/components/foto-panel/audio-reactive/AudioReactiveActions.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "273e03d64d",
-          "path": "src/lib/i18n/de.ts",
-          "lines": "1066-1067,2346-2348,2376-2380,2695"
+          "commit": "23b28a5366",
+          "path": "src/lib/i18n/de.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "273e03d64d",
+          "commit": "23b28a5366",
           "path": "src/lib/i18n/en.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "273e03d64d",
+          "commit": "23b28a5366",
           "path": "src/components/canvas-control/background/BackgroundAudioReactive.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "23b28a5366",
+          "path": "src/lib/audioReactiveSlots.ts"
         }
       ],
       "approved": {
-        "hash": "6464d9628ef05da00d540ff5168dc4fbce9c8a1d0e6b5eb7ac181f42aafcb9ef",
+        "hash": "abc84dcb259649c835e8931f154bf0943a96caff3e80fdac2c472dca1ecf8ec9",
         "date": "2026-11-29",
         "by": "kodini"
       }
@@ -1692,42 +1697,47 @@
         "slideshow",
         "background",
         "saved",
-        "settings"
+        "settings",
+        "storage slot",
+        "storage slots"
       ],
       "public_url": "https://kodinitools.com/visualizer/app?lang=en",
-      "content": "How to use the settings of one image for another:\n1. Select the image you have set up and click “Save” in the “Audio reactive (image)” window.\n2. Select the other image and click “Apply”.\nThere is one storage slot: saving again replaces the previous settings. They are stored in the browser on your device, not on the server. The slot therefore applies only in this browser and is lost if you clear the site data.\nOther places that use these settings:\n- In the “Image slideshow”, “Apply Audio-Reactive Effects” transfers the saved settings to the slideshow images. For each image the audio reaction can additionally be set to “Default”, “Off” or “Saved settings”.\n- An image newly set as background takes over audio reactive from the previous background image. The background itself is set up in “Canvas control” under “Audio-Reactive”.\nThe audio reactive settings of each image are saved in the project with “Save project file” and appear in the recording as they are shown on the canvas.",
+      "content": "How to use the settings of one image for another:\n1. Select the image you have set up.\n2. In the “Audio reactive (image)” window choose one of the slots 1 to 5 under “Storage slot” and click “Save”.\n3. Select the other image, choose the same storage slot and click “Apply”.\nThere are five storage slots. Saving again replaces only the chosen slot. “Apply” is only active for a slot that is in use. The settings are stored in the browser on your device, not on the server. The slots therefore apply only in this browser and are lost if you clear the site data.\nOther places that use these settings:\n- In the “Image slideshow”, “Apply Audio-Reactive Effects” transfers the settings of the chosen storage slot to the slideshow images. For each image the audio reaction can additionally be set to “Default”, “Off” or “Saved settings”.\n- An image newly set as background takes over audio reactive from the previous background image. The background itself is set up in “Canvas control” under “Audio-Reactive”.\nThe audio reactive settings of each image are saved in the project with “Save project file” and appear in the recording as they are shown on the canvas.",
       "facts": [],
       "provenance": [
         {
           "repo": "Visualizer",
-          "commit": "273e03d64d",
-          "path": "src/composables/useImageAudioReactive.ts",
-          "lines": "28-40,196-218"
+          "commit": "23b28a5366",
+          "path": "src/composables/useImageAudioReactive.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "273e03d64d",
+          "commit": "23b28a5366",
           "path": "src/components/foto-panel/audio-reactive/AudioReactiveActions.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "273e03d64d",
-          "path": "src/lib/i18n/de.ts",
-          "lines": "1066-1067,2346-2348,2376-2380,2695"
+          "commit": "23b28a5366",
+          "path": "src/lib/i18n/de.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "273e03d64d",
+          "commit": "23b28a5366",
           "path": "src/lib/i18n/en.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "273e03d64d",
+          "commit": "23b28a5366",
           "path": "src/components/canvas-control/background/BackgroundAudioReactive.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "23b28a5366",
+          "path": "src/lib/audioReactiveSlots.ts"
         }
       ],
       "approved": {
-        "hash": "0393e2dd512629a9be81144023fc7bde01ec148a6e145a302df53db9a529f5f2",
+        "hash": "d6b8d0d56b56b48f63e7011bfc7cbb29022c3a83218f27fc95e86e168cb2fb92",
         "date": "2026-11-29",
         "by": "kodini"
       }
@@ -1753,52 +1763,54 @@
         "flackert",
         "problem",
         "fehler",
-        "hilfe"
+        "hilfe",
+        "verstärken",
+        "speicherplatz",
+        "kein bild ausgewählt"
       ],
       "public_url": "https://kodinitools.com/visualizer/app",
-      "content": "- Das Bild reagiert nicht: Klicken Sie das Bild auf dem Canvas an, schalten Sie im Fenster „Audio-Reaktiv (Bild)“ den Schalter „Audio-Reaktiv“ ein und aktivieren Sie mindestens einen Effekt oder ein Preset. Die Reaktion ist nur sichtbar, während Audio läuft.\n- Der Balken „Audio-Pegel“ bewegt sich kaum: Wählen Sie eine andere „Audio-Quelle“, etwa „Lautstärke“ statt „Höhen“, oder erhöhen Sie den Regler „Audio-Pegel“.\n- Die Reaktion ist zu schwach: Erhöhen Sie die „Intensität“ des Effekts, den „Audio-Pegel“ oder die „Beat-Verstärkung“.\n- Die Reaktion ist zu stark oder zu unruhig: Erhöhen Sie die „Glättung“, senken Sie die „Intensität“ oder schalten Sie Effekte wie Strobe und Farb-Strobe aus.\n- Einstellungen und Effekte sind nicht zu sehen: Sie erscheinen erst, wenn der Schalter „Audio-Reaktiv“ eingeschaltet ist.\n- „Speichern“ lässt sich nicht anklicken: Es ist kein Bild ausgewählt.\n- „Anwenden“ lässt sich nicht anklicken: Es wurden noch keine Einstellungen gespeichert.\n- „Keine Audio-Einstellungen gespeichert“ in der Slideshow: Speichern Sie zuerst im Fenster „Audio-Reaktiv (Bild)“ mit „Speichern“.\n- Nach einem Preset sind die eigenen Effekte weg: „Kein Preset“ stellt sie wieder her.\n- Die Änderung trifft das falsche Bild: Die Einstellungen gelten immer für das gerade ausgewählte Bild.\nFür Texte gibt es ein eigenes Fenster „Audio-Reaktiv (Text)“.",
+      "content": "- Das Bild reagiert nicht: Klicken Sie das Bild auf dem Canvas an, schalten Sie im Fenster „Audio-Reaktiv (Bild)“ den Schalter „Audio-Reaktiv“ ein und aktivieren Sie mindestens einen Effekt oder ein Preset. Die Reaktion ist nur sichtbar, während Audio läuft.\n- Der Balken „Audio-Pegel“ bewegt sich kaum: Wählen Sie eine andere „Audio-Quelle“, etwa „Lautstärke“ statt „Höhen“, oder erhöhen Sie den Regler „Verstärken“.\n- Die Reaktion ist zu schwach: Erhöhen Sie die „Intensität“ des Effekts, den Regler „Verstärken“ oder die „Beat-Verstärkung“.\n- Die Reaktion ist zu stark oder zu unruhig: Erhöhen Sie die „Glättung“, senken Sie die „Intensität“ oder schalten Sie Effekte wie Strobe und Farb-Strobe aus.\n- Einstellungen und Effekte sind nicht zu sehen: Sie erscheinen erst, wenn der Schalter „Audio-Reaktiv“ eingeschaltet ist.\n- Der Schalter springt zurück und es erscheint „Bitte wählen Sie zuerst ein Bild auf dem Canvas aus“: Klicken Sie zuerst ein Bild auf dem Canvas an.\n- „Speichern“ lässt sich nicht anklicken: Es ist kein Bild ausgewählt.\n- „Anwenden“ lässt sich nicht anklicken: Der gewählte Speicherplatz ist leer. Wählen Sie einen belegten Platz oder speichern Sie zuerst.\n- „Keine Audio-Einstellungen gespeichert“ in der Slideshow: Speichern Sie zuerst im Fenster „Audio-Reaktiv (Bild)“ mit „Speichern“.\n- Nach einem Preset sind die eigenen Effekte weg: „Kein Preset“ oder ein zweiter Klick auf das aktive Preset stellt sie wieder her.\n- Die Änderung trifft das falsche Bild: Die Einstellungen gelten immer für das gerade ausgewählte Bild.\nFür Texte gibt es ein eigenes Fenster „Audio-Reaktiv (Text)“.",
       "facts": [],
       "provenance": [
         {
           "repo": "Visualizer",
-          "commit": "273e03d64d",
-          "path": "src/lib/i18n/de.ts",
-          "lines": "1184,2189,2259-2335"
+          "commit": "23b28a5366",
+          "path": "src/lib/i18n/de.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "273e03d64d",
+          "commit": "23b28a5366",
           "path": "src/lib/i18n/en.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "273e03d64d",
+          "commit": "23b28a5366",
           "path": "src/components/ImageAudioReactivePanel.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "273e03d64d",
+          "commit": "23b28a5366",
           "path": "src/components/foto-panel/AudioReactivePanel.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "273e03d64d",
+          "commit": "23b28a5366",
           "path": "src/components/foto-panel/audio-reactive/AudioReactiveMaster.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "273e03d64d",
+          "commit": "23b28a5366",
           "path": "src/composables/useImageAudioReactive.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "273e03d64d",
+          "commit": "23b28a5366",
           "path": "src/lib/audio/audioReactiveConfig.ts",
           "lines": "330-455"
         }
       ],
       "approved": {
-        "hash": "f6d439eefeac18720eb7fc037466f20b14cf59ab69f9405f558c2e10fc990f79",
+        "hash": "d216ea20eeb7e518734f42099198955c7cd56ff5c9aa493a12a0d50a3064cdaa",
         "date": "2026-11-29",
         "by": "kodini"
       }
@@ -1824,52 +1836,54 @@
         "flicker",
         "problem",
         "error",
-        "help"
+        "help",
+        "amplify",
+        "storage slot",
+        "no image selected"
       ],
       "public_url": "https://kodinitools.com/visualizer/app?lang=en",
-      "content": "- The image does not react: click the image on the canvas, switch on “Audio-Reactive” in the “Audio reactive (image)” window and activate at least one effect or a preset. The reaction is only visible while audio is playing.\n- The “Audio Level” bar hardly moves: choose another “Audio Source”, for example “Volume” instead of “Treble”, or raise the “Audio Level” slider.\n- The reaction is too weak: raise the “Intensity” of the effect, the “Audio Level” or the “Beat Boost”.\n- The reaction is too strong or too restless: raise the “Smoothing”, lower the “Intensity” or switch off effects such as Strobe and Color Strobe.\n- Settings and effects are not shown: they only appear once the “Audio-Reactive” switch is on.\n- “Save” cannot be clicked: no image is selected.\n- “Apply” cannot be clicked: no settings have been saved yet.\n- “No audio settings saved” in the slideshow: first save with “Save” in the “Audio reactive (image)” window.\n- Your own effects are gone after a preset: “No preset” restores them.\n- The change affects the wrong image: the settings always apply to the currently selected image.\nFor texts there is a separate window “Audio reactive (text)”.",
+      "content": "- The image does not react: click the image on the canvas, switch on “Audio-Reactive” in the “Audio reactive (image)” window and activate at least one effect or a preset. The reaction is only visible while audio is playing.\n- The “Audio Level” bar hardly moves: choose another “Audio Source”, for example “Volume” instead of “Treble”, or raise the “Amplify” slider.\n- The reaction is too weak: raise the “Intensity” of the effect, the “Amplify” slider or the “Beat Boost”.\n- The reaction is too strong or too restless: raise the “Smoothing”, lower the “Intensity” or switch off effects such as Strobe and Color Strobe.\n- Settings and effects are not shown: they only appear once the “Audio-Reactive” switch is on.\n- The switch jumps back and “Please select an image on the canvas first” appears: click an image on the canvas first.\n- “Save” cannot be clicked: no image is selected.\n- “Apply” cannot be clicked: the chosen storage slot is empty. Choose a slot that is in use or save first.\n- “No audio settings saved” in the slideshow: first save with “Save” in the “Audio reactive (image)” window.\n- Your own effects are gone after a preset: “No preset” or a second click on the active preset restores them.\n- The change affects the wrong image: the settings always apply to the currently selected image.\nFor texts there is a separate window “Audio reactive (text)”.",
       "facts": [],
       "provenance": [
         {
           "repo": "Visualizer",
-          "commit": "273e03d64d",
-          "path": "src/lib/i18n/de.ts",
-          "lines": "1184,2189,2259-2335"
+          "commit": "23b28a5366",
+          "path": "src/lib/i18n/de.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "273e03d64d",
+          "commit": "23b28a5366",
           "path": "src/lib/i18n/en.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "273e03d64d",
+          "commit": "23b28a5366",
           "path": "src/components/ImageAudioReactivePanel.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "273e03d64d",
+          "commit": "23b28a5366",
           "path": "src/components/foto-panel/AudioReactivePanel.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "273e03d64d",
+          "commit": "23b28a5366",
           "path": "src/components/foto-panel/audio-reactive/AudioReactiveMaster.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "273e03d64d",
+          "commit": "23b28a5366",
           "path": "src/composables/useImageAudioReactive.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "273e03d64d",
+          "commit": "23b28a5366",
           "path": "src/lib/audio/audioReactiveConfig.ts",
           "lines": "330-455"
         }
       ],
       "approved": {
-        "hash": "5a805f0e95dfd4908df7da92173e5cd891290304ccd96318cf5b9cbf775f9df9",
+        "hash": "a5dd58321eeb9cd3af300eff2cb8a52e72ae283db1d1a599c287525e1c22354d",
         "date": "2026-11-29",
         "by": "kodini"
       }
