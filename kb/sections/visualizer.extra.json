@@ -7066,7 +7066,7 @@
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "ueberblick",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Player-Leiste im Audio-Visualizer: alle Knöpfe im Überblick",
       "keywords": [
         "player-leiste",
@@ -7107,14 +7107,19 @@
           "commit": "718419a",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "17db4d1f2cc485bc9f1a9bc6a22218ff95ff739d55a424c9197c2f10237eab6f",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.ueberblick.player-leiste.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "ueberblick",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Player bar in the Audio Visualizer: all buttons at a glance",
       "keywords": [
         "player bar",
@@ -7151,14 +7156,19 @@
           "commit": "718419a",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "18f460fc0cc4a051b984ab97822fb09855406329dc1c6123339a4f56c2c943a0",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.player-fenster.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Fenster der Player-Leiste öffnen, ausblenden, schließen, verschieben und in der Größe ändern",
       "keywords": [
         "fenster schließen",
@@ -7214,14 +7224,19 @@
           "commit": "718419a",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "41b36617007526727fd7c5a7b017c7435d01d71f4e34cda312335cb396aa6657",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.player-fenster.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Open, hide, close, move and resize the windows of the player bar",
       "keywords": [
         "close window",
@@ -7276,14 +7291,19 @@
           "commit": "718419a",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "89fdb74c08c7bba1212fb88a0933f6ce61f6e6482f1004355c148de485d3ee1b",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.wiedergabe.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Wiedergabe steuern: Play, Pause, Stop, Zurück, Vorwärts, Wiedergabemodus und Fortschrittsbalken",
       "keywords": [
         "play",
@@ -7344,14 +7364,19 @@
           "commit": "718419a",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "22e194c415aa15759b299dc65007180fe29ba5463eb578ea2baf4ec59d220b7f",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.wiedergabe.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Control playback: play, pause, stop, previous, next, play mode and progress bar",
       "keywords": [
         "play",
@@ -7410,14 +7435,19 @@
           "commit": "718419a",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "47a7316f5936c7d686f72729283e692a0e112ab49fa138963a3bbca3f4d1c570",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.audio-quelle.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Audio-Quelle wählen: Player oder Mikrofon, und worauf der Visualizer reagiert",
       "keywords": [
         "audio-quelle",
@@ -7466,14 +7496,19 @@
           "commit": "718419a",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "b093537cfac0c7ab88eedf81166bbdd2b65c01020c35485edc0c79d0f1cec452",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.audio-quelle.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Choose the audio source: player or microphone, and what the visualizer reacts to",
       "keywords": [
         "audio source",
@@ -7521,14 +7556,19 @@
           "commit": "718419a",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "ccb6e3d10c015f80d3327271767af6ccaaaeadd293128e3056839c1b98509ccd",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.lautstaerke-eq.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Lautstärke, Stummschalten, Bass und Höhen einstellen (Lautstärke & EQ)",
       "keywords": [
         "lautstärke",
@@ -7575,14 +7615,19 @@
           "commit": "718419a",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "05932060cb115606e98d8d23e0ccb848a0869813f8a0ba35f113505488ab4d0e",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.lautstaerke-eq.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Set volume, mute, bass and treble (Volume & EQ)",
       "keywords": [
         "volume",
@@ -7628,14 +7673,19 @@
           "commit": "718419a",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "1680e76d47580d156fc1f4775fc89e2f1b7afb4427799d371d738a2ea4d041b3",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.rueckgaengig-wiederholen.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Rückgängig und Wiederholen in der Player-Leiste",
       "keywords": [
         "rückgängig",
@@ -7679,14 +7729,19 @@
           "commit": "718419a",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "2d6369a64479dcfc94ff7f00696b9dfaa0c6116913067ab0e572ff5686adcf5b",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.rueckgaengig-wiederholen.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Undo and redo in the player bar",
       "keywords": [
         "undo",
@@ -7728,14 +7783,19 @@
           "commit": "718419a",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "b5db1255e2fea01b71722dce03c6938cacee9b86c99c62e079123dfcaf9ad4cd",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.playlist.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Playlist im Audio-Visualizer: Tracks laden, sortieren, entfernen und Stille hinzufügen",
       "keywords": [
         "playlist",
@@ -7800,14 +7860,19 @@
           "commit": "718419a",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "4ff472262cf34388c5687b3c9f69f5ac3ca0007cbdbcc15733beab1b23d8fcfb",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.playlist.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Playlist in the Audio Visualizer: load, reorder and remove tracks and add silence",
       "keywords": [
         "playlist",
@@ -7871,14 +7936,19 @@
           "commit": "718419a",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "7f93c9128fdf12883f2b808a74c91c4c9493c620632af8494c7c96cd220d473a",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.beat-marker.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Beat-Marker setzen: Visualizer, Hintergrund, Text, Bilder und Videos an einer Stelle im Track wechseln",
       "keywords": [
         "beat-marker",
@@ -7934,14 +8004,19 @@
           "commit": "718419a",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "38a6acc12fd27bd54e77f09170d4b71f8ec302d1728be465bef6f6678fa3d070",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.beat-marker.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Set beat markers: switch visualizer, background, text, images and videos at a point in the song",
       "keywords": [
         "beat marker",
@@ -7995,14 +8070,19 @@
           "commit": "718419a",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "2dfdacc9e53d2c8ce826f28ea394bc7d7139028c667e0ef94a14041a9bbf478b",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.bild-slideshow.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Bild-Slideshow erstellen: Bilder nacheinander einblenden",
       "keywords": [
         "slideshow",
@@ -8059,14 +8139,19 @@
           "commit": "718419a",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "124c1ce05f67e7d7eaf77ed57b0ee9354b8d673dfc0e2a924d505dd5524843e8",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.bild-slideshow.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Create an image slideshow: show several images one after another",
       "keywords": [
         "slideshow",
@@ -8123,14 +8208,19 @@
           "commit": "718419a",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "f21ed5ae5ceb16f48bc909eab7b4c196b8af65013ac0c3e8724935a2f3029988",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.galerie.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Galerie: fertige Bilder auf den Canvas legen oder als Hintergrund verwenden",
       "keywords": [
         "galerie",
@@ -8182,14 +8272,19 @@
           "commit": "718419a",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "77cd21c317c2804136616a323e3c5cfe2e18137c27fdf7bbc7682cfe07f20339",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.galerie.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Gallery: place ready-made images on the canvas or use them as a background",
       "keywords": [
         "gallery",
@@ -8241,14 +8336,19 @@
           "commit": "718419a",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "271edbb8ea792496025741d872de01c79979ff89df7b490ef87db1763376d629",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.presets.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Presets: fertige Vorlagen anwenden und eigene Presets speichern",
       "keywords": [
         "presets",
@@ -8301,14 +8401,19 @@
           "commit": "718419a",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "5c58d9aad9fce536034ecde31195d5f5b0c8baad6799bb91b20ac776e8dfadb8",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.presets.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Presets: apply ready-made templates and save your own presets",
       "keywords": [
         "presets",
@@ -8361,14 +8466,19 @@
           "commit": "718419a",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "27089e9a8edc4802147daf2a9b88204715772fc72032ee3072999823651118aa",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.formen-symbole.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Formen & Symbole: Formen, Pfeile, Sticker einfügen und auf dem Canvas zeichnen",
       "keywords": [
         "formen",
@@ -8427,14 +8537,19 @@
           "commit": "718419a",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "beb2eb104287c5f7cb4c72818ccdbc45b2539d395aee9eb697e61f0d43c2d47c",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.formen-symbole.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Shapes & symbols: insert shapes, arrows and stickers and draw on the canvas",
       "keywords": [
         "shapes",
@@ -8493,14 +8608,19 @@
           "commit": "718419a",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "bd38bca352ad5a61775f61cfafca76f2f596ca180e6f802fe3fd8be8bb992de7",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.canvas-format.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Canvas-Format: Format für TikTok, Instagram, YouTube wählen und Raster einblenden",
       "keywords": [
         "canvas-format",
@@ -8568,14 +8688,19 @@
           "commit": "718419a",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "36c22bc1be3763036faf81c968b8ef7152323c70e6923279e57761705d9537b5",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.canvas-format.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Canvas format: choose the format for TikTok, Instagram, YouTube and show the grid",
       "keywords": [
         "canvas format",
@@ -8641,14 +8766,19 @@
           "commit": "718419a",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "1634069ba03d118cd2fafe30a2d01ada54c8dea738d68ee3677a01b2d5c58490",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.visualizer-auswahl.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Visualizer auswählen: Effekt suchen, als Favorit merken, ein- und ausschalten",
       "keywords": [
         "visualizer auswählen",
@@ -8707,14 +8837,19 @@
           "commit": "718419a",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "45790c9f7e2a52148f8b55860b5f0489b8d1e8df9ce6feb2b1ab81e1c9d25ba9",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.visualizer-auswahl.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Choose a visualizer: search for an effect, mark it as a favorite, switch it on and off",
       "keywords": [
         "choose visualizer",
@@ -8774,14 +8909,19 @@
           "commit": "718419a",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "7919947bcc0acbb154818d58d4fc07391bc3a617fa6cc90ccb7a62d565ff7c27",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.visualizer-steuerung.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Visualizer-Steuerung: Farbe, Intensität, Reaktion, Position und Größe des Visualizers",
       "keywords": [
         "visualizer-steuerung",
@@ -8851,14 +8991,19 @@
           "commit": "718419a",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "5b34a8bf23f4518ff429a5f954e96f6e3fa7f8bbe0f380fe13830944968247a3",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.visualizer-steuerung.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Visualizer controls: color, intensity, reaction, position and size of the visualizer",
       "keywords": [
         "visualizer controls",
@@ -8928,14 +9073,19 @@
           "commit": "718419a",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "956a544b154764f546d9e99c6e47ca58416654b9a1e9a27037e10a3676858ecb",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.effekte-post-processing.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Effekte (Post-Processing): Bloom, Bewegungsspuren, Beat-Punch und Onset-Flourishes",
       "keywords": [
         "effekte",
@@ -8980,14 +9130,19 @@
           "commit": "718419a",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "50d4017a2d84e2319e23370583b29488ca73f3873b2f501af62496f32ce65f5a",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.effekte-post-processing.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Effects (post-processing): bloom, motion trails, beat punch and onset flourishes",
       "keywords": [
         "effects",
@@ -9029,14 +9184,19 @@
           "commit": "718419a",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "a6fb118afa2ee38128473805ac500fd2a789aa4e0dfac50130a370c932921e7d",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.video-fenster.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Video-Fenster: eigenes Video hochladen, auf den Canvas legen oder als Hintergrund nutzen",
       "keywords": [
         "video",
@@ -9107,14 +9267,19 @@
           "commit": "718419a",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "3f77d07275c45a68caacf182d2e4297fb42231dade9c5d89d83516cd8f8286cc",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.video-fenster.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Video window: upload your own video, place it on the canvas or use it as a background",
       "keywords": [
         "video",
@@ -9185,14 +9350,19 @@
           "commit": "718419a",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "844cac576cf4e9351a63ccd5fdbfb24b34a640083e817ad8e61f073ed082ec8d",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.screenshot.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Screenshot des Canvas erstellen und als PNG, JPG oder WebP herunterladen",
       "keywords": [
         "screenshot",
@@ -9239,14 +9409,19 @@
           "commit": "718419a",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "a4fb09f0206342eaf44dab6eb39b0d8e5450cd8d23d2b2a820f6dde9a92c42e0",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.screenshot.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Take a screenshot of the canvas and download it as PNG, JPG or WebP",
       "keywords": [
         "screenshot",
@@ -9292,14 +9467,19 @@
           "commit": "718419a",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "8f4bfce1b162f9029d59cfb76f5fa901f0723b4ebddba490782712adb98271a6",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.projekt-speichern.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Projekt speichern und später wieder öffnen (Projekt-Datei .vzproj)",
       "keywords": [
         "projekt",
@@ -9351,14 +9531,19 @@
           "commit": "718419a",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "14339eb3b9d131ff2d712ed494de6dab125d7b6589f1fdc29891697c855643d5",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.projekt-speichern.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Save a project and open it again later (project file .vzproj)",
       "keywords": [
         "project",
@@ -9408,14 +9593,19 @@
           "commit": "718419a",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "088664a171769f16f4f6e982399e62d19ae03677f616c02850f65fd3c4ffb875",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.aufnahme-export.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Aufnahme & Export: Video aufnehmen mit Vorbereiten, Start und Stop, Qualität und Bildrate",
       "keywords": [
         "aufnahme",
@@ -9497,14 +9687,19 @@
           "commit": "718419a",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "1822d433e36f356e619a662baee308185dfb1c117f11f8a0c470048997a29e92",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.aufnahme-export.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Recording & export: record a video with Prepare, Start and Stop, quality and frame rate",
       "keywords": [
         "recording",
@@ -9586,14 +9781,19 @@
           "commit": "718419a",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "32f89cb19e2bd0496caf201704ade372a2d3a8c2ba64d4ddf35715fdd436a7ae",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.fehler.player-leiste-probleme.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "fehler",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Player-Leiste: häufige Probleme und Lösungen",
       "keywords": [
         "knopf grau",
@@ -9655,14 +9855,19 @@
           "commit": "718419a",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "af9b736411ea3acfd086e6dd0d593001efd0e65a3686adbf0be9f5cca2c66a8d",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.fehler.player-leiste-probleme.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "fehler",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Player bar: common problems and solutions",
       "keywords": [
         "button grey",
@@ -9723,7 +9928,12 @@
           "commit": "718419a",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "2f20f7906ee4944c2cef227afceafa217e8013b712c2a73d39c9ef04748e2e97",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     }
   ]
 }
