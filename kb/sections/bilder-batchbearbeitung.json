@@ -6,7 +6,7 @@
       "tool_id": "bilder-batchbearbeitung",
       "lang": "de",
       "topic": "bedienung",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Viele Bilder auf einmal bearbeiten und speichern",
       "keywords": [
         "viele bilder",
@@ -15,43 +15,54 @@
         "umbenennen",
         "pdf",
         "zip",
-        "speichern"
+        "speichern",
+        "export-leiste",
+        "exportieren",
+        "exportmöglichkeiten",
+        "export-optionen"
       ],
       "public_url": "https://kodinitools.com/bilderseriebearbeiten/app",
-      "content": "1. Öffnen Sie die Batch Bildbearbeitung und laden Sie Ihre Bilder per Klick, Drag & Drop oder als ZIP-Archiv.\n2. Bearbeiten Sie die Bilder, zum Beispiel mit Filtern, Größenänderung, Wasserzeichen oder Massen-Umbenennen.\n3. Wählen Sie die Bilder aus und exportieren Sie über die Export-Leiste:\n   - „Speichern…“: bearbeitete Bilder als PNG, JPG oder WebP.\n   - „PDF (Auswahl)“ oder „PDF (alle Bilder)“.\n   - „SVG“: Vektorisierung.\n   - „ZIP“: Achtung, das ZIP enthält die Originale der Auswahl, nicht die bearbeiteten Bilder.",
+      "content": "1. Laden Sie Ihre Bilder per Klick, Drag & Drop, als Ordner oder als ZIP-Archiv.\n2. Bearbeiten Sie sie, zum Beispiel in der Stapelbearbeitung (Filter, Größe, Rahmen, Wasserzeichen), mit „Umbenennen“ oder im Einzelbild-Editor.\n3. Wählen Sie die Bilder aus. Erst dann erscheint über dem Raster die Export-Leiste:\n   - „Speichern…“: bearbeitete Bilder als einzelne PNG-, JPG- oder WebP-Dateien.\n   - „PDF (Auswahl)“ oder „PDF (alle Bilder)“.\n   - „ZIP“: die bearbeiteten Bilder der Auswahl in einem Archiv, im gewählten Format.\n   - „SVG“: Vektorisierung auf dem KodiniTools-Server.\nAlle Wege übernehmen Filter, Wasserzeichen, Rahmen und die neuen Dateinamen.",
       "facts": [],
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
           "commit": "2639559528",
-          "path": "src/locales/de.json",
-          "lines": "355-366"
+          "path": "src/components/ExportBar.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
           "commit": "2639559528",
-          "path": "src/locales/en.json",
-          "lines": "174-185"
+          "path": "src/views/AppPage.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
           "commit": "2639559528",
-          "path": "src/components/ExportSettingsModal.vue",
-          "lines": "417-419"
+          "path": "src/lib/features/export-zip.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "2639559528",
+          "path": "src/components/ExportSettingsModal.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "2639559528",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "2639559528",
+          "path": "src/locales/en.json"
         }
-      ],
-      "approved": {
-        "hash": "2c79c7ee058a96de3d546764ebce9306a2e947ea996a58428dc541ec1b268712",
-        "date": "2026-11-28",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "bilder-batchbearbeitung.bedienung.exportieren.en",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "en",
       "topic": "bedienung",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Edit and save many images at once",
       "keywords": [
         "many images",
@@ -60,36 +71,46 @@
         "rename",
         "pdf",
         "zip",
-        "save"
+        "save",
+        "export bar",
+        "export",
+        "export options"
       ],
       "public_url": "https://kodinitools.com/bilderseriebearbeiten/app?lang=en",
-      "content": "1. Open the Batch Image Editor and load your images by clicking, drag and drop or as a ZIP archive.\n2. Edit the images, for example with filters, resizing, watermarks or bulk renaming.\n3. Select the images and export via the export bar:\n   - “Save As…”: processed images as PNG, JPG or WebP.\n   - “PDF (selection)” or “PDF (all images)”.\n   - “SVG”: vectorization.\n   - “ZIP”: note that the ZIP contains the originals of the selection, not the processed images.",
+      "content": "1. Load your images by clicking, drag and drop, as a folder or as a ZIP archive.\n2. Edit them, for example in Batch Edit (filters, size, border, watermark), with renaming or in the single image editor.\n3. Select the images. Only then does the export bar appear above the grid:\n   - “Save As…”: processed images as separate PNG, JPG or WebP files.\n   - “PDF (selection)” or “PDF (all images)”.\n   - “ZIP”: the processed images of the selection in one archive, in the chosen format.\n   - “SVG”: vectorization on the KodiniTools server.\nEvery option includes filters, watermark, border and the new file names.",
       "facts": [],
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
           "commit": "2639559528",
-          "path": "src/locales/de.json",
-          "lines": "355-366"
+          "path": "src/components/ExportBar.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
           "commit": "2639559528",
-          "path": "src/locales/en.json",
-          "lines": "174-185"
+          "path": "src/views/AppPage.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
           "commit": "2639559528",
-          "path": "src/components/ExportSettingsModal.vue",
-          "lines": "417-419"
+          "path": "src/lib/features/export-zip.ts"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "2639559528",
+          "path": "src/components/ExportSettingsModal.vue"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "2639559528",
+          "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Bilder-Batchbearbeitung",
+          "commit": "2639559528",
+          "path": "src/locales/en.json"
         }
-      ],
-      "approved": {
-        "hash": "f26122b6da1dc68f696884325612e83c8b59347c295b20ea603eb96a42c0df1f",
-        "date": "2026-11-28",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "bilder-batchbearbeitung.technik.verarbeitung.de",

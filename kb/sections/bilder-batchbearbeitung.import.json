@@ -72,7 +72,7 @@
       "tool_id": "bilder-batchbearbeitung",
       "lang": "de",
       "topic": "anleitung",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Mehrere Bilder gleichzeitig verkleinern: Batch-Bearbeitung leicht gemacht: Schritt-für-Schritt: Bilder gleichzeitig verkleinern mit …",
       "keywords": [
         "schritt",
@@ -85,7 +85,7 @@
         "bearbeitung"
       ],
       "public_url": "https://kodinitools.com/blog/bilder-batch-verkleinern/",
-      "content": "Batch Bildbearbeitung öffnen\nBesuchen Sie kodinitools.com/bilderseriebearbeiten – funktioniert auf Windows, Mac, iOS und Android.\nBilder hochladen\nWählen Sie eine beliebige Anzahl Bilder (JPG, PNG, WebP, GIF) – auch 100+ Dateien sind kein Problem. Einfach per Drag & Drop.\nZielgrösse definieren\nGeben Sie Breite und/oder Höhe in Pixel ein. Option „Seitenverhältnis beibehalten\" verhindert verzerrte Bilder.\nAusgabeformat wählen (optional)\nGleichzeitig können Sie das Format konvertieren – z.B. alle JPGs zu WebP für bessere Web-Performance.\nExportieren\nKlicken auf „Alle konvertieren\" – alle Bilder werden als ZIP-Datei heruntergeladen.",
+      "content": "Bilderserie bearbeiten öffnen\nBesuchen Sie kodinitools.com/bilderseriebearbeiten – funktioniert auf Windows, Mac, iOS und Android.\nBilder laden\nDateien per Drag & Drop, „Dateien auswählen“, „Ordner auswählen“ oder „ZIP entpacken“ laden (JPG, PNG, WebP, GIF, BMP, AVIF).\nBilder auswählen\nIn der Statusleiste unter „Auswahl“ alle Bilder markieren und mit dem Regler-Symbol die Stapelbearbeitung öffnen.\nZielgröße festlegen\nIm Reiter „Transformationen“ unter „Größe ändern“ einen Modus wählen (Exakt, Prozent, Lange Kante, Einpassen), die Werte eintragen und „Größe anwenden“ klicken. „Nicht vergrößern“ lässt kleinere Bilder unverändert.\nExportieren\nIn der Export-Leiste „Speichern…“ (einzelne Dateien in einen Ordner) oder „ZIP“ (ein Archiv) wählen. Dort legen Sie auch das Format (PNG, JPG, WebP) und die Qualität fest, so können Sie gleichzeitig z. B. alle Bilder als WebP speichern.",
       "facts": [],
       "provenance": [
         {
@@ -93,12 +93,7 @@
           "commit": "252ea346bf",
           "path": "src/content/blog/de/bilder-batch-verkleinern.html"
         }
-      ],
-      "approved": {
-        "hash": "fdbd2b81d35ef7527aadf268410be01cb0c57fbad5dac790a996633d427d2cfc",
-        "date": "2026-11-28",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "bilder-batchbearbeitung.anleitung.blog-bilder-batch-verkleinern-4.de",
@@ -663,7 +658,7 @@
       "tool_id": "bilder-batchbearbeitung",
       "lang": "de",
       "topic": "anleitung",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "PDF aus Bildern erstellen: Designer, Vorlagen, Wasserzeichen und Passwortschutz: Schritt-für-Schritt: Bilder als PDF exportieren",
       "keywords": [
         "schritt",
@@ -676,7 +671,7 @@
         "wasserzeichen"
       ],
       "public_url": "https://kodinitools.com/blog/pdf-aus-bildern-erstellen/",
-      "content": "Bilderserie bearbeiten öffnen\nBesuchen Sie kodinitools.com/bilderseriebearbeiten – kostenlos, keine Registrierung.\nBilder laden\nDateien per Drag & Drop, über „Dateien auswählen“ oder „Ordner auswählen“ laden. Wer nur einen Teil exportieren möchte, markiert die gewünschten Bilder in der Galerie.\nPDF-Export öffnen\nIn der Statusleiste auf das PDF-Symbol klicken und „Alle Bilder als PDF exportieren“ oder „Auswahl als PDF exportieren“ wählen. Es öffnen sich die PDF-Einstellungen.\nSeite und Layout festlegen\nAusrichtung, Seitenformat, Seitenrand, Bilder pro Seite und Bildanpassung wählen. Optional Kopf- und Fusszeile, Seitenzahlen, Lesezeichen, Wasserzeichen, Passwort und Autor eintragen.\nStartseite und Kommentarseiten gestalten\n„Eigene Startseite gestalten“ aktivieren und auf „Startseite gestalten“ klicken. Für zusätzliche Seiten „Kommentarseite hinzufügen“ aktivieren und „Kommentarseite gestalten“ öffnen. Mit „Speichern“ übernehmen Sie das Layout.\nExportieren oder drucken\n„Exportieren“ erzeugt das PDF in Ihrem Browser und speichert es. „Drucken“ erstellt das PDF und schickt es direkt an den Drucker dieses Geräts. Ein Fortschrittsbalken zeigt den Stand, der Export lässt sich jederzeit abbrechen.",
+      "content": "Bilderserie bearbeiten öffnen\nBesuchen Sie kodinitools.com/bilderseriebearbeiten – kostenlos, keine Registrierung.\nBilder laden\nDateien per Drag & Drop, über „Dateien auswählen“ oder „Ordner auswählen“ laden. Wer nur einen Teil exportieren möchte, markiert die gewünschten Bilder in der Galerie.\nPDF-Export öffnen\nMindestens ein Bild auswählen, dann erscheint die Export-Leiste. Dort „PDF (Auswahl)“ oder „PDF (alle Bilder)“ klicken. Es öffnen sich die PDF-Einstellungen.\nSeite und Layout festlegen\nAusrichtung, Seitenformat, Seitenrand, Bilder pro Seite und Bildanpassung wählen. Optional Kopf- und Fußzeile, Seitenzahlen, Lesezeichen, Wasserzeichen, Passwort und Autor eintragen.\nStartseite und Kommentarseiten gestalten\n„Eigene Startseite gestalten“ aktivieren und auf „Startseite gestalten“ klicken. Für zusätzliche Seiten „Kommentarseite hinzufügen“ aktivieren und „Kommentarseite gestalten“ öffnen. Mit „Speichern“ übernehmen Sie das Layout.\nExportieren oder drucken\n„Exportieren“ erzeugt das PDF in Ihrem Browser und speichert es. „Drucken“ erstellt das PDF und schickt es direkt an den Drucker dieses Geräts. Ein Fortschrittsbalken zeigt den Stand, der Export lässt sich jederzeit abbrechen.",
       "facts": [],
       "provenance": [
         {
@@ -684,12 +679,7 @@
           "commit": "252ea346bf",
           "path": "src/content/blog/de/pdf-aus-bildern-erstellen.html"
         }
-      ],
-      "approved": {
-        "hash": "67cf285b36e819b01bee158ee5317fcb394ba9453ffecb99fcbbd4f69b6b79c1",
-        "date": "2026-11-28",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "bilder-batchbearbeitung.anleitung.blog-pdf-aus-bildern-erstellen-4.de",
@@ -1090,7 +1080,7 @@
       "tool_id": "bilder-batchbearbeitung",
       "lang": "de",
       "topic": "anleitung",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Wasserzeichen für mehrere Bilder gleichzeitig: Hunderte Fotos in einem Durchgang schützen: Schritt-für-Schritt: Wasserzeichen auf …",
       "keywords": [
         "schritt",
@@ -1103,7 +1093,7 @@
         "fotos"
       ],
       "public_url": "https://kodinitools.com/blog/wasserzeichen-mehrere-bilder/",
-      "content": "Bilderserie bearbeiten öffnen\nBesuchen Sie kodinitools.com/bilderseriebearbeiten – kostenlos, keine Registrierung.\nBilder laden\nDateien per Drag & Drop in den Bereich ziehen, „Dateien auswählen\" oder gleich „Ordner auswählen\" anklicken. Auch Ctrl+V aus der Zwischenablage funktioniert. JPEG, PNG, WebP, BMP und GIF werden unterstützt.\nBilder auswählen\nMit „Alle umschalten\" in der Leiste „Auswahl\" markieren Sie alle Bilder auf einmal, oder Sie klicken einzelne Bilder an. Die Stapelbearbeitung zeigt oben links, wie viele Bilder ausgewählt sind.\nWasserzeichen gestalten\nIm Panel „Stapelbearbeitung\" den Reiter „Wasserzeichen\" öffnen, „Wasserzeichen aktivieren\" anhaken und den Text eintippen, etwa „© Mein Name\". Dann Schriftart, Schriftgrösse, Farbe, Deckkraft, Drehung und Position einstellen. Die Galerie aktualisiert sich bei jeder Änderung.\nExportieren\nÜber „Speichern…\" das Zielformat und die Qualität wählen. Mehrere Bilder landen als ZIP-Archiv auf Ihrem Rechner, jedes mit eingebranntem Wasserzeichen. Alternativ lassen sich die Bilder direkt als PDF exportieren.\nTipp für ein dezentes, aber wirksames Wasserzeichen: Weisser Text mit 30 bis 50 % Deckkraft funktioniert auf den meisten Fotos. Für Kundenvorschauen, die nicht ungefragt weiterverwendet werden sollen, wählen Sie „Kachel\" mit −30° Drehung: Der Text liegt dann über dem ganzen Motiv und lässt sich nicht einfach wegschneiden.",
+      "content": "Bilderserie bearbeiten öffnen\nBesuchen Sie kodinitools.com/bilderseriebearbeiten – kostenlos, keine Registrierung.\nBilder laden\nDateien per Drag & Drop in den Bereich ziehen, „Dateien auswählen“ oder gleich „Ordner auswählen“ anklicken. Auch Ctrl+V aus der Zwischenablage funktioniert. JPEG, PNG, WebP, BMP, GIF und AVIF werden unterstützt.\nBilder auswählen\nMit „Alle auswählen/abwählen“ in der Gruppe „Auswahl“ der Statusleiste markieren Sie alle Bilder auf einmal, oder Sie klicken einzelne Bilder an. Die Stapelbearbeitung zeigt oben links, wie viele Bilder ausgewählt sind.\nWasserzeichen gestalten\nIm Panel „Stapelbearbeitung“ den Reiter „Wasserzeichen“ öffnen, „Wasserzeichen aktivieren“ anhaken und den Text eintippen, etwa „© Mein Name“. Dann Schriftart, Schriftgröße, Farbe, Deckkraft, Drehung und Position einstellen. Die Galerie aktualisiert sich bei jeder Änderung.\nExportieren\nIn der Export-Leiste „Speichern…“ (einzelne Dateien in einen Ordner) oder „ZIP“ (ein Archiv) wählen und dort Format und Qualität festlegen. Jedes Bild enthält das eingebrannte Wasserzeichen. Alternativ lassen sich die Bilder direkt als PDF exportieren.\nTipp für ein dezentes, aber wirksames Wasserzeichen: Weißer Text mit 30 bis 50 % Deckkraft funktioniert auf den meisten Fotos. Für Kundenvorschauen, die nicht ungefragt weiterverwendet werden sollen, wählen Sie „Kachel“ mit −30° Drehung: Der Text liegt dann über dem ganzen Motiv und lässt sich nicht einfach wegschneiden.",
       "facts": [],
       "provenance": [
         {
@@ -1111,12 +1101,7 @@
           "commit": "252ea346bf",
           "path": "src/content/blog/de/wasserzeichen-mehrere-bilder.html"
         }
-      ],
-      "approved": {
-        "hash": "cbf376d77787bafc612181d7fcae257971f3da27a85031933c6cfcf6ad18fd32",
-        "date": "2026-11-28",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "bilder-batchbearbeitung.anleitung.blog-wasserzeichen-mehrere-bilder-4.de",
@@ -1255,7 +1240,7 @@
       "tool_id": "bilder-batchbearbeitung",
       "lang": "en",
       "topic": "anleitung",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "How to Resize Multiple Images at Once: Batch Editing Made Easy: Step-by-Step: Resize Multiple Images with KodiniTools",
       "keywords": [
         "step",
@@ -1268,7 +1253,7 @@
         "editing"
       ],
       "public_url": "https://kodinitools.com/en/blog/batch-resize-images/",
-      "content": "Open Batch Image Editor\nVisit kodinitools.com/bilderseriebearbeiten — works on Windows, Mac, iOS and Android.\nUpload your images\nSelect any number of images (JPG, PNG, WebP, GIF) — even 100+ files are no problem. Drag & drop supported.\nDefine target size\nEnter width and/or height in pixels. The \"Keep aspect ratio\" option prevents distorted images.\nChoose output format (optional)\nYou can also convert the format at the same time — e.g. convert all JPGs to WebP for better web performance.\nExport\nClick \"Convert all\" — all images are downloaded as a ZIP file.",
+      "content": "Open the batch image editor\nVisit kodinitools.com/bilderseriebearbeiten — works on Windows, Mac, iOS and Android.\nLoad images\nLoad files via drag & drop, “Select Files”, “Select Folder” or “Extract ZIP” (JPG, PNG, WebP, GIF, BMP, AVIF).\nSelect images\nIn the status bar under “Selection”, select all images and open Batch Edit with the slider icon.\nSet the target size\nIn the “Transformations” tab under “Resize”, choose a mode (Exact, Percent, Long edge, Fit), enter the values and click “Apply resize”. “Don't enlarge” leaves smaller images unchanged.\nExport\nIn the export bar choose “Save As…” (single files into a folder) or “ZIP” (one archive). That is also where you set the format (PNG, JPG, WebP) and the quality, so you can, for example, save all images as WebP at the same time.",
       "facts": [],
       "provenance": [
         {
@@ -1276,12 +1261,7 @@
           "commit": "252ea346bf",
           "path": "src/content/blog/en/batch-resize-images.html"
         }
-      ],
-      "approved": {
-        "hash": "a2d262205d89e7bcabe650c4af28ac958a3a4c06683012c97432852658d323a0",
-        "date": "2026-11-28",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "bilder-batchbearbeitung.anleitung.blog-bilder-batch-verkleinern-4.en",
@@ -1452,7 +1432,7 @@
       "tool_id": "bilder-batchbearbeitung",
       "lang": "en",
       "topic": "anleitung",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Create a PDF from Images: Designer, Templates, Watermark and Password Protection: Step by step: export images as a PDF",
       "keywords": [
         "step",
@@ -1465,7 +1445,7 @@
         "password"
       ],
       "public_url": "https://kodinitools.com/en/blog/create-pdf-from-images/",
-      "content": "Open the image series editor\nGo to kodinitools.com/bilderseriebearbeiten — free, no sign-up.\nLoad images\nLoad files via drag & drop, “Select Files” or “Select Folder”. To export only some of them, select the images you want in the gallery.\nOpen the PDF export\nIn the status bar, click the PDF icon and choose “Export all images as PDF” or “Export selection as PDF”. The PDF settings open.\nSet page and layout\nChoose orientation, page size, page margin, images per page and image fit. Optionally add a header and footer, page numbers, bookmarks, a watermark, a password and the author.\nDesign the cover and comment pages\nEnable “Design Custom Front Page” and click “Design Front Page”. For extra pages, enable “Add Comment Page” and open “Design Comment Page”. “Save” keeps your layout.\nExport or print\n“Export” creates the PDF in your browser and saves it. “Print” creates the PDF and sends it straight to this device's printer. A progress bar shows how far along it is, and you can cancel the export at any time.",
+      "content": "Open the image series editor\nGo to kodinitools.com/bilderseriebearbeiten — free, no sign-up.\nLoad images\nLoad files via drag & drop, “Select Files” or “Select Folder”. To export only some of them, select the images you want in the gallery.\nOpen the PDF export\nSelect at least one image so the export bar appears. There, click “PDF (selection)” or “PDF (all images)”. The PDF settings open.\nSet page and layout\nChoose orientation, page size, page margin, images per page and image fit. Optionally add a header and footer, page numbers, bookmarks, a watermark, a password and the author.\nDesign the cover and comment pages\nEnable “Design Custom Front Page” and click “Design Front Page”. For extra pages, enable “Add Comment Page” and open “Design Comment Page”. “Save” keeps your layout.\nExport or print\n“Export” creates the PDF in your browser and saves it. “Print” creates the PDF and sends it straight to this device's printer. A progress bar shows how far along it is, and you can cancel the export at any time.",
       "facts": [],
       "provenance": [
         {
@@ -1473,12 +1453,7 @@
           "commit": "252ea346bf",
           "path": "src/content/blog/en/create-pdf-from-images.html"
         }
-      ],
-      "approved": {
-        "hash": "b8a2cb935ee95d2a2180ff20360544548de42b600d1eb3157ff5cff166884a5c",
-        "date": "2026-11-28",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "bilder-batchbearbeitung.anleitung.blog-pdf-aus-bildern-erstellen-4.en",
@@ -2309,7 +2284,7 @@
       "tool_id": "bilder-batchbearbeitung",
       "lang": "en",
       "topic": "anleitung",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Watermark Multiple Images at Once: Protect Hundreds of Photos in One Pass: Step by Step: Watermarking Hundreds of Images",
       "keywords": [
         "step",
@@ -2322,7 +2297,7 @@
         "protect"
       ],
       "public_url": "https://kodinitools.com/en/blog/watermark-multiple-images/",
-      "content": "Open the batch image editor\nGo to kodinitools.com/bilderseriebearbeiten — free, no registration.\nLoad images\nDrag and drop files into the area, click \"Select Files\" or simply \"Select Folder\". Ctrl+V from the clipboard works too. JPEG, PNG, WebP, BMP and GIF are supported.\nSelect images\nUse \"Toggle All\" in the \"Selection\" bar to mark all images at once, or click individual images. The Batch Edit panel shows at the top left how many images are selected.\nDesign the watermark\nIn the \"Batch Edit\" panel open the \"Watermark\" tab, tick \"Enable watermark\" and type the text, for example \"© My Name\". Then set font, font size, color, opacity, rotation and position. The gallery updates with every change.\nExport\nChoose the target format and quality via \"Save As…\". Multiple images land on your computer as a ZIP archive, each with the watermark burned in. Alternatively, export the images directly as a PDF.\nTip for a subtle yet effective watermark: white text at 30 to 50 % opacity works on most photos. For client previews that must not be reused without permission, choose \"Tile\" with −30° rotation: the text then covers the whole subject and cannot simply be cropped away.",
+      "content": "Open the batch image editor\nGo to kodinitools.com/bilderseriebearbeiten — free, no registration.\nLoad images\nDrag and drop files into the area, click \"Select Files\" or simply \"Select Folder\". Ctrl+V from the clipboard works too. JPEG, PNG, WebP, BMP, GIF and AVIF are supported.\nSelect images\nUse “Select/Deselect all” in the “Selection” group of the status bar to mark all images at once, or click individual images. The Batch Edit panel shows at the top left how many images are selected.\nDesign the watermark\nIn the \"Batch Edit\" panel open the \"Watermark\" tab, tick \"Enable watermark\" and type the text, for example \"© My Name\". Then set font, font size, color, opacity, rotation and position. The gallery updates with every change.\nExport\nIn the export bar choose “Save As…” (single files into a folder) or “ZIP” (one archive) and set format and quality there. Every image has the watermark burned in. Alternatively, export the images directly as a PDF.\nTip for a subtle yet effective watermark: white text at 30 to 50 % opacity works on most photos. For client previews that must not be reused without permission, choose \"Tile\" with −30° rotation: the text then covers the whole subject and cannot simply be cropped away.",
       "facts": [],
       "provenance": [
         {
@@ -2330,12 +2305,7 @@
           "commit": "252ea346bf",
           "path": "src/content/blog/en/watermark-multiple-images.html"
         }
-      ],
-      "approved": {
-        "hash": "f15d9e893d882c5cb1b50ec8890cc33c4b67f7288bc145f2651cf94fb775f76c",
-        "date": "2026-11-28",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "bilder-batchbearbeitung.anleitung.blog-wasserzeichen-mehrere-bilder-4.en",
@@ -2464,7 +2434,7 @@
       "tool_id": "bilder-batchbearbeitung",
       "lang": "de",
       "topic": "faq",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Wie speichere ich die bearbeiteten Bilder?",
       "keywords": [
         "speichere",
@@ -2472,7 +2442,7 @@
         "bilder"
       ],
       "public_url": "https://kodinitools.com/bilderseriebearbeiten/",
-      "content": "Wählen Sie die gewünschten Bilder durch einen Klick auf die Karten aus. Über dem Raster erscheint dann die Export-Leiste. Klicken Sie dort auf \"Speichern…\", um die Bilder als JPG, PNG oder WebP zu speichern, auch in mehreren Formaten gleichzeitig.",
+      "content": "Wählen Sie die gewünschten Bilder durch einen Klick auf die Karten aus. Über dem Raster erscheint dann die Export-Leiste. Klicken Sie dort auf „Speichern…“, wählen Sie ein Format (PNG, JPG oder WebP) und die Qualität. Ein einzelnes Bild speichern Sie unter einem Namen Ihrer Wahl, mehrere Bilder in einen Ordner. Für ein zweites Format wiederholen Sie den Export. Alternativ erstellt „ZIP“ ein Archiv der bearbeiteten Bilder.",
       "facts": [],
       "provenance": [
         {
@@ -2480,12 +2450,7 @@
           "commit": "2639559528",
           "path": "src/locales/de.json"
         }
-      ],
-      "approved": {
-        "hash": "a26f6f8cbc19e550364bf49ad6fb13450f8afe1d57ebca1b84d2a1b0d46e31cb",
-        "date": "2026-11-28",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "bilder-batchbearbeitung.faq.faq-q4-question.de",
@@ -2607,7 +2572,7 @@
       "tool_id": "bilder-batchbearbeitung",
       "lang": "de",
       "topic": "faq",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Wie entferne ich Bilder aus der Liste?",
       "keywords": [
         "entferne",
@@ -2615,7 +2580,7 @@
         "liste"
       ],
       "public_url": "https://kodinitools.com/bilderseriebearbeiten/",
-      "content": "Um ein einzelnes Bild zu entfernen, klicken Sie auf das rote X-Symbol auf der Bildkarte. Um mehrere Bilder zu löschen, wählen Sie diese aus und klicken Sie auf die Schaltfläche \"Löschen\" in der Werkzeugleiste.",
+      "content": "Um ein einzelnes Bild zu entfernen, klicken Sie auf das X-Symbol auf der Bildkarte. Um mehrere Bilder zu entfernen, wählen Sie diese aus und klicken Sie in der Statusleiste in der Gruppe „Auswahl“ auf das Papierkorb-Symbol („Auswahl löschen“) oder drücken Sie Entf. Vor dem Löschen der Auswahl fragt das Tool nach.",
       "facts": [],
       "provenance": [
         {
@@ -2623,12 +2588,7 @@
           "commit": "2639559528",
           "path": "src/locales/de.json"
         }
-      ],
-      "approved": {
-        "hash": "cb550226a2bdbe0c205d90ee889fcb486b2181ee03e5ab16a2153ca9d69619c3",
-        "date": "2026-11-28",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "bilder-batchbearbeitung.faq.faq-q1-question.en",
@@ -2691,7 +2651,7 @@
       "tool_id": "bilder-batchbearbeitung",
       "lang": "en",
       "topic": "faq",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "How do I save the edited images?",
       "keywords": [
         "save",
@@ -2699,7 +2659,7 @@
         "images"
       ],
       "public_url": "https://kodinitools.com/bilderseriebearbeiten/?lang=en",
-      "content": "Select the desired images by clicking on their cards. The export bar then appears above the grid. Click \"Save As…\" there to save the images as JPG, PNG or WebP, in several formats at once if you like.",
+      "content": "Select the desired images by clicking on their cards. The export bar then appears above the grid. Click “Save As…”, choose a format (PNG, JPG or WebP) and the quality. A single image is saved under a name of your choice, several images go into a folder. For a second format, run the export again. Alternatively, “ZIP” creates an archive of the edited images.",
       "facts": [],
       "provenance": [
         {
@@ -2707,12 +2667,7 @@
           "commit": "2639559528",
           "path": "src/locales/en.json"
         }
-      ],
-      "approved": {
-        "hash": "8e7d455bdb0cf323af722f80008392fc8d324d69b05d35d8b4274e16d887ed0a",
-        "date": "2026-11-28",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "bilder-batchbearbeitung.faq.faq-q4-question.en",
@@ -2833,7 +2788,7 @@
       "tool_id": "bilder-batchbearbeitung",
       "lang": "en",
       "topic": "faq",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "How do I remove images from the list?",
       "keywords": [
         "remove",
@@ -2841,7 +2796,7 @@
         "list"
       ],
       "public_url": "https://kodinitools.com/bilderseriebearbeiten/?lang=en",
-      "content": "Click the red X icon on individual cards or use the \"Delete\" button for multiple selections.",
+      "content": "Click the X icon on a card to remove a single image. To remove several images, select them and click the trash icon (“Delete selection”) in the “Selection” group of the status bar, or press Del. The tool asks for confirmation before deleting the selection.",
       "facts": [],
       "provenance": [
         {
@@ -2849,12 +2804,7 @@
           "commit": "2639559528",
           "path": "src/locales/en.json"
         }
-      ],
-      "approved": {
-        "hash": "0b3d2f14c074591be1a5ce02c989ac83a08d047d62cfa7e2fedc8d29ac23daff",
-        "date": "2026-11-28",
-        "by": "kodini"
-      }
+      ]
     }
   ]
 }
