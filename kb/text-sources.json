@@ -351,16 +351,16 @@
     {
       "id": "bildkonverter.faq.faq-items-privacy-question.de",
       "verdict": "korrigiert",
-      "reason": "Text: GIF pauschal serverseitig, Löschung „spätestens innerhalb von 15 Minuten“; EN nennt „HAIC“ und keine RAW-Formate; SVG-Speichern fehlt. Code: GIF/TIFF/HEIF/SVG nur beim Speichern auf dem Server, Öffnen von TIFF/HEIC/RAW auf dem Server; Upload nur im Arbeitsspeicher, sofort gelöscht (backend-deploy/routes/convert.js:12,153,222; src/utils/conversionUtils.ts).",
-      "source_hash": "689b5283624a",
-      "content": "Das hängt vom Format ab:\n- Im Browser, ohne Upload: Öffnen von JPEG, PNG, WebP, GIF, BMP und SVG sowie Speichern als JPEG, PNG, WebP, AVIF, BMP oder PDF. Ihre Bilder verlassen dabei Ihr Gerät nicht.\n- Auf dem KodiniTools-Server: Öffnen von TIFF, HEIC/HEIF und Kamera-RAW (zum Beispiel CR2, CR3, NEF, ARW, DNG, RAF, ORF, RW2, PEF) sowie Speichern als TIFF, HEIF, GIF oder SVG, weil der Browser diese Formate nicht selbst verarbeiten kann.\nFür die Server-Schritte wird das Bild hochgeladen (bis 300 MB), nur im Arbeitsspeicher verarbeitet und direkt nach der Umwandlung gelöscht. Es wird nicht gespeichert."
+      "reason": "Text nennt Löschung „spätestens innerhalb von 15 Minuten“. Code (Stand 23edabb): Upload nur im Arbeitsspeicher bzw. temporäre Datei, die direkt nach der Umwandlung gelöscht wird (backend-deploy/routes/convert.js:12,150-162,219); Browser/Server-Aufteilung nach src/utils/formatInfo.ts und src/utils/fileUtils.ts (AVIF-Speichern über Server, HEIC nicht lesbar, HEIF und BMP keine Ausgabeformate).",
+      "source_hash": "696383e69965",
+      "content": "Das hängt vom Format ab:\n- Im Browser, ohne Upload: Öffnen von JPEG, PNG, WebP, AVIF, GIF, BMP und SVG sowie Speichern als PNG, JPG, WebP oder PDF. Auch „PDF zu Bild“ läuft vollständig im Browser. Ihre Dateien verlassen dabei Ihr Gerät nicht.\n- Auf dem KodiniTools-Server: Öffnen von TIFF und Kamera-RAW (zum Beispiel CR2, CR3, NEF, ARW, DNG, RAF, ORF, RW2, PEF) sowie Speichern als AVIF, TIFF, GIF oder SVG, weil der Browser diese Formate nicht selbst verarbeiten kann.\nFür die Server-Schritte wird das Bild verschlüsselt hochgeladen (bis 300 MB), nur während der Umwandlung verarbeitet und direkt danach gelöscht. Es wird nicht gespeichert.\niPhone-Fotos im HEIC-Format kann der Bildkonverter nicht lesen."
     },
     {
       "id": "bildkonverter.faq.faq-items-privacy-question.en",
       "verdict": "korrigiert",
-      "reason": "Text: GIF pauschal serverseitig, Löschung „spätestens innerhalb von 15 Minuten“; EN nennt „HAIC“ und keine RAW-Formate; SVG-Speichern fehlt. Code: GIF/TIFF/HEIF/SVG nur beim Speichern auf dem Server, Öffnen von TIFF/HEIC/RAW auf dem Server; Upload nur im Arbeitsspeicher, sofort gelöscht (backend-deploy/routes/convert.js:12,153,222; src/utils/conversionUtils.ts).",
-      "source_hash": "4a694d8c3d11",
-      "content": "It depends on the format:\n- In your browser, without upload: opening JPEG, PNG, WebP, GIF, BMP and SVG, and saving as JPEG, PNG, WebP, AVIF, BMP or PDF. Your images do not leave your device.\n- On the KodiniTools server: opening TIFF, HEIC/HEIF and camera RAW (for example CR2, CR3, NEF, ARW, DNG, RAF, ORF, RW2, PEF), and saving as TIFF, HEIF, GIF or SVG, because the browser cannot process these formats itself.\nFor the server steps the image is uploaded (up to 300 MB), processed in memory only and deleted right after conversion. It is not stored."
+      "reason": "Text nennt Löschung „spätestens innerhalb von 15 Minuten“. Code (Stand 23edabb): Upload nur im Arbeitsspeicher bzw. temporäre Datei, die direkt nach der Umwandlung gelöscht wird (backend-deploy/routes/convert.js:12,150-162,219); Browser/Server-Aufteilung nach src/utils/formatInfo.ts und src/utils/fileUtils.ts (AVIF-Speichern über Server, HEIC nicht lesbar, HEIF und BMP keine Ausgabeformate).",
+      "source_hash": "eb6a20be840f",
+      "content": "It depends on the format:\n- In your browser, without upload: opening JPEG, PNG, WebP, AVIF, GIF, BMP and SVG, and saving as PNG, JPG, WebP or PDF. “PDF to image” also runs entirely in the browser. Your files do not leave your device.\n- On the KodiniTools server: opening TIFF and camera RAW (for example CR2, CR3, NEF, ARW, DNG, RAF, ORF, RW2, PEF), and saving as AVIF, TIFF, GIF or SVG, because the browser cannot process these formats itself.\nFor the server steps the image is uploaded over an encrypted connection (up to 300 MB), processed only during conversion and deleted right afterwards. It is not stored.\nThe image converter cannot read iPhone photos in HEIC format."
     },
     {
       "id": "visualizer.faq.faq-items-3-question.de",
@@ -584,10 +584,9 @@
     },
     {
       "id": "bildkonverter.faq.faq-items-formats-question.de",
-      "verdict": "korrigiert",
-      "reason": "Text: „HAIF“ (Tippfehler), HEIC und RAW fehlen, alle Formate als Ziel. Code und EN-Text: HEIC/HEIF und Kamera-RAW werden geöffnet; Zielformate JPEG, PNG, WebP, AVIF, BMP, PDF, TIFF, HEIF, GIF, SVG (src/i18n/en.ts).",
-      "source_hash": "b90b2b1785ea",
-      "content": "Der Bildkonverter öffnet PNG, JPEG, WebP, GIF, BMP, SVG, TIFF, HEIC/HEIF und Kamera-RAW-Formate (zum Beispiel CR2, CR3, NEF, ARW, DNG, RAF, ORF, RW2, PEF). Speichern können Sie als JPEG, PNG, WebP, AVIF, BMP, PDF, TIFF, HEIF, GIF oder SVG. TIFF, HEIC/HEIF und RAW werden dafür auf dem KodiniTools-Server verarbeitet."
+      "verdict": "ok",
+      "reason": "Am Code geprüft (Stand 23edabb): Ausgabeformate nach src/utils/formatInfo.ts, Eingabeformate und HEIC-Ausschluss nach src/utils/fileUtils.ts, PDF zu Bild im Browser (src/lib/pdf/pdfDocument.ts).",
+      "source_hash": "1e85c9f762d7"
     }
   ]
 }

@@ -85,110 +85,104 @@
       "tool_id": "bildkonverter",
       "lang": "de",
       "topic": "technik",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Bildkonverter: Welche Formate werden hochgeladen?",
       "keywords": [
-        "upload",
-        "server",
+        "avif",
         "browser",
-        "heic",
-        "tiff",
-        "raw",
         "datenschutz",
         "größe",
-        "limit"
+        "heic",
+        "heif",
+        "iphone",
+        "limit",
+        "raw",
+        "server",
+        "tiff",
+        "upload"
       ],
       "public_url": "https://kodinitools.com/bildkonverter/",
-      "content": "Der Bildkonverter arbeitet gemischt:\n- Im Browser, ohne Upload: Öffnen von JPEG, PNG, WebP, GIF, BMP und SVG sowie Speichern als JPEG, PNG, WebP, AVIF, BMP oder PDF.\n- Auf dem KodiniTools-Server: Öffnen von TIFF, HEIC/HEIF und Kamera-RAW-Formaten (zum Beispiel CR2, CR3, NEF, ARW, DNG, RAF, ORF, RW2, PEF), weil der Browser sie nicht selbst lesen kann, sowie Speichern als TIFF, HEIF, GIF oder SVG.\nFür die Server-Schritte wird das Bild hochgeladen (bis 300 MB). Es wird nur während der Umwandlung verarbeitet und danach sofort gelöscht, nicht gespeichert.",
+      "content": "Der Bildkonverter arbeitet gemischt:\n- Im Browser, ohne Upload: Öffnen von JPEG, PNG, WebP, AVIF, GIF, BMP und SVG sowie Speichern als PNG, JPG, WebP oder PDF. Auch „PDF zu Bild“ (PDF-Seiten als JPG, PNG oder WebP) läuft vollständig im Browser.\n- Auf dem KodiniTools-Server: Öffnen von TIFF und Kamera-RAW-Formaten (zum Beispiel CR2, CR3, NEF, ARW, DNG, RAF, ORF, RW2, PEF), weil der Browser sie nicht selbst lesen kann, sowie Speichern als AVIF, TIFF, GIF oder SVG.\nFür die Server-Schritte wird das Bild hochgeladen (bis 300 MB). Es wird nur während der Umwandlung verarbeitet und danach sofort gelöscht, nicht gespeichert.\niPhone-Fotos im HEIC-Format kann der Bildkonverter nicht lesen. Stellen Sie am iPhone unter Einstellungen > Kamera > Formate „Maximale Kompatibilität“ ein, dann speichert es JPG.",
       "facts": [
         "bildkonverter.server_max_mb"
       ],
       "provenance": [
         {
           "repo": "Bildkonverter",
-          "commit": "4b55cf25ec",
-          "path": "backend-deploy/routes/convert.js",
-          "lines": "11-13,153,222"
+          "commit": "23edabb945",
+          "path": "src/utils/formatInfo.ts"
         },
         {
           "repo": "Bildkonverter",
-          "commit": "4b55cf25ec",
+          "commit": "23edabb945",
           "path": "src/utils/fileUtils.ts",
-          "lines": "23,37,60-63"
+          "lines": "8-58"
         },
         {
           "repo": "Bildkonverter",
-          "commit": "4b55cf25ec",
-          "path": "src/utils/formatInfo.ts",
-          "lines": "69-118"
+          "commit": "23edabb945",
+          "path": "backend-deploy/routes/convert.js",
+          "lines": "12-13,150-162,219-226"
         },
         {
           "repo": "Bildkonverter",
-          "commit": "4b55cf25ec",
-          "path": "src/utils/exportUtils.ts",
-          "lines": "339,362,384,476"
+          "commit": "23edabb945",
+          "path": "src/i18n/de.ts",
+          "lines": "250-258"
         }
-      ],
-      "approved": {
-        "hash": "74ffc29a71ded7ad0ecd04e2930268e963d922d04efb2de3794fd35669f8a663",
-        "date": "2026-11-28",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "bildkonverter.technik.verarbeitung.en",
       "tool_id": "bildkonverter",
       "lang": "en",
       "topic": "technik",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Image Converter: which formats are uploaded?",
       "keywords": [
-        "upload",
-        "server",
+        "avif",
         "browser",
         "heic",
-        "tiff",
-        "raw",
+        "heif",
+        "iphone",
+        "limit",
         "privacy",
+        "raw",
+        "server",
         "size",
-        "limit"
+        "tiff",
+        "upload"
       ],
       "public_url": "https://kodinitools.com/bildkonverter/?lang=en",
-      "content": "The Image Converter works in two ways:\n- In the browser, without an upload: opening JPEG, PNG, WebP, GIF, BMP and SVG, and saving as JPEG, PNG, WebP, AVIF, BMP or PDF.\n- On the KodiniTools server: opening TIFF, HEIC/HEIF and camera RAW formats (for example CR2, CR3, NEF, ARW, DNG, RAF, ORF, RW2, PEF), because the browser cannot read them itself, and saving as TIFF, HEIF, GIF or SVG.\nFor the server steps the image is uploaded (up to 300 MB). It is only processed during the conversion and deleted right afterwards, not stored.",
+      "content": "The Image Converter works in two ways:\n- In the browser, without upload: opening JPEG, PNG, WebP, AVIF, GIF, BMP and SVG, and saving as PNG, JPG, WebP or PDF. “PDF to image” (PDF pages as JPG, PNG or WebP) also runs entirely in the browser.\n- On the KodiniTools server: opening TIFF and camera RAW formats (for example CR2, CR3, NEF, ARW, DNG, RAF, ORF, RW2, PEF), because the browser cannot read them itself, and saving as AVIF, TIFF, GIF or SVG.\nFor the server steps the image is uploaded (up to 300 MB). It is processed only during conversion and deleted immediately afterwards, not stored.\nThe Image Converter cannot read iPhone photos in HEIC format. On the iPhone, choose Settings > Camera > Formats > “Most Compatible” and it saves JPG.",
       "facts": [
         "bildkonverter.server_max_mb"
       ],
       "provenance": [
         {
           "repo": "Bildkonverter",
-          "commit": "4b55cf25ec",
-          "path": "backend-deploy/routes/convert.js",
-          "lines": "11-13,153,222"
+          "commit": "23edabb945",
+          "path": "src/utils/formatInfo.ts"
         },
         {
           "repo": "Bildkonverter",
-          "commit": "4b55cf25ec",
+          "commit": "23edabb945",
           "path": "src/utils/fileUtils.ts",
-          "lines": "23,37,60-63"
+          "lines": "8-58"
         },
         {
           "repo": "Bildkonverter",
-          "commit": "4b55cf25ec",
-          "path": "src/utils/formatInfo.ts",
-          "lines": "69-118"
+          "commit": "23edabb945",
+          "path": "backend-deploy/routes/convert.js",
+          "lines": "12-13,150-162,219-226"
         },
         {
           "repo": "Bildkonverter",
-          "commit": "4b55cf25ec",
-          "path": "src/utils/exportUtils.ts",
-          "lines": "339,362,384,476"
+          "commit": "23edabb945",
+          "path": "src/i18n/de.ts",
+          "lines": "250-258"
         }
-      ],
-      "approved": {
-        "hash": "1453b8ab748eef5b5b035085ff8446ee43a316fd80788ae1c5b207f68f497227",
-        "date": "2026-11-28",
-        "by": "kodini"
-      }
+      ]
     }
   ]
 }

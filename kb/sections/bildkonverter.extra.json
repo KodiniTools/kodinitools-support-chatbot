@@ -1,0 +1,199 @@
+{
+  "tool_id": "bildkonverter",
+  "sections": [
+    {
+      "id": "bildkonverter.bedienung.pdf-zu-bild.de",
+      "tool_id": "bildkonverter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "PDF-Seiten als Bild speichern (PNG, JPG oder WebP)",
+      "keywords": [
+        "pdf",
+        "pdf zu bild",
+        "pdf in bild",
+        "pdf zu png",
+        "pdf zu jpg",
+        "pdf in png",
+        "pdf in jpg",
+        "umwandeln",
+        "konvertieren",
+        "png",
+        "jpg",
+        "webp",
+        "seiten",
+        "zip",
+        "passwort"
+      ],
+      "public_url": "https://kodinitools.com/bildkonverter/pdf-zu-bild",
+      "content": "1. Öffnen Sie im Bildkonverter „PDF zu Bild“ und klicken Sie auf „PDF auswählen“ oder ziehen Sie die PDF in das Feld. Bei einer passwortgeschützten PDF geben Sie das Passwort ein und klicken auf „Öffnen“.\n2. Wählen Sie unter „Bildformat“ JPG, PNG oder WebP. Voreingestellt ist JPG. PNG ist verlustfrei und am schärfsten für Text und Grafiken, JPG ergibt kleine Dateien, WebP sehr kleine Dateien für das Web.\n3. Stellen Sie unter „Auflösung“ die DPI ein.\n4. Nach dem Öffnen sind alle Seiten ausgewählt. Entfernen Sie die Auswahl bei Seiten, die Sie nicht brauchen, oder nutzen Sie „Alle auswählen“ und „Keine auswählen“.\n5. Klicken Sie auf „Seite als PNG speichern“ (eine Seite) oder „… Seiten als PNG speichern (ZIP)“. Bei mehreren Seiten erhalten Sie eine ZIP-Datei mit einem Bild pro Seite.\nMit „Im Editor öffnen“ lässt sich eine einzelne Seite zuschneiden, beschriften und in weiteren Formaten wie AVIF oder TIFF speichern.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bildkonverter",
+          "commit": "23edabb9452b32fb06ab11c904b93c246a191ad5",
+          "path": "src/i18n/de.ts",
+          "lines": "58-117"
+        },
+        {
+          "repo": "Bildkonverter",
+          "commit": "23edabb9452b32fb06ab11c904b93c246a191ad5",
+          "path": "src/views/PdfToImageView.vue",
+          "lines": "224-236,300-310,387-417"
+        },
+        {
+          "repo": "Bildkonverter",
+          "commit": "23edabb9452b32fb06ab11c904b93c246a191ad5",
+          "path": "src/lib/pdf/pdfDocument.ts",
+          "lines": "11-15,58-73"
+        }
+      ]
+    },
+    {
+      "id": "bildkonverter.bedienung.pdf-zu-bild.en",
+      "tool_id": "bildkonverter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Save PDF pages as images (PNG, JPG or WebP)",
+      "keywords": [
+        "pdf",
+        "pdf to image",
+        "pdf to png",
+        "pdf to jpg",
+        "convert",
+        "png",
+        "jpg",
+        "webp",
+        "pages",
+        "zip",
+        "password"
+      ],
+      "public_url": "https://kodinitools.com/bildkonverter/pdf-zu-bild?lang=en",
+      "content": "1. In the Image Converter open “PDF to image” and click “Choose PDF” or drop the PDF into the field. For a password-protected PDF enter the password and click “Open”.\n2. Under “Image format” choose JPG, PNG or WebP. JPG is preselected. PNG is lossless and sharpest for text and graphics, JPG gives small files, WebP very small files for the web.\n3. Set the DPI under “Resolution”.\n4. After opening, all pages are selected. Deselect pages you do not need, or use “Select all” and “Select none”.\n5. Click “Save page as PNG” (one page) or “Save … pages as PNG (ZIP)”. For several pages you get one ZIP file with one image per page.\nWith “Open in editor” you can crop a single page, add text and save it in further formats such as AVIF or TIFF.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bildkonverter",
+          "commit": "23edabb9452b32fb06ab11c904b93c246a191ad5",
+          "path": "src/i18n/en.ts",
+          "lines": "58-117"
+        },
+        {
+          "repo": "Bildkonverter",
+          "commit": "23edabb9452b32fb06ab11c904b93c246a191ad5",
+          "path": "src/views/PdfToImageView.vue",
+          "lines": "224-236,300-310,387-417"
+        },
+        {
+          "repo": "Bildkonverter",
+          "commit": "23edabb9452b32fb06ab11c904b93c246a191ad5",
+          "path": "src/lib/pdf/pdfDocument.ts",
+          "lines": "11-15,58-73"
+        }
+      ]
+    },
+    {
+      "id": "bildkonverter.technik.pdf-zu-bild.de",
+      "tool_id": "bildkonverter",
+      "lang": "de",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "PDF zu Bild: Verarbeitung, Auflösung und Fehlermeldungen",
+      "keywords": [
+        "pdf",
+        "pdf zu bild",
+        "pdf in bild",
+        "pdf zu png",
+        "pdf zu jpg",
+        "pdf in png",
+        "pdf in jpg",
+        "umwandeln",
+        "konvertieren",
+        "png",
+        "jpg",
+        "webp",
+        "seiten",
+        "zip",
+        "passwort",
+        "dpi",
+        "auflösung",
+        "upload",
+        "browser",
+        "fehler"
+      ],
+      "public_url": "https://kodinitools.com/bildkonverter/pdf-zu-bild",
+      "content": "Die PDF wird lokal im Browser gelesen und umgewandelt. Sie wird nicht auf den KodiniTools-Server übertragen.\n- Auflösung: 72, 96, 150, 300 oder 600 DPI. Voreingestellt sind 150 DPI. Text und Vektorgrafiken werden in der gewählten Auflösung neu gezeichnet und bleiben scharf.\n- Sehr große Seiten: Ist eine Seite für die gewählte Auflösung zu groß, wird sie automatisch mit weniger DPI umgewandelt. Die angezeigten Pixelmaße sind dann die tatsächlichen.\n- Formate: JPG, PNG und WebP. Bei JPG und PNG wird die Auflösung in die Datei geschrieben, WebP speichert keine Auflösungsangabe.\nMeldungen:\n- „Das ist keine PDF-Datei“: Wählen Sie eine Datei mit der Endung .pdf.\n- „Diese PDF konnte nicht gelesen werden“: Die Datei ist beschädigt oder keine PDF.\n- „Das Passwort stimmt nicht“: Geben Sie das Passwort erneut ein.\n- „Die Seite konnte nicht umgewandelt werden“: Versuchen Sie eine geringere Auflösung oder ein anderes Format.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bildkonverter",
+          "commit": "23edabb9452b32fb06ab11c904b93c246a191ad5",
+          "path": "src/i18n/de.ts",
+          "lines": "58-117"
+        },
+        {
+          "repo": "Bildkonverter",
+          "commit": "23edabb9452b32fb06ab11c904b93c246a191ad5",
+          "path": "src/views/PdfToImageView.vue",
+          "lines": "224-236,300-310,387-417"
+        },
+        {
+          "repo": "Bildkonverter",
+          "commit": "23edabb9452b32fb06ab11c904b93c246a191ad5",
+          "path": "src/lib/pdf/pdfDocument.ts",
+          "lines": "11-15,58-73"
+        }
+      ]
+    },
+    {
+      "id": "bildkonverter.technik.pdf-zu-bild.en",
+      "tool_id": "bildkonverter",
+      "lang": "en",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "PDF to image: processing, resolution and error messages",
+      "keywords": [
+        "pdf",
+        "pdf to image",
+        "pdf to png",
+        "pdf to jpg",
+        "convert",
+        "png",
+        "jpg",
+        "webp",
+        "pages",
+        "zip",
+        "password",
+        "dpi",
+        "resolution",
+        "upload",
+        "browser",
+        "error"
+      ],
+      "public_url": "https://kodinitools.com/bildkonverter/pdf-zu-bild?lang=en",
+      "content": "The PDF is read and converted locally in your browser. It is not uploaded to the KodiniTools server.\n- Resolution: 72, 96, 150, 300 or 600 DPI. The default is 150 DPI. Text and vector graphics are redrawn at the chosen resolution and stay sharp.\n- Very large pages: if a page is too large for the chosen resolution, it is converted with fewer DPI automatically. The pixel dimensions shown are then the actual ones.\n- Formats: JPG, PNG and WebP. For JPG and PNG the resolution is written into the file; WebP does not store a resolution value.\nMessages:\n- “This is not a PDF file”: choose a file ending in .pdf.\n- “This PDF could not be read”: the file is damaged or not a PDF.\n- “The password is not correct”: enter it again.\n- If a page cannot be converted: try a lower resolution or another format.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Bildkonverter",
+          "commit": "23edabb9452b32fb06ab11c904b93c246a191ad5",
+          "path": "src/i18n/en.ts",
+          "lines": "58-117"
+        },
+        {
+          "repo": "Bildkonverter",
+          "commit": "23edabb9452b32fb06ab11c904b93c246a191ad5",
+          "path": "src/views/PdfToImageView.vue",
+          "lines": "224-236,300-310,387-417"
+        },
+        {
+          "repo": "Bildkonverter",
+          "commit": "23edabb9452b32fb06ab11c904b93c246a191ad5",
+          "path": "src/lib/pdf/pdfDocument.ts",
+          "lines": "11-15,58-73"
+        }
+      ]
+    }
+  ]
+}
