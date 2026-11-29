@@ -114,6 +114,18 @@
     { "q": "What do Gradient Pulse and Gradient Rotation do?", "lang": "en", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.hintergrund-audio-effekte.en" },
     { "q": "How does my background image react to the music?", "lang": "en", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.hintergrund-bild-audio-reaktiv.en" },
     { "q": "How do I save the audio reactive settings of the background?", "lang": "en", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.hintergrund-audio-speichern.en" },
-    { "q": "My background does not react to the music", "lang": "en", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.fehler.hintergrund-audio-probleme.en" }
+    { "q": "My background does not react to the music", "lang": "en", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.fehler.hintergrund-audio-probleme.en" },
+    { "q": "Wie teile ich den Hintergrund im Visualizer in Kacheln auf?", "lang": "de", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.kacheln-hintergrund.de" },
+    { "q": "Wie viele Kacheln kann ich einstellen?", "lang": "de", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.kacheln-hintergrund.de" },
+    { "q": "Wie füge ich ein Video in eine Kachel ein?", "lang": "de", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.kachel-bearbeiten.de" },
+    { "q": "Wie lasse ich eine Kachel auf den Bass reagieren?", "lang": "de", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.kachel-audio-reaktiv.de" },
+    { "q": "Wie speichere ich ein Kachel-Preset?", "lang": "de", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.kachel-presets.de" },
+    { "q": "Warum ist mein Kachel-Video nach dem Neuladen weg?", "lang": "de", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.fehler.kachel-probleme.de" },
+    { "q": "Werden meine Kachel-Bilder hochgeladen?", "lang": "de", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.faq.kacheln-speicherung.de" },
+    { "q": "How do I split the background into tiles?", "lang": "en", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.kacheln-hintergrund.en" },
+    { "q": "How do I put an image into a tile?", "lang": "en", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.kachel-bearbeiten.en" },
+    { "q": "How can a tile react to the music?", "lang": "en", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.kachel-audio-reaktiv.en" },
+    { "q": "How do I save a tile preset?", "lang": "en", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.kachel-presets.en" },
+    { "q": "My tile video does not appear", "lang": "en", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.fehler.kachel-probleme.en" }
   ]
 }

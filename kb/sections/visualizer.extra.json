@@ -3464,6 +3464,995 @@
         "date": "2026-11-29",
         "by": "kodini"
       }
+    },
+    {
+      "id": "visualizer.bedienung.kacheln-hintergrund.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Kachel-Hintergrund: Hintergrund in 3 bis 12 Kacheln aufteilen",
+      "keywords": [
+        "kachel",
+        "kacheln",
+        "kachel-hintergrund",
+        "kachelhintergrund",
+        "gekachelt",
+        "kachel-modus",
+        "kachel-modus aktivieren",
+        "raster",
+        "felder",
+        "gitter",
+        "aufteilen",
+        "mehrere hintergründe",
+        "split screen",
+        "anzahl kacheln",
+        "abstand",
+        "lücke",
+        "kachel auswählen",
+        "canvas-steuerung",
+        "hintergrundfarbe"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app",
+      "content": "Mit dem Kachel-Hintergrund teilen Sie den Hintergrund in mehrere Felder. Jede Kachel bekommt eine eigene Farbe, ein Bild oder ein Video und kann eigenständig auf die Musik reagieren.\n1. Öffnen Sie in der Player-Leiste die „Canvas-Steuerung“.\n2. Schalten Sie im Abschnitt „Hintergrundfarbe“ unter „Kachel-Hintergrund“ den Schalter „Kachel-Modus aktivieren“ ein.\n3. Wählen Sie bei „Anzahl Kacheln“ 3, 6, 9 oder 12. Die Kacheln werden so angeordnet: 3 = 1 Reihe × 3, 6 = 2 × 3, 9 = 3 × 3, 12 = 3 Reihen × 4. Voreingestellt sind 6 Kacheln.\n4. Stellen Sie mit „Abstand“ die Lücke zwischen den Kacheln ein (0 bis 30 px, Standard 5 px). In den Lücken sieht man den normalen Hintergrund.\n5. Wählen Sie eine Kachel aus: entweder in der Vorschau „Kachel auswählen“ oder direkt durch Klick auf die Kachel im Canvas, an einer Stelle ohne Bild, Text oder anderes Objekt. Darunter öffnet sich „Kachel N bearbeiten“.\nHinweise:\n- Die Kacheln füllen den ganzen Canvas und liegen über Hintergrundfarbe, Farbverlauf, Hintergrundbild und Hintergrundvideo. Visualizer, Bilder und Texte liegen darüber.\n- Die ausgewählte Kachel erhält im Canvas einen gestrichelten Rahmen mit ihrer Nummer. Dieser Rahmen erscheint nicht in der Aufnahme.\n- In der Vorschau zeigt „Bild“ eine Kachel mit Bild, ♪ eine Kachel mit eingeschaltetem Audio-Reaktiv.\n- Wenn Sie die Anzahl verringern, entfallen die überzähligen Kacheln samt ihren Einstellungen.\n- Der Abstand steht beim Einschalten des Kachel-Modus und beim Neuladen der Seite wieder auf 5 px. Ein anderer Abstand bleibt in einem Kachel-Preset erhalten.\n- Schalten Sie „Kachel-Modus aktivieren“ aus, ist der normale Hintergrund wieder sichtbar. Die Kacheln bleiben gespeichert.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/components/canvas-control/BackgroundColorSection.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/components/BackgroundTilesPanel.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/components/background-tiles/TileGridControls.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/stores/backgroundTilesStore.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/composables/useBackgroundTiles.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/lib/canvasManager/rendering/BackgroundRenderer.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/lib/canvasManager/interaction/MouseHandler.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/lib/i18n/de.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/lib/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "visualizer.bedienung.kacheln-hintergrund.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Tile background: split the background into 3 to 12 tiles",
+      "keywords": [
+        "tile",
+        "tiles",
+        "tile background",
+        "tiled background",
+        "tiled",
+        "tile mode",
+        "enable tile mode",
+        "grid",
+        "fields",
+        "split",
+        "split screen",
+        "several backgrounds",
+        "number of tiles",
+        "gap",
+        "spacing",
+        "select tile",
+        "canvas control",
+        "background color"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app?lang=en",
+      "content": "The tile background splits the background into several fields. Each tile gets its own color, image or video and can react to the music on its own.\n1. Open “Canvas control” in the player bar.\n2. In the “Background Color” section, under “Tile Background”, switch on “Enable tile mode”.\n3. Under “Number of tiles” choose 3, 6, 9 or 12. The tiles are arranged like this: 3 = 1 row × 3, 6 = 2 × 3, 9 = 3 × 3, 12 = 3 rows × 4. The default is 6 tiles.\n4. Use “Gap” to set the space between the tiles (0 to 30 px, default 5 px). The normal background shows through the gaps.\n5. Select a tile: either in the “Select tile” preview or by clicking the tile directly on the canvas, at a spot without an image, text or other object. “Edit tile N” then opens below.\nNotes:\n- The tiles fill the whole canvas and lie on top of the background color, gradient, background image and background video. Visualizers, images and texts lie above them.\n- The selected tile gets a dashed frame with its number on the canvas. This frame does not appear in the recording.\n- In the preview, “Image” marks a tile with an image and ♪ a tile with audio reactive switched on.\n- If you lower the number, the extra tiles and their settings are removed.\n- The gap is set back to 5 px when you switch on tile mode and when you reload the page. A different gap is kept in a tile preset.\n- If you switch off “Enable tile mode”, the normal background is visible again. The tiles stay saved.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/components/canvas-control/BackgroundColorSection.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/components/BackgroundTilesPanel.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/components/background-tiles/TileGridControls.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/stores/backgroundTilesStore.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/composables/useBackgroundTiles.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/lib/canvasManager/rendering/BackgroundRenderer.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/lib/canvasManager/interaction/MouseHandler.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/lib/i18n/de.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/lib/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "visualizer.bedienung.kachel-bearbeiten.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Kachel bearbeiten: Hintergrundfarbe, Deckkraft, Bild oder Video einfügen",
+      "keywords": [
+        "kachel",
+        "kacheln",
+        "kachel bearbeiten",
+        "kachel-bild",
+        "bild in kachel",
+        "video in kachel",
+        "bild hochladen",
+        "video hochladen",
+        "aus galerie",
+        "galerie",
+        "ersetzen mit",
+        "bild entfernen",
+        "video entfernen",
+        "hintergrundfarbe",
+        "deckkraft",
+        "filter",
+        "helligkeit",
+        "skalierung",
+        "verschieben",
+        "stumm",
+        "endlosschleife",
+        "kachel zurücksetzen",
+        "alle kacheln zurücksetzen",
+        "dateiformate",
+        "formate",
+        "jpg",
+        "png",
+        "webp",
+        "mp4",
+        "webm"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app",
+      "content": "Wählen Sie zuerst eine Kachel aus. Im Bereich „Kachel N bearbeiten“ stellen Sie dann ein:\n- „Hintergrundfarbe“ (Standard #1a1a2e) und „Deckkraft“ der Farbe (0 bis 100 %, Standard 100 %).\n- „Kachel-Bild“: „Bild hochladen“ wählt ein Bild von Ihrem Gerät, „Aus Galerie“ öffnet „Bild aus Galerie wählen“ mit Kategorien. Klicken Sie dort ein Bild an und dann auf „Auswählen“ (oder doppelklicken Sie das Bild). „Video hochladen“ wählt ein Video von Ihrem Gerät.\nUnterstützt werden Bild- und Videodateien, die Ihr Browser öffnen bzw. abspielen kann, zum Beispiel JPG, PNG oder WebP und MP4 oder WebM. Bild oder Video füllen die Kachel und werden mittig zugeschnitten.\nEinstellungen für ein Kachel-Bild:\n- „Helligkeit“, „Kontrast“, „Sättigung“: 0 bis 200 % (Standard 100 %).\n- „Deckkraft“: 0 bis 100 % (Standard 100 %).\n- „Weichzeichnen“: 0 bis 20 px. „Farbton“: 0 bis 360°. „Graustufen“ und „Sepia“: 0 bis 100 %.\n- „Skalierung“: 50 bis 200 % (Standard 100 %). „Verschieben X“ und „Verschieben Y“: −200 bis 200 px.\nEin neues Bild setzt diese Werte wieder auf den Standard.\nEinstellungen für ein Kachel-Video: „Stumm“ und „Endlosschleife“, beide sind voreingestellt eingeschaltet. Das Video startet sofort.\nUnter „Ersetzen mit“ tauschen Sie Bild oder Video aus. „Bild entfernen“ bzw. „Video entfernen“ lässt nur die Hintergrundfarbe übrig.\n„Kachel zurücksetzen“ stellt die ausgewählte Kachel auf den Ausgangszustand (Standard-Hintergrundfarbe, kein Bild oder Video, Audio-Reaktiv aus). „Alle Kacheln zurücksetzen“ setzt alle Kacheln so zurück; die Anzahl bleibt. Das Kreuz oben rechts schließt die Bearbeitung.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/components/background-tiles/SelectedTileEditor.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/components/background-tiles/TileImageSection.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/components/background-tiles/TileGalleryModal.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/composables/useTileGallery.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/stores/backgroundTilesStore.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/composables/useBackgroundTiles.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/lib/canvasManager/rendering/BackgroundRenderer.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/components/BackgroundTilesPanel.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/lib/i18n/de.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/lib/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "visualizer.bedienung.kachel-bearbeiten.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Edit a tile: background color, opacity, add an image or video",
+      "keywords": [
+        "tile",
+        "tiles",
+        "edit tile",
+        "tile image",
+        "image in tile",
+        "video in tile",
+        "upload image",
+        "upload video",
+        "from gallery",
+        "gallery",
+        "replace with",
+        "remove image",
+        "remove video",
+        "background color",
+        "opacity",
+        "filter",
+        "brightness",
+        "scale",
+        "offset",
+        "muted",
+        "loop",
+        "reset tile",
+        "reset all tiles",
+        "file formats",
+        "formats",
+        "jpg",
+        "png",
+        "webp",
+        "mp4",
+        "webm"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app?lang=en",
+      "content": "First select a tile. In the “Edit tile N” area you then set:\n- “Background Color” (default #1a1a2e) and the “Opacity” of the color (0 to 100 %, default 100 %).\n- “Tile Image”: “Upload Image” picks an image from your device, “From Gallery” opens “Select Image from Gallery” with categories. Click an image there and then “Select” (or double-click the image). “Upload Video” picks a video from your device.\nSupported are image and video files that your browser can open or play, for example JPG, PNG or WebP and MP4 or WebM. The image or video fills the tile and is cropped around the center.\nSettings for a tile image:\n- “Brightness”, “Contrast”, “Saturation”: 0 to 200 % (default 100 %).\n- “Opacity”: 0 to 100 % (default 100 %).\n- “Blur”: 0 to 20 px. “Hue”: 0 to 360°. “Grayscale” and “Sepia”: 0 to 100 %.\n- “Scale”: 50 to 200 % (default 100 %). “Offset X” and “Offset Y”: −200 to 200 px.\nA new image sets these values back to the default.\nSettings for a tile video: “Muted” and “Loop”, both switched on by default. The video starts right away.\nUnder “Replace with” you swap the image or video. “Remove Image” or “Remove Video” leaves only the background color.\n“Reset tile” returns the selected tile to its initial state (default background color, no image or video, audio reactive off). “Reset all tiles” does this for all tiles; the number stays. The cross at the top right closes editing.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/components/background-tiles/SelectedTileEditor.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/components/background-tiles/TileImageSection.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/components/background-tiles/TileGalleryModal.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/composables/useTileGallery.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/stores/backgroundTilesStore.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/composables/useBackgroundTiles.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/lib/canvasManager/rendering/BackgroundRenderer.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/components/BackgroundTilesPanel.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/lib/i18n/de.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/lib/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "visualizer.bedienung.kachel-audio-reaktiv.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Kacheln auf die Musik reagieren lassen (Audio-Reaktiv für Kacheln)",
+      "keywords": [
+        "kachel",
+        "kacheln",
+        "audio-reaktiv",
+        "audioreaktiv",
+        "kachel reagiert",
+        "musik",
+        "beat",
+        "bass",
+        "takt",
+        "pulsieren",
+        "blinken",
+        "effekte",
+        "presets",
+        "audio-pegel",
+        "audio-quelle",
+        "glättung",
+        "verstärken",
+        "speichern",
+        "anwenden",
+        "andere kacheln",
+        "übertragen"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app",
+      "content": "Jede Kachel kann eigenständig auf die Musik reagieren.\n1. Wählen Sie die Kachel aus. Im Bereich „Kachel N bearbeiten“ steht unten der Bereich „Audio-Reaktiv“.\n2. Schalten Sie „Audio-Reaktiv“ ein. Der Balken „Audio-Pegel“ zeigt, wie stark das Signal gerade ist.\n3. Wählen Sie die „Audio-Quelle“, zum Beispiel „Bass“ (Standard), „Mitten“, „Höhen“, „Lautstärke“ oder eine Onset-Variante.\n4. Klicken Sie auf ein Preset oder schalten Sie unter „Effekte“ einzelne Effekte ein. Jeder Effekt hat eine eigene „Intensität“ und „Quelle“.\n5. Starten Sie die Musik. Die Kachel reagiert nur, während Audio läuft.\nWelche Effekte angeboten werden, hängt vom Inhalt der Kachel ab:\n- Kachel nur mit Farbe: Farbton, Helligkeit, Sättigung, Kontrast, Graustufen, Sepia, Invertieren, Strobe, Rahmen, Vignette-Puls und Farb-Strobe. Bei den Presets bleiben Glow und Strobe.\n- Kachel mit Bild oder Video: alle Effekte und Presets wie bei Bildern, auch Bewegung, Skalierung und Leuchten.\nDie Feineinstellung („Glättung“, „Verstärken“, „Übergang“, „Beat-Verstärkung“, „Phase“) funktioniert wie bei Bildern. Mit unterschiedlicher „Phase“ schlagen mehrere Kacheln nicht gleichzeitig aus.\nEinstellungen auf andere Kacheln übertragen: Klicken Sie bei der fertigen Kachel auf „Speichern“, wählen Sie die andere Kachel und klicken Sie auf „Anwenden“. Für Kacheln gibt es einen Speicherplatz; ein neues „Speichern“ ersetzt ihn. Er liegt im Browser auf Ihrem Gerät. „Anwenden“ ist erst aktiv, wenn etwas gespeichert wurde.\nEin zweiter Klick auf das aktive Preset oder „Kein Preset“ stellt Ihre eigenen Effekte von vorher wieder her.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/components/background-tiles/TileAudioSection.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/components/foto-panel/AudioReactivePanel.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/components/foto-panel/audio-reactive/AudioReactiveActions.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/lib/audio/audioReactiveConfig.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/composables/useBackgroundTiles.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/stores/backgroundTilesStore.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/components/background-tiles/TileGridControls.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/lib/canvasManager/rendering/BackgroundRenderer.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/lib/i18n/de.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/lib/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "visualizer.bedienung.kachel-audio-reaktiv.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Make tiles react to the music (audio reactive for tiles)",
+      "keywords": [
+        "tile",
+        "tiles",
+        "audio reactive",
+        "audio-reactive",
+        "tile reacts",
+        "music",
+        "beat",
+        "bass",
+        "rhythm",
+        "pulse",
+        "flash",
+        "effects",
+        "presets",
+        "audio level",
+        "audio source",
+        "smoothing",
+        "amplify",
+        "save",
+        "apply",
+        "other tiles",
+        "transfer",
+        "color tile",
+        "color only"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app?lang=en",
+      "content": "Each tile can react to the music on its own.\n1. Select the tile. At the bottom of the “Edit tile N” area you find the “Audio-Reactive” area.\n2. Switch on “Audio-Reactive”. The “Audio Level” bar shows how strong the signal is right now.\n3. Choose the “Audio Source”, for example “Bass” (default), “Mids”, “Treble”, “Volume” or an onset variant.\n4. Click a preset or switch on single effects under “Effects”. Each effect has its own “Intensity” and “Source”.\n5. Start the music. The tile only reacts while audio is playing.\nWhich effects are offered depends on the content of the tile:\n- Tile with color only: Hue, Brightness, Saturation, Contrast, Grayscale, Sepia, Invert, Strobe, Border, Vignette Pulse and Color Strobe. Of the presets, Glow and Strobe remain.\n- Tile with an image or video: all effects and presets as for images, including movement, scale and glow.\nFine-tuning (“Smoothing”, “Amplify”, “Easing”, “Beat Boost”, “Phase”) works as for images. With different “Phase” values several tiles do not peak at the same time.\nTransfer settings to other tiles: on the finished tile click “Save”, select the other tile and click “Apply”. Tiles have one storage slot; a new “Save” replaces it. It is kept in the browser on your device. “Apply” only becomes active once something has been saved.\nA second click on the active preset or “No preset” restores your own effects from before.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/components/background-tiles/TileAudioSection.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/components/foto-panel/AudioReactivePanel.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/components/foto-panel/audio-reactive/AudioReactiveActions.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/lib/audio/audioReactiveConfig.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/composables/useBackgroundTiles.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/stores/backgroundTilesStore.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/components/background-tiles/TileGridControls.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/lib/canvasManager/rendering/BackgroundRenderer.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/lib/i18n/de.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/lib/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "visualizer.bedienung.kachel-presets.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Kachel-Presets: Kachel-Layout speichern, laden und löschen",
+      "keywords": [
+        "kachel",
+        "kacheln",
+        "kachel-presets",
+        "kachel-preset",
+        "preset",
+        "vorlage",
+        "layout",
+        "kacheln als preset speichern",
+        "speichern",
+        "laden",
+        "löschen",
+        "wiederverwenden",
+        "keine kachel-presets gespeichert"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app",
+      "content": "Mit Kachel-Presets speichern Sie ein Kachel-Layout und rufen es später wieder auf.\n- Speichern: Klicken Sie im Kachel-Hintergrund unter „Kachel-Presets“ auf „Kacheln als Preset speichern“. Das Preset erscheint in der Liste als „Kachel-Preset 1“, „Kachel-Preset 2“ usw.\n- Laden: Klicken Sie beim Preset auf das Symbol „Laden“ (Pfeil nach unten). Der Kachel-Modus wird dabei eingeschaltet, falls er aus war.\n- Löschen: Klicken Sie auf das Papierkorb-Symbol „Löschen“. Es gibt keine Rückfrage.\nEin Preset enthält die Anzahl der Kacheln, den Abstand und je Kachel die Hintergrundfarbe, deren Deckkraft und die Audio-Reaktiv-Einstellungen. Bilder, Videos und Bild-Filter sind nicht enthalten; Bilder und Videos bereits vorhandener Kacheln bleiben beim Laden erhalten.\nPresets lassen sich nicht umbenennen. Sie werden im Browser auf Ihrem Gerät gespeichert, nicht auf dem Server. Sie gelten daher nur in diesem Browser und gehen verloren, wenn Sie die Websitedaten löschen. Solange keines gespeichert ist, steht dort „Keine Kachel-Presets gespeichert“.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/components/background-tiles/TilePresetsSection.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/composables/useTilePresets.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/stores/backgroundTilesStore.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/lib/i18n/de.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/lib/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "visualizer.bedienung.kachel-presets.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Tile presets: save, load and delete a tile layout",
+      "keywords": [
+        "tile",
+        "tiles",
+        "tile presets",
+        "tile preset",
+        "preset",
+        "template",
+        "layout",
+        "save tiles as preset",
+        "save",
+        "load",
+        "delete",
+        "reuse",
+        "no tile presets saved"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app?lang=en",
+      "content": "With tile presets you save a tile layout and call it up again later.\n- Save: in the tile background, under “Tile Presets”, click “Save tiles as preset”. The preset appears in the list as “Kachel-Preset 1”, “Kachel-Preset 2” and so on (the name is currently always in German).\n- Load: click the “Load” icon (arrow down) next to the preset. Tile mode is switched on if it was off.\n- Delete: click the trash icon “Delete”. There is no confirmation.\nA preset contains the number of tiles, the gap and, for each tile, the background color, its opacity and the audio reactive settings. Images, videos and image filters are not included; images and videos of existing tiles are kept when loading.\nPresets cannot be renamed. They are stored in the browser on your device, not on the server. They therefore only apply in this browser and are lost if you delete the site data. As long as none is saved, the list shows “No tile presets saved”.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/components/background-tiles/TilePresetsSection.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/composables/useTilePresets.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/stores/backgroundTilesStore.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/lib/i18n/de.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/lib/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "visualizer.faq.kacheln-speicherung.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Kacheln: Was wird gespeichert, erscheint es im Video und wird etwas hochgeladen?",
+      "keywords": [
+        "kachel",
+        "kacheln",
+        "gespeichert",
+        "speichern",
+        "neu laden",
+        "nach dem neuladen",
+        "weg",
+        "verschwunden",
+        "projekt",
+        "projekt-datei",
+        "aufnahme",
+        "video",
+        "export",
+        "datenschutz",
+        "hochgeladen",
+        "server",
+        "lokal",
+        "browser",
+        "exportiert",
+        "exportieren",
+        "im video",
+        "aufgenommen",
+        "mp4"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app",
+      "content": "- Automatisch im Browser: Der Visualizer merkt sich Kachel-Modus, Anzahl, Farben, Deckkraft, Kachel-Bilder mit ihren Filtern und die Audio-Reaktiv-Einstellungen im Speicher Ihres Browsers. Nach dem Neuladen sind sie wieder da; der Abstand steht dann wieder auf 5 px.\n- Videos in Kacheln werden dort nicht gespeichert und fehlen nach dem Neuladen. Sehr große Bilder passen unter Umständen nicht in den Browser-Speicher und fehlen dann ebenfalls.\n- Projekt-Datei: „Projekt-Datei speichern“ sichert die Kacheln vollständig, auch Bilder und Videos. Mit „Projekt-Datei öffnen“ holen Sie sie zurück.\n- Aufnahme: Die Kacheln erscheinen in der Aufnahme so wie auf dem Canvas, auch mit ihrer Audio-Reaktion. Der gestrichelte Auswahlrahmen wird nicht aufgenommen.\n- Datenschutz: Bilder und Videos, die Sie für Kacheln hochladen, werden im Browser verarbeitet und dafür nicht an den Server übertragen. Bilder aus „Aus Galerie“ lädt der Browser von kodinitools.com.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/stores/backgroundTilesStore.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/composables/useBackgroundTiles.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/composables/useTileGallery.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/lib/history/segments/storeSegments.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/lib/project/projectFile.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/lib/canvasManager/rendering/BackgroundRenderer.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/VisualizerApp.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/lib/i18n/de.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/lib/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "visualizer.faq.kacheln-speicherung.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Tiles: what is saved, does it appear in the video and is anything uploaded?",
+      "keywords": [
+        "tile",
+        "tiles",
+        "saved",
+        "save",
+        "reload",
+        "after reload",
+        "gone",
+        "disappeared",
+        "project",
+        "project file",
+        "recording",
+        "video",
+        "export",
+        "privacy",
+        "uploaded",
+        "server",
+        "local",
+        "browser",
+        "exported",
+        "in the video",
+        "recorded",
+        "mp4"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app?lang=en",
+      "content": "- Automatically in the browser: the Visualizer remembers tile mode, number, colors, opacity, tile images with their filters and the audio reactive settings in your browser storage. After reloading they are back; the gap is then set to 5 px again.\n- Videos in tiles are not stored there and are missing after reloading. Very large images may not fit into the browser storage and are then missing as well.\n- Project file: “Save project file” saves the tiles completely, including images and videos. Use “Open project file” to get them back.\n- Recording: the tiles appear in the recording as they do on the canvas, including their audio reaction. The dashed selection frame is not recorded.\n- Privacy: images and videos that you upload for tiles are processed in the browser and are not sent to the server for this. Images from “From Gallery” are loaded by the browser from kodinitools.com.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/stores/backgroundTilesStore.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/composables/useBackgroundTiles.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/composables/useTileGallery.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/lib/history/segments/storeSegments.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/lib/project/projectFile.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/lib/canvasManager/rendering/BackgroundRenderer.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/VisualizerApp.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/lib/i18n/de.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/lib/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "visualizer.fehler.kachel-probleme.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "Kachel-Hintergrund: häufige Probleme und Lösungen",
+      "keywords": [
+        "kachel",
+        "kacheln",
+        "problem",
+        "fehler",
+        "funktioniert nicht",
+        "nicht sichtbar",
+        "keine kacheln",
+        "kachel bearbeiten fehlt",
+        "bild erscheint nicht",
+        "video erscheint nicht",
+        "video weg",
+        "bild weg",
+        "abstand",
+        "reagiert nicht",
+        "effekte fehlen",
+        "anwenden ausgegraut",
+        "hilfe",
+        "skalierung fehlt"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app",
+      "content": "- Keine Kacheln zu sehen: Schalten Sie in der „Canvas-Steuerung“ unter „Kachel-Hintergrund“ „Kachel-Modus aktivieren“ ein.\n- „Kachel N bearbeiten“ fehlt: Es ist keine Kachel ausgewählt. Klicken Sie eine Kachel in der Vorschau „Kachel auswählen“ an. Ein Klick auf ein Bild, einen Text oder ein anderes Objekt im Canvas hebt die Kachel-Auswahl auf.\n- Der normale Hintergrund ist nicht mehr zu sehen: Die Kacheln liegen darüber. Erhöhen Sie den „Abstand“, senken Sie die „Deckkraft“ der Kacheln oder schalten Sie den Kachel-Modus aus.\n- Ein Video erscheint nach dem Hochladen nicht: Ihr Browser kann das Format vermutlich nicht abspielen. Wandeln Sie es in ein gängiges Format wie MP4 um, zum Beispiel mit dem Videokonverter von KodiniTools.\n- Eine Video-Kachel zeigt nach „Ersetzen mit“ → „Bild hochladen“ oder „Aus Galerie“ weiter das Video: Klicken Sie zuerst auf „Video entfernen“ und fügen Sie dann das Bild ein.\n- Das Kachel-Video ist nach dem Neuladen weg: Videos werden nicht im Browser gespeichert. Fügen Sie es erneut ein oder sichern Sie die Arbeit mit „Projekt-Datei speichern“.\n- Der Abstand steht wieder auf 5 px: Das geschieht beim Einschalten des Kachel-Modus und beim Neuladen. Speichern Sie Ihr Layout als Kachel-Preset.\n- Die Kachel reagiert nicht auf die Musik: Schalten Sie bei der ausgewählten Kachel „Audio-Reaktiv“ ein, wählen Sie mindestens einen Effekt oder ein Preset und starten Sie die Musik.\n- Effekte wie Skalierung, Bewegung oder Leuchten fehlen: Auf einer Kachel nur mit Farbe wären sie nicht sichtbar und werden deshalb nicht angeboten. Fügen Sie der Kachel ein Bild oder Video hinzu.\n- „Anwenden“ lässt sich nicht anklicken: Es wurden noch keine Kachel-Einstellungen gespeichert. Klicken Sie bei einer fertigen Kachel zuerst auf „Speichern“.\n- Ein Kachel-Preset bringt die Bilder nicht zurück: Presets enthalten keine Bilder und Videos. Dafür eignet sich „Projekt-Datei speichern“.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/components/BackgroundTilesPanel.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/components/background-tiles/TileGridControls.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/components/background-tiles/TileImageSection.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/composables/useBackgroundTiles.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/stores/backgroundTilesStore.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/components/background-tiles/TileAudioSection.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/lib/audio/audioReactiveConfig.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/components/foto-panel/audio-reactive/AudioReactiveActions.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/composables/useTilePresets.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/lib/canvasManager/interaction/MouseHandler.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/lib/canvasManager/rendering/BackgroundRenderer.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/lib/i18n/de.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/lib/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "visualizer.fehler.kachel-probleme.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "Tile background: common problems and solutions",
+      "keywords": [
+        "tile",
+        "tiles",
+        "problem",
+        "error",
+        "not working",
+        "not visible",
+        "no tiles",
+        "edit tile missing",
+        "image does not appear",
+        "video does not appear",
+        "video gone",
+        "image gone",
+        "gap",
+        "does not react",
+        "effects missing",
+        "apply greyed out",
+        "help",
+        "color tile",
+        "scale missing"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app?lang=en",
+      "content": "- No tiles visible: in “Canvas control”, under “Tile Background”, switch on “Enable tile mode”.\n- “Edit tile N” is missing: no tile is selected. Click a tile in the “Select tile” preview. Clicking an image, a text or another object on the canvas deselects the tile.\n- The normal background can no longer be seen: the tiles lie on top of it. Raise the “Gap”, lower the “Opacity” of the tiles or switch off tile mode.\n- A video does not appear after uploading: your browser probably cannot play the format. Convert it to a common format such as MP4, for example with the KodiniTools Video Converter.\n- A video tile still shows the video after “Replace with” → “Upload Image” or “From Gallery”: first click “Remove Video” and then add the image.\n- The tile video is gone after reloading: videos are not stored in the browser. Add it again or save your work with “Save project file”.\n- The gap is back at 5 px: this happens when tile mode is switched on and when the page is reloaded. Save your layout as a tile preset.\n- The tile does not react to the music: switch on “Audio-Reactive” for the selected tile, choose at least one effect or a preset and start the music.\n- Effects such as scale, movement or glow are missing: on a tile with color only they would not be visible and are therefore not offered. Add an image or video to the tile.\n- “Apply” cannot be clicked: no tile settings have been saved yet. First click “Save” on a finished tile.\n- A tile preset does not bring back the images: presets contain no images or videos. Use “Save project file” for that.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/components/BackgroundTilesPanel.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/components/background-tiles/TileGridControls.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/components/background-tiles/TileImageSection.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/composables/useBackgroundTiles.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/stores/backgroundTilesStore.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/components/background-tiles/TileAudioSection.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/lib/audio/audioReactiveConfig.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/components/foto-panel/audio-reactive/AudioReactiveActions.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/composables/useTilePresets.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/lib/canvasManager/interaction/MouseHandler.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/lib/canvasManager/rendering/BackgroundRenderer.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/lib/i18n/de.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f1f4d36",
+          "path": "src/lib/i18n/en.ts"
+        }
+      ]
     }
   ]
 }
