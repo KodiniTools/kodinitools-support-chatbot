@@ -44,7 +44,7 @@
       privacy: 'Datenschutz',
       privacyUrl: 'https://kodinitools.com/datenschutz/',
       hello:
-        'Guten Tag, ich bin Kodini. Ich beantworte Fragen zu den Tools von KodiniTools, zum Beispiel zur Bedienung oder dazu, ob Ihre Dateien im Browser bleiben.',
+        'Guten Tag, ich bin Kodini. Ich helfe Ihnen, unsere Werkzeuge (Tools) besser zu verstehen und zu bedienen.',
       limit: 'Höchstens 500 Zeichen',
       tooLong: 'Bitte höchstens 500 Zeichen.',
       network:
@@ -71,8 +71,7 @@
       note: 'The assistant answers questions about using the tools and does not perform any actions. Please do not enter personal data.',
       privacy: 'Privacy',
       privacyUrl: 'https://kodinitools.com/datenschutz/?lang=en',
-      hello:
-        'Hello, I am Kodini. I answer questions about the KodiniTools tools, for example how to use them or whether your files stay in your browser.',
+      hello: 'Hello, I am Kodini. I help you understand and use our tools.',
       limit: 'At most 500 characters',
       tooLong: 'Please use at most 500 characters.',
       network: 'The connection to the assistant failed. Please try again.',
@@ -924,6 +923,6 @@
     renderMarkdown: renderMarkdown,
     pathTool: pathTool,
     computeLift: computeLift,
-    version: '2',
+    version: '3',
   };
 })();
