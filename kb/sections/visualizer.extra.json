@@ -4548,47 +4548,47 @@
       "provenance": [
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/components/CanvasControlPanel.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/components/canvas-control/BackgroundColorSection.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/components/canvas-control/background/BackgroundBaseColor.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/components/canvas-control/background/BackgroundGradient.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/composables/useBgSettings.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/lib/background/bgColor.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/lib/canvasManager/rendering/BackgroundRenderer.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/lib/i18n/de.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/lib/i18n/en.ts"
         }
       ]
@@ -4625,47 +4625,47 @@
       "provenance": [
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/components/CanvasControlPanel.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/components/canvas-control/BackgroundColorSection.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/components/canvas-control/background/BackgroundBaseColor.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/components/canvas-control/background/BackgroundGradient.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/composables/useBgSettings.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/lib/background/bgColor.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/lib/canvasManager/rendering/BackgroundRenderer.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/lib/i18n/de.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/lib/i18n/en.ts"
         }
       ]
@@ -4694,72 +4694,72 @@
         "gestreckt"
       ],
       "public_url": "https://kodinitools.com/visualizer/app",
-      "content": "Ein Bild:\n1. Eigenes Bild: Laden Sie es im Bereich „Bilder“ unter „Eigene Bilder“ hoch (Klick auf die Fläche oder Strg+V; JPG, PNG, GIF oder WebP). Bild aus der Galerie: Öffnen Sie in der Player-Leiste „Galerie“.\n2. Wählen Sie genau ein Bild aus. Dann erscheint der Knopf „Als Hintergrund“. Auch in der Großansicht eines Bildes (Doppelklick) gibt es „Als Hintergrund“.\n3. Klicken Sie auf „Als Hintergrund“. Das Bild füllt den ganzen Canvas und wird dabei auf dessen Seitenverhältnis gestreckt.\nEin Video: Öffnen Sie in der Player-Leiste „Video“, wählen Sie ein hochgeladenes Video aus und klicken Sie auf „Als Hintergrund“. Das Video füllt den Canvas; was über den Rand ragt, wird abgeschnitten.\nReihenfolge von unten nach oben: Hintergrundfarbe bzw. Farbverlauf, Hintergrundbild, Hintergrundvideo, Kachel-Hintergrund, dann Visualizer, Bilder und Texte.\nIst ein Hintergrundbild gesetzt, zeigt die „Canvas-Steuerung“ unter „Hintergrundbild“ eine Vorschau. Dort können Sie es ersetzen und spiegeln. Für ein Bild nur im Arbeitsbereich eines Social-Media-Formats gibt es „Als Workspace-Hintergrund“.\nEigene Bilder und Videos werden im Browser verarbeitet und dafür nicht hochgeladen. Galerie-Bilder lädt der Browser von kodinitools.com.",
+      "content": "Ein Bild:\n1. Eigenes Bild: Laden Sie es im Bereich „Bilder“ unter „Eigene Bilder“ hoch (Klick auf die Fläche oder Strg+V; JPG, PNG, GIF oder WebP). Bild aus der Galerie: Öffnen Sie in der Player-Leiste „Galerie“.\n2. Wählen Sie genau ein Bild aus. Dann erscheint der Knopf „Als Hintergrund“. Auch in der Großansicht eines Bildes (Doppelklick) gibt es „Als Hintergrund“.\n3. Klicken Sie auf „Als Hintergrund“. Das Bild füllt den ganzen Canvas und behält sein Seitenverhältnis; was über den Rand ragt, wird abgeschnitten (wie beim Video).\nEin Video: Öffnen Sie in der Player-Leiste „Video“, wählen Sie ein hochgeladenes Video aus und klicken Sie auf „Als Hintergrund“. Das Video füllt den Canvas; was über den Rand ragt, wird abgeschnitten.\nReihenfolge von unten nach oben: Hintergrundfarbe bzw. Farbverlauf, Hintergrundbild, Hintergrundvideo, Kachel-Hintergrund, dann Visualizer, Bilder und Texte.\nIst ein Hintergrundbild gesetzt, zeigt die „Canvas-Steuerung“ unter „Hintergrundbild“ eine Vorschau. Dort können Sie es ersetzen und spiegeln. Für ein Bild nur im Arbeitsbereich eines Social-Media-Formats gibt es „Als Workspace-Hintergrund“.\nEigene Bilder und Videos werden im Browser verarbeitet und dafür nicht hochgeladen. Galerie-Bilder lädt der Browser von kodinitools.com.",
       "facts": [],
       "provenance": [
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/components/foto-panel/ImageUploadSection.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/components/foto-panel/StockGallerySection.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/components/foto-panel/ImagePreviewOverlay.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/components/foto-panel/useImagePlacement.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/lib/canvasManager/methods/backgroundMethods.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/components/video-panel/VideoUploadSection.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/composables/useVideoPanel.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/lib/canvasManager/rendering/BackgroundRenderer.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/components/canvas-control/background/BackgroundThumbnails.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/composables/useImageGallery.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/composables/videoPanel/useVideoGallery.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/lib/i18n/de.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/lib/i18n/en.ts"
         }
       ]
@@ -4786,72 +4786,72 @@
         "distorted"
       ],
       "public_url": "https://kodinitools.com/visualizer/app?lang=en",
-      "content": "An image:\n1. Your own image: upload it in the “Images” area under “My Images” (click the area or press Ctrl+V; JPG, PNG, GIF or WebP). An image from the gallery: open “Gallery” in the player bar.\n2. Select exactly one image. The “As Background” button then appears. The large view of an image (double-click) also offers “As Background”.\n3. Click “As Background”. The image fills the whole canvas and is stretched to its aspect ratio.\nA video: open “Video” in the player bar, select an uploaded video and click “As Background”. The video fills the canvas; whatever sticks out over the edge is cropped.\nOrder from bottom to top: background color or gradient, background image, background video, tile background, then visualizers, images and texts.\nIf a background image is set, “Canvas control” shows a preview under “Background Image”. There you can replace and flip it. For an image only in the workspace of a social media format there is “As Workspace Background”.\nYour own images and videos are processed in the browser and are not uploaded for this. Gallery images are loaded by the browser from kodinitools.com.",
+      "content": "An image:\n1. Your own image: upload it in the “Images” area under “My Images” (click the area or press Ctrl+V; JPG, PNG, GIF or WebP). An image from the gallery: open “Gallery” in the player bar.\n2. Select exactly one image. The “As Background” button then appears. The large view of an image (double-click) also offers “As Background”.\n3. Click “As Background”. The image fills the whole canvas and keeps its aspect ratio; whatever sticks out over the edge is cropped (as with the video).\nA video: open “Video” in the player bar, select an uploaded video and click “As Background”. The video fills the canvas; whatever sticks out over the edge is cropped.\nOrder from bottom to top: background color or gradient, background image, background video, tile background, then visualizers, images and texts.\nIf a background image is set, “Canvas control” shows a preview under “Background Image”. There you can replace and flip it. For an image only in the workspace of a social media format there is “As Workspace Background”.\nYour own images and videos are processed in the browser and are not uploaded for this. Gallery images are loaded by the browser from kodinitools.com.",
       "facts": [],
       "provenance": [
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/components/foto-panel/ImageUploadSection.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/components/foto-panel/StockGallerySection.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/components/foto-panel/ImagePreviewOverlay.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/components/foto-panel/useImagePlacement.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/lib/canvasManager/methods/backgroundMethods.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/components/video-panel/VideoUploadSection.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/composables/useVideoPanel.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/lib/canvasManager/rendering/BackgroundRenderer.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/components/canvas-control/background/BackgroundThumbnails.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/composables/useImageGallery.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/composables/videoPanel/useVideoGallery.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/lib/i18n/de.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/lib/i18n/en.ts"
         }
       ]
@@ -4884,47 +4884,47 @@
       "provenance": [
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/components/canvas-control/background/BackgroundThumbnails.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/components/canvas-control/background/BackgroundReplaceModal.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/composables/bg/useBgReplace.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/components/canvas-control/background/BackgroundFlipControls.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/composables/useBgSettings.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/lib/canvasManager/methods/backgroundMethods.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/lib/canvasManager/rendering/BackgroundRenderer.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/lib/i18n/de.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/lib/i18n/en.ts"
         }
       ]
@@ -4957,47 +4957,47 @@
       "provenance": [
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/components/canvas-control/background/BackgroundThumbnails.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/components/canvas-control/background/BackgroundReplaceModal.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/composables/bg/useBgReplace.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/components/canvas-control/background/BackgroundFlipControls.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/composables/useBgSettings.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/lib/canvasManager/methods/backgroundMethods.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/lib/canvasManager/rendering/BackgroundRenderer.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/lib/i18n/de.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/lib/i18n/en.ts"
         }
       ]
@@ -5023,77 +5023,77 @@
         "bitte wählen sie zuerst einen social media workspace aus"
       ],
       "public_url": "https://kodinitools.com/visualizer/app",
-      "content": "Der Workspace ist der Arbeitsbereich eines Social-Media-Formats innerhalb des Canvas. Er kann einen eigenen Hintergrund bekommen.\n1. Öffnen Sie in der Player-Leiste „Canvas-Format“ und wählen Sie unter „Arbeitsbereich“ ein Format statt „Frei“.\n2. Wählen Sie im Bereich „Bilder“ oder in der „Galerie“ genau ein Bild aus und klicken Sie auf „Als Workspace-Hintergrund“. Für ein Video wählen Sie im Fenster „Video“ ein Video und klicken auf „Workspace-Hintergrund“.\nDas Bild füllt nur den Workspace. Außerhalb davon bleibt der normale Hintergrund sichtbar.\nOhne gewähltes Format erscheint die Meldung „Bitte wählen Sie zuerst einen Social Media Workspace aus“.\nErsetzen und Spiegeln funktionieren in der „Canvas-Steuerung“ über „Workspace-Hintergrundbild“ und „Workspace-Hintergrund spiegeln“. Zurücksetzen lässt er sich unter „Hintergrund zurücksetzen“ mit „Workspace“.",
+      "content": "Der Workspace ist der Arbeitsbereich eines Social-Media-Formats innerhalb des Canvas. Er kann einen eigenen Hintergrund bekommen.\n1. Öffnen Sie in der Player-Leiste „Canvas-Format“ und wählen Sie unter „Arbeitsbereich“ ein Format statt „Frei“.\n2. Wählen Sie im Bereich „Bilder“ oder in der „Galerie“ genau ein Bild aus und klicken Sie auf „Als Workspace-Hintergrund“. Für ein Video wählen Sie im Fenster „Video“ ein Video und klicken auf „Workspace-Hintergrund“.\nDas Bild füllt nur den Workspace und behält sein Seitenverhältnis; was über den Rand des Workspace ragt, wird abgeschnitten. Außerhalb davon bleibt der normale Hintergrund sichtbar.\nOhne gewähltes Format erscheint die Meldung „Bitte wählen Sie zuerst einen Social Media Workspace aus“.\nErsetzen und Spiegeln funktionieren in der „Canvas-Steuerung“ über „Workspace-Hintergrundbild“ und „Workspace-Hintergrund spiegeln“. Zurücksetzen lässt er sich unter „Hintergrund zurücksetzen“ mit „Workspace“.",
       "facts": [],
       "provenance": [
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/components/ControlsPanel.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/lib/canvasManager/methods/workspaceMethods.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/lib/canvasManager/methods/backgroundMethods.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/components/foto-panel/useImagePlacement.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/components/foto-panel/ImageUploadSection.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/components/foto-panel/StockGallerySection.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/components/video-panel/VideoUploadSection.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/composables/useVideoPanel.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/components/canvas-control/background/BackgroundThumbnails.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/components/canvas-control/background/BackgroundFlipControls.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/components/canvas-control/ResetSection.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/lib/canvasManager/rendering/BackgroundRenderer.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/lib/i18n/de.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/lib/i18n/en.ts"
         }
       ]
@@ -5118,77 +5118,77 @@
         "please select a social media workspace first"
       ],
       "public_url": "https://kodinitools.com/visualizer/app?lang=en",
-      "content": "The workspace is the area of a social media format inside the canvas. It can get its own background.\n1. Open “Canvas format” in the player bar and choose a format under “Workspace” instead of “Free”.\n2. In the “Images” area or in the “Gallery” select exactly one image and click “As Workspace Background”. For a video select a video in the “Video” window and click “Workspace Background”.\nThe image only fills the workspace. Outside of it the normal background stays visible.\nWithout a chosen format the message “Please select a Social Media Workspace first” appears.\nReplacing and flipping work in “Canvas control” via “Workspace Background Image” and “Flip Workspace Background”. You reset it under “Reset Background” with “Workspace”.",
+      "content": "The workspace is the area of a social media format inside the canvas. It can get its own background.\n1. Open “Canvas format” in the player bar and choose a format under “Workspace” instead of “Free”.\n2. In the “Images” area or in the “Gallery” select exactly one image and click “As Workspace Background”. For a video select a video in the “Video” window and click “Workspace Background”.\nThe image only fills the workspace and keeps its aspect ratio; whatever sticks out over the edge of the workspace is cropped. Outside of it the normal background stays visible.\nWithout a chosen format the message “Please select a Social Media Workspace first” appears.\nReplacing and flipping work in “Canvas control” via “Workspace Background Image” and “Flip Workspace Background”. You reset it under “Reset Background” with “Workspace”.",
       "facts": [],
       "provenance": [
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/components/ControlsPanel.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/lib/canvasManager/methods/workspaceMethods.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/lib/canvasManager/methods/backgroundMethods.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/components/foto-panel/useImagePlacement.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/components/foto-panel/ImageUploadSection.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/components/foto-panel/StockGallerySection.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/components/video-panel/VideoUploadSection.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/composables/useVideoPanel.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/components/canvas-control/background/BackgroundThumbnails.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/components/canvas-control/background/BackgroundFlipControls.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/components/canvas-control/ResetSection.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/lib/canvasManager/rendering/BackgroundRenderer.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/lib/i18n/de.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/lib/i18n/en.ts"
         }
       ]
@@ -5216,42 +5216,42 @@
         "alles entfernen"
       ],
       "public_url": "https://kodinitools.com/visualizer/app",
-      "content": "In der „Canvas-Steuerung“ unter „Hintergrund zurücksetzen“:\n- „Hintergrund“ entfernt Hintergrundbild und Hintergrundvideo, setzt die Farbe auf Weiß (100 %) und hebt die Spiegelung auf. Der Knopf ist nur aktiv, wenn ein Hintergrundbild oder -video gesetzt ist.\n- „Workspace“ entfernt Workspace-Hintergrundbild und -video. Nur aktiv, wenn einer gesetzt ist.\n- „Alle zurücksetzen“ macht beides auf einmal.\nEin eingeschalteter Gradient bleibt dabei eingeschaltet. Für einen rein weißen Hintergrund schalten Sie zusätzlich „Gradient aktivieren“ aus.\nCanvas löschen: „Alles löschen“ unter „Canvas löschen“ entfernt nach einer Rückfrage („Canvas wirklich löschen?“) alle Bilder, Videos und Texte auf dem Canvas sowie alle Hintergrundbilder und -videos und setzt die Farbe auf Weiß. Laut Hinweis lässt sich das nicht rückgängig machen. Formen, Lauftext, Kacheln und der Visualizer bleiben erhalten. Ist der Canvas leer, ist der Knopf nicht aktiv („Canvas ist leer“).",
+      "content": "In der „Canvas-Steuerung“ unter „Hintergrund zurücksetzen“:\n- „Hintergrund“ entfernt Hintergrundbild und Hintergrundvideo, setzt die Farbe auf Weiß (100 %) und hebt die Spiegelung auf. Der Knopf ist nur aktiv, wenn ein Hintergrundbild oder -video gesetzt ist.\n- „Workspace“ entfernt Workspace-Hintergrundbild und -video. Nur aktiv, wenn einer gesetzt ist.\n- „Alle zurücksetzen“ macht beides auf einmal.\nAlle drei schalten außerdem den Gradient aus.\nCanvas löschen: „Alles löschen“ unter „Canvas löschen“ entfernt nach einer Rückfrage („Canvas wirklich löschen?“) alle Bilder, Videos und Texte auf dem Canvas sowie alle Hintergrundbilder und -videos, setzt die Farbe auf Weiß und schaltet den Gradient aus. Der Hinweis lautet „Entfernt Bilder, Texte, Videos und Hintergründe. Formen, Lauftext und Kacheln bleiben.“ Laut Rückfrage lässt sich das nicht rückgängig machen. Formen, Lauftext, Kacheln und der Visualizer bleiben erhalten. Ist der Canvas leer, ist der Knopf nicht aktiv („Canvas ist leer“).",
       "facts": [],
       "provenance": [
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/components/canvas-control/ResetSection.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/composables/useBgSettings.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/lib/canvasManager/methods/stateMethods.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/lib/background/backgroundMedia.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/lib/canvasManager/rendering/BackgroundRenderer.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/lib/i18n/de.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/lib/i18n/en.ts"
         }
       ]
@@ -5279,42 +5279,42 @@
         "remove everything"
       ],
       "public_url": "https://kodinitools.com/visualizer/app?lang=en",
-      "content": "In “Canvas control” under “Reset Background”:\n- “Background” removes the background image and background video, sets the color to white (100 %) and undoes the flip. The button is only active if a background image or video is set.\n- “Workspace” removes the workspace background image and video. Only active if one is set.\n- “Reset all” does both at once.\nA gradient that is switched on stays on. For a plain white background also switch off “Enable gradient”.\nClear canvas: “Delete All” under “Clear Canvas” asks “Really clear canvas?” and then removes all images, videos and texts on the canvas as well as all background images and videos and sets the color to white. According to the notice this cannot be undone. Shapes, the ticker, tiles and the visualizer are kept. If the canvas is empty, the button is not active (“Canvas is empty”).",
+      "content": "In “Canvas control” under “Reset Background”:\n- “Background” removes the background image and background video, sets the color to white (100 %) and undoes the flip. The button is only active if a background image or video is set.\n- “Workspace” removes the workspace background image and video. Only active if one is set.\n- “Reset all” does both at once.\nAll three also switch off the gradient.\nClear canvas: “Delete All” under “Clear Canvas” asks “Really clear canvas?” and then removes all images, videos and texts on the canvas as well as all background images and videos, sets the color to white and switches off the gradient. The notice reads “Removes images, texts, videos and backgrounds. Shapes, scrolling text and tiles stay.” According to the confirmation this cannot be undone. Shapes, the scrolling text, tiles and the visualizer are kept. If the canvas is empty, the button is not active (“Canvas is empty”).",
       "facts": [],
       "provenance": [
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/components/canvas-control/ResetSection.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/composables/useBgSettings.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/lib/canvasManager/methods/stateMethods.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/lib/background/backgroundMedia.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/lib/canvasManager/rendering/BackgroundRenderer.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/lib/i18n/de.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/lib/i18n/en.ts"
         }
       ]
@@ -5347,42 +5347,42 @@
       "provenance": [
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/components/canvas-control/PresetsSection.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/composables/bg/useBgPresets.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/composables/useBgSettings.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/lib/background/backgroundMedia.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/lib/background/canvasElements.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/composables/videoPanel/useVideoGallery.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/lib/i18n/de.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/lib/i18n/en.ts"
         }
       ]
@@ -5415,42 +5415,42 @@
       "provenance": [
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/components/canvas-control/PresetsSection.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/composables/bg/useBgPresets.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/composables/useBgSettings.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/lib/background/backgroundMedia.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/lib/background/canvasElements.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/composables/videoPanel/useVideoGallery.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/lib/i18n/de.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/lib/i18n/en.ts"
         }
       ]
@@ -5469,8 +5469,6 @@
         "funktioniert nicht",
         "hintergrundfarbe ändert sich nicht",
         "hintergrund bleibt weiß",
-        "verzerrt",
-        "gestreckt",
         "als hintergrund fehlt",
         "knopf fehlt",
         "workspace",
@@ -5480,82 +5478,82 @@
         "hilfe"
       ],
       "public_url": "https://kodinitools.com/visualizer/app",
-      "content": "- Die Hintergrundfarbe ändert sich nicht sichtbar: Ein Hintergrundbild, -video oder der Kachel-Hintergrund verdeckt sie. Entfernen Sie es unter „Hintergrund zurücksetzen“ oder schalten Sie „Kachel-Modus aktivieren“ aus.\n- Ein im Textfeld getippter Wert wird nicht übernommen: Erlaubt sind „rgba(r, g, b, a)“, „rgb(r, g, b)“ und sechsstellige Hex-Werte wie „#ff0000“. Kurzformen wie „#f00“ werden nicht erkannt.\n- Der Knopf „Als Hintergrund“ fehlt: Er erscheint nur, wenn genau ein Bild ausgewählt ist.\n- „Bitte wählen Sie zuerst einen Social Media Workspace aus“: Wählen Sie im „Canvas-Format“ unter „Arbeitsbereich“ ein Format.\n- Das Hintergrundbild wirkt verzerrt: Es wird auf das Seitenverhältnis des Canvas gestreckt. Verwenden Sie ein Bild im passenden Format oder legen Sie es unter „Platzierung“ mit „Platzieren“ als normales Bild auf den Canvas.\n- Nach „Alle zurücksetzen“ ist der Hintergrund nicht weiß: Der Gradient bleibt eingeschaltet. Schalten Sie „Gradient aktivieren“ aus.\n- „Hintergrund“ oder „Workspace“ unter „Hintergrund zurücksetzen“ ist ausgegraut: Es ist kein Hintergrundbild bzw. -video gesetzt.\n- „Hintergrund-Bild spiegeln“ fehlt: Der Bereich erscheint nur bei einem Hintergrundbild, nicht bei einer Hintergrundfarbe oder einem Video.\n- Ein Canvas-Preset bringt das Video nicht zurück: Nach dem Neuladen der Seite stehen Videos aus Presets nicht mehr bereit. Laden Sie das Video erneut oder nutzen Sie „Projekt-Datei speichern“.\n- Nach dem Neuladen ist der Hintergrund wieder weiß: Hintergrund-Einstellungen werden nicht automatisch gespeichert. Sichern Sie sie als Canvas-Preset oder mit „Projekt-Datei speichern“.",
+      "content": "- Die Hintergrundfarbe ändert sich nicht sichtbar: Ein Hintergrundbild, -video oder der Kachel-Hintergrund verdeckt sie. Entfernen Sie es unter „Hintergrund zurücksetzen“ oder schalten Sie „Kachel-Modus aktivieren“ aus.\n- Ein im Textfeld getippter Wert wird nicht übernommen: Erlaubt sind „rgba(r, g, b, a)“, „rgb(r, g, b)“ und sechsstellige Hex-Werte wie „#ff0000“. Kurzformen wie „#f00“ werden nicht erkannt.\n- Der Knopf „Als Hintergrund“ fehlt: Er erscheint nur, wenn genau ein Bild ausgewählt ist.\n- „Bitte wählen Sie zuerst einen Social Media Workspace aus“: Wählen Sie im „Canvas-Format“ unter „Arbeitsbereich“ ein Format.\n- „Hintergrund“ oder „Workspace“ unter „Hintergrund zurücksetzen“ ist ausgegraut: Es ist kein Hintergrundbild bzw. -video gesetzt.\n- „Hintergrund-Bild spiegeln“ fehlt: Der Bereich erscheint nur bei einem Hintergrundbild, nicht bei einer Hintergrundfarbe oder einem Video.\n- Ein Canvas-Preset bringt das Video nicht zurück: Nach dem Neuladen der Seite stehen Videos aus Presets nicht mehr bereit. Laden Sie das Video erneut oder nutzen Sie „Projekt-Datei speichern“.\n- Nach dem Neuladen ist der Hintergrund wieder weiß: Hintergrund-Einstellungen werden nicht automatisch gespeichert. Sichern Sie sie als Canvas-Preset oder mit „Projekt-Datei speichern“.",
       "facts": [],
       "provenance": [
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/components/canvas-control/background/BackgroundBaseColor.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/lib/background/bgColor.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/components/foto-panel/ImageUploadSection.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/components/foto-panel/StockGallerySection.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/components/foto-panel/useImagePlacement.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/lib/canvasManager/methods/workspaceMethods.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/lib/canvasManager/rendering/BackgroundRenderer.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/components/canvas-control/ResetSection.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/composables/useBgSettings.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/components/canvas-control/background/BackgroundFlipControls.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/composables/bg/useBgPresets.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/lib/background/backgroundMedia.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/composables/videoPanel/useVideoGallery.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/lib/i18n/de.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/lib/i18n/en.ts"
         }
       ]
@@ -5574,8 +5572,6 @@
         "not working",
         "color does not change",
         "background stays white",
-        "distorted",
-        "stretched",
         "as background missing",
         "button missing",
         "workspace",
@@ -5585,82 +5581,82 @@
         "help"
       ],
       "public_url": "https://kodinitools.com/visualizer/app?lang=en",
-      "content": "- The background color does not change visibly: a background image, video or the tile background covers it. Remove it under “Reset Background” or switch off “Enable tile mode”.\n- A typed color value is not accepted: allowed are “rgba(r, g, b, a)”, “rgb(r, g, b)” and six-digit hex values such as “#ff0000”. Short forms like “#f00” are not recognized.\n- The “As Background” button is missing: it only appears when exactly one image is selected.\n- “Please select a Social Media Workspace first”: choose a format under “Workspace” in “Canvas format”.\n- The background image looks distorted: it is stretched to the aspect ratio of the canvas. Use an image in a matching format or put it on the canvas as a normal image with “Place” under “Placement”.\n- After “Reset all” the background is not white: the gradient stays switched on. Switch off “Enable gradient”.\n- “Background” or “Workspace” under “Reset Background” is greyed out: no background image or video is set.\n- “Flip Background Image” is missing: the area only appears for a background image, not for a color or video.\n- A canvas preset does not bring back the video: after reloading the page, videos from presets are no longer available. Load the video again or use “Save project file”.\n- After reloading, the background is white again: background settings are not saved automatically. Save them as a canvas preset or with “Save project file”.",
+      "content": "- The background color does not change visibly: a background image, video or the tile background covers it. Remove it under “Reset Background” or switch off “Enable tile mode”.\n- A typed color value is not accepted: allowed are “rgba(r, g, b, a)”, “rgb(r, g, b)” and six-digit hex values such as “#ff0000”. Short forms like “#f00” are not recognized.\n- The “As Background” button is missing: it only appears when exactly one image is selected.\n- “Please select a Social Media Workspace first”: choose a format under “Workspace” in “Canvas format”.\n- “Background” or “Workspace” under “Reset Background” is greyed out: no background image or video is set.\n- “Flip Background Image” is missing: the area only appears for a background image, not for a color or video.\n- A canvas preset does not bring back the video: after reloading the page, videos from presets are no longer available. Load the video again or use “Save project file”.\n- After reloading, the background is white again: background settings are not saved automatically. Save them as a canvas preset or with “Save project file”.",
       "facts": [],
       "provenance": [
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/components/canvas-control/background/BackgroundBaseColor.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/lib/background/bgColor.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/components/foto-panel/ImageUploadSection.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/components/foto-panel/StockGallerySection.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/components/foto-panel/useImagePlacement.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/lib/canvasManager/methods/workspaceMethods.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/lib/canvasManager/rendering/BackgroundRenderer.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/components/canvas-control/ResetSection.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/composables/useBgSettings.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/components/canvas-control/background/BackgroundFlipControls.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/composables/bg/useBgPresets.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/lib/background/backgroundMedia.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/composables/videoPanel/useVideoGallery.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/lib/i18n/de.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "9fec709",
+          "commit": "094161d",
           "path": "src/lib/i18n/en.ts"
         }
       ]
