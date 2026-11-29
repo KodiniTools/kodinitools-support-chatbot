@@ -6219,7 +6219,7 @@
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "ueberblick",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Was ist Multi-Layer im Audio-Visualizer?",
       "keywords": [
         "multi-layer",
@@ -6276,14 +6276,19 @@
           "commit": "e0438d6",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "0cca1509b41ff8d6948092c098b6422e68f11ce9cfc784ac914955f337137535",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.ueberblick.multi-layer.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "ueberblick",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "What is Multi-Layer in the audio visualizer?",
       "keywords": [
         "multi-layer",
@@ -6340,14 +6345,19 @@
           "commit": "e0438d6",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "634d87d2a2368ada7e128a86b4e62f1024030dbe574190502eeb8a9803ec3be9",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.anleitung.multi-layer-ebenen.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "anleitung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Multi-Layer: Ebenen hinzufügen, ordnen, ausblenden und löschen",
       "keywords": [
         "layer hinzufügen",
@@ -6398,14 +6408,19 @@
           "commit": "e0438d6",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "fff5580f78543f983f1513b0f2efd46535091931a1fcf02207590f18e55becdc",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.anleitung.multi-layer-ebenen.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "anleitung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Multi-Layer: add, order, hide and delete layers",
       "keywords": [
         "add layer",
@@ -6455,14 +6470,19 @@
           "commit": "e0438d6",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "9f82453b76befcd94aece9f366fa3e870b0fc9fd821d1b8b6ecd451b25324e5a",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.multi-layer-einstellungen.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Multi-Layer: Einstellungen einer Ebene (Mischmodus, Reaktionsquelle, Position)",
       "keywords": [
         "mischmodus",
@@ -6527,14 +6547,19 @@
           "commit": "e0438d6",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "444588621db9e4e68f809c76e2603170374b213a21155e39482f28f40bdf5290",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.multi-layer-einstellungen.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Multi-Layer: settings of a layer (blend mode, reaction source, position)",
       "keywords": [
         "blend mode",
@@ -6599,14 +6624,19 @@
           "commit": "e0438d6",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "3f752e89ad603a9d3c52d6f7a57f4d998c70e7285bbfddafd242ecc31d2b5c3e",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.multi-layer-effekte.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Multi-Layer: Effekte nur für eine Ebene (Bloom, Bewegungsspuren, Beat-Punch)",
       "keywords": [
         "effekte dieses layers",
@@ -6660,14 +6690,19 @@
           "commit": "e0438d6",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "ef8131c0376c57b22fdb77b585215b7216cc5fb30c6ac3de4622af833a3c3fe9",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.multi-layer-effekte.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Multi-Layer: effects for one layer only (bloom, motion trails, beat punch)",
       "keywords": [
         "effects for this layer",
@@ -6719,14 +6754,19 @@
           "commit": "e0438d6",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "684c8ab4d5db37a106c33a19bfea23a915cfbba7618912117580b126566c50ba",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.layer-presets.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Layer-Presets: eigene Multi-Layer-Szenen speichern und laden",
       "keywords": [
         "layer-preset",
@@ -6787,14 +6827,19 @@
           "commit": "e0438d6",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "8662bc9b4c40f70057484bff6b60a69aac5f562ea78e85f0703a3350c3a824df",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.layer-presets.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Layer presets: save and load your own multi-layer scenes",
       "keywords": [
         "layer preset",
@@ -6854,14 +6899,19 @@
           "commit": "e0438d6",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "33f23a91d06351e08417d4fc49724030deecdbe343515fc45d4f0dacbc85aa3b",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.fehler.multi-layer-probleme.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "fehler",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Multi-Layer: häufige Probleme und Lösungen",
       "keywords": [
         "multi-layer funktioniert nicht",
@@ -6927,14 +6977,19 @@
           "commit": "e0438d6",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "892ca82099cef911610913402bfe25f27d29e19d57aa354c3e65bcc996a962ea",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.fehler.multi-layer-probleme.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "fehler",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Multi-Layer: common problems and solutions",
       "keywords": [
         "multi-layer not working",
@@ -6999,7 +7054,12 @@
           "commit": "e0438d6",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "b8cd98e5d91fcba7b00b0dada9828aaf3c5ed8bd858f12989221852edea6aee2",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     }
   ]
 }
