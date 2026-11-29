@@ -104,6 +104,16 @@
     { "q": "Which audio reactive effects are there for texts?", "lang": "en", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.text-audio-effekte.en" },
     { "q": "What do threshold, attack and release do for text?", "lang": "en", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.text-audio-feinabstimmung.en" },
     { "q": "How do I copy the audio reactive settings of a text to other texts?", "lang": "en", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.text-audio-speichern.en" },
-    { "q": "My text does not react to the music", "lang": "en", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.fehler.text-audio-probleme.en" }
+    { "q": "My text does not react to the music", "lang": "en", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.fehler.text-audio-probleme.en" },
+    { "q": "Wie lasse ich den Hintergrund auf die Musik reagieren?", "lang": "de", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.hintergrund-audio-reaktiv.de" },
+    { "q": "Was machen Gradient-Puls und Gradient-Rotation?", "lang": "de", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.hintergrund-audio-effekte.de" },
+    { "q": "Wie reagiert mein Hintergrundbild auf die Musik?", "lang": "de", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.hintergrund-bild-audio-reaktiv.de" },
+    { "q": "Wie speichere ich die Audio-Reaktiv-Einstellungen des Hintergrunds?", "lang": "de", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.hintergrund-audio-speichern.de" },
+    { "q": "Mein Hintergrund reagiert nicht auf die Musik", "lang": "de", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.fehler.hintergrund-audio-probleme.de" },
+    { "q": "How do I make the background react to the music?", "lang": "en", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.hintergrund-audio-reaktiv.en" },
+    { "q": "What do Gradient Pulse and Gradient Rotation do?", "lang": "en", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.hintergrund-audio-effekte.en" },
+    { "q": "How does my background image react to the music?", "lang": "en", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.hintergrund-bild-audio-reaktiv.en" },
+    { "q": "How do I save the audio reactive settings of the background?", "lang": "en", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.hintergrund-audio-speichern.en" },
+    { "q": "My background does not react to the music", "lang": "en", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.fehler.hintergrund-audio-probleme.en" }
   ]
 }

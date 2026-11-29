@@ -1643,7 +1643,7 @@
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Audio-Reaktiv-Einstellungen eines Bildes speichern und auf andere Bilder anwenden",
       "keywords": [
         "audio-reaktiv",
@@ -1661,7 +1661,7 @@
         "speicherplätze"
       ],
       "public_url": "https://kodinitools.com/visualizer/app",
-      "content": "So übernehmen Sie die Einstellungen eines Bildes für ein anderes:\n1. Wählen Sie das fertig eingestellte Bild aus.\n2. Wählen Sie im Fenster „Audio-Reaktiv (Bild)“ unter „Speicherplatz“ einen der Plätze 1 bis 5 und klicken Sie auf „Speichern“.\n3. Wählen Sie das andere Bild aus, wählen Sie denselben Speicherplatz und klicken Sie auf „Anwenden“.\nEs gibt fünf Speicherplätze. Ein erneutes „Speichern“ ersetzt nur den gewählten Platz. „Anwenden“ ist nur bei einem belegten Platz aktiv. Gespeichert wird im Browser auf Ihrem Gerät, nicht auf dem Server. Die Speicherplätze gelten daher nur in diesem Browser und gehen verloren, wenn Sie die Websitedaten löschen.\nWeitere Stellen, die diese Einstellungen nutzen:\n- In der „Bild-Slideshow“ überträgt „Audio-Reaktive Effekte anwenden“ die Einstellungen des gewählten Speicherplatzes auf die Bilder der Slideshow. Je Bild lässt sich die Audio-Reaktion zusätzlich auf „Standard“, „Aus“ oder „Gespeicherte Einstellungen“ stellen.\n- Ein Bild, das neu als Hintergrund gesetzt wird, übernimmt Audio-Reaktiv vom vorherigen Hintergrund-Bild. Den Hintergrund selbst stellen Sie in der „Canvas-Steuerung“ unter „Audio-Reaktiv“ ein.\nDie Audio-Reaktiv-Einstellungen jedes Bildes werden mit „Projekt-Datei speichern“ im Projekt gesichert und erscheinen in der Aufnahme so, wie sie auf dem Canvas zu sehen sind.",
+      "content": "So übernehmen Sie die Einstellungen eines Bildes für ein anderes:\n1. Wählen Sie das fertig eingestellte Bild aus.\n2. Wählen Sie im Fenster „Audio-Reaktiv (Bild)“ unter „Speicherplatz“ einen der Plätze 1 bis 5 und klicken Sie auf „Speichern“.\n3. Wählen Sie das andere Bild aus, wählen Sie denselben Speicherplatz und klicken Sie auf „Anwenden“.\nEs gibt fünf Speicherplätze. Ein erneutes „Speichern“ ersetzt nur den gewählten Platz. „Anwenden“ ist nur bei einem belegten Platz aktiv. Gespeichert wird im Browser auf Ihrem Gerät, nicht auf dem Server. Die Speicherplätze gelten daher nur in diesem Browser und gehen verloren, wenn Sie die Websitedaten löschen.\nWeitere Stellen, die diese Einstellungen nutzen:\n- In der „Bild-Slideshow“ überträgt „Audio-Reaktive Effekte anwenden“ die Einstellungen des gewählten Speicherplatzes auf die Bilder der Slideshow. Je Bild lässt sich die Audio-Reaktion zusätzlich auf „Standard“, „Aus“ oder „Gespeicherte Einstellungen“ stellen.\n- Ein Bild, das neu als Hintergrund gesetzt wird, übernimmt Audio-Reaktiv vom vorherigen Hintergrund-Bild. Die Hintergrundfarbe und ihren Gradient stellen Sie in der „Canvas-Steuerung“ unter „Audio-Reaktiv“ ein.\nDie Audio-Reaktiv-Einstellungen jedes Bildes werden mit „Projekt-Datei speichern“ im Projekt gesichert und erscheinen in der Aufnahme so, wie sie auf dem Canvas zu sehen sind.",
       "facts": [],
       "provenance": [
         {
@@ -1694,19 +1694,14 @@
           "commit": "23b28a5366",
           "path": "src/lib/audioReactiveSlots.ts"
         }
-      ],
-      "approved": {
-        "hash": "abc84dcb259649c835e8931f154bf0943a96caff3e80fdac2c472dca1ecf8ec9",
-        "date": "2026-11-29",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "visualizer.bedienung.bild-audio-speichern.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Save the audio reactive settings of an image and apply them to other images",
       "keywords": [
         "audio reactive",
@@ -1724,7 +1719,7 @@
         "storage slots"
       ],
       "public_url": "https://kodinitools.com/visualizer/app?lang=en",
-      "content": "How to use the settings of one image for another:\n1. Select the image you have set up.\n2. In the “Audio reactive (image)” window choose one of the slots 1 to 5 under “Storage slot” and click “Save”.\n3. Select the other image, choose the same storage slot and click “Apply”.\nThere are five storage slots. Saving again replaces only the chosen slot. “Apply” is only active for a slot that is in use. The settings are stored in the browser on your device, not on the server. The slots therefore apply only in this browser and are lost if you clear the site data.\nOther places that use these settings:\n- In the “Image slideshow”, “Apply Audio-Reactive Effects” transfers the settings of the chosen storage slot to the slideshow images. For each image the audio reaction can additionally be set to “Default”, “Off” or “Saved settings”.\n- An image newly set as background takes over audio reactive from the previous background image. The background itself is set up in “Canvas control” under “Audio-Reactive”.\nThe audio reactive settings of each image are saved in the project with “Save project file” and appear in the recording as they are shown on the canvas.",
+      "content": "How to use the settings of one image for another:\n1. Select the image you have set up.\n2. In the “Audio reactive (image)” window choose one of the slots 1 to 5 under “Storage slot” and click “Save”.\n3. Select the other image, choose the same storage slot and click “Apply”.\nThere are five storage slots. Saving again replaces only the chosen slot. “Apply” is only active for a slot that is in use. The settings are stored in the browser on your device, not on the server. The slots therefore apply only in this browser and are lost if you clear the site data.\nOther places that use these settings:\n- In the “Image slideshow”, “Apply Audio-Reactive Effects” transfers the settings of the chosen storage slot to the slideshow images. For each image the audio reaction can additionally be set to “Default”, “Off” or “Saved settings”.\n- An image newly set as background takes over audio reactive from the previous background image. The background color and its gradient are set up in “Canvas control” under “Audio-Reactive”.\nThe audio reactive settings of each image are saved in the project with “Save project file” and appear in the recording as they are shown on the canvas.",
       "facts": [],
       "provenance": [
         {
@@ -1757,19 +1752,14 @@
           "commit": "23b28a5366",
           "path": "src/lib/audioReactiveSlots.ts"
         }
-      ],
-      "approved": {
-        "hash": "d6b8d0d56b56b48f63e7011bfc7cbb29022c3a83218f27fc95e86e168cb2fb92",
-        "date": "2026-11-29",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "visualizer.fehler.bild-audio-probleme.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "fehler",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Audio-Reaktiv für Bilder: häufige Probleme und Lösungen",
       "keywords": [
         "audio-reaktiv",
@@ -1788,7 +1778,9 @@
         "hilfe",
         "verstärken",
         "speicherplatz",
-        "kein bild ausgewählt"
+        "kein bild ausgewählt",
+        "musik",
+        "bild reagiert nicht auf die musik"
       ],
       "public_url": "https://kodinitools.com/visualizer/app",
       "content": "- Das Bild reagiert nicht: Klicken Sie das Bild auf dem Canvas an, schalten Sie im Fenster „Audio-Reaktiv (Bild)“ den Schalter „Audio-Reaktiv“ ein und aktivieren Sie mindestens einen Effekt oder ein Preset. Die Reaktion ist nur sichtbar, während Audio läuft.\n- Der Balken „Audio-Pegel“ bewegt sich kaum: Wählen Sie eine andere „Audio-Quelle“, etwa „Lautstärke“ statt „Höhen“, oder erhöhen Sie den Regler „Verstärken“.\n- Die Reaktion ist zu schwach: Erhöhen Sie die „Intensität“ des Effekts, den Regler „Verstärken“ oder die „Beat-Verstärkung“.\n- Die Reaktion ist zu stark oder zu unruhig: Erhöhen Sie die „Glättung“, senken Sie die „Intensität“ oder schalten Sie Effekte wie Strobe und Farb-Strobe aus.\n- Einstellungen und Effekte sind nicht zu sehen: Sie erscheinen erst, wenn der Schalter „Audio-Reaktiv“ eingeschaltet ist.\n- Der Schalter springt zurück und es erscheint „Bitte wählen Sie zuerst ein Bild auf dem Canvas aus“: Klicken Sie zuerst ein Bild auf dem Canvas an.\n- „Speichern“ lässt sich nicht anklicken: Es ist kein Bild ausgewählt.\n- „Anwenden“ lässt sich nicht anklicken: Der gewählte Speicherplatz ist leer. Wählen Sie einen belegten Platz oder speichern Sie zuerst.\n- „Keine Audio-Einstellungen gespeichert“ in der Slideshow: Speichern Sie zuerst im Fenster „Audio-Reaktiv (Bild)“ mit „Speichern“.\n- Nach einem Preset sind die eigenen Effekte weg: „Kein Preset“ oder ein zweiter Klick auf das aktive Preset stellt sie wieder her.\n- Die Änderung trifft das falsche Bild: Die Einstellungen gelten immer für das gerade ausgewählte Bild.\nFür Texte gibt es ein eigenes Fenster „Audio-Reaktiv (Text)“.",
@@ -1830,19 +1822,14 @@
           "path": "src/lib/audio/audioReactiveConfig.ts",
           "lines": "330-455"
         }
-      ],
-      "approved": {
-        "hash": "d216ea20eeb7e518734f42099198955c7cd56ff5c9aa493a12a0d50a3064cdaa",
-        "date": "2026-11-29",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "visualizer.fehler.bild-audio-probleme.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "fehler",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Audio reactive for images: common problems and solutions",
       "keywords": [
         "audio reactive",
@@ -1861,7 +1848,9 @@
         "help",
         "amplify",
         "storage slot",
-        "no image selected"
+        "no image selected",
+        "music",
+        "image does not react to the music"
       ],
       "public_url": "https://kodinitools.com/visualizer/app?lang=en",
       "content": "- The image does not react: click the image on the canvas, switch on “Audio-Reactive” in the “Audio reactive (image)” window and activate at least one effect or a preset. The reaction is only visible while audio is playing.\n- The “Audio Level” bar hardly moves: choose another “Audio Source”, for example “Volume” instead of “Treble”, or raise the “Amplify” slider.\n- The reaction is too weak: raise the “Intensity” of the effect, the “Amplify” slider or the “Beat Boost”.\n- The reaction is too strong or too restless: raise the “Smoothing”, lower the “Intensity” or switch off effects such as Strobe and Color Strobe.\n- Settings and effects are not shown: they only appear once the “Audio-Reactive” switch is on.\n- The switch jumps back and “Please select an image on the canvas first” appears: click an image on the canvas first.\n- “Save” cannot be clicked: no image is selected.\n- “Apply” cannot be clicked: the chosen storage slot is empty. Choose a slot that is in use or save first.\n- “No audio settings saved” in the slideshow: first save with “Save” in the “Audio reactive (image)” window.\n- Your own effects are gone after a preset: “No preset” or a second click on the active preset restores them.\n- The change affects the wrong image: the settings always apply to the currently selected image.\nFor texts there is a separate window “Audio reactive (text)”.",
@@ -1903,12 +1892,7 @@
           "path": "src/lib/audio/audioReactiveConfig.ts",
           "lines": "330-455"
         }
-      ],
-      "approved": {
-        "hash": "a5dd58321eeb9cd3af300eff2cb8a52e72ae283db1d1a599c287525e1c22354d",
-        "date": "2026-11-29",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "visualizer.bedienung.text-audio-effekte.de",
@@ -2583,6 +2567,831 @@
         "date": "2026-11-29",
         "by": "kodini"
       }
+    },
+    {
+      "id": "visualizer.bedienung.hintergrund-audio-reaktiv.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Hintergrund auf die Musik reagieren lassen (Audio-Reaktiv für den Hintergrund)",
+      "keywords": [
+        "audio-reaktiv",
+        "audioreaktiv",
+        "hintergrund",
+        "hintergrundfarbe",
+        "gradient",
+        "canvas-steuerung",
+        "hintergrund reagiert",
+        "musik",
+        "bass",
+        "beat",
+        "takt",
+        "pulsieren",
+        "audio-quelle",
+        "glättung",
+        "verstärken"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app",
+      "content": "Die Hintergrundfarbe und ihr Farbverlauf können zur Musik reagieren.\n1. Öffnen Sie in der Player-Leiste die „Canvas-Steuerung“.\n2. Wählen Sie im Abschnitt „Hintergrundfarbe“ eine Farbe. Für einen Farbverlauf schalten Sie „Gradient aktivieren“ ein und wählen „Zweite Farbe“ und „Typ“: „Radial (vom Zentrum)“ oder „Linear (mit Winkel)“.\n3. Schalten Sie darunter im Bereich „Audio-Reaktiv“ den Schalter „Audio-Reaktiv“ ein. Der Balken „Audio-Pegel“ zeigt, wie stark das Signal gerade ist.\n4. Wählen Sie die „Audio-Quelle“: „Bass“, „Mitten“, „Höhen“, „Lautstärke“ oder eine Onset-Variante („Bass-Onset“, „Mitten-Onset“, „Höhen-Onset“, „Alle-Onset“), die auf Beats anspricht. Voreingestellt ist „Bass“.\n5. Klicken Sie auf ein Preset oder schalten Sie unter „Effekte“ einzelne Effekte ein.\n6. Starten Sie die Musik. Der Hintergrund reagiert nur, während Audio läuft.\nFeineinstellung:\n- „Glättung“ 0 bis 100 (Standard 50): niedrig reagiert schnell, hoch bewegt sich ruhiger.\n- „Verstärken“ 0 bis 2 (Standard 1): verstärkt oder dämpft die Reaktion.\n- „Übergang“: „Linear“, „Langsamer Start“, „Langsames Ende“, „Sanft (Start und Ende)“, „Federnd“, „Elastisch“ oder „Stoß“.\n- „Beat-Verstärkung“ 1 bis 3 (Standard 1 = aus): betont erkannte Beats.\n- „Phase“ 0 bis 360 Grad: verschiebt die Reaktion gegenüber anderen Elementen.\nDiese Einstellungen gelten für die Hintergrundfarbe und den Gradient. Liegt ein Bild als Hintergrund auf dem Canvas, stellen Sie dessen Reaktion im Fenster „Audio-Reaktiv (Bild)“ ein.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/components/canvas-control/background/BackgroundAudioReactive.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/components/canvas-control/BackgroundColorSection.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/components/canvas-control/background/BackgroundGradient.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/composables/bg/useBgAudioReactive.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/composables/useBgSettings.ts",
+          "lines": "255-365,512-548"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/lib/canvasManager/rendering/BackgroundRenderer.ts",
+          "lines": "233-260,341-432"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/lib/canvasManager/methods/backgroundSettingsMethods.ts",
+          "lines": "67-88"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "1479-1545"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/lib/i18n/en.ts",
+          "lines": "1475-1540"
+        }
+      ]
+    },
+    {
+      "id": "visualizer.bedienung.hintergrund-audio-reaktiv.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Make the background react to the music (audio reactive for the background)",
+      "keywords": [
+        "audio reactive",
+        "background",
+        "background color",
+        "gradient",
+        "canvas control",
+        "background reacts",
+        "music",
+        "bass",
+        "beat",
+        "rhythm",
+        "pulse",
+        "audio source",
+        "smoothing",
+        "amplify"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app?lang=en",
+      "content": "The background color and its gradient can react to the music.\n1. Open “Canvas control” in the player bar.\n2. In the section “Background Color” choose a color. For a gradient switch on “Enable gradient” and choose “Second Color” and “Type”: “Radial (from center)” or “Linear (with angle)”.\n3. Below that, in the area “Audio-Reactive”, switch on “Audio-Reactive”. The “Audio Level” bar shows how strong the signal currently is.\n4. Choose the “Audio Source”: “Bass”, “Mid”, “Treble”, “Volume” or an onset variant (“Bass Onset”, “Mid Onset”, “Treble Onset”, “All Onset”) that responds to beats. “Bass” is preselected.\n5. Click a preset, or switch on individual effects under “Effects”.\n6. Start the music. The background only reacts while audio is playing.\nFine-tuning:\n- “Smoothing” 0 to 100 (default 50): low reacts fast, high moves more calmly.\n- “Amplify” 0 to 2 (default 1): amplifies or dampens the reaction.\n- “Easing”: “Linear”, “Ease In”, “Ease Out”, “Ease In/Out”, “Bounce”, “Elastic” or “Punch”.\n- “Beat Boost” 1 to 3 (default 1 = off): emphasizes detected beats.\n- “Phase” 0 to 360 degrees: shifts the reaction relative to other elements.\nThese settings apply to the background color and the gradient. If an image is used as the background on the canvas, set its reaction in the “Audio reactive (image)” window.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/components/canvas-control/background/BackgroundAudioReactive.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/components/canvas-control/BackgroundColorSection.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/components/canvas-control/background/BackgroundGradient.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/composables/bg/useBgAudioReactive.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/composables/useBgSettings.ts",
+          "lines": "255-365,512-548"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/lib/canvasManager/rendering/BackgroundRenderer.ts",
+          "lines": "233-260,341-432"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/lib/canvasManager/methods/backgroundSettingsMethods.ts",
+          "lines": "67-88"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "1479-1545"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/lib/i18n/en.ts",
+          "lines": "1475-1540"
+        }
+      ]
+    },
+    {
+      "id": "visualizer.bedienung.hintergrund-audio-effekte.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Audio-Reaktiv für den Hintergrund: Effekte, Gradient-Effekte und Presets",
+      "keywords": [
+        "audio-reaktiv",
+        "hintergrund",
+        "hintergrundfarbe",
+        "effekte",
+        "gradient-effekte",
+        "gradient-puls",
+        "gradient-rotation",
+        "gradient",
+        "presets",
+        "helligkeit",
+        "strobe",
+        "pulse",
+        "glow",
+        "intensität"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app",
+      "content": "Im Bereich „Audio-Reaktiv“ der „Canvas-Steuerung“ stehen für die Hintergrundfarbe dieselben 32 Effekte bereit wie für Bilder:\n- „Farb-Effekte“: Farbton, Helligkeit, Sättigung, Kontrast, Graustufen, Sepia, Invertieren.\n- „Transform-Effekte“: Skalierung, Rotation, Verzerrung, Perspektive, Frequenz-Split.\n- „Bewegungs-Effekte“: Schütteln, Hüpfen, Schwingen, Orbit, Acht, Welle, Spirale, Schweben.\n- „Spezial-Effekte“: Leuchten, Rahmen, Unschärfe, Strobe, Chromatisch, Vignette-Puls.\n- „Rhythmus-Effekte“: Beat-Puls, Zoom-Punch, BPM-Puls, Beat-Flip, Farb-Strobe, Impuls-Shake.\nIst „Gradient aktivieren“ eingeschaltet, kommt die Gruppe „Gradient-Effekte“ dazu:\n- „Gradient-Puls“: Die Ausdehnung des Verlaufs wächst mit dem Pegel. Wirkt beim Typ „Radial (vom Zentrum)“.\n- „Gradient-Rotation“: Der Winkel des Verlaufs schwingt mit dem Pegel um bis zu 180 Grad hin und her. Wirkt beim Typ „Linear (mit Winkel)“.\nMehrere Effekte lassen sich gleichzeitig einschalten. Jeder Effekt hat eine eigene „Intensität“ von 0 bis 100 und eine eigene „Quelle“. Steht die Quelle auf „Global“, folgt der Effekt der oben gewählten „Audio-Quelle“.\nDie Presets schalten passende Effekte auf einmal ein. Sie stehen unter der Überschrift „Bild-Presets“ und gelten hier für den Hintergrund: Pulse, Dance, Shake, Glow, Strobe, Glitch und Rhythm. Ein zweiter Klick auf das aktive Preset oder „Kein Preset“ wählt es ab und stellt Ihre eigenen Effekte von vorher wieder her.\nTipp: Auf einer einfarbigen Fläche sieht man vor allem Farb- und Spezial-Effekte. Bewegung, Drehung und Skalierung werden erst mit einem Gradient sichtbar.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/components/canvas-control/background/BackgroundAudioReactive.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/components/canvas-control/BackgroundColorSection.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/components/canvas-control/background/BackgroundGradient.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/composables/bg/useBgAudioReactive.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/composables/useBgSettings.ts",
+          "lines": "255-365,512-548"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/lib/canvasManager/rendering/BackgroundRenderer.ts",
+          "lines": "233-260,341-432"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/lib/canvasManager/methods/backgroundSettingsMethods.ts",
+          "lines": "67-88"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "1479-1545"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/lib/i18n/en.ts",
+          "lines": "1475-1540"
+        }
+      ]
+    },
+    {
+      "id": "visualizer.bedienung.hintergrund-audio-effekte.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Audio reactive for the background: effects, gradient effects and presets",
+      "keywords": [
+        "audio reactive",
+        "background",
+        "background color",
+        "effects",
+        "gradient effects",
+        "gradient pulse",
+        "gradient rotation",
+        "gradient",
+        "presets",
+        "brightness",
+        "strobe",
+        "pulse",
+        "glow",
+        "intensity"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app?lang=en",
+      "content": "In the “Audio-Reactive” area of “Canvas control” the background color offers the same 32 effects as images:\n- “Color Effects”: Hue, Brightness, Saturation, Contrast, Grayscale, Sepia, Invert.\n- “Transform Effects”: Scale, Rotation, Skew, Perspective, Frequency Split.\n- “Movement Effects”: Shake, Bounce, Swing, Orbit, Figure 8, Wave, Spiral, Float.\n- “Special Effects”: Glow, Border, Blur, Strobe, Chromatic, Vignette Pulse.\n- “Rhythm Effects”: Beat Pulse, Zoom Punch, BPM Pulse, Beat Flip, Color Strobe, Impulse Shake.\nIf “Enable gradient” is switched on, the group “Gradient Effects” is added:\n- “Gradient Pulse”: the extent of the gradient grows with the level. Works with the type “Radial (from center)”.\n- “Gradient Rotation”: the angle of the gradient swings back and forth with the level by up to 180 degrees. Works with the type “Linear (with angle)”.\nSeveral effects can be switched on at the same time. Each effect has its own “Intensity” from 0 to 100 and its own “Source”. If the source is “Global”, the effect follows the “Audio Source” chosen above.\nThe presets switch on matching effects at once. They are listed under the heading “Image Presets” and apply to the background here: Pulse, Dance, Shake, Glow, Strobe, Glitch and Rhythm. A second click on the active preset, or “No preset”, deselects it and restores your own previous effects.\nTip: on a single-color area you mainly see color and special effects. Movement, rotation and scaling only become visible with a gradient.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/components/canvas-control/background/BackgroundAudioReactive.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/components/canvas-control/BackgroundColorSection.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/components/canvas-control/background/BackgroundGradient.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/composables/bg/useBgAudioReactive.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/composables/useBgSettings.ts",
+          "lines": "255-365,512-548"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/lib/canvasManager/rendering/BackgroundRenderer.ts",
+          "lines": "233-260,341-432"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/lib/canvasManager/methods/backgroundSettingsMethods.ts",
+          "lines": "67-88"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "1479-1545"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/lib/i18n/en.ts",
+          "lines": "1475-1540"
+        }
+      ]
+    },
+    {
+      "id": "visualizer.bedienung.hintergrund-bild-audio-reaktiv.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Hintergrundbild: Audio-Reaktiv einstellen",
+      "keywords": [
+        "audio-reaktiv",
+        "hintergrund",
+        "hintergrundbild",
+        "als hintergrund",
+        "hintergrund ersetzen",
+        "workspace-hintergrund",
+        "kachel-hintergrund",
+        "kacheln"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app",
+      "content": "Ein Bild, das als Hintergrund gesetzt ist, hat eigene Audio-Reaktiv-Einstellungen. Sie stehen nicht in der „Canvas-Steuerung“, sondern im Fenster für Bilder.\n1. Setzen Sie ein Bild mit „Als Hintergrund“ als Hintergrund.\n2. Klicken Sie das Hintergrundbild auf dem Canvas an, damit es ausgewählt ist.\n3. Öffnen Sie in der Player-Leiste „Audio-Reaktiv (Bild)“, schalten Sie „Audio-Reaktiv“ ein und wählen Sie Effekte oder ein Preset. Es gelten alle Einstellungen und die fünf Speicherplätze wie bei jedem anderen Bild.\nHintergrund ersetzen: In der „Canvas-Steuerung“ erscheint unter „Hintergrundbild“ eine Vorschau. Ein Doppelklick darauf öffnet „Hintergrund ersetzen“. Das neue Bild übernimmt die Audio-Reaktiv-Einstellungen des bisherigen Hintergrundbildes.\nUnterschied zur Hintergrundfarbe: Der Bereich „Audio-Reaktiv“ unter „Hintergrundfarbe“ in der „Canvas-Steuerung“ steuert nur die Farbe und den Gradient. Solange ein Bild den Hintergrund füllt, ist die Farbe verdeckt und ihre Reaktion nicht zu sehen.\nIm „Kachel-Hintergrund“ hat jede Kachel eigene Audio-Reaktiv-Einstellungen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/components/canvas-control/background/BackgroundAudioReactive.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/components/canvas-control/BackgroundColorSection.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/components/canvas-control/background/BackgroundGradient.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/composables/bg/useBgAudioReactive.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/composables/useBgSettings.ts",
+          "lines": "255-365,512-548"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/lib/canvasManager/rendering/BackgroundRenderer.ts",
+          "lines": "233-260,341-432"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/lib/canvasManager/methods/backgroundSettingsMethods.ts",
+          "lines": "67-88"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "1479-1545"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/lib/i18n/en.ts",
+          "lines": "1475-1540"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/composables/useCanvasSetup.ts",
+          "lines": "225-250"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/components/canvas-control/background/BackgroundThumbnails.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/components/canvas-control/background/BackgroundReplaceModal.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/lib/canvasManager/methods/backgroundMethods.ts",
+          "lines": "141-156"
+        }
+      ]
+    },
+    {
+      "id": "visualizer.bedienung.hintergrund-bild-audio-reaktiv.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Background image: setting up audio reactive",
+      "keywords": [
+        "audio reactive",
+        "background",
+        "background image",
+        "as background",
+        "replace background",
+        "workspace background",
+        "tile background",
+        "tiles"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app?lang=en",
+      "content": "An image that is set as the background has its own audio reactive settings. They are not found in “Canvas control” but in the window for images.\n1. Set an image as the background with “As Background”.\n2. Click the background image on the canvas so that it is selected.\n3. Open “Audio reactive (image)” in the player bar, switch on “Audio-Reactive” and choose effects or a preset. All settings and the five storage slots work as for any other image.\nReplacing the background: in “Canvas control” a preview appears under “Background Image”. A double-click on it opens “Replace Background”. The new image takes over the audio reactive settings of the previous background image.\nDifference to the background color: the “Audio-Reactive” area under “Background Color” in “Canvas control” only controls the color and the gradient. As long as an image fills the background, the color is covered and its reaction cannot be seen.\nIn the “Tile Background” each tile has its own audio reactive settings.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/components/canvas-control/background/BackgroundAudioReactive.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/components/canvas-control/BackgroundColorSection.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/components/canvas-control/background/BackgroundGradient.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/composables/bg/useBgAudioReactive.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/composables/useBgSettings.ts",
+          "lines": "255-365,512-548"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/lib/canvasManager/rendering/BackgroundRenderer.ts",
+          "lines": "233-260,341-432"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/lib/canvasManager/methods/backgroundSettingsMethods.ts",
+          "lines": "67-88"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "1479-1545"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/lib/i18n/en.ts",
+          "lines": "1475-1540"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/composables/useCanvasSetup.ts",
+          "lines": "225-250"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/components/canvas-control/background/BackgroundThumbnails.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/components/canvas-control/background/BackgroundReplaceModal.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/lib/canvasManager/methods/backgroundMethods.ts",
+          "lines": "141-156"
+        }
+      ]
+    },
+    {
+      "id": "visualizer.bedienung.hintergrund-audio-speichern.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Audio-Reaktiv-Einstellungen des Hintergrunds speichern und wiederverwenden",
+      "keywords": [
+        "audio-reaktiv",
+        "hintergrund",
+        "hintergrundfarbe",
+        "speichern",
+        "anwenden",
+        "canvas-presets",
+        "canvas als preset speichern",
+        "preset",
+        "beat-marker",
+        "projekt",
+        "gespeichert",
+        "einstellungen",
+        "rückgängig"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app",
+      "content": "Es gibt mehrere Wege, die Audio-Reaktiv-Einstellungen der Hintergrundfarbe zu sichern.\nSpeichern und Anwenden:\n- „Speichern“ im Bereich „Audio-Reaktiv“ der „Canvas-Steuerung“ merkt sich die aktuellen Einstellungen.\n- „Anwenden“ holt sie später zurück. Der Knopf ist erst aktiv, wenn etwas gespeichert wurde.\nFür den Hintergrund gibt es einen Speicherplatz: Ein erneutes „Speichern“ ersetzt die vorherigen Einstellungen. Gespeichert wird im Browser auf Ihrem Gerät, nicht auf dem Server. Der Speicherplatz gilt daher nur in diesem Browser und geht verloren, wenn Sie die Websitedaten löschen. Er ist getrennt von den Speicherplätzen für Bilder und Texte.\nCanvas-Presets: „Canvas als Preset speichern“ in der „Canvas-Steuerung“ sichert Hintergrundfarbe, Deckkraft, Gradient und die Audio-Reaktiv-Einstellungen des Hintergrunds gemeinsam. „Laden“ unter „Gespeicherte Presets“ stellt alles wieder her.\nBeat-Marker: Ein Beat-Marker kann den Hintergrund erfassen. Dazu gehören Farbe, Gradient, Hintergrundbild oder Hintergrundvideo und die Audio-Reaktiv-Einstellungen.\nProjekt: „Projekt-Datei speichern“ sichert die Einstellungen des Hintergrunds mit. In der Aufnahme erscheint der Hintergrund so, wie er auf dem Canvas zu sehen ist.\nÄnderungen am Hintergrund lassen sich mit Strg+Z rückgängig machen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/components/canvas-control/background/BackgroundAudioReactive.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/components/canvas-control/BackgroundColorSection.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/components/canvas-control/background/BackgroundGradient.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/composables/bg/useBgAudioReactive.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/composables/useBgSettings.ts",
+          "lines": "255-365,512-548"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/lib/canvasManager/rendering/BackgroundRenderer.ts",
+          "lines": "233-260,341-432"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/lib/canvasManager/methods/backgroundSettingsMethods.ts",
+          "lines": "67-88"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "1479-1545"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/lib/i18n/en.ts",
+          "lines": "1475-1540"
+        }
+      ]
+    },
+    {
+      "id": "visualizer.bedienung.hintergrund-audio-speichern.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Save and reuse the audio reactive settings of the background",
+      "keywords": [
+        "audio reactive",
+        "background",
+        "background color",
+        "save",
+        "apply",
+        "canvas presets",
+        "save canvas as preset",
+        "preset",
+        "beat marker",
+        "project",
+        "saved",
+        "settings",
+        "undo"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app?lang=en",
+      "content": "There are several ways to keep the audio reactive settings of the background color.\nSave and apply:\n- “Save” in the “Audio-Reactive” area of “Canvas control” remembers the current settings.\n- “Apply” brings them back later. The button is only active once something has been saved.\nThe background has one storage slot: saving again replaces the previous settings. They are stored in the browser on your device, not on the server. The slot therefore applies only in this browser and is lost if you clear the site data. It is separate from the storage slots for images and texts.\nCanvas presets: “Save canvas as preset” in “Canvas control” saves background color, opacity, gradient and the audio reactive settings of the background together. “Load” under “Saved Presets” restores everything.\nBeat markers: a beat marker can capture the background. This includes color, gradient, background image or background video and the audio reactive settings.\nProject: “Save project file” also saves the background settings. In the recording the background appears as it is shown on the canvas.\nChanges to the background can be undone with Ctrl+Z.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/components/canvas-control/background/BackgroundAudioReactive.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/components/canvas-control/BackgroundColorSection.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/components/canvas-control/background/BackgroundGradient.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/composables/bg/useBgAudioReactive.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/composables/useBgSettings.ts",
+          "lines": "255-365,512-548"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/lib/canvasManager/rendering/BackgroundRenderer.ts",
+          "lines": "233-260,341-432"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/lib/canvasManager/methods/backgroundSettingsMethods.ts",
+          "lines": "67-88"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "1479-1545"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/lib/i18n/en.ts",
+          "lines": "1475-1540"
+        }
+      ]
+    },
+    {
+      "id": "visualizer.fehler.hintergrund-audio-probleme.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "Audio-Reaktiv für den Hintergrund: häufige Probleme und Lösungen",
+      "keywords": [
+        "audio-reaktiv",
+        "hintergrund",
+        "hintergrundfarbe",
+        "hintergrund reagiert nicht",
+        "bewegt sich nicht",
+        "funktioniert nicht",
+        "gradient-effekte fehlen",
+        "gradient-puls",
+        "gradient-rotation",
+        "anwenden grau",
+        "zu stark",
+        "zu schwach",
+        "flackert",
+        "problem",
+        "fehler",
+        "hilfe"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app",
+      "content": "- Der Hintergrund reagiert nicht: Schalten Sie in der „Canvas-Steuerung“ unter „Hintergrundfarbe“ den Schalter „Audio-Reaktiv“ ein und aktivieren Sie mindestens einen Effekt oder ein Preset. Die Reaktion ist nur sichtbar, während Audio läuft.\n- Es liegt ein Bild als Hintergrund auf dem Canvas: Dann ist die Hintergrundfarbe verdeckt. Klicken Sie das Hintergrundbild an und stellen Sie die Reaktion im Fenster „Audio-Reaktiv (Bild)“ ein.\n- Die Gruppe „Gradient-Effekte“ fehlt: Sie erscheint nur, wenn „Gradient aktivieren“ eingeschaltet ist.\n- „Gradient-Puls“ zeigt keine Wirkung: Der Effekt wirkt beim Typ „Radial (vom Zentrum)“.\n- „Gradient-Rotation“ zeigt keine Wirkung: Der Effekt wirkt beim Typ „Linear (mit Winkel)“.\n- Bewegung, Drehung oder Skalierung sind nicht zu sehen: Auf einer einfarbigen Fläche fallen sie nicht auf. Schalten Sie einen Gradient ein oder nutzen Sie Farb-Effekte wie Farbton und Helligkeit.\n- Der Balken „Audio-Pegel“ bewegt sich kaum: Wählen Sie eine andere „Audio-Quelle“, etwa „Lautstärke“ statt „Höhen“, oder erhöhen Sie den Regler „Verstärken“.\n- Die Reaktion ist zu schwach: Erhöhen Sie die „Intensität“ des Effekts, den Regler „Verstärken“ oder die „Beat-Verstärkung“.\n- Die Reaktion ist zu stark oder zu unruhig: Erhöhen Sie die „Glättung“, senken Sie die „Intensität“ oder schalten Sie Strobe und Farb-Strobe aus.\n- Einstellungen und Effekte sind nicht zu sehen: Sie erscheinen erst, wenn der Schalter „Audio-Reaktiv“ eingeschaltet ist.\n- „Anwenden“ lässt sich nicht anklicken: Es wurden noch keine Einstellungen gespeichert. Klicken Sie zuerst auf „Speichern“.\n- Nach einem Preset sind die eigenen Effekte weg: „Kein Preset“ oder ein zweiter Klick auf das aktive Preset stellt sie wieder her.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/components/canvas-control/background/BackgroundAudioReactive.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/components/canvas-control/BackgroundColorSection.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/components/canvas-control/background/BackgroundGradient.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/composables/bg/useBgAudioReactive.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/composables/useBgSettings.ts",
+          "lines": "255-365,512-548"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/lib/canvasManager/rendering/BackgroundRenderer.ts",
+          "lines": "233-260,341-432"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/lib/canvasManager/methods/backgroundSettingsMethods.ts",
+          "lines": "67-88"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "1479-1545"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/lib/i18n/en.ts",
+          "lines": "1475-1540"
+        }
+      ]
+    },
+    {
+      "id": "visualizer.fehler.hintergrund-audio-probleme.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "Audio reactive for the background: common problems and solutions",
+      "keywords": [
+        "audio reactive",
+        "background",
+        "background color",
+        "background does not react",
+        "not moving",
+        "not working",
+        "gradient effects missing",
+        "gradient pulse",
+        "gradient rotation",
+        "apply greyed out",
+        "too strong",
+        "too weak",
+        "flicker",
+        "problem",
+        "error",
+        "help"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app?lang=en",
+      "content": "- The background does not react: in “Canvas control” under “Background Color” switch on “Audio-Reactive” and activate at least one effect or a preset. The reaction is only visible while audio is playing.\n- An image is used as the background on the canvas: then the background color is covered. Click the background image and set the reaction in the “Audio reactive (image)” window.\n- The group “Gradient Effects” is missing: it only appears if “Enable gradient” is switched on.\n- “Gradient Pulse” has no effect: the effect works with the type “Radial (from center)”.\n- “Gradient Rotation” has no effect: the effect works with the type “Linear (with angle)”.\n- Movement, rotation or scaling cannot be seen: on a single-color area they do not stand out. Switch on a gradient or use color effects such as Hue and Brightness.\n- The “Audio Level” bar hardly moves: choose another “Audio Source”, for example “Volume” instead of “Treble”, or raise the “Amplify” slider.\n- The reaction is too weak: raise the “Intensity” of the effect, the “Amplify” slider or the “Beat Boost”.\n- The reaction is too strong or too restless: raise the “Smoothing”, lower the “Intensity” or switch off Strobe and Color Strobe.\n- Settings and effects are not shown: they only appear once the “Audio-Reactive” switch is on.\n- “Apply” cannot be clicked: no settings have been saved yet. Click “Save” first.\n- Your own effects are gone after a preset: “No preset” or a second click on the active preset restores them.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/components/canvas-control/background/BackgroundAudioReactive.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/components/canvas-control/BackgroundColorSection.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/components/canvas-control/background/BackgroundGradient.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/composables/bg/useBgAudioReactive.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/composables/useBgSettings.ts",
+          "lines": "255-365,512-548"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/lib/canvasManager/rendering/BackgroundRenderer.ts",
+          "lines": "233-260,341-432"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/lib/canvasManager/methods/backgroundSettingsMethods.ts",
+          "lines": "67-88"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "1479-1545"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0abdec",
+          "path": "src/lib/i18n/en.ts",
+          "lines": "1475-1540"
+        }
+      ]
     }
   ]
 }
