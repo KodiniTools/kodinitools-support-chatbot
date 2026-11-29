@@ -148,6 +148,17 @@
     { "q": "Warum wird nur ein Effekt übernommen?", "lang": "de", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.fehler.text-animation-probleme.de" },
     { "q": "How do I add text with an animation?", "lang": "en", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.anleitung.text-mit-animation.en" },
     { "q": "Can I combine several text animations?", "lang": "en", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.anleitung.text-mit-animation.en" },
-    { "q": "The text animation is already over when I press play", "lang": "en", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.fehler.text-animation-probleme.en" }
+    { "q": "The text animation is already over when I press play", "lang": "en", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.fehler.text-animation-probleme.en" },
+    { "q": "Wie lege ich mehrere Visualizer übereinander?", "lang": "de", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.ueberblick.multi-layer.de" },
+    { "q": "Wie füge ich einen Layer hinzu?", "lang": "de", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.anleitung.multi-layer-ebenen.de" },
+    { "q": "Was macht der Mischmodus bei Ebenen?", "lang": "de", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.multi-layer-einstellungen.de" },
+    { "q": "Wie speichere ich ein Layer-Preset?", "lang": "de", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.layer-presets.de" },
+    { "q": "Bloom und Nachzieheffekt für einen Layer", "lang": "de", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.multi-layer-effekte.de" },
+    { "q": "Meine Ebenen sind nach Auswahl eines Visualizers weg", "lang": "de", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.fehler.multi-layer-probleme.de" },
+    { "q": "Was ist der Multi-Layer-Modus?", "lang": "de", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.ueberblick.multi-layer.de" },
+    { "q": "How do I stack several visualizers as layers?", "lang": "en", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.ueberblick.multi-layer.en" },
+    { "q": "How do I save a layer preset?", "lang": "en", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.layer-presets.en" },
+    { "q": "What does the blend mode of a layer do?", "lang": "en", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.multi-layer-einstellungen.en" },
+    { "q": "My layers disappeared after choosing a visualizer", "lang": "en", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.fehler.multi-layer-probleme.en" }
   ]
 }
