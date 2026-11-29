@@ -6,7 +6,7 @@
       "tool_id": "collage-maker",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Aufbau des Editors der Fotocollage",
       "keywords": [
         "editor",
@@ -57,14 +57,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "3d7b44a0a4f0d6c6d9c2492cf3e3ebe04ed4df2da5d8b357258ce4b47a823555",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.oberflaeche.en",
       "tool_id": "collage-maker",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Layout of the Photo Collage editor",
       "keywords": [
         "editor",
@@ -116,14 +121,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "4efb4096f1bab4458a7bf77481ba467a033d7a760ef7d84da91716575b305e4b",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.bilder-hochladen.de",
       "tool_id": "collage-maker",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Bilder in die Fotocollage laden",
       "keywords": [
         "hochladen",
@@ -172,14 +182,19 @@
           "commit": "c7fd967e6c",
           "path": "src/composables/useImageImport.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "fdf8799df1476506f2758c4e29ed2598d896fe3823e092aa7d9977be6098556c",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.bilder-hochladen.en",
       "tool_id": "collage-maker",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Load images into the Photo Collage",
       "keywords": [
         "upload",
@@ -229,14 +244,19 @@
           "commit": "c7fd967e6c",
           "path": "src/composables/useImageImport.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "fba9378813e799694457b39aa1391591c179d3fc5623085b414f048aa63d6801",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.technik.bildformate.de",
       "tool_id": "collage-maker",
       "lang": "de",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Welche Bildformate und Dateigrößen nimmt die Fotocollage an?",
       "keywords": [
         "format",
@@ -290,14 +310,19 @@
           "commit": "c7fd967e6c",
           "path": "src/composables/useImageImport.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "6484fa1433f2868d5e36151e14c193c41039aa252b14768d88165797ceab7dac",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.technik.bildformate.en",
       "tool_id": "collage-maker",
       "lang": "en",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Which image formats and file sizes does the Photo Collage accept?",
       "keywords": [
         "format",
@@ -351,14 +376,19 @@
           "commit": "c7fd967e6c",
           "path": "src/composables/useImageImport.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "968d05acae24fddfe969c896263763ea50764bf3451ce7fbbbfba11d5f166cb1",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.technik.originalaufloesung.de",
       "tool_id": "collage-maker",
       "lang": "de",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Verkleinert die Fotocollage meine Bilder? (Originalauflösung beibehalten)",
       "keywords": [
         "originalauflösung",
@@ -411,14 +441,19 @@
           "commit": "c7fd967e6c",
           "path": "src/composables/useImageImport.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "e024a68835925399c63e12960663b660d79ea0116f9f481f87f61bacfa72a5b9",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.technik.originalaufloesung.en",
       "tool_id": "collage-maker",
       "lang": "en",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Does the Photo Collage shrink my images? (Keep original resolution)",
       "keywords": [
         "original resolution",
@@ -471,14 +506,19 @@
           "commit": "c7fd967e6c",
           "path": "src/composables/useImageImport.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "7b58942abb2fcfb713b39330ce567164f24dcf386f329b959d8da0756caa2e5f",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.zwischenablage.de",
       "tool_id": "collage-maker",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Ein Bild aus der Zwischenablage in die Fotocollage einfügen",
       "keywords": [
         "zwischenablage",
@@ -521,14 +561,19 @@
           "commit": "c7fd967e6c",
           "path": "src/composables/useImageImport.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "8c2a96885a9bb9d62faa218b774103f69651cd5a293f709484492a24de7641bb",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.zwischenablage.en",
       "tool_id": "collage-maker",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Paste an image from the clipboard into the Photo Collage",
       "keywords": [
         "clipboard",
@@ -570,14 +615,19 @@
           "commit": "c7fd967e6c",
           "path": "src/composables/useImageImport.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "6ae1aa279e08aa196b8dce1e81f4f3faf7e0f2339048f7cf027eab008f841dde",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.galerie.de",
       "tool_id": "collage-maker",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Die Galerie „Bilder“ in der Fotocollage nutzen",
       "keywords": [
         "galerie",
@@ -640,14 +690,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "528d1fad02016fc112611ad322377606f77ecbb810f3fbd850507921a8a5546d",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.galerie.en",
       "tool_id": "collage-maker",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Use the “Images” gallery in the Photo Collage",
       "keywords": [
         "gallery",
@@ -710,14 +765,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "429ab93635a1870f96b0ae3e5e449eca28d716a090e130abbc7677114c5c7aea",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.galerie-loeschen.de",
       "tool_id": "collage-maker",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Bilder aus der Galerie der Fotocollage löschen",
       "keywords": [
         "galerie löschen",
@@ -760,14 +820,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "c3340b98572f469f5459c506251e5864ca349e386e2733888dcb057ca2a75cae",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.galerie-loeschen.en",
       "tool_id": "collage-maker",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Delete images from the Photo Collage gallery",
       "keywords": [
         "delete from gallery",
@@ -810,14 +875,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "038465e00f13a863b2fb27a3f52969c45d177435b7e74618ccbf98dcf6f92689",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.bildvorschau.de",
       "tool_id": "collage-maker",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Ein Bild der Fotocollage vergrößert ansehen",
       "keywords": [
         "vorschau",
@@ -861,14 +931,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "cd7d572d01a6b0f4e51ce9318f241ccbd6025f098d1d9af44ddd6b6ee0ac4441",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.bildvorschau.en",
       "tool_id": "collage-maker",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "View a Photo Collage image enlarged",
       "keywords": [
         "preview",
@@ -912,14 +987,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "32367f54c69cf0a45d56557f9a9878fdc9597a3f4d72af5f8e3bb0cef11f32c7",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.layouts.de",
       "tool_id": "collage-maker",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Welche Layouts hat die Fotocollage und wie wähle ich eines?",
       "keywords": [
         "layout",
@@ -981,14 +1061,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "0b2424b5672d1cc3fc4e76870eaeeebacee4e1eb080e4d22bd3ee6bfe6164dc2",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.layouts.en",
       "tool_id": "collage-maker",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Which layouts does the Photo Collage have and how do I choose one?",
       "keywords": [
         "layout",
@@ -1046,14 +1131,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "66d762433e84284216f741e3f3db4a85876be30027bd183f26ee12d8aa412566",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.layout-bildanzahl.de",
       "tool_id": "collage-maker",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Wie viele Bilder passen in ein Layout der Fotocollage?",
       "keywords": [
         "wie viele bilder",
@@ -1087,14 +1177,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "feb729639f8081a26059d5351c8ec1c0dbbe61fb7e417f18799f7aff181e5436",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.layout-bildanzahl.en",
       "tool_id": "collage-maker",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "How many images fit into a Photo Collage layout?",
       "keywords": [
         "how many images",
@@ -1128,14 +1223,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "0529dde502bcdcd484096b39a58d538771185041fad3177ed9fc03fdc0bde692",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.layout-manuell.de",
       "tool_id": "collage-maker",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Warum springen meine Bilder in der Fotocollage zurück an ihren Platz?",
       "keywords": [
         "springen zurück",
@@ -1181,14 +1281,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "1e58267b853009d7f31501e76a23a19e66909d31a74360d0579be7b81a9a88c8",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.layout-manuell.en",
       "tool_id": "collage-maker",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Why do my images jump back into place in the Photo Collage?",
       "keywords": [
         "jump back",
@@ -1234,14 +1339,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "35dc3d1b799c15190e9a591f87d6206b37124c62b34e4d87832f4707a4805e1a",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.auswaehlen.de",
       "tool_id": "collage-maker",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Bilder in der Fotocollage auswählen, auch mehrere",
       "keywords": [
         "auswählen",
@@ -1297,14 +1407,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "bb24b9cf9cbe116aa13f91858b892bc352f99ed94a35589b83e2f3c0f48e593b",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.auswaehlen.en",
       "tool_id": "collage-maker",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Select images in the Photo Collage, including several",
       "keywords": [
         "select",
@@ -1358,14 +1473,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "f41837a8dacf9f03bc322e407663ba92776fc24b80036a5fa961da751a92828e",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.verschieben-skalieren.de",
       "tool_id": "collage-maker",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Bilder in der Fotocollage verschieben und skalieren",
       "keywords": [
         "verschieben",
@@ -1429,14 +1549,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "5f7f8d3e689d227e2dbe2657afd2f9eac9d4351f254146a73be3ffd8cff78361",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.verschieben-skalieren.en",
       "tool_id": "collage-maker",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Move and resize images in the Photo Collage",
       "keywords": [
         "move",
@@ -1500,14 +1625,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "9576079b727e97ff42ee6000c069cd1ee0d86c6bbfb2d23004644432900bd6ab",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.drehen.de",
       "tool_id": "collage-maker",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Ein Bild in der Fotocollage drehen",
       "keywords": [
         "drehen",
@@ -1558,14 +1688,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "15f2179c80a7d1a3656e7ce03b031e4862b95b81e31e094128626a159cfa4102",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.drehen.en",
       "tool_id": "collage-maker",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Rotate an image in the Photo Collage",
       "keywords": [
         "rotate",
@@ -1615,14 +1750,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "30700cecad51aeca51525501af8009f01268be18ba1d851b4479182556f8ffb7",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.schnellaktionen.de",
       "tool_id": "collage-maker",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Schnellaktionen und das rote ✕ auf den Bildern der Fotocollage",
       "keywords": [
         "rotes x",
@@ -1673,14 +1813,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "69b6b9109b530ad9367469d7aa566573a784f25934ac3985691d2bfde69d0702",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.schnellaktionen.en",
       "tool_id": "collage-maker",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Quick actions and the red ✕ on Photo Collage images",
       "keywords": [
         "red x",
@@ -1731,14 +1876,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "01f7fea681b0dd33e105e3ca18952ea72fc0c35ef8338a5f53ab8e20d9059263",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.ebenen.de",
       "tool_id": "collage-maker",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Ebenen in der Fotocollage: Bild nach vorne oder hinten bringen",
       "keywords": [
         "ebene",
@@ -1798,14 +1948,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "03530d8174ce0eeb02ca73ea5f57ffc0b49f063f1f735f6a1dd66419f41231f9",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.ebenen.en",
       "tool_id": "collage-maker",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Layers in the Photo Collage: bring an image to the front or back",
       "keywords": [
         "layer",
@@ -1864,14 +2019,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "f978c9d39b8588cbcfc5b44dc0053a3253efd49f846c48f58a65a8fb2b392907",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.ausrichten-verteilen.de",
       "tool_id": "collage-maker",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Bilder in der Fotocollage ausrichten und gleichmäßig verteilen",
       "keywords": [
         "ausrichten",
@@ -1913,14 +2073,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "ab6efdf5808c25fc39fb07f4e4fc630dd3b82b8774e819a6cfe73bca409d31ac",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.ausrichten-verteilen.en",
       "tool_id": "collage-maker",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Align and distribute images evenly in the Photo Collage",
       "keywords": [
         "align",
@@ -1959,14 +2124,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "034e0f5640d5416ca8ca7732674facb530d7498e5778231c78c12345b667ce9d",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.duplizieren.de",
       "tool_id": "collage-maker",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Ein Bild in der Fotocollage duplizieren",
       "keywords": [
         "duplizieren",
@@ -2004,14 +2174,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "4db1e10bfd9b88d525a0c923069a33994065416a4d9d15730f13219966cf783f",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.duplizieren.en",
       "tool_id": "collage-maker",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Duplicate an image in the Photo Collage",
       "keywords": [
         "duplicate",
@@ -2049,14 +2224,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "5ce3d02ea38ef9f4c1f7e27b99fdd3b2b67ce1da5004f938359ba413ba3a8e2f",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.bildfilter.de",
       "tool_id": "collage-maker",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Helligkeit, Kontrast und weitere Bildfilter in der Fotocollage",
       "keywords": [
         "helligkeit",
@@ -2107,14 +2287,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "11e8e25b487fd29d59daa81221658aa90543993ea5df9379e6b824824a48811f",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.bildfilter.en",
       "tool_id": "collage-maker",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Brightness, contrast and other image filters in the Photo Collage",
       "keywords": [
         "brightness",
@@ -2162,14 +2347,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "d73f0e4723f896a399c462e303026333b804d4e8a4112529a0ceb64dfb55f0d6",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.deckkraft-ecken.de",
       "tool_id": "collage-maker",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Deckkraft und runde Ecken eines Bildes in der Fotocollage",
       "keywords": [
         "deckkraft",
@@ -2203,14 +2393,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "afd9f46c3f8903990dff13ec2b6c342334a8c12191117333e5dcd8765ba1283d",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.deckkraft-ecken.en",
       "tool_id": "collage-maker",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Opacity and rounded corners of an image in the Photo Collage",
       "keywords": [
         "opacity",
@@ -2245,14 +2440,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "c88ac8e2e21957a0a20e40203b28b0b57c7303507b2283ae47110aa497822736",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.bildrand-schatten.de",
       "tool_id": "collage-maker",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Rahmen und Schatten für einzelne Bilder der Fotocollage",
       "keywords": [
         "bildrand",
@@ -2301,14 +2501,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "e3d97ca8b83b3c97f9319c055110f3dc8add8eb3a00a832bb3329672d2407e07",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.bildrand-schatten.en",
       "tool_id": "collage-maker",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Border and shadow for individual Photo Collage images",
       "keywords": [
         "image border",
@@ -2355,14 +2560,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "dfb83f0caf6c9d0c2783537272e17feb35a855d05bc57b30bc50ad82cc865745",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.effekte.de",
       "tool_id": "collage-maker",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Effekte in der Fotocollage: Vintage, Schwarz-Weiß, Kreis und mehr",
       "keywords": [
         "effekte",
@@ -2408,14 +2618,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "8e7ff8584b7f48c3baf6bc387af6c59ebc0ed7497f1006057d0e2468eb59a018",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.effekte.en",
       "tool_id": "collage-maker",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Effects in the Photo Collage: Vintage, Black & White, Circle and more",
       "keywords": [
         "effects",
@@ -2461,14 +2676,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "9b466ff550784bebc1bffdb3ef1012e01c3ac5905cf71c2f89b7cfaa8f6f5059",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.rahmen-vorlagen.de",
       "tool_id": "collage-maker",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Bildrahmen Vorlagen der Fotocollage (Polaroid, Gold und mehr)",
       "keywords": [
         "bildrahmen vorlagen",
@@ -2513,14 +2733,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "ce6570c8d3e5d7f84cd8cdf28ab971e7369cbf1cb2ff6b947f2762a0fb0e963f",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.rahmen-vorlagen.en",
       "tool_id": "collage-maker",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Frame Templates in the Photo Collage (Polaroid, Gold and more)",
       "keywords": [
         "frame templates",
@@ -2566,14 +2791,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "d6c1ca9865fa705136cfd1e0eee924e81cd7be1868cdd24732f96ac34d2358b0",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.spiegeln-neigen.de",
       "tool_id": "collage-maker",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Ein Bild in der Fotocollage spiegeln oder neigen",
       "keywords": [
         "spiegeln",
@@ -2614,14 +2844,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "b3712c56cab3afc7c085717d82e59bd607084f920b84b27a22ad07866a769cb9",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.spiegeln-neigen.en",
       "tool_id": "collage-maker",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Flip or skew an image in the Photo Collage",
       "keywords": [
         "flip",
@@ -2661,14 +2896,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "106f3e809391abcec7d26da05fd747351e94921823a621d14723aea5ff542cea",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.zuschneiden.de",
       "tool_id": "collage-maker",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Ein Bild in der Fotocollage zuschneiden",
       "keywords": [
         "zuschneiden",
@@ -2715,14 +2955,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "3ca8b2dde65fae6a4df291c71872c8c2d69d0853cf5f00197ac2666e79b5f384",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.zuschneiden.en",
       "tool_id": "collage-maker",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Crop an image in the Photo Collage",
       "keywords": [
         "crop",
@@ -2771,14 +3016,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "7dfc7a9150329bd7305125108b2a3071408a5c8ceb527672250b8c914ed6ccae",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.verzerren.de",
       "tool_id": "collage-maker",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Ein Bild in der Fotocollage frei verzerren",
       "keywords": [
         "verzerren",
@@ -2831,14 +3081,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "c9ea12b5e061f0207873b933922f733f873e3b309e6bfb19eb4a4c5f021117e5",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.verzerren.en",
       "tool_id": "collage-maker",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Freely distort an image in the Photo Collage",
       "keywords": [
         "distort",
@@ -2890,14 +3145,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "b93bbe495d82380b4b5adce811ade249c71f9a304846ba7b6d4f1776d4813cca",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.zuruecksetzen-loeschen.de",
       "tool_id": "collage-maker",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Bearbeitungen eines Bildes zurücksetzen oder das Bild löschen (Fotocollage)",
       "keywords": [
         "änderungen zurücksetzen",
@@ -2938,14 +3198,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "69e337ed79ce97fe831d4a7e2a42d3f960b73df7b0b0e68421a110a254c9d04b",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.zuruecksetzen-loeschen.en",
       "tool_id": "collage-maker",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Reset an image’s edits or delete the image (Photo Collage)",
       "keywords": [
         "reset changes",
@@ -2987,14 +3252,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "38b66813b8b7e09a06904c984564d42ca0c7ba372d797d8ce42614d9adb29da9",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.text-hinzufuegen.de",
       "tool_id": "collage-maker",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Text zur Fotocollage hinzufügen und bearbeiten",
       "keywords": [
         "text hinzufügen",
@@ -3049,14 +3319,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "7e5dff0610df9aa342456b60a8d1bff26a463ae8e8123db6a4406f1a7d65cc64",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.text-hinzufuegen.en",
       "tool_id": "collage-maker",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Add and edit text in the Photo Collage",
       "keywords": [
         "add text",
@@ -3111,14 +3386,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "63a53d7d8331021af66599c06dbed8b1e9a7744813eaf3565d86c4e6cb946d1c",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.text-gestalten.de",
       "tool_id": "collage-maker",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Schriftart, Größe, Farbe, Schatten und Umrandung von Text (Fotocollage)",
       "keywords": [
         "schriftart",
@@ -3181,14 +3461,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "baa5fced4cde1777e33d2ca89cd48268f0b9bf479db985d8361aed09850a42e4",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.text-gestalten.en",
       "tool_id": "collage-maker",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Font, size, colour, shadow and stroke of text (Photo Collage)",
       "keywords": [
         "font family",
@@ -3251,14 +3536,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "b7f10cc4209adb3345c74df6016e97576a005856c6e2e1205e11cd9fa4665534",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.text-ebenen-loeschen.de",
       "tool_id": "collage-maker",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Text in der Fotocollage drehen, nach vorne holen oder löschen",
       "keywords": [
         "text löschen",
@@ -3307,14 +3597,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "e4cc9d5ac560612197c37e195ad82d7478ed035b94b9eada43303193089e05f0",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.text-ebenen-loeschen.en",
       "tool_id": "collage-maker",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Rotate text, bring it forward or delete it (Photo Collage)",
       "keywords": [
         "delete text",
@@ -3363,14 +3658,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "b09467eef6a3dbc6a9768086f5090bf83c25ccf25f225009565b660ae62495c7",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.leinwand-groesse.de",
       "tool_id": "collage-maker",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Leinwandgröße der Fotocollage ändern",
       "keywords": [
         "leinwandgröße",
@@ -3418,14 +3718,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "6c58b1920f49eaf93e6620354a799cd5b76317e48adb78c95edaadce335713ce",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.leinwand-groesse.en",
       "tool_id": "collage-maker",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Change the canvas size of the Photo Collage",
       "keywords": [
         "canvas size",
@@ -3475,14 +3780,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "1707affcf1d7dfd33d66ea105bee20dcea1d20c6ac7fab31f35c6ed247e5f76f",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.leinwand-formate.de",
       "tool_id": "collage-maker",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Fertige Formate für Instagram, Facebook und YouTube in der Fotocollage",
       "keywords": [
         "instagram",
@@ -3527,14 +3837,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "a880432a7ba4f5807f67a8206bc1b513e6db54bb239ebc2316f1abdf8e47eaaf",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.leinwand-formate.en",
       "tool_id": "collage-maker",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Ready-made sizes for Instagram, Facebook and YouTube in the Photo Collage",
       "keywords": [
         "instagram",
@@ -3577,14 +3892,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "7fa6f8aa5c5131d974cd203049d336f8390ae1a9d522c0f111d62c138d21b8dc",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.hintergrund.de",
       "tool_id": "collage-maker",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Hintergrundfarbe oder Hintergrundbild der Fotocollage festlegen",
       "keywords": [
         "hintergrund",
@@ -3644,14 +3964,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "79a0399c07ccde192184459a1b7f81dc6f65fa3face8d070919e1b56f02cd0bc",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.hintergrund.en",
       "tool_id": "collage-maker",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Set the background colour or background image of the Photo Collage",
       "keywords": [
         "background",
@@ -3712,14 +4037,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "902820ecfe2ce7128033d6678d3e5c068da2879eecb02bdd57860b33719014c3",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.leinwand-rahmen-ecken.de",
       "tool_id": "collage-maker",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Rahmen und runde Ecken für die ganze Fotocollage",
       "keywords": [
         "rahmen um collage",
@@ -3767,14 +4097,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "c851c8a0d9525dc2cd46f9d78662e2f7d18c0d4780e3d29aef52c8a2470ac681",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.leinwand-rahmen-ecken.en",
       "tool_id": "collage-maker",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Frame and rounded corners for the whole Photo Collage",
       "keywords": [
         "frame around collage",
@@ -3822,14 +4157,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "266de79a0e5e82f3a2929a3c61bb789ddf8043be1b95e82a7a5080036385749f",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.zoom-ansicht.de",
       "tool_id": "collage-maker",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Zoomen und die Ansicht der Fotocollage verschieben",
       "keywords": [
         "zoom",
@@ -3889,14 +4229,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "95b97ab73f4d05f9ab0ca512ff14b995f1003338466fc72088aae1e94614bd66",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.zoom-ansicht.en",
       "tool_id": "collage-maker",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Zoom and pan the view of the Photo Collage",
       "keywords": [
         "zoom",
@@ -3955,14 +4300,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "a2f6717d77e74f00e29f6ad84bb715f3baca25a956e4c8e1481050a535998742",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.hilfsraster.de",
       "tool_id": "collage-maker",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Hilfsraster in der Fotocollage einblenden",
       "keywords": [
         "hilfsraster",
@@ -4012,14 +4362,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "818040c724f7ef75fc28eedfc20afb99f4a09e2dd0542fe48851962f975d0401",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.hilfsraster.en",
       "tool_id": "collage-maker",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Show the guide grid in the Photo Collage",
       "keywords": [
         "guide grid",
@@ -4068,14 +4423,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "e93da3311367726dceb5781efed4403875c8e05737978ea8bf441de1f74293d4",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.rueckgaengig.de",
       "tool_id": "collage-maker",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Rückgängig und Wiederherstellen in der Fotocollage",
       "keywords": [
         "rückgängig",
@@ -4133,14 +4493,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "cb3f7c34e21e814dd8a75a6afb2eac1f2b2ca61ccdf1a4760fcb5507ac9cc305",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.rueckgaengig.en",
       "tool_id": "collage-maker",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Undo and redo in the Photo Collage",
       "keywords": [
         "undo",
@@ -4197,14 +4562,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "4499cbe9cabcbf5487c4b28ad598f02ec2362e1410b6f22bed6ac448448f9cc2",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.alles-loeschen.de",
       "tool_id": "collage-maker",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Die Fotocollage komplett leeren (Alles löschen)",
       "keywords": [
         "alles löschen",
@@ -4242,14 +4612,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "8ccec6a6c3cdaf3e142b286df0186e23690e41dd67862ce2387a28cc815736ce",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.alles-loeschen.en",
       "tool_id": "collage-maker",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Empty the Photo Collage completely (Clear All)",
       "keywords": [
         "clear all",
@@ -4287,14 +4662,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "52c15ff24d31147d354f502993755c0bf84983d10183fbf5995683dd2366fe23",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.herunterladen.de",
       "tool_id": "collage-maker",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Die Fotocollage herunterladen",
       "keywords": [
         "herunterladen",
@@ -4351,14 +4731,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "73aadf36e9548f2ec77bd40feb171324190554a47bcda9bbae0191c07b663d81",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.herunterladen.en",
       "tool_id": "collage-maker",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Download the Photo Collage",
       "keywords": [
         "download",
@@ -4415,14 +4800,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "deb10d2c45bd00cb1c7c40fa6bfd8ec6b8c378fbd3af4dbb87472415b4dbb7f8",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.technik.exportformate.de",
       "tool_id": "collage-maker",
       "lang": "de",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Welches Exportformat der Fotocollage passt? PNG, JPEG, WebP oder PDF",
       "keywords": [
         "png",
@@ -4473,14 +4863,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "6b623dcef11d3e6166363f6c334d67f1bee308f6b74c3bc2ad8003cc6bb1fa19",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.technik.exportformate.en",
       "tool_id": "collage-maker",
       "lang": "en",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Which Photo Collage export format fits? PNG, JPEG, WebP or PDF",
       "keywords": [
         "png",
@@ -4528,14 +4923,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "0bd7fb2078b9b3593cf9a7ead52790564f02e35d4998569a598a27e6b3d6e4aa",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.technik.druckqualitaet.de",
       "tool_id": "collage-maker",
       "lang": "de",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Fotocollage in hoher Auflösung für den Druck exportieren",
       "keywords": [
         "druck",
@@ -4583,14 +4983,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "881ba3e4519d66f03c754956563a78f1d36f244799c03792bc755d124fee7177",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.technik.druckqualitaet.en",
       "tool_id": "collage-maker",
       "lang": "en",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Export the Photo Collage in high resolution for printing",
       "keywords": [
         "print",
@@ -4638,14 +5043,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "24d55dbe9d8ebbfc1babcd410d367f78e77c30c2eb658b9d0c8fd034f0f6b772",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.drucken.de",
       "tool_id": "collage-maker",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Die Fotocollage direkt drucken",
       "keywords": [
         "drucken",
@@ -4683,14 +5093,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "6d32e160c8f1e81d8db0b72839915a14dafe8eec630eb2057075642bead2d3d1",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.drucken.en",
       "tool_id": "collage-maker",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Print the Photo Collage directly",
       "keywords": [
         "print",
@@ -4728,14 +5143,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "14552c2943569fcba07bdf6a20b99a9be1134d2b9d04be0e33e3c188c0591b7f",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.teilen-kopieren.de",
       "tool_id": "collage-maker",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Die Fotocollage teilen oder in die Zwischenablage kopieren",
       "keywords": [
         "teilen",
@@ -4780,14 +5200,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "5c5b381c3bfa70d59ad1800967b9a286d51003ecef72e038991971536865141d",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.teilen-kopieren.en",
       "tool_id": "collage-maker",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Share the Photo Collage or copy it to the clipboard",
       "keywords": [
         "share",
@@ -4831,14 +5256,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "ced940e312045fcd52c1c67dace02aa47c93101706ebbff8c8f85609b9fad2b4",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.vorlagen.de",
       "tool_id": "collage-maker",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Die Vorlagenbibliothek der Fotocollage nutzen",
       "keywords": [
         "vorlagenbibliothek",
@@ -4887,14 +5317,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "a86d01f5bb3b03b5bfac240ea2294ec652e3d40177a77716e93343fedc050f87",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.vorlagen.en",
       "tool_id": "collage-maker",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Use the Photo Collage Template Library",
       "keywords": [
         "template library",
@@ -4945,14 +5380,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "68ca6bfedb86f4268c1f9b162a4c0479cefe365695efa88a1c748e003b220208",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.vorlage-speichern.de",
       "tool_id": "collage-maker",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Eine Fotocollage als eigene Vorlage speichern",
       "keywords": [
         "als vorlage speichern",
@@ -5007,14 +5447,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "6a1a3b0345f9729eedd16f1917c2d6e23ce3c20968875d06ffc6a653adc5c229",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.vorlage-speichern.en",
       "tool_id": "collage-maker",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Save a Photo Collage as your own template",
       "keywords": [
         "save as template",
@@ -5065,14 +5510,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "a2c42e1bacd6074b0ac27c74754cd9a79fc5002b8460d7c5e21d707da3fe4419",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.technik.automatisch-speichern.de",
       "tool_id": "collage-maker",
       "lang": "de",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Speichert die Fotocollage automatisch? (Vorherige Arbeit gefunden)",
       "keywords": [
         "automatisch speichern",
@@ -5127,14 +5577,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "95efa8db53d91bb84420c98a31e58874183bb77b72fafb0834fa431d0d2bb6ba",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.technik.automatisch-speichern.en",
       "tool_id": "collage-maker",
       "lang": "en",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Does the Photo Collage save automatically? (Previous Work Found)",
       "keywords": [
         "save automatically",
@@ -5186,14 +5641,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "b0637713df294a1cad97401b8ec7ca6b0316652773a3b9155df003134e1127da",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.uebernahme.de",
       "tool_id": "collage-maker",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Bilder aus anderen KodiniTools-Werkzeugen in die Fotocollage übernehmen",
       "keywords": [
         "übernehmen",
@@ -5244,14 +5704,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "9a6e4884f13bd5b109c04462123fd312a8956e25531663725f6c6eae02fbf218",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.uebernahme.en",
       "tool_id": "collage-maker",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Take over images from other KodiniTools tools into the Photo Collage",
       "keywords": [
         "take over",
@@ -5302,14 +5767,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "ef91a06af31afe148be0e89c5f6121ab0f25eb99291e79a4eaedf8432299a948",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.tastenkuerzel.de",
       "tool_id": "collage-maker",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Alle Tastenkürzel der Fotocollage",
       "keywords": [
         "tastenkürzel",
@@ -5355,14 +5825,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "a7e93763610870aa625d9a3a230ec6b8399dfbe6999c7f74ae0dec1bf3aea9a0",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.tastenkuerzel.en",
       "tool_id": "collage-maker",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "All keyboard shortcuts of the Photo Collage",
       "keywords": [
         "keyboard shortcuts",
@@ -5406,14 +5881,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "ffe54b4a1eed0f78b316f9c4cceb56411307b9f974ee21c8387d54d1eb2b6bfb",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.mobil-touch.de",
       "tool_id": "collage-maker",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Die Fotocollage auf Smartphone und Tablet bedienen",
       "keywords": [
         "handy",
@@ -5467,14 +5947,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "e31e431083d02be20e376758d54d785c1a73279910161619dfcdd0ef007b88a6",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.mobil-touch.en",
       "tool_id": "collage-maker",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Use the Photo Collage on smartphone and tablet",
       "keywords": [
         "phone",
@@ -5528,14 +6013,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "7eb1007e319186d6c5f6b4c3441a2403e396a6468ac9999d357d2475e57b6bae",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.meldungen.de",
       "tool_id": "collage-maker",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Meldungen der Fotocollage ausblenden (Nicht mehr anzeigen)",
       "keywords": [
         "meldung",
@@ -5574,14 +6064,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "370375cb24b850cd54baeeec6a9c95c73154bbb5bba809297323af750027df7e",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.meldungen.en",
       "tool_id": "collage-maker",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Hide Photo Collage messages (Don’t show again)",
       "keywords": [
         "message",
@@ -5620,14 +6115,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "a9f31e984ee7a9bbc0f1bb55e12e3a91c202713d385c8dbdd252a9635df7403c",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.fehler.bilder-fehlen.de",
       "tool_id": "collage-maker",
       "lang": "de",
       "topic": "fehler",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Meine Bilder erscheinen nicht in der Fotocollage",
       "keywords": [
         "bilder erscheinen nicht",
@@ -5683,14 +6183,19 @@
           "commit": "c7fd967e6c",
           "path": "src/composables/useImageImport.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "01176181a1ecd3dee6c9088c5ccb4446c716fb1074eba82203556c39bbd9bd37",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.fehler.bilder-fehlen.en",
       "tool_id": "collage-maker",
       "lang": "en",
       "topic": "fehler",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "My images do not appear in the Photo Collage",
       "keywords": [
         "images do not appear",
@@ -5745,14 +6250,19 @@
           "commit": "c7fd967e6c",
           "path": "src/composables/useImageImport.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "1666a0fc0588c37d400d87bef4390f09e0b69c0c1bc482acb387c0c5d3fd1a38",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.fehler.unscharf.de",
       "tool_id": "collage-maker",
       "lang": "de",
       "topic": "fehler",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Bilder in der Fotocollage oder im Export sind unscharf",
       "keywords": [
         "unscharf",
@@ -5798,14 +6308,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "d4cfb9fe13d4232faf20e4fa3049f59e1e002f01006e58ccc03f78f47a04ae72",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.fehler.unscharf.en",
       "tool_id": "collage-maker",
       "lang": "en",
       "topic": "fehler",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Images in the Photo Collage or the export are blurry",
       "keywords": [
         "blurry",
@@ -5851,14 +6366,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "71463b9073b8a5aa09d4f4a02b6d6fd1edf9ae4e8fc45c414bb2422184952969",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.fehler.export-fehler.de",
       "tool_id": "collage-maker",
       "lang": "de",
       "topic": "fehler",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Herunterladen der Fotocollage klappt nicht oder ist ausgegraut",
       "keywords": [
         "herunterladen geht nicht",
@@ -5904,14 +6424,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "b4cc36b23156ffceaeb8fe01e9ff00ee08cd29058db9854b4a1ea3e5c0d3e37d",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.fehler.export-fehler.en",
       "tool_id": "collage-maker",
       "lang": "en",
       "topic": "fehler",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Downloading the Photo Collage does not work or is greyed out",
       "keywords": [
         "download does not work",
@@ -5957,14 +6482,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "97698846d809b0bbec69cd88a729b4bbb1fddcb9c702b10abf9fd7898d34177c",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.fehler.vorlage-fehler.de",
       "tool_id": "collage-maker",
       "lang": "de",
       "topic": "fehler",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Vorlage der Fotocollage lässt sich nicht speichern oder ist unvollständig",
       "keywords": [
         "vorlage konnte nicht gespeichert werden",
@@ -6008,14 +6538,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "c0b28cfd12cc061cb7ca0e6d14d4c5e0904f287b3aa903934a5fdc8eac67a48a",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.fehler.vorlage-fehler.en",
       "tool_id": "collage-maker",
       "lang": "en",
       "topic": "fehler",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Photo Collage template cannot be saved or is incomplete",
       "keywords": [
         "could not save template",
@@ -6059,14 +6594,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "f63c2e02a894d3b6c632262d5034f592798f645bd8126eb0b22de660741093b8",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.fehler.kuerzel-fehler.de",
       "tool_id": "collage-maker",
       "lang": "de",
       "topic": "fehler",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Ein Tastenkürzel der Fotocollage funktioniert nicht",
       "keywords": [
         "kürzel funktioniert nicht",
@@ -6098,14 +6638,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "822f7d6ba078832f53027e7f58f30185ecac697d9fdb294cb8374b03162d3179",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.fehler.kuerzel-fehler.en",
       "tool_id": "collage-maker",
       "lang": "en",
       "topic": "fehler",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "A Photo Collage keyboard shortcut does not work",
       "keywords": [
         "shortcut does not work",
@@ -6137,14 +6682,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "8f259f76306629355f341e90843974616873ed6fb7b3fc2992df96c029430dc5",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.fehler.teilen-fehler.de",
       "tool_id": "collage-maker",
       "lang": "de",
       "topic": "fehler",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Teilen oder Kopieren der Fotocollage funktioniert nicht",
       "keywords": [
         "teilen fehlt",
@@ -6181,14 +6731,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "093b69af6d03927103b36de4900a59065a7b25befbb9806398501a4365275511",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.fehler.teilen-fehler.en",
       "tool_id": "collage-maker",
       "lang": "en",
       "topic": "fehler",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Sharing or copying the Photo Collage does not work",
       "keywords": [
         "share missing",
@@ -6225,14 +6780,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "d2997512689ecb356cfbe3af41f80f9a02bd2a0dd862061f53bbaaae0ac79ac1",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.technik.datenschutz-speicher.de",
       "tool_id": "collage-maker",
       "lang": "de",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Was speichert die Fotocollage in meinem Browser und wie lösche ich es?",
       "keywords": [
         "gespeichert",
@@ -6304,14 +6864,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "51c6fc91ed7b155d520f1c7ae86b084dd376dd2769ff33aa0a81138d78bcf63c",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.technik.datenschutz-speicher.en",
       "tool_id": "collage-maker",
       "lang": "en",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "What does the Photo Collage store in my browser and how do I delete it?",
       "keywords": [
         "stored",
@@ -6381,14 +6946,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "fca2dc1ea065c026b05d01b0f1058251a373a3a4188b765aeb1bfadcceb3c401",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.technik.offline.de",
       "tool_id": "collage-maker",
       "lang": "de",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Funktioniert die Fotocollage offline?",
       "keywords": [
         "offline",
@@ -6435,14 +7005,19 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "0ac5857efdfb2f6c5b9c356eb84ca19447eb8edf5ba52a192f827cb9ada2b7c5",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.technik.offline.en",
       "tool_id": "collage-maker",
       "lang": "en",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Does the Photo Collage work offline?",
       "keywords": [
         "offline",
@@ -6489,7 +7064,12 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "357f67190c521daca74164127da66ac0dee7983ae2eaa5638e851b672ef05b96",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     }
   ]
 }
