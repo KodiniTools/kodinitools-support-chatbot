@@ -31,27 +31,27 @@
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/DropZone.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/lib/core/image-types.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/views/AppPage.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]
@@ -86,27 +86,27 @@
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/DropZone.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/lib/core/image-types.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/views/AppPage.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]
@@ -138,42 +138,42 @@
         "welche formate"
       ],
       "public_url": "https://kodinitools.com/bilderseriebearbeiten/app",
-      "content": "Öffnen: JPG/JPEG, PNG, WebP, GIF, BMP und AVIF sowie ZIP-Archive mit solchen Bildern. Bei GIF wird nur das erste Bild übernommen. AVIF braucht einen Browser, der AVIF anzeigen kann.\nNicht möglich: HEIC (iPhone-Fotos), TIFF, RAW-Kameraformate, SVG und PDF als Eingabe. Wandeln Sie solche Dateien zuerst mit dem Bildkonverter um.\nSpeichern:\n- „Speichern…“ und „ZIP“: PNG, JPG oder WebP.\n- „PDF (Auswahl)“ / „PDF (alle Bilder)“: ein PDF mit allen Bildern.\n- „SVG“: Vektorgrafik, bei mehreren Bildern als ZIP.\n- Einzelbild-Editor („Als Datei herunterladen“): PNG, JPEG, WebP oder PDF, je nach Browser zusätzlich BMP oder GIF.",
+      "content": "Öffnen: JPG/JPEG, PNG, WebP, GIF, BMP und AVIF sowie ZIP-Archive mit solchen Bildern. Bei GIF wird nur das erste Bild übernommen. AVIF braucht einen Browser, der AVIF anzeigen kann.\nNicht möglich: HEIC (iPhone-Fotos), TIFF, RAW-Kameraformate, SVG und PDF als Eingabe. TIFF und RAW wandeln Sie zuerst mit dem Bildkonverter um. HEIC kann auch der Bildkonverter nicht lesen: Stellen Sie am iPhone unter „Einstellungen > Kamera > Formate“ „Maximale Kompatibilität“ ein, dann speichert es JPG.\nSpeichern:\n- „Speichern…“ und „ZIP“: PNG, JPG oder WebP.\n- „PDF (Auswahl)“ / „PDF (alle Bilder)“: ein PDF mit allen Bildern.\n- „SVG“: Vektorgrafik, bei mehreren Bildern als ZIP.\n- Einzelbild-Editor („Als Datei herunterladen“): PNG, JPEG, WebP oder PDF, je nach Browser zusätzlich BMP oder GIF.",
       "facts": [],
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/lib/core/image-types.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/lib/core/image-processor.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/ExportSettingsModal.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/editor/EditorExportSection.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "backend/main.py"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]
@@ -205,42 +205,42 @@
         "which formats"
       ],
       "public_url": "https://kodinitools.com/bilderseriebearbeiten/app?lang=en",
-      "content": "Open: JPG/JPEG, PNG, WebP, GIF, BMP and AVIF as well as ZIP archives containing such images. For GIF only the first frame is used. AVIF needs a browser that can display AVIF.\nNot possible: HEIC (iPhone photos), TIFF, camera RAW formats, SVG and PDF as input. Convert such files with the Image Converter first.\nSave:\n- “Save As…” and “ZIP”: PNG, JPG or WebP.\n- “PDF (selection)” / “PDF (all images)”: one PDF with all images.\n- “SVG”: vector graphics, as a ZIP for several images.\n- Single image editor (“Download as file”): PNG, JPEG, WebP or PDF, depending on the browser also BMP or GIF.",
+      "content": "Open: JPG/JPEG, PNG, WebP, GIF, BMP and AVIF as well as ZIP archives containing such images. For GIF only the first frame is used. AVIF needs a browser that can display AVIF.\nNot possible: HEIC (iPhone photos), TIFF, camera RAW formats, SVG and PDF as input. Convert TIFF and RAW with the Image Converter first. The Image Converter cannot read HEIC either: on the iPhone choose “Settings > Camera > Formats” > “Most Compatible” and it saves JPG.\nSave:\n- “Save As…” and “ZIP”: PNG, JPG or WebP.\n- “PDF (selection)” / “PDF (all images)”: one PDF with all images.\n- “SVG”: vector graphics, as a ZIP for several images.\n- Single image editor (“Download as file”): PNG, JPEG, WebP or PDF, depending on the browser also BMP or GIF.",
       "facts": [],
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/lib/core/image-types.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/lib/core/image-processor.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/ExportSettingsModal.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/editor/EditorExportSection.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "backend/main.py"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]
@@ -274,32 +274,32 @@
         "ignoriert"
       ],
       "public_url": "https://kodinitools.com/bilderseriebearbeiten/app",
-      "content": "Erscheint ein Bild nach dem Laden nicht im Raster, konnte der Browser die Datei nicht öffnen. Das Tool zeigt dafür derzeit keine Meldung, die übrigen Dateien werden trotzdem geladen.\nHäufige Ursachen und Abhilfe:\n- HEIC-Fotos vom iPhone, TIFF oder RAW (z. B. NEF, CR2, DNG): mit dem Bildkonverter in JPG oder PNG umwandeln und dann laden. Am iPhone können Sie auch unter „Einstellungen → Kamera → Formate“ „Maximale Kompatibilität“ wählen.\n- AVIF unter Windows: Fehlt die AV1-Erweiterung, kann der Browser AVIF eventuell nicht anzeigen. Ein aktueller Chrome, Edge oder Firefox hilft.\n- Beschädigte oder umbenannte Dateien (falsche Endung): Datei in einem Bildbetrachter prüfen und neu speichern.",
+      "content": "Erscheint ein Bild nach dem Laden nicht im Raster, konnte der Browser die Datei nicht öffnen. Das Tool meldet dann „… Datei(en) nicht geladen: …“ mit den Dateinamen; die übrigen Dateien werden trotzdem geladen.\nHäufige Ursachen und Abhilfe:\n- TIFF oder RAW (z. B. NEF, CR2, DNG): mit dem Bildkonverter in JPG oder PNG umwandeln und dann laden.\n- HEIC-Fotos vom iPhone: Diese kann auch der Bildkonverter nicht lesen. Stellen Sie am iPhone unter „Einstellungen > Kamera > Formate“ „Maximale Kompatibilität“ ein, dann speichert es neue Fotos als JPG.\n- AVIF unter Windows: Fehlt die AV1-Erweiterung, kann der Browser AVIF eventuell nicht anzeigen. Ein aktueller Chrome, Edge oder Firefox hilft.\n- Beschädigte oder umbenannte Dateien (falsche Endung): Datei in einem Bildbetrachter prüfen und neu speichern.",
       "facts": [],
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/DropZone.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/stores/imageStore.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/lib/core/image-types.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]
@@ -333,32 +333,32 @@
         "some files"
       ],
       "public_url": "https://kodinitools.com/bilderseriebearbeiten/app?lang=en",
-      "content": "If an image does not appear in the grid after loading, the browser could not open the file. The tool currently shows no message for this; the other files are still loaded.\nCommon causes and fixes:\n- HEIC photos from an iPhone, TIFF or RAW (e.g. NEF, CR2, DNG): convert them to JPG or PNG with the Image Converter, then load them. On the iPhone you can also choose “Most Compatible” under “Settings → Camera → Formats”.\n- AVIF on Windows: without the AV1 extension, the browser may not display AVIF. A current Chrome, Edge or Firefox helps.\n- Damaged or renamed files (wrong extension): check the file in an image viewer and save it again.",
+      "content": "If an image does not appear in the grid after loading, the browser could not open the file. The tool then shows “… file(s) not loaded: …” with the file names; the other files are still loaded.\nCommon causes and fixes:\n- TIFF or RAW (e.g. NEF, CR2, DNG): convert them to JPG or PNG with the Image Converter, then load them.\n- HEIC photos from an iPhone: the Image Converter cannot read them either. On the iPhone choose “Settings > Camera > Formats” > “Most Compatible” and it saves new photos as JPG.\n- AVIF on Windows: without the AV1 extension, the browser may not display AVIF. A current Chrome, Edge or Firefox helps.\n- Damaged or renamed files (wrong extension): check the file in an image viewer and save it again.",
       "facts": [],
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/DropZone.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/stores/imageStore.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/lib/core/image-types.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]
@@ -392,22 +392,22 @@
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/lib/features/import-zip.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/DropZone.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]
@@ -441,22 +441,22 @@
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/lib/features/import-zip.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/DropZone.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]
@@ -491,32 +491,32 @@
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/ImageCard.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/StatusBar.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/views/AppPage.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/ImageSearch.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]
@@ -547,32 +547,32 @@
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/ImageCard.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/StatusBar.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/views/AppPage.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/ImageSearch.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]
@@ -608,37 +608,37 @@
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/ImageSearch.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/utils/search.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/ImageGrid.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/StatusBar.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/stores/imageStore.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]
@@ -675,37 +675,37 @@
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/ImageSearch.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/utils/search.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/ImageGrid.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/StatusBar.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/stores/imageStore.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]
@@ -736,22 +736,22 @@
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/ImagePreview.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/ImageCard.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]
@@ -781,22 +781,22 @@
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/ImagePreview.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/ImageCard.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]
@@ -824,37 +824,37 @@
         "neu anfangen"
       ],
       "public_url": "https://kodinitools.com/bilderseriebearbeiten/app",
-      "content": "- Ein Bild: auf das „✕“ („Bild entfernen“) auf der Bildkarte klicken. Das geschieht ohne Rückfrage.\n- Mehrere: Bilder auswählen und in der Werkzeugleiste auf den Papierkorb („Auswahl löschen“) klicken oder Entf drücken. Es folgt die Rückfrage „… Bild(er) wirklich löschen?“.\n- Alle: alle auswählen (Strg+A) und löschen. Nach einem Export bietet das Fenster „Export erfolgreich!“ auch „Neues Projekt“ an, das sofort alle Bilder entfernt.\nVersehentlich entfernt? Strg+Z oder der Rückgängig-Pfeil unter „Verlauf“ holt die Bilder zurück, solange die Seite nicht neu geladen wurde.\nEntfernt wird nur die Kopie im Tool, Ihre Dateien auf dem Gerät bleiben unberührt.",
+      "content": "- Ein Bild: auf das „✕“ („Bild entfernen“) auf der Bildkarte klicken. Das geschieht ohne Rückfrage.\n- Mehrere: Bilder auswählen und in der Werkzeugleiste auf den Papierkorb („Auswahl löschen“) klicken oder Entf drücken. Es folgt die Rückfrage „… Bild(er) wirklich löschen?“.\n- Alle: alle auswählen (Strg+A) und löschen. Nach einem Export bietet das Fenster „Export erfolgreich!“ auch „Neues Projekt“ an, das nach einer Rückfrage alle Bilder entfernt.\nVersehentlich entfernt? Strg+Z oder der Rückgängig-Pfeil unter „Verlauf“ holt die Bilder zurück, solange die Seite nicht neu geladen wurde.\nEntfernt wird nur die Kopie im Tool, Ihre Dateien auf dem Gerät bleiben unberührt.",
       "facts": [],
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/ImageCard.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/StatusBar.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/views/AppPage.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/WizardNavigator.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]
@@ -881,37 +881,37 @@
         "start again"
       ],
       "public_url": "https://kodinitools.com/bilderseriebearbeiten/app?lang=en",
-      "content": "- One image: click the “✕” (“Remove image”) on the image card. This happens without confirmation.\n- Several: select images and click the trash can (“Delete selection”) in the toolbar or press Delete. You are asked “Really delete … image(s)?”.\n- All: select all (Ctrl+A) and delete. After an export, the “Export Successful!” window also offers “New Project”, which removes all images immediately.\nRemoved by accident? Ctrl+Z or the undo arrow under “History” brings the images back as long as the page has not been reloaded.\nOnly the copy in the tool is removed; your files on the device stay untouched.",
+      "content": "- One image: click the “✕” (“Remove image”) on the image card. This happens without confirmation.\n- Several: select images and click the trash can (“Delete selection”) in the toolbar or press Delete. You are asked “Really delete … image(s)?”.\n- All: select all (Ctrl+A) and delete. After an export, the “Export Successful!” window also offers “New Project”, which removes all images after a confirmation.\nRemoved by accident? Ctrl+Z or the undo arrow under “History” brings the images back as long as the page has not been reloaded.\nOnly the copy in the tool is removed; your files on the device stay untouched.",
       "facts": [],
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/ImageCard.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/StatusBar.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/views/AppPage.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/WizardNavigator.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]
@@ -941,32 +941,32 @@
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/ImageCard.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/stores/imageStore.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/ImageEditor.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/lib/core/image-processor.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]
@@ -995,32 +995,32 @@
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/ImageCard.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/stores/imageStore.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/ImageEditor.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/lib/core/image-processor.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]
@@ -1061,27 +1061,27 @@
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/BulkRenameModal.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/lib/core/rename-pattern.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/stores/imageStore.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]
@@ -1120,27 +1120,27 @@
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/BulkRenameModal.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/lib/core/rename-pattern.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/stores/imageStore.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]
@@ -1176,27 +1176,27 @@
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/StatusBar.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/stores/imageStore.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/lib/core/image-processor.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]
@@ -1231,27 +1231,27 @@
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/StatusBar.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/stores/imageStore.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/lib/core/image-processor.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]
@@ -1280,42 +1280,42 @@
         "was macht"
       ],
       "public_url": "https://kodinitools.com/bilderseriebearbeiten/app",
-      "content": "- Rückgängig/Wiederherstellen: die Pfeile unter „Verlauf“ oder Strg+Z bzw. Strg+Umschalt+Z oder Strg+Y. Bis zu 50 Schritte, nicht über ein Neuladen hinaus.\n- Radierer „Alle Bearbeitungen der ausgewählten Bilder rückgängig machen“ (Werkzeugleiste, ganz rechts): stellt die Bildpunkte der Originaldatei wieder her. Das hebt Drehen, Spiegeln, Zuschneiden, Größenänderung und gespeicherten Text auf. Filter, Rahmen, Schatten und Wasserzeichen bleiben dabei erhalten, ebenso Name und Kommentar.\n- Filter, Rahmen und Wasserzeichen entfernen Sie in der Stapelbearbeitung: Bilder auswählen, Panel öffnen, einen Regler kurz bewegen und unten „Zurücksetzen“ klicken. Im Einzelbild-Editor hilft „Filter zurücksetzen“.",
+      "content": "- Rückgängig/Wiederherstellen: die Pfeile unter „Verlauf“ oder Strg+Z bzw. Strg+Umschalt+Z oder Strg+Y. Bis zu 50 Schritte, nicht über ein Neuladen hinaus.\n- Radierer „Ausgewählte Bilder auf das Original zurücksetzen“ (Werkzeugleiste, ganz rechts): stellt die Originaldatei wieder her. Das hebt Drehen, Spiegeln, Zuschneiden, Größenänderung und gespeicherten Text auf und entfernt auch Filter, Rahmen, Schatten und Wasserzeichen. Name und Kommentar bleiben erhalten. Strg+Z macht das Zurücksetzen rückgängig.\n- Nur Filter, Rahmen und Wasserzeichen (ohne die Bildpunkte) setzen Sie in der Stapelbearbeitung mit „Zurücksetzen“ unten zurück. Im Einzelbild-Editor hilft „Filter zurücksetzen“.",
       "facts": [],
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/StatusBar.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/stores/imageStore.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/stores/imageHistory.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/BatchEditPanel.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/views/AppPage.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]
@@ -1342,42 +1342,42 @@
         "status bar"
       ],
       "public_url": "https://kodinitools.com/bilderseriebearbeiten/app?lang=en",
-      "content": "- Undo/redo: the arrows under “History” or Ctrl+Z, Ctrl+Shift+Z or Ctrl+Y. Up to 50 steps, not across a page reload.\n- Eraser “Undo all edits of selected images” (toolbar, far right): restores the pixels of the original file. This removes rotating, flipping, cropping, resizing and saved text. Filters, border, shadow and watermark stay, as do name and comment.\n- To remove filters, border and watermark, use Batch Edit: select the images, open the panel, move a slider briefly and click “Reset” at the bottom. In the single image editor, “Reset filters” helps.",
+      "content": "- Undo/redo: the arrows under “History” or Ctrl+Z, Ctrl+Shift+Z or Ctrl+Y. Up to 50 steps, not across a page reload.\n- Eraser “Reset selected images to the original” (toolbar, far right): restores the original file. This removes rotating, flipping, cropping, resizing and saved text and also filters, border, shadow and watermark. Name and comment stay. Ctrl+Z undoes the reset.\n- To reset only filters, border and watermark (not the pixels), use “Reset” at the bottom of Batch Edit. In the single image editor, “Reset filters” helps.",
       "facts": [],
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/StatusBar.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/stores/imageStore.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/stores/imageHistory.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/BatchEditPanel.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/views/AppPage.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]
@@ -1404,37 +1404,37 @@
         "regler-symbol"
       ],
       "public_url": "https://kodinitools.com/bilderseriebearbeiten/app",
-      "content": "Die Stapelbearbeitung wendet Änderungen gleichzeitig auf alle ausgewählten Bilder an.\n1. Bilder auswählen.\n2. In der Werkzeugleiste unter „Auswahl“ auf das Regler-Symbol „Ausgewählte Bilder bearbeiten“ klicken. Links öffnet sich das Panel „Stapelbearbeitung“, das Raster zeigt nur noch die Auswahl.\n3. Reiter wählen: „Filter“, „Transformationen“ (Größe, Rand, Ecken, Schatten), „Wasserzeichen“ oder „Rezepte“. Zahlen bzw. Punkte an den Reitern zeigen, wo etwas geändert ist.\nÄnderungen wirken sofort auf die Auswahl, ein eigenes Übernehmen gibt es nicht. Unten setzt „Zurücksetzen“ Filter, Rahmen und Wasserzeichen der Auswahl zurück. Das „✕“ oben schließt das Panel; es schließt sich auch, wenn keine Bilder mehr ausgewählt sind.\nWichtig: Beim Öffnen stehen alle Regler auf Standard. Die erste Änderung überträgt die Panel-Werte auf alle ausgewählten Bilder und ersetzt deren bisherige Filter, auch solche aus dem Einzelbild-Editor.",
+      "content": "Die Stapelbearbeitung wendet Änderungen gleichzeitig auf alle ausgewählten Bilder an.\n1. Bilder auswählen.\n2. In der Werkzeugleiste unter „Auswahl“ auf das Regler-Symbol „Ausgewählte Bilder bearbeiten“ klicken. Links öffnet sich das Panel „Stapelbearbeitung“, das Raster zeigt nur noch die Auswahl.\n3. Reiter wählen: „Filter“, „Transformationen“ (Größe, Rand, Ecken, Schatten), „Wasserzeichen“ oder „Rezepte“. Zahlen bzw. Punkte an den Reitern zeigen, wo etwas geändert ist.\nÄnderungen wirken sofort auf die Auswahl, ein eigenes Übernehmen gibt es nicht. Unten setzt „Zurücksetzen“ Filter, Rahmen und Wasserzeichen der Auswahl zurück. Das „✕“ oben schließt das Panel; es schließt sich auch, wenn keine Bilder mehr ausgewählt sind.\nBeim Öffnen zeigen die Regler die Werte des ersten ausgewählten Bildes. Übertragen wird nur, was Sie verändern: Bewegen Sie etwa die Helligkeit, ändert sich bei allen ausgewählten Bildern nur die Helligkeit, ihre übrigen Einstellungen bleiben. Ein Preset oder Rezept setzt dagegen alle Werte.",
       "facts": [],
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/BatchEditPanel.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/views/AppPage.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/StatusBar.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/stores/imageStore.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]
@@ -1461,37 +1461,37 @@
         "slider icon"
       ],
       "public_url": "https://kodinitools.com/bilderseriebearbeiten/app?lang=en",
-      "content": "Batch Edit applies changes to all selected images at the same time.\n1. Select images.\n2. In the toolbar under “Selection”, click the slider icon “Edit selected images”. The “Batch Edit” panel opens on the left and the grid shows only the selection.\n3. Pick a tab: “Filters”, “Transformations” (size, border, corners, shadow), “Watermark” or “Recipes”. Numbers or dots on the tabs show where something was changed.\nChanges apply to the selection immediately; there is no separate apply step. “Reset” at the bottom resets filters, border and watermark of the selection. The “✕” at the top closes the panel; it also closes when no images are selected any more.\nImportant: when opened, all sliders are at their defaults. The first change copies the panel values to all selected images and replaces their previous filters, including those set in the single image editor.",
+      "content": "Batch Edit applies changes to all selected images at the same time.\n1. Select images.\n2. In the toolbar under “Selection”, click the slider icon “Edit selected images”. The “Batch Edit” panel opens on the left and the grid shows only the selection.\n3. Pick a tab: “Filters”, “Transformations” (size, border, corners, shadow), “Watermark” or “Recipes”. Numbers or dots on the tabs show where something was changed.\nChanges apply to the selection immediately; there is no separate apply step. “Reset” at the bottom resets filters, border and watermark of the selection. The “✕” at the top closes the panel; it also closes when no images are selected any more.\nWhen opened, the sliders show the values of the first selected image. Only what you change is applied: if you move brightness, only the brightness changes in all selected images and their other settings stay. A preset or recipe, however, sets all values.",
       "facts": [],
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/BatchEditPanel.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/views/AppPage.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/StatusBar.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/stores/imageStore.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]
@@ -1527,32 +1527,32 @@
         "bei allen bildern"
       ],
       "public_url": "https://kodinitools.com/bilderseriebearbeiten/app",
-      "content": "Im Reiter „Filter“ der Stapelbearbeitung:\n- „Presets“ mit einem Klick: Original, S/W, Vintage, Warm, Kühl, Vivid, Matt, Noir. Ein Preset setzt alle Regler neu.\n- „Licht“: Helligkeit und Kontrast (0–200 %, Standard 100 %).\n- „Farbe“: Sättigung (0–200 %), Vibrance und Wärme (−100 bis 100, Standard 0), Farbton (0–360°).\n- „Effekte“: Transparenz (0–100 %, Standard 100 %), Weichzeichnung (0–20 px), Graustufen, Sepia, Vignette und Invertieren (je 0–100 %).\nDer Pfeil neben einem Regler setzt nur diesen zurück. Die Filter verändern die Originalpixel nicht; sie werden in Vorschau und Export eingerechnet und lassen sich jederzeit ändern.",
+      "content": "Im Reiter „Filter“ der Stapelbearbeitung:\n- „Presets“ mit einem Klick: Original, S/W, Vintage, Warm, Kühl, Vivid, Matt, Noir. Ein Preset setzt alle Regler neu.\n- „Licht“: Helligkeit und Kontrast (0–200 %, Standard 100 %).\n- „Farbe“: Sättigung (0–200 %), Vibrance und Wärme (−100 bis 100, Standard 0), Farbton (0–360°).\n- „Effekte“: Deckkraft (0–100 %, Standard 100 %), Weichzeichner (0–20 px), Graustufen, Sepia, Vignette und Invertieren (je 0–100 %).\nDer Pfeil neben einem Regler setzt nur diesen zurück. Die Filter verändern die Originalpixel nicht; sie werden in Vorschau und Export eingerechnet und lassen sich jederzeit ändern.",
       "facts": [],
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/batch-edit/BatchFiltersSection.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/lib/core/filter-presets.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/lib/core/types.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]
@@ -1593,27 +1593,27 @@
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/batch-edit/BatchFiltersSection.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/lib/core/filter-presets.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/lib/core/types.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]
@@ -1648,32 +1648,32 @@
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/batch-edit/BatchResizeSubsection.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/composables/useBatchResize.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/lib/core/resize-modes.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/stores/imageStore.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]
@@ -1708,32 +1708,32 @@
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/batch-edit/BatchResizeSubsection.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/composables/useBatchResize.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/lib/core/resize-modes.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/stores/imageStore.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]
@@ -1765,27 +1765,27 @@
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/batch-edit/BatchTransformControls.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/lib/core/types.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/ExportSettingsModal.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]
@@ -1817,27 +1817,27 @@
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/batch-edit/BatchTransformControls.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/lib/core/types.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/ExportSettingsModal.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]
@@ -1870,27 +1870,27 @@
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/batch-edit/BatchWatermarkControls.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/lib/core/types.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/lib/core/custom-fonts.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]
@@ -1922,27 +1922,27 @@
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/batch-edit/BatchWatermarkControls.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/lib/core/types.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/lib/core/custom-fonts.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]
@@ -1972,22 +1972,22 @@
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/batch-edit/BatchWatermarkControls.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/lib/core/watermark-logo.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]
@@ -2018,22 +2018,22 @@
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/batch-edit/BatchWatermarkControls.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/lib/core/watermark-logo.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]
@@ -2063,32 +2063,32 @@
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/batch-edit/BatchRecipesSection.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/lib/core/recipes.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/stores/recipes.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/BatchEditPanel.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]
@@ -2118,32 +2118,32 @@
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/batch-edit/BatchRecipesSection.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/lib/core/recipes.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/stores/recipes.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/BatchEditPanel.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]
@@ -2173,32 +2173,32 @@
         "fragt nach ordner"
       ],
       "public_url": "https://kodinitools.com/bilderseriebearbeiten/app",
-      "content": "1. Bilder auswählen, in der Export-Leiste „Speichern…“ klicken.\n2. Im Fenster „Bilder speichern“ das „Bildformat“ PNG, JPG oder WebP wählen (Standard PNG, ein Format pro Durchgang) und die „Qualität“ (Standard 92 %, wirkt bei JPG und WebP). Bei PNG lässt sich „Transparenter Hintergrund“ abschalten und eine „Hintergrundfarbe“ setzen.\n3. „Exportieren“:\n   - Ein Bild: Es öffnet sich ein Speichern-Dialog mit Dateinamen.\n   - Mehrere Bilder: In Chrome und Edge am Computer wählen Sie einen Zielordner. Chrome sperrt manche Ordner (z. B. Benutzerordner, iCloud Drive); dann fragt „Kein Ordner gewählt“, ob die Bilder in den Download-Ordner sollen („In Downloads speichern“). In Firefox und Safari landen die Bilder als einzelne Downloads im Download-Ordner.\nVorhandene Dateien werden nicht überschrieben, sondern nummeriert („bild (1).png“). Für alle Bilder als eine Datei nutzen Sie „ZIP“. „Abbrechen“ im Fortschritt stoppt nach dem aktuellen Bild; gespeicherte bleiben erhalten.",
+      "content": "1. Bilder auswählen, in der Export-Leiste „Speichern…“ klicken.\n2. Im Fenster „Bilder speichern“ das „Bildformat“ PNG, JPG oder WebP wählen (Standard PNG, ein Format pro Durchgang) und bei JPG und WebP die „Qualität“ (Standard 92 %). Bei PNG lässt sich „Transparenter Hintergrund“ abschalten und eine „Hintergrundfarbe“ setzen.\n3. „Exportieren“:\n   - Ein Bild: Es öffnet sich ein Speichern-Dialog mit Dateinamen.\n   - Mehrere Bilder: In Chrome und Edge am Computer wählen Sie einen Zielordner. Chrome sperrt manche Ordner (z. B. Benutzerordner, iCloud Drive); dann fragt „Kein Ordner gewählt“, ob die Bilder in den Download-Ordner sollen („In Downloads speichern“). In Firefox und Safari landen die Bilder als einzelne Downloads im Download-Ordner.\nVorhandene Dateien werden nicht überschrieben, sondern nummeriert („bild (1).png“). Für alle Bilder als eine Datei nutzen Sie „ZIP“. „Abbrechen“ im Fortschritt stoppt nach dem aktuellen Bild; gespeicherte bleiben erhalten.",
       "facts": [],
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/views/AppPage.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/ExportSettingsModal.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/lib/features/save-file.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]
@@ -2228,32 +2228,32 @@
         "asks for a folder"
       ],
       "public_url": "https://kodinitools.com/bilderseriebearbeiten/app?lang=en",
-      "content": "1. Select images and click “Save As…” in the export bar.\n2. In the “Save Images” window choose the “Image Format” PNG, JPG or WebP (default PNG, one format per run) and the “Quality” (default 92 %, applies to JPG and WebP). For PNG you can switch off “Transparent background” and set a “Background color”.\n3. “Export”:\n   - One image: a save dialog with the file name opens.\n   - Several images: in Chrome and Edge on a computer you choose a destination folder. Chrome blocks some folders (e.g. the home folder, iCloud Drive); “No folder selected” then asks whether to save to the download folder (“Save to Downloads”). In Firefox and Safari the images arrive as separate downloads in the download folder.\nExisting files are not overwritten but numbered (“image (1).png”). For all images in one file use “ZIP”. “Cancel” in the progress stops after the current image; saved ones are kept.",
+      "content": "1. Select images and click “Save As…” in the export bar.\n2. In the “Save Images” window choose the “Image Format” PNG, JPG or WebP (default PNG, one format per run) and for JPG and WebP the “Quality” (default 92 %). For PNG you can switch off “Transparent background” and set a “Background color”.\n3. “Export”:\n   - One image: a save dialog with the file name opens.\n   - Several images: in Chrome and Edge on a computer you choose a destination folder. Chrome blocks some folders (e.g. the home folder, iCloud Drive); “No folder selected” then asks whether to save to the download folder (“Save to Downloads”). In Firefox and Safari the images arrive as separate downloads in the download folder.\nExisting files are not overwritten but numbered (“image (1).png”). For all images in one file use “ZIP”. “Cancel” in the progress stops after the current image; saved ones are kept.",
       "facts": [],
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/views/AppPage.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/ExportSettingsModal.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/lib/features/save-file.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]
@@ -2277,32 +2277,32 @@
         "dateiname"
       ],
       "public_url": "https://kodinitools.com/bilderseriebearbeiten/app",
-      "content": "Ja, das ZIP enthält die bearbeiteten Bilder, nicht die Originale.\n1. Bilder auswählen, in der Export-Leiste „ZIP“ klicken.\n2. Im Fenster „Als ZIP exportieren“: „Dateiname“ (Standard „bilder-export“), „Bildformat“ PNG, JPG oder WebP, „Qualität“, bei PNG der transparente Hintergrund, optional „Maximale Dateigröße pro Bild“ und „EXIF-Metadaten erhalten“.\n3. „Exportieren“ und Speicherort bestätigen.\nIm Archiv liegen alle ausgewählten Bilder im Ordner „bilder“, mit Filtern, Rahmen und Wasserzeichen und den neuen Namen. Erstellt wird das ZIP in Ihrem Browser. (Der Hinweistext am ZIP-Knopf spricht noch von „Originalen“; das ist veraltet.)",
+      "content": "Ja, das ZIP enthält die bearbeiteten Bilder, nicht die Originale.\n1. Bilder auswählen, in der Export-Leiste „ZIP“ klicken.\n2. Im Fenster „Als ZIP exportieren“: „Dateiname“ (Standard „bilder-export“), „Bildformat“ PNG, JPG oder WebP, „Qualität“, bei PNG der transparente Hintergrund, optional „Maximale Dateigröße pro Bild“ und „EXIF-Metadaten erhalten“.\n3. „Exportieren“ und Speicherort bestätigen.\nIm Archiv liegen alle ausgewählten Bilder im Ordner „bilder“, mit Filtern, Rahmen und Wasserzeichen und den neuen Namen. Erstellt wird das ZIP in Ihrem Browser. Haben mehrere Bilder denselben Namen, werden sie nummeriert („bild.png“, „bild-2.png“), nichts wird überschrieben. Punkte im Namen wie „urlaub.2024“ bleiben erhalten.",
       "facts": [],
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/lib/features/export-zip.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/views/AppPage.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/ExportSettingsModal.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]
@@ -2326,32 +2326,32 @@
         "file name"
       ],
       "public_url": "https://kodinitools.com/bilderseriebearbeiten/app?lang=en",
-      "content": "Yes, the ZIP contains the edited images, not the originals.\n1. Select images and click “ZIP” in the export bar.\n2. In the “Export as ZIP” window: “File Name” (default “bilder-export”), “Image Format” PNG, JPG or WebP, “Quality”, for PNG the transparent background, optionally “Maximum file size per image” and “Keep EXIF metadata”.\n3. Click “Export” and confirm the location.\nThe archive holds all selected images in the folder “bilder”, with filters, border and watermark and the new names. The ZIP is created in your browser. (The tooltip on the ZIP button still mentions “originals”; that is outdated.)",
+      "content": "Yes, the ZIP contains the edited images, not the originals.\n1. Select images and click “ZIP” in the export bar.\n2. In the “Export as ZIP” window: “File Name” (default “bilder-export”), “Image Format” PNG, JPG or WebP, “Quality”, for PNG the transparent background, optionally “Maximum file size per image” and “Keep EXIF metadata”.\n3. Click “Export” and confirm the location.\nThe archive holds all selected images in the folder “bilder”, with filters, border and watermark and the new names. The ZIP is created in your browser. If several images have the same name they are numbered (“bild.png”, “bild-2.png”), nothing is overwritten. Dots in a name such as “holiday.2024” are kept.",
       "facts": [],
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/lib/features/export-zip.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/views/AppPage.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/ExportSettingsModal.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]
@@ -2385,32 +2385,32 @@
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/export/ExportTargetSize.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/lib/features/target-size.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/lib/core/recipes.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/views/AppPage.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]
@@ -2444,32 +2444,32 @@
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/export/ExportTargetSize.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/lib/features/target-size.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/lib/core/recipes.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/views/AppPage.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]
@@ -2501,27 +2501,27 @@
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/lib/core/exif.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/ExportSettingsModal.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/views/AppPage.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]
@@ -2552,27 +2552,27 @@
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/lib/core/exif.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/ExportSettingsModal.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/views/AppPage.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]
@@ -2599,37 +2599,37 @@
         "service nicht verfügbar"
       ],
       "public_url": "https://kodinitools.com/bilderseriebearbeiten/app",
-      "content": "Mit „SVG“ in der Export-Leiste wandeln Sie Bilder in Vektorgrafiken um. Das klappt am besten bei Logos, Icons und einfachen Grafiken, Fotos werden sehr groß und flächig.\nEinstellungen im Fenster „Als SVG exportieren“:\n- „Farbmodus“: „Farbe“ oder „Schwarz-Weiß“.\n- „Qualität“: „Standard (Originalauflösung)“, „Hoch (schärfer)“ (Standard) oder „Ultra (maximale Schärfe)“; höhere Stufen vergrößern kleine Bilder vor dem Nachzeichnen.\n- „Detailgrad“ 1–32 (Standard 4): niedriger = mehr Details, höher = glattere Kurven.\n- „Dateiname“ für das ZIP bei mehreren Bildern.\nEin Bild ergibt eine .svg-Datei, mehrere ein ZIP. Die Umwandlung läuft auf dem KodiniTools-Server: Jedes Bild wird mit seinen Bearbeitungen als PNG hochgeladen, nach der Umwandlung sofort gelöscht. Pro Durchgang höchstens 100 Bilder, je Bild bis 20 MB. „Der SVG-Konvertierungsservice ist nicht verfügbar.“ bedeutet, dass der Server gerade nicht erreichbar ist; versuchen Sie es später.",
+      "content": "Mit „SVG“ in der Export-Leiste wandeln Sie Bilder in Vektorgrafiken um. Das klappt am besten bei Logos, Icons und einfachen Grafiken, Fotos werden sehr groß und flächig.\nEinstellungen im Fenster „Als SVG exportieren“:\n- „Farbmodus“: „Farbe“ oder „Schwarz-Weiß“.\n- „Qualität“: „Standard (Originalauflösung)“, „Hoch (schärfer)“ (Standard) oder „Ultra (maximale Schärfe)“; höhere Stufen vergrößern kleine Bilder vor dem Nachzeichnen.\n- „Detailgrad“ 1–32 (Standard 4): niedriger = mehr Details, höher = glattere Kurven.\n- „Dateiname“ für das ZIP bei mehreren Bildern.\nEin Bild ergibt eine .svg-Datei, mehrere ein ZIP. Die Umwandlung läuft auf dem KodiniTools-Server: Jedes Bild wird mit seinen Bearbeitungen als PNG hochgeladen, nach der Umwandlung sofort gelöscht. Je Bild sind bis 20 MB möglich; größere Bilder werden übersprungen und mit „… Bild(er) ohne SVG: …“ gemeldet. Große Serien schickt das Tool in Paketen zu 25 Bildern und fasst alles in einem ZIP zusammen. „Der SVG-Konvertierungsservice ist nicht verfügbar.“ bedeutet, dass der Server gerade nicht erreichbar ist; versuchen Sie es später.",
       "facts": [],
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/lib/features/export-svg.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/ExportSettingsModal.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/views/AppPage.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "backend/main.py"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]
@@ -2656,37 +2656,37 @@
         "service unavailable"
       ],
       "public_url": "https://kodinitools.com/bilderseriebearbeiten/app?lang=en",
-      "content": "With “SVG” in the export bar you convert images into vector graphics. This works best for logos, icons and simple graphics; photos become very large and flat.\nSettings in the “Export as SVG” window:\n- “Color mode”: “Color” or “Black & white”.\n- “Quality”: “Standard (original resolution)”, “High (sharper)” (default) or “Ultra (maximum sharpness)”; higher levels upscale small images before tracing.\n- “Detail level” 1–32 (default 4): lower = more detail, higher = smoother curves.\n- “File Name” for the ZIP with several images.\nOne image gives one .svg file, several give a ZIP. The conversion runs on the KodiniTools server: each image is uploaded as PNG with its edits and deleted right after the conversion. At most 100 images per run, up to 20 MB each. “The SVG conversion service is unavailable.” means the server cannot be reached right now; try again later.",
+      "content": "With “SVG” in the export bar you convert images into vector graphics. This works best for logos, icons and simple graphics; photos become very large and flat.\nSettings in the “Export as SVG” window:\n- “Color mode”: “Color” or “Black & white”.\n- “Quality”: “Standard (original resolution)”, “High (sharper)” (default) or “Ultra (maximum sharpness)”; higher levels upscale small images before tracing.\n- “Detail level” 1–32 (default 4): lower = more detail, higher = smoother curves.\n- “File Name” for the ZIP with several images.\nOne image gives one .svg file, several give a ZIP. The conversion runs on the KodiniTools server: each image is uploaded as PNG with its edits and deleted right after the conversion. Each image may be up to 20 MB; larger images are skipped and reported with “… image(s) without SVG: …”. Large series are sent in packages of 25 images and combined into one ZIP. “The SVG conversion service is unavailable.” means the server cannot be reached right now; try again later.",
       "facts": [],
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/lib/features/export-svg.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/ExportSettingsModal.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/views/AppPage.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "backend/main.py"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]
@@ -2731,32 +2731,32 @@
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/ExportSettingsModal.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/lib/features/export-pdf.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/stores/pdfDocument.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/views/AppPage.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]
@@ -2800,32 +2800,32 @@
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/ExportSettingsModal.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/lib/features/export-pdf.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/stores/pdfDocument.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/views/AppPage.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]
@@ -2858,27 +2858,27 @@
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/ExportSettingsModal.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/lib/features/export-pdf.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/stores/pdfDocument.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]
@@ -2908,27 +2908,27 @@
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/ExportSettingsModal.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/lib/features/export-pdf.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/stores/pdfDocument.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]
@@ -2952,32 +2952,32 @@
         "pdf einfügen"
       ],
       "public_url": "https://kodinitools.com/bilderseriebearbeiten/app",
-      "content": "Im PDF-Fenster gibt es einen eigenen Bereich „Wasserzeichen“. Es liegt über jeder PDF-Seite, auch über Start- und Kommentarseiten.\n- „Wasserzeichen aktivieren“, Text eingeben (z. B. „Vertraulich“), dann Schriftart, Größe, Fett/Kursiv, Farbe, Deckkraft, Drehung und Position wie in der Stapelbearbeitung. Voreingestellt ist ein dezentes Grau mit 25 % Deckkraft.\n- „Logo (optional)“: „Logo wählen“ (PNG, JPG, WebP oder SVG), „Ersetzen“, „Entfernen“. Das Logo wird nicht gedreht.\nDas ist unabhängig vom Bild-Wasserzeichen der Stapelbearbeitung: Ein dort gesetztes Wasserzeichen steckt bereits in den Bildern und erscheint im PDF zusätzlich.",
+      "content": "Im PDF-Fenster gibt es einen eigenen Bereich „Wasserzeichen“. Es liegt über jeder PDF-Seite, auch über Start- und Kommentarseiten.\n- „Wasserzeichen aktivieren“, Text eingeben (z. B. „Vertraulich“), dann Schriftart, Größe, Fett/Kursiv, Farbe, Deckkraft, Drehung und Position wie in der Stapelbearbeitung. Voreingestellt ist ein dezentes Grau mit 25 % Deckkraft.\n- „Logo (optional)“: „Logo wählen“ (PNG, JPG, WebP, AVIF oder SVG), „Ersetzen“, „Entfernen“. Das Logo wird nicht gedreht.\nDas ist unabhängig vom Bild-Wasserzeichen der Stapelbearbeitung: Ein dort gesetztes Wasserzeichen steckt bereits in den Bildern und erscheint im PDF zusätzlich.",
       "facts": [],
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/ExportSettingsModal.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/lib/features/export-pdf.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/stores/pdfDocument.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]
@@ -3000,32 +3000,32 @@
         "watermark in pdf"
       ],
       "public_url": "https://kodinitools.com/bilderseriebearbeiten/app?lang=en",
-      "content": "The PDF window has its own “Watermark” section. It is placed over every PDF page, including cover and comment pages.\n- “Enable watermark”, enter text (e.g. “Confidential”), then font, size, bold/italic, color, opacity, rotation and position as in Batch Edit. A subtle gray at 25 % opacity is preset.\n- “Logo (optional)”: “Choose logo” (PNG, JPG, WebP or SVG), “Replace”, “Remove”. The logo is not rotated.\nThis is separate from the image watermark of Batch Edit: a watermark set there is already part of the images and appears in the PDF in addition.",
+      "content": "The PDF window has its own “Watermark” section. It is placed over every PDF page, including cover and comment pages.\n- “Enable watermark”, enter text (e.g. “Confidential”), then font, size, bold/italic, color, opacity, rotation and position as in Batch Edit. A subtle gray at 25 % opacity is preset.\n- “Logo (optional)”: “Choose logo” (PNG, JPG, WebP, AVIF or SVG), “Replace”, “Remove”. The logo is not rotated.\nThis is separate from the image watermark of Batch Edit: a watermark set there is already part of the images and appears in the PDF in addition.",
       "facts": [],
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/ExportSettingsModal.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/lib/features/export-pdf.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/stores/pdfDocument.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]
@@ -3052,27 +3052,27 @@
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/ExportSettingsModal.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/lib/features/print-pdf.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/views/AppPage.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]
@@ -3099,27 +3099,27 @@
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/ExportSettingsModal.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/lib/features/print-pdf.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/views/AppPage.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]
@@ -3148,22 +3148,22 @@
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/ImageEditor.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/lib/features/export-pdf.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]
@@ -3192,22 +3192,22 @@
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/ImageEditor.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/lib/features/export-pdf.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]
@@ -3242,42 +3242,42 @@
         "startseite gestalten"
       ],
       "public_url": "https://kodinitools.com/bilderseriebearbeiten/app",
-      "content": "Im PDF-Fenster „Eigene Startseite gestalten“ bzw. „Kommentarseite hinzufügen“ anhaken und „Startseite gestalten“ bzw. „Kommentarseite gestalten“ klicken.\n- „Werkzeuge“: „Text hinzufügen“, „Bild hinzufügen“ (vom Gerät), „Aus der Bildserie (…)“ für bereits geladene Bilder, „Formen“ Rechteck, Kreis, Linie, „Seite leeren“.\n- „Eigenschaften“ des gewählten Elements: Text, Schriftart, Schriftgröße, Textfarbe, Ausrichtung, Fett/Kursiv, Breite, Höhe, Deckkraft, Position, Ebene „Vorne“/„Hinten“, bei Formen Füll- und Randfarbe, Randstärke, Eckenradius. Doppelklick auf einen Text bearbeitet ihn direkt; **fett** und *kursiv* gehen im Text.\n- Platzhalter {title}, {date}, {images}, {author} werden beim Export ersetzt.\nMit „Speichern (… Elemente)“ übernehmen. Das „✕“ oder „Abbrechen“ verwirft die Änderungen ohne Rückfrage. Die Startseite ersetzt die automatische Titelseite und hat keine Kopf- und Fußzeile.",
+      "content": "Im PDF-Fenster „Eigene Startseite gestalten“ bzw. „Kommentarseite hinzufügen“ anhaken und „Startseite gestalten“ bzw. „Kommentarseite gestalten“ klicken.\n- „Werkzeuge“: „Text hinzufügen“, „Bild hinzufügen“ (vom Gerät), „Aus der Bildserie (…)“ für bereits geladene Bilder, „Formen“ Rechteck, Kreis, Linie, „Seite leeren“.\n- „Eigenschaften“ des gewählten Elements: Text, Schriftart, Schriftgröße, Textfarbe, Ausrichtung, Fett/Kursiv, Breite, Höhe, Deckkraft, Position, Ebene „Vorne“/„Hinten“, bei Formen Füll- und Randfarbe, Randstärke, Eckenradius. Doppelklick auf einen Text bearbeitet ihn direkt; **fett** und *kursiv* gehen im Text.\n- Platzhalter {title}, {date}, {images}, {author} werden beim Export ersetzt.\nMit „Speichern (… Elemente)“ übernehmen. Das „✕“ oder „Abbrechen“ fragt bei ungespeicherten Änderungen, ob sie verworfen werden sollen („Verwerfen“ oder „Weiter bearbeiten“). Die Startseite ersetzt die automatische Titelseite und hat keine Kopf- und Fußzeile.",
       "facts": [],
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/pdf-designer/PdfPageDesigner.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/pdf-designer/PdfDesignerTools.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/pdf-designer/PdfDesignerProperties.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/pdf-designer/PdfDesignerImagePicker.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/ExportSettingsModal.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]
@@ -3311,42 +3311,42 @@
         "add comment page"
       ],
       "public_url": "https://kodinitools.com/bilderseriebearbeiten/app?lang=en",
-      "content": "In the PDF window tick “Design Custom Front Page” or “Add Comment Page” and click “Design Front Page” or “Design Comment Page”.\n- “Tools”: “Add Text”, “Add Image” (from the device), “From image series (…)” for images already loaded, “Shapes” rectangle, circle, line, “Clear Page”.\n- “Properties” of the selected element: text, font, font size, text color, alignment, bold/italic, width, height, opacity, position, layer front/back, for shapes fill and stroke color, stroke width, corner radius. Double-click a text to edit it directly; **bold** and *italic* work inside the text.\n- Placeholders {title}, {date}, {images}, {author} are replaced on export.\nApply with “Save (… elements)”. The “✕” or “Cancel” discards the changes without asking. The front page replaces the automatic title page and has no header or footer.",
+      "content": "In the PDF window tick “Design Custom Front Page” or “Add Comment Page” and click “Design Front Page” or “Design Comment Page”.\n- “Tools”: “Add Text”, “Add Image” (from the device), “From image series (…)” for images already loaded, “Shapes” rectangle, circle, line, “Clear Page”.\n- “Properties” of the selected element: text, font, font size, text color, alignment, bold/italic, width, height, opacity, position, layer front/back, for shapes fill and stroke color, stroke width, corner radius. Double-click a text to edit it directly; **bold** and *italic* work inside the text.\n- Placeholders {title}, {date}, {images}, {author} are replaced on export.\nApply with “Save (… elements)”. The “✕” or “Cancel” asks whether to discard unsaved changes (“Discard” or “Keep editing”). The front page replaces the automatic title page and has no header or footer.",
       "facts": [],
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/pdf-designer/PdfPageDesigner.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/pdf-designer/PdfDesignerTools.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/pdf-designer/PdfDesignerProperties.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/pdf-designer/PdfDesignerImagePicker.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/ExportSettingsModal.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]
@@ -3384,37 +3384,37 @@
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/pdf-designer/PdfDesignerPageToolbar.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/pdf-designer/PdfDesignerArrange.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/pdf-designer/PdfDesignerBackground.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/pdf-designer/PdfDesignerPreview.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/pdf-designer/PdfPageDesigner.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]
@@ -3452,37 +3452,37 @@
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/pdf-designer/PdfDesignerPageToolbar.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/pdf-designer/PdfDesignerArrange.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/pdf-designer/PdfDesignerBackground.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/pdf-designer/PdfDesignerPreview.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/pdf-designer/PdfPageDesigner.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]
@@ -3519,22 +3519,22 @@
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/pdf-designer/PdfDesignerTemplates.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/lib/designer/templates.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]
@@ -3569,22 +3569,22 @@
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/pdf-designer/PdfDesignerTemplates.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/lib/designer/templates.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]
@@ -3611,27 +3611,27 @@
         "einzelnes bild"
       ],
       "public_url": "https://kodinitools.com/bilderseriebearbeiten/app",
-      "content": "Für ein einzelnes Bild klicken Sie auf der Bildkarte auf den Zauberstab („Bearbeiten und Exportieren“). Links sehen Sie die Vorschau mit Abmessungen und geschätzter Dateigröße, rechts die Bereiche Dateiname, Bildkommentar, Text, Filter, Zuschneiden, Transformationen, Größe ändern und Exportieren.\nSo sichern Sie das Ergebnis in der Serie:\n1. Bearbeiten.\n2. „Änderungen übernehmen“: wendet eine neue Größe an und zeigt „Nachher“.\n3. „Speichern“ (erscheint an derselben Stelle): schreibt alles in die Bildkarte zurück.\n„Abbrechen“, das „✕“ oder ein Klick neben das Fenster schließen den Editor ohne Rückfrage, alle ungespeicherten Änderungen gehen verloren. „Zurücksetzen“ stellt Bild, Filter und Dateinamen auf das Original zurück. Strg+Z/Strg+Y wirken im Editor auf die Editor-Schritte.",
+      "content": "Für ein einzelnes Bild klicken Sie auf der Bildkarte auf den Zauberstab („Bearbeiten und Exportieren“). Links sehen Sie die Vorschau mit Abmessungen und geschätzter Dateigröße, rechts die Bereiche Dateiname, Bildkommentar, Text, Filter, Zuschneiden, Transformationen, Größe ändern und Exportieren.\nSo sichern Sie das Ergebnis in der Serie:\n1. Bearbeiten.\n2. „Änderungen übernehmen“: wendet eine neue Größe an und zeigt „Nachher“.\n3. „Speichern“ (erscheint an derselben Stelle): schreibt alles in die Bildkarte zurück.\n„Abbrechen“, das „✕“ oder ein Klick neben das Fenster schließen den Editor. Gibt es ungespeicherte Änderungen, fragt das Tool vorher, ob sie verworfen werden sollen („Verwerfen“ oder „Weiter bearbeiten“). „Zurücksetzen“ stellt Bild, Filter und Dateinamen auf das Original zurück. Strg+Z/Strg+Y wirken im Editor auf die Editor-Schritte.",
       "facts": [],
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/ImageEditor.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/ImageCard.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]
@@ -3658,27 +3658,27 @@
         "edit a single image"
       ],
       "public_url": "https://kodinitools.com/bilderseriebearbeiten/app?lang=en",
-      "content": "For a single image, click the magic wand (“Edit and Export”) on the image card. On the left you see the preview with dimensions and estimated file size; on the right the sections File Name, Image comment, Text, Filters, Crop, Transformations, Resize and Export.\nTo keep the result in the series:\n1. Edit.\n2. “Apply changes”: applies a new size and shows “After”.\n3. “Save” (appears in the same place): writes everything back to the image card.\n“Cancel”, the “✕” or a click outside the window close the editor without asking; all unsaved changes are lost. “Reset” returns image, filters and file name to the original. Ctrl+Z/Ctrl+Y work on the editor steps inside the editor.",
+      "content": "For a single image, click the magic wand (“Edit and Export”) on the image card. On the left you see the preview with dimensions and estimated file size; on the right the sections File Name, Image comment, Text, Filters, Crop, Transformations, Resize and Export.\nTo keep the result in the series:\n1. Edit.\n2. “Apply changes”: applies a new size and shows “After”.\n3. “Save” (appears in the same place): writes everything back to the image card.\n“Cancel”, the “✕” or a click outside the window close the editor. If there are unsaved changes, the tool first asks whether to discard them (“Discard” or “Keep editing”). “Reset” returns image, filters and file name to the original. Ctrl+Z/Ctrl+Y work on the editor steps inside the editor.",
       "facts": [],
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/ImageEditor.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/ImageCard.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]
@@ -3709,27 +3709,27 @@
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/editor/EditorFiltersSection.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/ImageEditor.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/lib/core/filter-presets.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]
@@ -3760,27 +3760,27 @@
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/editor/EditorFiltersSection.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/ImageEditor.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/lib/core/filter-presets.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]
@@ -3810,37 +3810,37 @@
         "text aufs bild"
       ],
       "public_url": "https://kodinitools.com/bilderseriebearbeiten/app",
-      "content": "1. Im Editor im Bereich „Text“ auf „Text hinzufügen“ klicken.\n2. Text eingeben (mehrzeilig möglich) und auf dem Bild an die gewünschte Stelle ziehen.\n3. Einstellen: „Schriftgröße“ 6–300, „Schriftart“ (System wie Arial, Georgia, Impact oder eigene Schriften wie Satoshi), Farbe (Standard Weiß), Fett, Kursiv, Ausrichtung, „Deckkraft“, „Umrandung“ (Farbe, Breite 0–20) und „Schatten“ (Farbe, Deckkraft, Weichzeichner, Versatz X/Y).\nMehrere Textfelder sind möglich, „Text löschen“ entfernt das gewählte.\nBeim „Speichern“ wird der Text fest ins Bild gezeichnet und lässt sich danach nicht mehr bearbeiten; nur „Zurücksetzen“ auf das Original entfernt ihn. Hinweis: „Als Datei herunterladen“ enthält derzeit nur Text, der bereits gespeichert ist; speichern Sie also zuerst und öffnen Sie den Editor dann erneut.",
+      "content": "1. Im Editor im Bereich „Text“ auf „Text hinzufügen“ klicken.\n2. Text eingeben (mehrzeilig möglich) und auf dem Bild an die gewünschte Stelle ziehen.\n3. Einstellen: „Schriftgröße“ 6–300, „Schriftart“ (System wie Arial, Georgia, Impact oder eigene Schriften wie Satoshi), Farbe (Standard Weiß), Fett, Kursiv, Ausrichtung, „Deckkraft“, „Umrandung“ (Farbe, Breite 0–20) und „Schatten“ (Farbe, Deckkraft, Weichzeichner, Versatz X/Y).\nMehrere Textfelder sind möglich, „Text löschen“ entfernt das gewählte.\nBeim „Speichern“ wird der Text fest ins Bild gezeichnet und lässt sich danach nicht mehr bearbeiten; nur „Zurücksetzen“ auf das Original entfernt ihn. „Als Datei herunterladen“ enthält auch noch nicht übernommenen Text.",
       "facts": [],
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/editor/EditorTextSection.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/TextOverlay.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/ImageEditor.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/lib/core/types.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]
@@ -3870,37 +3870,37 @@
         "text on image"
       ],
       "public_url": "https://kodinitools.com/bilderseriebearbeiten/app?lang=en",
-      "content": "1. In the editor, click “Add text” in the “Text” section.\n2. Enter the text (multiple lines allowed) and drag it to the desired spot on the image.\n3. Adjust: “Font size” 6–300, “Font” (system fonts such as Arial, Georgia, Impact or custom fonts such as Satoshi), color (default white), bold, italic, alignment, “Opacity”, “Stroke” (color, width 0–20) and “Shadow” (color, opacity, blur, offset X/Y).\nSeveral text boxes are possible; “Delete text” removes the selected one.\nOn “Save” the text is burned into the image and can no longer be edited; only resetting to the original removes it. Note: “Download as file” currently only includes text that has already been saved; so save first and then open the editor again.",
+      "content": "1. In the editor, click “Add text” in the “Text” section.\n2. Enter the text (multiple lines allowed) and drag it to the desired spot on the image.\n3. Adjust: “Font size” 6–300, “Font” (system fonts such as Arial, Georgia, Impact or custom fonts such as Satoshi), color (default white), bold, italic, alignment, “Opacity”, “Stroke” (color, width 0–20) and “Shadow” (color, opacity, blur, offset X/Y).\nSeveral text boxes are possible; “Delete text” removes the selected one.\nOn “Save” the text is burned into the image and can no longer be edited; only resetting to the original removes it. “Download as file” also includes text not applied yet.",
       "facts": [],
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/editor/EditorTextSection.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/TextOverlay.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/ImageEditor.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/lib/core/types.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]
@@ -3939,32 +3939,32 @@
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/editor/EditorCropSection.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/editor/EditorTransformSection.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/CropTool.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/ImageEditor.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]
@@ -4000,32 +4000,32 @@
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/editor/EditorCropSection.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/editor/EditorTransformSection.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/CropTool.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/ImageEditor.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]
@@ -4055,37 +4055,37 @@
         "direkt herunterladen"
       ],
       "public_url": "https://kodinitools.com/bilderseriebearbeiten/app",
-      "content": "- „Größe ändern“: Modus „Exakt“ (Breite B und Höhe H bis 5.000 px, das Kettensymbol koppelt beide), „Prozent“, „Lange Kante“ oder „Einpassen“, optional „Nicht vergrößern“. „Ergebnis: … → … px“ zeigt die neue Größe, „Ursprungsgröße“ setzt sie zurück. Angewendet wird sie mit „Änderungen übernehmen“.\n- „Exportieren“: Format wählen (PNG, JPEG, WebP, PDF, je nach Browser auch BMP oder GIF) und „Als Datei herunterladen“. Die Datei bekommt den Namen aus „Dateiname“ und enthält Filter, Rahmen und Wasserzeichen (JPEG/WebP mit 95 % Qualität). Das PDF enthält das Bild und den Bildkommentar.\nDer Download ändert nichts an der Serie; dafür braucht es „Speichern“. Bei einem Fehler erscheint „Fehler beim Erstellen des Bildes: …“; versuchen Sie dann ein anderes Format.",
+      "content": "- „Größe ändern“: Modus „Exakt“ (Breite B und Höhe H bis 10.000 px, das Kettensymbol koppelt beide), „Prozent“, „Lange Kante“ oder „Einpassen“, optional „Nicht vergrößern“. „Ergebnis: … → … px“ zeigt die neue Größe, „Ursprungsgröße“ setzt sie zurück. Angewendet wird sie mit „Änderungen übernehmen“.\n- „Exportieren“: Format wählen (PNG, JPEG, WebP, PDF, je nach Browser auch BMP oder GIF) und „Als Datei herunterladen“. Die Datei bekommt den Namen aus „Dateiname“ und enthält Filter, Rahmen, Wasserzeichen und auch noch nicht übernommenen Text (JPEG/WebP mit 95 % Qualität). Das PDF enthält das Bild und den Bildkommentar.\nDer Download ändert nichts an der Serie; dafür braucht es „Speichern“. Bei einem Fehler erscheint „Fehler beim Erstellen des Bildes: …“; versuchen Sie dann ein anderes Format.",
       "facts": [],
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/editor/EditorResizeSection.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/editor/EditorExportSection.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/ImageEditor.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/lib/features/export-pdf.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]
@@ -4115,37 +4115,37 @@
         "straight from the editor"
       ],
       "public_url": "https://kodinitools.com/bilderseriebearbeiten/app?lang=en",
-      "content": "- “Resize”: mode “Exact” (width W and height H up to 5,000 px, the chain icon links both), “Percent”, “Long edge” or “Fit”, optionally “Don’t enlarge”. “Result: … → … px” shows the new size, “Original size” resets it. It is applied with “Apply changes”.\n- “Export”: choose the format (PNG, JPEG, WebP, PDF, depending on the browser also BMP or GIF) and click “Download as file”. The file takes the name from “File Name” and contains filters, border and watermark (JPEG/WebP at 95 % quality). The PDF contains the image and the image comment.\nThe download does not change the series; that needs “Save”. On an error, “Error creating the image: …” appears; then try another format.",
+      "content": "- “Resize”: mode “Exact” (width W and height H up to 10,000 px, the chain icon links both), “Percent”, “Long edge” or “Fit”, optionally “Don’t enlarge”. “Result: … → … px” shows the new size, “Original size” resets it. It is applied with “Apply changes”.\n- “Export”: choose the format (PNG, JPEG, WebP, PDF, depending on the browser also BMP or GIF) and click “Download as file”. The file takes the name from “File Name” and contains filters, border, watermark and also text not applied yet (JPEG/WebP at 95 % quality). The PDF contains the image and the image comment.\nThe download does not change the series; that needs “Save”. On an error, “Error creating the image: …” appears; then try another format.",
       "facts": [],
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/editor/EditorResizeSection.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/editor/EditorExportSection.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/ImageEditor.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/lib/features/export-pdf.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]
@@ -4181,42 +4181,42 @@
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/lib/core/session-store.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/stores/imageStore.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/views/AppPage.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/stores/pdfDocument.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/lib/core/recipes.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/lib/designer/templates.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]
@@ -4252,42 +4252,42 @@
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/lib/core/session-store.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/stores/imageStore.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/views/AppPage.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/stores/pdfDocument.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/lib/core/recipes.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/lib/designer/templates.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]
@@ -4317,37 +4317,37 @@
         "an anderes tool"
       ],
       "public_url": "https://kodinitools.com/bilderseriebearbeiten/app",
-      "content": "Nach jedem Export erscheint „Export erfolgreich!“:\n- „Weiter bearbeiten“ schließt das Fenster, die Serie bleibt.\n- „Neues Projekt“ entfernt sofort alle Bilder (Strg+Z holt sie zurück).\n- Unter „Weitere KodiniTools“ öffnen Bildkonverter, Collage Maker oder Color Extractor in einem neuen Tab und übernehmen die Bilder („… Bild(er) mitnehmen“). Übergeben werden höchstens 20 Bilder, verkleinert auf 1.200 px und als JPEG. Filter, Rahmen und Wasserzeichen sind dabei derzeit nicht enthalten, nur Drehen, Zuschnitt, Größe und gespeicherter Text.\nUmgekehrt: Kommen Bilder aus einem anderen KodiniTools-Werkzeug (z. B. der Bildergalerie), zeigt die Batch Bildbearbeitung „… Bilder bereit zur Übernahme“ mit „Bilder übernehmen“ oder „Verwerfen“. Die Übergabe läuft über den Browser-Speicher und verfällt nach 5 Minuten.",
+      "content": "Nach jedem Export erscheint „Export erfolgreich!“:\n- „Weiter bearbeiten“ schließt das Fenster, die Serie bleibt.\n- „Neues Projekt“ entfernt nach einer Rückfrage alle Bilder (Strg+Z holt sie zurück).\n- Unter „Weitere KodiniTools“ öffnen Bildkonverter, Collage Maker oder Color Extractor in einem neuen Tab und übernehmen die Bilder („… Bild(er) mitnehmen“). Übergeben werden höchstens 20 Bilder, verkleinert auf 1.200 px und als JPEG. Die Bilder enthalten alle Bearbeitungen wie beim Export: Filter, Rahmen, Wasserzeichen, Drehen, Zuschnitt, Größe und gespeicherten Text.\nUmgekehrt: Kommen Bilder aus einem anderen KodiniTools-Werkzeug (z. B. der Bildergalerie), zeigt die Batch Bildbearbeitung „… Bilder bereit zur Übernahme“ mit „Bilder übernehmen“ oder „Verwerfen“. Die Übergabe läuft über den Browser-Speicher und verfällt nach 5 Minuten.",
       "facts": [],
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/WizardNavigator.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/lib/core/handoff.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/HandoffReceiver.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/composables/useHandoffImport.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]
@@ -4377,37 +4377,37 @@
         "another tool"
       ],
       "public_url": "https://kodinitools.com/bilderseriebearbeiten/app?lang=en",
-      "content": "After every export, “Export Successful!” appears:\n- “Continue Editing” closes the window; the series stays.\n- “New Project” removes all images immediately (Ctrl+Z brings them back).\n- Under “More KodiniTools”, Image Converter, Collage Maker or Color Extractor open in a new tab and take over the images (“… image(s) to transfer”). At most 20 images are passed, reduced to 1,200 px and as JPEG. Filters, border and watermark are currently not included, only rotation, crop, size and saved text.\nThe other way round: if images come from another KodiniTools tool (e.g. the image gallery), the Batch Image Editor shows “… images ready to import” with “Import Images” or “Dismiss”. The transfer uses browser storage and expires after 5 minutes.",
+      "content": "After every export, “Export Successful!” appears:\n- “Continue Editing” closes the window; the series stays.\n- “New Project” removes all images after a confirmation (Ctrl+Z brings them back).\n- Under “More KodiniTools”, Image Converter, Collage Maker or Color Extractor open in a new tab and take over the images (“… image(s) to transfer”). At most 20 images are passed, reduced to 1,200 px and as JPEG. The images include all edits as in an export: filters, border, watermark, rotation, crop, size and saved text.\nThe other way round: if images come from another KodiniTools tool (e.g. the image gallery), the Batch Image Editor shows “… images ready to import” with “Import Images” or “Dismiss”. The transfer uses browser storage and expires after 5 minutes.",
       "facts": [],
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/WizardNavigator.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/lib/core/handoff.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/HandoffReceiver.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/composables/useHandoffImport.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]
@@ -4437,37 +4437,37 @@
         "entpacken"
       ],
       "public_url": "https://kodinitools.com/bilderseriebearbeiten/app",
-      "content": "- Export-Leiste oder Bearbeiten-Knöpfe fehlen bzw. sind grau: Es ist kein Bild ausgewählt. Bildkarte anklicken oder Strg+A.\n- „Keine Bilder ausgewählt.“ / „Keine Bilder zum Exportieren ausgewählt.“: zuerst Bilder auswählen.\n- „Fehler beim Exportieren. Bitte erneut versuchen.“: Der Export ist gescheitert, oft wegen zu wenig Arbeitsspeicher bei sehr vielen oder sehr großen Bildern. Weniger Bilder auf einmal exportieren, andere Tabs schließen, Browser neu starten. Beim SVG-Export kann auch die Grenze von 100 Bildern pro Durchgang die Ursache sein.\n- „PDF mit … Bildern erstellt, … Bild(er) konnten nicht übernommen werden: …“: Die genannten Bilder fehlen im PDF; prüfen oder neu laden.\n- „Speichern abgebrochen: … von … Bildern gespeichert“ bzw. „PDF-Export abgebrochen“: Sie haben abgebrochen.\n- „Der SVG-Konvertierungsservice ist nicht verfügbar.“: Server nicht erreichbar, später erneut versuchen.",
+      "content": "- Export-Leiste oder Bearbeiten-Knöpfe fehlen bzw. sind grau: Es ist kein Bild ausgewählt. Bildkarte anklicken oder Strg+A.\n- „Keine Bilder ausgewählt.“ / „Keine Bilder zum Exportieren ausgewählt.“: zuerst Bilder auswählen.\n- „Fehler beim Exportieren. Bitte erneut versuchen.“: Der Export ist gescheitert, oft wegen zu wenig Arbeitsspeicher bei sehr vielen oder sehr großen Bildern. Weniger Bilder auf einmal exportieren, andere Tabs schließen, Browser neu starten.\n- „PDF mit … Bildern erstellt, … Bild(er) konnten nicht übernommen werden: …“: Die genannten Bilder fehlen im PDF; prüfen oder neu laden.\n- „Speichern abgebrochen: … von … Bildern gespeichert“ bzw. „PDF-Export abgebrochen“: Sie haben abgebrochen.\n- „Der SVG-Konvertierungsservice ist nicht verfügbar.“: Server nicht erreichbar, später erneut versuchen.",
       "facts": [],
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/views/AppPage.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/StatusBar.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/lib/features/export-svg.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/ExportSettingsModal.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]
@@ -4495,37 +4495,37 @@
         "extract"
       ],
       "public_url": "https://kodinitools.com/bilderseriebearbeiten/app?lang=en",
-      "content": "- Export bar or edit buttons are missing or grey: no image is selected. Click an image card or press Ctrl+A.\n- “No images selected.” / “No images selected to export.”: select images first.\n- “Export failed. Please try again.”: the export did not work, often because of too little memory with very many or very large images. Export fewer images at once, close other tabs, restart the browser. For the SVG export the limit of 100 images per run can also be the cause.\n- “PDF with … images created, … image(s) could not be included: …”: the named images are missing from the PDF; check them or load them again.\n- “Saving cancelled: … of … images saved” or “PDF export cancelled”: you cancelled.\n- “The SVG conversion service is unavailable.”: the server cannot be reached; try again later.",
+      "content": "- Export bar or edit buttons are missing or grey: no image is selected. Click an image card or press Ctrl+A.\n- “No images selected.” / “No images selected to export.”: select images first.\n- “Export failed. Please try again.”: the export did not work, often because of too little memory with very many or very large images. Export fewer images at once, close other tabs, restart the browser.\n- “PDF with … images created, … image(s) could not be included: …”: the named images are missing from the PDF; check them or load them again.\n- “Saving cancelled: … of … images saved” or “PDF export cancelled”: you cancelled.\n- “The SVG conversion service is unavailable.”: the server cannot be reached; try again later.",
       "facts": [],
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/views/AppPage.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/StatusBar.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/lib/features/export-svg.ts"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/ExportSettingsModal.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]
@@ -4556,32 +4556,32 @@
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/views/AppPage.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/ImagePreview.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/ImageEditor.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/pdf-designer/PdfPageDesigner.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]
@@ -4613,32 +4613,32 @@
       "provenance": [
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/views/AppPage.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/ImagePreview.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/ImageEditor.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/components/pdf-designer/PdfPageDesigner.vue"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Bilder-Batchbearbeitung",
-          "commit": "2639559528",
+          "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
       ]

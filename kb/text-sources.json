@@ -631,34 +631,6 @@
       "content": "Open the Playlist Generator\nGo to kodinitools.com/playlist_generator — free, no registration.\nAdd audio files\nSelect individual files or entire folders, drag and drop them, or paste with Ctrl+V. The interactive track list immediately shows the number of tracks and the total duration.\nSet the playback order\nAlphabetical, by date, by artist, random or manual — in manual mode simply drag the tracks to the position you want. Individual tracks can be unchecked or removed.\nName the playlist & choose a format\nEnter a name and choose the preview format on the right. The preview updates live — you see exactly what ends up in the file.\nSave or copy\nIn Chrome and Edge, “Save As...” opens the save dialog where you choose the folder; in other browsers the file goes to the downloads folder. Alternatively, put the content on the clipboard with “Copy”.\nImportant for M3U and XSPF: Save the playlist file in the same folder as your audio files. Only then can VLC, Winamp and others find the tracks, because by default the list contains only the file names."
     },
     {
-      "id": "bilder-batchbearbeitung.faq.faq-q3-question.de",
-      "verdict": "korrigiert",
-      "reason": "Text: „auch in mehreren Formaten gleichzeitig“. Code: Speichern… schreibt jede Datei in genau einem gewählten Format (ExportSettingsModal.vue, AppPage.vue); auch der Tooltip de.json:366 ist veraltet.",
-      "source_hash": "ce296e678a22",
-      "content": "Wählen Sie die gewünschten Bilder durch einen Klick auf die Karten aus. Über dem Raster erscheint dann die Export-Leiste. Klicken Sie dort auf „Speichern…“, wählen Sie ein Format (PNG, JPG oder WebP) und die Qualität. Ein einzelnes Bild speichern Sie unter einem Namen Ihrer Wahl, mehrere Bilder in einen Ordner. Für ein zweites Format wiederholen Sie den Export. Alternativ erstellt „ZIP“ ein Archiv der bearbeiteten Bilder."
-    },
-    {
-      "id": "bilder-batchbearbeitung.faq.faq-q3-question.en",
-      "verdict": "korrigiert",
-      "reason": "Text: “in several formats at once”. Code: Save As… writes every file in exactly one chosen format (ExportSettingsModal.vue, AppPage.vue); the tooltip en.json is outdated too.",
-      "source_hash": "d5a606511a7c",
-      "content": "Select the desired images by clicking on their cards. The export bar then appears above the grid. Click “Save As…”, choose a format (PNG, JPG or WebP) and the quality. A single image is saved under a name of your choice, several images go into a folder. For a second format, run the export again. Alternatively, “ZIP” creates an archive of the edited images."
-    },
-    {
-      "id": "bilder-batchbearbeitung.faq.faq-q8-question.de",
-      "verdict": "korrigiert",
-      "reason": "Text: Schaltfläche „Löschen“ in der Werkzeugleiste. Code: Papierkorb-Symbol „Auswahl löschen“ in der Gruppe „Auswahl“ der Statusleiste, mit Rückfrage; auch Entf/Rücktaste (StatusBar.vue, imageStore.ts).",
-      "source_hash": "727767734757",
-      "content": "Um ein einzelnes Bild zu entfernen, klicken Sie auf das X-Symbol auf der Bildkarte. Um mehrere Bilder zu entfernen, wählen Sie diese aus und klicken Sie in der Statusleiste in der Gruppe „Auswahl“ auf das Papierkorb-Symbol („Auswahl löschen“) oder drücken Sie Entf. Vor dem Löschen der Auswahl fragt das Tool nach."
-    },
-    {
-      "id": "bilder-batchbearbeitung.faq.faq-q8-question.en",
-      "verdict": "korrigiert",
-      "reason": "Text: “Delete” button. Code: trash icon “Delete selection” in the “Selection” group of the status bar, with confirmation; Del/Backspace also work (StatusBar.vue, imageStore.ts).",
-      "source_hash": "9aee49e7940a",
-      "content": "Click the X icon on a card to remove a single image. To remove several images, select them and click the trash icon (“Delete selection”) in the “Selection” group of the status bar, or press Del. The tool asks for confirmation before deleting the selection."
-    },
-    {
       "id": "bilder-batchbearbeitung.anleitung.blog-bilder-batch-verkleinern-3.de",
       "verdict": "korrigiert",
       "reason": "Text: Schaltfläche „Alle konvertieren“, Formatwahl beim Verkleinern. Code: Größe über Stapelbearbeitung › Transformationen › „Größe anwenden“, Format erst beim Export (Speichern…/ZIP); es gibt kein „Alle konvertieren“ (BatchResizeSubsection.vue, ExportBar.vue).",
@@ -699,6 +671,30 @@
       "reason": "Text: “Toggle All”, “Save As…” produces a ZIP, only 5 formats. Code: button “Select/Deselect all”; Save As… writes single files into a folder, a ZIP comes from “ZIP”; AVIF also loads (StatusBar.vue, AppPage.vue, image-types.ts).",
       "source_hash": "19c6a000ebbf",
       "content": "Open the batch image editor\nGo to kodinitools.com/bilderseriebearbeiten — free, no registration.\nLoad images\nDrag and drop files into the area, click \"Select Files\" or simply \"Select Folder\". Ctrl+V from the clipboard works too. JPEG, PNG, WebP, BMP, GIF and AVIF are supported.\nSelect images\nUse “Select/Deselect all” in the “Selection” group of the status bar to mark all images at once, or click individual images. The Batch Edit panel shows at the top left how many images are selected.\nDesign the watermark\nIn the \"Batch Edit\" panel open the \"Watermark\" tab, tick \"Enable watermark\" and type the text, for example \"© My Name\". Then set font, font size, color, opacity, rotation and position. The gallery updates with every change.\nExport\nIn the export bar choose “Save As…” (single files into a folder) or “ZIP” (one archive) and set format and quality there. Every image has the watermark burned in. Alternatively, export the images directly as a PDF.\nTip for a subtle yet effective watermark: white text at 30 to 50 % opacity works on most photos. For client previews that must not be reused without permission, choose \"Tile\" with −30° rotation: the text then covers the whole subject and cannot simply be cropped away."
+    },
+    {
+      "id": "bilder-batchbearbeitung.faq.faq-q3-question.de",
+      "verdict": "ok",
+      "reason": "Stimmt: Tool-FAQ wurde mit PR #275 an den Code angepasst (ein Format pro Export; Papierkorb „Auswahl löschen“ mit Rückfrage).",
+      "source_hash": "48fbdcb3ef1b"
+    },
+    {
+      "id": "bilder-batchbearbeitung.faq.faq-q8-question.de",
+      "verdict": "ok",
+      "reason": "Stimmt: Tool-FAQ wurde mit PR #275 an den Code angepasst (ein Format pro Export; Papierkorb „Auswahl löschen“ mit Rückfrage).",
+      "source_hash": "8cdd28a5d81d"
+    },
+    {
+      "id": "bilder-batchbearbeitung.faq.faq-q3-question.en",
+      "verdict": "ok",
+      "reason": "Correct: tool FAQ was aligned with the code in PR #275 (one format per export; trash icon “Delete selection” with confirmation).",
+      "source_hash": "d5b4097f662a"
+    },
+    {
+      "id": "bilder-batchbearbeitung.faq.faq-q8-question.en",
+      "verdict": "ok",
+      "reason": "Correct: tool FAQ was aligned with the code in PR #275 (one format per export; trash icon “Delete selection” with confirmation).",
+      "source_hash": "783d2110333e"
     }
   ]
 }
