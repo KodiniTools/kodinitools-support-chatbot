@@ -695,6 +695,102 @@
       "verdict": "ok",
       "reason": "Correct: tool FAQ was aligned with the code in PR #275 (one format per export; trash icon “Delete selection” with confirmation).",
       "source_hash": "783d2110333e"
+    },
+    {
+      "id": "equalizer-19.faq.faq-q1.de",
+      "verdict": "ok",
+      "reason": "Stimmt nach Equalizer-19 PR #114 mit dem Code überein (vorher korrigiert: Text: „19-Band parametrischer Equalizer“. Code: feste Mittenfrequenzen und feste Güte Q 2,5, nur die Verstärkung je Band ist einstellbar (src/utils/presets.ts:6-16, src/stores/audioEngine.ts:132-145), also kein parametrischer EQ.)",
+      "source_hash": "d175f05c5580"
+    },
+    {
+      "id": "equalizer-19.faq.faq-q1.en",
+      "verdict": "ok",
+      "reason": "Matches the code after Equalizer-19 PR #114 (previously corrected: Text: “19-band parametric equalizer”. Code: fixed centre frequencies and fixed Q 2.5, only the gain per band is adjustable (src/utils/presets.ts:6-16, src/stores/audioEngine.ts:132-145), so not a parametric EQ.)",
+      "source_hash": "f4b383e1faea"
+    },
+    {
+      "id": "equalizer-19.faq.faq-eq-q2.de",
+      "verdict": "ok",
+      "reason": "Stimmt nach Equalizer-19 PR #114 mit dem Code überein (vorher korrigiert: Text: „Rock betont Mitten und Höhen“. Code: Rock hebt Bässe (+4 dB bei 20/30 Hz) und Höhen (+3 dB) an und senkt die tiefen Mitten (−1 dB bei 200–450 Hz) (src/utils/presets.ts:54).)",
+      "source_hash": "04e5eb3b2212"
+    },
+    {
+      "id": "equalizer-19.faq.faq-eq-q2.en",
+      "verdict": "ok",
+      "reason": "Matches the code after Equalizer-19 PR #114 (previously corrected: Text: “Rock emphasizes mids and highs”. Code: Rock boosts bass (+4 dB at 20/30 Hz) and highs (+3 dB) and cuts the low mids (−1 dB at 200–450 Hz) (src/utils/presets.ts:54).)",
+      "source_hash": "ebb3684ed2dc"
+    },
+    {
+      "id": "equalizer-19.faq.faq-rec-q6.de",
+      "verdict": "ok",
+      "reason": "Stimmt nach Equalizer-19 PR #114 mit dem Code überein (vorher korrigiert: Text: „Master-Lautstärke“ wird übernommen. Code: Der Export nutzt die feste interne Ausgangsverstärkung (masterGain 0,7, ohne Regler); der Lautstärkeregler der Player-Leiste wirkt nicht (src/composables/useOfflineExport.ts:31-42, src/stores/audioEngine.ts:70, src/stores/player.ts:23).)",
+      "source_hash": "bae2c1f6fb4b"
+    },
+    {
+      "id": "equalizer-19.faq.faq-rec-q6.en",
+      "verdict": "ok",
+      "reason": "Matches the code after Equalizer-19 PR #114 (previously corrected: Text: “master volume” is applied. Code: the export uses the fixed internal output gain (masterGain 0.7, no control); the player bar volume slider does not apply (src/composables/useOfflineExport.ts:31-42, src/stores/audioEngine.ts:70, src/stores/player.ts:23).)",
+      "source_hash": "e9c02a91dee3"
+    },
+    {
+      "id": "equalizer-19.anleitung.blog-equalizer-19-band-5.de",
+      "verdict": "ok",
+      "reason": "Stimmt nach Kodinitools-Home PR #547 mit dem Code überein (vorher korrigiert: Text: Spektrum „darunter“, Kompressor „einschalten (optional)“. Code: Spektrum läuft hinter der Kurve (EqCurveEditor.vue); der Kompressor ist beim Start eingeschaltet (src/stores/audioEngine.ts:76).)",
+      "source_hash": "e507d53b01cb"
+    },
+    {
+      "id": "equalizer-19.anleitung.blog-equalizer-19-band-5.en",
+      "verdict": "ok",
+      "reason": "Matches the code after Kodinitools-Home PR #547 (previously corrected: Text: spectrum “below”, “Enable the compressor (optional)”. Code: the spectrum runs behind the curve (EqCurveEditor.vue); the compressor is on from the start (src/stores/audioEngine.ts:76).)",
+      "source_hash": "dd37e27b3bb9"
+    },
+    {
+      "id": "equalizer-19.anleitung.blog-equalizer-19-band-6.de",
+      "verdict": "ok",
+      "reason": "Stimmt nach Kodinitools-Home PR #547 mit dem Code überein (vorher korrigiert: Text: EQ-„Preset Podcast“. Code: Ein EQ-Preset Podcast gibt es nicht; Podcast ist ein Kompressor-Preset, das Stimm-Preset des EQ heißt Vocal (src/utils/presets.ts:52-63, 74-118).)",
+      "source_hash": "d92003575dc5"
+    },
+    {
+      "id": "equalizer-19.anleitung.blog-equalizer-19-band-6.en",
+      "verdict": "ok",
+      "reason": "Matches the code after Kodinitools-Home PR #547 (previously corrected: Text: EQ “Podcast preset”. Code: there is no Podcast EQ preset; Podcast is a compressor preset, the EQ voice preset is Vocal (src/utils/presets.ts:52-63, 74-118).)",
+      "source_hash": "e3006387a5c6"
+    },
+    {
+      "id": "equalizer-19.anleitung.blog-equalizer-19-aufnahme-6.de",
+      "verdict": "ok",
+      "reason": "Stimmt nach Kodinitools-Home PR #547 mit dem Code überein (vorher korrigiert: Text: „bei Bedarf den Kompressor aktivieren“. Code: Der Kompressor ist beim Start eingeschaltet (src/stores/audioEngine.ts:76).)",
+      "source_hash": "729bc0a9d277"
+    },
+    {
+      "id": "equalizer-19.anleitung.blog-equalizer-19-aufnahme-6.en",
+      "verdict": "ok",
+      "reason": "Matches the code after Kodinitools-Home PR #547 (previously corrected: Text: “enable the compressor if needed”. Code: the compressor is on from the start (src/stores/audioEngine.ts:76).)",
+      "source_hash": "0580ac0c11b1"
+    },
+    {
+      "id": "equalizer-19.anleitung.blog-equalizer-19-aufnahme-7.de",
+      "verdict": "ok",
+      "reason": "Stimmt nach Kodinitools-Home PR #547 mit dem Code überein (vorher korrigiert: Text: EQ-„Preset Podcast“. Code: Podcast ist ein Kompressor-Preset, Vocal ein EQ- und Kompressor-Preset (src/utils/presets.ts:52-63, 74-118).)",
+      "source_hash": "b562f0256b9d"
+    },
+    {
+      "id": "equalizer-19.anleitung.blog-equalizer-19-aufnahme-7.en",
+      "verdict": "ok",
+      "reason": "Matches the code after Kodinitools-Home PR #547 (previously corrected: Text: EQ “Podcast preset”. Code: Podcast is a compressor preset, Vocal is both an EQ and a compressor preset (src/utils/presets.ts:52-63, 74-118).)",
+      "source_hash": "7ba43a6f5ec5"
+    },
+    {
+      "id": "equalizer-19.faq.faq-rec-q3.de",
+      "verdict": "ok",
+      "reason": "Stimmt nach Equalizer-19 PR #114 mit dem Code überein (vorher korrigiert: Text nennt nur die Dateiwiedergabe. Code: Beim Audio-Eingang ist „Mithören“ standardmäßig aus, die Aufnahme läuft trotzdem; die Aufnahme startet die Wiedergabe nicht selbst (src/composables/useInputSource.ts, src/composables/useOutputRecorder.ts:271-300).)",
+      "source_hash": "ce82b0d2a6f0"
+    },
+    {
+      "id": "equalizer-19.faq.faq-rec-q3.en",
+      "verdict": "ok",
+      "reason": "Matches the code after Equalizer-19 PR #114 (previously corrected: Text covers file playback only. Code: with the audio input “Monitor” is off by default, recording still runs; recording does not start playback by itself (src/composables/useInputSource.ts, src/composables/useOutputRecorder.ts:271-300).)",
+      "source_hash": "a58b5ccc5dc8"
     }
   ]
 }

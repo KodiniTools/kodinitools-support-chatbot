@@ -1,0 +1,3622 @@
+{
+  "tool_id": "equalizer-19",
+  "sections": [
+    {
+      "id": "equalizer-19.bedienung.eq-baender.de",
+      "tool_id": "equalizer-19",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Equalizer-Bänder im 19-Band EQ Pro einstellen",
+      "keywords": [
+        "band",
+        "bänder",
+        "kurve",
+        "regler",
+        "frequenz",
+        "anheben",
+        "absenken",
+        "db",
+        "ziehen",
+        "doppelklick",
+        "equalizer einstellen",
+        "stellen",
+        "bänder einstellen"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/app",
+      "content": "So stellen Sie die Bänder ein: Ziehen Sie in der Karte „Equalizer“ einen Punkt der Kurve nach oben (anheben) oder nach unten (absenken). Jeder der 19 Punkte ist ein Band zwischen 20 Hz und 20 kHz.\n- Bereich: −12 bis +12 dB in Schritten von 0,5 dB.\n- Doppelklick auf ein Band setzt es auf 0 dB.\n- Tastatur: Punkt anklicken oder mit Tab wählen. Pfeil auf/ab ändert um 0,5 dB, mit Umschalt oder Bild auf/ab um 3 dB. Pos1 und Ende setzen −12 bzw. +12 dB, 0, Rücktaste oder Entf setzen 0 dB. Pfeil links/rechts wechselt zum Nachbarband.\n- Die Zeile unter der Kurve zeigt den Wert jedes Bandes; ein Klick darauf wählt das Band.\n- Hinter der Kurve läuft das Live-Spektrum des bearbeiteten Klangs.\nIst der Equalizer ausgeschaltet (Ein/Aus-Symbol vor der Preset-Auswahl), lässt sich die Kurve nicht bearbeiten.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/equalizer/EqCurveEditor.vue"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/utils/presets.ts",
+          "lines": "6-16"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/stores/audioEngine.ts",
+          "lines": "153-166"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "71faaede66a84b34a6285d451153d7318bbfb42308f32f2e3958a4b30300754e",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "equalizer-19.bedienung.eq-baender.en",
+      "tool_id": "equalizer-19",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Adjust the equalizer bands in the 19-Band EQ Pro",
+      "keywords": [
+        "band",
+        "bands",
+        "curve",
+        "slider",
+        "frequency",
+        "boost",
+        "cut",
+        "db",
+        "drag",
+        "double-click",
+        "adjust equalizer"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/app?lang=en",
+      "content": "In the “Equalizer” card, drag a point of the curve up (boost) or down (cut). Each of the 19 points is a band between 20 Hz and 20 kHz.\n- Range: −12 to +12 dB in 0.5 dB steps.\n- Double-clicking a band sets it to 0 dB.\n- Keyboard: click a point or select it with Tab. Arrow up/down changes it by 0.5 dB, with Shift or Page Up/Down by 3 dB. Home and End set −12 and +12 dB, 0, Backspace or Delete set 0 dB. Arrow left/right moves to the neighbouring band.\n- The row below the curve shows the value of each band; clicking it selects the band.\n- The live spectrum of the processed sound runs behind the curve.\nWhile the equalizer is switched off (power icon in front of the preset selection), the curve cannot be edited.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/equalizer/EqCurveEditor.vue"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/utils/presets.ts",
+          "lines": "6-16"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/stores/audioEngine.ts",
+          "lines": "153-166"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "1844e9ac25fd8497a9ddac6762b06c2ad677985ab4eab585c548deba90bf1a66",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "equalizer-19.bedienung.eq-presets.de",
+      "tool_id": "equalizer-19",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Welche Equalizer-Presets gibt es im 19-Band EQ Pro?",
+      "keywords": [
+        "preset",
+        "presets",
+        "vorlage",
+        "rock",
+        "pop",
+        "jazz",
+        "classical",
+        "electronic",
+        "vocal",
+        "bass boost",
+        "treble boost",
+        "v-shape",
+        "flat",
+        "custom",
+        "benutzerdefiniert"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/app",
+      "content": "Die Preset-Auswahl oben in der Karte „Equalizer“ enthält unter „Integriert“ zehn Vorlagen:\n- Flat: alle Bänder auf 0 dB.\n- Rock: Bässe (bis +4 dB) und Höhen (bis +3 dB) angehoben, tiefe Mitten leicht abgesenkt.\n- Pop: Mitten leicht angehoben, Tiefbass und oberste Höhen leicht abgesenkt.\n- Jazz und Classical: Bässe und Höhen leicht angehoben.\n- Electronic: kräftiger Tiefbass (+5 dB), tiefe Mitten abgesenkt, Höhen angehoben.\n- Vocal: Tiefbass abgesenkt, Stimmbereich um 1,4 bis 2 kHz um +3 dB angehoben.\n- Bass Boost: bis +8 dB unter 200 Hz. Treble Boost: bis +4 dB ab 6,3 kHz.\n- V-Shape: Bässe und Höhen angehoben, Mitten bis −3 dB abgesenkt.\nEin Preset wirkt sofort und lässt sich danach Band für Band anpassen. Sobald Sie ein Band ändern, zeigt die Auswahl „Benutzerdefiniert“.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/utils/presets.ts",
+          "lines": "52-63"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/equalizer/EqPresetControls.vue"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/Equalizer.vue"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "bbba32feb41435b05818d39d2281182480f0878000b41ee9d6298ee4ca575b5e",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "equalizer-19.bedienung.eq-presets.en",
+      "tool_id": "equalizer-19",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Which equalizer presets does the 19-Band EQ Pro have?",
+      "keywords": [
+        "preset",
+        "presets",
+        "template",
+        "rock",
+        "pop",
+        "jazz",
+        "classical",
+        "electronic",
+        "vocal",
+        "bass boost",
+        "treble boost",
+        "v-shape",
+        "flat",
+        "custom"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/app?lang=en",
+      "content": "The preset selection at the top of the “Equalizer” card lists ten templates under “Built-in”:\n- Flat: all bands at 0 dB.\n- Rock: bass (up to +4 dB) and treble (up to +3 dB) boosted, low mids slightly cut.\n- Pop: mids slightly boosted, sub-bass and the very top slightly cut.\n- Jazz and Classical: bass and treble slightly boosted.\n- Electronic: strong sub-bass (+5 dB), low mids cut, treble boosted.\n- Vocal: sub-bass cut, voice range around 1.4 to 2 kHz boosted by +3 dB.\n- Bass Boost: up to +8 dB below 200 Hz. Treble Boost: up to +4 dB from 6.3 kHz.\n- V-Shape: bass and treble boosted, mids cut by up to −3 dB.\nA preset applies immediately and can then be adjusted band by band. As soon as you change a band, the selection shows “Custom”.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/utils/presets.ts",
+          "lines": "52-63"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/equalizer/EqPresetControls.vue"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/Equalizer.vue"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "04d25700ca3374ecddfa5949d1da19c7aa08d12f1fb5931799b231326fdb3500",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "equalizer-19.bedienung.eq-presets-eigene.de",
+      "tool_id": "equalizer-19",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Eigenes Equalizer-Preset speichern, wählen und löschen",
+      "keywords": [
+        "eigenes preset",
+        "preset speichern",
+        "preset löschen",
+        "eigene presets",
+        "einstellung speichern",
+        "speichern-symbol",
+        "papierkorb",
+        "preset konnte nicht gespeichert werden",
+        "speicher voll"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/app",
+      "content": "1. Stellen Sie die Bänder ein.\n2. Klicken Sie in der Karte „Equalizer“ auf das Speichern-Symbol („Einstellung als Preset speichern“).\n3. Geben Sie einen Namen ein (bis 32 Zeichen) und bestätigen Sie mit dem Häkchen oder der Eingabetaste. Esc bricht ab.\nIhr Preset steht danach in der Preset-Auswahl unter „Eigene Presets“. Zum Löschen wählen Sie es aus und klicken auf das Papierkorb-Symbol („Preset löschen“); es wird ohne Rückfrage entfernt.\nEigene Presets liegen im lokalen Speicher dieses Browsers auf diesem Gerät. Sie enthalten nur die 19 Equalizer-Bänder, nicht die Kompressor-Einstellungen. Lässt der Browser keinen lokalen Speicher zu oder ist er voll (etwa in manchen privaten Fenstern), meldet die App „Preset konnte nicht gespeichert werden. Der Browser-Speicher ist voll oder gesperrt.“ und legt kein Preset an.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/composables/useCustomPresets.ts",
+          "lines": "24-77"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/Equalizer.vue",
+          "lines": "70-80"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/equalizer/EqPresetForm.vue"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/Equalizer.vue"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "16762cac0dd22efbf17043ccea538e56792d014aa8e3504e16cffdd388f42c93",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "equalizer-19.bedienung.eq-presets-eigene.en",
+      "tool_id": "equalizer-19",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Save, select and delete your own equalizer preset",
+      "keywords": [
+        "own preset",
+        "save preset",
+        "delete preset",
+        "my presets",
+        "save settings",
+        "save icon",
+        "trash",
+        "preset could not be saved",
+        "storage full"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/app?lang=en",
+      "content": "1. Adjust the bands.\n2. In the “Equalizer” card, click the save icon (“Save as preset”).\n3. Enter a name (up to 32 characters) and confirm with the check mark or Enter. Esc cancels.\nYour preset then appears in the preset selection under “My Presets”. To delete it, select it and click the trash icon (“Delete preset”); it is removed without confirmation.\nYour presets are kept in this browser’s local storage on this device. They contain only the 19 equalizer bands, not the compressor settings. If the browser does not allow local storage or it is full (for example in some private windows), the app reports “The preset could not be saved. Browser storage is full or blocked.” and does not create a preset.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/composables/useCustomPresets.ts",
+          "lines": "24-77"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/Equalizer.vue",
+          "lines": "70-80"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/equalizer/EqPresetForm.vue"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/Equalizer.vue"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "87242ef5de7ae42d51bef96b12f4ecd587b441e79832fc2b532d28877a5cf9ae",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "equalizer-19.bedienung.eq-bypass-reset.de",
+      "tool_id": "equalizer-19",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Equalizer ausschalten (Bypass) und zurücksetzen",
+      "keywords": [
+        "bypass",
+        "ausschalten",
+        "vergleich",
+        "a/b",
+        "vorher nachher",
+        "zurücksetzen",
+        "reset",
+        "neutral",
+        "flat"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/app",
+      "content": "- Ein/Aus-Symbol vor der Preset-Auswahl: schaltet den Equalizer aus und wieder ein. So vergleichen Sie bearbeiteten und unbearbeiteten Klang. Die App meldet „Equalizer deaktiviert“ bzw. „Equalizer aktiviert“. Der Kompressor bleibt davon unberührt.\n- Pfeil-Symbol „Zurücksetzen“ rechts in der Kopfzeile: setzt alle 19 Bänder auf 0 dB („Equalizer zurückgesetzt“).\nBeides lässt sich mit „Rückgängig“ (Strg+Z) zurücknehmen. Ein ausgeschalteter Equalizer gilt auch für Aufnahme und Offline-Export.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/Equalizer.vue"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/equalizer/EqPresetControls.vue"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/utils/offlineRender.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "acda7793eae481eb2830dd8cb25616a0f678b4dad29d64cb1a5cbb6245e6205e",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "equalizer-19.bedienung.eq-bypass-reset.en",
+      "tool_id": "equalizer-19",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Switch the equalizer off (bypass) and reset it",
+      "keywords": [
+        "bypass",
+        "switch off",
+        "compare",
+        "a/b",
+        "before after",
+        "reset",
+        "neutral",
+        "flat"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/app?lang=en",
+      "content": "- Power icon in front of the preset selection: switches the equalizer off and on again, so you can compare the processed and the unprocessed sound. The app reports “Equalizer bypassed” or “Equalizer enabled”. The compressor is not affected.\n- Arrow icon “Reset” on the right of the header: sets all 19 bands to 0 dB.\nBoth can be undone with “Undo” (Ctrl+Z). A switched-off equalizer also applies to recording and offline export.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/Equalizer.vue"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/equalizer/EqPresetControls.vue"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/utils/offlineRender.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "52df586f60aca36c000aeff782f6c2fe70ae67c524a575e46a07d33962c78a7a",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "equalizer-19.bedienung.kompressor-ein-aus.de",
+      "tool_id": "equalizer-19",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Ist der Kompressor eingeschaltet, und wie schalte ich ihn aus?",
+      "keywords": [
+        "kompressor",
+        "dynamics processor",
+        "dynamik",
+        "ausschalten",
+        "einschalten",
+        "aktivieren",
+        "deaktivieren",
+        "standardwerte",
+        "standard",
+        "benutzerdefiniert"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/app",
+      "content": "Ja. Der Kompressor („Dynamics Processor“, rechte Spalte bzw. Bereich „Dynamik“) ist beim Öffnen der App eingeschaltet, mit diesen Standardwerten: Schwelle −30 dB, Verhältnis 4:1, Knee 20 dB, Attack 3 ms, Release 250 ms. Die Preset-Auswahl zeigt dabei „Benutzerdefiniert“, weil diese Werte keinem Preset entsprechen.\n- Ein/Aus-Symbol ganz rechts im Kopf der Karte: schaltet den Kompressor aus oder ein (Hinweis „Deaktivieren“ bzw. „Aktivieren“). Ausgeschaltet sind die Regler gesperrt.\n- Pfeil-Symbol „Zurücksetzen“ links daneben: stellt die Standardwerte wieder her.\nDer Zustand gilt auch für Aufnahme und Offline-Export. Nach dem Neuladen ist der Kompressor wieder mit den Standardwerten eingeschaltet.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/stores/audioEngine.ts",
+          "lines": "87-90"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/utils/presets.ts",
+          "lines": "42-48"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/DynamicsProcessor.vue"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "9b9f66465a5c1d20d3c2d36d500afcf44a197ab93a39f93c5090966e31dfcf47",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "equalizer-19.bedienung.kompressor-ein-aus.en",
+      "tool_id": "equalizer-19",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Is the compressor on, and how do I switch it off?",
+      "keywords": [
+        "compressor",
+        "dynamics processor",
+        "dynamics",
+        "switch off",
+        "switch on",
+        "enable",
+        "disable",
+        "default values",
+        "default",
+        "custom"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/app?lang=en",
+      "content": "Yes. The compressor (“Dynamics Processor”, right-hand column or the “Dynamics” section) is switched on when the app opens, with these default values: threshold −30 dB, ratio 4:1, knee 20 dB, attack 3 ms, release 250 ms. The preset selection then shows “Custom”, because these values match no preset.\n- Power icon at the far right of the card header: switches the compressor off or on (tooltip “Disable” or “Enable”). While it is off, the controls are locked.\n- Arrow icon “Reset” to its left: restores the default values.\nThe state also applies to recording and offline export. After a reload the compressor is on again with the default values.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/stores/audioEngine.ts",
+          "lines": "87-90"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/utils/presets.ts",
+          "lines": "42-48"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/DynamicsProcessor.vue"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "9027e45099332646704f6fbb32b8187d232f06ae050846cb0c666f2f9ef36944",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "equalizer-19.bedienung.kompressor-parameter.de",
+      "tool_id": "equalizer-19",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Kompressor-Regler: Schwelle, Verhältnis, Knee, Attack und Release",
+      "keywords": [
+        "schwelle",
+        "threshold",
+        "verhältnis",
+        "ratio",
+        "knee",
+        "attack",
+        "release",
+        "drehregler",
+        "regler",
+        "parameter",
+        "werte"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/app",
+      "content": "- Schwelle (Threshold): −60 bis 0 dB in 1-dB-Schritten. Ab diesem Pegel greift der Kompressor ein.\n- Verhältnis (Ratio): 1:1 bis 20:1 in Schritten von 0,5. Bei 4:1 wird aus 4 dB über der Schwelle 1 dB.\n- Knee: 0 bis 40 dB; größere Werte ergeben einen weicheren Einsatz.\n- Attack: 0 bis 1000 ms in 1-ms-Schritten; wie schnell er auf Spitzen reagiert.\n- Release: 0 bis 1000 ms in 10-ms-Schritten; wie schnell er wieder loslässt.\nSchwelle und Verhältnis sind Schieberegler. Knee, Attack und Release sind Drehregler: nach oben ziehen erhöht, nach unten ziehen senkt. Pfeiltasten ändern um einen Schritt, mit Umschalt oder Bild auf/ab um zehn, Pos1/Ende springen zum Minimum bzw. Maximum, ein Doppelklick setzt den Standardwert (Knee 20 dB, Attack 3 ms, Release 250 ms). Sobald Sie einen Regler ändern, zeigt die Preset-Auswahl „Benutzerdefiniert“.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/DynamicsProcessor.vue",
+          "lines": "30-95"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/ui/UiKnob.vue"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "2e02802ce8217d72d47f2b94a009b9150e1e5d802f2050c1c3776c6f5304b1b8",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "equalizer-19.bedienung.kompressor-parameter.en",
+      "tool_id": "equalizer-19",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Compressor controls: threshold, ratio, knee, attack and release",
+      "keywords": [
+        "threshold",
+        "ratio",
+        "knee",
+        "attack",
+        "release",
+        "knob",
+        "control",
+        "parameters",
+        "values"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/app?lang=en",
+      "content": "- Threshold: −60 to 0 dB in 1 dB steps. Above this level the compressor starts working.\n- Ratio: 1:1 to 20:1 in steps of 0.5. At 4:1, 4 dB above the threshold become 1 dB.\n- Knee: 0 to 40 dB; higher values give a softer onset.\n- Attack: 0 to 1000 ms in 1 ms steps; how fast it reacts to peaks.\n- Release: 0 to 1000 ms in 10 ms steps; how fast it lets go again.\nThreshold and ratio are sliders. Knee, attack and release are knobs: drag up to increase, drag down to decrease. Arrow keys change by one step, with Shift or Page Up/Down by ten, Home/End jump to the minimum or maximum, and a double-click sets the default value (knee 20 dB, attack 3 ms, release 250 ms). As soon as you change a control, the preset selection shows “Custom”.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/DynamicsProcessor.vue",
+          "lines": "30-95"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/ui/UiKnob.vue"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "8214384ae1d61bab0933a64c8a484d7e405a5afc760c5021858fa3793bfd57d7",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "equalizer-19.bedienung.kompressor-presets.de",
+      "tool_id": "equalizer-19",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Kompressor-Presets und ihre Werte",
+      "keywords": [
+        "kompressor preset",
+        "gentle",
+        "medium",
+        "heavy",
+        "limiter",
+        "master",
+        "podcast",
+        "vocal",
+        "drums",
+        "hip-hop",
+        "electro",
+        "mastering",
+        "basis",
+        "genre",
+        "instrument",
+        "welches preset"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/app",
+      "content": "Wählen Sie in der Karte „Dynamics Processor“ unter „Preset“ eine Vorlage; sie setzt alle fünf Regler. Angegeben sind Schwelle und Verhältnis:\n- Basis: Gentle −18 dB, 2:1 · Medium −24 dB, 4:1 · Heavy −30 dB, 8:1\n- Genre: Rock −22 dB, 5:1 · Pop −20 dB, 3,5:1 · Electro −28 dB, 6:1 · Jazz −16 dB, 2:1 · Hip-Hop −26 dB, 5:1 · Classical −14 dB, 1,5:1\n- Instrument: Vocal −20 dB, 3:1 · Drums −24 dB, 6:1 · Bass −22 dB, 4:1 · Podcast −18 dB, 3:1\n- Mastering: Master −16 dB, 2,5:1 · Limiter −6 dB, 20:1 (Knee 0, Attack 0,5 ms, Release 10 ms) fängt Spitzen ab\nEin Preset wirkt nur bei eingeschaltetem Kompressor. Eigene Kompressor-Presets lassen sich nicht speichern.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/utils/presets.ts",
+          "lines": "74-118"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/CompressorPresets.vue"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "0595b419191516acfd26c0e75e64060b783a885470d2a03dd920562f462c4bfd",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "equalizer-19.bedienung.kompressor-presets.en",
+      "tool_id": "equalizer-19",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Compressor presets and their values",
+      "keywords": [
+        "compressor preset",
+        "gentle",
+        "medium",
+        "heavy",
+        "limiter",
+        "master",
+        "podcast",
+        "vocal",
+        "drums",
+        "hip-hop",
+        "electro",
+        "mastering",
+        "basic",
+        "genre",
+        "instrument",
+        "which preset"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/app?lang=en",
+      "content": "In the “Dynamics Processor” card, choose a template under “Preset”; it sets all five controls. Threshold and ratio are given:\n- Basic: Gentle −18 dB, 2:1 · Medium −24 dB, 4:1 · Heavy −30 dB, 8:1\n- Genre: Rock −22 dB, 5:1 · Pop −20 dB, 3.5:1 · Electro −28 dB, 6:1 · Jazz −16 dB, 2:1 · Hip-Hop −26 dB, 5:1 · Classical −14 dB, 1.5:1\n- Instrument: Vocal −20 dB, 3:1 · Drums −24 dB, 6:1 · Bass −22 dB, 4:1 · Podcast −18 dB, 3:1\n- Mastering: Master −16 dB, 2.5:1 · Limiter −6 dB, 20:1 (knee 0, attack 0.5 ms, release 10 ms) catches peaks\nA preset only has an effect while the compressor is switched on. You cannot save your own compressor presets.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/utils/presets.ts",
+          "lines": "74-118"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/CompressorPresets.vue"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "5765dc4d875aad875c9f658ff7cdaeb53270f09ec5e13563708d4b1a573bcaba",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "equalizer-19.bedienung.pegel-meter.de",
+      "tool_id": "equalizer-19",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Pegel-Meter und Gain Reduction lesen",
+      "keywords": [
+        "pegel",
+        "pegel-meter",
+        "meter",
+        "dbfs",
+        "in",
+        "out",
+        "übersteuert",
+        "übersteuerung",
+        "clipping",
+        "gain reduction",
+        "anzeige",
+        "rot"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/app",
+      "content": "- Pegel-Meter (unter dem Equalizer): IN zeigt den Pegel der Quelle vor der Bearbeitung, OUT den Pegel nach Equalizer, Kompressor und Ausgangsverstärkung, jeweils von −60 bis 0 dBFS. Die Markierung hält den Spitzenwert 2 Sekunden. Ab −0,5 dBFS wird der Zahlenwert als Übersteuerung hervorgehoben.\n- Gain Reduction (Karte „Dynamics Processor“): zeigt, um wie viele dB der Kompressor gerade absenkt. Der Balken wächst von rechts, die Skala reicht bis 24 dB. Bei ausgeschaltetem Kompressor steht er auf 0 dB.\nDie Meter zeigen einen Durchschnittspegel (RMS); kurze Spitzen liegen höher. Lassen Sie daher Abstand zu 0 dBFS, etwa mit dem Kompressor-Preset Limiter. Bei WAV mit 32 Bit Float bleiben Pegel über 0 dBFS in der Datei erhalten.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/AudioMeter.vue"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/dynamics/GainReductionMeter.vue"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/stores/audioEngine.ts",
+          "lines": "421-445"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "a99a26f4ee45aa7b05a90669d396f15876600b23066ff488af4df87b2715dd45",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "equalizer-19.bedienung.pegel-meter.en",
+      "tool_id": "equalizer-19",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Reading the level meter and gain reduction",
+      "keywords": [
+        "level",
+        "level meter",
+        "meter",
+        "dbfs",
+        "in",
+        "out",
+        "clipping",
+        "overload",
+        "gain reduction",
+        "display",
+        "red"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/app?lang=en",
+      "content": "- Level meter (below the equalizer): IN shows the level of the source before processing, OUT the level after equalizer, compressor and output gain, each from −60 to 0 dBFS. The marker holds the peak for 2 seconds. From −0.5 dBFS the number is highlighted as clipping.\n- Gain reduction (“Dynamics Processor” card): shows how many dB the compressor is currently reducing. The bar grows from the right, the scale goes up to 24 dB. With the compressor off it stays at 0 dB.\nThe meters show an average level (RMS); short peaks are higher. So keep some distance from 0 dBFS, for example with the Limiter compressor preset. With 32-bit float WAV, levels above 0 dBFS are kept in the file.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/AudioMeter.vue"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/dynamics/GainReductionMeter.vue"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/stores/audioEngine.ts",
+          "lines": "421-445"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "5db501c5691029db1d1297a74a2d9d3079e082988537f798ba95c83dbdd62214",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "equalizer-19.bedienung.eingang-starten.de",
+      "tool_id": "equalizer-19",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Mikrofon, Line-In oder Audio-Interface als Quelle nutzen",
+      "keywords": [
+        "mikrofon",
+        "line-in",
+        "audio-interface",
+        "eingang",
+        "audio-eingang",
+        "eingangsquelle",
+        "gerät",
+        "eingang starten",
+        "live",
+        "plattenspieler",
+        "instrument"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/app",
+      "content": "1. Wählen Sie in der Karte „Eingangsquelle“ (auf schmalen Bildschirmen im Bereich „Quelle“) die Option „Audio-Eingang“.\n2. Wählen Sie unter „Gerät“ einen Eingang. „Standardeingang des Systems“ nutzt das Gerät, das Ihr Betriebssystem eingestellt hat. Vor der ersten Erlaubnis heißen die Geräte nur „Eingang 1“, „Eingang 2“ usw.; die Namen erscheinen nach dem ersten Start.\n3. Klicken Sie auf „Eingang starten“ und erlauben Sie den Zugriff im Browser.\nDanach zeigt die Karte „Live“ und „Aktiv: …“ mit dem Gerätenamen, die Player-Leiste „Live-Eingang“. Das Signal läuft durch Equalizer und Kompressor und lässt sich aufnehmen. Hören Sie es über „Mithören“ (standardmäßig aus, wegen Rückkopplung).\nEin Gerätewechsel bei laufendem Eingang startet ihn mit dem neuen Gerät neu. Die Gerätewahl merkt sich der Browser; fehlt das Gerät später, nimmt die App den Standardeingang. Echo- und Rauschunterdrückung sowie automatische Lautstärke des Browsers schaltet die App ab und fordert, wo möglich, Stereo an.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/InputSource.vue"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/composables/useInputSource.ts",
+          "lines": "113-125"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/composables/useInputSource.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "50eadc18e8db5a920ec806a637e3d8fa7f284e9aebc4186329a981042226daf9",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "equalizer-19.bedienung.eingang-starten.en",
+      "tool_id": "equalizer-19",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Use a microphone, line-in or audio interface as the source",
+      "keywords": [
+        "microphone",
+        "mic",
+        "line-in",
+        "audio interface",
+        "input",
+        "audio input",
+        "input source",
+        "device",
+        "start input",
+        "live",
+        "turntable",
+        "instrument"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/app?lang=en",
+      "content": "1. In the “Input source” card (on narrow screens in the “Source” section), choose “Audio input”.\n2. Pick an input under “Device”. “System default input” uses the device set in your operating system. Before the first permission, devices are only called “Input 1”, “Input 2” and so on; their names appear after the first start.\n3. Click “Start input” and allow access in the browser.\nThe card then shows “Live” and “Active: …” with the device name, the player bar shows “Live input”. The signal runs through the equalizer and compressor and can be recorded. Listen to it with “Monitor” (off by default because of feedback).\nChanging the device while the input is running restarts it with the new device. The browser remembers your device choice; if the device is missing later, the app uses the default input. The app switches off the browser’s echo cancellation, noise suppression and automatic gain, and requests stereo where possible.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/InputSource.vue"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/composables/useInputSource.ts",
+          "lines": "113-125"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/composables/useInputSource.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "dddbe984e96a90ef57d96ca8d18f4436588283ab9bf6813f47e09b1f3e53d4a4",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "equalizer-19.bedienung.pc-ton-hoeren.de",
+      "tool_id": "equalizer-19",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "PC-Ton: Warum höre ich das Original, ein Echo oder nur die bearbeitete Version?",
+      "keywords": [
+        "pc-ton",
+        "systemaudio",
+        "echo",
+        "doppelt",
+        "original",
+        "bearbeitete version",
+        "tab teilen",
+        "stummgeschaltet",
+        "mithören ausgegraut",
+        "hinweis"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/app",
+      "content": "Beim PC-Ton zeigt die Karte „Eingangsquelle“ einen Hinweis, was Sie gerade hören:\n- „Der geteilte Tab ist stummgeschaltet – du hörst nur die bearbeitete Version.“: Sie teilen einen Browser-Tab, Mithören ist an. So soll es sein.\n- „Mithören ist aus: Du hörst den Originalton des Tabs …“: Schalten Sie „Mithören“ ein, um die bearbeitete Version zu hören.\n- „Dein Browser schaltet den geteilten Tab nicht stumm … (Echo)“: Schalten Sie Mithören aus oder nutzen Sie ein virtuelles Audiokabel.\n- „Beim ganzen Bildschirm läuft das Original weiter …“: Teilen Sie stattdessen einen Browser-Tab oder nutzen Sie ein virtuelles Audiokabel.\nIst „Mithören“ ausgegraut („Beim PC-Ton in diesem Browser nicht verfügbar (Endlosschleife)“), kann Ihr Browser seinen eigenen Ton nicht aus der Freigabe ausschließen. Aufnahme und Pegel-Meter funktionieren trotzdem.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/InputSource.vue",
+          "lines": "128-145"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/composables/useInputSource.ts",
+          "lines": "361-395"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "364988354ad2c3b1b04d7294d93b3168a9e2d14ea1eb6afd80af1bcab7d6825c",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "equalizer-19.bedienung.pc-ton-hoeren.en",
+      "tool_id": "equalizer-19",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "PC audio: why do I hear the original, an echo or only the processed version?",
+      "keywords": [
+        "pc audio",
+        "system audio",
+        "echo",
+        "twice",
+        "original",
+        "processed version",
+        "share tab",
+        "muted",
+        "monitor greyed out",
+        "hint"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/app?lang=en",
+      "content": "With PC audio, the “Input source” card shows a hint about what you are hearing:\n- “The shared tab is muted – you hear only the processed version.”: you are sharing a browser tab and monitoring is on. That is how it should be.\n- “Monitoring is off: you hear the tab’s original sound …”: switch on “Monitor” to hear the processed version.\n- “Your browser does not mute the shared tab … (echo)”: switch monitoring off or use a virtual audio cable.\n- “With the entire screen the original keeps playing …”: share a browser tab instead or use a virtual audio cable.\nIf “Monitor” is greyed out (“Not available for PC audio in this browser (endless loop)”), your browser cannot exclude its own sound from the share. Recording and level meters still work.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/InputSource.vue",
+          "lines": "128-145"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/composables/useInputSource.ts",
+          "lines": "361-395"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "3eabe83d13064a6c4bcba8f13016e3a013379d2fc8c90503a8b680b26360ef54",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "equalizer-19.bedienung.eingang-beenden.de",
+      "tool_id": "equalizer-19",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Audio-Eingang beenden und zur Playlist zurückkehren",
+      "keywords": [
+        "eingang stoppen",
+        "eingang beenden",
+        "zurück zur playlist",
+        "freigabe beenden",
+        "live beenden",
+        "eingang aus"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/app",
+      "content": "- „Eingang stoppen“ in der Karte „Eingangsquelle“ beendet den Eingang; Equalizer und Kompressor bekommen wieder die Playlist.\n- Auch ein Wechsel auf „Playlist“, ein Klick auf Abspielen, die Leertaste oder das Hinzufügen neuer Dateien beendet den Eingang; die Playlist spielt dann ab.\n- Beim PC-Ton beendet auch „Freigabe beenden“ in der Leiste des Browsers den Eingang.\n- Wenn Sie die App-Ansicht verlassen (zum Beispiel über „Zur Startseite“, „Hilfe & FAQ“ oder „Anleitung & Hilfe“), stoppt der Eingang ebenfalls.\nEine laufende Aufnahme läuft beim Wechsel zwischen Eingang und Playlist weiter. Ist beim Verlassen der App-Ansicht noch eine Aufnahme ungespeichert, fragt die App vorher nach („Aufnahme verwerfen?“): „Verwerfen“ beendet sie, mit „Behalten“ bleiben Sie in der App.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/composables/useInputSource.ts",
+          "lines": "498-512"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/stores/player.ts",
+          "lines": "78-95"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/StickyPlayerBar.vue",
+          "lines": "171-177"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "b8927e4ce4d61f641085210a7b0b33c3445143e72c094445ac25cefb5421a4f9",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "equalizer-19.bedienung.eingang-beenden.en",
+      "tool_id": "equalizer-19",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Stop the audio input and go back to the playlist",
+      "keywords": [
+        "stop input",
+        "end input",
+        "back to playlist",
+        "stop sharing",
+        "end live",
+        "input off"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/app?lang=en",
+      "content": "- “Stop input” in the “Input source” card ends the input; the equalizer and compressor get the playlist again.\n- Switching to “Playlist”, clicking Play, pressing Space or adding new files also ends the input; the playlist then plays.\n- With PC audio, “Stop sharing” in the browser’s bar ends the input as well.\n- Leaving the app view (for example via “Back to home”, “Help & FAQ” or “Guide & help”) also stops the input.\nA running recording continues when you switch between input and playlist. If a recording is still unsaved when you leave the app view, the app asks first (“Discard recording?”): “Discard” ends it, “Keep” keeps you in the app.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/composables/useInputSource.ts",
+          "lines": "498-512"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/stores/player.ts",
+          "lines": "78-95"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/StickyPlayerBar.vue",
+          "lines": "171-177"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "635f0a5fad1faa6f94491caf5b27c2801ead490d846c88010ea461b3a0f96f03",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "equalizer-19.fehler.eingang-fehler.de",
+      "tool_id": "equalizer-19",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "Audio-Eingang startet nicht: Meldungen und Abhilfe",
+      "keywords": [
+        "zugriff verweigert",
+        "mikrofon blockiert",
+        "kein gerät",
+        "kein aufnahmegerät",
+        "nicht gefunden",
+        "belegt",
+        "abtastrate",
+        "getrennt",
+        "eingang fehler",
+        "mikrofon geht nicht"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/app",
+      "content": "- „Der Zugriff auf den Audio-Eingang wurde verweigert …“: Erlauben Sie das Mikrofon in den Website-Einstellungen des Browsers für diese Seite und starten Sie erneut.\n- „Dein Betriebssystem blockiert den Zugriff …“: Windows: Einstellungen → Datenschutz und Sicherheit → Mikrofon, „Mikrofonzugriff“ und den Zugriff für Desktop-Apps einschalten. macOS: Systemeinstellungen → Datenschutz & Sicherheit → Mikrofon → Browser erlauben.\n- „Dein System stellt kein Aufnahmegerät bereit …“: Unter Windows „Stereomix“ aktivieren (Systemsteuerung → Sound → „Aufnahme“ → Rechtsklick → „Deaktivierte Geräte anzeigen“) oder ein virtuelles Audiokabel installieren.\n- „Der gewählte Eingang wurde nicht gefunden.“: Wählen Sie ein anderes Gerät.\n- „Der Eingang ist nicht verfügbar …“: Ein anderes Programm nutzt ihn vermutlich; schließen Sie es.\n- „Die Abtastrate des Eingangs passt nicht zur Audio-Ausgabe.“: Stellen Sie Eingang und Ausgabe in den Soundeinstellungen auf denselben Wert, zum Beispiel 48 kHz.\n- „Die Verbindung zum Eingang wurde getrennt.“: Das Gerät wurde getrennt; schließen Sie es an und starten Sie den Eingang neu.\n- „Dein Browser unterstützt keine Audio-Eingänge.“: Nutzen Sie einen aktuellen Desktop-Browser.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/composables/useInputSource.ts",
+          "lines": "139-170"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/composables/useInputSource.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "9da9a1213b3b4e0d6325ee5429cc6644f7f985c1be6d800e1a193c191110ea99",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "equalizer-19.fehler.eingang-fehler.en",
+      "tool_id": "equalizer-19",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "Audio input does not start: messages and fixes",
+      "keywords": [
+        "access denied",
+        "microphone blocked",
+        "no device",
+        "no recording device",
+        "not found",
+        "in use",
+        "busy",
+        "sample rate",
+        "disconnected",
+        "input error",
+        "microphone not working"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/app?lang=en",
+      "content": "- “Access to the audio input was denied …”: allow the microphone in the browser’s site settings for this page and start again.\n- “Your operating system blocks access …”: Windows: Settings → Privacy & security → Microphone, turn on “Microphone access” and access for desktop apps. macOS: System Settings → Privacy & Security → Microphone → allow the browser.\n- “Your system offers no recording device …”: on Windows enable “Stereo Mix” (Control Panel → Sound → “Recording” → right-click → “Show Disabled Devices”) or install a virtual audio cable.\n- “The selected input was not found.”: choose another device.\n- “The input is not available …”: another program is probably using it; close that program.\n- “The input’s sample rate does not match the audio output.”: set input and output to the same value in the sound settings, for example 48 kHz.\n- “The connection to the input was lost.”: the device was disconnected; reconnect it and start the input again.\n- “Your browser does not support audio inputs.”: use a current desktop browser.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/composables/useInputSource.ts",
+          "lines": "139-170"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/composables/useInputSource.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "534a00d412a6e1aacc3018e9fe33407910aef2379056b2d786b797ad1310019d",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "equalizer-19.fehler.pc-ton-fehler.de",
+      "tool_id": "equalizer-19",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "PC-Ton funktioniert nicht: Freigabe abgebrochen, kein Ton geteilt",
+      "keywords": [
+        "pc-ton geht nicht",
+        "systemaudio",
+        "freigabe abgebrochen",
+        "kein ton geteilt",
+        "systemaudio teilen",
+        "bildschirm teilen",
+        "nicht teilen",
+        "mac",
+        "linux"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/app",
+      "content": "- „Die Freigabe wurde abgebrochen …“: Klicken Sie erneut auf „Eingang starten“, wählen Sie „Gesamter Bildschirm“ und setzen Sie den Haken „Systemaudio teilen“.\n- „Es wurde kein Ton geteilt …“: Der Haken „Systemaudio teilen“ fehlte, oder es wurde ein Fenster gewählt. Unter macOS und Linux kann der Browser meist nur den Ton eines einzelnen Tabs teilen.\n- „Dein Browser kann den Ton des PCs nicht teilen …“: Nutzen Sie Chrome oder Edge unter Windows. Fehlt „PC-Ton (Systemaudio)“ in der Geräteliste ganz, unterstützt Ihr Browser keine Bildschirmfreigabe.\n- „Dein System stellt kein Aufnahmegerät (Mikrofon, Line-In) bereit …“: Die App hat „PC-Ton (Systemaudio)“ bereits ausgewählt; klicken Sie erneut auf „Eingang starten“.\nDas Bild der Freigabe nutzt die App nicht, sie verwirft es sofort.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/composables/useInputSource.ts",
+          "lines": "308-355"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/composables/useInputSource.ts",
+          "lines": "475-490"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "1493e17496bd591777934ebc6f5e8ff1147eb76376f22f561dea2bd60dff1bf7",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "equalizer-19.fehler.pc-ton-fehler.en",
+      "tool_id": "equalizer-19",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "PC audio does not work: sharing cancelled, no sound shared",
+      "keywords": [
+        "pc audio not working",
+        "system audio",
+        "sharing cancelled",
+        "no audio shared",
+        "share system audio",
+        "share screen",
+        "cannot share",
+        "mac",
+        "linux",
+        "no sound",
+        "sound shared",
+        "wrong"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/app?lang=en",
+      "content": "- “Sharing was cancelled …”: click “Start input” again, choose “Entire screen” and tick “Share system audio”.\n- “No sound was shared …”: “Share system audio” was not ticked, or a window was chosen. On macOS and Linux the browser can usually share only the sound of a single tab.\n- “Your browser cannot share the PC’s sound …”: use Chrome or Edge on Windows. If “PC audio (system audio)” is missing from the device list altogether, your browser does not support screen sharing.\n- “Your system offers no recording device (microphone, line-in) …”: the app has already selected “PC audio (system audio)”; click “Start input” again.\nThe app does not use the picture of the share; it discards it right away.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/composables/useInputSource.ts",
+          "lines": "308-355"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/composables/useInputSource.ts",
+          "lines": "475-490"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "56ae4ee8f112c97f4f4074521ff13e3b116d2e8e82ebad046e56c312f568c7f2",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "equalizer-19.bedienung.aufnahme-starten.de",
+      "tool_id": "equalizer-19",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Aufnahme starten: Schritte und Einstellungen",
+      "keywords": [
+        "aufnahme",
+        "aufnehmen",
+        "aufnahme starten",
+        "format",
+        "webm",
+        "wav",
+        "bit-tiefe",
+        "16 bit",
+        "24 bit",
+        "32 bit",
+        "startverzögerung",
+        "timer",
+        "countdown",
+        "mitschneiden"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/app",
+      "content": "Die Aufnahme-Steuerung sitzt rechts in der Player-Leiste am unteren Rand.\n1. Format wählen: „WebM“ (komprimiert, Opus) oder „WAV“ (unkomprimiert, verlustfrei). Voreingestellt ist WebM; kann Ihr Browser kein WebM aufnehmen (etwa manche Safari-Versionen), ist WAV voreingestellt und WebM ausgegraut. Bei WAV zusätzlich die Bit-Tiefe 16, 24 oder 32f (32 Bit Float); voreingestellt ist 16.\n2. Optional über das Timer-Symbol eine Startverzögerung wählen: „Sofort“, 3, 5 oder 10 s.\n3. Auf den runden Aufnahme-Knopf („Aufnahme starten“) klicken.\n4. Bei der Playlist die Wiedergabe starten; die Aufnahme startet sie nicht selbst. Beim Audio-Eingang muss der Eingang laufen.\nDie Zeitanzeige (Minuten:Sekunden) zählt mit. Aufgenommen wird der bearbeitete Klang hinter Equalizer, Kompressor und Lautstärkeregler, auch Stille; „Stummschalten“ wirkt nur auf die Lautsprecher. Bit-Tiefe und Verzögerung merkt sich der Browser, das Format steht bei jedem Öffnen wieder auf der Voreinstellung.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/recorder/RecorderSettings.vue"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/RecorderControls.vue"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/composables/useOutputRecorder.ts",
+          "lines": "20-31"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/composables/useOutputRecorder.ts",
+          "lines": "67-69"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/utils/wavEncoder.ts",
+          "lines": "11-12"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "579470f606e82211e215feff8fb190b53140bfd3cc74808e27b4fdce04327ffd",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "equalizer-19.bedienung.aufnahme-starten.en",
+      "tool_id": "equalizer-19",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Start a recording: steps and settings",
+      "keywords": [
+        "recording",
+        "record",
+        "start recording",
+        "format",
+        "webm",
+        "wav",
+        "bit depth",
+        "16 bit",
+        "24 bit",
+        "32 bit",
+        "start delay",
+        "timer",
+        "countdown",
+        "capture"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/app?lang=en",
+      "content": "The recording controls sit on the right of the player bar at the bottom.\n1. Choose the format: “WebM” (compressed, Opus) or “WAV” (uncompressed, lossless). WebM is preselected; if your browser cannot record WebM (for example some Safari versions), WAV is preselected and WebM is greyed out. For WAV also choose the bit depth 16, 24 or 32f (32-bit float); 16 is preselected.\n2. Optionally pick a start delay via the timer icon: “Instant”, 3, 5 or 10 s.\n3. Click the round record button (“Start recording”).\n4. With the playlist, start playback; recording does not start it by itself. With the audio input, the input must be running.\nThe time display (minutes:seconds) counts along. What is recorded is the processed sound after equalizer, compressor and volume slider, including silence; “Mute” only affects the speakers. The browser remembers bit depth and delay; the format is back on the default every time you open the app.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/recorder/RecorderSettings.vue"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/RecorderControls.vue"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/composables/useOutputRecorder.ts",
+          "lines": "20-31"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/composables/useOutputRecorder.ts",
+          "lines": "67-69"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/utils/wavEncoder.ts",
+          "lines": "11-12"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "7d61d7a4fdb6da3a7cdfd043582d81b69e44eafd604578887ad52c35baebe00e",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "equalizer-19.bedienung.aufnahme-pausieren.de",
+      "tool_id": "equalizer-19",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Aufnahme pausieren, fortsetzen und beenden",
+      "keywords": [
+        "pause",
+        "pausieren",
+        "fortsetzen",
+        "stopp",
+        "stop",
+        "beenden",
+        "aufnahme anhalten",
+        "pausiert",
+        "titelende"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/app",
+      "content": "- Pause-Knopf („Aufnahme pausieren“): hält die Aufnahme an. Die Zeitanzeige steht und zeigt „Pausiert“. Die Wiedergabe läuft dabei weiter.\n- Aufnahme-Knopf („Aufnahme fortsetzen“): nimmt in dieselbe Datei weiter auf. Die pausierte Zeit fehlt in der Datei, es entsteht keine Lücke.\n- Stopp-Knopf („Stop“): beendet die Aufnahme. Danach erscheinen „Download“ und „Neue Aufnahme“.\nDie Aufnahme endet nicht automatisch am Titelende. Titelwechsel und Wiedergabepausen werden durchgehend aufgezeichnet, Pausen als Stille.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/recorder/RecorderButtons.vue"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/composables/useOutputRecorder.ts",
+          "lines": "317-342"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "3dc1557bb4cf4bd3b3ebf141fdec80064aa67a3d737f1c6ee9bf7b951f53b86b",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "equalizer-19.bedienung.aufnahme-pausieren.en",
+      "tool_id": "equalizer-19",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Pause, resume and stop a recording",
+      "keywords": [
+        "pause",
+        "resume",
+        "stop",
+        "end",
+        "halt recording",
+        "paused",
+        "end of track"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/app?lang=en",
+      "content": "- Pause button (“Pause recording”): halts the recording. The time display stops and shows “Paused”. Playback keeps running.\n- Record button (“Resume recording”): continues recording into the same file. The paused time is left out of the file, there is no gap.\n- Stop button (“Stop”): ends the recording. “Download” and “New recording” then appear.\nThe recording does not end automatically at the end of a track. Track changes and playback pauses are recorded continuously, pauses as silence.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/recorder/RecorderButtons.vue"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/composables/useOutputRecorder.ts",
+          "lines": "317-342"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "def38ea8ff062ea6074512e00d7492dcbd04b63f97fb1df5335ee0c0d772ba4a",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "equalizer-19.bedienung.aufnahme-speichern.de",
+      "tool_id": "equalizer-19",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Aufnahme speichern: Dateiname, Zielordner und Endung",
+      "keywords": [
+        "speichern",
+        "download",
+        "herunterladen",
+        "dateiname",
+        "zielordner",
+        "ordner",
+        "endung",
+        "audio-export",
+        "zweimal speichern",
+        "nochmal speichern",
+        "zweites mal",
+        "erneut speichern",
+        "kopie"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/app",
+      "content": "1. Klicken Sie nach dem Stoppen auf „Download“. Es öffnet sich „Aufnahme herunterladen“.\n2. Geben Sie einen Dateinamen ein (Vorschlag „audio-export“). Die Endung .wav oder .webm hängt die App an. Zeichen wie \\ / : * ? \" < > | werden durch _ ersetzt, Namen über 120 Zeichen gekürzt.\n3. Klicken Sie auf „Speichern“ (oder drücken Sie die Eingabetaste). Wo der Browser es kann, zum Beispiel Chrome und Edge am Desktop, wählen Sie danach Ordner und Namen im Speichern-Dialog des Systems; sonst landet die Datei im Download-Ordner des Browsers. Der Dialog sagt, welcher Fall gilt.\nNach dem Speichern („Datei gespeichert“) verwirft die App die Aufnahme, damit eine neue beginnen kann. Sie speichern sie also einmal; für eine Kopie kopieren Sie die gespeicherte Datei. Brechen Sie den Speichern-Dialog des Systems ab, bleibt die Aufnahme erhalten. Bei WAV können Sie die Bit-Tiefe vor dem Speichern noch ändern.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/recorder/DownloadDialog.vue"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/utils/saveFile.ts",
+          "lines": "30-40"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/RecorderControls.vue",
+          "lines": "175-195"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "6994ec01820a3e60da45943808db5494652f5d6bb05f650f3a108474707004c1",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "equalizer-19.bedienung.aufnahme-speichern.en",
+      "tool_id": "equalizer-19",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Save a recording: file name, target folder and extension",
+      "keywords": [
+        "save",
+        "download",
+        "file name",
+        "target folder",
+        "folder",
+        "extension",
+        "audio-export",
+        "save twice",
+        "save again",
+        "second time",
+        "copy"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/app?lang=en",
+      "content": "1. After stopping, click “Download”. The “Download recording” dialog opens.\n2. Enter a file name (suggested: “audio-export”). The app adds the .wav or .webm extension. Characters such as \\ / : * ? \" < > | are replaced with _, names longer than 120 characters are shortened.\n3. Click “Save” (or press Enter). Where the browser supports it, for example Chrome and Edge on desktop, you then choose folder and name in the system’s save dialog; otherwise the file goes to the browser’s download folder. The dialog tells you which applies.\nAfter saving (“File saved”) the app discards the recording so a new one can start. So you save it once; for a copy, copy the saved file. If you cancel the system’s save dialog, the recording is kept. For WAV you can still change the bit depth before saving.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/recorder/DownloadDialog.vue"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/utils/saveFile.ts",
+          "lines": "30-40"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/RecorderControls.vue",
+          "lines": "175-195"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "3b621b14828e3e070042b3ae3968eabd1ad0c2c20704f5a5a8cadffb11268bd8",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "equalizer-19.bedienung.aufnahme-verwerfen.de",
+      "tool_id": "equalizer-19",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Wann geht eine Aufnahme verloren?",
+      "keywords": [
+        "aufnahme weg",
+        "aufnahme verloren",
+        "aufnahme verschwunden",
+        "neue aufnahme",
+        "verworfen",
+        "neu laden",
+        "tab schließen",
+        "format wechseln",
+        "rückfrage",
+        "aufnahme verwerfen",
+        "behalten"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/app",
+      "content": "Bis zum Speichern liegt die Aufnahme nur im Arbeitsspeicher des Browsers. Verloren geht sie, wenn Sie\n- auf „Neue Aufnahme“ klicken und die Rückfrage „Aufnahme verwerfen?“ mit „Verwerfen“ bestätigen,\n- die App-Ansicht verlassen, zum Beispiel über „Zur Startseite“, „Hilfe & FAQ“ oder den Link „Anleitung & Hilfe“ in der Karte „Eingangsquelle“, und dieselbe Rückfrage mit „Verwerfen“ bestätigen; das gilt auch, während die Aufnahme läuft,\n- die Seite neu laden oder den Tab schließen und die Warnung des Browsers bestätigen.\nMit „Behalten“ oder Abbrechen bleibt die Aufnahme erhalten. Speichern Sie sie am besten zuerst über „Download“. Das Format (WAV oder WebM) lässt sich erst nach „Neue Aufnahme“ wieder wählen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/RecorderControls.vue",
+          "lines": "196-244"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/recorder/DiscardDialog.vue"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/recorder/RecorderSettings.vue"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/composables/useOutputRecorder.ts",
+          "lines": "384-407"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/pages/AppPage.vue"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "f406b6b26df1aa283d555e6ce478db7ee7e0c368044ef9000e810898f668c8b5",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "equalizer-19.bedienung.aufnahme-verwerfen.en",
+      "tool_id": "equalizer-19",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "When is a recording lost?",
+      "keywords": [
+        "recording gone",
+        "recording lost",
+        "recording disappeared",
+        "new recording",
+        "discarded",
+        "reload",
+        "close tab",
+        "change format",
+        "confirmation",
+        "discard recording",
+        "keep"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/app?lang=en",
+      "content": "Until you save it, the recording exists only in the browser’s memory. It is lost when you\n- click “New recording” and confirm the question “Discard recording?” with “Discard”,\n- leave the app view, for example via “Back to home”, “Help & FAQ” or the “Guide & help” link in the “Input source” card, and confirm the same question with “Discard”; this also applies while recording,\n- reload the page or close the tab and confirm the browser’s warning.\nWith “Keep” or Cancel the recording is kept. Ideally save it first via “Download”. The format (WAV or WebM) can only be chosen again after “New recording”.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/RecorderControls.vue",
+          "lines": "196-244"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/recorder/DiscardDialog.vue"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/recorder/RecorderSettings.vue"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/composables/useOutputRecorder.ts",
+          "lines": "384-407"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/pages/AppPage.vue"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "b52a6bf527190194312abee51d1a5465957591bab559e5b99176182920f7806a",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "equalizer-19.fehler.aufnahme-fehler.de",
+      "tool_id": "equalizer-19",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "„Fehler beim Starten der Aufnahme“, „Download fehlgeschlagen“ oder stille Datei",
+      "keywords": [
+        "fehler beim starten",
+        "aufnahme startet nicht",
+        "aufnahme geht nicht",
+        "download fehlgeschlagen",
+        "stille",
+        "leer",
+        "kein ton in der aufnahme",
+        "webm geht nicht",
+        "safari",
+        "webm ausgegraut"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/app",
+      "content": "- „Fehler beim Starten der Aufnahme“ (rotes Warnsymbol in der Leiste): Die Aufnahme konnte im Browser nicht beginnen. Laden Sie die Seite neu und versuchen Sie es noch einmal; hilft das nicht, wählen Sie „WAV“ oder einen anderen Browser.\n- „WebM“ ist ausgegraut: Ihr Browser kann kein WebM aufnehmen. Nehmen Sie dann WAV.\n- „Download fehlgeschlagen“: Die Datei konnte nicht geschrieben werden. Die Aufnahme bleibt erhalten; klicken Sie erneut auf „Download“ und wählen Sie einen anderen Ordner oder Namen.\n- Die Datei ist still: Bei der Playlist muss ein Titel laufen, beim Audio-Eingang muss der Eingang gestartet sein. Das Pegel-Meter OUT zeigt, ob Signal ankommt. „Mithören“ beeinflusst die Aufnahme nicht.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/composables/useOutputRecorder.ts",
+          "lines": "20-31"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/composables/useOutputRecorder.ts",
+          "lines": "249-257"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/composables/useOutputRecorder.ts",
+          "lines": "283-312"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/RecorderControls.vue",
+          "lines": "149-156"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/recorder/RecorderSettings.vue"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "421ced56c0b1d73c853e1c0a1601c3c0605eb8f2be1d2076fa823fa55dbef506",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "equalizer-19.fehler.aufnahme-fehler.en",
+      "tool_id": "equalizer-19",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "“Failed to start recording”, “Download failed” or a silent file",
+      "keywords": [
+        "failed to start",
+        "recording does not start",
+        "recording not working",
+        "download failed",
+        "silence",
+        "empty",
+        "no sound in recording",
+        "webm not working",
+        "safari",
+        "webm greyed out"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/app?lang=en",
+      "content": "- “Failed to start recording” (red warning icon in the bar): the recording could not begin in the browser. Reload the page and try again; if that does not help, choose “WAV” or another browser.\n- “WebM” is greyed out: your browser cannot record WebM. Use WAV instead.\n- “Download failed”: the file could not be written. The recording is kept; click “Download” again and choose another folder or name.\n- The file is silent: with the playlist a track must be playing, with the audio input the input must be started. The OUT level meter shows whether a signal arrives. “Monitor” does not affect the recording.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/composables/useOutputRecorder.ts",
+          "lines": "20-31"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/composables/useOutputRecorder.ts",
+          "lines": "249-257"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/composables/useOutputRecorder.ts",
+          "lines": "283-312"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/RecorderControls.vue",
+          "lines": "149-156"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/recorder/RecorderSettings.vue"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "bb98cbe98e453a4f7a74436f6252db8ce4b8974229a29cefa2977fe6c69daf90",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "equalizer-19.technik.aufnahme-groesse.de",
+      "tool_id": "equalizer-19",
+      "lang": "de",
+      "topic": "technik",
+      "status": "freigegeben",
+      "title": "Wie groß werden Aufnahmen, und gibt es eine Zeitgrenze?",
+      "keywords": [
+        "dateigröße",
+        "größe",
+        "mb",
+        "wie groß",
+        "zeitgrenze",
+        "maximal",
+        "wie lange",
+        "lange aufnahme",
+        "arbeitsspeicher",
+        "abtastrate",
+        "khz",
+        "höchstens",
+        "aufnahmedauer",
+        "aufnehmen"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/app",
+      "content": "Eine feste Zeitgrenze für die Aufnahme gibt es nicht. Bis zum Speichern liegt sie aber im Arbeitsspeicher des Browsers; eine WAV-Aufnahme belegt dort rund 23 MB je Minute (48 kHz, Stereo), unabhängig von der Bit-Tiefe.\nGröße der WAV-Datei je Minute in Stereo:\n- 44,1 kHz: rund 10,6 MB (16 Bit), 15,9 MB (24 Bit), 21,2 MB (32 Bit Float)\n- 48 kHz: rund 11,5 MB, 17,3 MB, 23 MB\nDie Abtastrate entspricht der Ihres Audiosystems. WebM (Opus) ist deutlich kleiner; die genaue Größe bestimmt der Browser. Für MP3, FLAC oder AAC wandeln Sie die Datei danach mit dem Audio-Konverter um. Der Offline-Export ist auf Titel bis 20 Minuten begrenzt.",
+      "facts": [
+        "equalizer-19.offline_max_min"
+      ],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/utils/wavEncoder.ts",
+          "lines": "1-40"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/composables/useOutputRecorder.ts",
+          "lines": "131-136"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/utils/offlineRender.ts",
+          "lines": "13"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "3708754a12c72584999a71c6812c6d6555935f8028eb6ba686e0a57d5aadac14",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "equalizer-19.technik.aufnahme-groesse.en",
+      "tool_id": "equalizer-19",
+      "lang": "en",
+      "topic": "technik",
+      "status": "freigegeben",
+      "title": "How large do recordings get, and is there a time limit?",
+      "keywords": [
+        "file size",
+        "size",
+        "mb",
+        "how large",
+        "how big",
+        "time limit",
+        "maximum",
+        "how long",
+        "long recording",
+        "memory",
+        "sample rate",
+        "khz"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/app?lang=en",
+      "content": "There is no fixed time limit for recording. Until you save it, however, it sits in the browser’s memory; a WAV recording takes about 23 MB per minute there (48 kHz, stereo), regardless of the bit depth.\nWAV file size per minute in stereo:\n- 44.1 kHz: about 10.6 MB (16-bit), 15.9 MB (24-bit), 21.2 MB (32-bit float)\n- 48 kHz: about 11.5 MB, 17.3 MB, 23 MB\nThe sample rate is that of your audio system. WebM (Opus) is much smaller; the exact size is up to the browser. For MP3, FLAC or AAC, convert the file afterwards with the Audio Converter. The offline export is limited to tracks up to 20 minutes.",
+      "facts": [
+        "equalizer-19.offline_max_min"
+      ],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/utils/wavEncoder.ts",
+          "lines": "1-40"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/composables/useOutputRecorder.ts",
+          "lines": "131-136"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/utils/offlineRender.ts",
+          "lines": "13"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "8024cf3f4d3d231d65383bbceb0c7fc22a7b284bfb0515b2c9e37f975b325371",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "equalizer-19.bedienung.offline-export.de",
+      "tool_id": "equalizer-19",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Offline-Export: einen Titel bearbeitet als WAV speichern",
+      "keywords": [
+        "offline-export",
+        "offline export",
+        "exportieren",
+        "schneller als echtzeit",
+        "bearbeitet",
+        "wav export",
+        "titel exportieren",
+        "ohne abspielen"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/app",
+      "content": "1. Wählen Sie den Titel in der Playlist (ein Klick spielt ihn ab).\n2. Stellen Sie Equalizer und Kompressor ein.\n3. Klicken Sie unten in der Karte „Playlist“ auf „Offline-Export“.\n4. Prüfen Sie den Dateinamen (Vorschlag „<Titelname>-bearbeitet“) und die Bit-Tiefe (16, 24 oder 32f) und klicken Sie auf „Speichern“.\nDie App rechnet den Titel schneller als in Echtzeit mit den Einstellungen beim Klick auf „Speichern“; während der Berechnung steht „Wird berechnet …“. Dabei läuft nichts über die Lautsprecher, Wiedergabe und Aufnahme bleiben unberührt.\nGrenzen: nur Titel aus der Playlist, kein Live-Eingang; höchstens 20 Minuten (sonst Meldung „Der Titel ist zu lang für den Export (maximal 20 Minuten).“; nehmen Sie ihn dann in Echtzeit auf); Ausgabe immer WAV mit der Abtastrate Ihres Audiosystems, Mehrkanal wird Stereo. Der Lautstärkeregler der Player-Leiste gilt auch für den Export, Stummschalten nicht. Die Bit-Tiefe teilt sich der Export mit der WAV-Aufnahme.",
+      "facts": [
+        "equalizer-19.offline_max_min"
+      ],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/OfflineExport.vue"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/composables/useOfflineExport.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/stores/audioEngine.ts",
+          "lines": "32-42"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/utils/offlineRender.ts",
+          "lines": "1-30"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "dc04dd5bfa435981068743490fd9cef9279dbb3c4ef5d62605742898f18293cc",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "equalizer-19.bedienung.offline-export.en",
+      "tool_id": "equalizer-19",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Offline export: save a track processed as WAV",
+      "keywords": [
+        "offline export",
+        "export",
+        "faster than real time",
+        "processed",
+        "wav export",
+        "export track",
+        "without playing"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/app?lang=en",
+      "content": "1. Select the track in the playlist (a click plays it).\n2. Set the equalizer and compressor.\n3. At the bottom of the “Playlist” card, click “Offline export”.\n4. Check the file name (suggested: “<track name>-processed”) and the bit depth (16, 24 or 32f) and click “Save”.\nThe app renders the track faster than real time with the settings at the moment you click “Save”; during rendering it shows “Rendering …”. Nothing plays through the speakers, and playback and recording are not affected.\nLimits: playlist tracks only, no live input; at most 20 minutes (otherwise the message “The track is too long to export (maximum 20 minutes).”; record it in real time instead); output is always WAV at the sample rate of your audio system, multichannel becomes stereo. The player bar’s volume slider also applies to the export; mute does not. The export shares its bit depth with WAV recording.",
+      "facts": [
+        "equalizer-19.offline_max_min"
+      ],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/OfflineExport.vue"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/composables/useOfflineExport.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/stores/audioEngine.ts",
+          "lines": "32-42"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/utils/offlineRender.ts",
+          "lines": "1-30"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "fd3d49fc63c3bc8c22bdf73c59be24600d8dd2951002f81277527a9ff33adec0",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "equalizer-19.fehler.offline-export-fehler.de",
+      "tool_id": "equalizer-19",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "Offline-Export: Fehlermeldungen und Abhilfe",
+      "keywords": [
+        "maximal 20 minuten",
+        "konnte nicht gelesen werden",
+        "berechnung fehlgeschlagen",
+        "nicht gespeichert",
+        "export fehler",
+        "export ausgegraut"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/app",
+      "content": "- „Die Datei konnte nicht gelesen werden.“: Ihr Browser kann das Format nicht dekodieren. Wandeln Sie die Datei mit dem Audio-Konverter in WAV oder MP3 um.\n- „Die Berechnung ist fehlgeschlagen.“: Schließen Sie andere Tabs und versuchen Sie es erneut, oder nehmen Sie den Titel in Echtzeit auf.\n- „Die Datei konnte nicht gespeichert werden.“: Wählen Sie einen anderen Ordner oder Namen.\n- „Offline-Export“ ist ausgegraut: Es ist kein Titel gewählt. Klicken Sie einen Titel in der Playlist an.\nIn Browsern mit Speichern-Dialog (etwa Chrome und Edge am Desktop) wählen Sie zuerst den Speicherort; die Berechnung beginnt danach.",
+      "facts": [
+        "equalizer-19.offline_max_min"
+      ],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/OfflineExport.vue",
+          "lines": "110-125"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/utils/offlineRender.ts",
+          "lines": "155-175"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "22819eedbdb4cf698472f7399173cc3887584cddc5116b87657f591d4ad9a5ce",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "equalizer-19.fehler.offline-export-fehler.en",
+      "tool_id": "equalizer-19",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "Offline export: error messages and fixes",
+      "keywords": [
+        "maximum 20 minutes",
+        "could not be read",
+        "rendering failed",
+        "could not be saved",
+        "export error",
+        "export greyed out"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/app?lang=en",
+      "content": "- “The file could not be read.”: your browser cannot decode the format. Convert the file to WAV or MP3 with the Audio Converter.\n- “Rendering failed.”: close other tabs and try again, or record the track in real time.\n- “The file could not be saved.”: choose another folder or name.\n- “Offline export” is greyed out: no track is selected. Click a track in the playlist.\nIn browsers with a save dialog (such as Chrome and Edge on desktop) you choose the location first; rendering starts afterwards.",
+      "facts": [
+        "equalizer-19.offline_max_min"
+      ],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/OfflineExport.vue",
+          "lines": "110-125"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/utils/offlineRender.ts",
+          "lines": "155-175"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "fbbf67fde29c84c504171604fcf1caa6e081d2cd2d3d4e5dec414623570c1a62",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "equalizer-19.bedienung.dateien-laden.de",
+      "tool_id": "equalizer-19",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Audiodateien laden: Wege und Formate",
+      "keywords": [
+        "dateien laden",
+        "datei öffnen",
+        "hochladen",
+        "ordner",
+        "ordner hinzufügen",
+        "drag & drop",
+        "ziehen",
+        "formate",
+        "mp3",
+        "flac",
+        "m4a",
+        "ogg",
+        "welche formate"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/app",
+      "content": "- Datei-Symbol „Dateien auswählen“ links in der Player-Leiste: eine oder mehrere Dateien.\n- Ordner-Symbol „Ordner hinzufügen“: alle Audiodateien eines Ordners.\n- Drag & Drop: Dateien oder Ordner auf die Player-Leiste am unteren Rand ziehen („Dateien / Ordner ablegen“), nicht auf die Playlist-Karte. Unterordner werden mit durchsucht.\nAngenommen werden Dateien, die der Browser als Audio meldet oder die auf .mp3, .wav, .ogg, .flac, .aac, .m4a, .opus oder .webm enden; andere Dateien übergeht die App ohne Meldung. Ob ein Titel abspielt, hängt davon ab, ob Ihr Browser das Format dekodieren kann. Neue Titel kommen ans Ende der Playlist, und die Wiedergabe startet automatisch (ein aktiver Audio-Eingang endet dabei). Eine Größengrenze legt die App nicht fest; die Dateien werden nicht hochgeladen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/composables/useFileDrop.ts",
+          "lines": "3-12"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/StickyPlayerBar.vue"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "ff61fc5b014ea3b0920d7c772f67f4d65ce98fbfc923b9e71166588cfa749332",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "equalizer-19.bedienung.dateien-laden.en",
+      "tool_id": "equalizer-19",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Load audio files: ways and formats",
+      "keywords": [
+        "load files",
+        "open file",
+        "upload",
+        "folder",
+        "add folder",
+        "drag and drop",
+        "drag",
+        "formats",
+        "mp3",
+        "flac",
+        "m4a",
+        "ogg",
+        "which formats"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/app?lang=en",
+      "content": "- File icon “Select files” on the left of the player bar: one or more files.\n- Folder icon “Add folder”: all audio files of a folder.\n- Drag and drop: drag files or folders onto the player bar at the bottom (“Drop files / folder here”), not onto the playlist card. Subfolders are searched too.\nAccepted are files the browser reports as audio or that end in .mp3, .wav, .ogg, .flac, .aac, .m4a, .opus or .webm; the app skips other files without a message. Whether a track plays depends on whether your browser can decode the format. New tracks go to the end of the playlist and playback starts automatically (an active audio input ends). The app sets no size limit; the files are not uploaded.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/composables/useFileDrop.ts",
+          "lines": "3-12"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/StickyPlayerBar.vue"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "581e83feace88d2af4a1a3f17fc509e2835983096d68cc56cb89b966bb146b5e",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "equalizer-19.bedienung.playlist.de",
+      "tool_id": "equalizer-19",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Playlist: Titel wählen, sortieren und entfernen",
+      "keywords": [
+        "playlist",
+        "titel",
+        "sortieren",
+        "reihenfolge",
+        "entfernen",
+        "löschen",
+        "leeren",
+        "titel löschen",
+        "tracks"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/app",
+      "content": "- Klick auf einen Titel spielt ihn ab; der laufende Titel ist markiert.\n- Sortieren: Titel ziehen und an der neuen Stelle ablegen („Ziehen zum Sortieren“). Per Tastatur geht das nicht.\n- Entfernen: X-Symbol rechts („Entfernen“), ohne Rückfrage. Wird der laufende Titel entfernt, stoppt die Wiedergabe und der nächste Titel wird geladen.\n- Neben dem Namen steht die Dateigröße, oben rechts die Zahl der Titel.\nEine Schaltfläche, um die ganze Playlist auf einmal zu leeren, gibt es nicht. Die Playlist wird nicht gespeichert: Nach dem Neuladen der Seite ist sie leer.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/Playlist.vue"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/stores/playlist.ts",
+          "lines": "112-136"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "0a34c480691bfcb99afc407a84c70548f8ea947be5cba7e80e419cd0b0863e27",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "equalizer-19.bedienung.playlist.en",
+      "tool_id": "equalizer-19",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Playlist: select, reorder and remove tracks",
+      "keywords": [
+        "playlist",
+        "track",
+        "tracks",
+        "reorder",
+        "order",
+        "sort",
+        "remove",
+        "delete",
+        "clear",
+        "delete track"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/app?lang=en",
+      "content": "- Clicking a track plays it; the current track is highlighted.\n- Reorder: drag a track and drop it at the new position (“Drag to reorder”). This does not work with the keyboard.\n- Remove: X icon on the right (“Remove”), without confirmation. If you remove the current track, playback stops and the next track is loaded.\n- The file size is shown next to the name, the number of tracks at the top right.\nThere is no button to clear the whole playlist at once. The playlist is not saved: after reloading the page it is empty.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/Playlist.vue"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/stores/playlist.ts",
+          "lines": "112-136"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "4ac11ebb3660bc220fa471bf6fed817801090c50b2bfc33af67fcdf7c40ff2d7",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "equalizer-19.bedienung.wiedergabe.de",
+      "tool_id": "equalizer-19",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Wiedergabe steuern: Zufall, Wiederholen, Zurück und Spulen",
+      "keywords": [
+        "wiedergabe",
+        "abspielen",
+        "zufallswiedergabe",
+        "shuffle",
+        "wiederholen",
+        "repeat",
+        "zurück",
+        "weiter",
+        "stop",
+        "spulen",
+        "fortschrittsleiste",
+        "springen"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/app",
+      "content": "Die Tasten in der Mitte der Player-Leiste, von links:\n- Zufallswiedergabe (an/aus). Ist sie an, läuft die Wiedergabe ohne Ende mit zufälligen Titeln weiter.\n- Zurück: nach mehr als 3 Sekunden Spielzeit an den Anfang des Titels, sonst zum vorherigen Titel; bei Zufallswiedergabe zum zuletzt gespielten.\n- Abspielen/Pause.\n- Stop: hält an und springt an den Anfang.\n- Weiter: nächster Titel.\n- Wiederholen: Klicks wechseln zwischen „Wiederholung aus“, „Alle wiederholen“ und „Titel wiederholen“ (mit kleiner 1).\nEin Klick in die Fortschrittsleiste am oberen Rand der Player-Leiste springt an diese Stelle. Ohne Wiederholung endet die Wiedergabe nach dem letzten Titel.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/PlayerTransport.vue"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/stores/player.ts",
+          "lines": "363-383"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/utils/playbackOrder.ts",
+          "lines": "1-60"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "95dcb953fb4ebf21c08b125d5aa5e1a6a4c259214044b32b5d59bd42e59a8426",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "equalizer-19.bedienung.wiedergabe.en",
+      "tool_id": "equalizer-19",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Control playback: shuffle, repeat, previous and seeking",
+      "keywords": [
+        "playback",
+        "play",
+        "shuffle",
+        "repeat",
+        "previous",
+        "next",
+        "stop",
+        "seek",
+        "progress bar",
+        "jump"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/app?lang=en",
+      "content": "The buttons in the middle of the player bar, from the left:\n- Shuffle (on/off). While it is on, playback continues endlessly with random tracks.\n- Previous: after more than 3 seconds of playing, back to the start of the track, otherwise to the previous track; with shuffle to the last one played.\n- Play/Pause.\n- Stop: halts and jumps to the start.\n- Next: next track.\n- Repeat: clicks cycle through “Repeat off”, “Repeat all” and “Repeat one” (with a small 1).\nClicking the progress bar at the top edge of the player bar jumps to that position. Without repeat, playback ends after the last track.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/PlayerTransport.vue"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/stores/player.ts",
+          "lines": "363-383"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/utils/playbackOrder.ts",
+          "lines": "1-60"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "b0d57f8a1c4123d0ccfda1575cbfae5e57926c1167f90daa0cbac3013a108267",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "equalizer-19.bedienung.lautstaerke.de",
+      "tool_id": "equalizer-19",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Lautstärke und Stummschalten: was sie beeinflussen",
+      "keywords": [
+        "lautstärke",
+        "leiser",
+        "lauter",
+        "stummschalten",
+        "stumm",
+        "mute",
+        "lautstärkeregler",
+        "volume",
+        "master-lautstärke",
+        "ausgangsverstärkung",
+        "aufnahme zu laut",
+        "aufnahme zu leise",
+        "stummschalte",
+        "stumm während aufnahme"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/app",
+      "content": "Der Lautstärkeregler rechts in der Player-Leiste, ebenso die Tasten ↑/↓ (Schritte von 5 %), stellt die Ausgangsverstärkung hinter Equalizer und Kompressor ein. Voreingestellt sind 80 %.\n- Er wirkt auf die Wiedergabe der Playlist, auf den Audio-Eingang, auf Aufnahmen und auf den Offline-Export: Eine Aufnahme wird so laut, wie der Regler steht.\n- Das Lautsprecher-Symbol („Stummschalten“) und die Taste M schalten nur die Lautsprecher stumm. Eine laufende Aufnahme nimmt weiter mit Ton auf, der Offline-Export bleibt unberührt.\n- Beim Audio-Eingang entscheidet zusätzlich der Schalter „Mithören“, ob Sie den Eingang über die Lautsprecher hören.\nÜbersteuert die Aufnahme (Pegel-Meter OUT bei 0 dBFS), ziehen Sie den Regler etwas zurück.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/VolumeControl.vue"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/stores/player.ts",
+          "lines": "199-225"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/stores/audioEngine.ts",
+          "lines": "32-42"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/stores/audioEngine.ts",
+          "lines": "81-101"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/stores/audioEngine.ts",
+          "lines": "352-383"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/composables/useOfflineExport.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "b3847ab3b42dfda8f000898b030122c2a40650d24bf0a589a5b1af64eca5b692",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "equalizer-19.bedienung.lautstaerke.en",
+      "tool_id": "equalizer-19",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Volume and mute: what they affect",
+      "keywords": [
+        "volume",
+        "quieter",
+        "louder",
+        "mute",
+        "muted",
+        "volume slider",
+        "master volume",
+        "output gain",
+        "recording too loud",
+        "recording too quiet",
+        "muting",
+        "mute while recording",
+        "recording sound"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/app?lang=en",
+      "content": "The volume slider on the right of the player bar, as well as the ↑/↓ keys (steps of 5 %), sets the output gain after the equalizer and compressor. The default is 80 %.\n- It affects playlist playback, the audio input, recordings and the offline export: a recording is as loud as the slider is set.\n- The speaker icon (“Mute”) and the M key only mute the speakers. A running recording keeps recording with sound, and the offline export is not affected.\n- With the audio input, the “Monitor” switch also decides whether you hear the input through the speakers.\nIf the recording clips (OUT level meter at 0 dBFS), pull the slider back a little.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/VolumeControl.vue"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/stores/player.ts",
+          "lines": "199-225"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/stores/audioEngine.ts",
+          "lines": "32-42"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/stores/audioEngine.ts",
+          "lines": "81-101"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/stores/audioEngine.ts",
+          "lines": "352-383"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/composables/useOfflineExport.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "93c2dc9490910b61acf55ed62ad6377b8aba5e3e32689e85a12a77826030b482",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "equalizer-19.bedienung.tastenkuerzel.de",
+      "tool_id": "equalizer-19",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Tastenkürzel im 19-Band EQ Pro",
+      "keywords": [
+        "tastenkürzel",
+        "tastatur",
+        "shortcut",
+        "leertaste",
+        "pfeiltasten",
+        "strg+z",
+        "strg+y",
+        "taste n",
+        "taste m",
+        "tasten"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/app",
+      "content": "- Leertaste: Abspielen/Pause (nur mit Titeln in der Playlist; ein aktiver Audio-Eingang endet dabei)\n- ← / →: 5 Sekunden zurück bzw. vor\n- ↑ / ↓: Lautstärke ±5 %\n- N / P: nächster bzw. vorheriger Titel\n- M: Stummschalten\n- Strg+Z: Rückgängig; Strg+Y oder Strg+Umschalt+Z: Wiederholen (am Mac Cmd statt Strg)\nDie Liste steht aufklappbar unter „Tastenkürzel“ in der Karte „Playlist“. Steht der Fokus in einem Eingabe- oder Auswahlfeld, auf einem Kurvenpunkt oder einem Kompressor-Regler, gelten die Pfeiltasten für dieses Element.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/composables/useKeyboardShortcuts.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/Playlist.vue",
+          "lines": "86-114"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "bbb22fe28a9f891f235015f45f4f6bd7e1f87f8f3fb004e9ce9f66ecb3da05ee",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "equalizer-19.bedienung.tastenkuerzel.en",
+      "tool_id": "equalizer-19",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Keyboard shortcuts in the 19-Band EQ Pro",
+      "keywords": [
+        "keyboard shortcuts",
+        "keyboard",
+        "shortcut",
+        "hotkeys",
+        "space",
+        "arrow keys",
+        "ctrl+z",
+        "ctrl+y",
+        "key n",
+        "key m",
+        "keys"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/app?lang=en",
+      "content": "- Space: play/pause (only with tracks in the playlist; an active audio input ends)\n- ← / →: 5 seconds back or forward\n- ↑ / ↓: volume ±5 %\n- N / P: next or previous track\n- M: mute\n- Ctrl+Z: undo; Ctrl+Y or Ctrl+Shift+Z: redo (Cmd instead of Ctrl on a Mac)\nThe list can be expanded under “Keyboard shortcuts” in the “Playlist” card. When the focus is in an input or selection field, on a curve point or a compressor control, the arrow keys belong to that element.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/composables/useKeyboardShortcuts.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/Playlist.vue",
+          "lines": "86-114"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "0c2dcc70a3c0900011c2016963a1ce15281c20e55266f091d2989b80011bb0e1",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "equalizer-19.bedienung.rueckgaengig.de",
+      "tool_id": "equalizer-19",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Rückgängig und Wiederholen: was der Verlauf erfasst",
+      "keywords": [
+        "rückgängig",
+        "wiederholen",
+        "undo",
+        "redo",
+        "verlauf",
+        "strg+z",
+        "zurücknehmen",
+        "schritte"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/app",
+      "content": "Die beiden Pfeile oben rechts in der App (neben „Hilfe & FAQ“) sowie Strg+Z und Strg+Y nehmen Klangeinstellungen zurück oder stellen sie wieder her. Erfasst werden Equalizer-Bänder, Presets und Zurücksetzen, das Ein- und Ausschalten von Equalizer und Kompressor sowie die Kompressor-Regler und -Presets.\n- Bis zu 100 Schritte; die kleine Zahl am Pfeil zeigt, wie viele es sind.\n- Mehrere Bewegungen desselben Reglers innerhalb einer Sekunde zählen als ein Schritt.\n- Der Hinweis am Pfeil nennt den Schritt, etwa „Rückgängig: EQ-Band 135 Hz“; danach erscheint eine kurze Meldung.\nNicht erfasst werden Playlist, Wiedergabe, Lautstärke, Eingang und Aufnahme. Nach dem Neuladen der Seite ist der Verlauf leer.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/HistoryControls.vue"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/composables/useUndoRedo.ts",
+          "lines": "46-60"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/utils/processingState.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "e3a5b2c5e403eaa6779f915355209e69aab4bc8738583e15cddfe5f1b2dcda3e",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "equalizer-19.bedienung.rueckgaengig.en",
+      "tool_id": "equalizer-19",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Undo and redo: what the history covers",
+      "keywords": [
+        "undo",
+        "redo",
+        "history",
+        "ctrl+z",
+        "revert",
+        "steps"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/app?lang=en",
+      "content": "The two arrows at the top right of the app (next to “Help & FAQ”) as well as Ctrl+Z and Ctrl+Y undo or redo sound settings. Covered are equalizer bands, presets and reset, switching the equalizer and compressor on and off, and the compressor controls and presets.\n- Up to 100 steps; the small number on the arrow shows how many.\n- Several moves of the same control within one second count as one step.\n- The tooltip on the arrow names the step, such as “Undo: EQ band 135 Hz”; afterwards a short message appears.\nNot covered are the playlist, playback, volume, input and recording. After reloading the page the history is empty.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/HistoryControls.vue"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/composables/useUndoRedo.ts",
+          "lines": "46-60"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/utils/processingState.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "e4ef88b1a54dbd6796f9b8bc1621d2f7648237e21c5dd3106cb6f6e21ea5af77",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "equalizer-19.bedienung.ansicht-mobil.de",
+      "tool_id": "equalizer-19",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "19-Band EQ Pro auf Smartphone und Tablet, helles und dunkles Design",
+      "keywords": [
+        "smartphone",
+        "handy",
+        "tablet",
+        "mobil",
+        "iphone",
+        "android",
+        "quelle",
+        "dynamik",
+        "design",
+        "dunkel",
+        "hell",
+        "dark mode",
+        "sprache",
+        "englisch"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/app",
+      "content": "Auf schmalen Bildschirmen (unter 900 Pixel Breite) zeigt die App statt drei Spalten die Umschaltung „Quelle“, „Equalizer“ und „Dynamik“. Alle Bereiche bleiben aktiv, nur einer ist sichtbar; die Player-Leiste bleibt unten. Kurvenpunkte und Regler lassen sich mit dem Finger ziehen.\n„PC-Ton (Systemaudio)“ erscheint nur, wenn Ihr Browser Bildschirmfreigabe unterstützt. Speichern mit Ordnerwahl gibt es nur in Browsern mit Speichern-Dialog; sonst landet die Datei im Download-Ordner.\nDas Design wechseln Sie mit dem Schalter oben rechts (hell/dunkel); ohne eigene Wahl folgt es Ihrem System. Die Sprache stellen Sie in der Seitennavigation um; mit ?lang=en öffnet die App auf Englisch.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/pages/AppPage.vue"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/ui/ThemeToggle.vue"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/composables/useTheme.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/composables/useI18n.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "920b1dc06b289047fee92e036195c319342d44a463886c2f8e741d3e7f53a1a8",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "equalizer-19.bedienung.ansicht-mobil.en",
+      "tool_id": "equalizer-19",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "19-Band EQ Pro on smartphone and tablet, light and dark theme",
+      "keywords": [
+        "smartphone",
+        "phone",
+        "mobile",
+        "tablet",
+        "iphone",
+        "android",
+        "source",
+        "dynamics",
+        "theme",
+        "dark",
+        "light",
+        "dark mode",
+        "language",
+        "german"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/app?lang=en",
+      "content": "On narrow screens (below 900 pixels wide), the app shows the switch “Source”, “Equalizer” and “Dynamics” instead of three columns. All sections stay active, only one is visible; the player bar stays at the bottom. Curve points and controls can be dragged with a finger.\n“PC audio (system audio)” only appears if your browser supports screen sharing. Saving with a folder choice is only available in browsers with a save dialog; otherwise the file goes to the download folder.\nSwitch the theme with the toggle at the top right (light/dark); without your own choice it follows your system. Change the language in the site navigation; with ?lang=en the app opens in English.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/pages/AppPage.vue"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/ui/ThemeToggle.vue"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/composables/useTheme.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/composables/useI18n.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "286686eac2a00b6c25b462b5ed6e393ee1d9a191ebae7963acf9eb3a05820f41",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "equalizer-19.bedienung.uebernahme.de",
+      "tool_id": "equalizer-19",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Dateien aus dem Audio-Konverter oder Audio-Cutter übernehmen",
+      "keywords": [
+        "übernehmen",
+        "weitergeben",
+        "audio-konverter",
+        "audio-cutter",
+        "importiert",
+        "keine dateien gefunden",
+        "fehler beim importieren",
+        "weitere audio-tools",
+        "normalisierer"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/app",
+      "content": "Der 19-Band EQ Pro übernimmt Dateien, die der Audio-Konverter oder der Audio-Cutter an ihn weitergibt. Die App öffnet sich dann mit den Titeln in der Playlist, oben erscheint „… Datei(en) erfolgreich importiert“. Die Übergabe läuft über einen lokalen Speicher im Browser, der nach dem Import geleert wird.\n- „Keine Dateien vom Audio Konverter gefunden“: Es lag nichts zur Übernahme bereit, etwa nach einem Neuladen. Geben Sie die Dateien im anderen Tool erneut weiter oder laden Sie sie direkt.\n- „Fehler beim Importieren“: Laden Sie die Dateien direkt über „Dateien auswählen“.\nIn die andere Richtung gibt der EQ nichts weiter. Die Links unter „Weitere Audio-Tools“ (Audio-Konverter, Audio-Cutter, Audio-Normalisierer) öffnen das Tool in einem neuen Tab; Ihre gespeicherte Aufnahme laden Sie dort selbst.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/utils/sharedFileRepository.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/pages/AppPage.vue",
+          "lines": "173-210"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/RelatedTools.vue"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "d958951f83ee84111091f7bc1fd811ea91f6ea5d977d9bf3ab2e3ece1f19d389",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "equalizer-19.bedienung.uebernahme.en",
+      "tool_id": "equalizer-19",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Take over files from the Audio Converter or Audio Cutter",
+      "keywords": [
+        "take over",
+        "hand over",
+        "pass files",
+        "audio converter",
+        "audio cutter",
+        "imported",
+        "no files found",
+        "error importing",
+        "more audio tools",
+        "normalizer"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/app?lang=en",
+      "content": "The 19-Band EQ Pro takes over files that the Audio Converter or the Audio Cutter hands over to it. The app then opens with the tracks in the playlist, and “… file(s) successfully imported” appears at the top. The hand-over uses local storage in the browser, which is cleared after the import.\n- “No files found from Audio Converter”: nothing was waiting to be taken over, for example after a reload. Hand the files over again in the other tool or load them directly.\n- “Error importing files”: load the files directly via “Select files”.\nThe EQ does not hand anything over in the other direction. The links under “More audio tools” (Audio Converter, Audio Cutter, Audio Normalizer) open the tool in a new tab; load your saved recording there yourself.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/utils/sharedFileRepository.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/pages/AppPage.vue",
+          "lines": "173-210"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/RelatedTools.vue"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "69bb46931582ffb55f53eab1319069c4e7c5092be9412d953807ddde543a4eac",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "equalizer-19.fehler.wiedergabe-fehler.de",
+      "tool_id": "equalizer-19",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "Ein Titel spielt nicht ab oder bleibt stumm",
+      "keywords": [
+        "spielt nicht ab",
+        "kein ton",
+        "stumm",
+        "wird nicht abgespielt",
+        "datei geht nicht",
+        "format nicht unterstützt",
+        "beschädigt",
+        "nichts zu hören",
+        "kann dein browser nicht abspielen",
+        "wiedergabe konnte nicht gestartet werden"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/app",
+      "content": "Kann Ihr Browser eine Datei nicht dekodieren (etwa ein seltenes Format oder eine beschädigte Datei), meldet die App „Diese Datei kann dein Browser nicht abspielen. Wähle eine andere Datei oder wandle sie zuerst um.“ Abhilfe:\n- Wandeln Sie die Datei mit dem Audio-Konverter in WAV oder MP3 um.\n- Prüfen Sie, ob sie in einem anderen Browser abspielt.\n- Meldet die App „Die Wiedergabe konnte nicht gestartet werden. Klicke erneut auf Abspielen.“, hat der Browser den Start verhindert; ein erneuter Klick auf Abspielen hilft meist.\n- Läuft die Zeit, aber Sie hören nichts: Prüfen Sie Lautstärkeregler und Stummschalten in der Player-Leiste sowie das Pegel-Meter OUT.\nErscheint eine Datei gar nicht in der Playlist, hat die App sie nicht als Audio erkannt. Angenommen werden Dateien, die der Browser als Audio meldet oder die auf .mp3, .wav, .ogg, .flac, .aac, .m4a, .opus oder .webm enden.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/stores/player.ts",
+          "lines": "165-173"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/stores/player.ts",
+          "lines": "322-330"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/StickyPlayerBar.vue",
+          "lines": "153-163"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/composables/useFileDrop.ts",
+          "lines": "3-12"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "9aa33b393bed4e1d264277555a74f249e6e4ab777316db82409625cdd1585ef3",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "equalizer-19.fehler.wiedergabe-fehler.en",
+      "tool_id": "equalizer-19",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "A track does not play or stays silent",
+      "keywords": [
+        "does not play",
+        "no sound",
+        "silent",
+        "not playing",
+        "file not working",
+        "format not supported",
+        "corrupt",
+        "nothing to hear",
+        "browser cannot play this file",
+        "playback could not be started"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/app?lang=en",
+      "content": "If your browser cannot decode a file (for example a rare format or a damaged file), the app reports “Your browser cannot play this file. Please choose another file or convert it first.” What helps:\n- Convert the file to WAV or MP3 with the Audio Converter.\n- Check whether it plays in another browser.\n- If the app reports “Playback could not be started. Please click Play again.”, the browser prevented the start; clicking Play again usually helps.\n- If the time runs but you hear nothing: check the volume slider and mute in the player bar as well as the OUT level meter.\nIf a file does not appear in the playlist at all, the app did not recognise it as audio. Accepted are files the browser reports as audio or that end in .mp3, .wav, .ogg, .flac, .aac, .m4a, .opus or .webm.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/stores/player.ts",
+          "lines": "165-173"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/stores/player.ts",
+          "lines": "322-330"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/StickyPlayerBar.vue",
+          "lines": "153-163"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/composables/useFileDrop.ts",
+          "lines": "3-12"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "0f28ec46e1a2a9f64a58632b7a5429892529af98379507c3332b0648fa4b9be2",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "equalizer-19.technik.gespeicherte-einstellungen.de",
+      "tool_id": "equalizer-19",
+      "lang": "de",
+      "topic": "technik",
+      "status": "freigegeben",
+      "title": "Was merkt sich der 19-Band EQ Pro nach dem Neuladen?",
+      "keywords": [
+        "einstellungen gespeichert",
+        "neu laden",
+        "neuladen",
+        "merken",
+        "weg",
+        "verloren",
+        "beim nächsten besuch",
+        "einstellungen behalten",
+        "lokal gespeichert"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/app",
+      "content": "Im lokalen Speicher Ihres Browsers (nur auf diesem Gerät) bleiben erhalten: eigene Equalizer-Presets, die WAV-Bit-Tiefe (für Aufnahme und Offline-Export), die Startverzögerung der Aufnahme, das gewählte Eingangsgerät, Sprache und Design.\nNicht erhalten bleiben: die aktuellen Equalizer- und Kompressor-Einstellungen (danach wieder flach bzw. Kompressor-Standardwerte), die Playlist, das Aufnahmeformat (wieder WebM, bzw. WAV, wenn der Browser kein WebM aufnehmen kann), der Verlauf für Rückgängig und eine nicht gespeicherte Aufnahme.\nTipp: Sichern Sie eine Equalizer-Einstellung als eigenes Preset. Kompressor-Einstellungen lassen sich nicht speichern; notieren Sie die Werte oder nutzen Sie ein Kompressor-Preset. Nichts davon wird an einen Server übertragen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/composables/useCustomPresets.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/utils/wavSettings.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/RecorderControls.vue"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/composables/useInputSource.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/stores/audioEngine.ts",
+          "lines": "78-104"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "11429a3620eb32099270f1ee31d1a7d666f53087b41fa221d70b52720e43a55c",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "equalizer-19.technik.gespeicherte-einstellungen.en",
+      "tool_id": "equalizer-19",
+      "lang": "en",
+      "topic": "technik",
+      "status": "freigegeben",
+      "title": "What does the 19-Band EQ Pro remember after a reload?",
+      "keywords": [
+        "settings saved",
+        "reload",
+        "refresh",
+        "remember",
+        "gone",
+        "lost",
+        "next visit",
+        "keep settings",
+        "stored locally"
+      ],
+      "public_url": "https://kodinitools.com/equaliser19/app?lang=en",
+      "content": "Kept in your browser’s local storage (on this device only): your own equalizer presets, the WAV bit depth (for recording and offline export), the recording start delay, the selected input device, language and theme.\nNot kept: the current equalizer and compressor settings (afterwards flat again and compressor defaults), the playlist, the recording format (back to WebM, or WAV if the browser cannot record WebM), the undo history and an unsaved recording.\nTip: save an equalizer setting as your own preset. Compressor settings cannot be saved; note the values or use a compressor preset. None of this is sent to a server.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/composables/useCustomPresets.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/utils/wavSettings.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/components/RecorderControls.vue"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/composables/useInputSource.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/stores/audioEngine.ts",
+          "lines": "78-104"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Equalizer-19",
+          "commit": "b00391978f",
+          "path": "src/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "790ac2414416e8aa9802f2191c5c011813bcdaa6e9d72f069f111928a324f1f4",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    }
+  ]
+}
