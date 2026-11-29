@@ -1915,7 +1915,7 @@
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Audio-Reaktiv für Texte: Effekte und Presets",
       "keywords": [
         "audio-reaktiv",
@@ -1991,14 +1991,19 @@
           "commit": "8fcae51",
           "path": "src/lib/audioReactiveSlots.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "d2a81b3064abf41bd595d76915c66a86da4ed63ce85f8bb2acc4c5e8d5808cb4",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.text-audio-effekte.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Audio reactive for texts: effects and presets",
       "keywords": [
         "audio reactive",
@@ -2074,7 +2079,12 @@
           "commit": "8fcae51",
           "path": "src/lib/audioReactiveSlots.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "bd86f1496ad760b42347dc85082a8e1cb9a00dd7fd7f9d47ea951c77158e8b6a",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.text-audio-feinabstimmung.de",
@@ -2239,7 +2249,7 @@
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Audio-Reaktiv-Einstellungen eines Textes speichern und auf andere Texte übertragen",
       "keywords": [
         "audio-reaktiv",
@@ -2314,14 +2324,19 @@
           "commit": "8fcae51",
           "path": "src/lib/audioReactiveSlots.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "1acf0014fc3adc91aaa9980aaf79792d359708e20a04de8c294a8f7f927297c6",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.text-audio-speichern.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Save the audio reactive settings of a text and transfer them to other texts",
       "keywords": [
         "audio reactive",
@@ -2396,14 +2411,19 @@
           "commit": "8fcae51",
           "path": "src/lib/audioReactiveSlots.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "da939e4ff20c699a346e7050e151fe3d3ebd18c5b20ce138fdb19f49c991e1eb",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.fehler.text-audio-probleme.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "fehler",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Audio-Reaktiv für Texte: häufige Probleme und Lösungen",
       "keywords": [
         "audio-reaktiv",
@@ -2474,14 +2494,19 @@
           "commit": "8fcae51",
           "path": "src/lib/audioReactiveSlots.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "a8ad545491419db12ecd41f359631d63dbdcb78618735406b07b33d7233f2f7e",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.fehler.text-audio-probleme.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "fehler",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Audio reactive for texts: common problems and solutions",
       "keywords": [
         "audio reactive",
@@ -2552,7 +2577,12 @@
           "commit": "8fcae51",
           "path": "src/lib/audioReactiveSlots.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "0b2ffbb19fce82b215028b0a5ed3e46457ca8205f7a9520dbee55af62c0893c1",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     }
   ]
 }
