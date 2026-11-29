@@ -3470,7 +3470,7 @@
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Kachel-Hintergrund: Hintergrund in 3 bis 12 Kacheln aufteilen",
       "keywords": [
         "kachel",
@@ -3542,14 +3542,19 @@
           "commit": "b66020f",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "67274753073bde4944ab70746c8479f011c13367434fa5f6302b8562a0b8ee80",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.kacheln-hintergrund.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Tile background: split the background into 3 to 12 tiles",
       "keywords": [
         "tile",
@@ -3620,14 +3625,19 @@
           "commit": "b66020f",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "26aa74a2d04af13e6cb87c9b63be8b22e45a29197f37099af67f564e79a40741",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.kachel-bearbeiten.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Kachel bearbeiten: Hintergrundfarbe, Deckkraft, Bild oder Video einfügen",
       "keywords": [
         "kachel",
@@ -3715,14 +3725,19 @@
           "commit": "b66020f",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "60a65ac7dbd64c8b072da75c04a83b0201009740bd688cc6d30d729a3b78a7a1",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.kachel-bearbeiten.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Edit a tile: background color, opacity, add an image or video",
       "keywords": [
         "tile",
@@ -3810,14 +3825,19 @@
           "commit": "b66020f",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "ee6723466fb2a53566e020282a3601d5adf728f7a116bf74c694ca8fc324f917",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.kachel-audio-reaktiv.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Kacheln auf die Musik reagieren lassen (Audio-Reaktiv für Kacheln)",
       "keywords": [
         "kachel",
@@ -3896,14 +3916,19 @@
           "commit": "b66020f",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "d741a2ee8d25c3c4fe9f2b354581700c062f9bc407d958c0596bdbd4f4f4fbd0",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.kachel-audio-reaktiv.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Make tiles react to the music (audio reactive for tiles)",
       "keywords": [
         "tile",
@@ -3984,14 +4009,19 @@
           "commit": "b66020f",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "d035490fd435248582669553f8aecee1cf3dbcc2f38ba06ea52be1d5baf17649",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.kachel-presets.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Kachel-Presets: Kachel-Layout speichern, laden und löschen",
       "keywords": [
         "kachel",
@@ -4037,14 +4067,19 @@
           "commit": "b66020f",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "3c5e4d6daf49fe60a7cf86cf5413815425815de6d2f3a1c65474022eb4cc4d34",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.kachel-presets.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Tile presets: save, load and delete a tile layout",
       "keywords": [
         "tile",
@@ -4090,14 +4125,19 @@
           "commit": "b66020f",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "0a0e0e9c9e0f6685a0d51478fbcf0a5fea470699e6cdf0a9bf8bde0b572a5926",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.faq.kacheln-speicherung.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "faq",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Kacheln: Was wird gespeichert, erscheint es im Video und wird etwas hochgeladen?",
       "keywords": [
         "kachel",
@@ -4173,14 +4213,19 @@
           "commit": "b66020f",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "d801c7f63e334ac091b1380aa1ebd350e8420135725175b30d2b8fa83bcbd89f",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.faq.kacheln-speicherung.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "faq",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Tiles: what is saved, does it appear in the video and is anything uploaded?",
       "keywords": [
         "tile",
@@ -4255,14 +4300,19 @@
           "commit": "b66020f",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "8d362c479b69735722ed6ce726d1359816ee0dca460979c0589c8d5890cd886f",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.fehler.kachel-probleme.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "fehler",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Kachel-Hintergrund: häufige Probleme und Lösungen",
       "keywords": [
         "kachel",
@@ -4353,14 +4403,19 @@
           "commit": "b66020f",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "fb28eec47b7358c56b6f9a65c9034ab2e8d27b47143318b2a47d784106e83791",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.fehler.kachel-probleme.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "fehler",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Tile background: common problems and solutions",
       "keywords": [
         "tile",
@@ -4452,7 +4507,12 @@
           "commit": "b66020f",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "e4364546977eea406831c87b107ad5c02fef8f1f77af710e24faa9aad79d9cb8",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     }
   ]
 }
