@@ -6,7 +6,7 @@
       "tool_id": "audio-normalizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Lautstärke mehrerer Audiodateien angleichen",
       "keywords": [
         "normalisieren",
@@ -18,9 +18,31 @@
         "exportieren"
       ],
       "public_url": "https://kodinitools.com/audionormalisierer/app",
-      "content": "1. Öffnen Sie den Audio-Normalizer und klicken Sie auf „Dateien auswählen“ oder „Ordner auswählen“.\n2. Wählen Sie ein Verfahren: „RMS anwenden“, „dB anwenden“, „EBU R128 (-23 LUFS)“ oder eine Vorlage, etwa für Spotify/YouTube (-14 LUFS), Apple Music (-16 LUFS), Podcast (-16 LUFS), Hörbuch (-19 LUFS) oder Rundfunk (-23 LUFS). Bestätigen Sie mit „Anwenden“.\n3. Hören Sie das Ergebnis an; Änderungen lassen sich rückgängig machen.\n4. Speichern Sie mit „Exportieren“ oder alle bearbeiteten Dateien auf einmal mit „Bearbeitete exportieren (ZIP)“.",
+      "content": "1. Öffnen Sie den Audio-Normalizer, klicken Sie auf „Jetzt starten“ und laden Sie Ihre Dateien mit „Dateien auswählen“ oder „Ordner auswählen“. Neu geladene Dateien sind automatisch markiert.\n2. Wählen Sie ein Verfahren; ein Klick wendet es sofort auf alle markierten Dateien an: ein Plattform-Preset wie Spotify, YouTube, Amazon Music oder TikTok (-14 LUFS), Apple Music oder Podcast (-16 LUFS), Hörbuch (ACX) (-19 LUFS) oder Broadcast (-23 LUFS), die Schaltfläche „EBU R128 (-23 LUFS)“ oder „RMS anwenden“ bzw. „dB anwenden“ mit dem eingetragenen Zielwert.\n3. Hören Sie das Ergebnis im Player an und vergleichen Sie es mit dem Original; „Alle analysieren“ zeigt die erreichten LUFS. Jeder Schritt lässt sich mit „Rückgängig“ (Strg+Z) zurücknehmen.\n4. Speichern Sie eine Datei mit „Exportieren“ in ihrer Zeile oder alle bearbeiteten Dateien auf einmal mit „Bearbeitete exportieren (ZIP)“, als WAV, MP3 (320 kbps) oder WebM/Opus.\nSoll ein Album seine Lautstärkeverhältnisse behalten, schalten Sie vorher den „Album-Modus“ ein.",
       "facts": [],
       "provenance": [
+        {
+          "repo": "Audio-Normalizer",
+          "commit": "9c3a8c07f9",
+          "path": "src/data/presets.ts"
+        },
+        {
+          "repo": "Audio-Normalizer",
+          "commit": "9c3a8c07f9",
+          "path": "src/components/PresetSelector.vue"
+        },
+        {
+          "repo": "Audio-Normalizer",
+          "commit": "9c3a8c07f9",
+          "path": "src/stores/audioStore.ts",
+          "lines": "750-858"
+        },
+        {
+          "repo": "Audio-Normalizer",
+          "commit": "9c3a8c07f9",
+          "path": "src/utils/history.ts",
+          "lines": "30-34"
+        },
         {
           "repo": "Audio-Normalizer",
           "commit": "9c3a8c07f9",
@@ -30,31 +52,15 @@
           "repo": "Audio-Normalizer",
           "commit": "9c3a8c07f9",
           "path": "src/locales/en.json"
-        },
-        {
-          "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
-          "path": "src/data/presets.ts"
-        },
-        {
-          "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
-          "path": "src/utils/history.ts",
-          "lines": "30-33"
         }
-      ],
-      "approved": {
-        "hash": "9f00fd705edf5f07ec2abe24fb7498f0a72888cfbb217111f98d705ee71c3a64",
-        "date": "2026-11-28",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "audio-normalizer.bedienung.lautstaerke.en",
       "tool_id": "audio-normalizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Even out the loudness of several audio files",
       "keywords": [
         "normalize",
@@ -66,9 +72,31 @@
         "export"
       ],
       "public_url": "https://kodinitools.com/audionormalisierer/app?lang=en",
-      "content": "1. Open the Audio Normalizer and click “Select Files” or “Select Folder”.\n2. Choose a method: “Apply RMS”, “Apply dB”, “EBU R128 (-23 LUFS)” or a preset, for example for Spotify/YouTube (-14 LUFS), Apple Music (-16 LUFS), podcasts (-16 LUFS), audiobooks (-19 LUFS) or broadcast (-23 LUFS).\n3. Listen to the result; changes can be undone.\n4. Save with “Export”, or all processed files at once with “Export Processed (ZIP)”.",
+      "content": "1. Open the Audio Normalizer, click “Get Started” and load your files with “Select Files” or “Select Folder”. Newly loaded files are selected automatically.\n2. Choose a method; one click applies it right away to all selected files: a platform preset such as Spotify, YouTube, Amazon Music or TikTok (-14 LUFS), Apple Music or Podcast (-16 LUFS), Audiobook (ACX) (-19 LUFS) or Broadcast (-23 LUFS), the button “EBU R128 (-23 LUFS)”, or “Apply RMS” or “Apply dB” with the target you entered.\n3. Listen to the result in the player and compare it with the original; “Analyze All” shows the LUFS reached. Every step can be taken back with “Undo” (Ctrl+Z).\n4. Save a file with “Export” in its row, or all processed files at once with “Export Processed (ZIP)”, as WAV, MP3 (320 kbps) or WebM/Opus.\nIf an album should keep its relative loudness, turn on “Album mode” first.",
       "facts": [],
       "provenance": [
+        {
+          "repo": "Audio-Normalizer",
+          "commit": "9c3a8c07f9",
+          "path": "src/data/presets.ts"
+        },
+        {
+          "repo": "Audio-Normalizer",
+          "commit": "9c3a8c07f9",
+          "path": "src/components/PresetSelector.vue"
+        },
+        {
+          "repo": "Audio-Normalizer",
+          "commit": "9c3a8c07f9",
+          "path": "src/stores/audioStore.ts",
+          "lines": "750-858"
+        },
+        {
+          "repo": "Audio-Normalizer",
+          "commit": "9c3a8c07f9",
+          "path": "src/utils/history.ts",
+          "lines": "30-34"
+        },
         {
           "repo": "Audio-Normalizer",
           "commit": "9c3a8c07f9",
@@ -78,31 +106,15 @@
           "repo": "Audio-Normalizer",
           "commit": "9c3a8c07f9",
           "path": "src/locales/en.json"
-        },
-        {
-          "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
-          "path": "src/data/presets.ts"
-        },
-        {
-          "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
-          "path": "src/utils/history.ts",
-          "lines": "30-33"
         }
-      ],
-      "approved": {
-        "hash": "eab5287a7e86bd3c7a288a1d74f74cf9a5712a3c304026c115bf2b115c4e4df8",
-        "date": "2026-11-28",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "audio-normalizer.technik.verarbeitung.de",
       "tool_id": "audio-normalizer",
       "lang": "de",
       "topic": "technik",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Wird beim Audio-Normalizer etwas hochgeladen? Exportformate",
       "keywords": [
         "upload",
@@ -116,39 +128,45 @@
         "format"
       ],
       "public_url": "https://kodinitools.com/audionormalisierer/",
-      "content": "Nein. Der Audio-Normalizer arbeitet vollständig in Ihrem Browser; Ihre Dateien verlassen Ihr Gerät nicht.\n- Eingabe: gängige Audioformate wie MP3, WAV, FLAC, OGG, M4A und AAC.\n- Export: WAV, MP3 (320 kbps) oder WebM/Opus (128 kbps), mehrere Dateien als ZIP. WebM/Opus braucht einen Browser mit WebCodecs-Unterstützung.\n- Es gibt kein festes Größenlimit; die Grenze setzt der Arbeitsspeicher Ihres Geräts.",
+      "content": "Nein. Der Audio-Normalizer arbeitet vollständig in Ihrem Browser; Ihre Audiodateien werden an keinen Server gesendet.\n- Eingabe: Formate, die Ihr Browser lesen kann, typischerweise MP3, WAV, FLAC, OGG, M4A und AAC.\n- Export: WAV (16 Bit), MP3 (320 kbps) oder WebM/Opus (128 kbps), mehrere bearbeitete Dateien als ZIP. WebM klappt in jedem aktuellen Browser; ohne WebCodecs-Unterstützung dauert die Umwandlung so lange wie der Titel.\n- Es gibt kein festes Größenlimit; die Grenze setzt der Arbeitsspeicher Ihres Geräts.\n- Für „Weiterleiten an“ legt das Tool eine Kopie der Dateien im Speicher Ihres Browsers ab; auch sie verlässt Ihr Gerät nicht.",
       "facts": [],
       "provenance": [
         {
           "repo": "Audio-Normalizer",
           "commit": "9c3a8c07f9",
-          "path": "src/utils/audioUtils.ts",
-          "lines": "107-111"
+          "path": "src/composables/useAudioExport.ts",
+          "lines": "17-152"
         },
         {
           "repo": "Audio-Normalizer",
           "commit": "9c3a8c07f9",
-          "path": "src/components/AppDropZone.vue",
-          "lines": "12"
+          "path": "src/utils/audioUtils.ts",
+          "lines": "1-19, 152-153"
+        },
+        {
+          "repo": "Audio-Normalizer",
+          "commit": "9c3a8c07f9",
+          "path": "src/stores/audioStore.ts",
+          "lines": "543-559"
         },
         {
           "repo": "Audio-Normalizer",
           "commit": "9c3a8c07f9",
           "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Audio-Normalizer",
+          "commit": "9c3a8c07f9",
+          "path": "src/locales/en.json"
         }
-      ],
-      "approved": {
-        "hash": "d46456e2a68a0f8b830f9d33d8ed355c5c9e18cdfec6fb47222d638d2fcdafd4",
-        "date": "2026-11-28",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "audio-normalizer.technik.verarbeitung.en",
       "tool_id": "audio-normalizer",
       "lang": "en",
       "topic": "technik",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Does the Audio Normalizer upload anything? Export formats",
       "keywords": [
         "upload",
@@ -162,32 +180,38 @@
         "format"
       ],
       "public_url": "https://kodinitools.com/audionormalisierer/?lang=en",
-      "content": "No. The Audio Normalizer runs entirely in your browser; your files never leave your device.\n- Input: common audio formats such as MP3, WAV, FLAC, OGG, M4A and AAC.\n- Export: WAV, MP3 (320 kbps) or WebM/Opus (128 kbps), several files as a ZIP. WebM/Opus needs a browser with WebCodecs support.\n- There is no fixed size limit; your device's memory sets the limit.",
+      "content": "No. The Audio Normalizer works entirely in your browser; your audio files are not sent to any server.\n- Input: formats your browser can read, typically MP3, WAV, FLAC, OGG, M4A and AAC.\n- Export: WAV (16 bit), MP3 (320 kbps) or WebM/Opus (128 kbps), several processed files as ZIP. WebM works in every current browser; without WebCodecs support the conversion takes as long as the track.\n- There is no fixed size limit; the limit is your device’s memory.\n- For “Send to” the tool stores a copy of the files in your browser’s storage; it does not leave your device either.",
       "facts": [],
       "provenance": [
         {
           "repo": "Audio-Normalizer",
           "commit": "9c3a8c07f9",
-          "path": "src/utils/audioUtils.ts",
-          "lines": "107-111"
+          "path": "src/composables/useAudioExport.ts",
+          "lines": "17-152"
         },
         {
           "repo": "Audio-Normalizer",
           "commit": "9c3a8c07f9",
-          "path": "src/components/AppDropZone.vue",
-          "lines": "12"
+          "path": "src/utils/audioUtils.ts",
+          "lines": "1-19, 152-153"
+        },
+        {
+          "repo": "Audio-Normalizer",
+          "commit": "9c3a8c07f9",
+          "path": "src/stores/audioStore.ts",
+          "lines": "543-559"
         },
         {
           "repo": "Audio-Normalizer",
           "commit": "9c3a8c07f9",
           "path": "src/locales/de.json"
+        },
+        {
+          "repo": "Audio-Normalizer",
+          "commit": "9c3a8c07f9",
+          "path": "src/locales/en.json"
         }
-      ],
-      "approved": {
-        "hash": "5bdf33df4bd38692ecc0bfce51c0b6383960a0582e3b49765ec16de208b7984b",
-        "date": "2026-11-28",
-        "by": "kodini"
-      }
+      ]
     }
   ]
 }

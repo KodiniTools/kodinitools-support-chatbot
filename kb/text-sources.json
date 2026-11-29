@@ -889,6 +889,76 @@
       "reason": "Text: “set resolution to 300 DPI”. Code: no DPI setting; the export file has the canvas pixel size (src/lib/export-engine); without “Keep original resolution” images are reduced to 2000 px.",
       "source_hash": "93bdf3e82ecb",
       "content": "For photo printing, we recommend these settings:\n- Set the canvas under “Canvas” > “Canvas Size” to the pixels for 300 dpi (2480×3508 pixels for A4); there is no separate DPI setting\n- Turn on “Keep original resolution” before uploading so the photos are not reduced to 2000 pixels\n- Export as JPEG at 95–100% quality or as PNG\n- Confirm the print format (A4, A3, square) with the print service\n- Request a proof PDF before ordering"
+    },
+    {
+      "id": "audio-normalizer.faq.faq4-q.de",
+      "verdict": "korrigiert",
+      "reason": "Text: Stille-Erkennung entfernt Stille an Anfang und Ende. Code: keine solche Funktion; keine DSP-Operation kürzt die Datei (src/workers/dspCore.ts:606-634, runOp). Zum Kürzen dient der Audio-Schneider.",
+      "source_hash": "f334c3dfdce0",
+      "content": "Eine Stille-Erkennung gibt es im Audio-Normalizer derzeit nicht; Anfang und Ende werden nicht gekürzt, die Länge der Datei bleibt gleich. Zum Entfernen von Stille nutzen Sie zuerst den Audio-Schneider von KodiniTools und geben die Datei von dort an den Normalizer weiter. Pausen innerhalb der Datei berücksichtigt der Normalizer beim Messen: RMS und dB messen nur die lautere Hälfte, LUFS blendet sehr leise Abschnitte aus."
+    },
+    {
+      "id": "audio-normalizer.faq.faq4-q.en",
+      "verdict": "korrigiert",
+      "reason": "Text: silence detection removes silence at start and end. Code: no such function; no DSP operation shortens the file (src/workers/dspCore.ts:606-634, runOp). The Audio Cutter is used for trimming.",
+      "source_hash": "fe618a774ec6",
+      "content": "The Audio Normalizer currently has no silence detection; the start and end are not trimmed and the file length stays the same. To remove silence, use the KodiniTools Audio Cutter first and pass the file from there to the Normalizer. The Normalizer takes pauses within the file into account when measuring: RMS and dB measure only the louder half, LUFS ignores very quiet sections."
+    },
+    {
+      "id": "audio-normalizer.anleitung.blog-audio-normalisieren-4.de",
+      "verdict": "korrigiert",
+      "reason": "Text: Verarbeitung „auf unseren Servern“, Download „im gleichen Format wie die Eingabe“, ein Zielwert-Feld. Code: alles im Browser (src/stores/audioStore.ts, src/workers/dspCore.ts, kein Server-Aufruf); Zielwerte über Plattform-Presets bzw. EBU R128; Export nur WAV, MP3 320 kbps oder WebM/Opus (src/composables/useAudioExport.ts).",
+      "source_hash": "b5168768fdd8",
+      "content": "Audio Normalizer öffnen\nBesuchen Sie kodinitools.com/audionormalisierer und klicken Sie auf „Jetzt starten“.\nAudiodateien laden\nMP3, WAV, FLAC, OGG oder M4A über „Dateien auswählen“, „Ordner auswählen“ oder per Ziehen. Die Dateien bleiben in Ihrem Browser, nichts wird hochgeladen.\nZielwert wählen\nUnter „Plattform-Presets“ zum Beispiel Podcast (-16 LUFS), Spotify, YouTube oder TikTok (-14 LUFS); für den Rundfunk „EBU R128 (-23 LUFS)“. Ein Klick wendet den Wert auf alle markierten Dateien an.\nErgebnis prüfen\nMit dem Player Original und bearbeitete Fassung vergleichen und mit „Alle analysieren“ LUFS und True Peak kontrollieren.\nSpeichern\nJede Datei einzeln über „Exportieren“ oder alle bearbeiteten mit „Bearbeitete exportieren (ZIP)“, als WAV, MP3 (320 kbps) oder WebM/Opus."
+    },
+    {
+      "id": "audio-normalizer.anleitung.blog-audio-normalisieren-4.en",
+      "verdict": "korrigiert",
+      "reason": "Text: processing “on our servers”, download “in the same format as the input”, one target field. Code: everything in the browser (src/stores/audioStore.ts, src/workers/dspCore.ts, no server call); targets via platform presets or EBU R128; export only WAV, MP3 320 kbps or WebM/Opus (src/composables/useAudioExport.ts).",
+      "source_hash": "15330ba0d207",
+      "content": "Open the Audio Normalizer\nVisit kodinitools.com/audionormalisierer and click “Get Started”.\nLoad your audio files\nMP3, WAV, FLAC, OGG or M4A via “Select Files”, “Select Folder” or by dragging. The files stay in your browser; nothing is uploaded.\nChoose the target\nUnder “Platform Presets”, for example Podcast (-16 LUFS), Spotify, YouTube or TikTok (-14 LUFS); for broadcasting “EBU R128 (-23 LUFS)”. One click applies the value to all selected files.\nCheck the result\nCompare original and processed version with the player and check LUFS and true peak with “Analyze All”.\nSave\nEach file individually via “Export”, or all processed ones with “Export Processed (ZIP)”, as WAV, MP3 (320 kbps) or WebM/Opus."
+    },
+    {
+      "id": "audio-normalizer.anleitung.blog-audio-normalisieren-6.de",
+      "verdict": "korrigiert",
+      "reason": "Text: „Erst komprimieren, dann normalisieren.“ Code: Presets und EBU R128 starten vom Original und verwerfen eine vorherige Kompression (src/stores/audioStore.ts:830-858, fromOriginal); nur RMS/dB bauen auf dem aktuellen Stand auf.",
+      "source_hash": "6e60b6c5eef3",
+      "content": "Fehler 1: Nur Peak-Normalisierung verwenden\nPeak zeigt an, wie laut der lauteste Moment ist – nicht wie laut die Datei wahrgenommen wird. Zwei Dateien mit identischen Peak-Werten können komplett unterschiedlich laut klingen. Verwenden Sie für konsistente Ergebnisse LUFS, im Audio-Normalizer über die Plattform-Presets.\nFehler 2: Mehrfach normalisieren\nJede Normalisierung von MP3-Dateien kann Qualität kosten, weil MP3 beim Speichern erneut komprimiert wird. Besser: Ausgangsmaterial als WAV behalten, normalisieren, dann ins Zielformat exportieren.\nFehler 3: Komprimierung übersehen\nNormalisierung ändert die Lautheit gleichmäßig. Für gleichmäßigere Dynamik, etwa bei Podcasts mit unterschiedlich lautem Sprechen, hilft zusätzlich ein Kompressor. Im Audio-Normalizer gilt dabei: Presets und EBU R128 starten immer vom Original und verwerfen eine vorherige Kompression. Wenden Sie deshalb zuerst das Preset an, danach „Dynamikkompression“, und heben Sie den Pegel anschließend mit „dB anwenden“ wieder an."
+    },
+    {
+      "id": "audio-normalizer.anleitung.blog-audio-normalisieren-6.en",
+      "verdict": "korrigiert",
+      "reason": "Text: “Compress first, then normalize.” Code: presets and EBU R128 start from the original and discard a previous compression (src/stores/audioStore.ts:830-858, fromOriginal); only RMS/dB build on the current state.",
+      "source_hash": "f88c4d786a68",
+      "content": "Mistake 1: Using only peak normalization\nPeak shows how loud the loudest moment is — not how loud the file is perceived. Two files with identical peak values can sound completely different in loudness. Use LUFS for consistent results; in the Audio Normalizer via the platform presets.\nMistake 2: Normalizing multiple times\nEach normalization of MP3 files can cost quality because MP3 recompresses on saving. Better approach: keep the source material as WAV, normalize it, then export to the target format.\nMistake 3: Ignoring compression\nNormalization changes loudness uniformly. For more even dynamics, e.g. in podcasts with varying speaking volumes, a compressor helps as well. In the Audio Normalizer note: presets and EBU R128 always start from the original and discard a previous compression. So apply the preset first, then “Dynamic Compression”, and afterwards raise the level again with “Apply dB”."
+    },
+    {
+      "id": "audio-normalizer.anleitung.blog-audio-normalisieren-7.de",
+      "verdict": "korrigiert",
+      "reason": "Text: Kompressor „z. B. -3 dB Threshold“, Reihenfolge Rauschen → Kompressor → -16 LUFS, MP3 128–192 kbps. Code: Kompressor fest -24 dB / 12:1 (src/utils/audioUtils.ts:3-8), Presets verwerfen vorherige Effekte (src/stores/audioStore.ts:841-858), MP3-Export nur 320 kbps (src/utils/audioUtils.ts:15).",
+      "source_hash": "e7784e6fe07a",
+      "content": "Für Apple Podcasts, Spotify Podcasts und alle anderen Plattformen empfehlen wir im Audio-Normalizer diese Reihenfolge:\n- Preset „Podcast“ anwenden (-16 LUFS, Spitzen höchstens -1 dBTP)\n- Bei hörbarem Grundrauschen „Rauschunterdrückung“\n- Bei Bedarf „Dynamikkompression“ (feste Einstellung: Schwelle -24 dB, Verhältnis 12:1) und danach mit „dB anwenden“ wieder anheben\n- Mit „Alle analysieren“ den LUFS-Wert prüfen\n- Als MP3 (320 kbps) oder WAV exportieren\nDas Preset kommt zuerst, weil es immer vom Original startet und spätere Schritte sonst verwerfen würde. Eine kleinere MP3-Bitrate wie 128 kbps erstellen Sie anschließend mit dem MP3-Konverter."
+    },
+    {
+      "id": "audio-normalizer.anleitung.blog-audio-normalisieren-7.en",
+      "verdict": "korrigiert",
+      "reason": "Text: compressor “e.g. -3 dB threshold”, order noise → compressor → -16 LUFS, MP3 128–192 kbps. Code: compressor fixed at -24 dB / 12:1 (src/utils/audioUtils.ts:3-8), presets discard previous effects (src/stores/audioStore.ts:841-858), MP3 export only 320 kbps (src/utils/audioUtils.ts:15).",
+      "source_hash": "5954db9c10a1",
+      "content": "For Apple Podcasts, Spotify Podcasts and all other platforms we recommend this order in the Audio Normalizer:\n- Apply the “Podcast” preset (-16 LUFS, peaks at most -1 dBTP)\n- If there is audible background noise, “Noise Reduction”\n- If needed, “Dynamic Compression” (fixed setting: threshold -24 dB, ratio 12:1) and then raise the level again with “Apply dB”\n- Check the LUFS value with “Analyze All”\n- Export as MP3 (320 kbps) or WAV\nThe preset comes first because it always starts from the original and would otherwise discard later steps. Create a lower MP3 bitrate such as 128 kbps afterwards with the MP3 Converter."
+    },
+    {
+      "id": "startseite.faq.faq-questions-q16-question.de",
+      "verdict": "korrigiert",
+      "reason": "Text: „Audiodatei auswählen – das Tool gleicht die Lautstärke automatisch an“. Code: nach dem Laden wählt man ein Verfahren (Preset, EBU R128, RMS, dB); ohne Klick passiert nichts (Audio-Normalizer src/stores/audioStore.ts:750-858).",
+      "source_hash": "d27f4db5bd86",
+      "content": "Mit dem Audio-Normalizer von KodiniTools: Laden Sie Ihre Audiodateien und wählen Sie einen Zielwert, etwa ein Plattform-Preset wie Spotify (-14 LUFS) oder Podcast (-16 LUFS). Das Tool bringt alle markierten Dateien auf diese Lautheit. Besonders nützlich für Podcasts, Hörbücher oder Musiksammlungen, bei denen unterschiedliche Tracks unterschiedlich laut sind. Die Verarbeitung erfolgt lokal in Ihrem Browser, ohne Upload."
+    },
+    {
+      "id": "startseite.faq.faq-questions-q16-question.en",
+      "verdict": "korrigiert",
+      "reason": "Text: “select your audio file and the tool automatically adjusts the volume”. Code: after loading you choose a method (preset, EBU R128, RMS, dB); nothing happens without a click (Audio-Normalizer src/stores/audioStore.ts:750-858).",
+      "source_hash": "fd0fe47b4281",
+      "content": "With the KodiniTools Audio Normalizer: load your audio files and choose a target, for example a platform preset such as Spotify (-14 LUFS) or Podcast (-16 LUFS). The tool brings all selected files to this loudness. Especially useful for podcasts, audiobooks or music collections where different tracks have different volumes. Processing happens locally in your browser, with no upload."
     }
   ]
 }

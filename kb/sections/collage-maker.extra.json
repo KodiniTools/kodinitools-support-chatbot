@@ -4574,7 +4574,7 @@
       "tool_id": "collage-maker",
       "lang": "de",
       "topic": "bedienung",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Die Fotocollage komplett leeren (Alles löschen)",
       "keywords": [
         "alles löschen",
@@ -4584,7 +4584,8 @@
         "von vorne",
         "alles entfernen",
         "zurücksetzen collage",
-        "collage geleert"
+        "collage geleert",
+        "fange neu an"
       ],
       "public_url": "https://kodinitools.com/collagemaker/editor",
       "content": "Unter „Export“ steht ganz unten „Alles löschen“. Ein Klick entfernt ohne Rückfrage alle Bilder (auch aus der Galerie), alle Texte und den Bild-Hintergrund; die Meldung „Collage geleert“ bietet 6 Sekunden lang „Rückgängig“ an. Leinwandgröße, Hintergrundfarbe und Layout bleiben.\nVersehentlich geklickt? „Rückgängig“ in der Meldung oder Strg+Z holt alles zurück, solange Sie die Seite nicht neu laden. Die automatische Sicherung wird nach dem Leeren gelöscht.",
@@ -4612,12 +4613,7 @@
           "commit": "c7fd967e6c",
           "path": "src/i18n/en.ts"
         }
-      ],
-      "approved": {
-        "hash": "8ccec6a6c3cdaf3e142b286df0186e23690e41dd67862ce2387a28cc815736ce",
-        "date": "2026-11-29",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "collage-maker.bedienung.alles-loeschen.en",

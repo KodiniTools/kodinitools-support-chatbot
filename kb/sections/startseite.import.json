@@ -965,7 +965,7 @@
       "tool_id": "startseite",
       "lang": "de",
       "topic": "faq",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Wie normalisiere ich die Lautstärke meiner Audiodateien?",
       "keywords": [
         "normalisiere",
@@ -974,20 +974,15 @@
         "audiodateien"
       ],
       "public_url": "https://kodinitools.com/",
-      "content": "Mit dem Audio-Normalizer von KodiniTools: Audiodatei auswählen – das Tool gleicht die Lautstärke automatisch auf einen einheitlichen Pegel an. Besonders nützlich für Podcasts, Hörbücher oder Musiksammlungen, bei denen unterschiedliche Tracks unterschiedlich laut sind. Die Verarbeitung erfolgt lokal in Ihrem Browser, ohne Upload.",
+      "content": "Mit dem Audio-Normalizer von KodiniTools: Laden Sie Ihre Audiodateien und wählen Sie einen Zielwert, etwa ein Plattform-Preset wie Spotify (-14 LUFS) oder Podcast (-16 LUFS). Das Tool bringt alle markierten Dateien auf diese Lautheit. Besonders nützlich für Podcasts, Hörbücher oder Musiksammlungen, bei denen unterschiedliche Tracks unterschiedlich laut sind. Die Verarbeitung erfolgt lokal in Ihrem Browser, ohne Upload.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "252ea346bf",
+          "commit": "7acd892b46",
           "path": "src/locales/de.json"
         }
-      ],
-      "approved": {
-        "hash": "218785f8ed604d9d4d73a269ac21fbaa79ae5a43a0fcc9991a9a33795534f1d2",
-        "date": "2026-11-28",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "startseite.faq.faq-questions-q17-question.de",
@@ -1626,7 +1621,7 @@
       "tool_id": "startseite",
       "lang": "en",
       "topic": "faq",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "How do I normalize the volume of my audio files?",
       "keywords": [
         "normalize",
@@ -1635,20 +1630,15 @@
         "files"
       ],
       "public_url": "https://kodinitools.com/?lang=en",
-      "content": "With the KodiniTools Audio Normalizer: select your audio file and the tool automatically adjusts the volume to a consistent level. Especially useful for podcasts, audiobooks or music collections where different tracks have different volumes. Processing happens locally in your browser, with no upload.",
+      "content": "With the KodiniTools Audio Normalizer: load your audio files and choose a target, for example a platform preset such as Spotify (-14 LUFS) or Podcast (-16 LUFS). The tool brings all selected files to this loudness. Especially useful for podcasts, audiobooks or music collections where different tracks have different volumes. Processing happens locally in your browser, with no upload.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "252ea346bf",
+          "commit": "7acd892b46",
           "path": "src/locales/en.json"
         }
-      ],
-      "approved": {
-        "hash": "40ae5ef595ff0467515e9300e7723c1ca7ef0b0aa27d420808e0c4d3e684bcc2",
-        "date": "2026-11-28",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "startseite.faq.faq-questions-q17-question.en",
