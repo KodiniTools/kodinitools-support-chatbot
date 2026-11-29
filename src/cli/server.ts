@@ -47,6 +47,8 @@ async function main(): Promise<void> {
     state,
     misses,
     kbVersion: index.metaValue('version') ?? 'unbekannt',
+    // Einmal beim Start gezählt: Die Datei wird nur beim Start geöffnet, ein Deploy lädt neu.
+    kbStats: index.stats(),
     modelAvailable: Boolean(config.apiKey),
   });
   server.listen(config.port, config.host, () => {

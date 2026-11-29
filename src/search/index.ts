@@ -48,6 +48,16 @@ export interface SearchOptions {
   ambiguityRatio?: number;
 }
 
+/** Umfang der geladenen Exportdatei (für die Verwaltungsseite). */
+export interface KbStats {
+  sections: number;
+  /** Abschnitte je Sprache, z. B. { de: 394, en: 394 }. */
+  byLang: Record<string, number>;
+  tools: number;
+  /** ISO-Zeitpunkt des Exports, falls in der Datei vermerkt. */
+  exportedAt: string | null;
+}
+
 interface AliasEntry {
   tokens: string[];
   tool_id: string;
@@ -117,6 +127,21 @@ export class KbIndex {
   /** Wert aus der meta-Tabelle der Exportdatei (z. B. version, forbidden_terms). */
   metaValue(key: string): string | undefined {
     return this.meta.get(key);
+  }
+
+  /** Zählt die Abschnitte der geöffneten Datei (kein fest hinterlegter Wert). */
+  stats(): KbStats {
+    const rows = this.db
+      .prepare('SELECT lang, COUNT(*) AS n FROM sections GROUP BY lang ORDER BY lang')
+      .all() as { lang: string; n: number }[];
+    const byLang: Record<string, number> = {};
+    for (const r of rows) byLang[r.lang] = Number(r.n);
+    return {
+      sections: Object.values(byLang).reduce((a, b) => a + b, 0),
+      byLang,
+      tools: this.tools.size,
+      exportedAt: this.meta.get('exported_at') ?? null,
+    };
   }
 
   toolInfo(toolId: string, lang: Lang): ToolInfo | null {
