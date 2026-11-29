@@ -791,6 +791,104 @@
       "verdict": "ok",
       "reason": "Matches the code after Equalizer-19 PR #114 (previously corrected: Text covers file playback only. Code: with the audio input “Monitor” is off by default, recording still runs; recording does not start playback by itself (src/composables/useInputSource.ts, src/composables/useOutputRecorder.ts:271-300).)",
       "source_hash": "a58b5ccc5dc8"
+    },
+    {
+      "id": "collage-maker.faq.faqpage-questions-4-question.de",
+      "verdict": "korrigiert",
+      "reason": "Text: große Bilder werden immer komprimiert; nennt nur PNG/JPG/WebP. Code: Komprimierung abschaltbar über „Originalauflösung beibehalten“, angenommen wird jedes Bildformat, das der Browser anzeigen kann; größere Dateien, Nicht-Bilder und nicht darstellbare Formate werden mit Meldung übersprungen (src/composables/useImageImport.ts).",
+      "source_hash": "b5a42398a27b",
+      "content": "Die Fotocollage nimmt alle Bildformate an, die Ihr Browser anzeigen kann, zum Beispiel PNG, JPG/JPEG, WebP und GIF, bis 50 MB pro Bild. Größere Dateien, Nicht-Bilder und nicht darstellbare Formate überspringt das Tool und meldet „… Datei(en) übersprungen“. HEIC-Fotos vom iPhone zeigen die meisten Browser nicht an; stellen Sie am iPhone unter Einstellungen > Kamera > Formate „Maximale Kompatibilität“ ein, dann speichert es JPG. Große Bilder werden standardmäßig auf höchstens 2000 Pixel verkleinert, damit die Bearbeitung flüssig bleibt. Mit dem Schalter „Originalauflösung beibehalten“ unter „Bilder hochladen“ bleiben sie unverändert."
+    },
+    {
+      "id": "collage-maker.faq.faqpage-questions-4-question.en",
+      "verdict": "korrigiert",
+      "reason": "Text: large images are always compressed; lists only PNG/JPG/WebP. Code: compression can be switched off with “Keep original resolution”; any image format the browser can display is accepted; larger files, non-images and formats that cannot be displayed are skipped with a message (src/composables/useImageImport.ts).",
+      "source_hash": "1da2c1f56065",
+      "content": "Photo Collage accepts every image format your browser can display, for example PNG, JPG/JPEG, WebP and GIF, up to 50 MB per image. The tool skips larger files, non-images and formats it cannot display and reports “… file(s) skipped”. Most browsers cannot display HEIC photos from an iPhone; on the iPhone set Settings > Camera > Formats to “Most Compatible”, then it saves JPG. By default large images are reduced to at most 2000 pixels so editing stays smooth. With the “Keep original resolution” switch under “Upload Images” they stay unchanged."
+    },
+    {
+      "id": "collage-maker.faq.faqpage-questions-8-question.de",
+      "verdict": "korrigiert",
+      "reason": "Text: nennt nur PNG, JPEG, WebP. Code: zusätzlich „PNG (Transparent)“ und PDF; normales PNG enthält die Hintergrundfarbe; die Qualität gilt auch für PDF (src/lib/export-engine/exportToPdf.ts, src/components/ExportControls.vue).",
+      "source_hash": "355cc8d6abd4",
+      "content": "Sie können Ihre Collage als PNG (verlustfrei), PNG (Transparent) ohne Hintergrundfarbe, JPEG (klein, für Fotos), WebP (modern, kompakt) oder PDF herunterladen. Bei JPEG, WebP und PDF stellen Sie die Qualität von 10 % bis 100 % ein (Standard 95 %). Das PDF enthält die Collage als eine Seite in Leinwandgröße."
+    },
+    {
+      "id": "collage-maker.faq.faqpage-questions-8-question.en",
+      "verdict": "korrigiert",
+      "reason": "Text: lists only PNG, JPEG, WebP. Code: also “PNG (Transparent)” and PDF; normal PNG includes the background colour; quality applies to PDF too (src/lib/export-engine/exportToPdf.ts, src/components/ExportControls.vue).",
+      "source_hash": "e63791e9e63a",
+      "content": "You can download your collage as PNG (lossless), PNG (Transparent) without background colour, JPEG (small, for photos), WebP (modern, compact) or PDF. For JPEG, WebP and PDF you set the quality from 10% to 100% (default 95%). The PDF contains the collage as one page in canvas size."
+    },
+    {
+      "id": "collage-maker.faq.faqpage-questions-10-question.de",
+      "verdict": "korrigiert",
+      "reason": "Text: nennt nur 8000×8000 und vordefinierte Größen ohne Ort. Code: Breite und Höhe je 10–8000 px unter „Leinwand“ > „Canvas-Größe“, Warnung über 4096 px; die Formate stecken in der Vorlagenbibliothek unter „Vorgefertigt“ (public/templates/default-templates.json).",
+      "source_hash": "c35dd5262352",
+      "content": "Breite und Höhe der Leinwand lassen sich unter „Leinwand“ > „Canvas-Größe“ je von 10 bis 8000 Pixel einstellen. Über 4096 Pixel kann der Export auf Mobilgeräten, besonders iOS, ein leeres Bild liefern; nutzen Sie dafür einen Computer. Voreingestellte Formate wie Instagram Post (1080×1080), Instagram Story (1080×1920), Facebook Titelbild (820×312) und YouTube Thumbnail (1280×720) finden Sie oben in der „Vorlagenbibliothek“ unter „Vorgefertigt“."
+    },
+    {
+      "id": "collage-maker.faq.faqpage-questions-10-question.en",
+      "verdict": "korrigiert",
+      "reason": "Text: only names 8000×8000 and predefined sizes without location. Code: width and height 10–8000 px each under “Canvas” > “Canvas Size”, warning above 4096 px; the formats are in the template library under “Predefined” (public/templates/default-templates.json).",
+      "source_hash": "1d7cc2205fae",
+      "content": "Canvas width and height can each be set from 10 to 8000 pixels under “Canvas” > “Canvas Size”. Above 4096 pixels the export on mobile devices, especially iOS, may produce a blank image; use a computer for that. Preset formats such as Instagram Post (1080×1080), Instagram Story (1080×1920), Facebook Cover (820×312) and YouTube Thumbnail (1280×720) are in the “Template Library” at the top under “Predefined”."
+    },
+    {
+      "id": "collage-maker.faq.faqpage-questions-11-question.de",
+      "verdict": "korrigiert",
+      "reason": "Text: funktioniert nach dem ersten Laden offline. Code: kein Service Worker, keine Offline-App; PDF-Export (jsPDF) und Schriftarten werden erst bei Bedarf nachgeladen; ein Neuladen ohne Verbindung scheitert.",
+      "source_hash": "b9020a43874b",
+      "content": "Nur eingeschränkt. Die Bearbeitung läuft vollständig in Ihrem Browser, das Tool ist aber keine installierbare Offline-App. Ist der Editor geöffnet, funktionieren Hochladen, Bearbeiten und der Export als PNG, JPEG oder WebP auch ohne Verbindung. Ein Neuladen der Seite ohne Internet klappt nicht, und der PDF-Export sowie manche Schriftarten werden erst bei der ersten Nutzung geladen."
+    },
+    {
+      "id": "collage-maker.faq.faqpage-questions-11-question.en",
+      "verdict": "korrigiert",
+      "reason": "Text: works offline after the first load. Code: no service worker, no offline app; PDF export (jsPDF) and fonts load only when needed; reloading without a connection fails.",
+      "source_hash": "b198956c1736",
+      "content": "Only partly. Editing runs entirely in your browser, but the tool is not an installable offline app. Once the editor is open, uploading, editing and export as PNG, JPEG or WebP also work without a connection. Reloading the page without internet does not work, and the PDF export and some fonts only load when first used."
+    },
+    {
+      "id": "collage-maker.faq.faqpage-questions-13-question.de",
+      "verdict": "korrigiert",
+      "reason": "Text nennt nur eine Auswahl („und viele mehr“). Ergänzt nach Code (src/composables/useKeyboardShortcuts.ts): Strg+Shift+Z, Esc, Entf, R, Bild↑/Bild↓, Pfeiltasten, Strg+G, Zoom; Sie-Form.",
+      "source_hash": "c46a3d8a81f1",
+      "content": "Ja. Shift+? öffnet die Übersicht der Tastaturkürzel (Mac: Cmd statt Strg). Dazu gehören Strg+Z (Rückgängig), Strg+Y oder Strg+Shift+Z (Wiederherstellen), Strg+A (alle auswählen), Esc (Auswahl aufheben), Entf (löschen), Strg+D (duplizieren), R (drehen), T (Text hinzufügen), Bild↑ und Bild↓ (Ebene nach vorne oder hinten), Pfeiltasten (verschieben), Strg+G (Raster) und Strg + Plus/Minus (Zoom)."
+    },
+    {
+      "id": "collage-maker.faq.faqpage-questions-13-question.en",
+      "verdict": "korrigiert",
+      "reason": "Text lists only a selection (“and many more”). Completed from code (src/composables/useKeyboardShortcuts.ts): Ctrl+Shift+Z, Esc, Delete, R, Page Up/Page Down, arrow keys, Ctrl+G, zoom.",
+      "source_hash": "a6c71f076970",
+      "content": "Yes. Shift+? opens the keyboard shortcut overview (Mac: Cmd instead of Ctrl). They include Ctrl+Z (undo), Ctrl+Y or Ctrl+Shift+Z (redo), Ctrl+A (select all), Esc (deselect), Delete (delete), Ctrl+D (duplicate), R (rotate), T (add text), Page Up and Page Down (layer to front or back), arrow keys (move), Ctrl+G (grid) and Ctrl + plus/minus (zoom)."
+    },
+    {
+      "id": "collage-maker.anleitung.blog-fotocollage-erstellen-3.de",
+      "verdict": "korrigiert",
+      "reason": "Text: Felder anklicken, Gutter-Einstellung, Export JPG/PNG „in beliebiger Auflösung“. Code: Bilder kommen über „Bilder hochladen“ und werden vom Layout verteilt (src/stores/collage.ts:165-248); keine Abstands-Einstellung; Export PNG, PNG (Transparent), JPEG, WebP, PDF in Leinwandgröße 10–8000 px.",
+      "source_hash": "a299a79264f7",
+      "content": "Fotocollage öffnen\nBesuchen Sie kodinitools.com/collagemaker – kein Konto, keine Installation.\nLayout auswählen\nWählen Sie eines der Layouts, vom einfachen 2×2-Raster bis zu Mosaik- und Masonry-Anordnungen.\nFotos einfügen\nKlicken Sie auf „Bilder auswählen“ oder ziehen Sie die Bilder auf die Upload-Fläche oder direkt auf die Leinwand. Das Layout verteilt sie automatisch; Sie können sie danach frei verschieben. Alles bleibt lokal in Ihrem Browser.\nDesign anpassen\nHintergrundfarbe oder -bild, Rahmen, Ecken, Filter, Effekte und Texte – alles frei einstellbar.\nExportieren\nDownload als PNG, JPEG, WebP oder PDF in der Pixelgröße der Leinwand (10 bis 8000 Pixel je Seite) – fertig für Social Media oder Druckservice."
+    },
+    {
+      "id": "collage-maker.anleitung.blog-fotocollage-erstellen-3.en",
+      "verdict": "korrigiert",
+      "reason": "Text: click slots, gutter setting, export JPG/PNG “at any resolution”. Code: images come in via “Upload images” and the layout distributes them (src/stores/collage.ts:165-248); no spacing setting; export PNG, PNG (Transparent), JPEG, WebP, PDF in canvas size 10–8000 px.",
+      "source_hash": "775badab4456",
+      "content": "Open Photo Collage\nVisit kodinitools.com/collagemaker — no account, no installation.\nChoose a layout\nSelect one of the layouts, from a simple 2×2 grid to mosaic and masonry arrangements.\nInsert photos\nClick “Select Images” or drag the images onto the upload area or straight onto the canvas. The layout distributes them automatically; you can move them freely afterwards. Everything stays local in your browser.\nCustomize design\nBackground colour or image, borders, corners, filters, effects and texts — all freely adjustable.\nExport\nDownload as PNG, JPEG, WebP or PDF at the pixel size of the canvas (10 to 8000 pixels per side) — ready for social media or a print service."
+    },
+    {
+      "id": "collage-maker.anleitung.blog-fotocollage-erstellen-6.de",
+      "verdict": "korrigiert",
+      "reason": "Text: „Auflösung auf 300 DPI einstellen“. Code: keine DPI-Einstellung; die Exportdatei hat die Pixelgröße der Leinwand (src/lib/export-engine); Bilder werden ohne „Originalauflösung beibehalten“ auf 2000 px verkleinert.",
+      "source_hash": "f4575c8e6b72",
+      "content": "Für einen Fotodruck empfehlen wir folgende Einstellungen:\n- Leinwand unter „Leinwand“ > „Canvas-Größe“ auf die Pixel für 300 dpi einstellen (für A4 2480×3508 Pixel); eine eigene DPI-Einstellung gibt es nicht\n- Vor dem Hochladen „Originalauflösung beibehalten“ einschalten, damit die Fotos nicht auf 2000 Pixel verkleinert werden\n- Als JPEG mit 95–100 % Qualität oder als PNG exportieren\n- Druckformat (A4, A3, Quadrat) mit dem Druckservice abstimmen\n- Vor Bestellung ein Proof-PDF anfordern"
+    },
+    {
+      "id": "collage-maker.anleitung.blog-fotocollage-erstellen-6.en",
+      "verdict": "korrigiert",
+      "reason": "Text: “set resolution to 300 DPI”. Code: no DPI setting; the export file has the canvas pixel size (src/lib/export-engine); without “Keep original resolution” images are reduced to 2000 px.",
+      "source_hash": "93bdf3e82ecb",
+      "content": "For photo printing, we recommend these settings:\n- Set the canvas under “Canvas” > “Canvas Size” to the pixels for 300 dpi (2480×3508 pixels for A4); there is no separate DPI setting\n- Turn on “Keep original resolution” before uploading so the photos are not reduced to 2000 pixels\n- Export as JPEG at 95–100% quality or as PNG\n- Confirm the print format (A4, A3, square) with the print service\n- Request a proof PDF before ordering"
     }
   ]
 }
