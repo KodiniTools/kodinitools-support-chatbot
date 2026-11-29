@@ -86,6 +86,14 @@
     { "q": "Welche DPI kann ich bei PDF zu Bild wählen?", "lang": "de", "expect": "answer", "tool": "bildkonverter", "hit": "bildkonverter.technik.pdf-zu-bild.de" },
     { "q": "Kann der Bildkonverter HEIC-Fotos vom iPhone öffnen?", "lang": "de", "expect": "answer", "tool": "bildkonverter", "hit": "bildkonverter.technik.verarbeitung.de" },
     { "q": "How do I convert a PDF to PNG?", "lang": "en", "page": "bildkonverter", "expect": "answer", "tool": "bildkonverter", "hit": "bildkonverter.bedienung.pdf-zu-bild.en" },
-    { "q": "Can the image converter open HEIC photos?", "lang": "en", "expect": "answer", "tool": "bildkonverter", "hit": "bildkonverter.technik.verarbeitung.en" }
+    { "q": "Can the image converter open HEIC photos?", "lang": "en", "expect": "answer", "tool": "bildkonverter", "hit": "bildkonverter.technik.verarbeitung.en" },
+    { "q": "Wie lasse ich ein Bild zur Musik pulsieren?", "lang": "de", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.bild-audio-reaktiv.de" },
+    { "q": "Was macht Audio-Reaktiv für Bilder im Visualizer?", "lang": "de", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.bild-audio-reaktiv.de" },
+    { "q": "Welche Audio-Reaktiv-Effekte gibt es für Bilder?", "lang": "de", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.bild-audio-effekte.de" },
+    { "q": "Wie übertrage ich die Audio-Reaktiv-Einstellungen auf ein anderes Bild?", "lang": "de", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.bild-audio-speichern.de" },
+    { "q": "Mein Bild reagiert nicht auf die Musik", "lang": "de", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.fehler.bild-audio-probleme.de" },
+    { "q": "How do I make an image react to the music?", "lang": "en", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.bild-audio-reaktiv.en" },
+    { "q": "Which audio reactive effects are there for images?", "lang": "en", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.bild-audio-effekte.en" },
+    { "q": "My image does not react to the music", "lang": "en", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.fehler.bild-audio-probleme.en" }
   ]
 }

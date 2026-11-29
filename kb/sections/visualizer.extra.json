@@ -56,7 +56,7 @@
       ],
       "approved": {
         "hash": "e2e04ed80a420efdc75289b0eaa3082d9007e7e8b7dd60dedd66da05550a4e72",
-        "date": "2026-11-28",
+        "date": "2026-11-29",
         "by": "kodini"
       }
     },
@@ -113,7 +113,7 @@
       ],
       "approved": {
         "hash": "a9e9e5ee52906bbd0295816489d370cc79398f2811b1a07e4f224077fd73470e",
-        "date": "2026-11-28",
+        "date": "2026-11-29",
         "by": "kodini"
       }
     },
@@ -179,7 +179,7 @@
       ],
       "approved": {
         "hash": "29669aa866294f2f40bbd7db9590d1d27d63ba62b189f124665e655288bf4ed5",
-        "date": "2026-11-28",
+        "date": "2026-11-29",
         "by": "kodini"
       }
     },
@@ -245,7 +245,7 @@
       ],
       "approved": {
         "hash": "c5f1d79f36551a56e8acb2bc097aa2cfab97d6b886fce24153bb166c47264c8f",
-        "date": "2026-11-28",
+        "date": "2026-11-29",
         "by": "kodini"
       }
     },
@@ -269,42 +269,42 @@
         "entf"
       ],
       "public_url": "https://kodinitools.com/visualizer/app",
-      "content": "Klicken Sie auf einen Text im Canvas oder wählen Sie ihn im „Text-Verzeichnis“ des Text-Managers. Darunter erscheinen seine Einstellungen: Text, Position, Abstände und Kontur, Schatten, Rotation und Animationen. Änderungen wirken sofort.\n- Verschieben: den Text mit der Maus ziehen oder die Pfeiltasten nutzen; mit Umschalt in großen Schritten.\n- Größe ändern: der Regler „Größe“ im Text-Manager.\n- Die Kürzel gelten, solange der Cursor nicht in einem Eingabefeld steht.\n- Duplizieren: Strg+D (Mac: Cmd+D). Kopieren und Einfügen: Strg+C und Strg+V.\n- Löschen: Entf oder die Rücktaste, oder der Knopf „Text löschen“.\n- Auswahl aufheben: Esc.\n- Rückgängig: Strg+Z. Wiederholen: Strg+Umschalt+Z oder Strg+Y.\nWichtig: Ein vom Canvas gelöschter Text bleibt mit seinen Einstellungen im „Text-Verzeichnis“ (Kennzeichen „Nicht auf Canvas“). Dort holen Sie ihn mit „Zurück auf den Canvas“ zurück oder entfernen ihn mit „Endgültig aus dem Verzeichnis löschen“.",
+      "content": "Klicken Sie auf einen Text im Canvas oder wählen Sie ihn im „Text-Verzeichnis“ des Text-Managers. Darunter erscheinen seine Einstellungen: Text, Position, Abstände und Kontur, Schatten, Rotation und Animationen. Änderungen wirken sofort.\n- Verschieben: den Text mit der Maus ziehen oder die Pfeiltasten nutzen; mit Umschalt in großen Schritten.\n- Größe ändern: Strg (Mac: Cmd) + Pfeiltasten oder der Regler „Größe“ im Text-Manager.\n- Die Kürzel gelten, solange der Cursor nicht in einem Eingabefeld steht.\n- Duplizieren: der Knopf „Text duplizieren“ oder Strg+D (Mac: Cmd+D). Die Kopie übernimmt alle Einstellungen. Kopieren und Einfügen: Strg+C und Strg+V.\n- Löschen: Entf oder die Rücktaste, oder der Knopf „Text löschen“.\n- Auswahl aufheben: Esc.\n- Rückgängig: Strg+Z. Wiederholen: Strg+Umschalt+Z oder Strg+Y.\nWichtig: Ein vom Canvas gelöschter Text bleibt mit seinen Einstellungen im „Text-Verzeichnis“ (Kennzeichen „Nicht auf Canvas“). Dort holen Sie ihn mit „Zurück auf den Canvas“ zurück oder entfernen ihn mit „Endgültig aus dem Verzeichnis löschen“.",
       "facts": [],
       "provenance": [
         {
           "repo": "Visualizer",
-          "commit": "3b48bf1da9",
+          "commit": "273e03d64d",
           "path": "src/lib/i18n/de.ts",
           "lines": "1849-2142"
         },
         {
           "repo": "Visualizer",
-          "commit": "3b48bf1da9",
+          "commit": "273e03d64d",
           "path": "src/lib/i18n/en.ts",
           "lines": "1846-2139"
         },
         {
           "repo": "Visualizer",
-          "commit": "3b48bf1da9",
+          "commit": "273e03d64d",
           "path": "src/components/text-manager/TextEditPanel.vue",
           "lines": "1-56"
         },
         {
           "repo": "Visualizer",
-          "commit": "3b48bf1da9",
+          "commit": "273e03d64d",
           "path": "src/lib/keyboard/shortcutRules.ts",
           "lines": "96-165"
         },
         {
           "repo": "Visualizer",
-          "commit": "3b48bf1da9",
+          "commit": "273e03d64d",
           "path": "src/components/text-manager/TextDirectoryPanel.vue"
         }
       ],
       "approved": {
-        "hash": "be263c3bdfa90637554e09a2b090c024c3564790a2729cb9a211424098bca195",
-        "date": "2026-11-28",
+        "hash": "410715c9f33b28525f20de797e9adcecf85c178661ee7777ce184170dafce763",
+        "date": "2026-11-29",
         "by": "kodini"
       }
     },
@@ -328,42 +328,42 @@
         "delete key"
       ],
       "public_url": "https://kodinitools.com/visualizer/app?lang=en",
-      "content": "Click a text on the canvas or select it in the “Text Directory” of the Text Manager. Its settings appear below: text, position, spacing and outline, shadow, rotation and animations. Changes take effect immediately.\n- Move: drag the text with the mouse or use the arrow keys; with Shift in large steps.\n- Resize: the “Size” slider in the Text Manager.\n- The shortcuts work as long as the cursor is not in an input field.\n- Duplicate: Ctrl+D (Mac: Cmd+D). Copy and paste: Ctrl+C and Ctrl+V.\n- Delete: Delete or Backspace, or the “Delete text” button.\n- Deselect: Esc.\n- Undo: Ctrl+Z. Redo: Ctrl+Shift+Z or Ctrl+Y.\nImportant: a text deleted from the canvas stays with its settings in the “Text Directory” (badge “Not on canvas”). There you bring it back with “Put back on canvas” or remove it with “Delete permanently from directory”.",
+      "content": "Click a text on the canvas or select it in the “Text Directory” of the Text Manager. Its settings appear below: text, position, spacing and outline, shadow, rotation and animations. Changes take effect immediately.\n- Move: drag the text with the mouse or use the arrow keys; with Shift in large steps.\n- Resize: Ctrl (Mac: Cmd) + arrow keys, or the “Size” slider in the Text Manager.\n- The shortcuts work as long as the cursor is not in an input field.\n- Duplicate: the “Duplicate text” button or Ctrl+D (Mac: Cmd+D). The copy keeps all settings. Copy and paste: Ctrl+C and Ctrl+V.\n- Delete: Delete or Backspace, or the “Delete text” button.\n- Deselect: Esc.\n- Undo: Ctrl+Z. Redo: Ctrl+Shift+Z or Ctrl+Y.\nImportant: a text deleted from the canvas stays with its settings in the “Text Directory” (badge “Not on canvas”). There you bring it back with “Put back on canvas” or remove it with “Delete permanently from directory”.",
       "facts": [],
       "provenance": [
         {
           "repo": "Visualizer",
-          "commit": "3b48bf1da9",
+          "commit": "273e03d64d",
           "path": "src/lib/i18n/de.ts",
           "lines": "1849-2142"
         },
         {
           "repo": "Visualizer",
-          "commit": "3b48bf1da9",
+          "commit": "273e03d64d",
           "path": "src/lib/i18n/en.ts",
           "lines": "1846-2139"
         },
         {
           "repo": "Visualizer",
-          "commit": "3b48bf1da9",
+          "commit": "273e03d64d",
           "path": "src/components/text-manager/TextEditPanel.vue",
           "lines": "1-56"
         },
         {
           "repo": "Visualizer",
-          "commit": "3b48bf1da9",
+          "commit": "273e03d64d",
           "path": "src/lib/keyboard/shortcutRules.ts",
           "lines": "96-165"
         },
         {
           "repo": "Visualizer",
-          "commit": "3b48bf1da9",
+          "commit": "273e03d64d",
           "path": "src/components/text-manager/TextDirectoryPanel.vue"
         }
       ],
       "approved": {
-        "hash": "8c26e50ff17183c809366599f8e9a71123b3712d8e4e1893c5fbdcde6371e397",
-        "date": "2026-11-28",
+        "hash": "f966370b9afd8b53a6b89edf6a036fbe19e62972ad252cb4236e776dd34bd4db",
+        "date": "2026-11-29",
         "by": "kodini"
       }
     },
@@ -392,45 +392,45 @@
         "größe"
       ],
       "public_url": "https://kodinitools.com/visualizer/app",
-      "content": "Die Einstellungen finden Sie im Text-Manager beim neuen Text unter „Text-Stil“ und beim ausgewählten Text darunter.\n- „Schriftart“: Systemschriften (Arial, Helvetica, Times New Roman, Georgia, Courier New, Verdana, Impact, Comic Sans MS, Trebuchet MS) und die mitgelieferten Schriften unter „Eigene Schriften“, etwa Satoshi, Supreme, Switzer, GeneralSans, ClashDisplay, Zodiak, Author, Alpino, Chillax, Ranade, Hind, Telma und Tanker. Eigene Schriftdateien lassen sich nicht hochladen.\n- „Größe“: 12 bis 200.\n- „Automatisch an Canvas anpassen“ mit „Rand-Abstand“ 0 bis 30.\n- „Textfarbe“ per Farbwähler oder Hex-Wert, „Deckkraft“ 0 bis 100 %.\n- „Stil“: „Fett“ und „Kursiv“. „Ausrichtung“: „Links“, „Mitte“, „Rechts“.\n- „Buchstabenabstand“ −20 bis 50, „Zeilenabstand“ 100 bis 300 %.\n- „Text-Kontur“ mit „Konturfarbe“ und „Konturstärke“ 1 bis 100.\n- „Schatten“: „Schattenfarbe“, „Schatten-Unschärfe“ 0 bis 50, „Schatten X“ und „Schatten Y“ je −50 bis 50.\n- Rotation: −180 bis 180 Grad.\n- „Position“: Regler für X und Y, Felder in Pixeln und die „Schnellauswahl“ mit neun Stellen von „Oben Links“ über „Zentrum“ bis „Unten Rechts“. Mit „Bereich auf Canvas markieren“ legen Sie die Stelle durch ein gezogenes Rechteck fest.",
+      "content": "Die Einstellungen finden Sie im Text-Manager beim neuen Text unter „Text-Stil“ und beim ausgewählten Text darunter.\n- „Schriftart“: Systemschriften (Arial, Helvetica, Times New Roman, Georgia, Courier New, Verdana, Impact, Comic Sans MS, Trebuchet MS) und die mitgelieferten Schriften unter „Mitgelieferte Schriften“, etwa Satoshi, Supreme, Switzer, GeneralSans, ClashDisplay, Zodiak, Author, Alpino, Chillax, Ranade, Hind, Telma und Tanker. Eigene Schriftdateien lassen sich nicht hochladen.\n- „Größe“: 12 bis 200.\n- „Automatisch an Canvas anpassen“ mit „Rand-Abstand“ 0 bis 30.\n- „Textfarbe“ per Farbwähler oder Hex-Wert, „Deckkraft“ 0 bis 100 %.\n- „Stil“: „Fett“ und „Kursiv“. „Ausrichtung“: „Links“, „Mitte“, „Rechts“.\n- „Buchstabenabstand“ −20 bis 50, „Zeilenabstand“ 100 bis 300 %.\n- „Text-Kontur“ mit „Konturfarbe“ und „Konturstärke“ 1 bis 100.\n- „Schatten“: „Schattenfarbe“, „Schatten-Unschärfe“ 0 bis 50, „Schatten X“ und „Schatten Y“ je −50 bis 50.\n- Rotation: −180 bis 180 Grad.\n- „Position“: Regler für X und Y, Felder in Pixeln und die „Schnellauswahl“ mit neun Stellen von „Oben Links“ über „Zentrum“ bis „Unten Rechts“. Mit „Bereich auf Canvas markieren“ legen Sie die Stelle durch ein gezogenes Rechteck fest.",
       "facts": [],
       "provenance": [
         {
           "repo": "Visualizer",
-          "commit": "3b48bf1da9",
+          "commit": "273e03d64d",
           "path": "src/lib/i18n/de.ts",
           "lines": "1849-2142"
         },
         {
           "repo": "Visualizer",
-          "commit": "3b48bf1da9",
+          "commit": "273e03d64d",
           "path": "src/lib/i18n/en.ts",
           "lines": "1846-2139"
         },
         {
           "repo": "Visualizer",
-          "commit": "3b48bf1da9",
+          "commit": "273e03d64d",
           "path": "src/composables/useTextFonts.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "3b48bf1da9",
+          "commit": "273e03d64d",
           "path": "src/lib/fonts.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "3b48bf1da9",
+          "commit": "273e03d64d",
           "path": "src/components/text-manager/text-edit"
         },
         {
           "repo": "Visualizer",
-          "commit": "3b48bf1da9",
+          "commit": "273e03d64d",
           "path": "src/components/text-manager/text-new-form"
         }
       ],
       "approved": {
-        "hash": "fea4bda263ef2f872c9703eec5617456f01dab96dd0c6a94fbc81358fe34ebf2",
-        "date": "2026-11-28",
+        "hash": "f19db7cfd021f99ca76a6232679687f635686315d92935c83db74f32503bd49e",
+        "date": "2026-11-29",
         "by": "kodini"
       }
     },
@@ -457,45 +457,45 @@
         "line height"
       ],
       "public_url": "https://kodinitools.com/visualizer/app?lang=en",
-      "content": "You find the settings in the Text Manager under “Text Style” for a new text and below a selected text.\n- “Font”: system fonts (Arial, Helvetica, Times New Roman, Georgia, Courier New, Verdana, Impact, Comic Sans MS, Trebuchet MS) and the bundled fonts under “Custom fonts”, such as Satoshi, Supreme, Switzer, GeneralSans, ClashDisplay, Zodiak, Author, Alpino, Chillax, Ranade, Hind, Telma and Tanker. You cannot upload your own font files.\n- “Size”: 12 to 200.\n- “Auto-fit to canvas” with “Edge padding” 0 to 30.\n- “Text Color” by color picker or hex value, “Opacity” 0 to 100 %.\n- “Style”: “Bold” and “Italic”. “Alignment”: “Left”, “Center”, “Right”.\n- “Letter spacing” −20 to 50, “Line height” 100 to 300 %.\n- “Text outline” with “Outline Color” and “Outline Width” 1 to 100.\n- “Shadow”: “Shadow Color”, “Shadow Blur” 0 to 50, “Shadow X” and “Shadow Y” each −50 to 50.\n- Rotation: −180 to 180 degrees.\n- “Position”: sliders for X and Y, pixel fields and the “Quick select” with nine spots from “Top left” through “Center” to “Bottom right”. With “Mark area on canvas” you set the place by dragging a rectangle.",
+      "content": "You find the settings in the Text Manager under “Text Style” for a new text and below a selected text.\n- “Font”: system fonts (Arial, Helvetica, Times New Roman, Georgia, Courier New, Verdana, Impact, Comic Sans MS, Trebuchet MS) and the bundled fonts under “Included fonts”, such as Satoshi, Supreme, Switzer, GeneralSans, ClashDisplay, Zodiak, Author, Alpino, Chillax, Ranade, Hind, Telma and Tanker. You cannot upload your own font files.\n- “Size”: 12 to 200.\n- “Auto-fit to canvas” with “Edge padding” 0 to 30.\n- “Text Color” by color picker or hex value, “Opacity” 0 to 100 %.\n- “Style”: “Bold” and “Italic”. “Alignment”: “Left”, “Center”, “Right”.\n- “Letter spacing” −20 to 50, “Line height” 100 to 300 %.\n- “Text outline” with “Outline Color” and “Outline Width” 1 to 100.\n- “Shadow”: “Shadow Color”, “Shadow Blur” 0 to 50, “Shadow X” and “Shadow Y” each −50 to 50.\n- Rotation: −180 to 180 degrees.\n- “Position”: sliders for X and Y, pixel fields and the “Quick select” with nine spots from “Top left” through “Center” to “Bottom right”. With “Mark area on canvas” you set the place by dragging a rectangle.",
       "facts": [],
       "provenance": [
         {
           "repo": "Visualizer",
-          "commit": "3b48bf1da9",
+          "commit": "273e03d64d",
           "path": "src/lib/i18n/de.ts",
           "lines": "1849-2142"
         },
         {
           "repo": "Visualizer",
-          "commit": "3b48bf1da9",
+          "commit": "273e03d64d",
           "path": "src/lib/i18n/en.ts",
           "lines": "1846-2139"
         },
         {
           "repo": "Visualizer",
-          "commit": "3b48bf1da9",
+          "commit": "273e03d64d",
           "path": "src/composables/useTextFonts.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "3b48bf1da9",
+          "commit": "273e03d64d",
           "path": "src/lib/fonts.ts"
         },
         {
           "repo": "Visualizer",
-          "commit": "3b48bf1da9",
+          "commit": "273e03d64d",
           "path": "src/components/text-manager/text-edit"
         },
         {
           "repo": "Visualizer",
-          "commit": "3b48bf1da9",
+          "commit": "273e03d64d",
           "path": "src/components/text-manager/text-new-form"
         }
       ],
       "approved": {
-        "hash": "fb4f135a1356cfe51a3cb440a567117c6e54f2a683ed7cadeade62ef3058d999",
-        "date": "2026-11-28",
+        "hash": "dca5e795e23b8e2be79549d902915c4c0305313cdbd6bd8e603c8a9e4acd9dad",
+        "date": "2026-11-29",
         "by": "kodini"
       }
     },
@@ -561,7 +561,7 @@
       ],
       "approved": {
         "hash": "4a5c39ec7d283c9d913f33185532476974d128492bb5191b9a8c9876c8b88177",
-        "date": "2026-11-28",
+        "date": "2026-11-29",
         "by": "kodini"
       }
     },
@@ -622,7 +622,7 @@
       ],
       "approved": {
         "hash": "dd3b82faaec0d17f256af4486ab26ba816e7db8753f697ad78bc02d305640e38",
-        "date": "2026-11-28",
+        "date": "2026-11-29",
         "by": "kodini"
       }
     },
@@ -681,7 +681,7 @@
       ],
       "approved": {
         "hash": "758ee9f1aeebbb4c6388350a53e353cf9e1715cb4e2d5e9e9c8937adb9fa4bc8",
-        "date": "2026-11-28",
+        "date": "2026-11-29",
         "by": "kodini"
       }
     },
@@ -740,7 +740,7 @@
       ],
       "approved": {
         "hash": "57f4849e5eacd2358502ae113c691472e4822dcb9e7249d08091bb4c85154e68",
-        "date": "2026-11-28",
+        "date": "2026-11-29",
         "by": "kodini"
       }
     },
@@ -787,7 +787,7 @@
       ],
       "approved": {
         "hash": "7e55c997e7e7486f4e329f7d0baf84ee6692266495ba3a9f2f6249d0663f02de",
-        "date": "2026-11-28",
+        "date": "2026-11-29",
         "by": "kodini"
       }
     },
@@ -833,7 +833,7 @@
       ],
       "approved": {
         "hash": "3444c048f4bc39ce71d4f195eb0113e453e494313cbb1e4fa51bdea00de53e5c",
-        "date": "2026-11-28",
+        "date": "2026-11-29",
         "by": "kodini"
       }
     },
@@ -861,40 +861,40 @@
         "takt"
       ],
       "public_url": "https://kodinitools.com/visualizer/app",
-      "content": "1. Wählen Sie einen Text aus und öffnen Sie in der Player-Leiste „Audio-Reaktiv (Text)“. Ohne ausgewählten Text erscheint der Hinweis „Bitte wähle zuerst einen Text aus“.\n2. „Audio-Quelle“: „Bass (Kick/Drums)“, „Mid (Vocals/Melodie)“, „Treble (Hi-Hats/Höhen)“, „Volume (Gesamt)“, „Dynamisch (Auto-Blend)“ oder eine Onset-Variante, die auf Beats anspricht.\n3. Schalten Sie unter „Effekte auswählen“ einen oder mehrere Effekte ein: Farbrotation, Helligkeit, Pulsieren, Leuchten, Wackeln, Hüpfen, Pendeln, Blinken, Verzerrung, Strobe, RGB-Glitch, 3D-Perspektive, Welle, Rotation, Elastic und Beat-Puls. Mehrere Effekte lassen sich kombinieren.\n4. Feinabstimmung: „Glättung“ (niedrig = schnelle Reaktion), dazu unter „Erweiterte Einstellungen“ „Schwellenwert“ (ignoriert leise Signale), „Attack“, „Release“ und „Beat-Boost“.\n5. Die „Reaktions-Presets“ „Punchy“, „Smooth“, „Subtle“ und „Extrem“ setzen passende Werte auf einmal.\n„Effekte speichern“ merkt sich die Effekte, „Effekte laden“ wendet sie auf den ausgewählten Text an. „Alle Effekte zurücksetzen“ schaltet alles ab.\nDie Effekte sind nur sichtbar, während Audio läuft. Strobe löst erst oberhalb von 60 % Pegel aus.",
+      "content": "1. Wählen Sie einen Text aus und öffnen Sie in der Player-Leiste „Audio-Reaktiv (Text)“. Ohne ausgewählten Text erscheint der Hinweis „Bitte wählen Sie zuerst einen Text aus“.\n2. „Audio-Quelle“: „Bass (Kick/Drums)“, „Mid (Vocals/Melodie)“, „Treble (Hi-Hats/Höhen)“, „Volume (Gesamt)“, „Dynamisch (Auto-Blend)“ oder eine Onset-Variante, die auf Beats anspricht.\n3. Schalten Sie unter „Effekte auswählen“ einen oder mehrere Effekte ein: Farbrotation, Helligkeit, Pulsieren, Leuchten, Wackeln, Hüpfen, Pendeln, Blinken, Verzerrung, Strobe, RGB-Glitch, 3D-Perspektive, Welle, Rotation, Elastic und Beat-Puls. Mehrere Effekte lassen sich kombinieren.\n4. Feinabstimmung: „Glättung“ (niedrig = schnelle Reaktion), dazu unter „Erweiterte Einstellungen“ „Schwellenwert“ (ignoriert leise Signale), „Attack“, „Release“ und „Beat-Boost“.\n5. Die „Reaktions-Presets“ „Punchy“, „Smooth“, „Subtle“ und „Extrem“ setzen passende Werte auf einmal.\n„Effekte speichern“ merkt sich die Effekte, „Effekte laden“ wendet sie auf den ausgewählten Text an. „Alle Effekte zurücksetzen“ schaltet alles ab.\nDie Effekte sind nur sichtbar, während Audio läuft. Strobe löst erst oberhalb von 60 % Pegel aus.",
       "facts": [],
       "provenance": [
         {
           "repo": "Visualizer",
-          "commit": "3b48bf1da9",
+          "commit": "273e03d64d",
           "path": "src/lib/i18n/de.ts",
           "lines": "2057-2141"
         },
         {
           "repo": "Visualizer",
-          "commit": "3b48bf1da9",
+          "commit": "273e03d64d",
           "path": "src/lib/i18n/en.ts",
           "lines": "1846-2139"
         },
         {
           "repo": "Visualizer",
-          "commit": "3b48bf1da9",
+          "commit": "273e03d64d",
           "path": "src/components/text-manager/TextAudioReactivePanel.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "3b48bf1da9",
+          "commit": "273e03d64d",
           "path": "src/components/sticky-player-bar/TextAudioReactivePopover.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "3b48bf1da9",
+          "commit": "273e03d64d",
           "path": "src/composables/audioReactive/useAudioReactiveTarget.ts"
         }
       ],
       "approved": {
-        "hash": "887f857a02ba949b638b13c2f84c3f3ea4173891318bc9b4fbb7fe19a221ea02",
-        "date": "2026-11-28",
+        "hash": "446771d9a48e4321251b06a130efdefdc7bd4872aefc1c18cf52a84207188e5a",
+        "date": "2026-11-29",
         "by": "kodini"
       }
     },
@@ -954,7 +954,7 @@
       ],
       "approved": {
         "hash": "8c60144e2b1b27d3fb9d630a26e7c60f3456a20a9e98928f970e316164873b17",
-        "date": "2026-11-28",
+        "date": "2026-11-29",
         "by": "kodini"
       }
     },
@@ -1013,7 +1013,7 @@
       ],
       "approved": {
         "hash": "02586b65c6558c69873550366773ea3a08c620bd41f2cd2a81105c6303dbd894",
-        "date": "2026-11-28",
+        "date": "2026-11-29",
         "by": "kodini"
       }
     },
@@ -1072,7 +1072,7 @@
       ],
       "approved": {
         "hash": "8b112b0adbdc6dc72d2517c9dfafdec90c21fcf1111e4fc442682578b749b80b",
-        "date": "2026-11-28",
+        "date": "2026-11-29",
         "by": "kodini"
       }
     },
@@ -1127,7 +1127,7 @@
       ],
       "approved": {
         "hash": "deae9498fe3d1a42ffd68a6c534a6480dbcec03ddcc76fdce90d0c10a144a265",
-        "date": "2026-11-28",
+        "date": "2026-11-29",
         "by": "kodini"
       }
     },
@@ -1181,7 +1181,7 @@
       ],
       "approved": {
         "hash": "cf9f6d964c63e7ee275ec6962223a4c11b9b1c3914d532d25924b12d128d467f",
-        "date": "2026-11-28",
+        "date": "2026-11-29",
         "by": "kodini"
       }
     },
@@ -1208,48 +1208,48 @@
         "hilfe"
       ],
       "public_url": "https://kodinitools.com/visualizer/app",
-      "content": "- Der Knopf zum Hinzufügen reagiert nicht: Das Textfeld ist leer. Geben Sie zuerst Text ein.\n- Der Text verschwindet nach kurzer Zeit: In der Animation ist „Permanent anzeigen“ ausgeschaltet. Schalten Sie es ein oder erhöhen Sie die „Anzeigedauer“.\n- Der Text ist nicht mehr auf dem Canvas: Er steht noch im „Text-Verzeichnis“ mit „Nicht auf Canvas“. „Zurück auf den Canvas“ holt ihn zurück. Ein versehentliches Löschen nimmt auch Strg+Z zurück.\n- Der Text ist nicht zu sehen: Prüfen Sie „Deckkraft“, die Textfarbe gegenüber dem Hintergrund und die Position. Die „Schnellauswahl“ „Zentrum“ setzt ihn in die Mitte. Läuft „Alle Texte nacheinander abspielen“, ist immer nur ein Text sichtbar; „Wiedergabe stoppen“ beendet das.\n- Beim Tippen entsteht ungewollt ein Text: Ist nichts ausgewählt, legt ein getipptes Zeichen einen neuen Text an. Löschen Sie ihn mit Entf.\n- „Auto-Umbruch“ fehlt: Der Knopf erscheint nur bei einzeiligem Text mit mehr als 60 Zeichen.\n- Eingefügter Text steht in einer Zeile: Drücken Sie an den gewünschten Stellen Enter.\n- „Bitte wähle zuerst einen Text aus“: Für Audio-Reaktiv muss ein Text ausgewählt sein.\n- „Kein Preset gespeichert“ bei „Effekte laden“: Speichern Sie zuerst mit „Effekte speichern“. „Keine Effekte zum Speichern“ heißt, dass am Text kein Effekt eingeschaltet ist.\n- Der Text reagiert nicht auf die Musik: Die Effekte wirken nur, während Audio läuft. Senken Sie den „Schwellenwert“ oder wählen Sie eine andere „Audio-Quelle“.\n- Der gespeicherte Standard ist weg: Er liegt im Browser und geht mit dem Löschen der Websitedaten verloren.",
+      "content": "- Der Knopf zum Hinzufügen reagiert nicht: Das Textfeld ist leer. Geben Sie zuerst Text ein.\n- Der Text verschwindet nach kurzer Zeit: In der Animation ist „Permanent anzeigen“ ausgeschaltet. Schalten Sie es ein oder erhöhen Sie die „Anzeigedauer“.\n- Der Text ist nicht mehr auf dem Canvas: Er steht noch im „Text-Verzeichnis“ mit „Nicht auf Canvas“. „Zurück auf den Canvas“ holt ihn zurück. Ein versehentliches Löschen nimmt auch Strg+Z zurück.\n- Der Text ist nicht zu sehen: Prüfen Sie „Deckkraft“, die Textfarbe gegenüber dem Hintergrund und die Position. Die „Schnellauswahl“ „Zentrum“ setzt ihn in die Mitte. Läuft „Alle Texte nacheinander abspielen“, ist immer nur ein Text sichtbar; „Wiedergabe stoppen“ beendet das.\n- Beim Tippen entsteht ungewollt ein Text: Ist nichts ausgewählt, legt ein getipptes Zeichen einen neuen Text an. Löschen Sie ihn mit Entf.\n- „Auto-Umbruch“ fehlt: Der Knopf erscheint nur bei einzeiligem Text mit mehr als 60 Zeichen.\n- Eingefügter Text steht in einer Zeile: Drücken Sie an den gewünschten Stellen Enter.\n- „Bitte wählen Sie zuerst einen Text aus“: Für Audio-Reaktiv muss ein Text ausgewählt sein.\n- „Kein Preset gespeichert“ bei „Effekte laden“: Speichern Sie zuerst mit „Effekte speichern“. „Keine Effekte zum Speichern“ heißt, dass am Text kein Effekt eingeschaltet ist.\n- Der Text reagiert nicht auf die Musik: Die Effekte wirken nur, während Audio läuft. Senken Sie den „Schwellenwert“ oder wählen Sie eine andere „Audio-Quelle“.\n- Der gespeicherte Standard ist weg: Er liegt im Browser und geht mit dem Löschen der Websitedaten verloren.",
       "facts": [],
       "provenance": [
         {
           "repo": "Visualizer",
-          "commit": "3b48bf1da9",
+          "commit": "273e03d64d",
           "path": "src/lib/i18n/de.ts",
           "lines": "1849-2142"
         },
         {
           "repo": "Visualizer",
-          "commit": "3b48bf1da9",
+          "commit": "273e03d64d",
           "path": "src/lib/i18n/en.ts",
           "lines": "1846-2139"
         },
         {
           "repo": "Visualizer",
-          "commit": "3b48bf1da9",
+          "commit": "273e03d64d",
           "path": "src/components/text-manager/TextNewForm.vue",
           "lines": "85-100"
         },
         {
           "repo": "Visualizer",
-          "commit": "3b48bf1da9",
+          "commit": "273e03d64d",
           "path": "src/components/text-manager/text-animations/AnimationDisplayControls.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "3b48bf1da9",
+          "commit": "273e03d64d",
           "path": "src/lib/keyboard/shortcutRules.ts",
           "lines": "78-94"
         },
         {
           "repo": "Visualizer",
-          "commit": "3b48bf1da9",
+          "commit": "273e03d64d",
           "path": "src/lib/textDefaults.ts",
           "lines": "170-225"
         }
       ],
       "approved": {
-        "hash": "3249fae6459c337228408838826bfa461826b7516cb8fc37c183248c480b5902",
-        "date": "2026-11-28",
+        "hash": "e1d20baf7d47178990474d66372b39726767fa607c55a4772db1f11f0876767e",
+        "date": "2026-11-29",
         "by": "kodini"
       }
     },
@@ -1317,7 +1317,560 @@
       ],
       "approved": {
         "hash": "ee85c0df0c6675442ac2466597b232bd06ab8b3a60f17d2cb7ef4fa1eaa3f36b",
-        "date": "2026-11-28",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.bedienung.bild-audio-reaktiv.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Bild auf die Musik reagieren lassen (Audio-Reaktiv für Bilder)",
+      "keywords": [
+        "audio-reaktiv",
+        "audioreaktiv",
+        "bild",
+        "bilder",
+        "foto",
+        "logo",
+        "cover",
+        "bild reagiert",
+        "musik",
+        "bass",
+        "beat",
+        "takt",
+        "pulsieren",
+        "bewegen",
+        "audio-pegel",
+        "glättung"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app",
+      "content": "1. Legen Sie ein Bild auf den Canvas, zum Beispiel aus der „Galerie“ in der Player-Leiste (JPG, PNG, GIF oder WebP), und klicken Sie es an, damit es ausgewählt ist.\n2. Öffnen Sie in der Player-Leiste „Audio-Reaktiv (Bild)“ und schalten Sie „Audio-Reaktiv“ ein. Der Balken „Audio-Pegel“ zeigt, wie stark das Signal gerade ist.\n3. Wählen Sie die „Audio-Quelle“: „Bass“, „Mitten“, „Höhen“, „Lautstärke“ oder eine Onset-Variante („Bass-Onset“, „Mitten-Onset“, „Höhen-Onset“, „Alle-Onset“), die auf Beats anspricht. Voreingestellt ist „Bass“.\n4. Klicken Sie unter „Bild-Presets“ auf ein Preset oder schalten Sie unter „Effekte“ einzelne Effekte ein.\n5. Starten Sie die Musik. Das Bild reagiert nur, während Audio läuft.\nFeineinstellung:\n- „Glättung“ 0 bis 100 (Standard 50): niedrig reagiert schnell, hoch bewegt sich ruhiger.\n- „Audio-Pegel“ 0 bis 2 (Standard 1): verstärkt oder dämpft die Reaktion.\n- „Übergang“: „Linear“, „Langsamer Start“, „Langsames Ende“, „Sanft (Start und Ende)“, „Federnd“, „Elastisch“ oder „Stoß“.\n- „Beat-Verstärkung“ 1 bis 3 (Standard 1 = aus): betont erkannte Beats.\n- „Phase“ 0 bis 360 Grad: verschiebt die Reaktion, damit mehrere Bilder nicht alle gleichzeitig ausschlagen.\nDie Einstellungen gelten für das ausgewählte Bild. Jedes Bild kann eigene Einstellungen haben.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "273e03d64d",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "1184,2189,2259-2335"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "273e03d64d",
+          "path": "src/lib/i18n/en.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "273e03d64d",
+          "path": "src/components/ImageAudioReactivePanel.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "273e03d64d",
+          "path": "src/components/foto-panel/AudioReactivePanel.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "273e03d64d",
+          "path": "src/components/foto-panel/audio-reactive/AudioReactiveMaster.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "273e03d64d",
+          "path": "src/composables/useImageAudioReactive.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "273e03d64d",
+          "path": "src/lib/audio/audioReactiveConfig.ts",
+          "lines": "330-455"
+        }
+      ],
+      "approved": {
+        "hash": "c1aff7040e0e8374c276fb470c9ba52f6e3a57cf34c53566a92856471108ba1c",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.bedienung.bild-audio-reaktiv.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Make an image react to the music (audio reactive for images)",
+      "keywords": [
+        "audio reactive",
+        "image",
+        "images",
+        "photo",
+        "logo",
+        "cover",
+        "image reacts",
+        "music",
+        "bass",
+        "beat",
+        "rhythm",
+        "pulse",
+        "move",
+        "audio level",
+        "smoothing"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app?lang=en",
+      "content": "1. Put an image on the canvas, for example from the “Gallery” in the player bar (JPG, PNG, GIF or WebP), and click it so that it is selected.\n2. Open “Audio reactive (image)” in the player bar and switch on “Audio-Reactive”. The “Audio Level” bar shows how strong the signal currently is.\n3. Choose the “Audio Source”: “Bass”, “Mid”, “Treble”, “Volume” or an onset variant (“Bass Onset”, “Mid Onset”, “Treble Onset”, “All Onset”) that responds to beats. “Bass” is preselected.\n4. Under “Image Presets” click a preset, or switch on individual effects under “Effects”.\n5. Start the music. The image only reacts while audio is playing.\nFine-tuning:\n- “Smoothing” 0 to 100 (default 50): low reacts fast, high moves more calmly.\n- “Audio Level” 0 to 2 (default 1): amplifies or dampens the reaction.\n- “Easing”: “Linear”, “Ease In”, “Ease Out”, “Ease In/Out”, “Bounce”, “Elastic” or “Punch”.\n- “Beat Boost” 1 to 3 (default 1 = off): emphasizes detected beats.\n- “Phase” 0 to 360 degrees: shifts the reaction so that several images do not all peak at the same moment.\nThe settings apply to the selected image. Each image can have its own settings.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "273e03d64d",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "1184,2189,2259-2335"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "273e03d64d",
+          "path": "src/lib/i18n/en.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "273e03d64d",
+          "path": "src/components/ImageAudioReactivePanel.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "273e03d64d",
+          "path": "src/components/foto-panel/AudioReactivePanel.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "273e03d64d",
+          "path": "src/components/foto-panel/audio-reactive/AudioReactiveMaster.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "273e03d64d",
+          "path": "src/composables/useImageAudioReactive.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "273e03d64d",
+          "path": "src/lib/audio/audioReactiveConfig.ts",
+          "lines": "330-455"
+        }
+      ],
+      "approved": {
+        "hash": "2720758e9a992436e9d2998cb96cb1cddaae2ca237f94cb445a8537edf16bec6",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.bedienung.bild-audio-effekte.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Audio-Reaktiv für Bilder: Effekte und Presets",
+      "keywords": [
+        "audio-reaktiv",
+        "bild",
+        "effekte",
+        "presets",
+        "bild-presets",
+        "pulse",
+        "dance",
+        "shake",
+        "glow",
+        "strobe",
+        "glitch",
+        "rhythm",
+        "leuchten",
+        "schütteln",
+        "skalierung",
+        "farbton",
+        "intensität",
+        "beat-puls",
+        "zoom"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app",
+      "content": "Im Fenster „Audio-Reaktiv (Bild)“ stehen 32 Effekte in fünf Gruppen bereit:\n- „Farb-Effekte“: Farbton, Helligkeit, Sättigung, Kontrast, Graustufen, Sepia, Invertieren.\n- „Transform-Effekte“: Skalierung, Rotation, Verzerrung, Perspektive, Frequenz-Split.\n- „Bewegungs-Effekte“: Schütteln, Hüpfen, Schwingen, Orbit, Acht, Welle, Spirale, Schweben.\n- „Spezial-Effekte“: Leuchten, Rahmen, Unschärfe, Strobe, Chromatisch, Vignette-Puls.\n- „Rhythmus-Effekte“: Beat-Puls, Zoom-Punch, BPM-Puls, Beat-Flip, Farb-Strobe, Impuls-Shake.\nMehrere Effekte lassen sich gleichzeitig einschalten. Jeder Effekt hat eine eigene „Intensität“ von 0 bis 100 und eine eigene „Quelle“. Steht die Quelle auf „Global“, folgt der Effekt der oben gewählten „Audio-Quelle“; so kann zum Beispiel die Skalierung dem Bass und der Farbton den Höhen folgen.\nDie „Bild-Presets“ schalten passende Effekte auf einmal ein:\n- Pulse: Skalierung und Leuchten zum Bass.\n- Dance: Hüpfen, Schwingen und Rotation zu den Mitten.\n- Shake: Schütteln und Skalierung zum Bass.\n- Glow: Leuchten, Helligkeit und Farbton zur Lautstärke.\n- Strobe: Strobe und Invertieren zum Bass.\n- Glitch: Chromatisch, Verzerrung und Schütteln zum Bass.\n- Rhythm: Beat-Puls und Leuchten zum Bass.\nEin zweiter Klick auf das aktive Preset schaltet es und damit Audio-Reaktiv für dieses Bild wieder aus. „Kein Preset“ wählt das Preset ab und stellt Ihre eigenen Effekte von vorher wieder her.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "273e03d64d",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "1184,2189,2259-2335"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "273e03d64d",
+          "path": "src/lib/i18n/en.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "273e03d64d",
+          "path": "src/components/ImageAudioReactivePanel.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "273e03d64d",
+          "path": "src/components/foto-panel/AudioReactivePanel.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "273e03d64d",
+          "path": "src/components/foto-panel/audio-reactive/AudioReactiveMaster.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "273e03d64d",
+          "path": "src/composables/useImageAudioReactive.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "273e03d64d",
+          "path": "src/lib/audio/audioReactiveConfig.ts",
+          "lines": "330-455"
+        }
+      ],
+      "approved": {
+        "hash": "bcd19204dd478bfff50d70dc04f27ac20bef674dee126c57e1c808512e5780ac",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.bedienung.bild-audio-effekte.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Audio reactive for images: effects and presets",
+      "keywords": [
+        "audio reactive",
+        "image",
+        "effects",
+        "presets",
+        "image presets",
+        "pulse",
+        "dance",
+        "shake",
+        "glow",
+        "strobe",
+        "glitch",
+        "rhythm",
+        "scale",
+        "hue",
+        "intensity",
+        "beat pulse",
+        "zoom"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app?lang=en",
+      "content": "The “Audio reactive (image)” window offers 32 effects in five groups:\n- “Color Effects”: Hue, Brightness, Saturation, Contrast, Grayscale, Sepia, Invert.\n- “Transform Effects”: Scale, Rotation, Skew, Perspective, Frequency Split.\n- “Movement Effects”: Shake, Bounce, Swing, Orbit, Figure 8, Wave, Spiral, Float.\n- “Special Effects”: Glow, Border, Blur, Strobe, Chromatic, Vignette Pulse.\n- “Rhythm Effects”: Beat Pulse, Zoom Punch, BPM Pulse, Beat Flip, Color Strobe, Impulse Shake.\nSeveral effects can be switched on at the same time. Each effect has its own “Intensity” from 0 to 100 and its own “Source”. If the source is “Global”, the effect follows the “Audio Source” chosen above; this way the scale can follow the bass and the hue the treble, for example.\nThe “Image Presets” switch on matching effects at once:\n- Pulse: Scale and Glow to the bass.\n- Dance: Bounce, Swing and Rotation to the mids.\n- Shake: Shake and Scale to the bass.\n- Glow: Glow, Brightness and Hue to the volume.\n- Strobe: Strobe and Invert to the bass.\n- Glitch: Chromatic, Skew and Shake to the bass.\n- Rhythm: Beat Pulse and Glow to the bass.\nA second click on the active preset switches it off, and with it audio reactive for this image. “No preset” deselects the preset and restores your own previous effects.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "273e03d64d",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "1184,2189,2259-2335"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "273e03d64d",
+          "path": "src/lib/i18n/en.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "273e03d64d",
+          "path": "src/components/ImageAudioReactivePanel.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "273e03d64d",
+          "path": "src/components/foto-panel/AudioReactivePanel.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "273e03d64d",
+          "path": "src/components/foto-panel/audio-reactive/AudioReactiveMaster.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "273e03d64d",
+          "path": "src/composables/useImageAudioReactive.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "273e03d64d",
+          "path": "src/lib/audio/audioReactiveConfig.ts",
+          "lines": "330-455"
+        }
+      ],
+      "approved": {
+        "hash": "4e1004fcb7f74492082040435debc26754e07a481c39df3cf5a1fc41418558a8",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.bedienung.bild-audio-speichern.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Audio-Reaktiv-Einstellungen eines Bildes speichern und auf andere Bilder anwenden",
+      "keywords": [
+        "audio-reaktiv",
+        "bild",
+        "speichern",
+        "anwenden",
+        "übertragen",
+        "kopieren",
+        "andere bilder",
+        "slideshow",
+        "hintergrund",
+        "gespeichert",
+        "einstellungen"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app",
+      "content": "So übernehmen Sie die Einstellungen eines Bildes für ein anderes:\n1. Wählen Sie das fertig eingestellte Bild aus und klicken Sie im Fenster „Audio-Reaktiv (Bild)“ auf „Speichern“.\n2. Wählen Sie das andere Bild aus und klicken Sie auf „Anwenden“.\nEs gibt einen Speicherplatz: Ein erneutes „Speichern“ ersetzt die vorherigen Einstellungen. Gespeichert wird im Browser auf Ihrem Gerät, nicht auf dem Server. Der Speicherplatz gilt daher nur in diesem Browser und geht verloren, wenn Sie die Websitedaten löschen.\nWeitere Stellen, die diese Einstellungen nutzen:\n- In der „Bild-Slideshow“ überträgt „Audio-Reaktive Effekte anwenden“ die gespeicherten Einstellungen auf die Bilder der Slideshow. Je Bild lässt sich die Audio-Reaktion zusätzlich auf „Standard“, „Aus“ oder „Gespeicherte Einstellungen“ stellen.\n- Ein Bild, das neu als Hintergrund gesetzt wird, übernimmt Audio-Reaktiv vom vorherigen Hintergrund-Bild. Den Hintergrund selbst stellen Sie in der „Canvas-Steuerung“ unter „Audio-Reaktiv“ ein.\nDie Audio-Reaktiv-Einstellungen jedes Bildes werden mit „Projekt-Datei speichern“ im Projekt gesichert und erscheinen in der Aufnahme so, wie sie auf dem Canvas zu sehen sind.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "273e03d64d",
+          "path": "src/composables/useImageAudioReactive.ts",
+          "lines": "28-40,196-218"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "273e03d64d",
+          "path": "src/components/foto-panel/audio-reactive/AudioReactiveActions.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "273e03d64d",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "1066-1067,2346-2348,2376-2380,2695"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "273e03d64d",
+          "path": "src/lib/i18n/en.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "273e03d64d",
+          "path": "src/components/canvas-control/background/BackgroundAudioReactive.vue"
+        }
+      ],
+      "approved": {
+        "hash": "6464d9628ef05da00d540ff5168dc4fbce9c8a1d0e6b5eb7ac181f42aafcb9ef",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.bedienung.bild-audio-speichern.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Save the audio reactive settings of an image and apply them to other images",
+      "keywords": [
+        "audio reactive",
+        "image",
+        "save",
+        "apply",
+        "transfer",
+        "copy",
+        "other images",
+        "slideshow",
+        "background",
+        "saved",
+        "settings"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app?lang=en",
+      "content": "How to use the settings of one image for another:\n1. Select the image you have set up and click “Save” in the “Audio reactive (image)” window.\n2. Select the other image and click “Apply”.\nThere is one storage slot: saving again replaces the previous settings. They are stored in the browser on your device, not on the server. The slot therefore applies only in this browser and is lost if you clear the site data.\nOther places that use these settings:\n- In the “Image slideshow”, “Apply Audio-Reactive Effects” transfers the saved settings to the slideshow images. For each image the audio reaction can additionally be set to “Default”, “Off” or “Saved settings”.\n- An image newly set as background takes over audio reactive from the previous background image. The background itself is set up in “Canvas control” under “Audio-Reactive”.\nThe audio reactive settings of each image are saved in the project with “Save project file” and appear in the recording as they are shown on the canvas.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "273e03d64d",
+          "path": "src/composables/useImageAudioReactive.ts",
+          "lines": "28-40,196-218"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "273e03d64d",
+          "path": "src/components/foto-panel/audio-reactive/AudioReactiveActions.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "273e03d64d",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "1066-1067,2346-2348,2376-2380,2695"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "273e03d64d",
+          "path": "src/lib/i18n/en.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "273e03d64d",
+          "path": "src/components/canvas-control/background/BackgroundAudioReactive.vue"
+        }
+      ],
+      "approved": {
+        "hash": "0393e2dd512629a9be81144023fc7bde01ec148a6e145a302df53db9a529f5f2",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.fehler.bild-audio-probleme.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "Audio-Reaktiv für Bilder: häufige Probleme und Lösungen",
+      "keywords": [
+        "audio-reaktiv",
+        "bild",
+        "bild reagiert nicht",
+        "bewegt sich nicht",
+        "funktioniert nicht",
+        "speichern grau",
+        "anwenden grau",
+        "keine audio-einstellungen gespeichert",
+        "zu stark",
+        "zu schwach",
+        "flackert",
+        "problem",
+        "fehler",
+        "hilfe"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app",
+      "content": "- Das Bild reagiert nicht: Klicken Sie das Bild auf dem Canvas an, schalten Sie im Fenster „Audio-Reaktiv (Bild)“ den Schalter „Audio-Reaktiv“ ein und aktivieren Sie mindestens einen Effekt oder ein Preset. Die Reaktion ist nur sichtbar, während Audio läuft.\n- Der Balken „Audio-Pegel“ bewegt sich kaum: Wählen Sie eine andere „Audio-Quelle“, etwa „Lautstärke“ statt „Höhen“, oder erhöhen Sie den Regler „Audio-Pegel“.\n- Die Reaktion ist zu schwach: Erhöhen Sie die „Intensität“ des Effekts, den „Audio-Pegel“ oder die „Beat-Verstärkung“.\n- Die Reaktion ist zu stark oder zu unruhig: Erhöhen Sie die „Glättung“, senken Sie die „Intensität“ oder schalten Sie Effekte wie Strobe und Farb-Strobe aus.\n- Einstellungen und Effekte sind nicht zu sehen: Sie erscheinen erst, wenn der Schalter „Audio-Reaktiv“ eingeschaltet ist.\n- „Speichern“ lässt sich nicht anklicken: Es ist kein Bild ausgewählt.\n- „Anwenden“ lässt sich nicht anklicken: Es wurden noch keine Einstellungen gespeichert.\n- „Keine Audio-Einstellungen gespeichert“ in der Slideshow: Speichern Sie zuerst im Fenster „Audio-Reaktiv (Bild)“ mit „Speichern“.\n- Nach einem Preset sind die eigenen Effekte weg: „Kein Preset“ stellt sie wieder her.\n- Die Änderung trifft das falsche Bild: Die Einstellungen gelten immer für das gerade ausgewählte Bild.\nFür Texte gibt es ein eigenes Fenster „Audio-Reaktiv (Text)“.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "273e03d64d",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "1184,2189,2259-2335"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "273e03d64d",
+          "path": "src/lib/i18n/en.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "273e03d64d",
+          "path": "src/components/ImageAudioReactivePanel.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "273e03d64d",
+          "path": "src/components/foto-panel/AudioReactivePanel.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "273e03d64d",
+          "path": "src/components/foto-panel/audio-reactive/AudioReactiveMaster.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "273e03d64d",
+          "path": "src/composables/useImageAudioReactive.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "273e03d64d",
+          "path": "src/lib/audio/audioReactiveConfig.ts",
+          "lines": "330-455"
+        }
+      ],
+      "approved": {
+        "hash": "f6d439eefeac18720eb7fc037466f20b14cf59ab69f9405f558c2e10fc990f79",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.fehler.bild-audio-probleme.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "Audio reactive for images: common problems and solutions",
+      "keywords": [
+        "audio reactive",
+        "image",
+        "image does not react",
+        "not moving",
+        "not working",
+        "save greyed out",
+        "apply greyed out",
+        "no audio settings saved",
+        "too strong",
+        "too weak",
+        "flicker",
+        "problem",
+        "error",
+        "help"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app?lang=en",
+      "content": "- The image does not react: click the image on the canvas, switch on “Audio-Reactive” in the “Audio reactive (image)” window and activate at least one effect or a preset. The reaction is only visible while audio is playing.\n- The “Audio Level” bar hardly moves: choose another “Audio Source”, for example “Volume” instead of “Treble”, or raise the “Audio Level” slider.\n- The reaction is too weak: raise the “Intensity” of the effect, the “Audio Level” or the “Beat Boost”.\n- The reaction is too strong or too restless: raise the “Smoothing”, lower the “Intensity” or switch off effects such as Strobe and Color Strobe.\n- Settings and effects are not shown: they only appear once the “Audio-Reactive” switch is on.\n- “Save” cannot be clicked: no image is selected.\n- “Apply” cannot be clicked: no settings have been saved yet.\n- “No audio settings saved” in the slideshow: first save with “Save” in the “Audio reactive (image)” window.\n- Your own effects are gone after a preset: “No preset” restores them.\n- The change affects the wrong image: the settings always apply to the currently selected image.\nFor texts there is a separate window “Audio reactive (text)”.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "273e03d64d",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "1184,2189,2259-2335"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "273e03d64d",
+          "path": "src/lib/i18n/en.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "273e03d64d",
+          "path": "src/components/ImageAudioReactivePanel.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "273e03d64d",
+          "path": "src/components/foto-panel/AudioReactivePanel.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "273e03d64d",
+          "path": "src/components/foto-panel/audio-reactive/AudioReactiveMaster.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "273e03d64d",
+          "path": "src/composables/useImageAudioReactive.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "273e03d64d",
+          "path": "src/lib/audio/audioReactiveConfig.ts",
+          "lines": "330-455"
+        }
+      ],
+      "approved": {
+        "hash": "5a805f0e95dfd4908df7da92173e5cd891290304ccd96318cf5b9cbf775f9df9",
+        "date": "2026-11-29",
         "by": "kodini"
       }
     }

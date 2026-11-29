@@ -73,9 +73,9 @@ S += sec('visualizer', 'bedienung', 'text-bearbeiten', URL,
   ['text bearbeiten','text ändern','text verschieben','text löschen','text duplizieren','kopieren','rückgängig','tastenkürzel','pfeiltasten','entf'],
   '''Klicken Sie auf einen Text im Canvas oder wählen Sie ihn im „Text-Verzeichnis“ des Text-Managers. Darunter erscheinen seine Einstellungen: Text, Position, Abstände und Kontur, Schatten, Rotation und Animationen. Änderungen wirken sofort.
 - Verschieben: den Text mit der Maus ziehen oder die Pfeiltasten nutzen; mit Umschalt in großen Schritten.
-- Größe ändern: der Regler „Größe“ im Text-Manager.
+- Größe ändern: Strg (Mac: Cmd) + Pfeiltasten oder der Regler „Größe“ im Text-Manager.
 - Die Kürzel gelten, solange der Cursor nicht in einem Eingabefeld steht.
-- Duplizieren: Strg+D (Mac: Cmd+D). Kopieren und Einfügen: Strg+C und Strg+V.
+- Duplizieren: der Knopf „Text duplizieren“ oder Strg+D (Mac: Cmd+D). Die Kopie übernimmt alle Einstellungen. Kopieren und Einfügen: Strg+C und Strg+V.
 - Löschen: Entf oder die Rücktaste, oder der Knopf „Text löschen“.
 - Auswahl aufheben: Esc.
 - Rückgängig: Strg+Z. Wiederholen: Strg+Umschalt+Z oder Strg+Y.
@@ -84,9 +84,9 @@ Wichtig: Ein vom Canvas gelöschter Text bleibt mit seinen Einstellungen im „T
   ['edit text','change text','move text','delete text','duplicate text','copy','undo','shortcuts','arrow keys','delete key'],
   '''Click a text on the canvas or select it in the “Text Directory” of the Text Manager. Its settings appear below: text, position, spacing and outline, shadow, rotation and animations. Changes take effect immediately.
 - Move: drag the text with the mouse or use the arrow keys; with Shift in large steps.
-- Resize: the “Size” slider in the Text Manager.
+- Resize: Ctrl (Mac: Cmd) + arrow keys, or the “Size” slider in the Text Manager.
 - The shortcuts work as long as the cursor is not in an input field.
-- Duplicate: Ctrl+D (Mac: Cmd+D). Copy and paste: Ctrl+C and Ctrl+V.
+- Duplicate: the “Duplicate text” button or Ctrl+D (Mac: Cmd+D). The copy keeps all settings. Copy and paste: Ctrl+C and Ctrl+V.
 - Delete: Delete or Backspace, or the “Delete text” button.
 - Deselect: Esc.
 - Undo: Ctrl+Z. Redo: Ctrl+Shift+Z or Ctrl+Y.
@@ -98,7 +98,7 @@ S += sec('visualizer', 'bedienung', 'text-stil', URL,
  ('Schrift, Größe, Farbe und Position eines Textes einstellen',
   ['schriftart','schriftgröße','textfarbe','deckkraft','fett','kursiv','ausrichtung','kontur','schatten','rotation','position','buchstabenabstand','zeilenabstand','font','größe'],
   '''Die Einstellungen finden Sie im Text-Manager beim neuen Text unter „Text-Stil“ und beim ausgewählten Text darunter.
-- „Schriftart“: Systemschriften (Arial, Helvetica, Times New Roman, Georgia, Courier New, Verdana, Impact, Comic Sans MS, Trebuchet MS) und die mitgelieferten Schriften unter „Eigene Schriften“, etwa Satoshi, Supreme, Switzer, GeneralSans, ClashDisplay, Zodiak, Author, Alpino, Chillax, Ranade, Hind, Telma und Tanker. Eigene Schriftdateien lassen sich nicht hochladen.
+- „Schriftart“: Systemschriften (Arial, Helvetica, Times New Roman, Georgia, Courier New, Verdana, Impact, Comic Sans MS, Trebuchet MS) und die mitgelieferten Schriften unter „Mitgelieferte Schriften“, etwa Satoshi, Supreme, Switzer, GeneralSans, ClashDisplay, Zodiak, Author, Alpino, Chillax, Ranade, Hind, Telma und Tanker. Eigene Schriftdateien lassen sich nicht hochladen.
 - „Größe“: 12 bis 200.
 - „Automatisch an Canvas anpassen“ mit „Rand-Abstand“ 0 bis 30.
 - „Textfarbe“ per Farbwähler oder Hex-Wert, „Deckkraft“ 0 bis 100 %.
@@ -111,7 +111,7 @@ S += sec('visualizer', 'bedienung', 'text-stil', URL,
  ('Set font, size, color and position of a text',
   ['font','font size','text color','opacity','bold','italic','alignment','outline','shadow','rotation','position','letter spacing','line height'],
   '''You find the settings in the Text Manager under “Text Style” for a new text and below a selected text.
-- “Font”: system fonts (Arial, Helvetica, Times New Roman, Georgia, Courier New, Verdana, Impact, Comic Sans MS, Trebuchet MS) and the bundled fonts under “Custom fonts”, such as Satoshi, Supreme, Switzer, GeneralSans, ClashDisplay, Zodiak, Author, Alpino, Chillax, Ranade, Hind, Telma and Tanker. You cannot upload your own font files.
+- “Font”: system fonts (Arial, Helvetica, Times New Roman, Georgia, Courier New, Verdana, Impact, Comic Sans MS, Trebuchet MS) and the bundled fonts under “Included fonts”, such as Satoshi, Supreme, Switzer, GeneralSans, ClashDisplay, Zodiak, Author, Alpino, Chillax, Ranade, Hind, Telma and Tanker. You cannot upload your own font files.
 - “Size”: 12 to 200.
 - “Auto-fit to canvas” with “Edge padding” 0 to 30.
 - “Text Color” by color picker or hex value, “Opacity” 0 to 100 %.
@@ -201,7 +201,7 @@ S += sec('visualizer', 'bedienung', 'text-mehrfachauswahl', URL,
 S += sec('visualizer', 'bedienung', 'text-audio-reaktiv', URL,
  ('Text auf die Musik reagieren lassen (Audio-Reaktiv)',
   ['audio-reaktiv','audioreaktiv','text reagiert','musik','bass','beat','pulsieren','leuchten','wackeln','strobe','glitch','effekte','preset','takt'],
-  '''1. Wählen Sie einen Text aus und öffnen Sie in der Player-Leiste „Audio-Reaktiv (Text)“. Ohne ausgewählten Text erscheint der Hinweis „Bitte wähle zuerst einen Text aus“.
+  '''1. Wählen Sie einen Text aus und öffnen Sie in der Player-Leiste „Audio-Reaktiv (Text)“. Ohne ausgewählten Text erscheint der Hinweis „Bitte wählen Sie zuerst einen Text aus“.
 2. „Audio-Quelle“: „Bass (Kick/Drums)“, „Mid (Vocals/Melodie)“, „Treble (Hi-Hats/Höhen)“, „Volume (Gesamt)“, „Dynamisch (Auto-Blend)“ oder eine Onset-Variante, die auf Beats anspricht.
 3. Schalten Sie unter „Effekte auswählen“ einen oder mehrere Effekte ein: Farbrotation, Helligkeit, Pulsieren, Leuchten, Wackeln, Hüpfen, Pendeln, Blinken, Verzerrung, Strobe, RGB-Glitch, 3D-Perspektive, Welle, Rotation, Elastic und Beat-Puls. Mehrere Effekte lassen sich kombinieren.
 4. Feinabstimmung: „Glättung“ (niedrig = schnelle Reaktion), dazu unter „Erweiterte Einstellungen“ „Schwellenwert“ (ignoriert leise Signale), „Attack“, „Release“ und „Beat-Boost“.
@@ -267,7 +267,7 @@ S += sec('visualizer', 'fehler', 'text-probleme', URL,
 - Beim Tippen entsteht ungewollt ein Text: Ist nichts ausgewählt, legt ein getipptes Zeichen einen neuen Text an. Löschen Sie ihn mit Entf.
 - „Auto-Umbruch“ fehlt: Der Knopf erscheint nur bei einzeiligem Text mit mehr als 60 Zeichen.
 - Eingefügter Text steht in einer Zeile: Drücken Sie an den gewünschten Stellen Enter.
-- „Bitte wähle zuerst einen Text aus“: Für Audio-Reaktiv muss ein Text ausgewählt sein.
+- „Bitte wählen Sie zuerst einen Text aus“: Für Audio-Reaktiv muss ein Text ausgewählt sein.
 - „Kein Preset gespeichert“ bei „Effekte laden“: Speichern Sie zuerst mit „Effekte speichern“. „Keine Effekte zum Speichern“ heißt, dass am Text kein Effekt eingeschaltet ist.
 - Der Text reagiert nicht auf die Musik: Die Effekte wirken nur, während Audio läuft. Senken Sie den „Schwellenwert“ oder wählen Sie eine andere „Audio-Quelle“.
 - Der gespeicherte Standard ist weg: Er liegt im Browser und geht mit dem Löschen der Websitedaten verloren.'''),
