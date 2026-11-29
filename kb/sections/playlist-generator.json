@@ -6,7 +6,7 @@
       "tool_id": "playlist-generator",
       "lang": "de",
       "topic": "bedienung",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Eine Wiedergabeliste (zum Beispiel M3U) erstellen",
       "keywords": [
         "wiedergabeliste",
@@ -17,7 +17,7 @@
         "sortieren"
       ],
       "public_url": "https://kodinitools.com/playlist_generator/app",
-      "content": "1. Öffnen Sie den Wiedergabelisten-Generator und klicken Sie auf „Dateien hinzufügen“ oder „Ordner hinzufügen“ (auch ZIP-Archive und vorhandene Listen im Format M3U, M3U8, PLS oder XSPF sind möglich).\n2. Sortieren Sie die Titel alphabetisch, nach Datum, Interpret, zufällig oder von Hand.\n3. Wählen Sie das Ausgabeformat, zum Beispiel M3U.\n4. Klicken Sie auf „Speichern“ oder kopieren Sie die Liste mit „Kopieren“.\nWichtig für M3U und XSPF: Speichern Sie die Wiedergabeliste im selben Ordner wie Ihre Audiodateien, damit Mediaplayer wie VLC die Titel finden.",
+      "content": "1. Öffnen Sie den Wiedergabelisten-Generator und klicken Sie auf „Dateien hinzufügen“ oder „Ordner hinzufügen“ (auch ZIP-Archive und vorhandene Listen im Format M3U, M3U8, PLS oder XSPF sind möglich).\n2. Sortieren Sie die Titel alphabetisch, nach Datum, Interpret, zufällig oder von Hand.\n3. Wählen Sie das Ausgabeformat, zum Beispiel M3U.\n4. Klicken Sie auf „Speichern“ (Speicherdialog in Chrome und Edge) oder übernehmen Sie die Liste mit „Kopieren“; das funktioniert in jedem Browser.\nWichtig für M3U und XSPF: Speichern Sie die Wiedergabeliste im selben Ordner wie Ihre Audiodateien, damit Mediaplayer wie VLC die Titel finden.",
       "facts": [],
       "provenance": [
         {
@@ -42,20 +42,21 @@
           "commit": "ef596cb7d2",
           "path": "src/stores/playlist.ts",
           "lines": "23-35,100"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/stores/playlist.ts",
+          "lines": "431-479"
         }
-      ],
-      "approved": {
-        "hash": "7c344dc587733e0961d49d5d009e1164c6de780abea5d9c26b53e71648107cd4",
-        "date": "2026-11-28",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "playlist-generator.bedienung.erstellen.en",
       "tool_id": "playlist-generator",
       "lang": "en",
       "topic": "bedienung",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Create a playlist (for example M3U)",
       "keywords": [
         "playlist",
@@ -65,7 +66,7 @@
         "sort"
       ],
       "public_url": "https://kodinitools.com/playlist_generator/app?lang=en",
-      "content": "1. Open the Audio Playlist Generator and click “Add Files” or “Add Folder” (ZIP archives and existing M3U, M3U8, PLS or XSPF lists also work).\n2. Sort the tracks alphabetically, by date, by artist, randomly or by hand.\n3. Choose the output format, for example M3U.\n4. Click “Save As...” or copy the list with “Copy”.\nImportant for M3U and XSPF: save the playlist in the same folder as your audio files so that media players such as VLC can find the tracks.",
+      "content": "1. Open the Audio Playlist Generator and click “Add Files” or “Add Folder” (ZIP archives and existing M3U, M3U8, PLS or XSPF lists also work).\n2. Sort the tracks alphabetically, by date, by artist, randomly or by hand.\n3. Choose the output format, for example M3U.\n4. Click “Save As...” (save dialog in Chrome and Edge) or take the list with “Copy”, which works in every browser.\nImportant for M3U and XSPF: save the playlist in the same folder as your audio files so that media players such as VLC can find the tracks.",
       "facts": [],
       "provenance": [
         {
@@ -90,13 +91,14 @@
           "commit": "ef596cb7d2",
           "path": "src/stores/playlist.ts",
           "lines": "23-35,100"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/stores/playlist.ts",
+          "lines": "431-479"
         }
-      ],
-      "approved": {
-        "hash": "9c660ed71c4e7d0819ddffce2258b779e101b5bfd7f440c21044f56647a004a3",
-        "date": "2026-11-28",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "playlist-generator.technik.formate.de",

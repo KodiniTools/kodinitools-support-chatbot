@@ -103,7 +103,7 @@
       "tool_id": "playlist-generator",
       "lang": "de",
       "topic": "anleitung",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Wiedergabeliste erstellen: M3U, PLS & XSPF kostenlos im Browser generieren: Schritt-für-Schritt: Wiedergabeliste erstellen",
       "keywords": [
         "schritt",
@@ -115,7 +115,7 @@
         "generieren"
       ],
       "public_url": "https://kodinitools.com/blog/wiedergabeliste-erstellen/",
-      "content": "Wiedergabeliste Generator öffnen\nBesuchen Sie kodinitools.com/playlist_generator – kostenlos, keine Registrierung.\nAudiodateien hinzufügen\nEinzelne Dateien oder ganze Ordner auswählen, per Drag & Drop ablegen oder mit Strg+V einfügen. Die interaktive Trackliste zeigt sofort Anzahl, Gesamtgrösse und Gesamtdauer.\nAbspielreihenfolge festlegen\nAlphabetisch, nach Datum, zufällig oder manuell – bei manueller Sortierung ziehen Sie die Titel einfach an die gewünschte Position. Einzelne Tracks lassen sich per Häkchen abwählen oder entfernen.\nWiedergabeliste benennen & Format wählen\nNamen vergeben und rechts das Vorschau-Format anklicken. Die Vorschau aktualisiert sich live – Sie sehen exakt, was in der Datei landet.\nSpeichern oder kopieren\nMit „Speichern unter…\" laden Sie die Playlist-Datei herunter. Alternativ kopieren Sie den Inhalt in die Zwischenablage, etwa für einen eigenen Player.\nWichtig für M3U und XSPF: Speichern Sie die Playlist-Datei im selben Ordner wie Ihre Audiodateien. Nur so finden VLC, Winamp und Co. die Titel, da die Liste relative Dateinamen enthält.",
+      "content": "Wiedergabeliste Generator öffnen\nBesuchen Sie kodinitools.com/playlist_generator – kostenlos, keine Registrierung.\nAudiodateien hinzufügen\nEinzelne Dateien oder ganze Ordner auswählen, per Drag & Drop ablegen oder mit Strg+V einfügen. Die interaktive Trackliste zeigt sofort Anzahl und Gesamtdauer.\nAbspielreihenfolge festlegen\nAlphabetisch, nach Datum, nach Interpret, zufällig oder manuell – bei manueller Sortierung ziehen Sie die Titel einfach an die gewünschte Position. Einzelne Tracks lassen sich per Häkchen abwählen oder entfernen.\nWiedergabeliste benennen & Format wählen\nNamen vergeben und rechts das Vorschau-Format wählen. Die Vorschau aktualisiert sich live – Sie sehen exakt, was in der Datei landet.\nSpeichern oder kopieren\n„Speichern“ öffnet in Chrome und Edge den Speicherdialog, in dem Sie den Ordner wählen. In anderen Browsern kopieren Sie den Inhalt mit „Kopieren“ in die Zwischenablage und speichern ihn mit einem Texteditor.\nWichtig für M3U und XSPF: Speichern Sie die Playlist-Datei im selben Ordner wie Ihre Audiodateien. Nur so finden VLC, Winamp und Co. die Titel, da die Liste standardmäßig nur die Dateinamen enthält.",
       "facts": [],
       "provenance": [
         {
@@ -123,12 +123,7 @@
           "commit": "252ea346bf",
           "path": "src/content/blog/de/wiedergabeliste-erstellen.html"
         }
-      ],
-      "approved": {
-        "hash": "6cf88040e1aa75972dedadba653faba957d4e5efe89da3d60b65b84aa86d8e62",
-        "date": "2026-11-28",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "playlist-generator.anleitung.blog-wiedergabeliste-erstellen-5.de",
@@ -330,7 +325,7 @@
       "tool_id": "playlist-generator",
       "lang": "en",
       "topic": "anleitung",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "How to Create a Playlist: Generate M3U, PLS & XSPF Free in Your Browser: Step by Step: Creating a Playlist",
       "keywords": [
         "step",
@@ -343,7 +338,7 @@
         "browser"
       ],
       "public_url": "https://kodinitools.com/en/blog/create-playlist-m3u/",
-      "content": "Open the Playlist Generator\nGo to kodinitools.com/playlist_generator — free, no registration.\nAdd audio files\nSelect individual files or entire folders, drag and drop them, or paste with Ctrl+V. The interactive track list immediately shows the number of tracks, total size and total duration.\nSet the playback order\nAlphabetical, by date, random or manual — in manual mode simply drag the tracks to the position you want. Individual tracks can be unchecked or removed.\nName the playlist & choose a format\nEnter a name and click the preview format on the right. The preview updates live — you see exactly what ends up in the file.\nSave or copy\nUse \"Save As…\" to download the playlist file. Alternatively, copy the content to the clipboard, for example for your own player.\nImportant for M3U and XSPF: Save the playlist file in the same folder as your audio files. Only then can VLC, Winamp and others find the tracks, because the list contains relative file names.",
+      "content": "Open the Playlist Generator\nGo to kodinitools.com/playlist_generator — free, no registration.\nAdd audio files\nSelect individual files or entire folders, drag and drop them, or paste with Ctrl+V. The interactive track list immediately shows the number of tracks and the total duration.\nSet the playback order\nAlphabetical, by date, by artist, random or manual — in manual mode simply drag the tracks to the position you want. Individual tracks can be unchecked or removed.\nName the playlist & choose a format\nEnter a name and choose the preview format on the right. The preview updates live — you see exactly what ends up in the file.\nSave or copy\nIn Chrome and Edge, “Save As...” opens the save dialog where you choose the folder. In other browsers, put the content on the clipboard with “Copy” and save it with a text editor.\nImportant for M3U and XSPF: Save the playlist file in the same folder as your audio files. Only then can VLC, Winamp and others find the tracks, because by default the list contains only the file names.",
       "facts": [],
       "provenance": [
         {
@@ -351,12 +346,7 @@
           "commit": "252ea346bf",
           "path": "src/content/blog/en/create-playlist-m3u.html"
         }
-      ],
-      "approved": {
-        "hash": "76404a87d8083d1ae4baf23b69ca12d418b736e1ab25338580177e60fba6e65a",
-        "date": "2026-11-28",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "playlist-generator.anleitung.blog-wiedergabeliste-erstellen-5.en",
@@ -576,7 +566,7 @@
       "tool_id": "playlist-generator",
       "lang": "de",
       "topic": "faq",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Warum sind die Pfade in der Wiedergabeliste nur die Dateinamen?",
       "keywords": [
         "warum",
@@ -585,7 +575,7 @@
         "dateinamen"
       ],
       "public_url": "https://kodinitools.com/playlist_generator/",
-      "content": "Das Tool verwendet bewusst relative Pfade (nur den Dateinamen). Darum müssen Sie die Wiedergabeliste-Datei im selben Ordner wie Ihre Musik speichern. Dadurch funktioniert die Wiedergabeliste auch dann noch, wenn Sie den gesamten Ordner auf einen anderen Computer verschieben.",
+      "content": "Standardmäßig enthält die Wiedergabeliste nur die Dateinamen. Darum speichern Sie die Liste im selben Ordner wie Ihre Musik; so funktioniert sie auch, wenn Sie den ganzen Ordner auf einen anderen Computer verschieben.\nUnter „Pfade in der Wiedergabeliste“ können Sie stattdessen „Relativer Pfad“ wählen: Dann stehen die Unterordner ab dem gemeinsamen Ordner aller Titel mit drin, und die Liste gehört in diesen Ordner. Im Feld „Basis-Pfad oder URL (optional)“ können Sie außerdem einen festen Ordner oder eine Webadresse voranstellen, etwa „D:\\Musik\\“.",
       "facts": [],
       "provenance": [
         {
@@ -593,12 +583,7 @@
           "commit": "ef596cb7d2",
           "path": "src/i18n/de.ts"
         }
-      ],
-      "approved": {
-        "hash": "08e7429820c042f8bc334b602304ed92166143cf8b99e8993bd2ab4e5350b769",
-        "date": "2026-11-28",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "playlist-generator.faq.faq-q5-title.de",
@@ -633,7 +618,7 @@
       "tool_id": "playlist-generator",
       "lang": "de",
       "topic": "faq",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Welche Browser werden unterstützt?",
       "keywords": [
         "browser",
@@ -641,7 +626,7 @@
         "unterstützt"
       ],
       "public_url": "https://kodinitools.com/playlist_generator/",
-      "content": "Der Audio Wiedergabeliste Generator funktioniert in allen modernen Browsern (Chrome, Firefox, Safari, Edge). Die Speicherfunktion nutzt die File System Access API und ist am besten in Chrome und Edge verfügbar.",
+      "content": "Der Generator läuft in allen modernen Browsern (Chrome, Firefox, Safari, Edge): Dateien hinzufügen, sortieren, anhören, „Kopieren“ und „Als Bild teilen“ funktionieren überall.\n„Speichern“ nutzt den Speicherdialog von Chrome und Edge am Computer. In Firefox, Safari und den meisten Handy-Browsern erscheint stattdessen „Fehler: Die Datei konnte nicht gespeichert werden.“. Nutzen Sie dort „Kopieren“, fügen Sie den Inhalt in einen Texteditor ein und speichern Sie ihn mit der passenden Endung, etwa „.m3u“.",
       "facts": [],
       "provenance": [
         {
@@ -649,12 +634,7 @@
           "commit": "ef596cb7d2",
           "path": "src/i18n/de.ts"
         }
-      ],
-      "approved": {
-        "hash": "9b875a91a77679fc4f032ae3971686bc926bb79f8e2429a0940b4069ad87194a",
-        "date": "2026-11-28",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "playlist-generator.faq.faq-q7-title.de",
@@ -829,7 +809,7 @@
       "tool_id": "playlist-generator",
       "lang": "en",
       "topic": "faq",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Why are the paths in the playlist just the filenames?",
       "keywords": [
         "paths",
@@ -838,7 +818,7 @@
         "filenames"
       ],
       "public_url": "https://kodinitools.com/playlist_generator/?lang=en",
-      "content": "The tool intentionally uses relative paths (just the filename). This is why you need to save the playlist file in the same folder as your music. This allows the playlist to work even if you move the entire folder to another computer.",
+      "content": "By default the playlist contains only the file names. That is why you save the list in the same folder as your music; this way it keeps working when you move the whole folder to another computer.\nUnder “Paths in the playlist” you can choose “Relative path” instead: the subfolders from the common folder of all tracks are then included, and the list belongs in that folder. In the “Base path or URL (optional)” field you can also put a fixed folder or a web address in front, such as “D:\\Music\\”.",
       "facts": [],
       "provenance": [
         {
@@ -846,12 +826,7 @@
           "commit": "ef596cb7d2",
           "path": "src/i18n/en.ts"
         }
-      ],
-      "approved": {
-        "hash": "8055d094fb0d18c992bca0f63cf1b600c6d44959b732bf759ebeb9cc1c1f5784",
-        "date": "2026-11-28",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "playlist-generator.faq.faq-q5-title.en",
@@ -886,7 +861,7 @@
       "tool_id": "playlist-generator",
       "lang": "en",
       "topic": "faq",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Which browsers are supported?",
       "keywords": [
         "browsers",
@@ -894,7 +869,7 @@
         "playlist generator"
       ],
       "public_url": "https://kodinitools.com/playlist_generator/?lang=en",
-      "content": "The Audio Playlist Generator works in all modern browsers (Chrome, Firefox, Safari, Edge). The save function uses the File System Access API and works best in Chrome and Edge.",
+      "content": "The generator runs in all modern browsers (Chrome, Firefox, Safari, Edge): adding, sorting and listening to files, “Copy” and “Share as image” work everywhere.\n“Save As...” uses the save dialog of Chrome and Edge on a computer. In Firefox, Safari and most phone browsers you see “Error: The file could not be saved.” instead. Use “Copy” there, paste the content into a text editor and save it with the matching extension, such as “.m3u”.",
       "facts": [],
       "provenance": [
         {
@@ -902,12 +877,7 @@
           "commit": "ef596cb7d2",
           "path": "src/i18n/en.ts"
         }
-      ],
-      "approved": {
-        "hash": "dfc64037d63f22390ec1a60dfe0e99b55e4ffec334d74e7b733d94e76cc6f9d8",
-        "date": "2026-11-28",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "playlist-generator.faq.faq-q7-title.en",

@@ -1,0 +1,2659 @@
+{
+  "tool_id": "playlist-generator",
+  "sections": [
+    {
+      "id": "playlist-generator.bedienung.dateien-hinzufuegen.de",
+      "tool_id": "playlist-generator",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Audiodateien zum Wiedergabelisten-Generator hinzufügen: Dateien, Ordner, Drag & Drop, Einfügen",
+      "keywords": [
+        "dateien hinzufügen",
+        "ordner hinzufügen",
+        "musik hinzufügen",
+        "audiodateien laden",
+        "drag and drop",
+        "hineinziehen",
+        "ordner ziehen",
+        "unterordner",
+        "einfügen",
+        "strg+v",
+        "zwischenablage",
+        "duplikate",
+        "doppelte dateien",
+        "übersprungen",
+        "bestehende liste ersetzen",
+        "liste ersetzen",
+        "anhängen",
+        "ogg",
+        "m4a",
+        "aac",
+        "wma",
+        "opus",
+        "wird nicht übernommen",
+        "datei fehlt"
+      ],
+      "public_url": "https://kodinitools.com/playlist_generator/app",
+      "content": "Audiodateien fügen Sie oben im Bereich „Dateien“ hinzu. Übernommen werden nur MP3-, WAV- und FLAC-Dateien.\nSo geht es:\n- „Dateien hinzufügen“ öffnet die Dateiauswahl (Tastatur: Strg+O, auf dem Mac ⌘+O). Sie können dort auch ZIP-Archive und eine vorhandene Wiedergabeliste (M3U, M3U8, PLS, XSPF) mit auswählen.\n- „Ordner hinzufügen“ übernimmt alle Audiodateien eines Ordners samt Unterordnern.\n- Ziehen Sie Dateien oder ganze Ordner auf die Fläche „Dateien oder Ordner hierher ziehen“. Bei Ordnern erscheint kurz „Ordner wird durchsucht…“.\n- Haben Sie Dateien kopiert, fügen Sie sie mit Strg+V (⌘+V) ein.\nNeue Dateien werden an die Liste angehängt und nach der gewählten Reihenfolge einsortiert. Eine Meldung nennt die Zahl, etwa „12 Dateien hinzugefügt“. Dateien mit einem Namen, der schon in der Liste steht, werden ausgelassen („3 Duplikate übersprungen“); Groß- und Kleinschreibung zählt dabei nicht.\nMöchten Sie neu anfangen, schalten Sie „Bestehende Liste ersetzen“ ein. Der Schalter erscheint, sobald die Liste Dateien enthält. Dann ersetzt der nächste Import die ganze Liste.\nHinweis: Andere Audioformate wie OGG, M4A, AAC, WMA oder OPUS lassen sich zwar auswählen, werden aber ohne Meldung nicht in die Liste übernommen. Wandeln Sie sie vorher mit dem Audio-Konverter um.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/components/PlaylistConfig.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/components/playlist-config/PlaylistDropzone.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/composables/useFileImport.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/utils/dropFiles.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/stores/playlist.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/views/AppPage.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "playlist-generator.bedienung.dateien-hinzufuegen.en",
+      "tool_id": "playlist-generator",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Add audio files to the Audio Playlist Generator: files, folders, drag and drop, paste",
+      "keywords": [
+        "add files",
+        "add folder",
+        "add music",
+        "load audio files",
+        "drag and drop",
+        "drop files",
+        "drop folder",
+        "subfolders",
+        "paste",
+        "ctrl+v",
+        "clipboard",
+        "duplicates",
+        "duplicate files",
+        "skipped",
+        "replace existing list",
+        "replace list",
+        "append",
+        "ogg",
+        "m4a",
+        "aac",
+        "wma",
+        "opus",
+        "not added",
+        "file missing"
+      ],
+      "public_url": "https://kodinitools.com/playlist_generator/app?lang=en",
+      "content": "You add audio files at the top of the “Files” panel. Only MP3, WAV and FLAC files are added.\nHow to do it:\n- “Add Files” opens the file picker (keyboard: Ctrl+O, on a Mac ⌘+O). There you can also select ZIP archives and an existing playlist (M3U, M3U8, PLS, XSPF).\n- “Add Folder” adds all audio files in a folder, including subfolders.\n- Drag files or whole folders onto the area “Drop files or folders here”. For folders, “Scanning folder…” appears briefly.\n- If you have copied files, paste them with Ctrl+V (⌘+V).\nNew files are appended to the list and placed according to the chosen order. A message shows the number, for example “12 files added”. Files whose name is already in the list are left out (“3 duplicates skipped”); upper and lower case do not matter.\nTo start over, switch on “Replace existing list”. The switch appears as soon as the list contains files. The next import then replaces the whole list.\nNote: other audio formats such as OGG, M4A, AAC, WMA or OPUS can be selected but are not added to the list, without a message. Convert them first with the Audio Converter.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/components/PlaylistConfig.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/components/playlist-config/PlaylistDropzone.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/composables/useFileImport.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/utils/dropFiles.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/stores/playlist.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/views/AppPage.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "playlist-generator.fehler.zip-archive.de",
+      "tool_id": "playlist-generator",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "ZIP-Archive im Wiedergabelisten-Generator: Grenzen und Meldungen",
+      "keywords": [
+        "zip",
+        "zip-archiv",
+        "zip-datei",
+        "entpacken",
+        "archiv",
+        "wird entpackt",
+        "kein lesbares zip",
+        "zu groß zum entpacken",
+        "verschlüsselt",
+        "beschädigt",
+        "passwort",
+        "2 gb",
+        "5000 dateien",
+        "übersprungen"
+      ],
+      "public_url": "https://kodinitools.com/playlist_generator/app",
+      "content": "ZIP-Archive werden direkt in Ihrem Browser entpackt, nichts wird hochgeladen. Übernommen werden nur die MP3-, WAV- und FLAC-Dateien darin, mit ihren Ordnerpfaden (wichtig für „Relativer Pfad“). Mehrere Archive werden nacheinander entpackt.\nGrenzen: höchstens 2 GB Audio und 5000 Dateien je Archiv, eine einzelne Datei darin höchstens 1 GB.\nMeldungen und was hilft:\n- „… ist zu groß zum Entpacken im Browser (höchstens 2 GB Audio und 5000 Dateien).“: Teilen Sie das Archiv auf oder entpacken Sie es selbst und nutzen Sie „Ordner hinzufügen“.\n- „… ist kein lesbares ZIP-Archiv.“: Die Datei ist beschädigt oder kein ZIP. Laden Sie sie neu herunter oder entpacken Sie sie mit Ihrem System.\n- „In … wurden keine MP3-, WAV- oder FLAC-Dateien gefunden.“: Das Archiv enthält keine passenden Audiodateien.\n- „… Dateien aus … übersprungen: nur MP3, WAV und FLAC werden übernommen.“: Andere Dateien im Archiv werden ignoriert.\n- „… Audiodateien aus … übersprungen: verschlüsselt, beschädigt oder zu groß.“: Passwortgeschützte ZIPs werden nicht unterstützt. Entpacken Sie das Archiv selbst und fügen Sie den Ordner hinzu.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/composables/useFileImport.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/utils/zipArchive.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "playlist-generator.fehler.zip-archive.en",
+      "tool_id": "playlist-generator",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "ZIP archives in the Audio Playlist Generator: limits and messages",
+      "keywords": [
+        "zip",
+        "zip archive",
+        "zip file",
+        "extract",
+        "unzip",
+        "archive",
+        "extracting",
+        "not a readable zip",
+        "too large to extract",
+        "encrypted",
+        "damaged",
+        "password",
+        "2 gb",
+        "5000 files",
+        "skipped"
+      ],
+      "public_url": "https://kodinitools.com/playlist_generator/app?lang=en",
+      "content": "ZIP archives are extracted directly in your browser; nothing is uploaded. Only the MP3, WAV and FLAC files inside are added, with their folder paths (important for “Relative path”). Several archives are extracted one after another.\nLimits: at most 2 GB of audio and 5000 files per archive, a single file inside at most 1 GB.\nMessages and what helps:\n- “… is too large to extract in the browser (at most 2 GB of audio and 5000 files).”: split the archive or extract it yourself and use “Add Folder”.\n- “… is not a readable ZIP archive.”: the file is damaged or not a ZIP. Download it again or extract it with your system.\n- “No MP3, WAV or FLAC files found in …”: the archive contains no suitable audio files.\n- “… files from … skipped: only MP3, WAV and FLAC are added.”: other files in the archive are ignored.\n- “… audio files from … skipped: encrypted, damaged or too large.”: password-protected ZIPs are not supported. Extract the archive yourself and add the folder.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/composables/useFileImport.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/utils/zipArchive.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "playlist-generator.bedienung.dateiliste.de",
+      "tool_id": "playlist-generator",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Dateiliste bearbeiten: Häkchen, Titel entfernen, verschieben, Liste leeren, Laufzeiten",
+      "keywords": [
+        "dateiliste",
+        "trackliste",
+        "häkchen",
+        "abwählen",
+        "auswählen",
+        "alle auswählen",
+        "titel ausschließen",
+        "nicht aufnehmen",
+        "titel entfernen",
+        "track löschen",
+        "entfernen",
+        "liste leeren",
+        "alles löschen",
+        "verschieben",
+        "reihenfolge ändern",
+        "ziehen",
+        "griff",
+        "alt pfeiltaste",
+        "laufzeit",
+        "dauer",
+        "gesamtdauer",
+        "ungefähr",
+        "geschätzt",
+        "interpret",
+        "tags",
+        "metadaten",
+        "id3"
+      ],
+      "public_url": "https://kodinitools.com/playlist_generator/app",
+      "content": "In der Dateiliste legen Sie fest, welche Titel in welcher Reihenfolge in die Wiedergabeliste kommen.\n- Häkchen „In Wiedergabeliste aufnehmen“: Nur angehakte Titel landen in der Datei. Mit „Alle auswählen“ setzen oder entfernen Sie alle Häkchen auf einmal. Abgewählte Titel bleiben in der Liste.\n- Entfernen: Das Papierkorb-Symbol in der Zeile oder die Entf-Taste nimmt den Titel aus der Liste. In der Meldung können Sie es mit „Rückgängig“ zurücknehmen.\n- „Liste leeren“: entfernt alle Titel, ebenfalls mit „Rückgängig“.\n- Verschieben: Ziehen Sie den Titel am Griff links an eine neue Position oder drücken Sie Alt+Pfeil hoch/runter. Die Reihenfolge springt dann auf „Manuell“.\n- Anklicken markiert einen Titel, ein Doppelklick, Enter oder der Play-Knopf in der Zeile spielt ihn im Vorschau-Player ab.\nZu jedem Titel stehen Dateigröße und Laufzeit, oben Anzahl und Gesamtdauer. Die Laufzeiten liest der Generator aus den Dateien. Solange eine Laufzeit fehlt, wird sie aus der Dateigröße geschätzt und die Gesamtdauer mit „≈“ markiert. Sind Interpret und Titel in der Datei hinterlegt (ID3 bei MP3, Vorbis-Kommentar bei FLAC, INFO bei WAV), erscheinen sie neben dem Dateinamen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/components/ui/UiFileList.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/components/PlaylistConfig.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/views/AppPage.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/composables/useDurations.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/utils/audioTags.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/components/ui/fileListFormat.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "playlist-generator.bedienung.dateiliste.en",
+      "tool_id": "playlist-generator",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Edit the file list: checkboxes, remove tracks, move, clear list, durations",
+      "keywords": [
+        "file list",
+        "track list",
+        "checkbox",
+        "uncheck",
+        "select",
+        "select all",
+        "exclude track",
+        "leave out",
+        "remove track",
+        "delete track",
+        "remove",
+        "clear list",
+        "delete all",
+        "move",
+        "change order",
+        "drag",
+        "handle",
+        "alt arrow",
+        "duration",
+        "length",
+        "total duration",
+        "approximate",
+        "estimated",
+        "artist",
+        "tags",
+        "metadata",
+        "id3"
+      ],
+      "public_url": "https://kodinitools.com/playlist_generator/app?lang=en",
+      "content": "In the file list you decide which tracks go into the playlist and in which order.\n- Checkbox “Include in playlist”: only checked tracks end up in the file. “Select all” sets or clears all checkboxes at once. Unchecked tracks stay in the list.\n- Remove: the bin icon in the row or the Delete key takes the track out of the list. You can take this back with “Undo” in the message.\n- “Clear List”: removes all tracks, also with “Undo”.\n- Move: drag the track by the handle on the left to a new position or press Alt+Arrow up/down. The order then switches to “Manual”.\n- Clicking marks a track; a double-click, Enter or the play button in the row plays it in the preview player.\nEach track shows its file size and duration, and the top shows the number of tracks and the total duration. The generator reads durations from the files. While a duration is missing, it is estimated from the file size and the total is marked with “≈”. If artist and title are stored in the file (ID3 for MP3, Vorbis comment for FLAC, INFO for WAV), they appear next to the file name.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/components/ui/UiFileList.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/components/PlaylistConfig.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/views/AppPage.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/composables/useDurations.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/utils/audioTags.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/components/ui/fileListFormat.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "playlist-generator.bedienung.sortierung.de",
+      "tool_id": "playlist-generator",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Abspielreihenfolge festlegen: alphabetisch, nach Datum, Interpret, zufällig oder manuell",
+      "keywords": [
+        "sortieren",
+        "sortierung",
+        "reihenfolge",
+        "abspielreihenfolge",
+        "alphabetisch",
+        "nach datum",
+        "änderungsdatum",
+        "interpret",
+        "nach interpret",
+        "album",
+        "titelnummer",
+        "zufällig",
+        "mischen",
+        "shuffle",
+        "manuell",
+        "von hand",
+        "neu mischen"
+      ],
+      "public_url": "https://kodinitools.com/playlist_generator/app",
+      "content": "Die Reihenfolge wählen Sie über der Dateiliste unter „Abspielreihenfolge festlegen“:\n- „Alphabetisch“ (Standard): nach Dateiname.\n- „Nach Datum“: nach dem Änderungsdatum der Datei, älteste zuerst.\n- „Interpret“: nach Interpret, dann Album, CD- und Titelnummer und Titel aus den Metadaten der Dateien. Dateien ohne diese Angaben kommen ans Ende, sortiert nach Dateiname.\n- „Zufällig“: mischt die Liste. Zum erneuten Mischen wählen Sie kurz eine andere Reihenfolge und dann wieder „Zufällig“.\n- „Manuell“: behält Ihre Reihenfolge. Sobald Sie einen Titel verschieben, springt die Auswahl automatisch auf „Manuell“.\nNeu hinzugefügte Dateien werden nach der aktiven Reihenfolge einsortiert. Jede Änderung lässt sich mit „Rückgängig“ (Strg+Z) zurücknehmen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/components/PlaylistConfig.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/stores/playlist.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/utils/audioTags.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "playlist-generator.bedienung.sortierung.en",
+      "tool_id": "playlist-generator",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Set the playback order: alphabetical, by date, artist, random or manual",
+      "keywords": [
+        "sort",
+        "sorting",
+        "order",
+        "playback order",
+        "alphabetical",
+        "by date",
+        "modified date",
+        "artist",
+        "by artist",
+        "album",
+        "track number",
+        "random",
+        "shuffle",
+        "mix",
+        "manual",
+        "by hand",
+        "reshuffle"
+      ],
+      "public_url": "https://kodinitools.com/playlist_generator/app?lang=en",
+      "content": "Choose the order above the file list under “Set playback order”:\n- “Alphabetical” (default): by file name.\n- “By Date”: by the file’s modification date, oldest first.\n- “Artist”: by artist, then album, disc and track number and title from the files’ metadata. Files without this information go to the end, sorted by file name.\n- “Random”: shuffles the list. To shuffle again, briefly choose another order and then “Random” again.\n- “Manual”: keeps your order. As soon as you move a track, the selection switches to “Manual” automatically.\nNewly added files are placed according to the active order. Every change can be taken back with “Undo” (Ctrl+Z).",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/components/PlaylistConfig.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/stores/playlist.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/utils/audioTags.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "playlist-generator.bedienung.ziel-laenge.de",
+      "tool_id": "playlist-generator",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Wiedergabeliste auf eine Ziel-Länge in Minuten kürzen",
+      "keywords": [
+        "ziellänge",
+        "minuten",
+        "eine stunde",
+        "60 minuten",
+        "höchstens minuten",
+        "spielzeit begrenzen",
+        "auswahl anpassen",
+        "titel wählen",
+        "der reihe nach",
+        "zufällig auswählen",
+        "playlist kürzen",
+        "kein titel ist kurz genug"
+      ],
+      "public_url": "https://kodinitools.com/playlist_generator/app",
+      "content": "Mit „Ziel-Länge in Minuten“ unter der Dateiliste lassen Sie die Häkchen automatisch so setzen, dass die Auswahl höchstens so lang ist. Das Feld erscheint, sobald die Liste Titel enthält.\n1. Tragen Sie eine ganze Zahl von 1 bis 1440 ein (Standard: 60).\n2. Wählen Sie bei „Titel wählen“: „Der Reihe nach“ nimmt Titel von oben, bis der nächste nicht mehr passt. „Zufällig“ prüft die Titel in zufälliger Reihenfolge und überspringt zu lange, damit die Zeit möglichst gut gefüllt wird.\n3. Klicken Sie auf „Auswahl anpassen“.\nDie übrigen Titel bleiben in der Liste, nur ohne Häkchen. Die Reihenfolge ändert sich nicht. Fehlt bei einem Titel die gelesene Laufzeit, rechnet der Generator mit einem Schätzwert.\nMeldungen: „Bitte eine ganze Zahl von 1 bis 1440 eingeben.“ bei ungültiger Eingabe, „Kein Titel ist kurz genug für diese Länge.“ wenn schon der erste passende Titel zu lang ist. Mit „Rückgängig“ holen Sie die vorige Auswahl zurück.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/components/playlist-config/PlaylistTargetLength.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/utils/targetLength.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/stores/playlist.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "playlist-generator.bedienung.ziel-laenge.en",
+      "tool_id": "playlist-generator",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Trim a playlist to a target length in minutes",
+      "keywords": [
+        "target length",
+        "minutes",
+        "limit length",
+        "one hour",
+        "60 minutes",
+        "maximum length",
+        "total length",
+        "adjust selection",
+        "pick tracks",
+        "in order",
+        "random selection",
+        "shorten playlist",
+        "no track is short enough"
+      ],
+      "public_url": "https://kodinitools.com/playlist_generator/app?lang=en",
+      "content": "With “Target length in minutes” below the file list, the checkboxes are set automatically so that the selection is at most that long. The field appears as soon as there are files in the list.\n1. Enter a whole number from 1 to 1440 (default: 60).\n2. Under “Pick tracks”, choose: “In order” takes tracks from the top until the next one no longer fits. “Random” checks the tracks in random order and skips ones that are too long, so the time is filled as well as possible.\n3. Click “Adjust selection”.\nThe other tracks stay in the list, just unchecked. The order does not change. For tracks without a read duration, the duration is estimated from the file size.\nMessages: “Please enter a whole number from 1 to 1440.” for invalid input, “No track is short enough for this length.” when even the first suitable track is too long. “Undo” brings back the previous selection.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/components/playlist-config/PlaylistTargetLength.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/utils/targetLength.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/stores/playlist.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "playlist-generator.bedienung.playlist-oeffnen.de",
+      "tool_id": "playlist-generator",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Vorhandene Wiedergabeliste (M3U, PLS, XSPF) öffnen und weiterbearbeiten",
+      "keywords": [
+        "playlist öffnen",
+        "wiedergabeliste öffnen",
+        "vorhandene playlist",
+        "bestehende playlist",
+        "m3u öffnen",
+        "pls öffnen",
+        "xspf öffnen",
+        "importieren",
+        "playlist bearbeiten",
+        "reihenfolge übernehmen",
+        "titel gefunden",
+        "keiner der titel",
+        "umwandeln",
+        "m3u in xspf"
+      ],
+      "public_url": "https://kodinitools.com/playlist_generator/app",
+      "content": "Eine vorhandene Wiedergabeliste können Sie öffnen, um ihre Reihenfolge zu übernehmen und sie zum Beispiel zu ergänzen oder in ein anderes Format zu speichern. Die Liste enthält nur Verweise, deshalb brauchen Sie die Audiodateien dazu.\n1. Fügen Sie zuerst die Audiodateien hinzu, etwa mit „Ordner hinzufügen“.\n2. Klicken Sie über der Dateiliste auf „Playlist öffnen“ und wählen Sie eine M3U-, M3U8-, PLS- oder XSPF-Datei. Sie können die Liste auch zusammen mit den Audiodateien auswählen oder hineinziehen.\nZugeordnet wird über den Dateinamen. Gefundene Titel kommen in der Reihenfolge der Liste nach oben und sind angehakt, alle anderen stehen darunter ohne Häkchen. Name und Format der geöffneten Liste werden übernommen, die Reihenfolge steht auf „Manuell“.\nMeldungen: „… geöffnet: 8 von 10 Titeln gefunden.“; „Keiner der … Titel aus … ist in der Liste. Fügen Sie zuerst die Audiodateien hinzu.“; „In … wurden keine Titel gefunden.“ (leere oder unlesbare Liste). Listen aus älteren Programmen, die nicht in UTF-8 gespeichert sind, werden als Windows-1252 gelesen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/components/PlaylistConfig.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/composables/useFileImport.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/utils/playlistImport.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/stores/playlist.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "playlist-generator.bedienung.playlist-oeffnen.en",
+      "tool_id": "playlist-generator",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Open an existing playlist (M3U, PLS, XSPF) and keep editing",
+      "keywords": [
+        "open playlist",
+        "existing playlist",
+        "load playlist",
+        "open m3u",
+        "open pls",
+        "open xspf",
+        "import playlist",
+        "edit playlist",
+        "keep order",
+        "tracks found",
+        "none of the tracks",
+        "convert",
+        "m3u to xspf"
+      ],
+      "public_url": "https://kodinitools.com/playlist_generator/app?lang=en",
+      "content": "You can open an existing playlist to take over its order and, for example, add to it or save it in another format. The list only contains references, so you need the audio files for this.\n1. First add the audio files, for example with “Add Folder”.\n2. Click “Open playlist” above the file list and choose an M3U, M3U8, PLS or XSPF file. You can also select or drop the list together with the audio files.\nTracks are matched by file name. Tracks that are found move to the top in the list’s order and are checked; all others stay below, unchecked. The name and format of the opened list are taken over and the order is set to “Manual”.\nMessages: “Opened …: 8 of 10 tracks found.”; “None of the … tracks from … are in the list. Add the audio files first.”; “No tracks found in ….” (empty or unreadable list). Lists from older programs that are not saved in UTF-8 are read as Windows-1252.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/components/PlaylistConfig.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/composables/useFileImport.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/utils/playlistImport.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/stores/playlist.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "playlist-generator.bedienung.name-entwuerfe.de",
+      "tool_id": "playlist-generator",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Wiedergabeliste benennen und als Entwurf speichern, laden oder löschen",
+      "keywords": [
+        "name",
+        "benennen",
+        "dateiname",
+        "umbenennen",
+        "meine_wiedergabeliste",
+        "entwurf",
+        "entwürfe",
+        "als entwurf speichern",
+        "entwurf laden",
+        "entwurf löschen",
+        "später weitermachen",
+        "mehrere playlists",
+        "zwischenspeichern",
+        "merken"
+      ],
+      "public_url": "https://kodinitools.com/playlist_generator/app",
+      "content": "Name: Im Feld „Wiedergabeliste benennen“ steht anfangs „meine_wiedergabeliste“. Der Name wird zum Dateinamen beim Speichern (zum Beispiel „party.m3u“). In XSPF, CUE, Markdown und BBCode steht er zusätzlich als Titel in der Datei.\nEntwürfe: Mit dem Knopf „Entwürfe“ neben dem Namen sichern Sie mehrere Wiedergabelisten, um später daran weiterzuarbeiten.\n- „„Name“ als Entwurf speichern“ legt die aktuelle Liste mit allen Dateien, Häkchen und Einstellungen ab. Ein Entwurf mit gleichem Namen wird ersetzt.\n- „Laden“ ersetzt die aktuelle Liste durch den Entwurf. Das lässt sich mit „Rückgängig“ zurücknehmen.\n- „Löschen“ und dann „Wirklich löschen?“ entfernt einen Entwurf.\nEntwürfe liegen nur in diesem Browser auf Ihrem Gerät, samt Kopien der Audiodateien. Sie gehen verloren, wenn Sie die Websitedaten löschen, und erscheinen nicht in anderen Browsern oder Geräten. Meldet die App „Der Entwurf konnte nicht gespeichert oder geladen werden.“, ist der Browser-Speicher oft voll oder gesperrt, etwa im privaten Fenster.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/components/playlist-config/PlaylistNameRow.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/components/DraftsDialog.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/utils/draftRepository.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/stores/playlist.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "playlist-generator.bedienung.name-entwuerfe.en",
+      "tool_id": "playlist-generator",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Name a playlist and save, load or delete it as a draft",
+      "keywords": [
+        "name",
+        "playlist name",
+        "file name",
+        "rename",
+        "meine_wiedergabeliste",
+        "draft",
+        "drafts",
+        "save as draft",
+        "load draft",
+        "delete draft",
+        "continue later",
+        "several playlists",
+        "save for later",
+        "keep"
+      ],
+      "public_url": "https://kodinitools.com/playlist_generator/app?lang=en",
+      "content": "Name: the field “Name playlist” starts with “meine_wiedergabeliste”. The name becomes the file name when saving (for example “party.m3u”). In XSPF, CUE, Markdown and BBCode it also appears as the title inside the file.\nDrafts: with the “Drafts” button next to the name you can keep several playlists to continue working on later.\n- “Save “name” as draft” stores the current list with all files, checkboxes and settings. A draft with the same name is replaced.\n- “Load” replaces the current list with the draft. This can be taken back with “Undo”.\n- “Delete” followed by “Really delete?” removes a draft.\nDrafts are stored only in this browser on your device, including copies of the audio files. They are lost if you clear the site data and do not appear in other browsers or devices. If the app says “The draft could not be saved or loaded.”, the browser storage is often full or blocked, for example in a private window.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/components/playlist-config/PlaylistNameRow.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/components/DraftsDialog.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/utils/draftRepository.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/stores/playlist.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "playlist-generator.technik.arbeitsstand.de",
+      "tool_id": "playlist-generator",
+      "lang": "de",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Bleibt meine Liste nach dem Neuladen erhalten?",
+      "keywords": [
+        "neu laden",
+        "reload",
+        "seite aktualisieren",
+        "f5",
+        "browser geschlossen",
+        "liste noch da",
+        "liste weg",
+        "wiederherstellen",
+        "automatisch gespeichert",
+        "arbeitsstand",
+        "verloren",
+        "alte liste",
+        "liste zurücksetzen"
+      ],
+      "public_url": "https://kodinitools.com/playlist_generator/app",
+      "content": "Ja. Der Wiedergabelisten-Generator merkt sich die aktuelle Liste automatisch in Ihrem Browser: Dateien, Reihenfolge, Häkchen, Name, Format und Pfad-Einstellungen. Nach dem Neuladen oder einem neuen Besuch im selben Browser ist alles wieder da.\nDie Daten bleiben auf Ihrem Gerät und werden nicht hochgeladen. Sie gelten nur für diesen Browser; ein privates Fenster vergisst sie beim Schließen.\nNeu anfangen: Klicken Sie auf „Liste leeren“. Dann wird auch der gespeicherte Stand entfernt. Möchten Sie mehrere Listen behalten, speichern Sie sie unter „Entwürfe“.\nDer Verlauf für „Rückgängig“ beginnt nach dem Neuladen von vorn.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/stores/playlist.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/utils/playlistPersistence.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "playlist-generator.technik.arbeitsstand.en",
+      "tool_id": "playlist-generator",
+      "lang": "en",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Is my list kept after reloading the page?",
+      "keywords": [
+        "reload",
+        "refresh page",
+        "f5",
+        "browser closed",
+        "list still there",
+        "list gone",
+        "restore",
+        "saved automatically",
+        "work in progress",
+        "lost",
+        "old list",
+        "reset list"
+      ],
+      "public_url": "https://kodinitools.com/playlist_generator/app?lang=en",
+      "content": "Yes. The Audio Playlist Generator automatically remembers the current list in your browser: files, order, checkboxes, name, format and path settings. After reloading or a new visit in the same browser, everything is back.\nThe data stays on your device and is not uploaded. It only applies to this browser; a private window forgets it when closed.\nStart over: click “Clear List”. This also removes the stored state. To keep several lists, save them under “Drafts”.\nThe “Undo” history starts again after reloading.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/stores/playlist.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/utils/playlistPersistence.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "playlist-generator.technik.formate-inhalt.de",
+      "tool_id": "playlist-generator",
+      "lang": "de",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Was steht in M3U, M3U8, PLS, XSPF, CUE, CSV, JSON und TXT?",
+      "keywords": [
+        "format wählen",
+        "vorschau-format",
+        "welches format",
+        "m3u",
+        "m3u8",
+        "utf-8",
+        "umlaute",
+        "pls",
+        "xspf",
+        "cue",
+        "cue-sheet",
+        "csv",
+        "excel",
+        "json",
+        "txt",
+        "extinf",
+        "metadaten",
+        "titel und interpret",
+        "laufzeit in der playlist",
+        "unterschied m3u m3u8"
+      ],
+      "public_url": "https://kodinitools.com/playlist_generator/app",
+      "content": "Das Format wählen Sie rechts unter „Vorschau & Speichern“ im Feld „Vorschau-Format“ (Standard: M3U). Die Vorschau zeigt sofort den Dateiinhalt mit Zeilennummern. In jedem Format stehen nur die angehakten Titel in der Reihenfolge der Liste.\n- M3U und M3U8: Kopfzeile #EXTM3U, je Titel eine #EXTINF-Zeile mit Laufzeit in Sekunden und „Interpret - Titel“ (sonst Dateiname), darunter der Pfad. Der Inhalt ist gleich; die Endung .m3u8 sagt Playern, dass der Text UTF-8 ist. Bei Umlauten oder Sonderzeichen ist M3U8 die sicherere Wahl.\n- PLS: je Titel File, Title und Length, dazu NumberOfEntries und Version=2.\n- XSPF: XML mit Ort (als URI kodiert), Titel, Interpret, Album, Titelnummer und Dauer in Millisekunden, soweit bekannt; dazu der Name der Liste.\n- CUE: Cue-Sheet mit TITLE, je Titel FILE, TRACK, TITLE und, falls bekannt, PERFORMER.\n- CSV: Tabelle mit Dateiname, Pfad, Titel, Größe in Bytes, Dauer in Sekunden, Interpret, Album und Titelnummer, zum Öffnen in Excel oder Google Sheets.\n- JSON: dieselben Angaben als Liste für eigene Programme und Webseiten.\n- TXT: nur die Pfade, ein Titel pro Zeile.\nUnbekannte Laufzeiten stehen in M3U und PLS als -1, in CSV und JSON leer. Die Audiodateien selbst werden nie verändert.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/utils/playlistFormats.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/components/PlaylistPreview.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/stores/playlist.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "playlist-generator.technik.formate-inhalt.en",
+      "tool_id": "playlist-generator",
+      "lang": "en",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "What is in M3U, M3U8, PLS, XSPF, CUE, CSV, JSON and TXT?",
+      "keywords": [
+        "choose format",
+        "preview format",
+        "which format",
+        "m3u",
+        "m3u8",
+        "utf-8",
+        "accents",
+        "special characters",
+        "pls",
+        "xspf",
+        "cue",
+        "cue sheet",
+        "csv",
+        "excel",
+        "json",
+        "txt",
+        "extinf",
+        "metadata",
+        "title and artist",
+        "duration in playlist",
+        "difference m3u m3u8"
+      ],
+      "public_url": "https://kodinitools.com/playlist_generator/app?lang=en",
+      "content": "Choose the format on the right under “Preview & Save” in the “Preview Format” field (default: M3U). The preview immediately shows the file content with line numbers. Every format contains only the checked tracks, in the order of the list.\n- M3U and M3U8: header #EXTM3U, for each track an #EXTINF line with the duration in seconds and “Artist - Title” (otherwise the file name), followed by the path. The content is the same; the .m3u8 extension tells players that the text is UTF-8. With accents or special characters, M3U8 is the safer choice.\n- PLS: File, Title and Length for each track, plus NumberOfEntries and Version=2.\n- XSPF: XML with location (encoded as a URI), title, artist, album, track number and duration in milliseconds where known, plus the list name.\n- CUE: cue sheet with TITLE, and FILE, TRACK, TITLE and, if known, PERFORMER for each track.\n- CSV: table with file name, path, title, size in bytes, duration in seconds, artist, album and track number, to open in Excel or Google Sheets.\n- JSON: the same information as a list for your own programs and websites.\n- TXT: only the paths, one track per line.\nUnknown durations appear as -1 in M3U and PLS and empty in CSV and JSON. The audio files themselves are never changed.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/utils/playlistFormats.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/components/PlaylistPreview.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/stores/playlist.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "playlist-generator.bedienung.formate-posten.de",
+      "tool_id": "playlist-generator",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Tracklist für YouTube-Kapitel, Discord, Reddit oder Foren erstellen",
+      "keywords": [
+        "youtube",
+        "youtube-kapitel",
+        "kapitel",
+        "zeitstempel",
+        "timestamps",
+        "videobeschreibung",
+        "mix",
+        "dj-mix",
+        "tracklist",
+        "discord",
+        "reddit",
+        "github",
+        "markdown",
+        "bbcode",
+        "forum",
+        "phpbb",
+        "steam",
+        "posten",
+        "trackliste teilen"
+      ],
+      "public_url": "https://kodinitools.com/playlist_generator/app",
+      "content": "Für Beschreibungen und Beiträge gibt es im Feld „Vorschau-Format“ drei Textformate:\n- „YouTube-Kapitel“: je Titel eine Zeile mit Startzeit, beginnend bei 00:00, zum Beispiel „03:04 Interpret - Titel“, ab einer Stunde „1:02:09“. Fügen Sie die Zeilen in die Beschreibung Ihres Mix-Videos ein. YouTube erkennt Kapitel nur ab drei Einträgen von je mindestens 10 Sekunden; das prüft der Generator nicht.\n- „Markdown (Discord, Reddit)“: fetter Listenname mit Gesamtdauer, darunter eine nummerierte Liste mit Laufzeiten.\n- „BBCode (Foren)“: dasselbe mit [b] und [list=1] für phpBB, vBulletin, XenForo oder Steam.\nDie Startzeiten und Laufzeiten stammen aus den Dateien. Fehlt eine Laufzeit, wird sie aus der Dateigröße geschätzt; in Markdown und BBCode steht dann „≈“ davor. Prüfen Sie die Zeiten, wenn Ihr Mix Überblendungen hat.\nÜbernehmen Sie den Text mit „Kopieren“. „Speichern“ legt YouTube-Kapitel und BBCode als .txt und Markdown als .md ab. Pfad-Einstellungen gibt es bei diesen Formaten nicht.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/utils/playlistFormats.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/components/PlaylistPreview.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "playlist-generator.bedienung.formate-posten.en",
+      "tool_id": "playlist-generator",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Create a track list for YouTube chapters, Discord, Reddit or forums",
+      "keywords": [
+        "youtube",
+        "youtube chapters",
+        "chapters",
+        "timestamps",
+        "video description",
+        "mix",
+        "dj mix",
+        "tracklist",
+        "discord",
+        "reddit",
+        "github",
+        "markdown",
+        "bbcode",
+        "forum",
+        "phpbb",
+        "steam",
+        "post",
+        "share track list"
+      ],
+      "public_url": "https://kodinitools.com/playlist_generator/app?lang=en",
+      "content": "For descriptions and posts, the “Preview Format” field offers three text formats:\n- “YouTube chapters”: one line per track with its start time, beginning at 00:00, for example “03:04 Artist - Title”, from one hour on “1:02:09”. Paste the lines into the description of your mix video. YouTube only recognises chapters with at least three entries of at least 10 seconds each; the generator does not check this.\n- “Markdown (Discord, Reddit)”: bold list name with total duration, followed by a numbered list with durations.\n- “BBCode (forums)”: the same with [b] and [list=1] for phpBB, vBulletin, XenForo or Steam.\nStart times and durations come from the files. If a duration is missing, it is estimated from the file size; Markdown and BBCode then show “≈” in front. Check the times if your mix has crossfades.\nTake the text with “Copy”. “Save As...” stores YouTube chapters and BBCode as .txt and Markdown as .md. These formats have no path settings.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/utils/playlistFormats.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/components/PlaylistPreview.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "playlist-generator.bedienung.pfade.de",
+      "tool_id": "playlist-generator",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Pfade in der Wiedergabeliste: Dateiname, relativer Pfad, Basis-Pfad oder URL",
+      "keywords": [
+        "pfad",
+        "pfade",
+        "pfade in der wiedergabeliste",
+        "dateiname",
+        "relativer pfad",
+        "unterordner",
+        "basis-pfad",
+        "absoluter pfad",
+        "laufwerk",
+        "url",
+        "webserver",
+        "netzlaufwerk",
+        "nas",
+        "speicherort",
+        "ordnerstruktur",
+        "pfad ändern"
+      ],
+      "public_url": "https://kodinitools.com/playlist_generator/app",
+      "content": "Wie die Liste auf die Audiodateien verweist, stellen Sie rechts unter „Pfade in der Wiedergabeliste“ ein (nicht bei YouTube-Kapiteln, Markdown und BBCode).\n- „Dateiname“ (Standard): nur der Dateiname, etwa „song.mp3“. Speichern Sie die Liste im selben Ordner wie die Audiodateien.\n- „Relativer Pfad“: Pfad ab dem gemeinsamen Ordner aller Titel, etwa „CD1/01 Intro.mp3“. Sinnvoll, wenn Sie einen Ordner mit Unterordnern hinzugefügt haben. Speichern Sie die Liste in diesem gemeinsamen Ordner. Einzeln gewählte Dateien haben keine Ordnerangabe; dann bleibt es beim Dateinamen.\n- „Basis-Pfad oder URL (optional)“: wird jedem Eintrag vorangestellt, zum Beispiel „D:\\Musik\\“ für einen festen Ordner unter Windows, ein Ordner unter macOS oder Linux oder die Adresse eines Webservers. Bei einer URL werden Leerzeichen und Sonderzeichen kodiert. Mit Basis-Pfad können Sie die Liste an beliebiger Stelle speichern.\nDer Browser kennt den echten Speicherort Ihrer Dateien nicht. Den Basis-Pfad müssen Sie deshalb selbst eintragen. In XSPF werden Pfade als URI geschrieben, Laufwerkspfade als file:///.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/components/PlaylistPreview.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/utils/trackPath.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/utils/playlistFormats.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "playlist-generator.bedienung.pfade.en",
+      "tool_id": "playlist-generator",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Paths in the playlist: file name, relative path, base path or URL",
+      "keywords": [
+        "path",
+        "paths",
+        "paths in the playlist",
+        "file name",
+        "relative path",
+        "subfolder",
+        "base path",
+        "absolute path",
+        "drive",
+        "url",
+        "web server",
+        "network drive",
+        "nas",
+        "location",
+        "folder structure",
+        "change path"
+      ],
+      "public_url": "https://kodinitools.com/playlist_generator/app?lang=en",
+      "content": "How the list refers to the audio files is set on the right under “Paths in the playlist” (not for YouTube chapters, Markdown and BBCode).\n- “File name” (default): only the file name, such as “song.mp3”. Save the list in the same folder as the audio files.\n- “Relative path”: the path from the common folder of all tracks, such as “CD1/01 Intro.mp3”. Useful if you added a folder with subfolders. Save the list in that common folder. Individually selected files have no folder information; they keep the file name.\n- “Base path or URL (optional)”: put in front of every entry, for example “D:\\Music\\” for a fixed folder on Windows, a folder on macOS or Linux or the address of a web server. For a URL, spaces and special characters are encoded. With a base path you can save the list anywhere.\nThe browser does not know where your files are really stored, so you have to enter the base path yourself. In XSPF, paths are written as URIs, drive paths as file:///.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/components/PlaylistPreview.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/utils/trackPath.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/utils/playlistFormats.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "playlist-generator.bedienung.speichern-kopieren-teilen.de",
+      "tool_id": "playlist-generator",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Wiedergabeliste speichern, kopieren oder teilen",
+      "keywords": [
+        "speichern",
+        "speichern unter",
+        "herunterladen",
+        "download",
+        "datei speichern",
+        "strg+s",
+        "kopieren",
+        "strg+c",
+        "zwischenablage",
+        "teilen",
+        "senden",
+        "whatsapp",
+        "per mail",
+        "handy",
+        "firefox",
+        "safari",
+        "chrome",
+        "edge",
+        "speicherdialog"
+      ],
+      "public_url": "https://kodinitools.com/playlist_generator/app",
+      "content": "Die Knöpfe stehen rechts unter der Vorschau.\n- „Speichern“ (Strg+S, ⌘+S): öffnet den Speicherdialog Ihres Systems mit dem Namen der Liste und der passenden Endung. Wählen Sie dort den Ordner, für M3U und XSPF am besten den Ordner Ihrer Musik. Das funktioniert in Chrome und Edge am Computer und in der Windows-App. In Firefox, Safari und den meisten Handy-Browsern fehlt dieser Dialog; dort erscheint „Fehler: Die Datei konnte nicht gespeichert werden.“.\n- „Kopieren“ (Strg+C, ⌘+C, wenn kein Text markiert ist): legt den Inhalt in die Zwischenablage. Das klappt in allen Browsern. Fügen Sie den Text in einen Texteditor ein und speichern Sie ihn mit der richtigen Endung, etwa „.m3u“.\n- „Teilen“: erscheint nur, wo der Browser Teilen unterstützt, vor allem am Handy. TXT, CSV, YouTube-Kapitel und BBCode werden als Datei geteilt, die anderen Formate als Text. Klappt das nicht, landet die Liste in der Zwischenablage.\nOhne Titel mit Häkchen meldet die App „Bitte erstellen Sie zuerst eine Wiedergabeliste.“.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/components/PlaylistPreview.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/stores/playlist.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/views/AppPage.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/composables/useAppShortcuts.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "playlist-generator.bedienung.speichern-kopieren-teilen.en",
+      "tool_id": "playlist-generator",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Save, copy or share the playlist",
+      "keywords": [
+        "save",
+        "save as",
+        "download",
+        "save file",
+        "ctrl+s",
+        "copy",
+        "ctrl+c",
+        "clipboard",
+        "share",
+        "send",
+        "whatsapp",
+        "email",
+        "phone",
+        "firefox",
+        "safari",
+        "chrome",
+        "edge",
+        "save dialog"
+      ],
+      "public_url": "https://kodinitools.com/playlist_generator/app?lang=en",
+      "content": "The buttons are on the right below the preview.\n- “Save As...” (Ctrl+S, ⌘+S): opens your system’s save dialog with the list name and the matching extension. Choose the folder there, for M3U and XSPF ideally your music folder. This works in Chrome and Edge on a computer and in the Windows app. Firefox, Safari and most phone browsers lack this dialog; there you see “Error: The file could not be saved.”.\n- “Copy” (Ctrl+C, ⌘+C when no text is selected): puts the content on the clipboard. This works in all browsers. Paste the text into a text editor and save it with the right extension, such as “.m3u”.\n- “Share”: only appears where the browser supports sharing, mainly on phones. TXT, CSV, YouTube chapters and BBCode are shared as a file, the other formats as text. If that fails, the list is put on the clipboard.\nWithout any checked tracks the app says “Please create a playlist first.”.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/components/PlaylistPreview.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/stores/playlist.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/views/AppPage.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/composables/useAppShortcuts.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "playlist-generator.fehler.speichern-fehler.de",
+      "tool_id": "playlist-generator",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "„Fehler: Die Datei konnte nicht gespeichert werden.“ – was tun?",
+      "keywords": [
+        "fehler beim speichern",
+        "kann nicht speichern",
+        "speichern geht nicht",
+        "speichern funktioniert nicht",
+        "datei konnte nicht gespeichert werden",
+        "speichern fehlgeschlagen",
+        "nichts passiert",
+        "firefox",
+        "safari",
+        "iphone",
+        "android",
+        "kopieren fehlgeschlagen",
+        "bitte erstellen sie zuerst eine wiedergabeliste"
+      ],
+      "public_url": "https://kodinitools.com/playlist_generator/app",
+      "content": "Die Meldung erscheint meist, weil Ihr Browser den Speicherdialog nicht anbietet, den „Speichern“ nutzt. Das betrifft Firefox, Safari und die meisten Handy-Browser.\nSo kommen Sie trotzdem zu Ihrer Datei:\n1. Klicken Sie auf „Kopieren“.\n2. Öffnen Sie einen Texteditor, zum Beispiel den Kodini Texteditor, und fügen Sie den Inhalt ein.\n3. Speichern Sie die Datei mit der Endung des Formats, etwa „party.m3u“, im Ordner Ihrer Musik.\nOder öffnen Sie den Generator in Chrome oder Edge am Computer bzw. nutzen Sie die Windows-App.\nWeitere Meldungen:\n- „Bitte erstellen Sie zuerst eine Wiedergabeliste.“: Es ist kein Titel angehakt oder die Liste ist leer.\n- „Kopieren fehlgeschlagen“: Der Browser hat den Zugriff auf die Zwischenablage verweigert. Klicken Sie direkt auf „Kopieren“ statt die Tastenkombination zu nutzen, oder erlauben Sie die Zwischenablage für die Seite.\nBrechen Sie den Speicherdialog ab, erscheint keine Meldung.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/stores/playlist.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/views/AppPage.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/components/PlaylistPreview.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "playlist-generator.fehler.speichern-fehler.en",
+      "tool_id": "playlist-generator",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "“Error: The file could not be saved.” – what to do?",
+      "keywords": [
+        "save error",
+        "cannot save",
+        "save does not work",
+        "saving not working",
+        "file could not be saved",
+        "save failed",
+        "nothing happens",
+        "firefox",
+        "safari",
+        "iphone",
+        "android",
+        "copy failed",
+        "please create a playlist first"
+      ],
+      "public_url": "https://kodinitools.com/playlist_generator/app?lang=en",
+      "content": "The message usually appears because your browser does not offer the save dialog that “Save As...” uses. This affects Firefox, Safari and most phone browsers.\nHow to get your file anyway:\n1. Click “Copy”.\n2. Open a text editor, for example the Kodini Text Editor, and paste the content.\n3. Save the file with the format’s extension, such as “party.m3u”, in your music folder.\nOr open the generator in Chrome or Edge on a computer, or use the Windows app.\nOther messages:\n- “Please create a playlist first.”: no track is checked or the list is empty.\n- “Copy failed”: the browser denied access to the clipboard. Click “Copy” directly instead of using the keyboard shortcut, or allow clipboard access for the site.\nIf you cancel the save dialog, no message appears.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/stores/playlist.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/views/AppPage.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/components/PlaylistPreview.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "playlist-generator.bedienung.texteditor.de",
+      "tool_id": "playlist-generator",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Wiedergabeliste im Kodini Texteditor weiterbearbeiten",
+      "keywords": [
+        "texteditor",
+        "text editor",
+        "im texteditor öffnen",
+        "nicht jetzt",
+        "playlist von hand bearbeiten",
+        "manuell bearbeiten",
+        "zeilen ändern",
+        "übergabe",
+        "weiterbearbeiten"
+      ],
+      "public_url": "https://kodinitools.com/playlist_generator/app",
+      "content": "Nach „Kopieren“ oder einem erfolgreichen „Speichern“ fragt der Generator „Im Texteditor öffnen?“.\n- „Im Texteditor öffnen“: Der Kodini Texteditor öffnet sich in einem neuen Tab und übernimmt die Wiedergabeliste als neues Dokument mit ihrem Dateinamen. Dort können Sie Zeilen von Hand ändern und speichern.\n- „Nicht jetzt“: schließt die Frage.\nDie Übergabe läuft über den Speicher Ihres Browsers, nichts wird hochgeladen. Meldet die App „Übergabe nicht möglich: Der Browser-Speicher ist nicht verfügbar.“, ist der Speicher gesperrt (etwa durch Datenschutz-Einstellungen) oder voll; kopieren Sie den Text dann selbst in den Editor.\nIn der Windows-App gibt es diese Frage nicht.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/views/AppPage.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/components/app/TextEditorHandoffDialog.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/composables/useTextEditorHandoff.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/utils/textEditorHandoff.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "playlist-generator.bedienung.texteditor.en",
+      "tool_id": "playlist-generator",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Keep editing the playlist in the Kodini Text Editor",
+      "keywords": [
+        "text editor",
+        "texteditor",
+        "open in text editor",
+        "not now",
+        "edit playlist by hand",
+        "edit manually",
+        "change lines",
+        "handoff",
+        "keep editing"
+      ],
+      "public_url": "https://kodinitools.com/playlist_generator/app?lang=en",
+      "content": "After “Copy” or a successful “Save As...”, the generator asks “Open in text editor?”.\n- “Open in text editor”: the Kodini Text Editor opens in a new tab and takes over the playlist as a new document with its file name. There you can change lines by hand and save.\n- “Not now”: closes the question.\nThe handoff uses your browser’s storage; nothing is uploaded. If the app says the handoff is not possible because browser storage is not available, the storage is blocked (for example by privacy settings) or full; then copy the text into the editor yourself.\nThe Windows app does not show this question.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/views/AppPage.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/components/app/TextEditorHandoffDialog.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/composables/useTextEditorHandoff.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/utils/textEditorHandoff.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "playlist-generator.bedienung.als-bild-teilen.de",
+      "tool_id": "playlist-generator",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Wiedergabeliste als Bild teilen (Instagram-Story, Post, WhatsApp)",
+      "keywords": [
+        "als bild teilen",
+        "bild",
+        "grafik",
+        "instagram",
+        "story",
+        "post",
+        "whatsapp",
+        "social media",
+        "png",
+        "jpg",
+        "jpeg",
+        "hintergrundbild",
+        "foto als hintergrund",
+        "schriftart",
+        "textgröße",
+        "textfarbe",
+        "akzentfarbe",
+        "deckkraft",
+        "kontrast",
+        "weitere titel",
+        "bild herunterladen"
+      ],
+      "public_url": "https://kodinitools.com/playlist_generator/app",
+      "content": "Mit „Als Bild teilen“ unter der Vorschau erzeugen Sie ein Bild der angehakten Titel mit Name, Anzahl und Gesamtdauer. Das Bild entsteht lokal in Ihrem Browser.\nEinstellungen im Fenster:\n- „Bildformat“: „Story 9:16“ (1080 × 1920 Pixel, bis 12 Titel) oder „Post 1:1“ (1080 × 1080, bis 6 Titel). Weitere Titel werden als „+ … weitere Titel“ zusammengefasst; eine kleinere Textgröße zeigt mehr.\n- „Farbschema“ „Dunkel“ oder „Hell“, „Dateityp“ PNG oder JPEG.\n- „Textfarbe“, „Hintergrund“, „Akzentfarbe“ und „Farben zurücksetzen“. Bei zu wenig Kontrast warnt ein Hinweis.\n- „Schriftart“ (Supreme, Sans, Serif, Mono) und „Textgröße“ von 80 bis 130 %.\n- „Hintergrundbild wählen…“: PNG, JPEG oder WebP bis 20 MB und 50 Megapixel, mit „Deckkraft“ (Standard 60 %).\n„Herunterladen“ speichert das Bild, „Teilen…“ (nur wo der Browser Dateien teilen kann, meist am Handy) öffnet das Teilen-Menü. Unten im Bild steht „Erstellt mit dem Audio Wiedergabeliste Generator · kodinitools.com“.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/components/ShareImageDialog.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/utils/shareImage.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/components/PlaylistPreview.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "playlist-generator.bedienung.als-bild-teilen.en",
+      "tool_id": "playlist-generator",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Share the playlist as an image (Instagram story, post, WhatsApp)",
+      "keywords": [
+        "share as image",
+        "image",
+        "picture",
+        "graphic",
+        "instagram",
+        "story",
+        "post",
+        "whatsapp",
+        "social media",
+        "png",
+        "jpg",
+        "jpeg",
+        "background image",
+        "photo as background",
+        "font",
+        "text size",
+        "text color",
+        "accent color",
+        "opacity",
+        "contrast",
+        "more tracks",
+        "download image"
+      ],
+      "public_url": "https://kodinitools.com/playlist_generator/app?lang=en",
+      "content": "With “Share as image” below the preview you create an image of the checked tracks with name, number of tracks and total duration. The image is created locally in your browser.\nSettings in the window:\n- “Image format”: “Story 9:16” (1080 × 1920 pixels, up to 12 tracks) or “Post 1:1” (1080 × 1080, up to 6 tracks). Further tracks are summarised as “+ … more tracks”; a smaller text size shows more.\n- “Color scheme” dark or light, “File type” PNG or JPEG.\n- Text color, background and accent color, plus “Reset colors”. A note warns if the contrast is too low.\n- “Font” (Supreme, Sans, Serif, Mono) and “Text size” from 80 to 130 %.\n- “Choose background image…”: PNG, JPEG or WebP up to 20 MB and 50 megapixels, with “Opacity” (default 60 %).\n“Download” saves the image; “Share…” (only where the browser can share files, usually on phones) opens the share menu. At the bottom the image says it was created with the Audio Playlist Generator on kodinitools.com.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/components/ShareImageDialog.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/utils/shareImage.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/components/PlaylistPreview.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "playlist-generator.bedienung.vorschau-player.de",
+      "tool_id": "playlist-generator",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Titel vor dem Speichern anhören: der Vorschau-Player",
+      "keywords": [
+        "player",
+        "vorschau-player",
+        "anhören",
+        "abspielen",
+        "probehören",
+        "play",
+        "pause",
+        "stopp",
+        "nächster track",
+        "vorheriger track",
+        "wiederholen",
+        "repeat",
+        "lautstärke",
+        "stumm",
+        "warteschlange",
+        "spulen",
+        "kein ton",
+        "spielt nicht ab"
+      ],
+      "public_url": "https://kodinitools.com/playlist_generator/app",
+      "content": "Sobald Dateien in der Liste sind, erscheint am unteren Rand der Vorschau-Player.\n- Abspielen: Doppelklicken Sie einen Titel in der Liste oder klicken Sie auf seinen Play-Knopf. „Abspielen“ in der Leiste startet den markierten Titel.\n- „Pause“, „Stopp“, „Vorheriger Track“ und „Nächster Track“.\n- Wiederholen: Jeder Klick schaltet weiter zwischen „Wiederholen: Aus“ (Wiedergabe endet nach dem letzten Titel), „Wiederholen: Ganze Wiedergabeliste“ und „Wiederholen: Aktueller Track“.\n- Fortschrittsbalken zum Springen, Lautstärkeregler (Start bei 70 %) und „Stummschalten“.\n- „Warteschlange“ zeigt alle Titel; ein Klick spielt einen davon.\nDer Player spielt die Dateien direkt aus Ihrem Browser ab. Er dient nur zum Prüfen; die Lautstärke wirkt sich nicht auf die gespeicherte Liste aus. Spielt eine Datei nicht ab, kann der Browser ihr Format oder ihren Codec nicht wiedergeben.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/components/AudioPlayer.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/composables/useAudioPlayer.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/components/player/PlayerTransport.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/components/player/PlayerQueue.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/components/player/PlayerVolume.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/components/player/PlayerSeekBar.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "playlist-generator.bedienung.vorschau-player.en",
+      "tool_id": "playlist-generator",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Listen to tracks before saving: the preview player",
+      "keywords": [
+        "player",
+        "preview player",
+        "listen",
+        "play",
+        "preview",
+        "pause",
+        "stop",
+        "next track",
+        "previous track",
+        "repeat",
+        "volume",
+        "mute",
+        "queue",
+        "seek",
+        "no sound",
+        "does not play"
+      ],
+      "public_url": "https://kodinitools.com/playlist_generator/app?lang=en",
+      "content": "As soon as there are files in the list, the preview player appears at the bottom.\n- Play: double-click a track in the list or click its play button. “Play” in the bar starts the marked track.\n- “Pause”, “Stop”, “Previous Track” and “Next Track”.\n- Repeat: each click switches between “Repeat: Off” (playback ends after the last track), “Repeat: Entire playlist” and “Repeat: Current track”.\n- Progress bar for seeking, volume slider (starting at 70 %) and “Mute”.\n- “Queue” shows all tracks; a click plays one of them.\nThe player plays the files directly from your browser. It is only for checking; the volume does not affect the saved list. If a file does not play, the browser cannot play its format or codec.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/components/AudioPlayer.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/composables/useAudioPlayer.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/components/player/PlayerTransport.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/components/player/PlayerQueue.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/components/player/PlayerVolume.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/components/player/PlayerSeekBar.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "playlist-generator.bedienung.rueckgaengig-tastaturkuerzel.de",
+      "tool_id": "playlist-generator",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Rückgängig, Wiederholen und Tastaturkürzel im Wiedergabelisten-Generator",
+      "keywords": [
+        "rückgängig",
+        "wiederholen",
+        "undo",
+        "redo",
+        "strg+z",
+        "strg+y",
+        "versehentlich gelöscht",
+        "tastaturkürzel",
+        "tastenkombination",
+        "shortcuts",
+        "fragezeichen",
+        "strg+o",
+        "strg+s",
+        "strg+c",
+        "entf",
+        "pfeiltasten",
+        "escape"
+      ],
+      "public_url": "https://kodinitools.com/playlist_generator/app",
+      "content": "Rückgängig: Die Pfeile „Rückgängig“ und „Wiederholen“ oben im Bereich „Dateien“ nehmen bis zu 50 Schritte zurück: Hinzufügen, Entfernen, Liste leeren, Verschieben, Sortieren, Häkchen, Ziel-Länge, Name, Format, Pfad-Einstellungen, geöffnete Listen und geladene Entwürfe. Fahren Sie mit der Maus darüber, um den nächsten Schritt zu sehen. Nach dem Neuladen beginnt der Verlauf neu.\nTastaturkürzel (⌘ statt Strg auf dem Mac):\n- Strg+O: Dateien öffnen\n- Strg+S: Wiedergabeliste speichern\n- Strg+C: in die Zwischenablage kopieren (wenn kein Text markiert ist)\n- Entf: markierten Titel löschen\n- Strg+Z: rückgängig; Strg+Y oder Strg+Umschalt+Z: wiederholen\n- Pfeil hoch/runter: Titel markieren; Alt+Pfeil: Titel verschieben\n- Esc: Markierung aufheben\n- ?: Übersicht „Tastaturkürzel“ öffnen und schließen, auch über das Fragezeichen oben rechts\nIn Eingabefeldern gelten die Kürzel nicht.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/components/UndoRedoControls.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/composables/useHistory.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/composables/useAppShortcuts.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/components/KeyboardShortcutsPanel.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/stores/playlist.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "playlist-generator.bedienung.rueckgaengig-tastaturkuerzel.en",
+      "tool_id": "playlist-generator",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Undo, redo and keyboard shortcuts in the Audio Playlist Generator",
+      "keywords": [
+        "undo",
+        "redo",
+        "ctrl+z",
+        "ctrl+y",
+        "deleted by accident",
+        "keyboard shortcuts",
+        "key combination",
+        "shortcuts",
+        "question mark",
+        "ctrl+o",
+        "ctrl+s",
+        "ctrl+c",
+        "delete key",
+        "arrow keys",
+        "escape"
+      ],
+      "public_url": "https://kodinitools.com/playlist_generator/app?lang=en",
+      "content": "Undo: the “Undo” and “Redo” arrows at the top of the “Files” panel take back up to 50 steps: adding, removing, clearing, moving, sorting, checkboxes, target length, name, format, path settings, opened lists and loaded drafts. Hover over them to see the next step. After reloading, the history starts again.\nKeyboard shortcuts (⌘ instead of Ctrl on a Mac):\n- Ctrl+O: open files\n- Ctrl+S: save playlist\n- Ctrl+C: copy to clipboard (when no text is selected)\n- Delete: delete the marked track\n- Ctrl+Z: undo; Ctrl+Y or Ctrl+Shift+Z: redo\n- Arrow up/down: mark a track; Alt+Arrow: move the track\n- Esc: clear the marking\n- ?: open and close the “Keyboard Shortcuts” overview, also via the question mark at the top right\nShortcuts do not apply in input fields.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/components/UndoRedoControls.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/composables/useHistory.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/composables/useAppShortcuts.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/components/KeyboardShortcutsPanel.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/stores/playlist.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "playlist-generator.bedienung.uebernahme-andere-tools.de",
+      "tool_id": "playlist-generator",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Dateien aus Audio-Konverter, Audio-Normalizer oder Audio-Schneider übernehmen",
+      "keywords": [
+        "übernehmen",
+        "weitergeben",
+        "senden an",
+        "an playlist-generator senden",
+        "playlist erstellen",
+        "aus dem audio-konverter",
+        "aus dem normalizer",
+        "aus dem audio-schneider",
+        "konvertierte dateien",
+        "normalisierte dateien",
+        "geschnittene dateien",
+        "importiert",
+        "keine dateien gefunden",
+        "fehler beim importieren"
+      ],
+      "public_url": "https://kodinitools.com/playlist_generator/app",
+      "content": "Aus drei KodiniTools können Sie Ihre fertigen Dateien direkt in den Wiedergabelisten-Generator schicken:\n- Audio-Konverter: „Playlist erstellen“ nach der Umwandlung.\n- Audio-Normalizer: „Playlist Generator“.\n- Audio-Schneider: „An Playlist-Generator senden“.\nDer Generator öffnet sich und meldet zum Beispiel „3 Datei(en) vom Audio Konverter werden importiert…“ und danach „… erfolgreich importiert“. Die Dateien kommen zur vorhandenen Liste dazu; Dateien mit einem Namen, der schon in der Liste steht, werden ausgelassen.\nDie Übergabe läuft über den Speicher Ihres Browsers auf Ihrem Gerät, nichts wird hochgeladen. Nach einem erfolgreichen Import wird die Ablage geleert.\nErscheint „Keine Dateien vom Audio Konverter gefunden“ (bzw. vom Audio-Schneider oder „Keine normalisierten Dateien gefunden“), waren keine Dateien mehr abgelegt, etwa weil die Seite neu geladen wurde, oder alle Dateien standen schon in der Liste. Senden Sie die Dateien noch einmal oder prüfen Sie die Liste. Bei „Fehler beim Importieren“ fügen Sie die heruntergeladenen Dateien mit „Dateien hinzufügen“ ein.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/composables/useSharedFilesImport.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/utils/sharedFileRepository.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/utils/sharedSources.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "playlist-generator.bedienung.uebernahme-andere-tools.en",
+      "tool_id": "playlist-generator",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Take over files from the Audio Converter, Audio Normalizer or Audio Cutter",
+      "keywords": [
+        "take over",
+        "hand over",
+        "send to",
+        "send to playlist generator",
+        "create playlist",
+        "from the audio converter",
+        "from the normalizer",
+        "from the audio cutter",
+        "converted files",
+        "normalized files",
+        "cut files",
+        "imported",
+        "no files found",
+        "import error"
+      ],
+      "public_url": "https://kodinitools.com/playlist_generator/app?lang=en",
+      "content": "From three KodiniTools you can send your finished files straight to the Audio Playlist Generator:\n- Audio Converter: “Create playlist” after conversion.\n- Audio Normalizer: “Playlist Generator”.\n- Audio Cutter: “Send to Playlist Generator”.\nThe generator opens and shows, for example, “Importing 3 file(s) from Audio Converter…” and then that the files were imported. The files are added to the existing list; files whose name is already in the list are left out.\nThe handoff uses your browser’s storage on your device; nothing is uploaded. After a successful import the storage is emptied.\nIf the generator says no files were found, there were no files left in storage, for example because the page was reloaded, or all files were already in the list. Send the files again or check the list. If an import error appears, add the downloaded files with “Add Files”.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/composables/useSharedFilesImport.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/utils/sharedFileRepository.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/utils/sharedSources.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "playlist-generator.technik.offline-installieren.de",
+      "tool_id": "playlist-generator",
+      "lang": "de",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Wiedergabelisten-Generator offline nutzen und als App installieren",
+      "keywords": [
+        "offline",
+        "ohne internet",
+        "installieren",
+        "als app",
+        "app installieren",
+        "pwa",
+        "startbildschirm",
+        "öffnen mit",
+        "doppelklick auf m3u",
+        "standardprogramm",
+        "dateizuordnung",
+        "service worker"
+      ],
+      "public_url": "https://kodinitools.com/playlist_generator/app",
+      "content": "Nach dem ersten Laden legt der Browser die Seite für die Offline-Nutzung ab. Danach können Sie Wiedergabelisten auch ohne Internet erstellen, solange Sie denselben Browser verwenden.\nAls App installieren: In Chrome und Edge bietet die Adresszeile „App installieren“ an. Die App öffnet sich in einem eigenen Fenster.\nÖffnen mit: Die installierte App kann in Chrome und Edge MP3-, WAV- und FLAC-Dateien sowie M3U-, M3U8-, PLS- und XSPF-Listen über „Öffnen mit“ annehmen. Audiodateien kommen in die Liste, eine Wiedergabeliste wird wie mit „Playlist öffnen“ übernommen. Andere Browser unterstützen das nicht.\nFür Windows gibt es außerdem eine eigene Desktop-App, die von Anfang an ohne Internet läuft.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/utils/pwa.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "public/manifest.webmanifest"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "public/sw.js"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/views/AppPage.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "playlist-generator.technik.offline-installieren.en",
+      "tool_id": "playlist-generator",
+      "lang": "en",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Use the Audio Playlist Generator offline and install it as an app",
+      "keywords": [
+        "offline",
+        "without internet",
+        "install",
+        "as an app",
+        "install app",
+        "pwa",
+        "home screen",
+        "open with",
+        "double-click m3u",
+        "default program",
+        "file association",
+        "service worker"
+      ],
+      "public_url": "https://kodinitools.com/playlist_generator/app?lang=en",
+      "content": "After the first load, the browser stores the page for offline use. After that you can create playlists without internet, as long as you use the same browser.\nInstall as an app: in Chrome and Edge the address bar offers “Install app”. The app opens in its own window.\nOpen with: in Chrome and Edge the installed app can accept MP3, WAV and FLAC files and M3U, M3U8, PLS and XSPF lists via “Open with”. Audio files go into the list; a playlist is taken over as with “Open playlist”. Other browsers do not support this.\nFor Windows there is also a separate desktop app that works without internet from the start.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/utils/pwa.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "public/manifest.webmanifest"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "public/sw.js"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/views/AppPage.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "playlist-generator.bedienung.windows-app.de",
+      "tool_id": "playlist-generator",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Playlist Generator als Windows-App herunterladen und installieren",
+      "keywords": [
+        "windows",
+        "windows-app",
+        "desktop-app",
+        "download",
+        "herunterladen",
+        "installieren",
+        "exe",
+        "msi",
+        "installer",
+        "smartscreen",
+        "der computer wurde durch windows geschützt",
+        "trotzdem ausführen",
+        "webview2",
+        "pc",
+        "programm",
+        "mac",
+        "linux"
+      ],
+      "public_url": "https://kodinitools.com/playlist_generator/download",
+      "content": "Den Generator gibt es als kostenlose Windows-App. Den Link „Download“ finden Sie in der Navigation des Generators.\nVoraussetzungen: Windows 10 oder 11, 64-Bit, etwa 10 MB Speicherplatz.\nDateien (Sie brauchen nur eine, jede etwa 2 MB):\n- „Installer (.exe)“: empfohlen für die meisten. Installation ohne besondere Rechte, Sprache Deutsch oder Englisch wählbar.\n- „MSI-Paket Deutsch“ bzw. „MSI-Paket Englisch“: für IT-Abteilungen und Softwareverteilung.\nHinweise:\n- Die App ist noch nicht digital signiert. Zeigt Windows „Der Computer wurde durch Windows geschützt“, klicken Sie auf „Weitere Informationen“ und dann „Trotzdem ausführen“. Blockiert der Browser den Download, wählen Sie in der Download-Liste „Behalten“.\n- Die App nutzt Microsoft Edge WebView2. Fehlt es, lädt der Installer es nach.\n- Dateien hinzufügen, sortieren, anhören und speichern läuft komplett auf Ihrem Rechner und ohne Internet, nichts wird hochgeladen.\nFür Mac oder Linux gibt es keine eigene App; nutzen Sie dort den Generator im Browser.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/views/DownloadPage.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/utils/desktopDownloads.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/components/AppHeader.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/router/index.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "playlist-generator.bedienung.windows-app.en",
+      "tool_id": "playlist-generator",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Download and install the Playlist Generator as a Windows app",
+      "keywords": [
+        "windows",
+        "windows app",
+        "desktop app",
+        "download",
+        "install",
+        "exe",
+        "msi",
+        "installer",
+        "smartscreen",
+        "windows protected your pc",
+        "run anyway",
+        "webview2",
+        "pc",
+        "program",
+        "mac",
+        "linux"
+      ],
+      "public_url": "https://kodinitools.com/playlist_generator/download?lang=en",
+      "content": "The generator is available as a free Windows app. You find the “Download” link in the generator’s navigation.\nRequirements: Windows 10 or 11, 64-bit, about 10 MB of disk space.\nFiles (you only need one, each about 2 MB):\n- “Installer (.exe)”: recommended for most people. Installs without special rights; German or English can be chosen.\n- “MSI package German” or “MSI package English”: for IT departments and software distribution.\nNotes:\n- The app is not digitally signed yet. If Windows shows “Windows protected your PC”, click “More info” and then “Run anyway”. If the browser blocks the download, choose “Keep” in the download list.\n- The app uses Microsoft Edge WebView2. If it is missing, the installer downloads it.\n- Adding, sorting, listening to and saving files runs entirely on your computer and without internet; nothing is uploaded.\nThere is no separate app for Mac or Linux; use the generator in the browser there.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/views/DownloadPage.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/utils/desktopDownloads.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/components/AppHeader.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/router/index.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "playlist-generator.technik.datenschutz-speicherung.de",
+      "tool_id": "playlist-generator",
+      "lang": "de",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Wiedergabelisten-Generator: Was bleibt im Browser, was wird gespeichert?",
+      "keywords": [
+        "datenschutz",
+        "privat",
+        "hochladen",
+        "upload",
+        "server",
+        "werden meine dateien gespeichert",
+        "wo werden die dateien gespeichert",
+        "lokal",
+        "browser-speicher",
+        "indexeddb",
+        "gespeicherte daten löschen",
+        "websitedaten",
+        "cookies",
+        "speicherplatz",
+        "dateinamen"
+      ],
+      "public_url": "https://kodinitools.com/playlist_generator/app",
+      "content": "Der Wiedergabelisten-Generator arbeitet vollständig in Ihrem Browser. Audiodateien, Dateinamen, Metadaten und die fertige Liste werden nicht an einen Server übertragen. Auch das Bild bei „Als Bild teilen“ entsteht lokal.\nDamit Ihre Arbeit nicht verloren geht, speichert der Browser auf Ihrem Gerät:\n- die aktuelle Liste samt Kopien der Audiodateien und Einstellungen (wird nach dem Neuladen wiederhergestellt),\n- Ihre Entwürfe samt Kopien der Audiodateien,\n- Sprache und Farbschema.\nBei großen Listen kann das viel Speicherplatz belegen. So entfernen Sie die Daten: „Liste leeren“ löscht den Arbeitsstand, Entwürfe löschen Sie unter „Entwürfe“. Alles zusammen entfernen Sie, indem Sie in den Browser-Einstellungen die Websitedaten von kodinitools.com löschen.\nÜbergaben an den Texteditor oder aus anderen KodiniTools laufen ebenfalls über diesen lokalen Speicher.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/stores/playlist.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/utils/playlistPersistence.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/utils/draftRepository.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/utils/sharedFileRepository.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/composables/useTranslation.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/composables/useTheme.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/components/ShareImageDialog.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "playlist-generator.technik.datenschutz-speicherung.en",
+      "tool_id": "playlist-generator",
+      "lang": "en",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Audio Playlist Generator: what stays in the browser and what is stored?",
+      "keywords": [
+        "privacy",
+        "private",
+        "upload",
+        "server",
+        "are my files stored",
+        "where are files stored",
+        "local",
+        "browser storage",
+        "indexeddb",
+        "delete stored data",
+        "site data",
+        "cookies",
+        "storage space",
+        "file names"
+      ],
+      "public_url": "https://kodinitools.com/playlist_generator/app?lang=en",
+      "content": "The Audio Playlist Generator works entirely in your browser. Audio files, file names, metadata and the finished list are not sent to a server. The image for “Share as image” is also created locally.\nSo that your work is not lost, the browser stores on your device:\n- the current list including copies of the audio files and settings (restored after reloading),\n- your drafts including copies of the audio files,\n- language and color scheme.\nWith large lists this can take up a lot of storage space. To remove the data: “Clear List” deletes the current state; delete drafts under “Drafts”. To remove everything at once, clear the site data for kodinitools.com in your browser settings.\nHandoffs to the text editor or from other KodiniTools also use this local storage.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/stores/playlist.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/utils/playlistPersistence.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/utils/draftRepository.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/utils/sharedFileRepository.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/composables/useTranslation.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/composables/useTheme.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/components/ShareImageDialog.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "playlist-generator.fehler.titel-nicht-gefunden.de",
+      "tool_id": "playlist-generator",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "VLC oder ein anderer Player findet die Titel der Wiedergabeliste nicht",
+      "keywords": [
+        "vlc findet titel nicht",
+        "player findet dateien nicht",
+        "playlist leer",
+        "playlist spielt nicht",
+        "titel nicht gefunden",
+        "datei nicht gefunden",
+        "falscher pfad",
+        "winamp",
+        "foobar2000",
+        "umlaute falsch",
+        "sonderzeichen",
+        "kaputte zeichen",
+        "anderer computer",
+        "usb-stick",
+        "auto"
+      ],
+      "public_url": "https://kodinitools.com/playlist_generator/app",
+      "content": "Eine Wiedergabeliste enthält nur Verweise auf Ihre Audiodateien. Findet der Player sie nicht, passt meist der Speicherort nicht zu den Pfaden.\n1. Bei „Dateiname“ (Standard) muss die Liste im selben Ordner liegen wie die Audiodateien. Verschieben Sie sie dorthin.\n2. Liegen die Titel in Unterordnern, wählen Sie „Relativer Pfad“ und speichern Sie die Liste im gemeinsamen Hauptordner. Fügen Sie dafür den ganzen Ordner mit „Ordner hinzufügen“ hinzu.\n3. Soll die Liste woanders liegen, tragen Sie den echten Ordner als „Basis-Pfad oder URL“ ein, etwa „D:\\Musik\\“.\n4. Erscheinen Umlaute falsch oder fehlen Titel mit Sonderzeichen, speichern Sie als M3U8 statt M3U.\n5. Haben Sie Dateien nach dem Erstellen umbenannt oder verschoben, erstellen Sie die Liste neu oder öffnen Sie sie mit „Playlist öffnen“ und speichern Sie sie erneut.\nAuf einem anderen Gerät oder USB-Stick funktioniert die Liste mit „Dateiname“ oder „Relativer Pfad“, solange Sie den ganzen Ordner samt Liste kopieren.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/utils/trackPath.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/utils/playlistFormats.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/components/PlaylistPreview.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "playlist-generator.fehler.titel-nicht-gefunden.en",
+      "tool_id": "playlist-generator",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "VLC or another player cannot find the tracks in the playlist",
+      "keywords": [
+        "vlc cannot find tracks",
+        "player cannot find files",
+        "playlist empty",
+        "playlist does not play",
+        "track not found",
+        "file not found",
+        "wrong path",
+        "winamp",
+        "foobar2000",
+        "wrong accents",
+        "special characters",
+        "broken characters",
+        "other computer",
+        "usb stick",
+        "car"
+      ],
+      "public_url": "https://kodinitools.com/playlist_generator/app?lang=en",
+      "content": "A playlist only contains references to your audio files. If the player cannot find them, the location usually does not match the paths.\n1. With “File name” (default) the list must be in the same folder as the audio files. Move it there.\n2. If the tracks are in subfolders, choose “Relative path” and save the list in the common main folder. Add the whole folder with “Add Folder” for this.\n3. If the list should be somewhere else, enter the real folder as “Base path or URL”, such as “D:\\Music\\”.\n4. If accents look wrong or tracks with special characters are missing, save as M3U8 instead of M3U.\n5. If you renamed or moved files after creating the list, create it again or open it with “Open playlist” and save it again.\nOn another device or USB stick the list works with “File name” or “Relative path” as long as you copy the whole folder including the list.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/utils/trackPath.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/utils/playlistFormats.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/components/PlaylistPreview.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "ef596cb7d2",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    }
+  ]
+}
