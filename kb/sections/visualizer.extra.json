@@ -6213,6 +6213,853 @@
         "date": "2026-11-29",
         "by": "kodini"
       }
+    },
+    {
+      "id": "visualizer.ueberblick.multi-layer.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "ueberblick",
+      "status": "freigegeben",
+      "title": "Was ist Multi-Layer im Audio-Visualizer?",
+      "keywords": [
+        "multi-layer",
+        "multilayer",
+        "mehrere visualizer",
+        "visualizer übereinander",
+        "ebenen",
+        "layer",
+        "visualizer stapeln",
+        "visualizer kombinieren",
+        "mehrere effekte gleichzeitig"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app",
+      "content": "Mit Multi-Layer legen Sie mehrere Visualizer als Ebenen (Layer) übereinander, etwa Balken vorn und einen Tunnel dahinter. Ohne Multi-Layer zeigt der Visualizer genau einen Effekt.\nSo öffnen Sie es: Klicken Sie in der Player-Leiste auf „Multi-Layer (mehrere Effekte)“ und schalten Sie oben den Schalter „Multi-Layer“ ein.\nJede Ebene hat eigene Einstellungen: Visualizer-Typ, Farbe, Intensität, Farbtransparenz, Form, Mischmodus, Reaktionsquelle, Position und Größe sowie eigene Effekte wie Bloom oder Bewegungsspuren.\nFertige Szenen aus mehreren Ebenen gibt es im Fenster „Presets“, zum Beispiel „Laser Club“, „Disco Night“ oder „Aurora Sky“. Eigene Kombinationen speichern Sie unter „Layer-Presets“.\nDie Ebenen gehören zum Bild des Canvas und erscheinen damit auch in Aufnahme und Screenshot. Der Browser merkt sich die Ebenen und stellt sie nach dem Neuladen wieder her.\nEine feste Höchstzahl an Ebenen gibt es nicht. Viele Ebenen brauchen aber mehr Rechenleistung.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/components/sticky-player-bar/PlayerBarControls.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/components/sticky-player-bar/MultiLayerPopover.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/components/VisualizerLayerPanel.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/stores/visualizer/useVisualizerLayers.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/data/builtInPresets.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/lib/visualizerPersistence.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/lib/i18n/de.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/lib/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "0cca1509b41ff8d6948092c098b6422e68f11ce9cfc784ac914955f337137535",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.ueberblick.multi-layer.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "ueberblick",
+      "status": "freigegeben",
+      "title": "What is Multi-Layer in the audio visualizer?",
+      "keywords": [
+        "multi-layer",
+        "multilayer",
+        "several visualizers",
+        "visualizers on top of each other",
+        "layers",
+        "layer",
+        "stack visualizers",
+        "combine visualizers",
+        "several effects at once"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app?lang=en",
+      "content": "With Multi-Layer you stack several visualizers as layers, for example bars in front and a tunnel behind them. Without Multi-Layer the visualizer shows exactly one effect.\nHow to open it: click “Multi-Layer (multiple effects)” in the player bar and switch on the “Multi-Layer” switch at the top.\nEach layer has its own settings: visualizer type, color, intensity, color transparency, shape, blend mode, reaction source, position and size as well as its own effects such as bloom or motion trails.\nReady-made scenes made of several layers are in the “Presets” window, for example “Laser Club”, “Disco Night” or “Aurora Sky”. You save your own combinations under “Layer presets”.\nThe layers are part of the canvas image and therefore also appear in the recording and the screenshot. The browser remembers the layers and restores them after reloading.\nThere is no fixed maximum number of layers. Many layers need more computing power, though.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/components/sticky-player-bar/PlayerBarControls.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/components/sticky-player-bar/MultiLayerPopover.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/components/VisualizerLayerPanel.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/stores/visualizer/useVisualizerLayers.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/data/builtInPresets.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/lib/visualizerPersistence.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/lib/i18n/de.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/lib/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "634d87d2a2368ada7e128a86b4e62f1024030dbe574190502eeb8a9803ec3be9",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.anleitung.multi-layer-ebenen.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "freigegeben",
+      "title": "Multi-Layer: Ebenen hinzufügen, ordnen, ausblenden und löschen",
+      "keywords": [
+        "layer hinzufügen",
+        "ebene hinzufügen",
+        "neue ebene",
+        "zweiten visualizer hinzufügen",
+        "reihenfolge",
+        "nach oben",
+        "nach unten",
+        "ebene ausblenden",
+        "ebene sichtbar",
+        "duplizieren",
+        "ebene löschen",
+        "multi-layer einschalten",
+        "multi-layer ausschalten"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app",
+      "content": "1. Öffnen Sie in der Player-Leiste „Multi-Layer (mehrere Effekte)“ und schalten Sie „Multi-Layer“ ein. Der gerade gewählte Visualizer wird dabei zur ersten Ebene, samt Farbe, Position und Reaktion.\n2. Wählen Sie im Auswahlfeld daneben einen Visualizer-Typ und klicken Sie auf „Layer hinzufügen“. Die neue Ebene liegt oben und bekommt automatisch eine eigene Farbe.\n3. Klicken Sie eine Ebene in der Liste an, um ihre Einstellungen aufzuklappen. Es ist immer nur die gewählte Ebene aufgeklappt.\nDie Liste zeigt die oberste Ebene oben. Je Ebene gibt es:\n- den Schalter „Ebene sichtbar“ zum Aus- und Einblenden,\n- die Pfeile „Nach oben“ und „Nach unten“ für die Reihenfolge,\n- „Duplizieren“ für eine Kopie mit allen Einstellungen direkt darüber,\n- „Löschen“. Wird die letzte Ebene gelöscht, schaltet sich Multi-Layer aus.\nSind alle Ebenen ausgeblendet, ist kein Visualizer zu sehen, auch nicht in der Aufnahme.\nWählen Sie in der Visualizer-Liste einen einzelnen Visualizer, verlässt der Visualizer den Multi-Layer-Modus. Die Ebenen bleiben erhalten und sind wieder da, sobald Sie „Multi-Layer“ erneut einschalten.\nÄnderungen an den Ebenen lassen sich mit Strg+Z rückgängig machen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/components/VisualizerLayerPanel.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/stores/visualizer/useVisualizerLayers.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/stores/visualizer/useSingleVisualizer.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/composables/useRenderLoop.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/lib/i18n/de.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/lib/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "fff5580f78543f983f1513b0f2efd46535091931a1fcf02207590f18e55becdc",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.anleitung.multi-layer-ebenen.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "freigegeben",
+      "title": "Multi-Layer: add, order, hide and delete layers",
+      "keywords": [
+        "add layer",
+        "new layer",
+        "add second visualizer",
+        "order",
+        "move up",
+        "move down",
+        "hide layer",
+        "layer visible",
+        "duplicate",
+        "delete layer",
+        "switch on multi-layer",
+        "switch off multi-layer"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app?lang=en",
+      "content": "1. Open “Multi-Layer (multiple effects)” in the player bar and switch on “Multi-Layer”. The currently selected visualizer becomes the first layer, including its color, position and reaction.\n2. Choose a visualizer type in the selection field next to it and click “Add Layer”. The new layer is placed on top and automatically gets its own color.\n3. Click a layer in the list to expand its settings. Only the selected layer is expanded at any time.\nThe list shows the top layer at the top. For each layer there is:\n- the “Layer visible” switch to hide and show it,\n- the “Move up” and “Move down” arrows for the order,\n- “Duplicate” for a copy with all settings directly above it,\n- “Delete”. If the last layer is deleted, Multi-Layer switches off.\nIf all layers are hidden, no visualizer is visible, not in the recording either.\nIf you choose a single visualizer in the visualizer list, the visualizer leaves Multi-Layer mode. The layers are kept and come back as soon as you switch on “Multi-Layer” again.\nChanges to the layers can be undone with Ctrl+Z.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/components/VisualizerLayerPanel.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/stores/visualizer/useVisualizerLayers.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/stores/visualizer/useSingleVisualizer.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/composables/useRenderLoop.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/lib/i18n/de.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/lib/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "9f82453b76befcd94aece9f366fa3e870b0fc9fd821d1b8b6ecd451b25324e5a",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.bedienung.multi-layer-einstellungen.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Multi-Layer: Einstellungen einer Ebene (Mischmodus, Reaktionsquelle, Position)",
+      "keywords": [
+        "mischmodus",
+        "blend mode",
+        "ebene einstellen",
+        "layer einstellen",
+        "reaktionsquelle",
+        "nur bass",
+        "auf höhen reagieren",
+        "onset",
+        "intensität",
+        "form",
+        "kreis",
+        "position",
+        "größe",
+        "verschieben",
+        "skalieren",
+        "negativ multiplizieren",
+        "aufhellen"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app",
+      "content": "Klicken Sie in „Multi-Layer“ eine Ebene an. Dann stellen Sie ein:\n- „Visualizer-Typ“: welcher Effekt auf dieser Ebene läuft.\n- „Farbe“, „Intensität“ (Deckkraft der Ebene, 0 bis 100 %) und „Farbtransparenz“ (0 bis 100 %).\n- „Form“: „Frei“, „1:1“, „16:9“, „2:3“ oder „Kreis“.\n- „Mischmodus“: wie die Ebene mit den Ebenen darunter verschmilzt. Zur Wahl stehen 16 Modi: Normal, Multiplizieren, Negativ multiplizieren, Ineinanderkopieren, Abdunkeln, Aufhellen, Hartes Licht, Weiches Licht, Differenz, Ausschluss und weitere. Für leuchtende Effekte auf dunklem Grund eignet sich oft „Negativ multiplizieren“ oder „Aufhellen“.\n- „Reaktionsquelle“: „Spektrum (Standard)“, „Bass“, „Mitten“, „Höhen“, „Lautstärke“ oder ein Onset (Bass-, Mitten-, Höhen- oder Alle-Onset), der nur auf Beats anspringt. Außer bei Spektrum gibt es dazu „Reaktionsstärke“ (Standard 70 %) und die Regler „Glättung“, „Audio-Pegel“, „Übergang“, „Beat-Verstärkung“ und „Phase“. So kann eine Ebene auf den Bass hören und die nächste auf die Höhen.\n- „X“ und „Y“ (0 bis 100 %, Standard Mitte) und „Größe“ von 10 bis 300 %. Verkleinerte Ebenen bekommen weiche Kanten.\nBei Portrait-Visualizern erscheint zusätzlich „Bild“, bei LED-Visualizern „LED-Text“.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/components/VisualizerLayerPanel.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/stores/visualizer/useVisualizerLayers.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/stores/visualizer/catalog.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/lib/visualizers/core/reactSource.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/lib/visualizers/core/visualizerShape.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/composables/renderLoop/multiLayerRenderer.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/lib/i18n/de.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/lib/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "444588621db9e4e68f809c76e2603170374b213a21155e39482f28f40bdf5290",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.bedienung.multi-layer-einstellungen.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Multi-Layer: settings of a layer (blend mode, reaction source, position)",
+      "keywords": [
+        "blend mode",
+        "set up layer",
+        "layer settings",
+        "reaction source",
+        "only bass",
+        "react to treble",
+        "onset",
+        "intensity",
+        "color transparency",
+        "shape",
+        "circle",
+        "position",
+        "size",
+        "move",
+        "scale",
+        "screen",
+        "lighten"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app?lang=en",
+      "content": "Click a layer in “Multi-Layer”. Then you set:\n- “Visualizer Type”: which effect runs on this layer.\n- “Color”, “Intensity” (opacity of the layer, 0 to 100 %) and “Color Transparency” (0 to 100 %).\n- “Shape”: “Free”, “1:1”, “16:9”, “2:3” or “Circle”.\n- “Blend Mode”: how the layer merges with the layers below. There are 16 modes: Normal, Multiply, Screen, Overlay, Darken, Lighten, Color Dodge, Color Burn, Hard Light, Soft Light, Difference, Exclusion, Hue, Saturation, Color and Luminosity. For glowing effects on a dark background “Screen” or “Lighten” often works well.\n- “Reaction source”: “Spectrum (default)”, “Bass”, “Mids”, “Treble”, “Volume” or an onset (bass, mid, treble or all onset) that only jumps on beats. Except for spectrum there is also “Reaction strength” (default 70 %) and the controls “Smoothing”, “Audio level”, “Easing”, “Beat boost” and “Phase”. That way one layer can listen to the bass and the next to the treble.\n- “X” and “Y” (0 to 100 %, default centre) and “Size” from 10 to 300 %. Smaller layers get soft edges.\nPortrait visualizers additionally show “Image”, LED visualizers “LED text”.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/components/VisualizerLayerPanel.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/stores/visualizer/useVisualizerLayers.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/stores/visualizer/catalog.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/lib/visualizers/core/reactSource.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/lib/visualizers/core/visualizerShape.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/composables/renderLoop/multiLayerRenderer.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/lib/i18n/de.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/lib/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "3f752e89ad603a9d3c52d6f7a57f4d998c70e7285bbfddafd242ecc31d2b5c3e",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.bedienung.multi-layer-effekte.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Multi-Layer: Effekte nur für eine Ebene (Bloom, Bewegungsspuren, Beat-Punch)",
+      "keywords": [
+        "effekte dieses layers",
+        "ebenen-effekte",
+        "layer effekte",
+        "bloom",
+        "glühen",
+        "leuchten",
+        "bewegungsspuren",
+        "trails",
+        "beat-punch",
+        "onset-flourishes",
+        "effekt nur für eine ebene"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app",
+      "content": "Jede Ebene kann eigene Effekte bekommen. Sie wirken nur auf diese Ebene und zusätzlich zu den Effekten im Fenster „Effekte (Post-Processing)“, die für alles gelten.\nSo geht es: Ebene anklicken und unten „Effekte dieses Layers“ aufklappen. Dort schalten Sie ein:\n- „Bloom / Glühen“ mit „Stärke“, „Schwelle“ und „Radius“.\n- „Bewegungsspuren“ mit „Länge“.\n- „Beat-Punch“: die Ebene zoomt kurz auf Beats, mit „Quelle“ (Bass, Mitten, Höhen oder Alle) und „Stärke“.\n- „Onset-Flourishes“: Beat-getriggerte Effekte wie Partikel-Burst oder Orb-Pop, mit „Stärke“.\nDie Zahl neben der Überschrift zeigt, wie viele Effekte an sind. „Reset“ schaltet alle Effekte dieser Ebene wieder aus.\nDie Effekte werden beim Duplizieren der Ebene und in Layer-Presets mitgenommen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/components/VisualizerLayerPanel.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/components/VisualizerEffectsPanel.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/stores/visualizer/useVisualizerLayers.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/composables/renderLoop/multiLayerRenderer.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/stores/layerPresetStore.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/lib/i18n/de.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/lib/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "ef8131c0376c57b22fdb77b585215b7216cc5fb30c6ac3de4622af833a3c3fe9",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.bedienung.multi-layer-effekte.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Multi-Layer: effects for one layer only (bloom, motion trails, beat punch)",
+      "keywords": [
+        "effects for this layer",
+        "layer effects",
+        "bloom",
+        "glow",
+        "motion trails",
+        "trails",
+        "beat punch",
+        "onset flourishes",
+        "effect for one layer only"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app?lang=en",
+      "content": "Each layer can get its own effects. They only affect this layer and are applied on top of the effects in the “Effects (post-processing)” window, which apply to everything.\nHow to do it: click the layer and expand “Effects for this layer” at the bottom. There you switch on:\n- “Bloom / Glow” with “Strength”, “Threshold” and “Radius”.\n- “Motion trails” with “Length”.\n- “Beat punch”: the layer briefly zooms on beats, with “Source” (Bass, Mid, Treble or All) and “Strength”.\n- “Onset flourishes”: beat-triggered effects such as particle burst or orb pop, with “Strength”.\nThe number next to the heading shows how many effects are on. “Reset” switches all effects of this layer off again.\nThe effects are carried over when you duplicate the layer and in layer presets.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/components/VisualizerLayerPanel.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/components/VisualizerEffectsPanel.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/stores/visualizer/useVisualizerLayers.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/composables/renderLoop/multiLayerRenderer.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/stores/layerPresetStore.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/lib/i18n/de.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/lib/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "684c8ab4d5db37a106c33a19bfea23a915cfbba7618912117580b126566c50ba",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.bedienung.layer-presets.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Layer-Presets: eigene Multi-Layer-Szenen speichern und laden",
+      "keywords": [
+        "layer-preset",
+        "layer preset",
+        "preset speichern",
+        "ebenen speichern",
+        "szene speichern",
+        "eigene presets",
+        "preset anwenden",
+        "preset löschen",
+        "laser club",
+        "disco night",
+        "aurora sky",
+        "vorlage",
+        "fertige szene"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app",
+      "content": "Eigene Kombination speichern:\n1. Stellen Sie in „Multi-Layer“ Ihre Ebenen ein.\n2. Geben Sie unter „Layer-Presets“ einen Namen ein (bis 40 Zeichen; leer wird es „Layer-Preset 1“, „Layer-Preset 2“ …).\n3. Klicken Sie auf „Preset speichern“ oder drücken Sie Enter.\nGespeichert werden alle Ebenen mit Visualizer-Typ, Farbe, Intensität, Form, Mischmodus, Reaktion, Position, Größe, Sichtbarkeit und den Effekten der Ebene.\nLaden: Ein Klick auf das Preset in der Liste ersetzt die aktuellen Ebenen und schaltet Multi-Layer ein. Die Zahl daneben nennt die Anzahl der Ebenen. Das gerade aktive Preset ist markiert. „Löschen“ entfernt es nach einer Rückfrage.\nIhre Layer-Presets erscheinen auch in der Visualizer-Liste unter „Eigene Presets“ und im Beat-Marker-Fenster bei der Visualizer-Auswahl. So kann ein Marker mitten im Song auf eine ganze Szene umschalten.\nGespeichert werden Layer-Presets im Browser auf Ihrem Gerät. Sie gehen mit dem Löschen der Websitedaten verloren.\nFertige Szenen: Im Fenster „Presets“ der Player-Leiste stehen Vorlagen aus mehreren Ebenen, etwa „Laser Club“, „Disco Night“, „Aurora Sky“, „Synthwave“ oder die Portrait-Vorlagen. Sie setzen zusätzlich den Hintergrund und lassen sich danach in „Multi-Layer“ anpassen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/components/VisualizerLayerPanel.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/stores/layerPresetStore.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/components/visualizer-panel/VisualizerTypeList.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/components/sticky-player-bar/BeatMarkerPopover.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/data/builtInPresets.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/stores/presetStore.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/lib/i18n/de.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/lib/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "8662bc9b4c40f70057484bff6b60a69aac5f562ea78e85f0703a3350c3a824df",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.bedienung.layer-presets.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Layer presets: save and load your own multi-layer scenes",
+      "keywords": [
+        "layer preset",
+        "save preset",
+        "save layers",
+        "save scene",
+        "my presets",
+        "apply preset",
+        "delete preset",
+        "laser club",
+        "disco night",
+        "aurora sky",
+        "template",
+        "ready-made scene"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app?lang=en",
+      "content": "Save your own combination:\n1. Set up your layers in “Multi-Layer”.\n2. Enter a name under “Layer presets” (up to 40 characters; if empty it becomes “Layer-Preset 1”, “Layer-Preset 2” …).\n3. Click “Save preset” or press Enter.\nAll layers are saved with visualizer type, color, intensity, shape, blend mode, reaction, position, size, visibility and the layer effects.\nLoad: clicking the preset in the list replaces the current layers and switches on Multi-Layer. The number next to it is the number of layers. The currently active preset is highlighted. “Delete” removes it after a confirmation.\nYour layer presets also appear in the visualizer list under “My Presets” and in the beat marker window in the visualizer selection. That way a marker can switch to a whole scene in the middle of the song.\nLayer presets are stored in the browser on your device. They are lost when you clear the site data.\nReady-made scenes: the “Presets” window in the player bar has templates made of several layers, for example “Laser Club”, “Disco Night”, “Aurora Sky”, “Synthwave” or the portrait templates. They also set the background and can then be adjusted in “Multi-Layer”.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/components/VisualizerLayerPanel.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/stores/layerPresetStore.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/components/visualizer-panel/VisualizerTypeList.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/components/sticky-player-bar/BeatMarkerPopover.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/data/builtInPresets.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/stores/presetStore.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/lib/i18n/de.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/lib/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "33f23a91d06351e08417d4fc49724030deecdbe343515fc45d4f0dacbc85aa3b",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.fehler.multi-layer-probleme.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "Multi-Layer: häufige Probleme und Lösungen",
+      "keywords": [
+        "multi-layer funktioniert nicht",
+        "ebene nicht sichtbar",
+        "layer nicht sichtbar",
+        "kein visualizer",
+        "ebenen weg",
+        "layer verschwunden",
+        "ruckelt",
+        "langsam",
+        "mischmodus wirkt nicht",
+        "reagiert nicht",
+        "problem",
+        "fehler",
+        "hilfe"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app",
+      "content": "- Die Ebenen sind plötzlich weg: Sie haben in der Visualizer-Liste einen einzelnen Visualizer gewählt. Das verlässt Multi-Layer. Schalten Sie „Multi-Layer“ wieder ein, die Ebenen sind noch da.\n- Es ist gar kein Visualizer zu sehen: Bei allen Ebenen ist „Ebene sichtbar“ aus, oder der Visualizer ist insgesamt ausgeblendet. Schalten Sie mindestens eine Ebene ein.\n- Eine Ebene ist nicht zu sehen: Prüfen Sie „Ebene sichtbar“, „Intensität“, „Größe“ und „X“/„Y“. Liegt eine deckende Ebene darüber, verdeckt sie die untere; ändern Sie die Reihenfolge oder den „Mischmodus“.\n- Der Mischmodus zeigt kaum Wirkung: Auf der untersten Ebene gibt es nichts zum Mischen. Mischmodi wirken auf das, was darunter liegt.\n- Eine Ebene reagiert kaum auf die Musik: Bei einer Onset-Quelle springt sie nur auf Beats an. Wählen Sie „Spektrum (Standard)“ oder erhöhen Sie die „Reaktionsstärke“.\n- Die Einstellungen fehlen: Sie erscheinen nur bei der angeklickten Ebene.\n- Die Wiedergabe ruckelt: Viele Ebenen und Effekte wie Bloom brauchen Leistung. Blenden Sie Ebenen aus, verringern Sie ihre Zahl oder schalten Sie im Fenster „Effekte (Post-Processing)“ „Adaptive Qualität“ ein.\n- Ein Portrait-Visualizer zeigt nichts: Er braucht ein Bild. Wählen Sie es bei der Ebene unter „Bild“.\n- „Preset speichern“ meldet „Keine Layer vorhanden – zuerst Layer hinzufügen“: Fügen Sie zuerst eine Ebene hinzu.\n- Layer-Presets sind weg: Sie liegen im Browser und gehen mit dem Löschen der Websitedaten oder in einem privaten Fenster verloren.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/components/VisualizerLayerPanel.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/stores/visualizer/useVisualizerLayers.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/stores/visualizer/useSingleVisualizer.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/composables/useRenderLoop.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/components/VisualizerEffectsPanel.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/lib/visualizers/core/reactSource.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/stores/layerPresetStore.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/lib/i18n/de.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/lib/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "892ca82099cef911610913402bfe25f27d29e19d57aa354c3e65bcc996a962ea",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "visualizer.fehler.multi-layer-probleme.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "Multi-Layer: common problems and solutions",
+      "keywords": [
+        "multi-layer not working",
+        "layer not visible",
+        "no visualizer",
+        "layers gone",
+        "layer disappeared",
+        "stutters",
+        "slow",
+        "blend mode no effect",
+        "not reacting",
+        "problem",
+        "error",
+        "help"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app?lang=en",
+      "content": "- The layers are suddenly gone: you chose a single visualizer in the visualizer list. That leaves Multi-Layer. Switch “Multi-Layer” on again, the layers are still there.\n- No visualizer is visible at all: “Layer visible” is off for all layers, or the visualizer is hidden altogether. Switch on at least one layer.\n- A layer is not visible: check “Layer visible”, “Intensity”, “Size” and “X”/“Y”. An opaque layer on top covers the one below; change the order or the “Blend Mode”.\n- The blend mode has hardly any effect: on the bottom layer there is nothing to blend with. Blend modes affect what lies below.\n- A layer hardly reacts to the music: with an onset source it only jumps on beats. Choose “Spectrum (default)” or increase the “Reaction strength”.\n- The settings are missing: they only appear for the clicked layer.\n- Playback stutters: many layers and effects such as bloom need power. Hide layers, reduce their number or switch on “Adaptive quality” in the “Effects (post-processing)” window.\n- A portrait visualizer shows nothing: it needs an image. Choose it for the layer under “Image”.\n- “Save preset” reports “No layers available – add a layer first”: add a layer first.\n- Layer presets are gone: they are stored in the browser and are lost when you clear the site data or use a private window.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/components/VisualizerLayerPanel.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/stores/visualizer/useVisualizerLayers.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/stores/visualizer/useSingleVisualizer.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/composables/useRenderLoop.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/components/VisualizerEffectsPanel.vue"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/lib/visualizers/core/reactSource.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/stores/layerPresetStore.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/lib/i18n/de.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "e0438d6",
+          "path": "src/lib/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "b8cd98e5d91fcba7b00b0dada9828aaf3c5ed8bd858f12989221852edea6aee2",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     }
   ]
 }
