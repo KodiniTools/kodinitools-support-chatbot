@@ -6,7 +6,7 @@
       "tool_id": "bilder-batchbearbeitung",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Viele Bilder auf einmal bearbeiten und speichern",
       "keywords": [
         "viele bilder",
@@ -55,14 +55,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "68d2787cfdf11392f301e71d48069f18bb0a012f3c99925d6b3e77fef8875c11",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.bedienung.exportieren.en",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Edit and save many images at once",
       "keywords": [
         "many images",
@@ -110,7 +115,12 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "1763cbe7143111cd194b31248b7bba0a22a06084189e7f6a95ac9f77cb37f792",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.technik.verarbeitung.de",

@@ -6,7 +6,7 @@
       "tool_id": "bilder-batchbearbeitung",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Bilder in die Batch Bildbearbeitung laden: Dateien, Ordner, ZIP, Zwischenablage",
       "keywords": [
         "bilder laden",
@@ -54,14 +54,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "1297c3fc7e279f44a39b125132848147344d5ff6f239cc824997b061771b1aad",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.bedienung.bilder-laden.en",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Load images into the Batch Image Editor: files, folders, ZIP, clipboard",
       "keywords": [
         "load images",
@@ -109,14 +114,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "cb5111ab2b8acf33b3ea2ce9daf686642d1624cf74fdd67d62d3c483abd85742",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.technik.formate.de",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "de",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Welche Bildformate kann die Batch Bildbearbeitung öffnen und speichern?",
       "keywords": [
         "formate",
@@ -176,14 +186,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "d59f759d92a970d3af21eaf49810315b8cf98306e6b6aad63c89869da32c3ca8",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.technik.formate.en",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "en",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Which image formats can the Batch Image Editor open and save?",
       "keywords": [
         "formats",
@@ -243,14 +258,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "22f2cc0749e160514a8442763d83b1830b29ede6f9c27a4161916c92e4178ba1",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.fehler.bild-laedt-nicht.de",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "de",
       "topic": "fehler",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Bild erscheint nach dem Laden nicht in der Batch Bildbearbeitung",
       "keywords": [
         "bild fehlt",
@@ -302,14 +322,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "dfd2e9b647e5f7b87e5dfaaafcce3883d4e4acec024fc659eedc2b4f0587b8d1",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.fehler.bild-laedt-nicht.en",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "en",
       "topic": "fehler",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Image does not appear after loading in the Batch Image Editor",
       "keywords": [
         "image missing",
@@ -361,14 +386,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "9e82a93518702ab693710667fb1b8811c531a08166c621cbbc203c1ea7f8d08d",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.bedienung.zip-import.de",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "ZIP-Archiv mit Bildern in der Batch Bildbearbeitung entpacken",
       "keywords": [
         "zip",
@@ -410,14 +440,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "0b09d8e5ce4e58d6a02964a10f8b61e9d85fad7d1dcab9c79a6c3e330f1c2366",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.bedienung.zip-import.en",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Extract a ZIP archive with images in the Batch Image Editor",
       "keywords": [
         "zip",
@@ -459,14 +494,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "d766e8c06e276d782f9927fcc5f91ee6e8dbfbd4605639b6dd2bee5845ee395d",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.bedienung.auswaehlen.de",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Bilder in der Batch Bildbearbeitung auswählen und abwählen",
       "keywords": [
         "auswählen",
@@ -519,14 +559,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "e4ae99f4706a9b1a2465922d556eb0b78255cc257aac4705cd7e95157636d9c7",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.bedienung.auswaehlen.en",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Select and deselect images in the Batch Image Editor",
       "keywords": [
         "select",
@@ -575,14 +620,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "c4d1abbfe23b50201e1b8e64d28d839bbe04fbf22be5ad00768f758d01e63c7c",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.bedienung.suche-ansicht.de",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Bilder suchen, Kachelgröße ändern und Reihenfolge sortieren",
       "keywords": [
         "suchen",
@@ -641,14 +691,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "ce4f20c0facf7808f7d46bf991b3b62928cab245cbf5d08a23134bddb9e1ade9",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.bedienung.suche-ansicht.en",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Search images, change the tile size and reorder them",
       "keywords": [
         "search",
@@ -708,14 +763,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "e61b18f5e0de473b68e2558c239c81bce0fcb723ac718a1d1c3505b6b536f63a",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.bedienung.grossansicht.de",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Bild in der Batch Bildbearbeitung groß anzeigen",
       "keywords": [
         "großansicht",
@@ -754,14 +814,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "ba9b84484750898553abdce79418dc782718195e0e4697844199074f413cfafd",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.bedienung.grossansicht.en",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Show an image large in the Batch Image Editor",
       "keywords": [
         "large view",
@@ -799,14 +864,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "e807c023f90629b7ff970b1be3acc45368a57c6d0ed189358d1a4c048af16987",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.bedienung.entfernen.de",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Bilder aus der Batch Bildbearbeitung entfernen oder alle löschen",
       "keywords": [
         "entfernen",
@@ -857,14 +927,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "4fb121b60e99762c9ccaaaa8777fa4cb2c6dea343fe8767b36b6a6e207d2b867",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.bedienung.entfernen.en",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Remove images from the Batch Image Editor or delete all",
       "keywords": [
         "remove",
@@ -914,14 +989,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "2e5f5bc5fba95f4601a6fe7163137d774f760440c0473a87135a7717f659e3d6",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.bedienung.umbenennen-einzeln.de",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Ein einzelnes Bild in der Batch Bildbearbeitung umbenennen",
       "keywords": [
         "umbenennen",
@@ -969,14 +1049,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "e57e126d14441eea83f235da591ec6a7b501154bbb8aaf74e7309e63ac78296a",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.bedienung.umbenennen-einzeln.en",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Rename a single image in the Batch Image Editor",
       "keywords": [
         "rename",
@@ -1023,14 +1108,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "32c3743216beec5b498f90d67173ccc7d22eb24253822a602da3c0e19f028363",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.bedienung.umbenennen-muster.de",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Viele Bilder fortlaufend umbenennen, auch mit Muster und Datum",
       "keywords": [
         "umbenennen",
@@ -1084,14 +1174,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "be4ff3c3a5732009b022c1f571beb3af2e69f2f0784dbfc2da717e99b0b0e022",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.bedienung.umbenennen-muster.en",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Rename many images sequentially, also with a pattern and date",
       "keywords": [
         "rename",
@@ -1143,14 +1238,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "f083ab1a329bbe57d3b53d894ccfa67399d066a319a9cc6ae4ce9ff9181ef0a0",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.bedienung.drehen-zuschneiden-stapel.de",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Mehrere Bilder gleichzeitig drehen, spiegeln oder auf 1:1 zuschneiden",
       "keywords": [
         "drehen",
@@ -1199,14 +1299,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "1035d036f193a7601792f8db0470b07bc7414708eb9cca337731e274dbd9db69",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.bedienung.drehen-zuschneiden-stapel.en",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Rotate, flip or crop several images to 1:1 at once",
       "keywords": [
         "rotate",
@@ -1254,14 +1359,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "2c8f524b3fa7a1786a421da8f8c013937ca695f8495dc97c17d837db136a0092",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.bedienung.rueckgaengig-zuruecksetzen.de",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Bearbeitungen rückgängig machen oder Bilder auf das Original zurücksetzen",
       "keywords": [
         "rückgängig",
@@ -1318,14 +1428,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "eaa094091faa8049df736d7c195d7a984b2f1c65a46d5314e185571712a72773",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.bedienung.rueckgaengig-zuruecksetzen.en",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Undo edits or reset images to the original",
       "keywords": [
         "undo",
@@ -1380,14 +1495,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "2b010d3eeabdbdc1dd96cd2afc634f25c3b186bb436d84d389eb778fea854b6b",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.bedienung.stapelbearbeitung.de",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Stapelbearbeitung: die linke Seitenleiste für viele Bilder",
       "keywords": [
         "stapelbearbeitung",
@@ -1437,14 +1557,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "7e6fc63c7dcbe9241ffe87de9c991ad977aa3bc722c1e4c8e5970367a9546722",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.bedienung.stapelbearbeitung.en",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Batch Edit: the left sidebar for many images",
       "keywords": [
         "batch edit",
@@ -1494,14 +1619,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "e1535861d606f9a48571c789c67e8827374a24b689af909da1f1b699804c9d07",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.bedienung.stapel-filter.de",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Filter und Presets für viele Bilder: Helligkeit, Kontrast, Sättigung",
       "keywords": [
         "filter",
@@ -1555,14 +1685,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "182dfb0174c338c37b18d94f10caec6e2f6218cd0dfa0d16e7f981f3ab972e0a",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.bedienung.stapel-filter.en",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Filters and presets for many images: brightness, contrast, saturation",
       "keywords": [
         "filter",
@@ -1616,14 +1751,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "0329cc82d802e22dd50d589fcb77fe7217d8035bfbae67c8781eb17acec3f47b",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.bedienung.stapel-groesse.de",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Viele Bilder gleichzeitig verkleinern: Größe ändern in der Stapelbearbeitung",
       "keywords": [
         "größe ändern",
@@ -1676,14 +1816,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "eb20833f1c8b3bcb3831524e9d4cdc4e7f39e965f8ed6bfdafcb3b76e83d45cb",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.bedienung.stapel-groesse.en",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Resize many images at once: resize in Batch Edit",
       "keywords": [
         "resize",
@@ -1736,14 +1881,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "b65bcfe913623b19986191a5865b338deed95163ef40f4f81defcc6040160c5e",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.bedienung.rand-ecken-schatten.de",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Rahmen, abgerundete Ecken und Schatten für viele Bilder",
       "keywords": [
         "rahmen",
@@ -1788,14 +1938,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "5842feac95d1a9f6fd78c4a69b79bca804fde92f55ec4a8fc839b96adac90c15",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.bedienung.rand-ecken-schatten.en",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Border, rounded corners and shadow for many images",
       "keywords": [
         "border",
@@ -1840,14 +1995,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "7a1433e531e251d008ce93f55c9fa7029e0d9a5ee80ccc5ba5895ffc7b347cba",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.bedienung.wasserzeichen.de",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Text-Wasserzeichen auf viele Bilder gleichzeitig setzen",
       "keywords": [
         "wasserzeichen",
@@ -1893,14 +2053,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "e3c617304b241b152e52b38b34ab9b8eaa549fc62df75bf7a3e6b7dd8cbad089",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.bedienung.wasserzeichen.en",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Add a text watermark to many images at once",
       "keywords": [
         "watermark",
@@ -1945,14 +2110,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "c567b9611ea91c0582715a65a3737d27c7d83a3066d45f1b152c528cb3119079",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.bedienung.wasserzeichen-logo.de",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Logo als Wasserzeichen auf viele Bilder setzen",
       "keywords": [
         "logo",
@@ -1990,14 +2160,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "9c267133727eb2ca4601c7f39c93d817952a868ae3704d7c7de7c6695fa00899",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.bedienung.wasserzeichen-logo.en",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Add a logo watermark to many images",
       "keywords": [
         "logo",
@@ -2036,14 +2211,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "f4deba4d311522316e16b08ad28015417524c0774b4ba38aabdfa89f46ec39e7",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.bedienung.rezepte.de",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Rezepte: Einstellungen speichern und auf neue Bilder anwenden",
       "keywords": [
         "rezept",
@@ -2091,14 +2271,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "692a101715b77848ce4c3c46bd04b50d91c0cac6ac3ff7c049dce50d091ae569",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.bedienung.rezepte.en",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Recipes: save settings and apply them to new images",
       "keywords": [
         "recipe",
@@ -2146,14 +2331,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "b8a52bb4ddc0993d3fc89f8a0b1f130d13565165274fe5f65afd5ae41e9375d6",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.bedienung.speichern.de",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Bearbeitete Bilder mit „Speichern…“ als JPG, PNG oder WebP sichern",
       "keywords": [
         "speichern",
@@ -2201,14 +2391,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "6c31f5b66c205f6ed0d7236c4b4d503bac8da3f5dc1612431c800bd81b4389ce",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.bedienung.speichern.en",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Save edited images as JPG, PNG or WebP with “Save As…”",
       "keywords": [
         "save",
@@ -2256,14 +2451,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "ebae7f5ec528f4d1890924066b5ddeeb8168afde2f7ec4f1d4c75bb981b61a64",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.bedienung.zip-export.de",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Bearbeitete Bilder als ZIP-Datei herunterladen",
       "keywords": [
         "zip",
@@ -2305,14 +2505,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "95f97977d4b8cf7e64f8a9e19173d6ab741c6068defaf10b3715bb7e1696e040",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.bedienung.zip-export.en",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Download edited images as a ZIP file",
       "keywords": [
         "zip",
@@ -2354,14 +2559,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "85eb834a8e00bbc918c96c3afa70a56aa0445c6660fc94a7f51ab59246fb23f4",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.bedienung.zielgroesse.de",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Maximale Dateigröße pro Bild festlegen, etwa unter 500 KB",
       "keywords": [
         "dateigröße",
@@ -2413,14 +2623,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "ee0a4d7f4bc54fe753bb6ec3893514cfb0d68fc0bd35e8118afee3f0b9b1fbf2",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.bedienung.zielgroesse.en",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Set a maximum file size per image, such as under 500 KB",
       "keywords": [
         "file size",
@@ -2472,14 +2687,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "9b3d4b772e8ce3ba9d69e416fd8dc955257a895b9d4533ff0aebfa62f13152c6",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.technik.exif-metadaten.de",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "de",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Bleiben EXIF-Daten wie Aufnahmedatum und GPS beim Export erhalten?",
       "keywords": [
         "exif",
@@ -2524,14 +2744,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "5d0ca192f2039c8fa02f655dc67766e7c24976f22785e6b69c6bcb815bc8c52e",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.technik.exif-metadaten.en",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "en",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Are EXIF data such as capture date and GPS kept on export?",
       "keywords": [
         "exif",
@@ -2575,14 +2800,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "b610d092d40b622697a1de7f5e9f2e5d73da40e6cd0cac9c925f5364ab9de682",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.bedienung.svg-export.de",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Bilder als SVG vektorisieren: Einstellungen und Grenzen",
       "keywords": [
         "svg",
@@ -2632,14 +2862,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "cf6466fda66fee5c16594be3a2eba27de0757a452851a0d58a8d7f836ae8b9d4",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.bedienung.svg-export.en",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Vectorize images as SVG: settings and limits",
       "keywords": [
         "svg",
@@ -2689,14 +2924,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "fd84397f31ec80445c3c36a0bcdae3d3b9e98bdbecdf4718874b03c8786dee6f",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.bedienung.pdf-export.de",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "PDF aus Bildern erstellen: Seitenformat, Bilder pro Seite, Kopf- und Fußzeile",
       "keywords": [
         "pdf",
@@ -2759,14 +2999,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "aac6fa57f3dc0a46dd17ecba5dece48ca06209266b9398675a988c514b165fa2",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.bedienung.pdf-export.en",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Create a PDF from images: page size, images per page, header and footer",
       "keywords": [
         "pdf",
@@ -2828,14 +3073,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "436981f24ecf79a74332c862285358fa4442a40254d52c8b091acb9595b994d7",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.bedienung.pdf-passwort.de",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "PDF mit Passwort schützen und Drucken erlauben oder sperren",
       "keywords": [
         "passwort",
@@ -2881,14 +3131,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "edd05fc13fbb950cf1abb617ae6edca5badea09105a191da4d454dc5aa46a05a",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.bedienung.pdf-passwort.en",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Protect a PDF with a password and allow or block printing",
       "keywords": [
         "password",
@@ -2931,14 +3186,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "89c3a04547a5ef91a168a35af7df0e6eee21ab283fcafd1d73b6a44be2b8e9e8",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.bedienung.pdf-wasserzeichen.de",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Wasserzeichen auf allen PDF-Seiten",
       "keywords": [
         "pdf wasserzeichen",
@@ -2980,14 +3240,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "0340db723e804a7a8989c9f23b9c9dbb37c974b9057e666afc7e7cafd2ab81b1",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.bedienung.pdf-wasserzeichen.en",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Watermark on every PDF page",
       "keywords": [
         "pdf watermark",
@@ -3028,14 +3293,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "7a5bad0455fd258ccfb05015410c37fb726e52817c8c3b116326f78b99c0fcf7",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.bedienung.drucken.de",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Bilder direkt drucken",
       "keywords": [
         "drucken",
@@ -3075,14 +3345,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "911e3e8beeed7a16bcbc3a6f174fb6d744d59b586699b8507b2ca5345ab81a96",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.bedienung.drucken.en",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Print images directly",
       "keywords": [
         "print",
@@ -3122,14 +3397,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "ba43bfb8ab82b238469e6f33e538650e26c4c5f003b6ce00a38a48af16744c79",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.bedienung.bildkommentar.de",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Bildunterschrift im PDF: Kommentar unter ein Bild setzen",
       "keywords": [
         "kommentar",
@@ -3166,14 +3446,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "1aeb1f2dcfe07a7fe8744b856555588b95254e6949b07125c31d7e9000592ac4",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.bedienung.bildkommentar.en",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Image caption in the PDF: put a comment below an image",
       "keywords": [
         "comment",
@@ -3210,14 +3495,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "03a1efb2c3dc07388c0eb4fe116641fd64d17e8fc3fef62ffae47a4f010e84e1",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.bedienung.pdf-designer.de",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "PDF-Designer: eigene Startseite und Kommentarseiten gestalten",
       "keywords": [
         "startseite",
@@ -3280,14 +3570,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "fd22cab5462202c4d4b2eba0e81f518122246924c8747d51beec79b3d2471797",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.bedienung.pdf-designer.en",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "PDF designer: design your own front page and comment pages",
       "keywords": [
         "front page",
@@ -3349,14 +3644,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "23e73bfdfa8abb45e17230073c33f12e9e03c8d49dafeb553c87ec17a131eb3b",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.bedienung.pdf-designer-seiten.de",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "PDF-Designer: Seiten verwalten, Elemente ausrichten, Hintergrund setzen",
       "keywords": [
         "neue seite",
@@ -3417,14 +3717,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "9c22d6c670c43b85073be875153680f91c24aebb59006515a91bb405d7976f8c",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.bedienung.pdf-designer-seiten.en",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "PDF designer: manage pages, align elements, set the background",
       "keywords": [
         "new page",
@@ -3485,14 +3790,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "851e4a2343c2cc54282f12734c893175cbad1cb4520d85cd625e054b7354f8e0",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.bedienung.pdf-vorlagen.de",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Vorlagen im PDF-Designer: Fotobuch, Bericht, eigene Vorlagen",
       "keywords": [
         "vorlage",
@@ -3537,14 +3847,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "6a2504ded9138c6fb32208657cbb428cace0a90ac1edcf85c8b0b468caaf41db",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.bedienung.pdf-vorlagen.en",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Templates in the PDF designer: photo book, report, your own templates",
       "keywords": [
         "template",
@@ -3587,14 +3902,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "7b605f4b946ee589e67e7b279ae45787065a20b2aad4186aff7352a961b177b7",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.bedienung.einzelbild-editor.de",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Einzelbild-Editor öffnen, übernehmen und speichern",
       "keywords": [
         "einzelbild",
@@ -3634,14 +3954,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "f3f527f2864ade361ef86ba1997ae675c35722bea456ecffa8f66fd85ab979e8",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.bedienung.einzelbild-editor.en",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Open, apply and save in the single image editor",
       "keywords": [
         "single image",
@@ -3681,14 +4006,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "7e24433563b5b593139ae8fd70b0ccfaae0dee48a3d83c0f097aa2b6082ffef8",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.bedienung.editor-filter-vergleich.de",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Einzelbild-Editor: Filter, Vorher-Nachher-Vergleich und Look auf alle Bilder übertragen",
       "keywords": [
         "vorher",
@@ -3732,14 +4062,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "528a3b397b4c58451a10d8b7a7aac1aee46c18cc8a4318bd92838ea5f732618b",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.bedienung.editor-filter-vergleich.en",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Single image editor: filters, before/after comparison and copying a look to all images",
       "keywords": [
         "before",
@@ -3783,14 +4118,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "fa58f46660820170349fc89a0cafa2fe5392b1902d4fbdfb6da69bb4d584d0ac",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.bedienung.editor-text.de",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Text auf ein Bild schreiben im Einzelbild-Editor",
       "keywords": [
         "text",
@@ -3843,14 +4183,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "1dcbada6f0aeae83cae50c788a8ce6441ac5fbde5c5293ced97841ffb7be01dd",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.bedienung.editor-text.en",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Write text on an image in the single image editor",
       "keywords": [
         "text",
@@ -3903,14 +4248,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "15354d04f1fe297c48b468dfa9f6b85bcaf5c27d81dac9d4b115d60752bfeeb5",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.bedienung.editor-zuschneiden-drehen.de",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Ein Bild zuschneiden, drehen, spiegeln oder begradigen",
       "keywords": [
         "zuschneiden",
@@ -3967,14 +4317,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "6a25a200f54359cd9cb86278cc85707a7df3e003ed0a2fc48920610dad757da9",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.bedienung.editor-zuschneiden-drehen.en",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Crop, rotate, flip or straighten an image",
       "keywords": [
         "crop",
@@ -4028,14 +4383,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "124cef86e0b3a45e8ba5a21faab85929022edcdfde8ad22746b0cc6ca69ced0d",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.bedienung.editor-groesse-download.de",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Einzelbild-Editor: Größe ändern und Bild direkt herunterladen",
       "keywords": [
         "größe ändern",
@@ -4088,14 +4448,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "60251d7c9e76d11a14eef6408099c370a283fc9de5ac879f15052330b6878676",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.bedienung.editor-groesse-download.en",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Single image editor: resize and download the image directly",
       "keywords": [
         "resize",
@@ -4148,14 +4513,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "5c6de8184e760d105d5866b75b8893c29f303e6e5a1d6af171a7404a083eb2ba",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.technik.sitzung-speicher.de",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "de",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Bleiben meine Bilder nach dem Neuladen erhalten? Was speichert der Browser?",
       "keywords": [
         "neuladen",
@@ -4219,14 +4589,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "13dc82867a5a9aedda9b5c65e28f331c4fa7465a5190c921cbda84f41f1fa0ee",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.technik.sitzung-speicher.en",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "en",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Are my images kept after reloading? What does the browser store?",
       "keywords": [
         "reload",
@@ -4290,14 +4665,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "01f9515c19c5f29d02fdb3a269f0f9162970043b11389ed1ff311afb987d9a19",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.bedienung.andere-tools.de",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Nach dem Export: weiter bearbeiten, neues Projekt oder Bilder an andere Tools übergeben",
       "keywords": [
         "export erfolgreich",
@@ -4350,14 +4730,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "74327e051caab323842e9ab78f34a26a45dc653a3d6f931b29c798d06d717115",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.bedienung.andere-tools.en",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "After the export: keep editing, new project or pass images to other tools",
       "keywords": [
         "export successful",
@@ -4410,14 +4795,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "c27a23e9e7b6a5331ade062d93a141e74fc313c8f9531dccf6bc1d811e207432",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.fehler.meldungen.de",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "de",
       "topic": "fehler",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Häufige Meldungen der Batch Bildbearbeitung und was sie bedeuten",
       "keywords": [
         "fehlermeldung",
@@ -4470,14 +4860,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "c68f5a904a7fef4362f3833650ded3052f16bcc44690eee32b2c6a99e4632583",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.fehler.meldungen.en",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "en",
       "topic": "fehler",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Common messages of the Batch Image Editor and what they mean",
       "keywords": [
         "error message",
@@ -4528,14 +4923,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "99c31ca1adaec6c339d14ef6070d8b50c346548ed05e1168015d9769ba7cada9",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.bedienung.tastenkuerzel.de",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Tastenkürzel der Batch Bildbearbeitung",
       "keywords": [
         "tastenkürzel",
@@ -4584,14 +4984,19 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "7af44521eed12b2cb49d2df36141dd75eefc8f8f9a242acb38902ae4a4d8a834",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "bilder-batchbearbeitung.bedienung.tastenkuerzel.en",
       "tool_id": "bilder-batchbearbeitung",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Keyboard shortcuts of the Batch Image Editor",
       "keywords": [
         "keyboard shortcuts",
@@ -4641,7 +5046,12 @@
           "commit": "0b52a3c414",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "f5a92bcd008da573b4b0bc2861d50faee92a759280cbcc312b4ad2074deb0aa0",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     }
   ]
 }
