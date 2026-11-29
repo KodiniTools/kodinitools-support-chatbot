@@ -23,33 +23,36 @@
         "schließen",
         "dokument schließen",
         "dokument löschen",
+        "geschlossen",
+        "zurückholen",
+        "versehentlich geschlossen",
         "wechseln",
         "alt+1",
         "strg+m",
         "unbenannt"
       ],
       "public_url": "https://kodinitools.com/texteditor/app",
-      "content": "Jedes Dokument hat oben einen eigenen Tab.\n- Neu: „Neu“ in der Werkzeugleiste, das „+“ hinter den Tabs oder Strg+M (Mac: ⌘+M).\n- Wechseln: Tab anklicken oder Alt+1 bis Alt+9 (Alt+9 springt zum letzten Dokument).\n- Umbenennen: Doppelklick auf den Tab oder auf das Stift-Symbol „✎“, Namen eingeben, mit Enter bestätigen (Esc bricht ab). Solange ein Dokument „Unbenannt“ heißt, zeigt der Tab die erste Textzeile als Namen.\n- Schließen: „✕“ am Tab. Es erscheint nur, wenn mehr als ein Dokument offen ist.\nWichtig: Schließen löscht das Dokument ohne Rückfrage aus dem Browser, und es lässt sich nicht rückgängig machen. Speichern Sie es vorher als Datei oder legen Sie eine Sicherung an („Speichern ▾“ → „Sicherung exportieren“).",
+      "content": "Jedes Dokument hat oben einen eigenen Tab.\n- Neu: „Neu“ in der Werkzeugleiste, das „+“ hinter den Tabs oder Strg+M (Mac: ⌘+M).\n- Wechseln: Tab anklicken oder Alt+1 bis Alt+9 (Alt+9 springt zum letzten Dokument).\n- Umbenennen: Doppelklick auf den Tab oder auf das Stift-Symbol „✎“, Namen eingeben, mit Enter bestätigen (Esc bricht ab). Solange ein Dokument „Unbenannt“ heißt, zeigt der Tab die erste Textzeile als Namen.\n- Schließen: „✕“ am Tab. Es erscheint nur, wenn mehr als ein Dokument offen ist.\nNach dem Schließen erscheint einige Sekunden lang „Dokument geschlossen“ mit „Rückgängig“; ein Klick holt das Dokument an seinen Platz zurück. Danach ist es aus dem Browser gelöscht. Speichern Sie wichtige Texte vorher als Datei oder legen Sie eine Sicherung an („Speichern ▾“ → „Sicherung exportieren“).",
       "facts": [],
       "provenance": [
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/components/DocumentTabs.vue"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/stores/editor.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/views/EditorView.vue"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/i18n/messages.ts"
         }
       ]
@@ -76,33 +79,36 @@
         "close",
         "close document",
         "delete document",
+        "closed",
+        "bring back",
+        "closed by accident",
         "switch",
         "alt+1",
         "ctrl+m",
         "untitled"
       ],
       "public_url": "https://kodinitools.com/texteditor/app?lang=en",
-      "content": "Each document has its own tab at the top.\n- New: “New” in the toolbar, the “+” after the tabs or Ctrl+M (Mac: ⌘+M).\n- Switch: click a tab or press Alt+1 to Alt+9 (Alt+9 jumps to the last document).\n- Rename: double-click the tab or click the pencil icon “✎”, type a name and press Enter (Esc cancels). As long as a document is called “Untitled”, the tab shows its first line of text as the name.\n- Close: “✕” on the tab. It only appears when more than one document is open.\nImportant: closing deletes the document from the browser without asking, and it cannot be undone. Save it as a file first or create a backup (“Save ▾” → “Export backup”).",
+      "content": "Each document has its own tab at the top.\n- New: “New” in the toolbar, the “+” after the tabs or Ctrl+M (Mac: ⌘+M).\n- Switch: click a tab or press Alt+1 to Alt+9 (Alt+9 jumps to the last document).\n- Rename: double-click the tab or click the pencil icon “✎”, type a name and press Enter (Esc cancels). As long as a document is called “Untitled”, the tab shows its first line of text as the name.\n- Close: “✕” on the tab. It only appears when more than one document is open.\nAfter closing, “Document closed” with “Undo” appears for a few seconds; one click brings the document back to its place. After that it is deleted from the browser. Save important texts as a file first or create a backup (“Save ▾” → “Export backup”).",
       "facts": [],
       "provenance": [
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/components/DocumentTabs.vue"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/stores/editor.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/views/EditorView.vue"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/i18n/messages.ts"
         }
       ]
@@ -137,32 +143,32 @@
         "welche formate"
       ],
       "public_url": "https://kodinitools.com/texteditor/app",
-      "content": "Mit „Öffnen“ (Strg+O) oder durch Ziehen einer Datei ins Editorfenster öffnen Sie Textdateien. Jede Datei wird ein neues Dokument mit ihrem Dateinamen; vorhandene Dokumente bleiben erhalten. Die Datei wird nur in Ihrem Browser gelesen, nichts wird hochgeladen.\nWas geht:\n- TXT und Markdown (.md, .markdown) sowie andere Textdateien wie CSV oder LOG: Der Text erscheint unverändert. Markdown-Zeichen wie „#“ oder „**“ bleiben sichtbar; die formatierte Ansicht zeigt die Markdown-Vorschau.\n- HTML (.html, .htm): wird als Quelltext geöffnet, die Tags bleiben als Text sichtbar und bearbeitbar. Unverändert speichern Sie ihn mit „Als HTML (Quelltext)“.\n- Ins Fenster ziehen können Sie außerdem Bilder (werden eingefügt) und eine Sicherung (.json, wird wiederhergestellt).\nWord-, OpenOffice- oder RTF-Dateien (DOCX, ODT, RTF) kann der Texteditor nicht öffnen. Speichern Sie sie in Ihrem Programm als TXT oder kopieren Sie den Text und fügen Sie ihn ein.",
+      "content": "Mit „Öffnen“ (Strg+O) oder durch Ziehen einer Datei ins Editorfenster öffnen Sie Textdateien. Jede Datei wird ein neues Dokument mit ihrem Dateinamen; vorhandene Dokumente bleiben erhalten. Die Datei wird nur in Ihrem Browser gelesen, nichts wird hochgeladen.\nWas geht:\n- TXT und Markdown (.md, .markdown) sowie andere Textdateien wie CSV oder LOG: Der Text erscheint unverändert. Markdown-Zeichen wie „#“ oder „**“ und HTML-Tags wie „<br>“ bleiben sichtbar; die formatierte Ansicht zeigt die Markdown-Vorschau.\n- HTML (.html, .htm): wird als Quelltext geöffnet, die Tags bleiben als Text sichtbar und bearbeitbar. Unverändert speichern Sie ihn mit „Als HTML (Quelltext)“.\n- Ins Fenster ziehen können Sie außerdem Bilder (werden eingefügt) und eine Sicherung (.json, wird wiederhergestellt).\nWord-, OpenOffice- oder RTF-Dateien (DOCX, ODT, RTF) kann der Texteditor nicht öffnen. Speichern Sie sie in Ihrem Programm als TXT oder kopieren Sie den Text und fügen Sie ihn ein.",
       "facts": [],
       "provenance": [
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/components/EditorToolbar.vue"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/views/EditorView.vue"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/utils/files.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/utils/richText.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/i18n/messages.ts"
         }
       ]
@@ -197,32 +203,32 @@
         "which formats"
       ],
       "public_url": "https://kodinitools.com/texteditor/app?lang=en",
-      "content": "Use “Open” (Ctrl+O) or drag a file into the editor window to open text files. Each file becomes a new document with its file name; existing documents are kept. The file is only read in your browser; nothing is uploaded.\nWhat works:\n- TXT and Markdown (.md, .markdown) and other text files such as CSV or LOG: the text appears unchanged. Markdown characters such as “#” or “**” stay visible; the formatted view is shown in the Markdown preview.\n- HTML (.html, .htm): opens as source code; the tags stay visible and editable as text. Save it unchanged with “As HTML (source)”.\n- You can also drop images (they are inserted) and a backup (.json, it is restored) into the window.\nThe Text Editor cannot open Word, OpenOffice or RTF files (DOCX, ODT, RTF). Save them as TXT in your program, or copy the text and paste it.",
+      "content": "Use “Open” (Ctrl+O) or drag a file into the editor window to open text files. Each file becomes a new document with its file name; existing documents are kept. The file is only read in your browser; nothing is uploaded.\nWhat works:\n- TXT and Markdown (.md, .markdown) and other text files such as CSV or LOG: the text appears unchanged. Markdown characters such as “#” or “**” and HTML tags such as “<br>” stay visible; the formatted view is shown in the Markdown preview.\n- HTML (.html, .htm): opens as source code; the tags stay visible and editable as text. Save it unchanged with “As HTML (source)”.\n- You can also drop images (they are inserted) and a backup (.json, it is restored) into the window.\nThe Text Editor cannot open Word, OpenOffice or RTF files (DOCX, ODT, RTF). Save them as TXT in your program, or copy the text and paste it.",
       "facts": [],
       "provenance": [
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/components/EditorToolbar.vue"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/views/EditorView.vue"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/utils/files.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/utils/richText.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/i18n/messages.ts"
         }
       ]
@@ -258,27 +264,27 @@
       "provenance": [
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/components/EditorToolbar.vue"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/utils/exportHtml.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/utils/htmlToMarkdown.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/utils/exportPdf.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/i18n/messages.ts"
         }
       ]
@@ -314,27 +320,27 @@
       "provenance": [
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/components/EditorToolbar.vue"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/utils/exportHtml.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/utils/htmlToMarkdown.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/utils/exportPdf.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/i18n/messages.ts"
         }
       ]
@@ -363,32 +369,32 @@
         "als bild"
       ],
       "public_url": "https://kodinitools.com/texteditor/app",
-      "content": "„Speichern ▾“ → „Als PDF“ (oder Strg+Shift+S) erzeugt die PDF direkt im Browser. Unter dem Menüpunkt steht das Format, etwa „A4 · Hochformat“. Ist als Seite „Bildschirm“ gewählt, entsteht eine PDF in A4 Hochformat. Text erscheint auf weißem Papier, ohne eigene Textfarbe in Dunkelgrau, auch im dunklen Design.\nGut zu wissen: Die Seiten werden als Bilder in die PDF gelegt, damit Schrift und Umbruch genau wie in der Vorschau aussehen. Deshalb lässt sich der Text in dieser PDF nicht markieren, kopieren oder durchsuchen, und Links sind darin nicht anklickbar.\nBrauchen Sie markierbaren Text oder klickbare Links, nutzen Sie „Drucken“ (Strg+P) und wählen Sie im Druckdialog als Ziel „Als PDF speichern“.\nErscheint „PDF-Export fehlgeschlagen“, laden Sie die Seite neu und versuchen Sie es erneut; bei sehr langen Dokumenten mit vielen Bildern hilft es, den Text auf mehrere Dokumente aufzuteilen oder über „Drucken“ zu gehen.",
+      "content": "„Speichern ▾“ → „Als PDF“ (oder Strg+Shift+S) erzeugt die PDF direkt im Browser. Unter dem Menüpunkt steht das Format, etwa „A4 · Hochformat“. Ist als Seite „Bildschirm“ gewählt, entsteht eine PDF in A4 Hochformat. Text erscheint auf weißem Papier, ohne eigene Textfarbe in Dunkelgrau, auch im dunklen Design.\nGut zu wissen: Die Seiten werden als Bilder in die PDF gelegt, damit Schrift und Umbruch genau wie in der Vorschau aussehen. Deshalb lässt sich der Text in dieser PDF nicht markieren, kopieren oder durchsuchen. Links im Text und verlinkte Bilder bleiben anklickbar (Webadressen, E-Mail- und Telefon-Links).\nBrauchen Sie markierbaren Text, nutzen Sie „Drucken“ (Strg+P) und wählen Sie im Druckdialog als Ziel „Als PDF speichern“.\nErscheint „PDF-Export fehlgeschlagen“, laden Sie die Seite neu und versuchen Sie es erneut; bei sehr langen Dokumenten mit vielen Bildern hilft es, den Text auf mehrere Dokumente aufzuteilen oder über „Drucken“ zu gehen.",
       "facts": [],
       "provenance": [
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/views/EditorView.vue"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/utils/exportPdf.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/utils/pageRenderOptions.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/composables/usePageFormatLabel.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/i18n/messages.ts"
         }
       ]
@@ -417,32 +423,32 @@
         "as image"
       ],
       "public_url": "https://kodinitools.com/texteditor/app?lang=en",
-      "content": "“Save ▾” → “As PDF” (or Ctrl+Shift+S) creates the PDF directly in the browser. Below the menu item you see the size, for example “A4 · Portrait”. If the page is set to “Screen”, the PDF is A4 portrait. Text appears on white paper, in dark gray if no text color is set, even in the dark theme.\nGood to know: the pages are placed in the PDF as images so that font and line breaks look exactly like the preview. That is why the text in this PDF cannot be selected, copied or searched, and links in it are not clickable.\nIf you need selectable text or clickable links, use “Print” (Ctrl+P) and choose “Save as PDF” as the destination in the print dialog.\nIf “PDF export failed” appears, reload the page and try again; for very long documents with many images, split the text into several documents or use “Print” instead.",
+      "content": "“Save ▾” → “As PDF” (or Ctrl+Shift+S) creates the PDF directly in the browser. Below the menu item you see the size, for example “A4 · Portrait”. If the page is set to “Screen”, the PDF is A4 portrait. Text appears on white paper, in dark gray if no text color is set, even in the dark theme.\nGood to know: the pages are placed in the PDF as images so that font and line breaks look exactly like the preview. That is why the text in this PDF cannot be selected, copied or searched. Links in the text and linked images stay clickable (web addresses, email and phone links).\nIf you need selectable text, use “Print” (Ctrl+P) and choose “Save as PDF” as the destination in the print dialog.\nIf “PDF export failed” appears, reload the page and try again; for very long documents with many images, split the text into several documents or use “Print” instead.",
       "facts": [],
       "provenance": [
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/views/EditorView.vue"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/utils/exportPdf.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/utils/pageRenderOptions.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/composables/usePageFormatLabel.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/i18n/messages.ts"
         }
       ]
@@ -473,27 +479,27 @@
       "provenance": [
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/views/EditorView.vue"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/components/PrintRoot.vue"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/utils/pageFormats.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/utils/printLayout.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/i18n/messages.ts"
         }
       ]
@@ -523,27 +529,27 @@
       "provenance": [
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/views/EditorView.vue"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/components/PrintRoot.vue"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/utils/pageFormats.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/utils/printLayout.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/i18n/messages.ts"
         }
       ]
@@ -573,22 +579,22 @@
       "provenance": [
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/views/EditorView.vue"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/views/PreviewView.vue"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/components/PagePreview.vue"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/i18n/messages.ts"
         }
       ]
@@ -618,22 +624,22 @@
       "provenance": [
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/views/EditorView.vue"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/views/PreviewView.vue"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/components/PagePreview.vue"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/i18n/messages.ts"
         }
       ]
@@ -670,27 +676,27 @@
       "provenance": [
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/components/FormatBar.vue"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/utils/pageFormats.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/composables/usePageView.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/stores/editor.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/i18n/messages.ts"
         }
       ]
@@ -727,27 +733,27 @@
       "provenance": [
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/components/FormatBar.vue"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/utils/pageFormats.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/composables/usePageView.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/stores/editor.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/i18n/messages.ts"
         }
       ]
@@ -789,27 +795,27 @@
       "provenance": [
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/components/FormatBar.vue"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/stores/editor.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/config/fonts.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/components/NumberStepper.vue"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/i18n/messages.ts"
         }
       ]
@@ -848,27 +854,27 @@
       "provenance": [
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/components/FormatBar.vue"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/stores/editor.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/config/fonts.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/components/NumberStepper.vue"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/i18n/messages.ts"
         }
       ]
@@ -905,22 +911,22 @@
       "provenance": [
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/components/FormatBar.vue"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/composables/useRichText.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/utils/richText.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/i18n/messages.ts"
         }
       ]
@@ -955,22 +961,22 @@
       "provenance": [
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/components/FormatBar.vue"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/composables/useRichText.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/utils/richText.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/i18n/messages.ts"
         }
       ]
@@ -1006,17 +1012,17 @@
       "provenance": [
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/components/FormatBar.vue"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/composables/useRichText.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/i18n/messages.ts"
         }
       ]
@@ -1052,17 +1058,17 @@
       "provenance": [
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/components/FormatBar.vue"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/composables/useRichText.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/i18n/messages.ts"
         }
       ]
@@ -1094,35 +1100,36 @@
         "bild löschen",
         "bild verlinken",
         "bild verschwunden",
-        "bild nicht sichtbar"
+        "bild nicht sichtbar",
+        "bild konnte nicht gelesen werden"
       ],
       "public_url": "https://kodinitools.com/texteditor/app",
-      "content": "Ein Bild fügen Sie über „Bild“ in der Werkzeugleiste ein, durch Ziehen ins Fenster, mit Strg+V oder über „Einfügen“. Über „Bild“ wählbar sind PNG, JPEG, GIF und WebP.\n- Das Bild liegt frei auf dem Blatt: ziehen Sie es mit der Maus an die gewünschte Stelle und ändern Sie die Größe am Griff.\n- Am ausgewählten Bild: „Bild verlinken“ (Adresse eingeben, „Übernehmen“, „Link entfernen“) und „Bild löschen“; löschen geht auch mit Entf.\n- Große Bilder werden auf höchstens 1400 Pixel an der längsten Seite verkleinert.\n- Bilder brauchen ein Papierformat. Ist „Bildschirm“ gewählt, stellt der Editor beim Einfügen auf A4 um. Wechseln Sie später zurück auf „Bildschirm“, sind die Bilder ausgeblendet, aber nicht gelöscht.\nBilder erscheinen in PDF, Druck, Vorschau und „Als HTML“, nicht in .txt und .md. Passiert beim Einfügen nichts, kann der Browser das Format nicht lesen (etwa HEIC); wandeln Sie das Bild vorher mit dem Bildkonverter in JPG oder PNG um.",
+      "content": "Ein Bild fügen Sie über „Bild“ in der Werkzeugleiste ein, durch Ziehen ins Fenster, mit Strg+V oder über „Einfügen“. Über „Bild“ wählbar sind PNG, JPEG, GIF und WebP.\n- Das Bild liegt frei auf dem Blatt: ziehen Sie es mit der Maus an die gewünschte Stelle und ändern Sie die Größe am Griff.\n- Am ausgewählten Bild: „Bild verlinken“ (Adresse eingeben, „Übernehmen“, „Link entfernen“) und „Bild löschen“; löschen geht auch mit Entf.\n- Große Bilder werden auf höchstens 1400 Pixel an der längsten Seite verkleinert.\n- Bilder brauchen ein Papierformat. Ist „Bildschirm“ gewählt, stellt der Editor beim Einfügen auf A4 um. Wechseln Sie später zurück auf „Bildschirm“, sind die Bilder ausgeblendet, aber nicht gelöscht.\nBilder erscheinen in PDF, Druck, Vorschau und „Als HTML“, nicht in .txt und .md. Meldet der Editor „Bild konnte nicht gelesen werden -- bitte als PNG, JPEG, GIF oder WebP einfügen“, kann der Browser das Format nicht lesen (etwa HEIC); wandeln Sie das Bild vorher mit dem Bildkonverter in JPG oder PNG um.",
       "facts": [],
       "provenance": [
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/components/EditorToolbar.vue"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/composables/useEditorImages.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/components/EditorArea.vue"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/utils/files.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/i18n/messages.ts"
         }
       ]
@@ -1154,35 +1161,36 @@
         "delete image",
         "link image",
         "image disappeared",
-        "image not visible"
+        "image not visible",
+        "could not read the image"
       ],
       "public_url": "https://kodinitools.com/texteditor/app?lang=en",
-      "content": "Insert an image with “Image” in the toolbar, by dragging it into the window, with Ctrl+V or via “Paste”. Via “Image” you can choose PNG, JPEG, GIF and WebP.\n- The image sits freely on the sheet: drag it with the mouse to where you want it and change the size with the handle.\n- On the selected image: “Link image” (enter the address, “Apply”, “Remove link”) and “Delete image”; Delete also works.\n- Large images are reduced to at most 1400 pixels on the longest side.\n- Images need a paper size. If “Screen” is selected, the editor switches to A4 when inserting. If you later switch back to “Screen”, the images are hidden but not deleted.\nImages appear in PDF, print, preview and “As HTML”, not in .txt and .md. If nothing happens when inserting, the browser cannot read the format (such as HEIC); convert the image to JPG or PNG with the Image Converter first.",
+      "content": "Insert an image with “Image” in the toolbar, by dragging it into the window, with Ctrl+V or via “Paste”. Via “Image” you can choose PNG, JPEG, GIF and WebP.\n- The image sits freely on the sheet: drag it with the mouse to where you want it and change the size with the handle.\n- On the selected image: “Link image” (enter the address, “Apply”, “Remove link”) and “Delete image”; Delete also works.\n- Large images are reduced to at most 1400 pixels on the longest side.\n- Images need a paper size. If “Screen” is selected, the editor switches to A4 when inserting. If you later switch back to “Screen”, the images are hidden but not deleted.\nImages appear in PDF, print, preview and “As HTML”, not in .txt and .md. If the editor reports “Could not read the image -- please insert PNG, JPEG, GIF or WebP”, the browser cannot read the format (such as HEIC); convert the image to JPG or PNG with the Image Converter first.",
       "facts": [],
       "provenance": [
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/components/EditorToolbar.vue"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/composables/useEditorImages.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/components/EditorArea.vue"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/utils/files.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/i18n/messages.ts"
         }
       ]
@@ -1212,27 +1220,27 @@
         "weitersuchen"
       ],
       "public_url": "https://kodinitools.com/texteditor/app",
-      "content": "„Suchen“ in der Werkzeugleiste oder Strg+F öffnet die Suchleiste.\n1. Suchbegriff eingeben. Die Leiste zeigt die Trefferzahl, etwa „3 Treffer“.\n2. Mit Enter oder dem Pfeil springen Sie zum nächsten Treffer, mit Shift+Enter zum vorherigen. Bei geschlossener Leiste geht das mit Strg+G und Strg+Shift+G.\n3. Für Ersetzen das Feld „Ersetzen durch“ füllen und „Ersetzen“ (aktueller Treffer) oder „Alle“ klicken. Die Meldung nennt die Anzahl, etwa „5 Stellen ersetzt“. Strg+Z macht es rückgängig.\nOptionen: „Groß/Klein“ beachtet die Schreibweise, „Ganzes Wort“ findet nur ganze Wörter, „Regex“ erlaubt reguläre Ausdrücke. Ein ungültiger regulärer Ausdruck ergibt „Keine Treffer“.\nHinweis: Mit „Ganzes Wort“ werden Wörter, die mit einem Umlaut oder Akzent beginnen oder enden (etwa „über“ oder „Café“), derzeit nicht gefunden. Schalten Sie die Option dafür aus. Esc schließt die Suche.",
+      "content": "„Suchen“ in der Werkzeugleiste oder Strg+F öffnet die Suchleiste.\n1. Suchbegriff eingeben. Die Leiste zeigt die Trefferzahl, etwa „3 Treffer“.\n2. Mit Enter oder dem Pfeil springen Sie zum nächsten Treffer, mit Shift+Enter zum vorherigen. Bei geschlossener Leiste geht das mit Strg+G und Strg+Shift+G.\n3. Für Ersetzen das Feld „Ersetzen durch“ füllen und „Ersetzen“ (aktueller Treffer) oder „Alle“ klicken. Die Meldung nennt die Anzahl, etwa „5 Stellen ersetzt“. Strg+Z macht es rückgängig.\nOptionen: „Groß/Klein“ beachtet die Schreibweise, „Ganzes Wort“ findet nur ganze Wörter, „Regex“ erlaubt reguläre Ausdrücke. „Ganzes Wort“ funktioniert auch mit Umlauten und Akzenten, etwa „über“ oder „Café“. Ein ungültiger regulärer Ausdruck ergibt „Keine Treffer“. Esc schließt die Suche.",
       "facts": [],
       "provenance": [
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/components/FindReplace.vue"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/composables/useEditorFind.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/utils/find.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/i18n/messages.ts"
         }
       ]
@@ -1262,27 +1270,27 @@
         "find next"
       ],
       "public_url": "https://kodinitools.com/texteditor/app?lang=en",
-      "content": "“Find” in the toolbar or Ctrl+F opens the search bar.\n1. Enter the search term. The bar shows the number of matches, for example “3 matches”.\n2. Enter or the arrow jumps to the next match, Shift+Enter to the previous one. With the bar closed, use Ctrl+G and Ctrl+Shift+G.\n3. To replace, fill in “Replace with” and click “Replace” (current match) or “All”. The message shows the number, for example “5 occurrences replaced”. Ctrl+Z undoes it.\nOptions: “Case” respects upper and lower case, “Whole word” finds whole words only, “Regex” allows regular expressions. An invalid regular expression gives “No matches”.\nNote: with “Whole word”, words that begin or end with an umlaut or accent (such as “über” or “café”) are currently not found. Switch the option off for them. Esc closes the search.",
+      "content": "“Find” in the toolbar or Ctrl+F opens the search bar.\n1. Enter the search term. The bar shows the number of matches, for example “3 matches”.\n2. Enter or the arrow jumps to the next match, Shift+Enter to the previous one. With the bar closed, use Ctrl+G and Ctrl+Shift+G.\n3. To replace, fill in “Replace with” and click “Replace” (current match) or “All”. The message shows the number, for example “5 occurrences replaced”. Ctrl+Z undoes it.\nOptions: “Case” respects upper and lower case, “Whole word” finds whole words only, “Regex” allows regular expressions. “Whole word” also works with umlauts and accents, such as “über” or “café”. An invalid regular expression gives “No matches”. Esc closes the search.",
       "facts": [],
       "provenance": [
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/components/FindReplace.vue"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/composables/useEditorFind.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/utils/find.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/i18n/messages.ts"
         }
       ]
@@ -1325,22 +1333,22 @@
       "provenance": [
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/components/TransformMenu.vue"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/utils/textTransforms.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/composables/useRichText.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/i18n/messages.ts"
         }
       ]
@@ -1383,22 +1391,22 @@
       "provenance": [
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/components/TransformMenu.vue"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/utils/textTransforms.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/composables/useRichText.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/i18n/messages.ts"
         }
       ]
@@ -1430,22 +1438,22 @@
       "provenance": [
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/components/MarkdownPreview.vue"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/utils/htmlToMarkdown.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/utils/markdown.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/i18n/messages.ts"
         }
       ]
@@ -1477,22 +1485,22 @@
       "provenance": [
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/components/MarkdownPreview.vue"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/utils/htmlToMarkdown.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/utils/markdown.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/i18n/messages.ts"
         }
       ]
@@ -1527,17 +1535,17 @@
       "provenance": [
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/components/StatusBar.vue"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/composables/useTextStats.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/i18n/messages.ts"
         }
       ]
@@ -1572,17 +1580,17 @@
       "provenance": [
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/components/StatusBar.vue"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/composables/useTextStats.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/i18n/messages.ts"
         }
       ]
@@ -1611,22 +1619,22 @@
         "wiederherstellen"
       ],
       "public_url": "https://kodinitools.com/texteditor/app",
-      "content": "Mit „↶“ (Strg+Z) machen Sie den letzten Schritt rückgängig, mit „↷“ (Strg+Y oder Strg+Shift+Z) wiederholen Sie ihn. Das gilt für Tippen, Textwerkzeuge, Ersetzen, Bilder und auch für Änderungen in der Format-Leiste wie Schrift, Größe oder Farbe.\n- „Text löschen“ leert das aktive Dokument; mit Strg+Z holen Sie den Text zurück.\n- Jedes Dokument hat einen eigenen Verlauf mit bis zu 200 Schritten.\nGrenzen: Der Verlauf gilt nur, solange die Seite offen ist. Nach dem Neuladen beginnt er neu. Ein mit „✕“ geschlossenes Dokument lässt sich nicht zurückholen.",
+      "content": "Mit „↶“ (Strg+Z) machen Sie den letzten Schritt rückgängig, mit „↷“ (Strg+Y oder Strg+Shift+Z) wiederholen Sie ihn. Das gilt für Tippen, Textwerkzeuge, Ersetzen, Bilder und auch für Änderungen in der Format-Leiste wie Schrift, Größe oder Farbe.\n- „Text löschen“ leert das aktive Dokument; mit Strg+Z holen Sie den Text zurück.\n- Jedes Dokument hat einen eigenen Verlauf mit bis zu 200 Schritten.\nGrenzen: Der Verlauf gilt nur, solange die Seite offen ist. Nach dem Neuladen beginnt er neu. Ein mit „✕“ geschlossenes Dokument holen Sie nur mit „Rückgängig“ im Hinweis direkt nach dem Schließen zurück.",
       "facts": [],
       "provenance": [
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/stores/editor.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/components/EditorToolbar.vue"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/i18n/messages.ts"
         }
       ]
@@ -1650,22 +1658,22 @@
         "restore"
       ],
       "public_url": "https://kodinitools.com/texteditor/app?lang=en",
-      "content": "“↶” (Ctrl+Z) undoes the last step, “↷” (Ctrl+Y or Ctrl+Shift+Z) redoes it. This covers typing, text tools, replacing, images and also changes in the format bar such as font, size or color.\n- “Clear text” empties the active document; Ctrl+Z brings the text back.\n- Each document has its own history of up to 200 steps.\nLimits: the history only lasts while the page is open. After reloading it starts again. A document closed with “✕” cannot be brought back.",
+      "content": "“↶” (Ctrl+Z) undoes the last step, “↷” (Ctrl+Y or Ctrl+Shift+Z) redoes it. This covers typing, text tools, replacing, images and also changes in the format bar such as font, size or color.\n- “Clear text” empties the active document; Ctrl+Z brings the text back.\n- Each document has its own history of up to 200 steps.\nLimits: the history only lasts while the page is open. After reloading it starts again. A document closed with “✕” can only be brought back with “Undo” in the message right after closing.",
       "facts": [],
       "provenance": [
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/stores/editor.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/components/EditorToolbar.vue"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/i18n/messages.ts"
         }
       ]
@@ -1699,22 +1707,22 @@
       "provenance": [
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/components/EditorToolbar.vue"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/utils/files.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/composables/useRichText.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/i18n/messages.ts"
         }
       ]
@@ -1748,22 +1756,22 @@
       "provenance": [
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/components/EditorToolbar.vue"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/utils/files.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/composables/useRichText.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/i18n/messages.ts"
         }
       ]
@@ -1795,22 +1803,22 @@
       "provenance": [
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/components/EditorToolbar.vue"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/composables/useShareDocument.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/utils/share.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/i18n/messages.ts"
         }
       ]
@@ -1841,22 +1849,22 @@
       "provenance": [
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/components/EditorToolbar.vue"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/composables/useShareDocument.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/utils/share.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/i18n/messages.ts"
         }
       ]
@@ -1888,22 +1896,22 @@
       "provenance": [
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/components/EditorToolbar.vue"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/stores/editor.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/views/EditorView.vue"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/i18n/messages.ts"
         }
       ]
@@ -1934,22 +1942,22 @@
       "provenance": [
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/components/EditorToolbar.vue"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/stores/editor.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/views/EditorView.vue"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/i18n/messages.ts"
         }
       ]
@@ -1979,17 +1987,17 @@
       "provenance": [
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/views/EditorView.vue"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/components/EditorToolbar.vue"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/i18n/messages.ts"
         }
       ]
@@ -2018,17 +2026,17 @@
       "provenance": [
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/views/EditorView.vue"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/components/EditorToolbar.vue"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/i18n/messages.ts"
         }
       ]
@@ -2061,22 +2069,22 @@
       "provenance": [
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/views/EditorView.vue"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/components/ShortcutHelp.vue"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/composables/useKeyboardShortcuts.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/i18n/messages.ts"
         }
       ]
@@ -2107,22 +2115,22 @@
       "provenance": [
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/views/EditorView.vue"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/components/ShortcutHelp.vue"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/composables/useKeyboardShortcuts.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/i18n/messages.ts"
         }
       ]
@@ -2157,17 +2165,17 @@
       "provenance": [
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/utils/handoff.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/views/EditorView.vue"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/i18n/messages.ts"
         }
       ]
@@ -2201,17 +2209,17 @@
       "provenance": [
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/utils/handoff.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/views/EditorView.vue"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/i18n/messages.ts"
         }
       ]
@@ -2233,6 +2241,8 @@
         "nach neuladen weg",
         "bilder weg",
         "speicher voll",
+        "browser-speicher voll",
+        "speicher nicht verfügbar",
         "browserdaten gelöscht",
         "privates fenster",
         "inkognito",
@@ -2240,22 +2250,22 @@
         "wiederherstellen"
       ],
       "public_url": "https://kodinitools.com/texteditor/app",
-      "content": "Der Texteditor legt Ihre Dokumente nach jeder Änderung automatisch im Speicher dieses Browsers auf diesem Gerät ab. Fehlen sie, liegt es meist an einem dieser Gründe:\n- Anderer Browser, anderes Gerät oder ein privates Fenster: Dort ist der Speicher getrennt bzw. wird beim Schließen geleert.\n- Browserdaten gelöscht oder eine Aufräum-App hat Websitedaten entfernt.\n- Das Dokument wurde mit „✕“ geschlossen; das löscht es endgültig.\n- Der Browser-Speicher ist voll. Er fasst meist nur wenige Megabyte, und Bilder brauchen viel davon. Dann werden neue Änderungen nicht mehr gespeichert, ohne dass eine Meldung erscheint.\nWiederherstellen lassen sich Dokumente nur aus einer Datei oder Sicherung. Legen Sie deshalb regelmäßig eine Sicherung an („Speichern ▾“ → „Sicherung exportieren“) und schließen Sie nicht mehr benötigte Dokumente mit vielen Bildern, nachdem Sie sie gespeichert haben.",
+      "content": "Der Texteditor legt Ihre Dokumente nach jeder Änderung automatisch im Speicher dieses Browsers auf diesem Gerät ab. Fehlen sie, liegt es meist an einem dieser Gründe:\n- Anderer Browser, anderes Gerät oder ein privates Fenster: Dort ist der Speicher getrennt bzw. wird beim Schließen geleert.\n- Browserdaten gelöscht oder eine Aufräum-App hat Websitedaten entfernt.\n- Das Dokument wurde mit „✕“ geschlossen und nicht gleich mit „Rückgängig“ zurückgeholt; dann ist es gelöscht.\n- Der Browser-Speicher ist voll. Er fasst meist nur wenige Megabyte, und Bilder brauchen viel davon. Der Editor meldet dann „Browser-Speicher voll -- neue Änderungen werden nicht mehr gesichert“. Ist der Speicher gesperrt, etwa durch Datenschutz-Einstellungen, erscheint „Browser-Speicher nicht verfügbar“; dann gehen Dokumente beim Schließen der Seite verloren.\nWiederherstellen lassen sich Dokumente nur aus einer Datei oder Sicherung. Legen Sie deshalb regelmäßig eine Sicherung an („Speichern ▾“ → „Sicherung exportieren“) und schließen Sie nicht mehr benötigte Dokumente mit vielen Bildern, nachdem Sie sie gespeichert haben.",
       "facts": [],
       "provenance": [
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/stores/editor.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/utils/richText.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/i18n/messages.ts"
         }
       ]
@@ -2277,6 +2287,8 @@
         "gone after reload",
         "images gone",
         "storage full",
+        "browser storage full",
+        "storage not available",
         "browser data cleared",
         "private window",
         "incognito",
@@ -2284,22 +2296,22 @@
         "restore"
       ],
       "public_url": "https://kodinitools.com/texteditor/app?lang=en",
-      "content": "The Text Editor saves your documents automatically after every change in the storage of this browser on this device. If they are missing, it is usually one of these reasons:\n- Another browser, another device or a private window: there the storage is separate or is cleared when closing.\n- Browser data was cleared, or a cleanup app removed site data.\n- The document was closed with “✕”; that deletes it permanently.\n- The browser storage is full. It usually holds only a few megabytes, and images take up a lot of it. New changes are then no longer saved, without any message.\nDocuments can only be restored from a file or backup. So create a backup regularly (“Save ▾” → “Export backup”) and close documents with many images you no longer need after saving them.",
+      "content": "The Text Editor saves your documents automatically after every change in the storage of this browser on this device. If they are missing, it is usually one of these reasons:\n- Another browser, another device or a private window: there the storage is separate or is cleared when closing.\n- Browser data was cleared, or a cleanup app removed site data.\n- The document was closed with “✕” and not brought back right away with “Undo”; then it is deleted.\n- The browser storage is full. It usually holds only a few megabytes, and images take up a lot of it. The editor then reports “Browser storage full -- new changes are no longer saved”. If the storage is blocked, for example by privacy settings, “Browser storage not available” appears; documents are then lost when the page is closed.\nDocuments can only be restored from a file or backup. So create a backup regularly (“Save ▾” → “Export backup”) and close documents with many images you no longer need after saving them.",
       "facts": [],
       "provenance": [
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/stores/editor.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/utils/richText.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/i18n/messages.ts"
         }
       ]
@@ -2335,27 +2347,27 @@
       "provenance": [
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/components/SaveDialog.vue"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/composables/useSaveDialog.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/utils/saveFile.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/components/EditorToolbar.vue"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/i18n/messages.ts"
         }
       ]
@@ -2391,27 +2403,27 @@
       "provenance": [
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/components/SaveDialog.vue"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/composables/useSaveDialog.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/utils/saveFile.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/components/EditorToolbar.vue"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/i18n/messages.ts"
         }
       ]
@@ -2441,17 +2453,17 @@
       "provenance": [
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "vite.config.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "public/site.webmanifest"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/i18n/messages.ts"
         }
       ]
@@ -2481,17 +2493,17 @@
       "provenance": [
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "vite.config.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "public/site.webmanifest"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/i18n/messages.ts"
         }
       ]
@@ -2522,22 +2534,22 @@
       "provenance": [
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/i18n/index.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/composables/useTheme.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/utils/pageRenderOptions.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/i18n/messages.ts"
         }
       ]
@@ -2568,22 +2580,22 @@
       "provenance": [
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/i18n/index.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/composables/useTheme.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/utils/pageRenderOptions.ts"
         },
         {
           "repo": "Text-Editor",
-          "commit": "929eeea43c",
+          "commit": "2f35722ea3",
           "path": "src/i18n/messages.ts"
         }
       ]

@@ -449,6 +449,12 @@
     { "q": "Texteditor Tastenkürzel", "lang": "de", "expect": "answer", "tool": "text-editor", "hit": "text-editor.bedienung.tastenkuerzel" },
     { "q": "Kann der Texteditor Word-Dateien öffnen?", "lang": "de", "expect": "answer", "tool": "text-editor", "hit": "text-editor.bedienung.oeffnen-ziehen" },
     { "q": "text editor pdf text not selectable", "lang": "en", "expect": "answer", "tool": "text-editor", "hit": "text-editor.bedienung.pdf-export" },
-    { "q": "text editor sort lines", "lang": "en", "expect": "answer", "tool": "text-editor", "hit": "text-editor.bedienung.textwerkzeuge" }
+    { "q": "text editor sort lines", "lang": "en", "expect": "answer", "tool": "text-editor", "hit": "text-editor.bedienung.textwerkzeuge" },
+    { "q": "Ich habe einen Tab versehentlich geschlossen", "lang": "de", "page": "text-editor", "expect": "answer", "tool": "text-editor", "hit": "text-editor.bedienung.dokumente-tabs" },
+    { "q": "I closed a tab by accident", "lang": "en", "page": "text-editor", "expect": "answer", "tool": "text-editor", "hit": "text-editor.bedienung.dokumente-tabs" },
+    { "q": "Was bedeutet Browser-Speicher voll?", "lang": "de", "page": "text-editor", "expect": "answer", "tool": "text-editor", "hit": "text-editor.fehler.texte-weg" },
+    { "q": "What does browser storage full mean?", "lang": "en", "page": "text-editor", "expect": "answer", "tool": "text-editor", "hit": "text-editor.fehler.texte-weg" },
+    { "q": "Bild konnte nicht gelesen werden", "lang": "de", "page": "text-editor", "expect": "answer", "tool": "text-editor", "hit": "text-editor.bedienung.bilder" },
+    { "q": "Could not read the image", "lang": "en", "page": "text-editor", "expect": "answer", "tool": "text-editor", "hit": "text-editor.bedienung.bilder" }
   ]
 }
