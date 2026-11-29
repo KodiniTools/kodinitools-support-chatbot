@@ -1,0 +1,2864 @@
+{
+  "tool_id": "text-editor",
+  "sections": [
+    {
+      "id": "text-editor.bedienung.dokumente-tabs.de",
+      "tool_id": "text-editor",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Mehrere Dokumente im Texteditor: neu, umbenennen, wechseln, schließen",
+      "keywords": [
+        "neues dokument",
+        "neu",
+        "tab",
+        "tabs",
+        "mehrere dokumente",
+        "umbenennen",
+        "dokument umbenennen",
+        "benennen",
+        "dokument benennen",
+        "name ändern",
+        "doppelklick",
+        "schließen",
+        "dokument schließen",
+        "dokument löschen",
+        "geschlossen",
+        "zurückholen",
+        "versehentlich geschlossen",
+        "wechseln",
+        "alt+1",
+        "strg+m",
+        "unbenannt"
+      ],
+      "public_url": "https://kodinitools.com/texteditor/app",
+      "content": "Jedes Dokument hat oben einen eigenen Tab.\n- Neu: „Neu“ in der Werkzeugleiste, das „+“ hinter den Tabs oder Strg+M (Mac: ⌘+M).\n- Wechseln: Tab anklicken oder Alt+1 bis Alt+9 (Alt+9 springt zum letzten Dokument).\n- Umbenennen: Doppelklick auf den Tab oder auf das Stift-Symbol „✎“, Namen eingeben, mit Enter bestätigen (Esc bricht ab). Solange ein Dokument „Unbenannt“ heißt, zeigt der Tab die erste Textzeile als Namen.\n- Schließen: „✕“ am Tab. Es erscheint nur, wenn mehr als ein Dokument offen ist.\nNach dem Schließen erscheint einige Sekunden lang „Dokument geschlossen“ mit „Rückgängig“; ein Klick holt das Dokument an seinen Platz zurück. Danach ist es aus dem Browser gelöscht. Speichern Sie wichtige Texte vorher als Datei oder legen Sie eine Sicherung an („Speichern ▾“ → „Sicherung exportieren“).",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/components/DocumentTabs.vue"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/stores/editor.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/views/EditorView.vue"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/i18n/messages.ts"
+        }
+      ],
+      "approved": {
+        "hash": "72b77070596713d9e3513b961cc22abed1cd7c17cb22c93451c576dab0b7b45b",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "text-editor.bedienung.dokumente-tabs.en",
+      "tool_id": "text-editor",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Several documents in the Text Editor: new, rename, switch, close",
+      "keywords": [
+        "new document",
+        "new",
+        "tab",
+        "tabs",
+        "several documents",
+        "multiple documents",
+        "rename",
+        "rename document",
+        "name document",
+        "change name",
+        "double-click",
+        "close",
+        "close document",
+        "delete document",
+        "closed",
+        "bring back",
+        "closed by accident",
+        "switch",
+        "alt+1",
+        "ctrl+m",
+        "untitled"
+      ],
+      "public_url": "https://kodinitools.com/texteditor/app?lang=en",
+      "content": "Each document has its own tab at the top.\n- New: “New” in the toolbar, the “+” after the tabs or Ctrl+M (Mac: ⌘+M).\n- Switch: click a tab or press Alt+1 to Alt+9 (Alt+9 jumps to the last document).\n- Rename: double-click the tab or click the pencil icon “✎”, type a name and press Enter (Esc cancels). As long as a document is called “Untitled”, the tab shows its first line of text as the name.\n- Close: “✕” on the tab. It only appears when more than one document is open.\nAfter closing, “Document closed” with “Undo” appears for a few seconds; one click brings the document back to its place. After that it is deleted from the browser. Save important texts as a file first or create a backup (“Save ▾” → “Export backup”).",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/components/DocumentTabs.vue"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/stores/editor.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/views/EditorView.vue"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/i18n/messages.ts"
+        }
+      ],
+      "approved": {
+        "hash": "7835d25ca02a225d51d4def55bff45035f9e83f1da0fbf0a8241aa775c245e76",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "text-editor.bedienung.oeffnen-ziehen.de",
+      "tool_id": "text-editor",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Dateien im Texteditor öffnen oder hineinziehen: welche Formate?",
+      "keywords": [
+        "öffnen",
+        "datei öffnen",
+        "importieren",
+        "hochladen",
+        "hineinziehen",
+        "drag and drop",
+        "ziehen",
+        "txt öffnen",
+        "md öffnen",
+        "markdown öffnen",
+        "html öffnen",
+        "csv",
+        "log",
+        "docx",
+        "word",
+        "odt",
+        "rtf",
+        "quelltext",
+        "strg+o",
+        "welche formate"
+      ],
+      "public_url": "https://kodinitools.com/texteditor/app",
+      "content": "Mit „Öffnen“ (Strg+O) oder durch Ziehen einer Datei ins Editorfenster öffnen Sie Textdateien. Jede Datei wird ein neues Dokument mit ihrem Dateinamen; vorhandene Dokumente bleiben erhalten. Die Datei wird nur in Ihrem Browser gelesen, nichts wird hochgeladen.\nWas geht:\n- TXT und Markdown (.md, .markdown) sowie andere Textdateien wie CSV oder LOG: Der Text erscheint unverändert. Markdown-Zeichen wie „#“ oder „**“ und HTML-Tags wie „<br>“ bleiben sichtbar; die formatierte Ansicht zeigt die Markdown-Vorschau.\n- HTML (.html, .htm): wird als Quelltext geöffnet, die Tags bleiben als Text sichtbar und bearbeitbar. Unverändert speichern Sie ihn mit „Als HTML (Quelltext)“.\n- Ins Fenster ziehen können Sie außerdem Bilder (werden eingefügt) und eine Sicherung (.json, wird wiederhergestellt).\nWord-, OpenOffice- oder RTF-Dateien (DOCX, ODT, RTF) kann der Texteditor nicht öffnen. Speichern Sie sie in Ihrem Programm als TXT oder kopieren Sie den Text und fügen Sie ihn ein.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/components/EditorToolbar.vue"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/views/EditorView.vue"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/utils/files.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/utils/richText.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/i18n/messages.ts"
+        }
+      ],
+      "approved": {
+        "hash": "d2c7b43e4f969c7b6ec186cd37a02a5cd90a9571b473e4acb39df6c2dedffd90",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "text-editor.bedienung.oeffnen-ziehen.en",
+      "tool_id": "text-editor",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Open or drop files in the Text Editor: which formats?",
+      "keywords": [
+        "open",
+        "open file",
+        "import",
+        "upload",
+        "drop",
+        "drag and drop",
+        "drag",
+        "open txt",
+        "open md",
+        "open markdown",
+        "open html",
+        "csv",
+        "log",
+        "docx",
+        "word",
+        "odt",
+        "rtf",
+        "source code",
+        "ctrl+o",
+        "which formats"
+      ],
+      "public_url": "https://kodinitools.com/texteditor/app?lang=en",
+      "content": "Use “Open” (Ctrl+O) or drag a file into the editor window to open text files. Each file becomes a new document with its file name; existing documents are kept. The file is only read in your browser; nothing is uploaded.\nWhat works:\n- TXT and Markdown (.md, .markdown) and other text files such as CSV or LOG: the text appears unchanged. Markdown characters such as “#” or “**” and HTML tags such as “<br>” stay visible; the formatted view is shown in the Markdown preview.\n- HTML (.html, .htm): opens as source code; the tags stay visible and editable as text. Save it unchanged with “As HTML (source)”.\n- You can also drop images (they are inserted) and a backup (.json, it is restored) into the window.\nThe Text Editor cannot open Word, OpenOffice or RTF files (DOCX, ODT, RTF). Save them as TXT in your program, or copy the text and paste it.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/components/EditorToolbar.vue"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/views/EditorView.vue"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/utils/files.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/utils/richText.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/i18n/messages.ts"
+        }
+      ],
+      "approved": {
+        "hash": "e4dd6750eeab92e2341cb2573b4b88b23f81a5862521d433b73409e0cf808714",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "text-editor.bedienung.exportformate.de",
+      "tool_id": "text-editor",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Texteditor: Unterschied zwischen TXT, Markdown, HTML, HTML-Quelltext und PDF",
+      "keywords": [
+        "welches format",
+        "unterschied",
+        "txt",
+        ".txt",
+        "md",
+        ".md",
+        "markdown export",
+        "html",
+        "html quelltext",
+        "wysiwyg",
+        "pdf",
+        "formatierung geht verloren",
+        "bilder fehlen",
+        "word",
+        "docx",
+        "formatierung behalten"
+      ],
+      "public_url": "https://kodinitools.com/texteditor/app",
+      "content": "Das Format wählen Sie unter „Speichern ▾“:\n- „Als .txt“: nur der reine Text. Formatierung und Bilder fallen weg.\n- „Als .md“: Markdown. Überschriften, Fett, Kursiv, Durchgestrichen, Hervorhebungen, Links, Zitate und Listen bleiben als Markdown erhalten. Bilder sind nicht enthalten.\n- „Als HTML“ (Formatiert): eine eigenständige Webseite mit Schrift, Formatierung und Bildern wie in der Vorschau. Der Text bleibt markierbar.\n- „Als HTML (Quelltext)“: legt den Inhalt unverändert als .html ab, ohne zusätzlichen Rahmen. Gedacht für HTML-Dateien, die Sie als Quelltext geöffnet haben.\n- „Als PDF“: Seiten im gewählten Seitenformat mit Bildern, so wie in der Vorschau.\nEin Word-Format (DOCX) gibt es nicht. Für Word eignet sich „Als HTML“: Word kann HTML-Dateien öffnen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/components/EditorToolbar.vue"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/utils/exportHtml.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/utils/htmlToMarkdown.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/utils/exportPdf.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/i18n/messages.ts"
+        }
+      ],
+      "approved": {
+        "hash": "29c426b4813276e955a9187a80af85449607cd6496e2709d368adf79c0f794e4",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "text-editor.bedienung.exportformate.en",
+      "tool_id": "text-editor",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Text Editor: difference between TXT, Markdown, HTML, HTML source and PDF",
+      "keywords": [
+        "which format",
+        "difference",
+        "txt",
+        ".txt",
+        "md",
+        ".md",
+        "markdown export",
+        "html",
+        "html source",
+        "wysiwyg",
+        "pdf",
+        "formatting lost",
+        "images missing",
+        "word",
+        "docx",
+        "keep formatting"
+      ],
+      "public_url": "https://kodinitools.com/texteditor/app?lang=en",
+      "content": "You choose the format under “Save ▾”:\n- “As .txt”: plain text only. Formatting and images are dropped.\n- “As .md”: Markdown. Headings, bold, italic, strikethrough, highlights, links, quotes and lists are kept as Markdown. Images are not included.\n- “As HTML” (formatted): a self-contained web page with font, formatting and images as in the preview. The text stays selectable.\n- “As HTML (source)”: saves the content unchanged as .html, without an extra wrapper. Intended for HTML files you opened as source code.\n- “As PDF”: pages in the chosen page size with images, as in the preview.\nThere is no Word format (DOCX). For Word, use “As HTML”: Word can open HTML files.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/components/EditorToolbar.vue"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/utils/exportHtml.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/utils/htmlToMarkdown.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/utils/exportPdf.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/i18n/messages.ts"
+        }
+      ],
+      "approved": {
+        "hash": "7e6dc8780bad35f31f6a09d86694295318f0bf60148e939bbadc8e5f23a777f6",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "text-editor.bedienung.pdf-export.de",
+      "tool_id": "text-editor",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "PDF im Texteditor erstellen: Seitenformat, Text markierbar, Links",
+      "keywords": [
+        "pdf",
+        "als pdf",
+        "pdf erstellen",
+        "pdf export",
+        "strg+shift+s",
+        "seitenformat pdf",
+        "text im pdf markieren",
+        "text kopieren pdf",
+        "pdf durchsuchen",
+        "link im pdf",
+        "pdf link klickbar",
+        "pdf zu groß",
+        "pdf export fehlgeschlagen",
+        "als bild"
+      ],
+      "public_url": "https://kodinitools.com/texteditor/app",
+      "content": "„Speichern ▾“ → „Als PDF“ (oder Strg+Shift+S) erzeugt die PDF direkt im Browser. Unter dem Menüpunkt steht das Format, etwa „A4 · Hochformat“. Ist als Seite „Bildschirm“ gewählt, entsteht eine PDF in A4 Hochformat. Text erscheint auf weißem Papier, ohne eigene Textfarbe in Dunkelgrau, auch im dunklen Design.\nGut zu wissen: Die Seiten werden als Bilder in die PDF gelegt, damit Schrift und Umbruch genau wie in der Vorschau aussehen. Deshalb lässt sich der Text in dieser PDF nicht markieren, kopieren oder durchsuchen. Links im Text und verlinkte Bilder bleiben anklickbar (Webadressen, E-Mail- und Telefon-Links).\nBrauchen Sie markierbaren Text, nutzen Sie „Drucken“ (Strg+P) und wählen Sie im Druckdialog als Ziel „Als PDF speichern“.\nErscheint „PDF-Export fehlgeschlagen“, laden Sie die Seite neu und versuchen Sie es erneut; bei sehr langen Dokumenten mit vielen Bildern hilft es, den Text auf mehrere Dokumente aufzuteilen oder über „Drucken“ zu gehen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/views/EditorView.vue"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/utils/exportPdf.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/utils/pageRenderOptions.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/composables/usePageFormatLabel.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/i18n/messages.ts"
+        }
+      ],
+      "approved": {
+        "hash": "a6903d88b27d3c7d3524bd9c4cfc96c42a1ae1e74f826215d82a252ad6ed0da9",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "text-editor.bedienung.pdf-export.en",
+      "tool_id": "text-editor",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Create a PDF in the Text Editor: page size, selectable text, links",
+      "keywords": [
+        "pdf",
+        "as pdf",
+        "create pdf",
+        "pdf export",
+        "ctrl+shift+s",
+        "pdf page size",
+        "select text in pdf",
+        "copy text from pdf",
+        "search pdf",
+        "link in pdf",
+        "pdf link clickable",
+        "pdf too large",
+        "pdf export failed",
+        "as image"
+      ],
+      "public_url": "https://kodinitools.com/texteditor/app?lang=en",
+      "content": "“Save ▾” → “As PDF” (or Ctrl+Shift+S) creates the PDF directly in the browser. Below the menu item you see the size, for example “A4 · Portrait”. If the page is set to “Screen”, the PDF is A4 portrait. Text appears on white paper, in dark gray if no text color is set, even in the dark theme.\nGood to know: the pages are placed in the PDF as images so that font and line breaks look exactly like the preview. That is why the text in this PDF cannot be selected, copied or searched. Links in the text and linked images stay clickable (web addresses, email and phone links).\nIf you need selectable text, use “Print” (Ctrl+P) and choose “Save as PDF” as the destination in the print dialog.\nIf “PDF export failed” appears, reload the page and try again; for very long documents with many images, split the text into several documents or use “Print” instead.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/views/EditorView.vue"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/utils/exportPdf.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/utils/pageRenderOptions.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/composables/usePageFormatLabel.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/i18n/messages.ts"
+        }
+      ],
+      "approved": {
+        "hash": "e9c16c2c801469c88072e7b3363c550ff31ad95198beca4b8fd7fc83cae59f21",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "text-editor.bedienung.drucken.de",
+      "tool_id": "text-editor",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Im Texteditor drucken: Papierformat und Ränder",
+      "keywords": [
+        "drucken",
+        "ausdrucken",
+        "drucker",
+        "strg+p",
+        "druckdialog",
+        "papierformat",
+        "querformat drucken",
+        "rand",
+        "ränder",
+        "als pdf speichern",
+        "druckvorschau"
+      ],
+      "public_url": "https://kodinitools.com/texteditor/app",
+      "content": "Klicken Sie „Drucken“ in der Werkzeugleiste oder drücken Sie Strg+P (Mac: ⌘+P). Es öffnet sich der Druckdialog des Browsers, gedruckt wird nur das Dokument ohne Leisten.\nDas Papierformat und die Ausrichtung kommen aus der Format-Leiste unter „Seite“ (A3, A4, A5, Letter, Legal, Hoch- oder Querformat), der Rand beträgt 18 mm. Bei „Bildschirm“ wird A4 Hochformat verwendet. Die Statusleiste unten rechts zeigt jederzeit, in welchem Format gedruckt wird.\nTipp: Im Druckdialog können Sie als Ziel „Als PDF speichern“ wählen. Diese PDF enthält echten, markierbaren Text.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/views/EditorView.vue"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/components/PrintRoot.vue"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/utils/pageFormats.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/utils/printLayout.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/i18n/messages.ts"
+        }
+      ],
+      "approved": {
+        "hash": "3627f5646e4fdbeffb0fc0f25efe0508512f0a57ccc0adc76d3ada95aa668e3c",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "text-editor.bedienung.drucken.en",
+      "tool_id": "text-editor",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Print from the Text Editor: paper size and margins",
+      "keywords": [
+        "print",
+        "printer",
+        "ctrl+p",
+        "print dialog",
+        "paper size",
+        "print landscape",
+        "margin",
+        "margins",
+        "save as pdf",
+        "print preview"
+      ],
+      "public_url": "https://kodinitools.com/texteditor/app?lang=en",
+      "content": "Click “Print” in the toolbar or press Ctrl+P (Mac: ⌘+P). The browser’s print dialog opens; only the document is printed, without the bars.\nPaper size and orientation come from “Page” in the format bar (A3, A4, A5, Letter, Legal, portrait or landscape); the margin is 18 mm. With “Screen”, A4 portrait is used. The status bar at the bottom right always shows which size will be printed.\nTip: in the print dialog you can choose “Save as PDF” as the destination. That PDF contains real, selectable text.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/views/EditorView.vue"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/components/PrintRoot.vue"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/utils/pageFormats.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/utils/printLayout.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/i18n/messages.ts"
+        }
+      ],
+      "approved": {
+        "hash": "46ef1136cd58c809059ec8dd2edad2d22e93c097e5f214ea6798464b8286ec6e",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "text-editor.bedienung.vorschau.de",
+      "tool_id": "text-editor",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Vorschau im Texteditor: so wird die Datei gespeichert und gedruckt",
+      "keywords": [
+        "vorschau",
+        "seitenvorschau",
+        "neuer tab",
+        "vorschau blockiert",
+        "popup",
+        "popups erlauben",
+        "seite von",
+        "zum editor",
+        "wie sieht es aus",
+        "seitenumbruch"
+      ],
+      "public_url": "https://kodinitools.com/texteditor/app",
+      "content": "„Vorschau“ in der Werkzeugleiste öffnet das Dokument in einem neuen Browser-Tab als Seiten, genau so, wie es als PDF gespeichert und gedruckt wird („Seite 1 von 3“). Dort können Sie mit „Drucken“ drucken und mit „Zum Editor“ zurückkehren.\nErscheint „Vorschau blockiert -- bitte Popups für diese Seite erlauben“, hat der Browser den neuen Tab verhindert. Erlauben Sie Pop-ups für kodinitools.com (meist über das Symbol in der Adressleiste) und klicken Sie erneut auf „Vorschau“.\nDie Vorschau zeigt den Stand beim Öffnen. Nach weiteren Änderungen öffnen Sie sie erneut.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/views/EditorView.vue"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/views/PreviewView.vue"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/components/PagePreview.vue"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/i18n/messages.ts"
+        }
+      ],
+      "approved": {
+        "hash": "02feeae1c4ac2b24237c7f0de197ce5ef3571dc3724809a307619cc067737211",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "text-editor.bedienung.vorschau.en",
+      "tool_id": "text-editor",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Preview in the Text Editor: how the file will be saved and printed",
+      "keywords": [
+        "preview",
+        "page preview",
+        "new tab",
+        "preview blocked",
+        "pop-up",
+        "allow pop-ups",
+        "page of",
+        "to editor",
+        "what will it look like",
+        "page break"
+      ],
+      "public_url": "https://kodinitools.com/texteditor/app?lang=en",
+      "content": "“Preview” in the toolbar opens the document in a new browser tab as pages, exactly as it will be saved as PDF and printed (“Page 1 of 3”). There you can print with “Print” and return with “To editor”.\nIf “Preview blocked -- please allow pop-ups for this site” appears, the browser prevented the new tab. Allow pop-ups for kodinitools.com (usually via the icon in the address bar) and click “Preview” again.\nThe preview shows the state at the moment you opened it. After further changes, open it again.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/views/EditorView.vue"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/views/PreviewView.vue"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/components/PagePreview.vue"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/i18n/messages.ts"
+        }
+      ],
+      "approved": {
+        "hash": "2b0937447df64ef9a3ea81ac498637aa0e3fb3dd2fb80ec286e4d7bafadc52ac",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "text-editor.bedienung.seitenformat-zoom.de",
+      "tool_id": "text-editor",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Seitenformat, Hoch- oder Querformat und Zoom im Texteditor",
+      "keywords": [
+        "seitenformat",
+        "seite",
+        "papierformat",
+        "a4",
+        "a3",
+        "a5",
+        "letter",
+        "legal",
+        "hochformat",
+        "querformat",
+        "bildschirm",
+        "zoom",
+        "vergrößern",
+        "verkleinern",
+        "blatt",
+        "handy",
+        "smartphone"
+      ],
+      "public_url": "https://kodinitools.com/texteditor/app",
+      "content": "In der Format-Leiste wählen Sie unter „Seite“ das Format: „Bildschirm“ (Standard, Text über die ganze Breite) oder A3, A4, A5, Letter und Legal. Mit einem Papierformat schreiben Sie auf einem maßstabsgetreuen Blatt und sehen die Seitenumbrüche.\n- Hochformat oder Querformat stellen Sie daneben ein; das geht erst, wenn ein Papierformat gewählt ist.\n- „Zoom“ vergrößert oder verkleinert das Blatt von 30 bis 200 %. Doppelklick auf den Zoom-Regler setzt 100 %. Der Zoom ändert nur die Ansicht, nicht die Datei.\n- Auf dem Smartphone wird das Blatt automatisch an die Bildschirmbreite angepasst; den Zoom können Sie trotzdem selbst ändern.\nDas Format gilt für PDF, Druck und Vorschau.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/components/FormatBar.vue"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/utils/pageFormats.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/composables/usePageView.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/stores/editor.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/i18n/messages.ts"
+        }
+      ],
+      "approved": {
+        "hash": "0730524322f9d589aa1bf0fb074ae30049381afa850f5a53b25b7c99d201e12f",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "text-editor.bedienung.seitenformat-zoom.en",
+      "tool_id": "text-editor",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Page size, portrait or landscape and zoom in the Text Editor",
+      "keywords": [
+        "page size",
+        "page",
+        "paper size",
+        "a4",
+        "a3",
+        "a5",
+        "letter",
+        "legal",
+        "portrait",
+        "landscape",
+        "screen",
+        "zoom",
+        "zoom in",
+        "zoom out",
+        "sheet",
+        "phone",
+        "smartphone"
+      ],
+      "public_url": "https://kodinitools.com/texteditor/app?lang=en",
+      "content": "In the format bar, choose the size under “Page”: “Screen” (default, text across the full width) or A3, A4, A5, Letter and Legal. With a paper size you write on a true-to-scale sheet and see the page breaks.\n- Set portrait or landscape next to it; this only works once a paper size is chosen.\n- “Zoom” enlarges or shrinks the sheet from 30 to 200 %. Double-clicking the zoom control sets 100 %. Zoom only changes the view, not the file.\n- On a smartphone the sheet automatically fits the screen width; you can still change the zoom yourself.\nThe size applies to PDF, print and preview.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/components/FormatBar.vue"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/utils/pageFormats.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/composables/usePageView.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/stores/editor.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/i18n/messages.ts"
+        }
+      ],
+      "approved": {
+        "hash": "60e16c4982ede6dd8c1c5fa3fe77a9686534f59f533846bad9e1e9d1b24cf592",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "text-editor.bedienung.schrift-formatleiste.de",
+      "tool_id": "text-editor",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Schriftart, Schriftgröße, Zeilenabstand und Ausrichtung im Texteditor",
+      "keywords": [
+        "schrift",
+        "schriftart",
+        "schriftgröße",
+        "größe",
+        "maximal",
+        "größte schrift",
+        "kleinste schrift",
+        "zeilenabstand",
+        "zeilenhöhe",
+        "laufweite",
+        "buchstabenabstand",
+        "ausrichtung",
+        "blocksatz",
+        "zentriert",
+        "umbruch",
+        "zeilenumbruch",
+        "format-leiste",
+        "formatleiste ausblenden",
+        "zurücksetzen",
+        "standard",
+        "serif",
+        "mono"
+      ],
+      "public_url": "https://kodinitools.com/texteditor/app",
+      "content": "Die Format-Leiste liegt direkt unter der Werkzeugleiste; „Format“ blendet sie ein und aus.\n- „Schrift“: Sans, Serif und Mono sowie weitere Schriften mit ihren Schnitten (etwa Bold oder Light).\n- „Größe“: 10 bis 42 Pixel (kleinste bis größte mögliche Größe), Standard 16. Tastatur: Strg+Shift+. größer, Strg+Shift+, kleiner.\n- „Zeilen“ (Zeilenabstand): 1 bis 3, Standard 1,7.\n- „Laufweite“ (Buchstabenabstand): −1 bis 8, Standard 0.\n- „Ausrichtung“: linksbündig, zentriert, rechtsbündig oder Blocksatz.\n- „Umbruch“: lange Zeilen umbrechen (Standard an).\nDiese Einstellungen gelten für den ganzen Text und für alle Dokumente, nicht nur für eine Markierung. „Zurücksetzen“ stellt sie auf den Standard zurück; ist Text markiert, entfernt es nur dort Fett, Kursiv und Farbe. Jede Änderung lässt sich mit Strg+Z rückgängig machen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/components/FormatBar.vue"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/stores/editor.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/config/fonts.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/components/NumberStepper.vue"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/i18n/messages.ts"
+        }
+      ],
+      "approved": {
+        "hash": "6d4d7f347c71e50095a23be17ca834dc905d423632a9b266a032ae2e1b4109c0",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "text-editor.bedienung.schrift-formatleiste.en",
+      "tool_id": "text-editor",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Font, font size, line height and alignment in the Text Editor",
+      "keywords": [
+        "font",
+        "font family",
+        "font size",
+        "size",
+        "line height",
+        "line spacing",
+        "letter spacing",
+        "spacing",
+        "alignment",
+        "justify",
+        "center",
+        "wrap",
+        "word wrap",
+        "format bar",
+        "hide format bar",
+        "reset",
+        "default",
+        "serif",
+        "mono"
+      ],
+      "public_url": "https://kodinitools.com/texteditor/app?lang=en",
+      "content": "The format bar sits directly below the toolbar; “Format” shows and hides it.\n- “Font”: Sans, Serif and Mono plus further fonts with their weights (such as Bold or Light).\n- “Size”: 10 to 42 pixels, default 16. Keyboard: Ctrl+Shift+. larger, Ctrl+Shift+, smaller.\n- “Line” (line height): 1 to 3, default 1.7.\n- “Spacing” (letter spacing): −1 to 8, default 0.\n- “Alignment”: left, center, right or justify.\n- “Wrap”: wrap long lines (on by default).\nThese settings apply to the whole text and to all documents, not just to a selection. “Reset” restores the defaults; if text is selected, it only removes bold, italic and color there. Every change can be undone with Ctrl+Z.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/components/FormatBar.vue"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/stores/editor.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/config/fonts.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/components/NumberStepper.vue"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/i18n/messages.ts"
+        }
+      ],
+      "approved": {
+        "hash": "f41bb50c2f437881a514e41a3eefe6ee3a03500494b73e16da6ce9c327625ef1",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "text-editor.bedienung.auszeichnung-farbe-link.de",
+      "tool_id": "text-editor",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Fett, kursiv, Textfarbe, Hervorheben und Links im Texteditor",
+      "keywords": [
+        "fett",
+        "kursiv",
+        "unterstrichen",
+        "durchgestrichen",
+        "hervorheben",
+        "markieren gelb",
+        "textfarbe",
+        "schriftfarbe",
+        "farbe ändern",
+        "link",
+        "link einfügen",
+        "hyperlink",
+        "link entfernen",
+        "link ändern",
+        "formatierung entfernen",
+        "strg+b",
+        "strg+k"
+      ],
+      "public_url": "https://kodinitools.com/texteditor/app",
+      "content": "Markieren Sie zuerst den Text und klicken Sie dann unter „Stil“ in der Format-Leiste auf Fett (Strg+B), Kursiv (Strg+I), Unterstrichen (Strg+U), Durchgestrichen (Strg+Shift+X) oder Hervorheben (Strg+Shift+H).\n- Textfarbe: unter „Farbe“ eine der acht Schnellfarben oder den Farbwähler „Eigene Textfarbe wählen“. Mit Markierung wird nur der markierte Text eingefärbt, ohne Markierung der ganze Text. „Automatisch (Design)“ nimmt die eigene Farbe wieder weg.\n- Link: Text markieren, „Link“ oder Strg+K, Adresse eingeben, „Übernehmen“. Steht der Cursor in einem Link, öffnet „Link“ das Feld erneut; dort ändern Sie die Adresse oder löschen den Link mit „Entfernen“. Ohne Markierung erscheint „Bitte zuerst Text markieren, um einen Link zu setzen“.\n- Formatierung entfernen: Strg+\\ für den markierten Text.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/components/FormatBar.vue"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/composables/useRichText.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/utils/richText.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/i18n/messages.ts"
+        }
+      ],
+      "approved": {
+        "hash": "77ffb9cc347fce9809f3a22eb99822fe26147cf85f5b0d4da2abd7446e279419",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "text-editor.bedienung.auszeichnung-farbe-link.en",
+      "tool_id": "text-editor",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Bold, italic, text color, highlight and links in the Text Editor",
+      "keywords": [
+        "bold",
+        "italic",
+        "underline",
+        "strikethrough",
+        "highlight",
+        "text color",
+        "font color",
+        "change color",
+        "link",
+        "insert link",
+        "hyperlink",
+        "remove link",
+        "clear formatting",
+        "ctrl+b",
+        "ctrl+k"
+      ],
+      "public_url": "https://kodinitools.com/texteditor/app?lang=en",
+      "content": "First select the text, then click bold (Ctrl+B), italic (Ctrl+I), underline (Ctrl+U), strikethrough (Ctrl+Shift+X) or highlight (Ctrl+Shift+H) under “Style” in the format bar.\n- Text color: under “Color”, one of the eight quick colors or the picker “Choose custom text color”. With a selection only the selected text is colored, without a selection the whole text. “Automatic (theme)” removes the custom color.\n- Link: select text, “Link” or Ctrl+K, enter the address, “Apply”. If the cursor is inside a link, “Link” opens the field again; there you change the address or delete the link with “Remove”. Without a selection you see “Select text first to add a link”.\n- Clear formatting: Ctrl+\\ for the selected text.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/components/FormatBar.vue"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/composables/useRichText.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/utils/richText.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/i18n/messages.ts"
+        }
+      ],
+      "approved": {
+        "hash": "a5c1f9b54e4a81637352286e69abd98f8d73a0518f815b764503f8e2486aafe5",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "text-editor.bedienung.ueberschriften-listen.de",
+      "tool_id": "text-editor",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Überschriften, Zitate und Listen im Texteditor",
+      "keywords": [
+        "überschrift",
+        "überschriften",
+        "h1",
+        "h2",
+        "titel",
+        "absatz",
+        "normal",
+        "zitat",
+        "aufzählung",
+        "liste",
+        "stichpunkte",
+        "aufzählungszeichen",
+        "nummerierte liste",
+        "nummerierung",
+        "strg+alt+1",
+        "strg+shift+8"
+      ],
+      "public_url": "https://kodinitools.com/texteditor/app",
+      "content": "Setzen Sie den Cursor in den Absatz und wählen Sie in der Format-Leiste:\n- „Absatz“: „Normal“, „Überschrift 1“, „Überschrift 2“ oder „Überschrift 3“ (Strg+Alt+0, 1, 2, 3).\n- „Zitat“: Strg+Shift+9.\n- „Liste“: „Aufzählung“ (Strg+Shift+8) oder „Nummeriert“ (Strg+Shift+7). Ein zweiter Klick hebt die Liste wieder auf.\nÜberschriften, Zitate und Listen bleiben im Markdown-, HTML- und PDF-Export erhalten. In der .txt-Datei steht nur der Text.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/components/FormatBar.vue"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/composables/useRichText.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/i18n/messages.ts"
+        }
+      ],
+      "approved": {
+        "hash": "72739cb4a0b1f097deb58bbbd7dd3d7bbce12e7fb1377a9f66ff7febd3b084d2",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "text-editor.bedienung.ueberschriften-listen.en",
+      "tool_id": "text-editor",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Headings, quotes and lists in the Text Editor",
+      "keywords": [
+        "heading",
+        "headings",
+        "h1",
+        "h2",
+        "title",
+        "paragraph",
+        "normal",
+        "quote",
+        "bullet",
+        "bulleted list",
+        "bullet points",
+        "list",
+        "numbered list",
+        "numbering",
+        "ctrl+alt+1",
+        "ctrl+shift+8"
+      ],
+      "public_url": "https://kodinitools.com/texteditor/app?lang=en",
+      "content": "Place the cursor in the paragraph and choose in the format bar:\n- “Paragraph”: “Normal”, “Heading 1”, “Heading 2” or “Heading 3” (Ctrl+Alt+0, 1, 2, 3).\n- “Quote”: Ctrl+Shift+9.\n- “List”: “Bulleted” (Ctrl+Shift+8) or “Numbered” (Ctrl+Shift+7). A second click removes the list again.\nHeadings, quotes and lists are kept in the Markdown, HTML and PDF export. The .txt file contains only the text.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/components/FormatBar.vue"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/composables/useRichText.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/i18n/messages.ts"
+        }
+      ],
+      "approved": {
+        "hash": "a6a5f9c641a783e9788c50cf5cae0f3336ceb6b61f12442a973823c15d5ea3f2",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "text-editor.bedienung.bilder.de",
+      "tool_id": "text-editor",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Bilder im Texteditor einfügen, verschieben, verlinken und löschen",
+      "keywords": [
+        "bild",
+        "bilder",
+        "bild einfügen",
+        "foto",
+        "grafik",
+        "logo",
+        "png",
+        "jpg",
+        "jpeg",
+        "gif",
+        "webp",
+        "heic",
+        "svg",
+        "bild verschieben",
+        "bild skalieren",
+        "bild größe",
+        "bild löschen",
+        "bild verlinken",
+        "bild verschwunden",
+        "bild nicht sichtbar",
+        "bild konnte nicht gelesen werden"
+      ],
+      "public_url": "https://kodinitools.com/texteditor/app",
+      "content": "Ein Bild fügen Sie über „Bild“ in der Werkzeugleiste ein, durch Ziehen ins Fenster, mit Strg+V oder über „Einfügen“. Über „Bild“ wählbar sind PNG, JPEG, GIF und WebP.\n- Das Bild liegt frei auf dem Blatt: ziehen Sie es mit der Maus an die gewünschte Stelle und ändern Sie die Größe am Griff.\n- Am ausgewählten Bild: „Bild verlinken“ (Adresse eingeben, „Übernehmen“, „Link entfernen“) und „Bild löschen“; löschen geht auch mit Entf.\n- Große Bilder werden auf höchstens 1400 Pixel an der längsten Seite verkleinert.\n- Bilder brauchen ein Papierformat. Ist „Bildschirm“ gewählt, stellt der Editor beim Einfügen auf A4 um. Wechseln Sie später zurück auf „Bildschirm“, sind die Bilder ausgeblendet, aber nicht gelöscht.\nBilder erscheinen in PDF, Druck, Vorschau und „Als HTML“, nicht in .txt und .md. Meldet der Editor „Bild konnte nicht gelesen werden -- bitte als PNG, JPEG, GIF oder WebP einfügen“, kann der Browser das Format nicht lesen (etwa HEIC); wandeln Sie das Bild vorher mit dem Bildkonverter in JPG oder PNG um.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/components/EditorToolbar.vue"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/composables/useEditorImages.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/components/EditorArea.vue"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/utils/files.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/i18n/messages.ts"
+        }
+      ],
+      "approved": {
+        "hash": "85178df92084e74e268a7e8e8dd849f6a0c8ba667b2c4aab48858dc9a9657e08",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "text-editor.bedienung.bilder.en",
+      "tool_id": "text-editor",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Insert, move, link and delete images in the Text Editor",
+      "keywords": [
+        "image",
+        "images",
+        "insert image",
+        "photo",
+        "picture",
+        "logo",
+        "png",
+        "jpg",
+        "jpeg",
+        "gif",
+        "webp",
+        "heic",
+        "svg",
+        "move image",
+        "resize image",
+        "image size",
+        "delete image",
+        "link image",
+        "image disappeared",
+        "image not visible",
+        "could not read the image"
+      ],
+      "public_url": "https://kodinitools.com/texteditor/app?lang=en",
+      "content": "Insert an image with “Image” in the toolbar, by dragging it into the window, with Ctrl+V or via “Paste”. Via “Image” you can choose PNG, JPEG, GIF and WebP.\n- The image sits freely on the sheet: drag it with the mouse to where you want it and change the size with the handle.\n- On the selected image: “Link image” (enter the address, “Apply”, “Remove link”) and “Delete image”; Delete also works.\n- Large images are reduced to at most 1400 pixels on the longest side.\n- Images need a paper size. If “Screen” is selected, the editor switches to A4 when inserting. If you later switch back to “Screen”, the images are hidden but not deleted.\nImages appear in PDF, print, preview and “As HTML”, not in .txt and .md. If the editor reports “Could not read the image -- please insert PNG, JPEG, GIF or WebP”, the browser cannot read the format (such as HEIC); convert the image to JPG or PNG with the Image Converter first.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/components/EditorToolbar.vue"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/composables/useEditorImages.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/components/EditorArea.vue"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/utils/files.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/i18n/messages.ts"
+        }
+      ],
+      "approved": {
+        "hash": "718cb8f2235bfb2919d946bfb20101ffbedb5503c8314872bbecc4de42789f4b",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "text-editor.bedienung.suchen-ersetzen.de",
+      "tool_id": "text-editor",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Suchen und Ersetzen im Texteditor",
+      "keywords": [
+        "suchen",
+        "ersetzen",
+        "suchen und ersetzen",
+        "finden",
+        "wort ersetzen",
+        "alle ersetzen",
+        "groß/klein",
+        "ganzes wort",
+        "regex",
+        "regulärer ausdruck",
+        "treffer",
+        "keine treffer",
+        "strg+f",
+        "strg+g",
+        "weitersuchen"
+      ],
+      "public_url": "https://kodinitools.com/texteditor/app",
+      "content": "„Suchen“ in der Werkzeugleiste oder Strg+F öffnet die Suchleiste.\n1. Suchbegriff eingeben. Die Leiste zeigt die Trefferzahl, etwa „3 Treffer“.\n2. Mit Enter oder dem Pfeil springen Sie zum nächsten Treffer, mit Shift+Enter zum vorherigen. Bei geschlossener Leiste geht das mit Strg+G und Strg+Shift+G.\n3. Für Ersetzen das Feld „Ersetzen durch“ füllen und „Ersetzen“ (aktueller Treffer) oder „Alle“ klicken. Die Meldung nennt die Anzahl, etwa „5 Stellen ersetzt“. Strg+Z macht es rückgängig.\nOptionen: „Groß/Klein“ beachtet die Schreibweise, „Ganzes Wort“ findet nur ganze Wörter, „Regex“ erlaubt reguläre Ausdrücke. „Ganzes Wort“ funktioniert auch mit Umlauten und Akzenten, etwa „über“ oder „Café“. Ein ungültiger regulärer Ausdruck ergibt „Keine Treffer“. Esc schließt die Suche.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/components/FindReplace.vue"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/composables/useEditorFind.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/utils/find.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/i18n/messages.ts"
+        }
+      ],
+      "approved": {
+        "hash": "5297b1f641febe3f7ad302b7bf5cf2fc7e65728b572be275013aace80f15e53f",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "text-editor.bedienung.suchen-ersetzen.en",
+      "tool_id": "text-editor",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Find and replace in the Text Editor",
+      "keywords": [
+        "find",
+        "search",
+        "replace",
+        "find and replace",
+        "replace word",
+        "replace all",
+        "case",
+        "whole word",
+        "regex",
+        "regular expression",
+        "matches",
+        "no matches",
+        "ctrl+f",
+        "ctrl+g",
+        "find next"
+      ],
+      "public_url": "https://kodinitools.com/texteditor/app?lang=en",
+      "content": "“Find” in the toolbar or Ctrl+F opens the search bar.\n1. Enter the search term. The bar shows the number of matches, for example “3 matches”.\n2. Enter or the arrow jumps to the next match, Shift+Enter to the previous one. With the bar closed, use Ctrl+G and Ctrl+Shift+G.\n3. To replace, fill in “Replace with” and click “Replace” (current match) or “All”. The message shows the number, for example “5 occurrences replaced”. Ctrl+Z undoes it.\nOptions: “Case” respects upper and lower case, “Whole word” finds whole words only, “Regex” allows regular expressions. “Whole word” also works with umlauts and accents, such as “über” or “café”. An invalid regular expression gives “No matches”. Esc closes the search.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/components/FindReplace.vue"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/composables/useEditorFind.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/utils/find.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/i18n/messages.ts"
+        }
+      ],
+      "approved": {
+        "hash": "6d013f27614902484ddb8e2193778bc029cb3ad521204f605a774d228926caef",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "text-editor.bedienung.textwerkzeuge.de",
+      "tool_id": "text-editor",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Textwerkzeuge im Texteditor: Großbuchstaben, Zeilen sortieren, Duplikate, Base64",
+      "keywords": [
+        "werkzeuge",
+        "textwerkzeuge",
+        "großbuchstaben",
+        "kleinbuchstaben",
+        "groß schreiben",
+        "titel schreibweise",
+        "camelcase",
+        "snake_case",
+        "sortieren",
+        "zeilen sortieren",
+        "alphabetisch",
+        "duplikate entfernen",
+        "doppelte zeilen",
+        "leerzeilen entfernen",
+        "leerzeichen",
+        "trimmen",
+        "tabs",
+        "mischen",
+        "nummerieren",
+        "umkehren",
+        "base64",
+        "url kodieren",
+        "html kodieren"
+      ],
+      "public_url": "https://kodinitools.com/texteditor/app",
+      "content": "Das Menü „Werkzeuge ▾“ in der Werkzeugleiste enthält über 30 Textwerkzeuge in fünf Gruppen:\n- Groß-/Kleinschreibung: GROSSBUCHSTABEN, kleinbuchstaben, Titel Schreibweise, Satz-Schreibweise, gROSS/kLEIN umkehren, camelCase, snake_case, kebab-case.\n- Leerzeichen: Anfang/Ende trimmen, Zeilen trimmen, Leerzeilen entfernen, Mehrfach-Leerzeichen reduzieren, Whitespace aufräumen, Tabs → Leerzeichen und zurück.\n- Zeilen: Sortieren A-Z und Z-A, Numerisch sortieren, Reihenfolge umkehren, Zufällig mischen, Duplikate entfernen, Zeilen nummerieren.\n- Umkehren: Zeichen oder Wörter umkehren.\n- Kodierung: Base64, URL und HTML kodieren oder dekodieren.\nIst Text markiert, wirkt das Werkzeug nur dort, sonst auf den ganzen Text. Achtung: Auf den ganzen Text angewendet entfernt es Überschriften, Listen, Fett und Farben; im markierten Bereich gilt das ebenso. Strg+Z macht den Schritt rückgängig. Lässt sich ein Text nicht dekodieren, bleibt er unverändert.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/components/TransformMenu.vue"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/utils/textTransforms.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/composables/useRichText.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/i18n/messages.ts"
+        }
+      ],
+      "approved": {
+        "hash": "bca0623c170006955655a11e78a57e74e7e1494d1efe08b1088d189c14abca43",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "text-editor.bedienung.textwerkzeuge.en",
+      "tool_id": "text-editor",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Text tools in the Text Editor: uppercase, sort lines, duplicates, Base64",
+      "keywords": [
+        "tools",
+        "text tools",
+        "uppercase",
+        "lowercase",
+        "capitalize",
+        "title case",
+        "camelcase",
+        "snake_case",
+        "sort",
+        "sort lines",
+        "alphabetical",
+        "remove duplicates",
+        "duplicate lines",
+        "remove blank lines",
+        "whitespace",
+        "trim",
+        "tabs",
+        "shuffle",
+        "number lines",
+        "reverse",
+        "base64",
+        "url encode",
+        "html encode"
+      ],
+      "public_url": "https://kodinitools.com/texteditor/app?lang=en",
+      "content": "The “Tools ▾” menu in the toolbar contains more than 30 text tools in five groups:\n- Case: UPPERCASE, lowercase, Title Case, Sentence case, tOGGLE cASE, camelCase, snake_case, kebab-case.\n- Whitespace: Trim start/end, Trim lines, Remove blank lines, Collapse multiple spaces, Tidy whitespace, Tabs → spaces and back.\n- Lines: Sort A-Z and Z-A, Sort numerically, Reverse order, Shuffle randomly, Remove duplicates, Number lines.\n- Reverse: reverse characters or words.\n- Encoding: Base64, URL and HTML encode or decode.\nIf text is selected, the tool only works there, otherwise on the whole text. Note: applied to the whole text it removes headings, lists, bold and colors; the same applies within a selection. Ctrl+Z undoes the step. If a text cannot be decoded, it stays unchanged.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/components/TransformMenu.vue"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/utils/textTransforms.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/composables/useRichText.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/i18n/messages.ts"
+        }
+      ],
+      "approved": {
+        "hash": "dbc2186a4c4f32383ba50a79b0752adbfbcd8df321247c42cf220f4e9b7c4701",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "text-editor.bedienung.markdown-vorschau.de",
+      "tool_id": "text-editor",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Markdown im Texteditor: Live-Vorschau und Markdown kopieren",
+      "keywords": [
+        "markdown",
+        "markdown vorschau",
+        "live vorschau",
+        "md",
+        "markdown kopieren",
+        "markdown schreiben",
+        "readme",
+        "github",
+        "cms",
+        "raute",
+        "# überschrift",
+        "**fett**"
+      ],
+      "public_url": "https://kodinitools.com/texteditor/app",
+      "content": "„Markdown“ in der Werkzeugleiste blendet die Markdown-Vorschau ein; am Computer steht sie neben dem Editor, auf schmalen Bildschirmen darunter.\n- Die Vorschau zeigt sowohl getippte Markdown-Zeichen (etwa „# Titel“, „- Punkt“, „**fett**“) als auch die Formatierung aus der Format-Leiste.\n- „Markdown kopieren“ legt das Markdown in die Zwischenablage („Markdown in die Zwischenablage kopiert“), etwa für GitHub, ein CMS oder eine Notiz-App.\n- „Vorschau schließen“ oder erneut „Markdown“ blendet sie aus.\nIm Editor selbst bleiben getippte Markdown-Zeichen als Text stehen. Als Datei speichern Sie dasselbe Markdown mit „Speichern ▾“ → „Als .md“.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/components/MarkdownPreview.vue"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/utils/htmlToMarkdown.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/utils/markdown.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/i18n/messages.ts"
+        }
+      ],
+      "approved": {
+        "hash": "ff7e79e12a338af43aa1903fe6e5757d802878f5f3874b30272f625ee1e04699",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "text-editor.bedienung.markdown-vorschau.en",
+      "tool_id": "text-editor",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Markdown in the Text Editor: live preview and copy Markdown",
+      "keywords": [
+        "markdown",
+        "markdown preview",
+        "live preview",
+        "md",
+        "copy markdown",
+        "write markdown",
+        "readme",
+        "github",
+        "cms",
+        "hash",
+        "# heading",
+        "**bold**"
+      ],
+      "public_url": "https://kodinitools.com/texteditor/app?lang=en",
+      "content": "“Markdown” in the toolbar shows the Markdown preview; on a computer it sits next to the editor, on narrow screens below it.\n- The preview shows both typed Markdown characters (such as “# Title”, “- item”, “**bold**”) and the formatting from the format bar.\n- “Copy Markdown” puts the Markdown on the clipboard (“Markdown copied to clipboard”), for example for GitHub, a CMS or a notes app.\n- “Close preview” or clicking “Markdown” again hides it.\nIn the editor itself, typed Markdown characters stay as text. To save the same Markdown as a file, use “Save ▾” → “As .md”.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/components/MarkdownPreview.vue"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/utils/htmlToMarkdown.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/utils/markdown.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/i18n/messages.ts"
+        }
+      ],
+      "approved": {
+        "hash": "ea3fb5764377e88278670ee6e3408bf3adf92f9641c70feb4e2e56d654082a25",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "text-editor.bedienung.statistik.de",
+      "tool_id": "text-editor",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Wörter und Zeichen zählen im Texteditor: Statusleiste und Lesezeit",
+      "keywords": [
+        "wörter zählen",
+        "wortanzahl",
+        "wortzähler",
+        "zeichen zählen",
+        "zeichenanzahl",
+        "ohne leerzeichen",
+        "zeilen",
+        "sätze",
+        "absätze",
+        "lesezeit",
+        "lesezeit berechnet",
+        "wörter pro minute",
+        "statistik",
+        "statusleiste",
+        "zeile spalte"
+      ],
+      "public_url": "https://kodinitools.com/texteditor/app",
+      "content": "Die Statusleiste unten zeigt live für das aktive Dokument: Wörter, Zeichen, Zeichen „ohne Leerz.“, Zeilen, Sätze, Absätze und die Lesezeit. Rechts stehen das Seitenformat für Speichern und Drucken sowie die Cursorposition („Z“ Zeile, „Sp“ Spalte).\nGut zu wissen: Die Lesezeit rechnet mit 200 Wörtern pro Minute und wird aufgerundet. Sätze zählen bis zu Punkt, Ausrufe- oder Fragezeichen. Für einen Ausschnitt zählt die Leiste nicht getrennt; kopieren Sie den Abschnitt dafür in ein neues Dokument.\nIm Fokus-Modus ist die Statusleiste ausgeblendet.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/components/StatusBar.vue"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/composables/useTextStats.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/i18n/messages.ts"
+        }
+      ],
+      "approved": {
+        "hash": "b7513221ad85117f0d63b92399d0eb9339d68c8971c30de173489b213bc4be67",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "text-editor.bedienung.statistik.en",
+      "tool_id": "text-editor",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Count words and characters in the Text Editor: status bar and reading time",
+      "keywords": [
+        "word count",
+        "count words",
+        "character count",
+        "count characters",
+        "without spaces",
+        "lines",
+        "sentences",
+        "paragraphs",
+        "reading time",
+        "reading time calculated",
+        "how is it calculated",
+        "words per minute",
+        "statistics",
+        "status bar",
+        "line column"
+      ],
+      "public_url": "https://kodinitools.com/texteditor/app?lang=en",
+      "content": "The status bar at the bottom shows live for the active document: words, characters, characters “without spaces”, lines, sentences, paragraphs and reading time. On the right you see the page size for saving and printing and the cursor position (“Ln” line, “Col” column).\nGood to know: the reading time uses 200 words per minute and is rounded up. Sentences are counted up to a period, exclamation mark or question mark. The bar does not count a selection separately; copy the passage into a new document for that.\nIn focus mode the status bar is hidden.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/components/StatusBar.vue"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/composables/useTextStats.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/i18n/messages.ts"
+        }
+      ],
+      "approved": {
+        "hash": "06d5feef0b02d4c40a941f50f84cb8b854c49d162469e8823507105e756d66d7",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "text-editor.bedienung.rueckgaengig.de",
+      "tool_id": "text-editor",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Rückgängig und Wiederholen im Texteditor",
+      "keywords": [
+        "rückgängig",
+        "wiederholen",
+        "undo",
+        "redo",
+        "schriftänderung",
+        "formatänderung",
+        "änderung rückgängig",
+        "strg+z",
+        "strg+y",
+        "versehentlich gelöscht",
+        "text gelöscht",
+        "text löschen",
+        "zurück",
+        "wiederherstellen"
+      ],
+      "public_url": "https://kodinitools.com/texteditor/app",
+      "content": "Mit „↶“ (Strg+Z) machen Sie den letzten Schritt rückgängig, mit „↷“ (Strg+Y oder Strg+Shift+Z) wiederholen Sie ihn. Das gilt für Tippen, Textwerkzeuge, Ersetzen, Bilder und auch für Änderungen in der Format-Leiste wie Schrift, Größe oder Farbe.\n- „Text löschen“ leert das aktive Dokument; mit Strg+Z holen Sie den Text zurück.\n- Jedes Dokument hat einen eigenen Verlauf mit bis zu 200 Schritten.\nGrenzen: Der Verlauf gilt nur, solange die Seite offen ist. Nach dem Neuladen beginnt er neu. Ein mit „✕“ geschlossenes Dokument holen Sie nur mit „Rückgängig“ im Hinweis direkt nach dem Schließen zurück.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/stores/editor.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/components/EditorToolbar.vue"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/i18n/messages.ts"
+        }
+      ],
+      "approved": {
+        "hash": "e5bbd1f339473158903a0bc7b170801540c96b00cb98bb013b9535419400713e",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "text-editor.bedienung.rueckgaengig.en",
+      "tool_id": "text-editor",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Undo and redo in the Text Editor",
+      "keywords": [
+        "undo",
+        "redo",
+        "ctrl+z",
+        "ctrl+y",
+        "deleted by accident",
+        "text deleted",
+        "clear text",
+        "go back",
+        "restore"
+      ],
+      "public_url": "https://kodinitools.com/texteditor/app?lang=en",
+      "content": "“↶” (Ctrl+Z) undoes the last step, “↷” (Ctrl+Y or Ctrl+Shift+Z) redoes it. This covers typing, text tools, replacing, images and also changes in the format bar such as font, size or color.\n- “Clear text” empties the active document; Ctrl+Z brings the text back.\n- Each document has its own history of up to 200 steps.\nLimits: the history only lasts while the page is open. After reloading it starts again. A document closed with “✕” can only be brought back with “Undo” in the message right after closing.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/stores/editor.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/components/EditorToolbar.vue"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/i18n/messages.ts"
+        }
+      ],
+      "approved": {
+        "hash": "f60db28d2deb62ff1dea3986a8effb8cfc46d3a85bc8132f41ea2371f59a57b3",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "text-editor.bedienung.kopieren-einfuegen.de",
+      "tool_id": "text-editor",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Alles markieren, kopieren und einfügen im Texteditor",
+      "keywords": [
+        "alles markieren",
+        "markieren",
+        "auswahl aufheben",
+        "kopieren",
+        "alles kopieren",
+        "einfügen",
+        "zwischenablage",
+        "strg+v",
+        "strg+a",
+        "kopieren nicht möglich",
+        "einfügen nicht möglich",
+        "zwischenablage blockiert",
+        "aus word einfügen",
+        "handy einfügen"
+      ],
+      "public_url": "https://kodinitools.com/texteditor/app",
+      "content": "Die Knöpfe stehen in der Werkzeugleiste:\n- „Alles markieren“ (Strg+A) markiert den ganzen Text; danach heißt der Knopf „Auswahl aufheben“.\n- „Kopieren“ kopiert den ganzen Text des Dokuments als reinen Text.\n- „Einfügen“ fügt an der Cursorposition ein: ein Bild als frei platzierbares Bild, formatierten Text mit Formatierung, sonst reinen Text. Praktisch auf Smartphone und Tablet. Strg+V funktioniert wie gewohnt.\nMeldungen: „Kopieren nicht möglich (Zwischenablage blockiert)“ oder „Einfügen nicht möglich (Zwischenablage blockiert)“ heißt, dass der Browser den Zugriff verweigert. Erlauben Sie ihn, wenn der Browser fragt, oder nutzen Sie Strg+C und Strg+V. Eine im Datei-Explorer kopierte Bilddatei sieht der Knopf nicht; fügen Sie sie mit Strg+V direkt im Text ein oder ziehen Sie sie hinein.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/components/EditorToolbar.vue"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/utils/files.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/composables/useRichText.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/i18n/messages.ts"
+        }
+      ],
+      "approved": {
+        "hash": "fec971dbf156335818db29a68571bc830c2beccfa5103cecec0e570ecf211f03",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "text-editor.bedienung.kopieren-einfuegen.en",
+      "tool_id": "text-editor",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Select all, copy and paste in the Text Editor",
+      "keywords": [
+        "select all",
+        "select",
+        "deselect",
+        "copy",
+        "copy all",
+        "paste",
+        "clipboard",
+        "ctrl+v",
+        "ctrl+a",
+        "could not copy",
+        "could not paste",
+        "clipboard blocked",
+        "paste from word",
+        "paste on phone"
+      ],
+      "public_url": "https://kodinitools.com/texteditor/app?lang=en",
+      "content": "The buttons are in the toolbar:\n- “Select all” (Ctrl+A) selects the whole text; the button then reads “Deselect”.\n- “Copy” copies the whole text of the document as plain text.\n- “Paste” inserts at the cursor position: an image as a freely placed image, formatted text with its formatting, otherwise plain text. Handy on smartphones and tablets. Ctrl+V works as usual.\nMessages: “Could not copy (clipboard blocked)” or “Could not paste (clipboard blocked)” means the browser refused access. Allow it when the browser asks, or use Ctrl+C and Ctrl+V. An image file copied in the file explorer is not seen by the button; paste it with Ctrl+V directly in the text or drag it in.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/components/EditorToolbar.vue"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/utils/files.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/composables/useRichText.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/i18n/messages.ts"
+        }
+      ],
+      "approved": {
+        "hash": "42cf5b2d94f3a2f5f899a6e68a4b6a41ebb6f950828b60a32fbeb61ebc1b2918",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "text-editor.bedienung.teilen.de",
+      "tool_id": "text-editor",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Dokument aus dem Texteditor teilen, etwa per WhatsApp oder E-Mail",
+      "keywords": [
+        "teilen",
+        "senden",
+        "verschicken",
+        "whatsapp",
+        "e-mail",
+        "mail",
+        "airdrop",
+        "teilen funktioniert nicht",
+        "teilen nicht verfügbar",
+        "teilen fehlgeschlagen",
+        "teilen ausgegraut",
+        "handy"
+      ],
+      "public_url": "https://kodinitools.com/texteditor/app",
+      "content": "„Teilen ▾“ in der Werkzeugleiste schickt das aktive Dokument an den Teilen-Dialog Ihres Geräts, etwa an WhatsApp, Mail oder AirDrop. Wählbar sind dieselben Formate wie beim Speichern: „Als .txt“, „Als .md“, „Als HTML“, „Als HTML (Quelltext)“ und „Als PDF“.\n- Kann das Gerät keine Dateien teilen, wird bei TXT und Markdown der Text geteilt.\n- Gibt es gar keine Teilen-Funktion (häufig am Computer, etwa in Firefox), wird die Datei heruntergeladen und es erscheint „Teilen hier nicht verfügbar -- Datei stattdessen heruntergeladen“. Hängen Sie sie dann selbst an.\n- Ist das Dokument leer, ist „Teilen“ ausgegraut.\nBei „Teilen fehlgeschlagen“ versuchen Sie es erneut oder speichern Sie die Datei und versenden Sie sie selbst.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/components/EditorToolbar.vue"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/composables/useShareDocument.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/utils/share.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/i18n/messages.ts"
+        }
+      ],
+      "approved": {
+        "hash": "44b867097663b125c95c03133b80e4275084b10072b69d4d57e9b472771d3130",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "text-editor.bedienung.teilen.en",
+      "tool_id": "text-editor",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Share a document from the Text Editor, for example via WhatsApp or email",
+      "keywords": [
+        "share",
+        "send",
+        "whatsapp",
+        "email",
+        "mail",
+        "airdrop",
+        "share not working",
+        "sharing not available",
+        "sharing failed",
+        "share greyed out",
+        "phone"
+      ],
+      "public_url": "https://kodinitools.com/texteditor/app?lang=en",
+      "content": "“Share ▾” in the toolbar sends the active document to your device’s share dialog, for example to WhatsApp, Mail or AirDrop. You can choose the same formats as when saving: “As .txt”, “As .md”, “As HTML”, “As HTML (source)” and “As PDF”.\n- If the device cannot share files, TXT and Markdown are shared as text.\n- If there is no share function at all (common on computers, for example in Firefox), the file is downloaded and “Sharing not available here -- file downloaded instead” appears. Then attach it yourself.\n- If the document is empty, “Share” is greyed out.\nIf “Sharing failed” appears, try again or save the file and send it yourself.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/components/EditorToolbar.vue"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/composables/useShareDocument.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/utils/share.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/i18n/messages.ts"
+        }
+      ],
+      "approved": {
+        "hash": "d5f3fa581870acf8706eaa7cf864ecf3a7c3d954b3ff72120b333e4a9e57df4b",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "text-editor.bedienung.sicherung.de",
+      "tool_id": "text-editor",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Sicherung im Texteditor: alle Dokumente exportieren und wiederherstellen",
+      "keywords": [
+        "sicherung",
+        "backup",
+        "sichern",
+        "alle dokumente speichern",
+        "wiederherstellen",
+        "sicherung wiederherstellen",
+        "json",
+        "anderes gerät",
+        "anderer browser",
+        "umziehen",
+        "übertragen",
+        "keine gültige sicherungsdatei"
+      ],
+      "public_url": "https://kodinitools.com/texteditor/app",
+      "content": "Eine Sicherung enthält alle Dokumente samt Bildern und Ihre Einstellungen in einer .json-Datei.\n- Sichern: „Speichern ▾“ → „Sicherung exportieren“. Vorgeschlagen wird ein Name wie „kodini-texteditor-sicherung-2026-11-29.json“. Die Meldung nennt die Zahl der Dokumente.\n- Wiederherstellen: „Speichern ▾“ → „Sicherung wiederherstellen“ und die .json-Datei wählen, oder die Datei einfach ins Editorfenster ziehen.\nDie Dokumente aus der Sicherung werden hinzugefügt, vorhandene bleiben erhalten; nichts wird überschrieben. So bringen Sie Ihre Texte auch auf ein anderes Gerät oder in einen anderen Browser.\n„Keine gültige Sicherungsdatei“ erscheint, wenn die Datei keine Sicherung des Texteditors ist oder beschädigt wurde.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/components/EditorToolbar.vue"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/stores/editor.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/views/EditorView.vue"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/i18n/messages.ts"
+        }
+      ],
+      "approved": {
+        "hash": "0042370349b40f960515afd83fddeb493cb6a90a1880a5731679230385d0808b",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "text-editor.bedienung.sicherung.en",
+      "tool_id": "text-editor",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Backup in the Text Editor: export and restore all documents",
+      "keywords": [
+        "backup",
+        "back up",
+        "save all documents",
+        "restore",
+        "restore backup",
+        "json",
+        "other device",
+        "other browser",
+        "move",
+        "transfer",
+        "not a valid backup file"
+      ],
+      "public_url": "https://kodinitools.com/texteditor/app?lang=en",
+      "content": "A backup saves all documents including images and your settings in one .json file.\n- Back up: “Save ▾” → “Export backup”. A name like “kodini-texteditor-sicherung-2026-11-29.json” is suggested. The message shows the number of documents.\n- Restore: “Save ▾” → “Restore backup” and choose the .json file, or simply drag the file into the editor window.\nThe documents from the backup are added; existing ones are kept and nothing is overwritten. This also lets you move your texts to another device or browser.\n“Not a valid backup file” appears if the file is not a Text Editor backup or is damaged.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/components/EditorToolbar.vue"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/stores/editor.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/views/EditorView.vue"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/i18n/messages.ts"
+        }
+      ],
+      "approved": {
+        "hash": "034b97c9e3f6802d7dfefb54675f1000cd543eee84942b6a9e15e23901eb489f",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "text-editor.bedienung.fokus-modus.de",
+      "tool_id": "text-editor",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Fokus-Modus im Texteditor: ablenkungsfrei schreiben",
+      "keywords": [
+        "fokus",
+        "fokus-modus",
+        "fokusmodus",
+        "ablenkungsfrei",
+        "vollbild",
+        "leisten ausblenden",
+        "fokus beenden",
+        "esc",
+        "strg+shift+f",
+        "zoom"
+      ],
+      "public_url": "https://kodinitools.com/texteditor/app",
+      "content": "„Fokus“ in der Werkzeugleiste oder Strg+Shift+F blendet Tabs, Werkzeug-, Format- und Statusleiste aus; nur der Text bleibt.\n- Unten in der Mitte erscheint eine Zoom-Leiste: „Verkleinern“, „Vergrößern“ und „Zurücksetzen“. Der Text bleibt dabei bearbeitbar.\n- Beenden: „Fokus beenden“ oben rechts, Esc oder erneut Strg+Shift+F.\nNach dem Neuladen startet der Editor immer ohne Fokus-Modus. Dokumente und Einstellungen bleiben erhalten.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/views/EditorView.vue"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/components/EditorToolbar.vue"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/i18n/messages.ts"
+        }
+      ],
+      "approved": {
+        "hash": "4ca88060bfd9446bdb45aa2e45b89d23e9b0d6ec2e86a51b206853261ca8ca5e",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "text-editor.bedienung.fokus-modus.en",
+      "tool_id": "text-editor",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Focus mode in the Text Editor: distraction-free writing",
+      "keywords": [
+        "focus",
+        "focus mode",
+        "distraction-free",
+        "full screen",
+        "hide bars",
+        "exit focus",
+        "esc",
+        "ctrl+shift+f",
+        "zoom"
+      ],
+      "public_url": "https://kodinitools.com/texteditor/app?lang=en",
+      "content": "“Focus” in the toolbar or Ctrl+Shift+F hides the tabs, toolbar, format bar and status bar; only the text remains.\n- A zoom bar appears at the bottom center: “Zoom out”, “Zoom in” and “Reset”. The text stays editable.\n- Exit: “Exit focus” at the top right, Esc, or Ctrl+Shift+F again.\nAfter reloading, the editor always starts without focus mode. Documents and settings are kept.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/views/EditorView.vue"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/components/EditorToolbar.vue"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/i18n/messages.ts"
+        }
+      ],
+      "approved": {
+        "hash": "bebff510ee2545ad01cfaab245088f5e3515fd7e672c6df16c8b008a280ddecf",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "text-editor.bedienung.tastenkuerzel.de",
+      "tool_id": "text-editor",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Tastenkürzel im Texteditor",
+      "keywords": [
+        "tastenkürzel",
+        "tastaturkürzel",
+        "shortcuts",
+        "kürzel",
+        "tastatur",
+        "hotkeys",
+        "mac",
+        "cmd",
+        "strg+/",
+        "f1",
+        "übersicht",
+        "tab",
+        "einrücken"
+      ],
+      "public_url": "https://kodinitools.com/texteditor/app",
+      "content": "Die vollständige Liste öffnet das Tastatur-Symbol in der Werkzeugleiste, Strg+/ oder F1. Auf dem Mac steht Strg für ⌘.\n- Datei: Strg+M neues Dokument, Strg+O öffnen, Strg+S als .txt speichern, Strg+Shift+S als PDF, Strg+P drucken, Alt+1 bis Alt+9 Dokument wechseln.\n- Bearbeiten: Strg+Z rückgängig, Strg+Y wiederholen, Strg+A alles markieren, Strg+F suchen, Strg+G weitersuchen.\n- Format: Strg+B fett, Strg+I kursiv, Strg+U unterstrichen, Strg+Shift+X durchgestrichen, Strg+Shift+H hervorheben, Strg+K Link, Strg+\\ Formatierung entfernen, Strg+Shift+. und Strg+Shift+, Schrift größer und kleiner.\n- Absätze: Strg+Alt+0 normal, Strg+Alt+1 bis 3 Überschrift, Strg+Shift+9 Zitat, Strg+Shift+8 Aufzählung, Strg+Shift+7 nummerierte Liste.\n- Ansicht: Strg+Shift+F Fokus-Modus, Esc schließt Suche, Fokus oder Übersicht.\nDie Tabulatortaste fügt zwei Leerzeichen ein.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/views/EditorView.vue"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/components/ShortcutHelp.vue"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/composables/useKeyboardShortcuts.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/i18n/messages.ts"
+        }
+      ],
+      "approved": {
+        "hash": "58c090723569464d39c4e0d2d42be04f8a066c4d853e3fa9deb8b84cf6dffa11",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "text-editor.bedienung.tastenkuerzel.en",
+      "tool_id": "text-editor",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Keyboard shortcuts in the Text Editor",
+      "keywords": [
+        "keyboard shortcuts",
+        "shortcuts",
+        "hotkeys",
+        "keyboard",
+        "mac",
+        "cmd",
+        "ctrl+/",
+        "f1",
+        "overview",
+        "tab",
+        "indent"
+      ],
+      "public_url": "https://kodinitools.com/texteditor/app?lang=en",
+      "content": "The full list opens with the keyboard icon in the toolbar, Ctrl+/ or F1. On a Mac, Ctrl means ⌘.\n- File: Ctrl+M new document, Ctrl+O open, Ctrl+S save as .txt, Ctrl+Shift+S as PDF, Ctrl+P print, Alt+1 to Alt+9 switch document.\n- Editing: Ctrl+Z undo, Ctrl+Y redo, Ctrl+A select all, Ctrl+F find, Ctrl+G find next.\n- Format: Ctrl+B bold, Ctrl+I italic, Ctrl+U underline, Ctrl+Shift+X strikethrough, Ctrl+Shift+H highlight, Ctrl+K link, Ctrl+\\ clear formatting, Ctrl+Shift+. and Ctrl+Shift+, font larger and smaller.\n- Paragraphs: Ctrl+Alt+0 normal, Ctrl+Alt+1 to 3 heading, Ctrl+Shift+9 quote, Ctrl+Shift+8 bulleted list, Ctrl+Shift+7 numbered list.\n- View: Ctrl+Shift+F focus mode, Esc closes search, focus or the overview.\nThe Tab key inserts two spaces.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/views/EditorView.vue"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/components/ShortcutHelp.vue"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/composables/useKeyboardShortcuts.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/i18n/messages.ts"
+        }
+      ],
+      "approved": {
+        "hash": "39f1c79c8c94fcad3da14bcc5e9ce6366bf9c0605f2d3aae191bf297dedaf399",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "text-editor.bedienung.uebernahme-andere-tools.de",
+      "tool_id": "text-editor",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Datei aus dem Wiedergabelisten-Generator im Texteditor öffnen",
+      "keywords": [
+        "übernahme",
+        "übernommen",
+        "datei übernommen",
+        "wiedergabeliste",
+        "playlist",
+        "playlist generator",
+        "m3u",
+        "xspf",
+        "im texteditor öffnen",
+        "hat nicht geklappt",
+        "funktioniert nicht",
+        "kommt nicht an",
+        "keine datei zur übernahme gefunden",
+        "übergabe",
+        "aus anderem tool"
+      ],
+      "public_url": "https://kodinitools.com/texteditor/app",
+      "content": "Der Wiedergabelisten-Generator kann eine Liste mit „Im Texteditor öffnen“ an den Texteditor übergeben. Der Texteditor öffnet sich in einem neuen Tab, legt die Datei als neues Dokument mit ihrem Namen an und meldet „Datei übernommen: …“. Listen mit Tags wie XSPF erscheinen als Quelltext. Speichern Sie die Liste nach dem Bearbeiten mit „Speichern ▾“ → „Als .txt“ und ändern Sie im Fenster „Speichern unter“ nichts an der Endung, oder kopieren Sie den Text zurück.\nDie Übergabe läuft über den Speicher Ihres Browsers, nichts wird hochgeladen. Eine Übergabe, die nicht innerhalb einer Stunde geöffnet wird, verfällt.\n„Keine Datei zur Übernahme gefunden“ heißt, dass nichts (mehr) bereitliegt, etwa weil die Stunde vorbei ist oder der Browser-Speicher gesperrt ist. Klicken Sie im Generator erneut auf „Im Texteditor öffnen“ oder kopieren Sie die Liste und fügen Sie sie ein.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/utils/handoff.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/views/EditorView.vue"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/i18n/messages.ts"
+        }
+      ],
+      "approved": {
+        "hash": "b1b1f8f18fa01d4a31eb1d78af1368e37f3800edad54bb94901e1dc322bf4b96",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "text-editor.bedienung.uebernahme-andere-tools.en",
+      "tool_id": "text-editor",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Open a file from the Audio Playlist Generator in the Text Editor",
+      "keywords": [
+        "handoff",
+        "received",
+        "file received",
+        "playlist",
+        "playlist generator",
+        "m3u",
+        "xspf",
+        "open in text editor",
+        "did not work",
+        "not working",
+        "does not arrive",
+        "no file found to take over",
+        "transfer",
+        "from another tool"
+      ],
+      "public_url": "https://kodinitools.com/texteditor/app?lang=en",
+      "content": "The Audio Playlist Generator can hand a list to the Text Editor with “Open in text editor”. The Text Editor opens in a new tab, creates the file as a new document with its name and reports “File received: …”. Lists with tags such as XSPF appear as source code. After editing, save the list with “Save ▾” → “As .txt” and leave the extension alone in the “Save as” window, or copy the text back.\nThe handoff uses your browser’s storage; nothing is uploaded. A handoff that is not opened within one hour expires.\n“No file found to take over” means nothing is (any longer) waiting, for example because the hour has passed or the browser storage is blocked. Click “Open in text editor” in the generator again, or copy the list and paste it.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/utils/handoff.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/views/EditorView.vue"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/i18n/messages.ts"
+        }
+      ],
+      "approved": {
+        "hash": "131635ed35a96e6d9667afaa4b519bfe1fbfa76b12e880c746ed9543aa1d9d00",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "text-editor.fehler.texte-weg.de",
+      "tool_id": "text-editor",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "Texteditor: Dokumente oder Bilder nach dem Neuladen weg",
+      "keywords": [
+        "text weg",
+        "dokument weg",
+        "texte verschwunden",
+        "alles weg",
+        "verloren",
+        "nicht gespeichert",
+        "nach neuladen weg",
+        "bilder weg",
+        "speicher voll",
+        "browser-speicher voll",
+        "speicher nicht verfügbar",
+        "browserdaten gelöscht",
+        "privates fenster",
+        "inkognito",
+        "anderer browser",
+        "wiederherstellen"
+      ],
+      "public_url": "https://kodinitools.com/texteditor/app",
+      "content": "Der Texteditor legt Ihre Dokumente nach jeder Änderung automatisch im Speicher dieses Browsers auf diesem Gerät ab. Fehlen sie, liegt es meist an einem dieser Gründe:\n- Anderer Browser, anderes Gerät oder ein privates Fenster: Dort ist der Speicher getrennt bzw. wird beim Schließen geleert.\n- Browserdaten gelöscht oder eine Aufräum-App hat Websitedaten entfernt.\n- Das Dokument wurde mit „✕“ geschlossen und nicht gleich mit „Rückgängig“ zurückgeholt; dann ist es gelöscht.\n- Der Browser-Speicher ist voll. Er fasst meist nur wenige Megabyte, und Bilder brauchen viel davon. Der Editor meldet dann „Browser-Speicher voll -- neue Änderungen werden nicht mehr gesichert“. Ist der Speicher gesperrt, etwa durch Datenschutz-Einstellungen, erscheint „Browser-Speicher nicht verfügbar“; dann gehen Dokumente beim Schließen der Seite verloren.\nWiederherstellen lassen sich Dokumente nur aus einer Datei oder Sicherung. Legen Sie deshalb regelmäßig eine Sicherung an („Speichern ▾“ → „Sicherung exportieren“) und schließen Sie nicht mehr benötigte Dokumente mit vielen Bildern, nachdem Sie sie gespeichert haben.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/stores/editor.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/utils/richText.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/i18n/messages.ts"
+        }
+      ],
+      "approved": {
+        "hash": "748ea28397270363ef7deee6d644cf81bc7f05cb81c7efb76e45b67214fbac13",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "text-editor.fehler.texte-weg.en",
+      "tool_id": "text-editor",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "Text Editor: documents or images gone after reloading",
+      "keywords": [
+        "text gone",
+        "document gone",
+        "texts disappeared",
+        "everything gone",
+        "lost",
+        "not saved",
+        "gone after reload",
+        "images gone",
+        "storage full",
+        "browser storage full",
+        "storage not available",
+        "browser data cleared",
+        "private window",
+        "incognito",
+        "other browser",
+        "restore"
+      ],
+      "public_url": "https://kodinitools.com/texteditor/app?lang=en",
+      "content": "The Text Editor saves your documents automatically after every change in the storage of this browser on this device. If they are missing, it is usually one of these reasons:\n- Another browser, another device or a private window: there the storage is separate or is cleared when closing.\n- Browser data was cleared, or a cleanup app removed site data.\n- The document was closed with “✕” and not brought back right away with “Undo”; then it is deleted.\n- The browser storage is full. It usually holds only a few megabytes, and images take up a lot of it. The editor then reports “Browser storage full -- new changes are no longer saved”. If the storage is blocked, for example by privacy settings, “Browser storage not available” appears; documents are then lost when the page is closed.\nDocuments can only be restored from a file or backup. So create a backup regularly (“Save ▾” → “Export backup”) and close documents with many images you no longer need after saving them.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/stores/editor.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/utils/richText.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/i18n/messages.ts"
+        }
+      ],
+      "approved": {
+        "hash": "3e64529a3c91e490b36399d5f3028577598075535bd8443d37e85611dcb41087",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "text-editor.fehler.speichern-unter.de",
+      "tool_id": "text-editor",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "Texteditor: Speicherort wählen, Datei im Download-Ordner, „Speichern fehlgeschlagen“",
+      "keywords": [
+        "speicherort",
+        "speicherort wählen",
+        "ordner wählen",
+        "wo ist die datei",
+        "gespeicherte datei",
+        "datei finden",
+        "wo finde ich die datei",
+        "download-ordner",
+        "downloads",
+        "firefox",
+        "safari",
+        "iphone",
+        "speichern unter",
+        "dateiname",
+        "speichern fehlgeschlagen",
+        "bitte einen dateinamen eingeben"
+      ],
+      "public_url": "https://kodinitools.com/texteditor/app",
+      "content": "Vor jedem Speichern erscheint das Fenster „Speichern unter“ mit dem Feld „Dateiname“; die Endung ergänzt der Editor selbst („Wird gespeichert als …“).\n- Chrome, Edge und Opera am Computer: „Speicherort wählen …“ öffnet den Dialog Ihres Systems, dort wählen Sie den Ordner.\n- Firefox, Safari und die meisten Smartphones bieten keine Ordnerauswahl. Das Fenster zeigt dann „Herunterladen“, und die Datei landet im Download-Ordner des Browsers. Ändern Sie bei Bedarf in den Browser-Einstellungen, ob er vor dem Download nach dem Ort fragt.\nMeldungen: „Bitte einen Dateinamen eingeben“ bei leerem Namen. „Speichern fehlgeschlagen“, wenn der Browser das Schreiben verweigert, etwa bei einem schreibgeschützten Ordner oder vollem Speicher; wählen Sie einen anderen Ordner, zum Beispiel „Dokumente“. „Abbrechen“ schließt das Fenster ohne zu speichern.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/components/SaveDialog.vue"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/composables/useSaveDialog.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/utils/saveFile.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/components/EditorToolbar.vue"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/i18n/messages.ts"
+        }
+      ],
+      "approved": {
+        "hash": "eeca555cc4d31c76f654fca2f8257e49427fea975cbc31bfa983907c72deddad",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "text-editor.fehler.speichern-unter.en",
+      "tool_id": "text-editor",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "Text Editor: choose a save location, file in the downloads folder, “Saving failed”",
+      "keywords": [
+        "save location",
+        "choose location",
+        "choose folder",
+        "where is the file",
+        "saved file",
+        "find the file",
+        "where is the saved file",
+        "downloads folder",
+        "downloads",
+        "firefox",
+        "safari",
+        "iphone",
+        "save as",
+        "file name",
+        "saving failed",
+        "please enter a file name"
+      ],
+      "public_url": "https://kodinitools.com/texteditor/app?lang=en",
+      "content": "Before every save the “Save as” window appears with the “File name” field; the editor adds the extension itself (“Will be saved as …”).\n- Chrome, Edge and Opera on a computer: “Choose location …” opens your system’s dialog where you pick the folder.\n- Firefox, Safari and most smartphones offer no folder picker. The window then shows “Download”, and the file goes to the browser’s download folder. If needed, change in the browser settings whether it asks for a location before downloading.\nMessages: “Please enter a file name” for an empty name. “Saving failed” if the browser refuses to write, for example for a read-only folder or full storage; choose another folder such as “Documents”. “Cancel” closes the window without saving.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/components/SaveDialog.vue"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/composables/useSaveDialog.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/utils/saveFile.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/components/EditorToolbar.vue"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/i18n/messages.ts"
+        }
+      ],
+      "approved": {
+        "hash": "760d8022032ef2dd40c760897795366b06f0ef5225d0f3af2378b75e12809536",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "text-editor.technik.offline-app.de",
+      "tool_id": "text-editor",
+      "lang": "de",
+      "topic": "technik",
+      "status": "freigegeben",
+      "title": "Texteditor offline nutzen und als App installieren",
+      "keywords": [
+        "offline",
+        "ohne internet",
+        "app",
+        "installieren",
+        "als app installieren",
+        "pwa",
+        "startbildschirm",
+        "desktop-symbol",
+        "update",
+        "neue version"
+      ],
+      "public_url": "https://kodinitools.com/texteditor/app",
+      "content": "Der Texteditor lässt sich als App installieren und danach auch ohne Internet nutzen.\n- Installieren: In Chrome oder Edge über das Installieren-Symbol in der Adressleiste oder im Browsermenü „App installieren“. Auf dem iPhone in Safari „Teilen“ → „Zum Home-Bildschirm“. Die App startet direkt im Editor.\n- Offline: Nach dem ersten Aufruf legt der Browser alle Bestandteile ab, auch die für den PDF-Export. Danach funktionieren Schreiben, Speichern und PDF ohne Verbindung.\n- Updates werden im Hintergrund geladen und beim nächsten Öffnen übernommen.\nAuch in der App liegen die Dokumente im Browser-Speicher. Eine Sicherung („Sicherung exportieren“) bleibt deshalb sinnvoll.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "vite.config.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "public/site.webmanifest"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/i18n/messages.ts"
+        }
+      ],
+      "approved": {
+        "hash": "f0c401cf8e4de8141fc88a352dcea45b4a263d9e51e1762d1b06811792c43f9d",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "text-editor.technik.offline-app.en",
+      "tool_id": "text-editor",
+      "lang": "en",
+      "topic": "technik",
+      "status": "freigegeben",
+      "title": "Use the Text Editor offline and install it as an app",
+      "keywords": [
+        "offline",
+        "without internet",
+        "app",
+        "install",
+        "install as app",
+        "pwa",
+        "home screen",
+        "desktop icon",
+        "update",
+        "new version"
+      ],
+      "public_url": "https://kodinitools.com/texteditor/app?lang=en",
+      "content": "The Text Editor can be installed as an app and then used without internet.\n- Install: in Chrome or Edge via the install icon in the address bar or “Install app” in the browser menu. On iPhone in Safari, “Share” → “Add to Home Screen”. The app opens directly in the editor.\n- Offline: after the first visit the browser stores all parts, including those for the PDF export. After that, writing, saving and PDF work without a connection.\n- Updates are loaded in the background and applied the next time you open it.\nThe app also stores documents in the browser storage, so a backup (“Export backup”) is still a good idea.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "vite.config.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "public/site.webmanifest"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/i18n/messages.ts"
+        }
+      ],
+      "approved": {
+        "hash": "a86ce0363db3eaffb5ca608212032c5af995f6fc1e6c30be7ba0019e3180485f",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "text-editor.bedienung.sprache-design.de",
+      "tool_id": "text-editor",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Texteditor auf Englisch umstellen und dunkles Design",
+      "keywords": [
+        "sprache",
+        "englisch",
+        "deutsch",
+        "sprache ändern",
+        "english",
+        "dunkel",
+        "dunkles design",
+        "dark mode",
+        "hell",
+        "design",
+        "farbschema"
+      ],
+      "public_url": "https://kodinitools.com/texteditor/app",
+      "content": "Sprache und Design stellen Sie in der Navigation oben auf kodinitools.com um; der Texteditor übernimmt beides. Die englische Fassung erreichen Sie auch direkt mit „?lang=en“ am Ende der Adresse. Die Wahl wird gemerkt.\nDas dunkle Design betrifft nur die Ansicht. PDF, Druck und Vorschau erscheinen immer auf weißem Papier; Text ohne eigene Farbe wird dort dunkelgrau ausgegeben. Ihre Dokumente ändern sich beim Umschalten nicht.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/i18n/index.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/composables/useTheme.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/utils/pageRenderOptions.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/i18n/messages.ts"
+        }
+      ],
+      "approved": {
+        "hash": "f6197f525fb1bcff3aeaf1ae93e2d11c764549ac1e09b61508c3c8520117f76e",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "text-editor.bedienung.sprache-design.en",
+      "tool_id": "text-editor",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Switch the Text Editor to English or German and use the dark theme",
+      "keywords": [
+        "language",
+        "english",
+        "german",
+        "change language",
+        "deutsch",
+        "dark",
+        "dark theme",
+        "dark mode",
+        "light",
+        "theme",
+        "color scheme"
+      ],
+      "public_url": "https://kodinitools.com/texteditor/app?lang=en",
+      "content": "You change language and theme in the navigation at the top of kodinitools.com; the Text Editor follows both. You can also reach the English version directly with “?lang=en” at the end of the address. Your choice is remembered.\nThe dark theme only affects the view. PDF, print and preview always appear on white paper; text without a custom color is output in dark gray. Your documents do not change when switching.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/i18n/index.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/composables/useTheme.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/utils/pageRenderOptions.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "2f35722ea3",
+          "path": "src/i18n/messages.ts"
+        }
+      ],
+      "approved": {
+        "hash": "8d0cf7e628900caa634a28a67402415fb2a1a5a84e133250c36e7669ddcaedf5",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
+    }
+  ]
+}
