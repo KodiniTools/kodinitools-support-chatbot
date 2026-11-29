@@ -17,7 +17,7 @@
         "sortieren"
       ],
       "public_url": "https://kodinitools.com/playlist_generator/app",
-      "content": "1. Öffnen Sie den Wiedergabelisten-Generator und klicken Sie auf „Dateien hinzufügen“ oder „Ordner hinzufügen“ (auch ZIP-Archive und vorhandene Listen im Format M3U, M3U8, PLS oder XSPF sind möglich).\n2. Sortieren Sie die Titel alphabetisch, nach Datum, Interpret, zufällig oder von Hand.\n3. Wählen Sie das Ausgabeformat, zum Beispiel M3U.\n4. Klicken Sie auf „Speichern“ oder kopieren Sie die Liste mit „Kopieren“.\nWichtig für M3U und XSPF: Speichern Sie die Wiedergabeliste im selben Ordner wie Ihre Audiodateien, damit Mediaplayer wie VLC die Titel finden.",
+      "content": "1. Öffnen Sie den Wiedergabelisten-Generator und klicken Sie auf „Dateien hinzufügen“ oder „Ordner hinzufügen“ (auch ZIP-Archive und vorhandene Listen im Format M3U, M3U8, PLS oder XSPF sind möglich).\n2. Sortieren Sie die Titel alphabetisch, nach Datum, Interpret, zufällig oder von Hand.\n3. Wählen Sie das Ausgabeformat, zum Beispiel M3U.\n4. Klicken Sie auf „Speichern“ (in Chrome und Edge mit Speicherdialog, sonst als Download) oder kopieren Sie die Liste mit „Kopieren“.\nWichtig für M3U und XSPF: Speichern Sie die Wiedergabeliste im selben Ordner wie Ihre Audiodateien, damit Mediaplayer wie VLC die Titel finden.",
       "facts": [],
       "provenance": [
         {
@@ -42,11 +42,16 @@
           "commit": "ef596cb7d2",
           "path": "src/stores/playlist.ts",
           "lines": "23-35,100"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "5db5330",
+          "path": "src/stores/playlist.ts"
         }
       ],
       "approved": {
-        "hash": "7c344dc587733e0961d49d5d009e1164c6de780abea5d9c26b53e71648107cd4",
-        "date": "2026-11-28",
+        "hash": "2fabec74b8ff0b62633a0608b4ea0d7bdefee34095f2307745ff77266253d540",
+        "date": "2026-11-29",
         "by": "kodini"
       }
     },
@@ -65,7 +70,7 @@
         "sort"
       ],
       "public_url": "https://kodinitools.com/playlist_generator/app?lang=en",
-      "content": "1. Open the Audio Playlist Generator and click “Add Files” or “Add Folder” (ZIP archives and existing M3U, M3U8, PLS or XSPF lists also work).\n2. Sort the tracks alphabetically, by date, by artist, randomly or by hand.\n3. Choose the output format, for example M3U.\n4. Click “Save As...” or copy the list with “Copy”.\nImportant for M3U and XSPF: save the playlist in the same folder as your audio files so that media players such as VLC can find the tracks.",
+      "content": "1. Open the Audio Playlist Generator and click “Add Files” or “Add Folder” (ZIP archives and existing M3U, M3U8, PLS or XSPF lists also work).\n2. Sort the tracks alphabetically, by date, by artist, randomly or by hand.\n3. Choose the output format, for example M3U.\n4. Click “Save As...” (save dialog in Chrome and Edge, otherwise a download) or copy the list with “Copy”.\nImportant for M3U and XSPF: save the playlist in the same folder as your audio files so that media players such as VLC can find the tracks.",
       "facts": [],
       "provenance": [
         {
@@ -90,11 +95,16 @@
           "commit": "ef596cb7d2",
           "path": "src/stores/playlist.ts",
           "lines": "23-35,100"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "5db5330",
+          "path": "src/stores/playlist.ts"
         }
       ],
       "approved": {
-        "hash": "9c660ed71c4e7d0819ddffce2258b779e101b5bfd7f440c21044f56647a004a3",
-        "date": "2026-11-28",
+        "hash": "3f333152efc16177776f383b8f9a8cf5bd350f84c87cbdf98c08dd292f416db4",
+        "date": "2026-11-29",
         "by": "kodini"
       }
     },
