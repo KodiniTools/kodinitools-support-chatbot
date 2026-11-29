@@ -842,7 +842,7 @@
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Text auf die Musik reagieren lassen (Audio-Reaktiv für Texte)",
       "keywords": [
         "audio-reaktiv",
@@ -907,14 +907,19 @@
           "commit": "23b28a5366",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "57c2b47801438bbdc94fa4d77f62d82882884e0240a64d388f58819ed832013e",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.text-audio-reaktiv.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Make text react to the music (audio reactive for texts)",
       "keywords": [
         "audio reactive",
@@ -978,7 +983,12 @@
           "commit": "23b28a5366",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "242623b9eb560919bef760f99e71a1e8f15d1015cd09465538f0e3087c7f62ef",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.text-standard.de",
@@ -1212,7 +1222,7 @@
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "fehler",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Text-Manager: häufige Probleme und Lösungen",
       "keywords": [
         "text verschwindet",
@@ -1263,14 +1273,19 @@
           "commit": "23b28a5366",
           "path": "src/lib/textDefaults.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "dfd5ea41aa04fb425a0f9e6ecfe6d8d1e80e281d1debf152438ef06bf0b8ef16",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.fehler.text-probleme.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "fehler",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Text Manager: common problems and solutions",
       "keywords": [
         "text disappears",
@@ -1321,7 +1336,12 @@
           "commit": "23b28a5366",
           "path": "src/lib/textDefaults.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "c34b1c71ad2262a63e33fdbc625e4f3551fa48e668d1998ea555b26c8653e986",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.bild-audio-reaktiv.de",
@@ -1895,7 +1915,7 @@
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Audio-Reaktiv für Texte: Effekte und Presets",
       "keywords": [
         "audio-reaktiv",
@@ -1965,14 +1985,19 @@
           "commit": "23b28a5366",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "63be1a4620058459aec085ee4172c1ef69fd7b2c061e68d94075f751abc1d952",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.text-audio-effekte.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Audio reactive for texts: effects and presets",
       "keywords": [
         "audio reactive",
@@ -2042,14 +2067,19 @@
           "commit": "23b28a5366",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "e38f8392aa838543326ad01ef3cbc84fca213a3b9e26885559eaeb77aea9a10a",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.text-audio-feinabstimmung.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Audio-Reaktiv für Texte: Schwellenwert, Attack, Release und Reaktions-Presets",
       "keywords": [
         "audio-reaktiv",
@@ -2116,14 +2146,19 @@
           "commit": "23b28a5366",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "620040265ce540e82fe98d010af19ad792214bdb23db609b577d8112c03c0944",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.text-audio-feinabstimmung.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Audio reactive for texts: threshold, attack, release and reaction presets",
       "keywords": [
         "audio reactive",
@@ -2190,14 +2225,19 @@
           "commit": "23b28a5366",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "3efdad55b6833d539600dc8657fbdb846ff24ed17f53c8fc4c7687e6dbcf42c6",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.text-audio-speichern.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Audio-Reaktiv-Einstellungen eines Textes speichern und auf andere Texte übertragen",
       "keywords": [
         "audio-reaktiv",
@@ -2265,14 +2305,19 @@
           "path": "src/components/text-manager/TextMultiEditPanel.vue",
           "lines": "116-127,293-301"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "6164c9ab083eb96e3fd5e95c6ee8d9dba1874b62855640e4706ff7d82a7941ed",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.text-audio-speichern.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Save the audio reactive settings of a text and transfer them to other texts",
       "keywords": [
         "audio reactive",
@@ -2340,14 +2385,19 @@
           "path": "src/components/text-manager/TextMultiEditPanel.vue",
           "lines": "116-127,293-301"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "fa4c0290405ecead4e0b849a7a03dcb9e076e414f0eb3763a5c731df1a4b377e",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.fehler.text-audio-probleme.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "fehler",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Audio-Reaktiv für Texte: häufige Probleme und Lösungen",
       "keywords": [
         "audio-reaktiv",
@@ -2413,14 +2463,19 @@
           "commit": "23b28a5366",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "518f231fc514269bb6656de5f865e96c1b08ac0b238b85c420eb90cace79965d",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.fehler.text-audio-probleme.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "fehler",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Audio reactive for texts: common problems and solutions",
       "keywords": [
         "audio reactive",
@@ -2486,7 +2541,12 @@
           "commit": "23b28a5366",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "f305eb3646d4b6e5e7e57ffd907e1a0c50165caff00ee68459b738ff10d0b5ac",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     }
   ]
 }
