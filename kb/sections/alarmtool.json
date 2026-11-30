@@ -18,40 +18,37 @@
         "preset"
       ],
       "public_url": "https://kodinitools.com/alarmtool/app/",
-      "content": "1. Öffnen Sie das Alarmtool und wählen Sie im Reiter „Presets“ einen Alarmton; „Abspielen“ startet ihn in der Player-Leiste. Klang, Wellenform und Filter können Sie in den Reitern „Oszillatoren“ und „Filter“ anpassen.\n2. Lassen Sie den Alarm laufen und wählen Sie im Reiter „Aufnahme“ unter „Dauer:“ 30 Sekunden bis 5 Minuten, dazu „Format:“ und „Kanäle“.\n3. Klicken Sie auf „Aufnahme starten“. Nach der gewählten Dauer stoppt der Alarm und es erscheinen „Download“ und „Umwandeln in:“ MP3 oder WAV. Wandeln Sie bei Bedarf zuerst um und laden Sie dann herunter.\nTastenkürzel: Leertaste startet und pausiert, Esc stoppt, M schaltet stumm.",
+      "content": "1. Öffnen Sie das Alarmtool und wählen Sie im Reiter „Presets“ einen Alarmton; „Abspielen“ startet ihn in der Player-Leiste. Klang, Wellenform und Filter können Sie in den Reitern „Oszillatoren“ und „Filter“ anpassen.\n2. Lassen Sie den Alarm laufen und wählen Sie im Reiter „Aufnahme“ unter „Dauer:“ 30 Sekunden bis 5 Minuten, dazu „Format:“ und „Kanäle“.\n3. Klicken Sie auf „Aufnahme starten“. Nach der gewählten Dauer oder mit „Aufnahme beenden“ stoppt der Alarm und es erscheinen „Download“ und „Umwandeln in:“ MP3 oder WAV. Original und umgewandelte Datei können Sie nacheinander herunterladen.\nTastenkürzel: Leertaste startet und pausiert, Esc stoppt, M schaltet stumm.",
       "facts": [],
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
-          "path": "src/components/RecorderControl.vue",
-          "lines": "1-151"
+          "commit": "e5d0bb8d3a",
+          "path": "src/components/RecorderControl.vue"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/components/recorder/RecordingConvert.vue"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
-          "path": "src/composables/useRecorder.ts",
-          "lines": "21-84"
+          "commit": "e5d0bb8d3a",
+          "path": "src/composables/useRecorder.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
-          "path": "src/composables/usePlayer.ts",
-          "lines": "216-245"
+          "commit": "e5d0bb8d3a",
+          "path": "src/composables/usePlayer.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -73,40 +70,37 @@
         "preset"
       ],
       "public_url": "https://kodinitools.com/alarmtool/app/?lang=en",
-      "content": "1. Open the Alarm Tool and pick an alarm sound in the “Presets” tab; “Play” starts it in the player bar. You can adjust sound, waveform and filter in the “Oscillators” and “Filter” tabs.\n2. Keep the alarm playing and, in the “Recording” tab, choose 30 seconds to 5 minutes under “Duration:”, plus “Format:” and “Channels”.\n3. Click “Start Recording”. After the chosen duration the alarm stops and “Download” and “Convert to:” MP3 or WAV appear. If needed, convert first and then download.\nShortcuts: Space starts and pauses, Esc stops, M mutes.",
+      "content": "1. Open the Alarm Tool and pick an alarm sound in the “Presets” tab; “Play” starts it in the player bar. You can adjust sound, waveform and filter in the “Oscillators” and “Filter” tabs.\n2. Keep the alarm playing and, in the “Recording” tab, choose 30 seconds to 5 minutes under “Duration:”, plus “Format:” and “Channels”.\n3. Click “Start Recording”. After the chosen duration or with “Stop Recording” the alarm stops and “Download” and “Convert to:” MP3 or WAV appear. You can download the original and the converted file one after the other.\nShortcuts: Space starts and pauses, Esc stops, M mutes.",
       "facts": [],
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
-          "path": "src/components/RecorderControl.vue",
-          "lines": "1-151"
+          "commit": "e5d0bb8d3a",
+          "path": "src/components/RecorderControl.vue"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/components/recorder/RecordingConvert.vue"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
-          "path": "src/composables/useRecorder.ts",
-          "lines": "21-84"
+          "commit": "e5d0bb8d3a",
+          "path": "src/composables/useRecorder.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
-          "path": "src/composables/usePlayer.ts",
-          "lines": "216-245"
+          "commit": "e5d0bb8d3a",
+          "path": "src/composables/usePlayer.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]

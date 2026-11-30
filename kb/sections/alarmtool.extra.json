@@ -29,29 +29,29 @@
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/views/AppPage.vue",
           "lines": "1-92, 128-145"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/router/index.ts",
           "lines": "15-29"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/components/landing/LandingHero.vue"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -84,29 +84,29 @@
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/views/AppPage.vue",
           "lines": "1-92, 128-145"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/router/index.ts",
           "lines": "15-29"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/components/landing/LandingHero.vue"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -131,34 +131,32 @@
         "wie fange ich an"
       ],
       "public_url": "https://kodinitools.com/alarmtool/app/",
-      "content": "Ein Klick auf den Abspielen-Knopf (▶) in der Player-Leiste unten startet den Alarm sofort; alternativ drücken Sie die Leertaste. Es gibt keinen eigenen Knopf „Alarm starten“.\nBeim ersten Öffnen sind die Oszillatoren 1 bis 3 eingeschaltet, jeweils mit Sinus, 440 Hz, Lautstärke 0,5 und dem Muster 1500,300 (1,5 Sekunden an, 0,3 Sekunden aus). Der Alarm läuft, bis Sie „Stoppen“ (Esc) klicken.\nSchneller zu einem typischen Alarmton kommen Sie über den Reiter „Presets“: „Abspielen“ bei einem Preset startet es direkt.\nHinweis: Senken Sie die Lautstärke vor dem ersten Abspielen, besonders mit Kopfhörern. Die Lautstärke regeln Sie in der Player-Leiste (Standard 80 %).",
+      "content": "Ein Klick auf den Abspielen-Knopf (▶) in der Player-Leiste unten startet den Alarm sofort; alternativ drücken Sie die Leertaste. Es gibt keinen eigenen Knopf „Alarm starten“.\nBeim ersten Öffnen sind die Oszillatoren 1 bis 3 eingeschaltet, jeweils mit Sinus, 440 Hz, Lautstärke 0,5 und dem Muster 1500,300 (1,5 Sekunden an, 0,3 Sekunden aus). Loop ist beim Öffnen eingeschaltet, deshalb läuft der Alarm, bis Sie „Stoppen“ (Esc) klicken.\nSchneller zu einem typischen Alarmton kommen Sie über den Reiter „Presets“: „Abspielen“ bei einem Preset startet es direkt.\nHinweis: Senken Sie die Lautstärke vor dem ersten Abspielen, besonders mit Kopfhörern. Die Lautstärke regeln Sie in der Player-Leiste (Standard 80 %).",
       "facts": [],
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
-          "path": "src/lib/oscillatorDefaults.ts",
-          "lines": "5-41"
+          "commit": "e5d0bb8d3a",
+          "path": "src/lib/oscillatorDefaults.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
-          "path": "src/composables/usePlayer.ts",
-          "lines": "37-78"
+          "commit": "e5d0bb8d3a",
+          "path": "src/composables/usePlayer.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/components/PlayerControl.vue"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -182,34 +180,32 @@
         "how do i start"
       ],
       "public_url": "https://kodinitools.com/alarmtool/app/?lang=en",
-      "content": "Clicking the play button (▶) in the player bar at the bottom starts the alarm right away; you can also press the space bar. There is no separate “Start Alarm” button.\nWhen you first open the app, oscillators 1 to 3 are switched on, each with sine, 440 Hz, volume 0.5 and the pattern 1500,300 (1.5 seconds on, 0.3 seconds off). The alarm runs until you click “Stop” (Esc).\nFor a typical alarm sound more quickly, use the “Presets” tab: “Play” on a preset starts it directly.\nNote: lower the volume before playing for the first time, especially with headphones. You set the volume in the player bar (default 80%).",
+      "content": "Clicking the play button (▶) in the player bar at the bottom starts the alarm right away; you can also press the space bar. There is no separate “Start Alarm” button.\nWhen you first open the app, oscillators 1 to 3 are switched on, each with sine, 440 Hz, volume 0.5 and the pattern 1500,300 (1.5 seconds on, 0.3 seconds off). Loop is on when the app opens, so the alarm runs until you click “Stop” (Esc).\nFor a typical alarm sound more quickly, use the “Presets” tab: “Play” on a preset starts it directly.\nNote: lower the volume before playing for the first time, especially with headphones. You set the volume in the player bar (default 80%).",
       "facts": [],
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
-          "path": "src/lib/oscillatorDefaults.ts",
-          "lines": "5-41"
+          "commit": "e5d0bb8d3a",
+          "path": "src/lib/oscillatorDefaults.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
-          "path": "src/composables/usePlayer.ts",
-          "lines": "37-78"
+          "commit": "e5d0bb8d3a",
+          "path": "src/composables/usePlayer.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/components/PlayerControl.vue"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -239,34 +235,32 @@
         "benutzerdefiniert"
       ],
       "public_url": "https://kodinitools.com/alarmtool/app/",
-      "content": "Die Player-Leiste unten steuert die Wiedergabe für alle Reiter:\n- Abspielen (▶, Leertaste) startet den Alarm, nach einer Pause setzt er ihn fort.\n- Pause (Leertaste) hält ihn an, Stoppen (■, Esc) beendet ihn.\n- Die Statusanzeige zeigt „Bereit“, „Läuft“ oder „Pausiert“, daneben den Namen des Presets oder „Benutzerdefiniert“ für einen eigenen Klang und die Laufzeit.\n- Der Balken darunter füllt sich alle 30 Sekunden neu; er zeigt nur, dass der Alarm läuft, kein Ende.\n- Lautstärke: Regler von 0 bis 100 % (Standard 80 %); das Lautsprechersymbol (M) schaltet stumm und wieder laut.\n- Loop (L): siehe Abschnitt „Was macht Loop?“.\nDer Alarm spielt ohne Zeitbegrenzung weiter, bis Sie ihn stoppen. Die Player-Lautstärke wirkt auch auf Aufnahmen.",
+      "content": "Die Player-Leiste unten steuert die Wiedergabe für alle Reiter:\n- Abspielen (▶, Leertaste) startet den Alarm, nach einer Pause setzt er ihn fort.\n- Pause (Leertaste) hält ihn an, Stoppen (■, Esc) beendet ihn.\n- Die Statusanzeige zeigt „Bereit“, „Läuft“ oder „Pausiert“, daneben den Namen des Presets oder „Benutzerdefiniert“ für einen eigenen Klang und die Laufzeit.\n- Der Balken darunter füllt sich alle 30 Sekunden neu; er zeigt nur, dass der Alarm läuft, kein Ende.\n- Lautstärke: Regler von 0 bis 100 % (Standard 80 %); das Lautsprechersymbol (M) schaltet stumm und wieder laut.\n- Loop (L): siehe Abschnitt „Was macht Loop?“.\nMit Loop (Standard) spielt der Alarm, bis Sie ihn stoppen; ohne Loop endet er nach einem Durchlauf des Musters. Die Player-Lautstärke wirkt auch auf Aufnahmen.",
       "facts": [],
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/components/PlayerControl.vue"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
-          "path": "src/composables/usePlayer.ts",
-          "lines": "37-214"
+          "commit": "e5d0bb8d3a",
+          "path": "src/composables/usePlayer.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
-          "path": "src/stores/playerStore.ts",
-          "lines": "4-13"
+          "commit": "e5d0bb8d3a",
+          "path": "src/stores/playerStore.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -294,34 +288,32 @@
         "custom"
       ],
       "public_url": "https://kodinitools.com/alarmtool/app/?lang=en",
-      "content": "The player bar at the bottom controls playback for all tabs:\n- Play (▶, space bar) starts the alarm and resumes it after a pause.\n- Pause (space bar) holds it, Stop (■, Esc) ends it.\n- The status shows “Ready”, “Playing” or “Paused”, next to it the preset name or “Custom” for your own sound, and the running time.\n- The bar below refills every 30 seconds; it only shows that the alarm is running, not an end.\n- Volume: slider from 0 to 100% (default 80%); the speaker icon (M) mutes and unmutes.\n- Loop (L): see the section “What does Loop do?”.\nThe alarm keeps playing without a time limit until you stop it. The player volume also affects recordings.",
+      "content": "The player bar at the bottom controls playback for all tabs:\n- Play (▶, space bar) starts the alarm and resumes it after a pause.\n- Pause (space bar) holds it, Stop (■, Esc) ends it.\n- The status shows “Ready”, “Playing” or “Paused”, next to it the preset name or “Custom” for your own sound, and the running time.\n- The bar below refills every 30 seconds; it only shows that the alarm is running, not an end.\n- Volume: slider from 0 to 100% (default 80%); the speaker icon (M) mutes and unmutes.\n- Loop (L): see the section “What does Loop do?”.\nWith loop on (default) the alarm plays until you stop it; without loop it ends after one pass of the pattern. The player volume also affects recordings.",
       "facts": [],
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/components/PlayerControl.vue"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
-          "path": "src/composables/usePlayer.ts",
-          "lines": "37-214"
+          "commit": "e5d0bb8d3a",
+          "path": "src/composables/usePlayer.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
-          "path": "src/stores/playerStore.ts",
-          "lines": "4-13"
+          "commit": "e5d0bb8d3a",
+          "path": "src/stores/playerStore.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -351,24 +343,23 @@
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
-          "path": "src/composables/usePlayer.ts",
-          "lines": "216-245"
+          "commit": "e5d0bb8d3a",
+          "path": "src/composables/usePlayer.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/components/oscillator/HistoryControls.vue",
           "lines": "84-100"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -399,24 +390,23 @@
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
-          "path": "src/composables/usePlayer.ts",
-          "lines": "216-245"
+          "commit": "e5d0bb8d3a",
+          "path": "src/composables/usePlayer.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/components/oscillator/HistoryControls.vue",
           "lines": "84-100"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -435,34 +425,36 @@
         "endlos",
         "dauerschleife",
         "taste l",
-        "5 minuten",
-        "zyklus",
-        "wiederholung"
+        "wiederholung",
+        "nur einmal",
+        "einmal abspielen",
+        "hört von selbst auf",
+        "stoppt von selbst",
+        "durchlauf"
       ],
       "public_url": "https://kodinitools.com/alarmtool/app/",
-      "content": "Der Alarm wiederholt sein Muster immer, bis Sie ihn stoppen, auch ohne Loop. Am Klang ändert der Loop-Knopf (Pfeilsymbol, Taste L) derzeit nichts.\nMit Loop springt nur die Zeitanzeige der Player-Leiste nach 5 Minuten wieder auf 00:00 („Loop-Modus aktiviert (5 Min. Zyklus)“); ohne Loop zählt sie weiter. Der Alarm endet in beiden Fällen nicht von selbst.\nEine Datei mit fester Länge erhalten Sie über den Reiter „Aufnahme“ (30 Sekunden bis 5 Minuten).",
+      "content": "Der Loop-Knopf (Pfeilsymbol, Taste L) in der Player-Leiste bestimmt, ob sich der Alarm wiederholt:\n- Loop an (Standard beim Öffnen): Das Muster wiederholt sich, bis Sie den Alarm stoppen. Meldung: „Loop an: Der Alarm wiederholt sich, bis du ihn stoppst.“\n- Loop aus: Der Alarm spielt einen Durchlauf und stoppt dann von selbst. Ein Durchlauf ist so lang wie das längste Muster der eingeschalteten Oszillatoren, beim Muster 1500,300 also 1,8 Sekunden.\nSie können Loop auch während der Wiedergabe umschalten; ausgeschaltet endet der Alarm am Ende des laufenden Durchlaufs. Während einer Aufnahme spielt der Alarm bis zu deren Ende weiter, auch ohne Loop.\nEine Datei mit fester Länge erhalten Sie über den Reiter „Aufnahme“ (30 Sekunden bis 5 Minuten).",
       "facts": [],
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
-          "path": "src/composables/usePlayer.ts",
-          "lines": "9-11, 177-191, 211-214"
+          "commit": "e5d0bb8d3a",
+          "path": "src/composables/usePlayer.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/components/PlayerControl.vue",
           "lines": "58-68"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -480,37 +472,39 @@
         "endless",
         "continuous",
         "key l",
-        "5 minutes",
-        "cycle",
         "repetition",
+        "only once",
+        "play once",
+        "stops by itself",
+        "pass",
+        "cycle",
         "run endlessly",
         "endlessly",
         "keep running"
       ],
       "public_url": "https://kodinitools.com/alarmtool/app/?lang=en",
-      "content": "The alarm always repeats its pattern until you stop it, even without loop. The loop button (arrow icon, key L) currently does not change the sound.\nWith loop on, only the time display of the player bar jumps back to 00:00 after 5 minutes (“Loop mode enabled (5 min cycle)”); without loop it keeps counting. In both cases the alarm does not end by itself.\nFor a file with a fixed length, use the “Recording” tab (30 seconds to 5 minutes).",
+      "content": "The loop button (arrow icon, key L) in the player bar decides whether the alarm repeats:\n- Loop on (default when the app opens): the pattern repeats until you stop the alarm. Message: “Loop on: the alarm repeats until you stop it.”\n- Loop off: the alarm plays one pass and then stops by itself. One pass is as long as the longest pattern of the switched-on oscillators, so 1.8 seconds with the pattern 1500,300.\nYou can also switch loop during playback; when switched off, the alarm ends at the end of the current pass. During a recording the alarm keeps playing until the recording ends, even without loop.\nFor a file with a fixed length, use the “Recording” tab (30 seconds to 5 minutes).",
       "facts": [],
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
-          "path": "src/composables/usePlayer.ts",
-          "lines": "9-11, 177-191, 211-214"
+          "commit": "e5d0bb8d3a",
+          "path": "src/composables/usePlayer.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/components/PlayerControl.vue",
           "lines": "58-68"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -546,22 +540,22 @@
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/data/presets.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/components/PresetsSection.vue"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -596,22 +590,22 @@
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/data/presets.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/components/PresetsSection.vue"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -641,24 +635,24 @@
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/components/PresetsSection.vue",
           "lines": "1-150"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/views/AppPage.vue",
           "lines": "131-136"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -688,24 +682,24 @@
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/components/PresetsSection.vue",
           "lines": "1-150"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/views/AppPage.vue",
           "lines": "131-136"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -733,24 +727,23 @@
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/components/PresetsSection.vue",
           "lines": "6-17, 152-174"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
-          "path": "src/lib/oscillatorDefaults.ts",
-          "lines": "5-47"
+          "commit": "e5d0bb8d3a",
+          "path": "src/lib/oscillatorDefaults.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -777,24 +770,23 @@
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/components/PresetsSection.vue",
           "lines": "6-17, 152-174"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
-          "path": "src/lib/oscillatorDefaults.ts",
-          "lines": "5-47"
+          "commit": "e5d0bb8d3a",
+          "path": "src/lib/oscillatorDefaults.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -822,23 +814,22 @@
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
-          "path": "src/components/SettingsPanel.vue",
-          "lines": "60-175"
+          "commit": "e5d0bb8d3a",
+          "path": "src/components/SettingsPanel.vue"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/data/presets.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -866,23 +857,22 @@
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
-          "path": "src/components/SettingsPanel.vue",
-          "lines": "60-175"
+          "commit": "e5d0bb8d3a",
+          "path": "src/components/SettingsPanel.vue"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/data/presets.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -914,28 +904,28 @@
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/components/OscillatorGrid.vue"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/components/oscillator/OscillatorListRow.vue"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/composables/useOscillators.ts",
           "lines": "30-48"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -967,28 +957,28 @@
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/components/OscillatorGrid.vue"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/components/oscillator/OscillatorListRow.vue"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/composables/useOscillators.ts",
           "lines": "30-48"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -1018,24 +1008,23 @@
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/lib/waveforms.js",
           "lines": "1-60"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
-          "path": "src/components/OscillatorItem.vue",
-          "lines": "36-64"
+          "commit": "e5d0bb8d3a",
+          "path": "src/components/OscillatorItem.vue"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -1065,24 +1054,23 @@
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/lib/waveforms.js",
           "lines": "1-60"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
-          "path": "src/components/OscillatorItem.vue",
-          "lines": "36-64"
+          "commit": "e5d0bb8d3a",
+          "path": "src/components/OscillatorItem.vue"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -1110,41 +1098,39 @@
         "tiefer"
       ],
       "public_url": "https://kodinitools.com/alarmtool/app/",
-      "content": "Unter „Grundparameter“ stellen Sie jeden Oszillator mit Regler oder Zahlenfeld ein:\n- „Frequenz (Hz)“: Tonhöhe von 50 bis 2000 Hz (Standard 440 Hz). Töne um 800 bis 1000 Hz sind gut hörbar.\n- „Lautstärke“: 0 bis 1 (Standard 0,5); bezieht sich auf diesen Oszillator, die Gesamtlautstärke regelt die Player-Leiste.\n- „Pan“: Stereoposition von -1 (links) über 0 (Mitte) bis 1 (rechts).\nFrequenz und Pan ändern sich während der Wiedergabe sofort, die Lautstärke ab dem nächsten Einsetzen des Tons im Muster.\nBei mehreren lauten Oszillatoren addieren sich die Pegel; klingt der Alarm verzerrt, senken Sie die Lautstärke einzelner Oszillatoren.",
+      "content": "Unter „Grundparameter“ stellen Sie jeden Oszillator mit Regler oder Zahlenfeld ein:\n- „Frequenz (Hz)“: Tonhöhe von 50 bis 2000 Hz (Standard 440 Hz). Töne um 800 bis 1000 Hz sind gut hörbar.\n- „Lautstärke“: 0 bis 1 (Standard 0,5); bezieht sich auf diesen Oszillator, die Gesamtlautstärke regelt die Player-Leiste.\n- „Pan“: Stereoposition von -1 (links) über 0 (Mitte) bis 1 (rechts).\nFrequenz und Pan ändern sich während der Wiedergabe sofort, die Lautstärke ab dem nächsten Einsetzen des Tons im Muster. Tippen Sie im Zahlenfeld einen Wert außerhalb des Bereichs ein, setzt das Tool ihn beim Bestätigen auf die Grenze (z. B. Lautstärke 5 auf 1); ein leeres Feld stellt den vorherigen Wert wieder her.\nBei mehreren lauten Oszillatoren addieren sich die Pegel; klingt der Alarm verzerrt, senken Sie die Lautstärke einzelner Oszillatoren.",
       "facts": [],
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
-          "path": "src/components/OscillatorItem.vue",
-          "lines": "66-104"
+          "commit": "e5d0bb8d3a",
+          "path": "src/components/OscillatorItem.vue"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
-          "path": "src/components/ui/SliderField.vue",
-          "lines": "1-32"
+          "commit": "e5d0bb8d3a",
+          "path": "src/components/ui/SliderField.vue"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/composables/useOscillators.ts",
           "lines": "56-72"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/composables/useOscillatorPattern.ts",
           "lines": "20-50"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -1172,41 +1158,39 @@
         "lower"
       ],
       "public_url": "https://kodinitools.com/alarmtool/app/?lang=en",
-      "content": "Under “Base parameters” you set each oscillator with a slider or number field:\n- “Frequency (Hz)”: pitch from 50 to 2000 Hz (default 440 Hz). Tones around 800 to 1000 Hz are easy to hear.\n- “Volume”: 0 to 1 (default 0.5); applies to this oscillator, the overall volume is set in the player bar.\n- “Pan”: stereo position from -1 (left) through 0 (centre) to 1 (right).\nFrequency and pan change immediately during playback, volume from the next time the tone starts in the pattern.\nWith several loud oscillators the levels add up; if the alarm sounds distorted, lower the volume of individual oscillators.",
+      "content": "Under “Base parameters” you set each oscillator with a slider or number field:\n- “Frequency (Hz)”: pitch from 50 to 2000 Hz (default 440 Hz). Tones around 800 to 1000 Hz are easy to hear.\n- “Volume”: 0 to 1 (default 0.5); applies to this oscillator, the overall volume is set in the player bar.\n- “Pan”: stereo position from -1 (left) through 0 (centre) to 1 (right).\nFrequency and pan change immediately during playback, volume from the next time the tone starts in the pattern. If you type a value outside the range into the number field, the tool sets it to the limit when you confirm (e.g. volume 5 becomes 1); an empty field restores the previous value.\nWith several loud oscillators the levels add up; if the alarm sounds distorted, lower the volume of individual oscillators.",
       "facts": [],
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
-          "path": "src/components/OscillatorItem.vue",
-          "lines": "66-104"
+          "commit": "e5d0bb8d3a",
+          "path": "src/components/OscillatorItem.vue"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
-          "path": "src/components/ui/SliderField.vue",
-          "lines": "1-32"
+          "commit": "e5d0bb8d3a",
+          "path": "src/components/ui/SliderField.vue"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/composables/useOscillators.ts",
           "lines": "56-72"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/composables/useOscillatorPattern.ts",
           "lines": "20-50"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -1237,30 +1221,28 @@
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
-          "path": "src/components/OscillatorItem.vue",
-          "lines": "106-159"
+          "commit": "e5d0bb8d3a",
+          "path": "src/components/OscillatorItem.vue"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/composables/useOscillatorPattern.ts",
           "lines": "20-50"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
-          "path": "src/lib/oscillatorDefaults.ts",
-          "lines": "31-41"
+          "commit": "e5d0bb8d3a",
+          "path": "src/lib/oscillatorDefaults.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -1291,30 +1273,28 @@
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
-          "path": "src/components/OscillatorItem.vue",
-          "lines": "106-159"
+          "commit": "e5d0bb8d3a",
+          "path": "src/components/OscillatorItem.vue"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/composables/useOscillatorPattern.ts",
           "lines": "20-50"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
-          "path": "src/lib/oscillatorDefaults.ts",
-          "lines": "31-41"
+          "commit": "e5d0bb8d3a",
+          "path": "src/lib/oscillatorDefaults.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -1340,35 +1320,33 @@
         "beep"
       ],
       "public_url": "https://kodinitools.com/alarmtool/app/",
-      "content": "Im Feld „Pattern“ unter „Hüllkurve & Muster“ legen Sie den Rhythmus fest: Zeiten in Millisekunden, durch Komma getrennt, abwechselnd für an und aus. Beispiele:\n- 500,200: 0,5 s Ton, 0,2 s Pause\n- 150,100,150,600: zwei kurze Piepser, dann eine längere Pause\n- 1500,300: Standard\nRegeln: nur positive Zahlen und eine gerade Anzahl (mindestens zwei). Ist das Muster ungültig, etwa mit nur einer Zahl oder mit Buchstaben, verwendet das Tool ohne Hinweis 1500,300.\nFür einen fast durchgehenden Ton tragen Sie eine lange An-Zeit und eine sehr kurze Aus-Zeit ein, z. B. 60000,10. Mehrere Oszillatoren mit versetzten Mustern ergeben Wechseltöne wie bei einer Sirene. Änderungen wirken während der Wiedergabe ab dem nächsten Schritt.",
+      "content": "Im Feld „Pattern“ unter „Hüllkurve & Muster“ legen Sie den Rhythmus fest: Zeiten in Millisekunden, durch Komma getrennt, abwechselnd für an und aus. Beispiele:\n- 500,200: 0,5 s Ton, 0,2 s Pause\n- 150,100,150,600: zwei kurze Piepser, dann eine längere Pause\n- 1500,300: Standard\nRegeln: nur positive Zahlen und eine gerade Anzahl (mindestens zwei). Ist das Muster ungültig, etwa mit nur einer Zahl oder mit Buchstaben, erscheint unter dem Feld „Ungültiges Muster: …“, und bis zur Korrektur gilt 1500,300.\nFür einen fast durchgehenden Ton tragen Sie eine lange An-Zeit und eine sehr kurze Aus-Zeit ein, z. B. 60000,10. Mehrere Oszillatoren mit versetzten Mustern ergeben Wechseltöne wie bei einer Sirene. Änderungen wirken während der Wiedergabe ab dem nächsten Schritt.",
       "facts": [],
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
-          "path": "src/components/OscillatorItem.vue",
-          "lines": "161-173"
+          "commit": "e5d0bb8d3a",
+          "path": "src/components/OscillatorItem.vue"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
-          "path": "src/lib/oscillatorPreview.ts",
-          "lines": "11-27"
+          "commit": "e5d0bb8d3a",
+          "path": "src/lib/oscillatorPreview.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/composables/useOscillatorPattern.ts",
           "lines": "52-70"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -1393,35 +1371,33 @@
         "beep"
       ],
       "public_url": "https://kodinitools.com/alarmtool/app/?lang=en",
-      "content": "In the “Pattern” field under “Envelope & Pattern” you set the rhythm: times in milliseconds, separated by commas, alternating on and off. Examples:\n- 500,200: 0.5 s tone, 0.2 s pause\n- 150,100,150,600: two short beeps, then a longer pause\n- 1500,300: default\nRules: positive numbers only and an even count (at least two). If the pattern is invalid, e.g. with a single number or with letters, the tool uses 1500,300 without notice.\nFor an almost continuous tone enter a long on time and a very short off time, e.g. 60000,10. Several oscillators with offset patterns give alternating tones like a siren. Changes take effect during playback from the next step.",
+      "content": "In the “Pattern” field under “Envelope & Pattern” you set the rhythm: times in milliseconds, separated by commas, alternating on and off. Examples:\n- 500,200: 0.5 s tone, 0.2 s pause\n- 150,100,150,600: two short beeps, then a longer pause\n- 1500,300: default\nRules: positive numbers only and an even count (at least two). If the pattern is invalid, e.g. with a single number or with letters, “Invalid pattern: …” appears below the field, and 1500,300 is used until you correct it.\nFor an almost continuous tone enter a long on time and a very short off time, e.g. 60000,10. Several oscillators with offset patterns give alternating tones like a siren. Changes take effect during playback from the next step.",
       "facts": [],
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
-          "path": "src/components/OscillatorItem.vue",
-          "lines": "161-173"
+          "commit": "e5d0bb8d3a",
+          "path": "src/components/OscillatorItem.vue"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
-          "path": "src/lib/oscillatorPreview.ts",
-          "lines": "11-27"
+          "commit": "e5d0bb8d3a",
+          "path": "src/lib/oscillatorPreview.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/composables/useOscillatorPattern.ts",
           "lines": "52-70"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -1450,18 +1426,17 @@
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
-          "path": "src/components/OscillatorItem.vue",
-          "lines": "19-33, 220-235"
+          "commit": "e5d0bb8d3a",
+          "path": "src/components/OscillatorItem.vue"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -1488,18 +1463,17 @@
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
-          "path": "src/components/OscillatorItem.vue",
-          "lines": "19-33, 220-235"
+          "commit": "e5d0bb8d3a",
+          "path": "src/components/OscillatorItem.vue"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -1528,23 +1502,22 @@
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/components/oscillator/OscillatorScope.vue"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
-          "path": "src/lib/oscillatorPreview.ts",
-          "lines": "1-101"
+          "commit": "e5d0bb8d3a",
+          "path": "src/lib/oscillatorPreview.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -1573,23 +1546,22 @@
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/components/oscillator/OscillatorScope.vue"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
-          "path": "src/lib/oscillatorPreview.ts",
-          "lines": "1-101"
+          "commit": "e5d0bb8d3a",
+          "path": "src/lib/oscillatorPreview.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -1623,29 +1595,29 @@
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/components/FilterControl.vue"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/lib/filterConfig.ts",
           "lines": "19-29"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/composables/useAudioContext.ts",
           "lines": "90-110"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -1681,29 +1653,29 @@
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/components/FilterControl.vue"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/lib/filterConfig.ts",
           "lines": "19-29"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/composables/useAudioContext.ts",
           "lines": "90-110"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -1735,23 +1707,23 @@
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/composables/useAudioContext.ts",
           "lines": "13-38, 57-79"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/composables/useReverbImpulse.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -1781,23 +1753,23 @@
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/composables/useAudioContext.ts",
           "lines": "13-38, 57-79"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/composables/useReverbImpulse.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -1828,28 +1800,28 @@
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/components/oscillator/HistoryControls.vue"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/composables/useUndoRedo.ts",
           "lines": "10-11, 133-168"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/lib/historyLabel.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -1880,28 +1852,28 @@
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/components/oscillator/HistoryControls.vue"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/composables/useUndoRedo.ts",
           "lines": "10-11, 133-168"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/lib/historyLabel.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -1927,34 +1899,33 @@
         "später weiterarbeiten"
       ],
       "public_url": "https://kodinitools.com/alarmtool/app/",
-      "content": "Die „Speicheroptionen“ finden Sie im Reiter „Filter“ unter dem Filter und in der Seitenleiste des Reiters „Oszillatoren“ (zum Aufklappen):\n- Browser: „Speichern“ legt den aktuellen Klang im Speicher Ihres Browsers ab (ein Speicherplatz, wird überschrieben), „Laden“ holt ihn zurück.\n- Datei: „Exportieren“ lädt die Datei alarmToolSettings.json herunter, „Importieren“ öffnet eine solche JSON-Datei, etwa auf einem anderen Gerät.\nGespeichert werden der Filter und Wellenform, Frequenz, Lautstärke, Pan, Hüllkurve und Muster aller 12 Oszillatoren. Derzeit nicht enthalten ist, welche Oszillatoren ein- oder ausgeschaltet sind: Beim Laden bleibt der aktuelle Ein/Aus-Zustand bestehen. Prüfen Sie nach dem Laden die Auswahl im Reiter „Oszillatoren“. Auch Player-Lautstärke und Aufnahme-Einstellungen werden nicht gespeichert.\nLaden und Importieren lassen sich mit „Rückgängig“ zurücknehmen.",
+      "content": "Die „Speicheroptionen“ finden Sie im Reiter „Filter“ unter dem Filter und in der Seitenleiste des Reiters „Oszillatoren“ (zum Aufklappen):\n- Browser: „Speichern“ legt den aktuellen Klang im Speicher Ihres Browsers ab (ein Speicherplatz, wird überschrieben), „Laden“ holt ihn zurück.\n- Datei: „Exportieren“ lädt die Datei alarmToolSettings.json herunter, „Importieren“ öffnet eine solche JSON-Datei, etwa auf einem anderen Gerät.\nGespeichert werden der Filter und für alle 12 Oszillatoren, ob sie eingeschaltet sind, sowie Wellenform, Frequenz, Lautstärke, Pan, Hüllkurve und Muster. Ältere Dateien ohne Ein/Aus-Angabe behalten beim Laden die aktuelle Auswahl. Player-Lautstärke, Loop und Aufnahme-Einstellungen werden nicht gespeichert.\nLäuft der Alarm, hören Sie den geladenen Klang sofort. Beim Importieren prüft das Tool die Datei und begrenzt Werte auf die erlaubten Bereiche. Laden und Importieren lassen sich mit „Rückgängig“ zurücknehmen.",
       "facts": [],
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/components/SettingsPanel.vue"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/views/AppPage.vue",
           "lines": "45-62"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
-          "path": "src/lib/oscillatorDefaults.ts",
-          "lines": "49-76"
+          "commit": "e5d0bb8d3a",
+          "path": "src/lib/oscillatorDefaults.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -1980,34 +1951,33 @@
         "continue later"
       ],
       "public_url": "https://kodinitools.com/alarmtool/app/?lang=en",
-      "content": "You find the “Save options” in the “Filter” tab below the filter and in the sidebar of the “Oscillators” tab (expandable):\n- Browser: “Save” stores the current sound in your browser’s storage (one slot, overwritten), “Load” brings it back.\n- File: “Export” downloads the file alarmToolSettings.json, “Import” opens such a JSON file, for example on another device.\nSaved are the filter and waveform, frequency, volume, pan, envelope and pattern of all 12 oscillators. Currently not included is which oscillators are switched on or off: when loading, the current on/off state stays as it is. After loading, check the selection in the “Oscillators” tab. Player volume and recording settings are not saved either.\nLoading and importing can be taken back with “Undo”.",
+      "content": "You find the “Save options” in the “Filter” tab below the filter and in the sidebar of the “Oscillators” tab (expandable):\n- Browser: “Save” stores the current sound in your browser’s storage (one slot, overwritten), “Load” brings it back.\n- File: “Export” downloads the file alarmToolSettings.json, “Import” opens such a JSON file, for example on another device.\nSaved are the filter and, for all 12 oscillators, whether they are switched on, plus waveform, frequency, volume, pan, envelope and pattern. Older files without on/off information keep the current selection when loaded. Player volume, loop and recording settings are not saved.\nIf the alarm is playing, you hear the loaded sound immediately. When importing, the tool checks the file and limits values to the allowed ranges. Loading and importing can be taken back with “Undo”.",
       "facts": [],
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/components/SettingsPanel.vue"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/views/AppPage.vue",
           "lines": "45-62"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
-          "path": "src/lib/oscillatorDefaults.ts",
-          "lines": "49-76"
+          "commit": "e5d0bb8d3a",
+          "path": "src/lib/oscillatorDefaults.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -2037,33 +2007,32 @@
         "wie lange"
       ],
       "public_url": "https://kodinitools.com/alarmtool/app/",
-      "content": "Den Alarm speichern Sie als Audiodatei im Reiter „Aufnahme“:\n1. Starten Sie den Alarm in der Player-Leiste (oder bei einem Preset mit „Aufnehmen“). Ohne laufenden Alarm ist „Aufnahme starten“ ausgegraut.\n2. Wählen Sie unter „Dauer:“ 30 Sekunden, 1 Minute (Standard), 2, 3 oder 5 Minuten.\n3. Wählen Sie unter „Format:“ das Aufnahmeformat und unter „Kanäle“ „Mono (1 Kanal)“ (Standard) oder „Stereo (2 Kanäle)“. Für Presets mit Stereopanorama wählen Sie Stereo.\n4. Klicken Sie auf „Aufnahme starten“. Eine Anzeige zeigt die Restzeit und einen Fortschrittsbalken.\n5. Nach Ablauf stoppt der Alarm automatisch und es erscheinen „Download“, „Abbrechen“ und „Umwandeln in:“ MP3 oder WAV.\nDie Aufnahme enthält genau das, was Sie hören, einschließlich Player-Lautstärke, Echo und Hall.",
+      "content": "Den Alarm speichern Sie als Audiodatei im Reiter „Aufnahme“:\n1. Starten Sie den Alarm in der Player-Leiste (oder bei einem Preset mit „Aufnehmen“). Ohne laufenden Alarm ist „Aufnahme starten“ ausgegraut. Lassen Sie Loop eingeschaltet (Standard), sonst endet der Alarm nach einem Durchlauf.\n2. Wählen Sie unter „Dauer:“ 30 Sekunden, 1 Minute (Standard), 2, 3 oder 5 Minuten.\n3. Wählen Sie unter „Format:“ das Aufnahmeformat und unter „Kanäle“ „Mono (1 Kanal)“ (Standard) oder „Stereo (2 Kanäle)“. Für Presets mit Stereopanorama wählen Sie Stereo.\n4. Klicken Sie auf „Aufnahme starten“. Eine Anzeige zeigt die Restzeit und einen Fortschrittsbalken.\n5. Nach Ablauf oder mit „Aufnahme beenden“ stoppt der Alarm und es erscheinen „Download“, „Abbrechen“ und „Umwandeln in:“ MP3 oder WAV.\nDie Aufnahme enthält genau das, was Sie hören, einschließlich Player-Lautstärke, Echo und Hall.",
       "facts": [],
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/components/RecorderControl.vue"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
-          "path": "src/composables/useRecorder.ts",
-          "lines": "21-84"
+          "commit": "e5d0bb8d3a",
+          "path": "src/composables/useRecorder.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/components/recorder/RecordingProgress.vue"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -2093,33 +2062,32 @@
         "recording be"
       ],
       "public_url": "https://kodinitools.com/alarmtool/app/?lang=en",
-      "content": "You save the alarm as an audio file in the “Recording” tab:\n1. Start the alarm in the player bar (or use “Record” on a preset). Without a running alarm, “Start Recording” is greyed out.\n2. Under “Duration:” choose 30 seconds, 1 minute (default), 2, 3 or 5 minutes.\n3. Under “Format:” choose the recording format and under “Channels” “Mono (1 channel)” (default) or “Stereo (2 channels)”. For presets with a stereo panorama choose stereo.\n4. Click “Start Recording”. A display shows the remaining time and a progress bar.\n5. When the time is up, the alarm stops automatically and “Download”, “Dismiss” and “Convert to:” MP3 or WAV appear.\nThe recording contains exactly what you hear, including player volume, echo and reverb.",
+      "content": "You save the alarm as an audio file in the “Recording” tab:\n1. Start the alarm in the player bar (or use “Record” on a preset). Without a running alarm, “Start Recording” is greyed out. Keep loop switched on (default), otherwise the alarm ends after one pass.\n2. Under “Duration:” choose 30 seconds, 1 minute (default), 2, 3 or 5 minutes.\n3. Under “Format:” choose the recording format and under “Channels” “Mono (1 channel)” (default) or “Stereo (2 channels)”. For presets with a stereo panorama choose stereo.\n4. Click “Start Recording”. A display shows the remaining time and a progress bar.\n5. When the time is up or with “Stop Recording”, the alarm stops and “Download”, “Dismiss” and “Convert to:” MP3 or WAV appear.\nThe recording contains exactly what you hear, including player volume, echo and reverb.",
       "facts": [],
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/components/RecorderControl.vue"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
-          "path": "src/composables/useRecorder.ts",
-          "lines": "21-84"
+          "commit": "e5d0bb8d3a",
+          "path": "src/composables/useRecorder.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/components/recorder/RecordingProgress.vue"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -2152,30 +2120,30 @@
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/lib/recordingFormats.ts",
           "lines": "15-38"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/composables/useRecordingStream.ts",
           "lines": "7-28"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/composables/useRecordingDownload.ts",
           "lines": "4-41"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -2208,30 +2176,30 @@
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/lib/recordingFormats.ts",
           "lines": "15-38"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/composables/useRecordingStream.ts",
           "lines": "7-28"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/composables/useRecordingDownload.ts",
           "lines": "4-41"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -2256,39 +2224,38 @@
         "klingelton mp3"
       ],
       "public_url": "https://kodinitools.com/alarmtool/app/",
-      "content": "Nach einer Aufnahme erscheint „Umwandeln in:“ mit den Knöpfen „MP3“ und „WAV“:\n1. Klicken Sie auf „MP3“ (192 kbit/s) oder „WAV“ (16 Bit, unkomprimiert). Während „Konvertierung läuft...“ zeigt ein Balken den Fortschritt.\n2. Danach erscheint „Download alarm_recording_…_HQ.mp3“ bzw. „.wav“; ein Klick speichert die Datei.\nWichtig: Wandeln Sie um, bevor Sie die Originalaufnahme mit „Download“ speichern. Nach dem Klick auf „Download“ verschwinden Aufnahme und Umwandlungsangebot; für eine weitere Datei müssen Sie neu aufnehmen.\nSteht „Kanäle“ beim Umwandeln auf „Mono (1 Kanal)“, wird die Datei in Mono erzeugt. Die Umwandlung läuft in Ihrem Browser, es wird nichts hochgeladen.",
+      "content": "Nach einer Aufnahme erscheint „Umwandeln in:“ mit den Knöpfen „MP3“ und „WAV“:\n1. Klicken Sie auf „MP3“ (192 kbit/s) oder „WAV“ (16 Bit, unkomprimiert). Während „Konvertierung läuft...“ zeigt ein Balken den Fortschritt.\n2. Danach erscheint „Download alarm_recording_…_HQ.mp3“ bzw. „.wav“; ein Klick speichert die Datei.\nOriginalaufnahme und umgewandelte Datei können Sie in beliebiger Reihenfolge und mehrfach herunterladen, auch MP3 und WAV nacheinander. Beides bleibt, bis Sie „Abbrechen“ klicken oder eine neue Aufnahme starten.\nSteht „Kanäle“ beim Umwandeln auf „Mono (1 Kanal)“, wird die Datei in Mono erzeugt. Die Umwandlung läuft in Ihrem Browser, es wird nichts hochgeladen.",
       "facts": [],
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/components/recorder/RecordingConvert.vue"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/composables/useFormatConverter.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/composables/audioEncoding.ts",
           "lines": "41-123"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
-          "path": "src/components/RecorderControl.vue",
-          "lines": "49-82, 140-151"
+          "commit": "e5d0bb8d3a",
+          "path": "src/components/RecorderControl.vue"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -2312,39 +2279,38 @@
         "ringtone mp3"
       ],
       "public_url": "https://kodinitools.com/alarmtool/app/?lang=en",
-      "content": "After a recording, “Convert to:” appears with the buttons “MP3” and “WAV”:\n1. Click “MP3” (192 kbit/s) or “WAV” (16 bit, uncompressed). While “Converting...” is shown, a bar displays the progress.\n2. Then “Download alarm_recording_…_HQ.mp3” or “.wav” appears; one click saves the file.\nImportant: convert before you save the original recording with “Download”. After clicking “Download”, the recording and the conversion offer disappear; for another file you have to record again.\nIf “Channels” is set to “Mono (1 channel)” when you convert, the file is created in mono. The conversion runs in your browser; nothing is uploaded.",
+      "content": "After a recording, “Convert to:” appears with the buttons “MP3” and “WAV”:\n1. Click “MP3” (192 kbit/s) or “WAV” (16 bit, uncompressed). While “Converting...” is shown, a bar displays the progress.\n2. Then “Download alarm_recording_…_HQ.mp3” or “.wav” appears; one click saves the file.\nYou can download the original recording and the converted file in any order and more than once, also MP3 and WAV one after the other. Both stay until you click “Dismiss” or start a new recording.\nIf “Channels” is set to “Mono (1 channel)” when you convert, the file is created in mono. The conversion runs in your browser; nothing is uploaded.",
       "facts": [],
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/components/recorder/RecordingConvert.vue"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/composables/useFormatConverter.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/composables/audioEncoding.ts",
           "lines": "41-123"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
-          "path": "src/components/RecorderControl.vue",
-          "lines": "49-82, 140-151"
+          "commit": "e5d0bb8d3a",
+          "path": "src/components/RecorderControl.vue"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -2367,35 +2333,32 @@
         "früher beenden"
       ],
       "public_url": "https://kodinitools.com/alarmtool/app/",
-      "content": "Eine laufende Aufnahme lässt sich derzeit nicht vorzeitig beenden; sie läuft bis zum Ende der gewählten Dauer. Stoppen (Esc) oder pausieren Sie den Alarm vorher, nimmt sie den Rest ohne Ton auf. Wählen Sie deshalb vor dem Start die kürzeste passende Dauer.\nNach Ende der Aufnahme verwirft „Abbrechen“ die fertige Datei („Aufnahme verworfen.“). Eine umgewandelte Datei entfernen Sie mit dem roten ×-Knopf daneben.\nDie Aufnahme liegt nur im Arbeitsspeicher des Browsers. Laden Sie die Seite neu oder wechseln Sie über „Start“ zur Startseite, ist sie ohne Download verloren.",
+      "content": "Eine laufende Aufnahme brechen Sie mit dem Knopf „Aufnahme beenden“ ab, der während der Aufnahme erscheint. Er beendet sie vorzeitig; das bisher Aufgenommene wird wie gewohnt zum Download und Umwandeln angeboten. Stoppen Sie den Alarm (■ oder Esc), endet die Aufnahme ebenso. Pausieren Sie den Alarm dagegen, läuft die Aufnahme weiter und nimmt Stille auf.\nNach Ende der Aufnahme verwirft „Abbrechen“ die fertige Datei („Aufnahme verworfen.“). Eine umgewandelte Datei entfernen Sie mit dem roten ×-Knopf daneben.\nDie Aufnahme liegt nur im Arbeitsspeicher des Browsers. Laden Sie die Seite neu oder wechseln Sie über „Start“ zur Startseite, ist sie ohne Download verloren.",
       "facts": [],
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
-          "path": "src/components/RecorderControl.vue",
-          "lines": "38-68, 127-151"
+          "commit": "e5d0bb8d3a",
+          "path": "src/components/RecorderControl.vue"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
-          "path": "src/composables/useRecorder.ts",
-          "lines": "57-94"
+          "commit": "e5d0bb8d3a",
+          "path": "src/composables/useRecorder.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
-          "path": "src/composables/usePlayer.ts",
-          "lines": "111-137"
+          "commit": "e5d0bb8d3a",
+          "path": "src/composables/usePlayer.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -2418,35 +2381,32 @@
         "finish earlier"
       ],
       "public_url": "https://kodinitools.com/alarmtool/app/?lang=en",
-      "content": "A running recording currently cannot be ended early; it runs until the end of the chosen duration. If you stop (Esc) or pause the alarm before that, it records the rest without sound. So choose the shortest suitable duration before you start.\nAfter the recording has finished, “Dismiss” discards the finished file (“Recording dismissed.”). You remove a converted file with the red × button next to it.\nThe recording is only held in the browser’s memory. If you reload the page or go to the start page via “Home”, it is lost without a download.",
+      "content": "You cancel a running recording with the button “Stop Recording”, which appears while recording. It ends it early; what has been recorded so far is offered for download and conversion as usual. If you stop the alarm (■ or Esc), the recording ends too. If you pause the alarm instead, the recording continues and records silence.\nAfter the recording has finished, “Dismiss” discards the finished file (“Recording dismissed.”). You remove a converted file with the red × button next to it.\nThe recording is only held in the browser’s memory. If you reload the page or go to the start page via “Home”, it is lost without a download.",
       "facts": [],
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
-          "path": "src/components/RecorderControl.vue",
-          "lines": "38-68, 127-151"
+          "commit": "e5d0bb8d3a",
+          "path": "src/components/RecorderControl.vue"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
-          "path": "src/composables/useRecorder.ts",
-          "lines": "57-94"
+          "commit": "e5d0bb8d3a",
+          "path": "src/composables/useRecorder.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
-          "path": "src/composables/usePlayer.ts",
-          "lines": "111-137"
+          "commit": "e5d0bb8d3a",
+          "path": "src/composables/usePlayer.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -2474,30 +2434,29 @@
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/composables/useAudioContext.ts",
           "lines": "13-38"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/composables/useRecordingStream.ts",
           "lines": "30-52"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
-          "path": "src/composables/usePlayer.ts",
-          "lines": "80-109, 193-209"
+          "commit": "e5d0bb8d3a",
+          "path": "src/composables/usePlayer.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -2525,30 +2484,29 @@
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/composables/useAudioContext.ts",
           "lines": "13-38"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/composables/useRecordingStream.ts",
           "lines": "30-52"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
-          "path": "src/composables/usePlayer.ts",
-          "lines": "80-109, 193-209"
+          "commit": "e5d0bb8d3a",
+          "path": "src/composables/usePlayer.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -2578,22 +2536,22 @@
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/components/RecorderControl.vue"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/composables/useFormatConverter.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -2623,22 +2581,22 @@
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/components/RecorderControl.vue"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/composables/useFormatConverter.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -2669,28 +2627,27 @@
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/views/AppPage.vue"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/components/SettingsPanel.vue"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
-          "path": "src/composables/usePlayer.ts",
-          "lines": "37-78"
+          "commit": "e5d0bb8d3a",
+          "path": "src/composables/usePlayer.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -2721,28 +2678,27 @@
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/views/AppPage.vue"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/components/SettingsPanel.vue"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
-          "path": "src/composables/usePlayer.ts",
-          "lines": "37-78"
+          "commit": "e5d0bb8d3a",
+          "path": "src/composables/usePlayer.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -2773,24 +2729,24 @@
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/App.vue",
           "lines": "1-45"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/stores/settingsStore.ts",
           "lines": "16-75"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -2820,24 +2776,24 @@
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/App.vue",
           "lines": "1-45"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/stores/settingsStore.ts",
           "lines": "16-75"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -2867,23 +2823,22 @@
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/components/HearingWarning.vue"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
-          "path": "src/stores/playerStore.ts",
-          "lines": "4-13"
+          "commit": "e5d0bb8d3a",
+          "path": "src/stores/playerStore.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -2913,23 +2868,22 @@
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/components/HearingWarning.vue"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
-          "path": "src/stores/playerStore.ts",
-          "lines": "4-13"
+          "commit": "e5d0bb8d3a",
+          "path": "src/stores/playerStore.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -2961,34 +2915,34 @@
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/components/SettingsPanel.vue"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/components/HearingWarning.vue"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/stores/settingsStore.ts",
           "lines": "14-41"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/composables/useRecordingDownload.ts",
           "lines": "25-53"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -3020,34 +2974,34 @@
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/components/SettingsPanel.vue"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/components/HearingWarning.vue"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/stores/settingsStore.ts",
           "lines": "14-41"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/composables/useRecordingDownload.ts",
           "lines": "25-53"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -3081,30 +3035,29 @@
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/composables/useAudioContext.ts",
           "lines": "13-43"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/lib/recordingFormats.ts",
           "lines": "28-38"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
-          "path": "src/composables/usePlayer.ts",
-          "lines": "216-245"
+          "commit": "e5d0bb8d3a",
+          "path": "src/composables/usePlayer.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -3138,30 +3091,29 @@
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/composables/useAudioContext.ts",
           "lines": "13-43"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/lib/recordingFormats.ts",
           "lines": "28-38"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
-          "path": "src/composables/usePlayer.ts",
-          "lines": "216-245"
+          "commit": "e5d0bb8d3a",
+          "path": "src/composables/usePlayer.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -3185,34 +3137,33 @@
         "funktioniert nicht"
       ],
       "public_url": "https://kodinitools.com/alarmtool/app/",
-      "content": "Prüfen Sie der Reihe nach:\n1. Läuft der Alarm? Die Statusanzeige muss „Läuft“ zeigen; „Pausiert“ bedeutet: Leertaste oder ▶ drücken.\n2. Stummschaltung: Das Lautsprechersymbol in der Player-Leiste darf nicht durchgestrichen sein (Taste M), der Regler nicht auf 0 %.\n3. Oszillatoren: Im Reiter „Oszillatoren“ muss mindestens einer aktiv sein („Kein Oszillator aktiv“ heißt: einen einschalten) und eine Lautstärke über 0 haben.\n4. Filter: Ein Bandpass oder Hochpass weit weg von den Frequenzen der Oszillatoren kann den Ton fast auslöschen; testen Sie „Kein Filter“.\n5. Gerät: Lautstärke, Ausgabegerät und Stummschalter prüfen.\nDer Ton setzt wegen des eingebauten Echos etwa 0,3 Sekunden verzögert ein. Erscheint „Fehler beim Starten des Alarms.“, laden Sie die Seite neu oder nutzen Sie einen anderen Browser.",
+      "content": "Prüfen Sie der Reihe nach:\n1. Läuft der Alarm? Die Statusanzeige muss „Läuft“ zeigen; „Pausiert“ bedeutet: Leertaste oder ▶ drücken.\n2. Stummschaltung: Das Lautsprechersymbol in der Player-Leiste darf nicht durchgestrichen sein (Taste M), der Regler nicht auf 0 %.\n3. Oszillatoren: Im Reiter „Oszillatoren“ muss mindestens einer aktiv sein („Kein Oszillator aktiv“ heißt: einen einschalten) und eine Lautstärke über 0 haben.\n4. Filter: Ein Bandpass oder Hochpass weit weg von den Frequenzen der Oszillatoren kann den Ton fast auslöschen; testen Sie „Kein Filter“.\n5. Gerät: Lautstärke, Ausgabegerät und Stummschalter prüfen.\nHört der Alarm nach kurzer Zeit von selbst auf, ist Loop ausgeschaltet: Drücken Sie L oder den Loop-Knopf in der Player-Leiste.\nDer Ton setzt wegen des eingebauten Echos etwa 0,3 Sekunden verzögert ein. Erscheint „Fehler beim Starten des Alarms.“, laden Sie die Seite neu oder nutzen Sie einen anderen Browser.",
       "facts": [],
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
-          "path": "src/composables/usePlayer.ts",
-          "lines": "37-78"
+          "commit": "e5d0bb8d3a",
+          "path": "src/composables/usePlayer.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/components/oscillator/OscillatorScope.vue"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/composables/useAudioContext.ts",
           "lines": "13-38"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -3238,34 +3189,33 @@
         "not playing"
       ],
       "public_url": "https://kodinitools.com/alarmtool/app/?lang=en",
-      "content": "Check in this order:\n1. Is the alarm running? The status must show “Playing”; “Paused” means: press the space bar or ▶.\n2. Mute: the speaker icon in the player bar must not be crossed out (key M), and the slider must not be at 0%.\n3. Oscillators: in the “Oscillators” tab at least one must be active (“No oscillator is active” means: switch one on) and have a volume above 0.\n4. Filter: a bandpass or highpass far away from the oscillators’ frequencies can almost cancel the tone; try “No Filter”.\n5. Device: check volume, output device and mute switch.\nBecause of the built-in echo the tone starts about 0.3 seconds late. If “Error starting the alarm.” appears, reload the page or use another browser.",
+      "content": "Check in this order:\n1. Is the alarm running? The status must show “Playing”; “Paused” means: press the space bar or ▶.\n2. Mute: the speaker icon in the player bar must not be crossed out (key M), and the slider must not be at 0%.\n3. Oscillators: in the “Oscillators” tab at least one must be active (“No oscillator is active” means: switch one on) and have a volume above 0.\n4. Filter: a bandpass or highpass far away from the oscillators’ frequencies can almost cancel the tone; try “No Filter”.\n5. Device: check volume, output device and mute switch.\nIf the alarm stops by itself after a short time, loop is switched off: press L or the loop button in the player bar.\nBecause of the built-in echo the tone starts about 0.3 seconds late. If “Error starting the alarm.” appears, reload the page or use another browser.",
       "facts": [],
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
-          "path": "src/composables/usePlayer.ts",
-          "lines": "37-78"
+          "commit": "e5d0bb8d3a",
+          "path": "src/composables/usePlayer.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/components/oscillator/OscillatorScope.vue"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/composables/useAudioContext.ts",
           "lines": "13-38"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -3289,35 +3239,33 @@
         "fehler beim erstellen der aufnahme-datei"
       ],
       "public_url": "https://kodinitools.com/alarmtool/app/",
-      "content": "„Aufnahme starten“ ist ausgegraut, solange kein Alarm läuft oder bereits eine Aufnahme läuft. Starten Sie den Alarm in der Player-Leiste und warten Sie gegebenenfalls das Ende der laufenden Aufnahme ab.\nMeldungen und Abhilfe:\n- „Bitte starte zuerst den Alarm, bevor du eine Aufnahme beginnst.“: Alarm abspielen, dann aufnehmen.\n- „Bitte wähle eine gültige Aufnahmedauer.“: unter „Dauer:“ eine Dauer wählen.\n- „Dein Browser unterstützt diese Aufnahmefunktion nicht.“: anderes Format unter „Format:“ oder anderen aktuellen Browser wählen.\n- „Sicherheitsfehler: Aufnahme nicht erlaubt.“, „Aufnahme befindet sich in einem ungültigen Zustand.“, „Aufnahme-Fehler aufgetreten.“, „Fehler beim Starten der Aufnahme.“ oder „Fehler beim Erstellen der Aufnahme-Datei.“: Alarm stoppen, Seite neu laden und erneut aufnehmen; hilft das nicht, einen anderen Browser nutzen.",
+      "content": "„Aufnahme starten“ ist ausgegraut, solange kein Alarm läuft oder bereits eine Aufnahme läuft. Starten Sie den Alarm in der Player-Leiste; eine laufende Aufnahme beenden Sie mit „Aufnahme beenden“. Ist Loop ausgeschaltet, endet der Alarm nach einem Durchlauf und der Knopf wird wieder grau: Schalten Sie Loop mit L ein.\nMeldungen und Abhilfe:\n- „Bitte starte zuerst den Alarm, bevor du eine Aufnahme beginnst.“: Alarm abspielen, dann aufnehmen.\n- „Bitte wähle eine gültige Aufnahmedauer.“: unter „Dauer:“ eine Dauer wählen.\n- „Dein Browser unterstützt diese Aufnahmefunktion nicht.“: anderes Format unter „Format:“ oder anderen aktuellen Browser wählen.\n- „Sicherheitsfehler: Aufnahme nicht erlaubt.“, „Aufnahme befindet sich in einem ungültigen Zustand.“, „Aufnahme-Fehler aufgetreten.“, „Fehler beim Starten der Aufnahme.“ oder „Fehler beim Erstellen der Aufnahme-Datei.“: Alarm stoppen, Seite neu laden und erneut aufnehmen; hilft das nicht, einen anderen Browser nutzen.",
       "facts": [],
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
-          "path": "src/components/RecorderControl.vue",
-          "lines": "127-138"
+          "commit": "e5d0bb8d3a",
+          "path": "src/components/RecorderControl.vue"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
-          "path": "src/composables/useRecorder.ts",
-          "lines": "21-107"
+          "commit": "e5d0bb8d3a",
+          "path": "src/composables/useRecorder.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/composables/useRecordingDownload.ts",
           "lines": "25-45"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -3341,35 +3289,33 @@
         "error creating the recording file"
       ],
       "public_url": "https://kodinitools.com/alarmtool/app/?lang=en",
-      "content": "“Start Recording” is greyed out while no alarm is playing or a recording is already running. Start the alarm in the player bar and, if needed, wait for the running recording to finish.\nMessages and remedies:\n- “Please start the alarm first before recording.”: play the alarm, then record.\n- “Please select a valid recording duration.”: choose a duration under “Duration:”.\n- “Your browser does not support this recording feature.”: choose another format under “Format:” or another current browser.\n- “Security error: Recording not allowed.”, “Recording is in an invalid state.”, “A recording error occurred.”, “Error starting the recording.” or “Error creating the recording file.”: stop the alarm, reload the page and record again; if that does not help, use another browser.",
+      "content": "“Start Recording” is greyed out while no alarm is playing or a recording is already running. Start the alarm in the player bar; end a running recording with “Stop Recording”. If loop is off, the alarm ends after one pass and the button turns grey again: switch loop on with L.\nMessages and remedies:\n- “Please start the alarm first before recording.”: play the alarm, then record.\n- “Please select a valid recording duration.”: choose a duration under “Duration:”.\n- “Your browser does not support this recording feature.”: choose another format under “Format:” or another current browser.\n- “Security error: Recording not allowed.”, “Recording is in an invalid state.”, “A recording error occurred.”, “Error starting the recording.” or “Error creating the recording file.”: stop the alarm, reload the page and record again; if that does not help, use another browser.",
       "facts": [],
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
-          "path": "src/components/RecorderControl.vue",
-          "lines": "127-138"
+          "commit": "e5d0bb8d3a",
+          "path": "src/components/RecorderControl.vue"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
-          "path": "src/composables/useRecorder.ts",
-          "lines": "21-107"
+          "commit": "e5d0bb8d3a",
+          "path": "src/composables/useRecorder.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/composables/useRecordingDownload.ts",
           "lines": "25-45"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -3393,34 +3339,33 @@
         "zweiter download"
       ],
       "public_url": "https://kodinitools.com/alarmtool/app/",
-      "content": "„Fehler bei der Konvertierung. Dein Browser unterstützt dieses Format möglicherweise nicht.“ bedeutet, dass Ihr Browser die eigene Aufnahme nicht öffnen konnte. Abhilfe: Wählen Sie unter „Format:“ ein anderes Format, nehmen Sie erneut auf und wandeln Sie dann um, oder nutzen Sie einen anderen Browser.\nDownload und „Umwandeln in:“ verschwunden? Nach einem Klick auf „Download“ entfernt das Tool die Aufnahme; das Gleiche gilt für den Download der umgewandelten Datei. Möchten Sie Original und MP3/WAV, wandeln Sie zuerst um, laden die umgewandelte Datei und danach das Original herunter. Sonst hilft nur eine neue Aufnahme.",
+      "content": "„Fehler bei der Konvertierung. Dein Browser unterstützt dieses Format möglicherweise nicht.“ bedeutet, dass Ihr Browser die eigene Aufnahme nicht öffnen konnte. Abhilfe: Wählen Sie unter „Format:“ ein anderes Format, nehmen Sie erneut auf und wandeln Sie dann um, oder nutzen Sie einen anderen Browser.\nDownload und „Umwandeln in:“ verschwunden? Beides bleibt nach einem Download sichtbar und verschwindet erst, wenn Sie „Abbrechen“ klicken, eine neue Aufnahme starten, die Seite neu laden oder über „Start“ zur Startseite wechseln. Dann hilft nur eine neue Aufnahme.",
       "facts": [],
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/composables/useFormatConverter.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/composables/audioEncoding.ts",
           "lines": "1-11"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
-          "path": "src/components/RecorderControl.vue",
-          "lines": "49-82, 140-145"
+          "commit": "e5d0bb8d3a",
+          "path": "src/components/RecorderControl.vue"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -3444,34 +3389,33 @@
         "second download"
       ],
       "public_url": "https://kodinitools.com/alarmtool/app/?lang=en",
-      "content": "“Conversion error. Your browser may not support this format.” means your browser could not open its own recording. Remedy: choose another format under “Format:”, record again and then convert, or use another browser.\nDownload and “Convert to:” gone? After a click on “Download” the tool removes the recording; the same applies to downloading the converted file. If you want the original and MP3/WAV, convert first, download the converted file and then the original. Otherwise only a new recording helps.",
+      "content": "“Conversion error. Your browser may not support this format.” means your browser could not open its own recording. Remedy: choose another format under “Format:”, record again and then convert, or use another browser.\nDownload and “Convert to:” gone? Both stay visible after a download and only disappear when you click “Dismiss”, start a new recording, reload the page or go to the start page via “Home”. Then only a new recording helps.",
       "facts": [],
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/composables/useFormatConverter.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/composables/audioEncoding.ts",
           "lines": "1-11"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
-          "path": "src/components/RecorderControl.vue",
-          "lines": "49-82, 140-145"
+          "commit": "e5d0bb8d3a",
+          "path": "src/components/RecorderControl.vue"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -3496,28 +3440,27 @@
         "import funktioniert nicht"
       ],
       "public_url": "https://kodinitools.com/alarmtool/app/",
-      "content": "- „Keine gespeicherten Einstellungen gefunden.“: In diesem Browser wurde noch nicht gespeichert, die Websitedaten wurden gelöscht, oder Sie nutzen ein privates Fenster bzw. einen anderen Browser. Nutzen Sie für den Wechsel „Exportieren“ und „Importieren“.\n- „Fehler beim Speichern der Einstellungen.“: Der Browser erlaubt keinen Speicher (z. B. privater Modus); exportieren Sie stattdessen als Datei.\n- „Import fehlgeschlagen. Bitte stelle sicher, dass die JSON-Datei korrekt ist.“: Die Datei ist keine gültige JSON-Datei. Verwenden Sie eine mit „Exportieren“ erzeugte, unveränderte Datei.\n- Klang nach dem Laden anders: Der Ein/Aus-Zustand der Oszillatoren wird derzeit nicht gespeichert. Schalten Sie im Reiter „Oszillatoren“ die gewünschten Oszillatoren ein oder aus.\n- Import meldet Erfolg, aber Oszillatoren ändern sich nicht: Die Datei muss alle 12 Oszillatoren enthalten; sonst wird nur der Filter übernommen.",
+      "content": "- „Keine gespeicherten Einstellungen gefunden.“: In diesem Browser wurde noch nicht gespeichert, die Websitedaten wurden gelöscht, oder Sie nutzen ein privates Fenster bzw. einen anderen Browser. Nutzen Sie für den Wechsel „Exportieren“ und „Importieren“.\n- „Fehler beim Speichern der Einstellungen.“: Der Browser erlaubt keinen Speicher (z. B. privater Modus); exportieren Sie stattdessen als Datei.\n- „Import fehlgeschlagen. Bitte stelle sicher, dass die JSON-Datei korrekt ist.“: Die Datei ist keine gültige JSON-Datei oder enthält nicht genau 12 Oszillatoren. Verwenden Sie eine mit „Exportieren“ erzeugte, unveränderte Datei.\n- „Fehler beim Laden der Einstellungen.“: Der gespeicherte Klang im Browser ist beschädigt. Speichern Sie neu oder importieren Sie eine exportierte Datei.\n- Klang nach dem Laden anders: Dateien und Speicherstände aus älteren Versionen enthalten keinen Ein/Aus-Zustand; dann bleibt die aktuelle Auswahl. Schalten Sie die gewünschten Oszillatoren ein und speichern Sie erneut.",
       "facts": [],
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/components/SettingsPanel.vue"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
-          "path": "src/lib/oscillatorDefaults.ts",
-          "lines": "49-76"
+          "commit": "e5d0bb8d3a",
+          "path": "src/lib/oscillatorDefaults.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -3542,28 +3485,27 @@
         "import not working"
       ],
       "public_url": "https://kodinitools.com/alarmtool/app/?lang=en",
-      "content": "- “No saved settings found.”: nothing has been saved in this browser yet, the site data was deleted, or you are using a private window or another browser. To switch, use “Export” and “Import”.\n- “Error saving settings.”: the browser does not allow storage (e.g. private mode); export as a file instead.\n- “Import failed. Please make sure the JSON file is valid.”: the file is not a valid JSON file. Use an unchanged file created with “Export”.\n- Sound differs after loading: the on/off state of the oscillators is currently not saved. Switch the desired oscillators on or off in the “Oscillators” tab.\n- Import reports success but the oscillators do not change: the file must contain all 12 oscillators; otherwise only the filter is applied.",
+      "content": "- “No saved settings found.”: nothing has been saved in this browser yet, the site data was deleted, or you are using a private window or another browser. To switch, use “Export” and “Import”.\n- “Error saving settings.”: the browser does not allow storage (e.g. private mode); export as a file instead.\n- “Import failed. Please make sure the JSON file is valid.”: the file is not a valid JSON file or does not contain exactly 12 oscillators. Use an unchanged file created with “Export”.\n- “Error loading settings.”: the sound saved in the browser is damaged. Save again or import an exported file.\n- Sound differs after loading: files and saved states from older versions contain no on/off state; the current selection then stays. Switch on the oscillators you want and save again.",
       "facts": [],
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/components/SettingsPanel.vue"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
-          "path": "src/lib/oscillatorDefaults.ts",
-          "lines": "49-76"
+          "commit": "e5d0bb8d3a",
+          "path": "src/lib/oscillatorDefaults.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -3590,24 +3532,23 @@
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
-          "path": "src/composables/usePlayer.ts",
-          "lines": "216-221"
+          "commit": "e5d0bb8d3a",
+          "path": "src/composables/usePlayer.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/components/oscillator/HistoryControls.vue",
           "lines": "84-90"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -3634,24 +3575,23 @@
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
-          "path": "src/composables/usePlayer.ts",
-          "lines": "216-221"
+          "commit": "e5d0bb8d3a",
+          "path": "src/composables/usePlayer.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/components/oscillator/HistoryControls.vue",
           "lines": "84-90"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -3675,35 +3615,28 @@
         "rauscht"
       ],
       "public_url": "https://kodinitools.com/alarmtool/app/",
-      "content": "Die Pegel aller eingeschalteten Oszillatoren addieren sich. Mehrere laute Oszillatoren, besonders mit Rechteck, Sägezahn oder Puls, und eine hohe Player-Lautstärke können das Signal übersteuern; es klingt dann verzerrt. So beheben Sie es:\n- Lautstärke der einzelnen Oszillatoren senken, z. B. auf 0,2 bis 0,4 bei vier oder mehr Oszillatoren.\n- Die Lautstärke in der Player-Leiste etwas zurücknehmen.\n- Im Zahlenfeld „Lautstärke“ keine Werte über 1 eintragen; das Feld lässt sie derzeit zu.\n- Einen starken Resonanzwert (Q) beim Filter verringern.\nSehr kurze Attack- oder Release-Zeiten erzeugen zudem hörbare Klicks beim Ein- und Ausschalten der Töne.",
+      "content": "Die Pegel aller eingeschalteten Oszillatoren addieren sich. Mehrere laute Oszillatoren, besonders mit Rechteck, Sägezahn oder Puls, und eine hohe Player-Lautstärke können das Signal übersteuern; es klingt dann verzerrt. So beheben Sie es:\n- Lautstärke der einzelnen Oszillatoren senken, z. B. auf 0,2 bis 0,4 bei vier oder mehr Oszillatoren.\n- Die Lautstärke in der Player-Leiste etwas zurücknehmen.\n- Einen starken Resonanzwert (Q) beim Filter verringern.\nSehr kurze Attack- oder Release-Zeiten erzeugen zudem hörbare Klicks beim Ein- und Ausschalten der Töne.",
       "facts": [],
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/composables/useOscillatorPattern.ts",
           "lines": "20-50"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
-          "path": "src/components/ui/SliderField.vue",
-          "lines": "17-28"
+          "commit": "e5d0bb8d3a",
+          "path": "src/stores/playerStore.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
-          "path": "src/stores/playerStore.ts",
-          "lines": "4-13"
-        },
-        {
-          "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -3727,35 +3660,28 @@
         "noise"
       ],
       "public_url": "https://kodinitools.com/alarmtool/app/?lang=en",
-      "content": "The levels of all switched-on oscillators add up. Several loud oscillators, especially with square, sawtooth or pulse, and a high player volume can overdrive the signal; it then sounds distorted. How to fix it:\n- Lower the volume of the individual oscillators, e.g. to 0.2 to 0.4 with four or more oscillators.\n- Turn down the volume in the player bar a little.\n- Do not enter values above 1 in the “Volume” number field; the field currently accepts them.\n- Reduce a strong resonance value (Q) in the filter.\nVery short attack or release times also produce audible clicks when the tones switch on and off.",
+      "content": "The levels of all switched-on oscillators add up. Several loud oscillators, especially with square, sawtooth or pulse, and a high player volume can overdrive the signal; it then sounds distorted. How to fix it:\n- Lower the volume of the individual oscillators, e.g. to 0.2 to 0.4 with four or more oscillators.\n- Turn down the volume in the player bar a little.\n- Reduce a strong resonance value (Q) in the filter.\nVery short attack or release times also produce audible clicks when the tones switch on and off.",
       "facts": [],
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/composables/useOscillatorPattern.ts",
           "lines": "20-50"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
-          "path": "src/components/ui/SliderField.vue",
-          "lines": "17-28"
+          "commit": "e5d0bb8d3a",
+          "path": "src/stores/playerStore.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
-          "path": "src/stores/playerStore.ts",
-          "lines": "4-13"
-        },
-        {
-          "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -3777,31 +3703,32 @@
         "alarm gestartet",
         "alarm gestoppt",
         "preset geladen",
-        "loop-modus",
+        "loop an",
+        "loop aus",
         "einstellungen kopiert"
       ],
       "public_url": "https://kodinitools.com/alarmtool/app/",
-      "content": "Kurze Meldungen erscheinen am Bildschirmrand und verschwinden nach einigen Sekunden von selbst (Fehler nach etwa 6 Sekunden); höchstens fünf sind gleichzeitig sichtbar. Häufige Meldungen:\n- „Alarm gestartet. Leertaste = Pause, Esc = Stop.“, „Alarm pausiert.“, „Alarm fortgesetzt.“, „Alarm gestoppt.“\n- „Ton stummgeschaltet.“ / „Ton wieder aktiviert.“ (Taste M)\n- „Loop-Modus aktiviert (5 Min. Zyklus).“ (Taste L, ändert den Klang nicht)\n- „Preset geladen.“, „Preset entfernt. …“, „Oszillator-Einstellungen kopiert.“ / „… eingefügt.“\n- „Rückgängig: …“ / „Wiederholt: …“ mit der betroffenen Änderung\n- „Aufnahme abgeschlossen! Klicke auf Download, um die Datei zu speichern.“, „Konvertierung abgeschlossen! Klicke auf Download.“\nFehlermeldungen zu Aufnahme, Umwandlung und Speichern erklären die jeweiligen Fehler-Abschnitte.",
+      "content": "Kurze Meldungen erscheinen am Bildschirmrand und verschwinden nach einigen Sekunden von selbst (Fehler nach etwa 6 Sekunden); höchstens fünf sind gleichzeitig sichtbar. Häufige Meldungen:\n- „Alarm gestartet. Leertaste = Pause, Esc = Stop.“, „Alarm pausiert.“, „Alarm fortgesetzt.“, „Alarm gestoppt.“\n- „Ton stummgeschaltet.“ / „Ton wieder aktiviert.“ (Taste M)\n- „Loop an: Der Alarm wiederholt sich, bis du ihn stoppst.“ / „Loop aus: Der Alarm endet nach einem Durchlauf.“ (Taste L)\n- „Preset geladen.“, „Preset entfernt. …“, „Oszillator-Einstellungen kopiert.“ / „… eingefügt.“\n- „Rückgängig: …“ / „Wiederholt: …“ mit der betroffenen Änderung\n- „Aufnahme abgeschlossen! Klicke auf Download, um die Datei zu speichern.“, „Konvertierung abgeschlossen! Klicke auf Download.“\nFehlermeldungen zu Aufnahme, Umwandlung und Speichern erklären die jeweiligen Fehler-Abschnitte.",
       "facts": [],
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/composables/useToast.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/components/ToastContainer.vue"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -3823,31 +3750,32 @@
         "alarm started",
         "alarm stopped",
         "preset loaded",
-        "loop mode",
+        "loop on",
+        "loop off",
         "settings copied"
       ],
       "public_url": "https://kodinitools.com/alarmtool/app/?lang=en",
-      "content": "Short messages appear at the edge of the screen and disappear by themselves after a few seconds (errors after about 6 seconds); at most five are visible at once. Common messages:\n- “Alarm started. Space = Pause, Esc = Stop.”, “Alarm paused.”, “Alarm resumed.”, “Alarm stopped.”\n- “Sound muted.” / “Sound unmuted.” (key M)\n- “Loop mode enabled (5 min cycle).” (key L, does not change the sound)\n- “Preset loaded.”, “Preset removed. …”, “Oscillator settings copied.” / “… pasted.”\n- “Undone: …” / “Redone: …” with the change concerned\n- “Recording complete! Click Download to save the file.”, “Conversion complete! Click Download.”\nError messages about recording, conversion and saving are explained in the respective error sections.",
+      "content": "Short messages appear at the edge of the screen and disappear by themselves after a few seconds (errors after about 6 seconds); at most five are visible at once. Common messages:\n- “Alarm started. Space = Pause, Esc = Stop.”, “Alarm paused.”, “Alarm resumed.”, “Alarm stopped.”\n- “Sound muted.” / “Sound unmuted.” (key M)\n- “Loop on: the alarm repeats until you stop it.” / “Loop off: the alarm ends after one pass.” (key L)\n- “Preset loaded.”, “Preset removed. …”, “Oscillator settings copied.” / “… pasted.”\n- “Undone: …” / “Redone: …” with the change concerned\n- “Recording complete! Click Download to save the file.”, “Conversion complete! Click Download.”\nError messages about recording, conversion and saving are explained in the respective error sections.",
       "facts": [],
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/composables/useToast.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/components/ToastContainer.vue"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -3877,28 +3805,27 @@
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
-          "path": "src/components/OscillatorItem.vue",
-          "lines": "1-176"
+          "commit": "e5d0bb8d3a",
+          "path": "src/components/OscillatorItem.vue"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/components/OscillatorGrid.vue"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/data/presets.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -3928,28 +3855,27 @@
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
-          "path": "src/components/OscillatorItem.vue",
-          "lines": "1-176"
+          "commit": "e5d0bb8d3a",
+          "path": "src/components/OscillatorItem.vue"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/components/OscillatorGrid.vue"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/data/presets.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]

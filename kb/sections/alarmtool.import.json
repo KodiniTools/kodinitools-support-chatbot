@@ -105,7 +105,7 @@
         "aufnehmen"
       ],
       "public_url": "https://kodinitools.com/blog/alarmtool-eigener-alarmton/",
-      "content": "Alarmtool öffnen\nBesuchen Sie kodinitools.com/alarmtool – kostenlos, keine Registrierung.\nErsten Oszillator einstellen\nIm Reiter „Oszillatoren“ Oszillator 1 aktivieren, Wellenform wählen und Frequenz setzen. 440 Hz ist ein guter Ausgangspunkt, höhere Werte um 800 bis 1000 Hz sind besser hörbar.\nWeitere Oszillatoren hinzufügen\nZwei bis drei aktive Oszillatoren reichen meist. Mit „Einstellungen kopieren“ und „Einstellungen einfügen“ übertragen Sie Parameter von einem Oszillator auf den nächsten und ändern dann nur die Frequenz. Rückgängig und Wiederholen sind jederzeit verfügbar.\nHüllkurve und Muster formen\nUnter „Hüllkurve & Muster“ bestimmen Sie, wie ein Ton einsetzt und ausklingt, und ob er als Dauerton oder in Intervallen erklingt. Ein kurzer, wiederholter Impuls wirkt dringlicher als ein Dauerton.\nAbhören, speichern, aufnehmen\nMit Abspielen, Pause und Stoppen in der Leiste unten testen; der Alarm wiederholt sich, bis Sie ihn stoppen. Zufrieden? Unter „Speicheroptionen“ speichern oder exportieren und im Reiter „Aufnahme“ als Audiodatei aufnehmen.\nLautstärke beim Abhören begrenzen: Der Regler unten rechts steuert die Wiedergabe und damit auch die Lautstärke der Aufnahme. Sägezahn, Rechteck und Puls sind bei gleichem Wert deutlich lauter als Sinus; beginnen Sie mit 0,5 pro Oszillator und erhöhen Sie schrittweise.",
+      "content": "Alarmtool öffnen\nBesuchen Sie kodinitools.com/alarmtool – kostenlos, keine Registrierung.\nErsten Oszillator einstellen\nIm Reiter „Oszillatoren“ Oszillator 1 aktivieren, Wellenform wählen und Frequenz setzen. 440 Hz ist ein guter Ausgangspunkt, höhere Werte um 800 bis 1000 Hz sind besser hörbar.\nWeitere Oszillatoren hinzufügen\nZwei bis drei aktive Oszillatoren reichen meist. Mit „Einstellungen kopieren“ und „Einstellungen einfügen“ übertragen Sie Parameter von einem Oszillator auf den nächsten und ändern dann nur die Frequenz. Rückgängig und Wiederholen sind jederzeit verfügbar.\nHüllkurve und Muster formen\nUnter „Hüllkurve & Muster“ bestimmen Sie, wie ein Ton einsetzt und ausklingt, und ob er als Dauerton oder in Intervallen erklingt. Ein kurzer, wiederholter Impuls wirkt dringlicher als ein Dauerton.\nAbhören, speichern, aufnehmen\nMit Abspielen, Pause und Stoppen in der Leiste unten testen; mit Loop (Standard) wiederholt sich der Alarm, bis Sie ihn stoppen, ohne Loop spielt er einen Durchlauf. Zufrieden? Unter „Speicheroptionen“ speichern oder exportieren und im Reiter „Aufnahme“ als Audiodatei aufnehmen.\nLautstärke beim Abhören begrenzen: Der Regler unten rechts steuert die Wiedergabe und damit auch die Lautstärke der Aufnahme. Sägezahn, Rechteck und Puls sind bei gleichem Wert deutlich lauter als Sinus; beginnen Sie mit 0,5 pro Oszillator und erhöhen Sie schrittweise.",
       "facts": [],
       "provenance": [
         {
@@ -280,7 +280,7 @@
         "oscillators"
       ],
       "public_url": "https://kodinitools.com/en/blog/alarm-tool-custom-alarm-sound/",
-      "content": "Open the Alarm Tool\nGo to kodinitools.com/alarmtool — free, no registration.\nSet up the first oscillator\nIn the “Oscillators” tab, enable Oscillator 1, pick a waveform and set the frequency. 440 Hz is a good starting point; higher values around 800 to 1000 Hz are easier to hear.\nAdd more oscillators\nTwo or three active oscillators are usually enough. Use “Copy settings” and “Paste settings” to transfer parameters from one oscillator to the next and then change only the frequency. Undo and redo are always available.\nShape envelope and pattern\nUnder “Envelope & Pattern” you define how a tone starts and fades, and whether it plays continuously or in intervals. A short, repeated pulse feels more urgent than a steady tone.\nListen, save, record\nTest with play, pause and stop in the bar at the bottom; the alarm repeats until you stop it. Happy with it? Save or export it under “Save options” and record it as an audio file in the “Recording” tab.\nKeep the volume in check while listening: the slider at the bottom right controls playback and therefore also the volume of the recording. Sawtooth, square and pulse are noticeably louder than sine at the same value; start at 0.5 per oscillator and increase step by step.",
+      "content": "Open the Alarm Tool\nGo to kodinitools.com/alarmtool — free, no registration.\nSet up the first oscillator\nIn the “Oscillators” tab, enable Oscillator 1, pick a waveform and set the frequency. 440 Hz is a good starting point; higher values around 800 to 1000 Hz are easier to hear.\nAdd more oscillators\nTwo or three active oscillators are usually enough. Use “Copy settings” and “Paste settings” to transfer parameters from one oscillator to the next and then change only the frequency. Undo and redo are always available.\nShape envelope and pattern\nUnder “Envelope & Pattern” you define how a tone starts and fades, and whether it plays continuously or in intervals. A short, repeated pulse feels more urgent than a steady tone.\nListen, save, record\nTest with play, pause and stop in the bar at the bottom; with loop on (default) the alarm repeats until you stop it, without loop it plays one pass. Happy with it? Save or export it under “Save options” and record it as an audio file in the “Recording” tab.\nKeep the volume in check while listening: the slider at the bottom right controls playback and therefore also the volume of the recording. Sawtooth, square and pulse are noticeably louder than sine at the same value; start at 0.5 per oscillator and increase step by step.",
       "facts": [],
       "provenance": [
         {
@@ -397,7 +397,7 @@
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         }
       ]
@@ -415,12 +415,12 @@
         "speichern"
       ],
       "public_url": "https://kodinitools.com/alarmtool/",
-      "content": "Ja. Unter „Speicheroptionen“ im Reiter „Filter“ oder in der Seitenleiste des Reiters „Oszillatoren“ legt „Speichern“ Ihren Klang im Browser ab und „Laden“ holt ihn zurück. „Exportieren“ und „Importieren“ sichern ihn als JSON-Datei, etwa für ein anderes Gerät. Welche Oszillatoren ein- oder ausgeschaltet sind, wird derzeit nicht mitgespeichert.",
+      "content": "Ja. Unter „Speicheroptionen“ im Reiter „Filter“ oder in der Seitenleiste des Reiters „Oszillatoren“ legt „Speichern“ Ihren Klang im Browser ab und „Laden“ holt ihn zurück. „Exportieren“ und „Importieren“ sichern ihn als JSON-Datei, etwa für ein anderes Gerät. Gespeichert wird auch, welche Oszillatoren eingeschaltet sind.",
       "facts": [],
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         }
       ]
@@ -527,7 +527,7 @@
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/de.ts"
         }
       ]
@@ -664,7 +664,7 @@
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -682,12 +682,12 @@
         "alarmtool"
       ],
       "public_url": "https://kodinitools.com/alarmtool/?lang=en",
-      "content": "Yes. Under “Save options” in the “Filter” tab or in the sidebar of the “Oscillators” tab, “Save” stores your sound in the browser and “Load” brings it back. “Export” and “Import” keep it as a JSON file, for example for another device. Which oscillators are switched on or off is currently not saved.",
+      "content": "Yes. Under “Save options” in the “Filter” tab or in the sidebar of the “Oscillators” tab, “Save” stores your sound in the browser and “Load” brings it back. “Export” and “Import” keep it as a JSON file, for example for another device. Which oscillators are switched on is saved too.",
       "facts": [],
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -794,7 +794,7 @@
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "e5d0bb8d3a",
           "path": "src/i18n/en.ts"
         }
       ]
