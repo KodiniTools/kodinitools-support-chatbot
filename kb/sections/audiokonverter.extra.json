@@ -1,0 +1,3368 @@
+{
+  "tool_id": "audiokonverter",
+  "sections": [
+    {
+      "id": "audiokonverter.ueberblick.ueberblick.de",
+      "tool_id": "audiokonverter",
+      "lang": "de",
+      "topic": "ueberblick",
+      "status": "entwurf",
+      "title": "Was kann der Audio-Konverter? Aufbau der Seite",
+      "keywords": [
+        "aufbau",
+        "überblick",
+        "was kann",
+        "funktionen",
+        "audio konverter",
+        "audiokonverter",
+        "audio umwandeln",
+        "audioformat ändern",
+        "wo finde ich",
+        "seite",
+        "konverter öffnen"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/",
+      "content": "Der Audio-Konverter wandelt Audiodateien in ein anderes Format um, einzeln oder viele auf einmal. Zielformate sind MP3, WAV, FLAC, OGG, AAC, M4A, OPUS, AIFF und WMA. Er ist kostenlos und ohne Anmeldung nutzbar.\nDie Startseite („Übersicht“) erklärt Funktionen und FAQ; „Audio konvertieren →“ oder der Reiter „Konverter“ öffnet das Werkzeug.\nIm Konverter liegt oben das Feld zum Hinzufügen („Dateien wählen“, „Ordner wählen“, Hineinziehen, Strg+V). Sobald Dateien da sind, stehen links die Dateiliste und rechts die „Einstellungen“ (Format, Qualität, „Konvertieren“) mit den Knöpfen zum Herunterladen. Unten erscheint eine Player-Leiste zum Anhören. Nach der Umwandlung schlägt „Wie geht es weiter?“ passende weitere Werkzeuge vor.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "index.html"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/App.vue",
+          "lines": "1-35"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/components/ConversionSettings.vue"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/components/FileList.vue"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.ueberblick.ueberblick.en",
+      "tool_id": "audiokonverter",
+      "lang": "en",
+      "topic": "ueberblick",
+      "status": "entwurf",
+      "title": "What can the Audio Converter do? Page layout",
+      "keywords": [
+        "layout",
+        "laid out",
+        "how is it laid out",
+        "overview",
+        "what can it do",
+        "features",
+        "audio converter",
+        "convert audio",
+        "change audio format",
+        "where do i find",
+        "page",
+        "open converter"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/?lang=en",
+      "content": "The Audio Converter turns audio files into another format, one at a time or many at once. Target formats are MP3, WAV, FLAC, OGG, AAC, M4A, OPUS, AIFF and WMA. It is free and needs no sign-up.\nThe start page (“Overview”) explains the features and FAQ; “Convert audio →” or the “Converter” tab opens the tool.\nIn the converter, the area for adding files is at the top (“Choose files”, “Choose folder”, drag and drop, Ctrl+V). Once files are added, the file list is on the left and the “Settings” (format, quality, “Convert”) with the download buttons are on the right. A player bar at the bottom lets you listen. After converting, “What's next?” suggests matching tools.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "index.html"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/App.vue",
+          "lines": "1-35"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/components/ConversionSettings.vue"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/components/FileList.vue"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.faq.kosten.de",
+      "tool_id": "audiokonverter",
+      "lang": "de",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Kostet der Audio-Konverter etwas? Brauche ich ein Konto?",
+      "keywords": [
+        "kosten",
+        "kostenlos",
+        "gratis",
+        "preis",
+        "anmeldung",
+        "registrierung",
+        "konto",
+        "account",
+        "login",
+        "limit pro tag"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/",
+      "content": "Nein. Der Audio-Konverter ist kostenlos und ohne Anmeldung oder Konto nutzbar. Eine Begrenzung der Anzahl Umwandlungen pro Tag gibt es nicht; es gelten nur die Größengrenzen (300 MB pro Datei, ZIP-Archive bis 500 MB).",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "index.html"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.faq.kosten.en",
+      "tool_id": "audiokonverter",
+      "lang": "en",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Does the Audio Converter cost anything? Do I need an account?",
+      "keywords": [
+        "cost",
+        "free",
+        "price",
+        "sign up",
+        "registration",
+        "account",
+        "login",
+        "daily limit"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/?lang=en",
+      "content": "No. The Audio Converter is free and can be used without signing up or an account. There is no limit on the number of conversions per day; only the size limits apply (300 MB per file, ZIP archives up to 500 MB).",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "index.html"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.bedienung.dateien-hinzufuegen.de",
+      "tool_id": "audiokonverter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Audiodateien in den Audio-Konverter laden",
+      "keywords": [
+        "hinzufügen",
+        "hochladen",
+        "upload",
+        "datei laden",
+        "dateien wählen",
+        "drag and drop",
+        "hineinziehen",
+        "ziehen",
+        "wie lade ich",
+        "mehrere dateien auswählen"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/app",
+      "content": "So fügen Sie Dateien hinzu:\n1. „Dateien wählen“ klicken und eine oder mehrere Audiodateien markieren (Strg- bzw. Cmd-Taste für mehrere).\n2. „Ordner wählen“ klicken, um alle Audiodateien eines Ordners samt Unterordnern zu übernehmen.\n3. Dateien oder Ordner auf das Feld „Dateien hierher ziehen“ ziehen.\n4. Kopierte Dateien mit Strg+V (Mac: Cmd+V) einfügen.\nZIP-Archive werden automatisch entpackt. Neue Dateien kommen jeweils ans Ende der Liste; Sie können also mehrmals nacheinander hinzufügen. Jede Zeile zeigt dann, ob sie im Browser („Lokal“) oder auf dem Server umgewandelt wird.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/components/FileUpload.vue"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/utils/audioFiles.ts",
+          "lines": "1-43"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.bedienung.dateien-hinzufuegen.en",
+      "tool_id": "audiokonverter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Load audio files into the Audio Converter",
+      "keywords": [
+        "add files",
+        "upload",
+        "load file",
+        "choose files",
+        "drag and drop",
+        "drop",
+        "how do i load",
+        "select several files"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/app?lang=en",
+      "content": "This is how you add files:\n1. Click “Choose files” and select one or more audio files (Ctrl or Cmd key for several).\n2. Click “Choose folder” to take all audio files of a folder including subfolders.\n3. Drag files or folders onto the “Drop files here” area.\n4. Paste copied files with Ctrl+V (Mac: Cmd+V).\nZIP archives are extracted automatically. New files are added to the end of the list, so you can add several times in a row. Each row then shows whether it will be converted in the browser (“Local”) or on the server.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/components/FileUpload.vue"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/utils/audioFiles.ts",
+          "lines": "1-43"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.bedienung.ordner.de",
+      "tool_id": "audiokonverter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Einen ganzen Ordner mit Audiodateien umwandeln",
+      "keywords": [
+        "ordner",
+        "ordner wählen",
+        "verzeichnis",
+        "unterordner",
+        "ganzer ordner",
+        "musiksammlung",
+        "album",
+        "cover bilder",
+        "übersprungen"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/app",
+      "content": "Klicken Sie auf „Ordner wählen“ und wählen Sie den Ordner, oder ziehen Sie ihn auf das Feld oben. Übernommen werden alle Audiodateien, auch aus Unterordnern; ZIP-Archive darin werden entpackt.\nAndere Dateien wie Cover-Bilder, Textdateien oder Playlists werden übersprungen. Dazu erscheint eine einzige Meldung „… Dateien übersprungen (kein unterstütztes Audioformat)“.\nHinweis: Die Ordnerstruktur wird nicht nachgebaut. Die Ergebnisse tragen nur den Dateinamen; beim „ZIP Download“ liegen alle Dateien in einer Ebene.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/components/FileUpload.vue"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.bedienung.ordner.en",
+      "tool_id": "audiokonverter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Convert a whole folder of audio files",
+      "keywords": [
+        "folder",
+        "choose folder",
+        "directory",
+        "subfolders",
+        "whole folder",
+        "music collection",
+        "album",
+        "cover images",
+        "skipped"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/app?lang=en",
+      "content": "Click “Choose folder” and pick the folder, or drag it onto the area at the top. All audio files are taken, including those in subfolders; ZIP archives inside are extracted.\nOther files such as cover images, text files or playlists are skipped. A single message “… files skipped (not a supported audio format)” tells you so.\nNote: the folder structure is not rebuilt. Results only keep the file name; with “ZIP Download” all files sit at one level.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/components/FileUpload.vue"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.bedienung.zip.de",
+      "tool_id": "audiokonverter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "ZIP-Archive mit Audiodateien hochladen",
+      "keywords": [
+        "zip",
+        "zip-archiv",
+        "archiv",
+        "entpacken",
+        "gepackt",
+        "zip hochladen",
+        "verschlüsselt",
+        "passwort",
+        "__macosx"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/app",
+      "content": "Ja, ZIP-Archive können Sie wie Audiodateien hinzufügen („Dateien wählen“, Hineinziehen oder Strg+V). Das Archiv wird in Ihrem Browser entpackt, solange „ZIP wird entpackt …“ angezeigt wird; danach meldet der Konverter, wie viele Audiodateien er gefunden und wie viele andere Dateien er übersprungen hat.\nRegeln:\n- Archiv höchstens 500 MB, höchstens 1.000 Einträge, zusammen höchstens 2 GB entpackt; jede Audiodatei darin höchstens 300 MB.\n- Ordner im Archiv werden flach übernommen; ZIPs im ZIP, versteckte Dateien und macOS-Reste (__MACOSX) werden übersprungen.\n- Passwortgeschützte ZIPs gehen nicht („Kein gültiges oder ein verschlüsseltes ZIP-Archiv“). Entpacken Sie diese vorher selbst.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/utils/unzipAudio.ts",
+          "lines": "1-161"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/components/FileUpload.vue"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.bedienung.zip.en",
+      "tool_id": "audiokonverter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Upload ZIP archives with audio files",
+      "keywords": [
+        "zip",
+        "zip archive",
+        "archive",
+        "extract",
+        "unzip",
+        "upload zip",
+        "encrypted",
+        "password",
+        "__macosx"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/app?lang=en",
+      "content": "Yes, you can add ZIP archives just like audio files (“Choose files”, drag and drop or Ctrl+V). The archive is extracted in your browser while “Extracting ZIP …” is shown; then the converter tells you how many audio files it found and how many other files it skipped.\nRules:\n- Archive at most 500 MB, at most 1,000 entries, at most 2 GB extracted in total; each audio file inside at most 300 MB.\n- Folders in the archive are flattened; ZIPs inside the ZIP, hidden files and macOS leftovers (__MACOSX) are skipped.\n- Password-protected ZIPs do not work (“Not a valid ZIP archive, or it is encrypted”). Extract them yourself first.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/utils/unzipAudio.ts",
+          "lines": "1-161"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/components/FileUpload.vue"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.bedienung.zwischenablage.de",
+      "tool_id": "audiokonverter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Audiodateien mit Strg+V einfügen",
+      "keywords": [
+        "strg+v",
+        "cmd+v",
+        "einfügen",
+        "zwischenablage",
+        "kopieren und einfügen",
+        "paste"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/app",
+      "content": "Kopieren Sie die Dateien im Explorer oder Finder (Strg+C bzw. Cmd+C), klicken Sie in den Konverter und drücken Sie Strg+V (Mac: Cmd+V). Sie werden wie gewählte Dateien geprüft und angehängt.\nSteht der Cursor in einem Eingabefeld, greift das Einfügen dort und nicht im Konverter. Ob der Browser kopierte Dateien überhaupt weitergibt, hängt von Browser und Betriebssystem ab; klappt es nicht, nehmen Sie „Dateien wählen“ oder ziehen Sie die Dateien hinein.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/components/FileUpload.vue"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.bedienung.zwischenablage.en",
+      "tool_id": "audiokonverter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Paste audio files with Ctrl+V",
+      "keywords": [
+        "ctrl+v",
+        "cmd+v",
+        "paste",
+        "clipboard",
+        "copy and paste"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/app?lang=en",
+      "content": "Copy the files in Explorer or Finder (Ctrl+C or Cmd+C), click into the converter and press Ctrl+V (Mac: Cmd+V). They are checked and added like chosen files.\nIf the cursor is in an input field, pasting goes there and not to the converter. Whether the browser passes copied files on at all depends on the browser and operating system; if it does not work, use “Choose files” or drag the files in.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/components/FileUpload.vue"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.bedienung.uebergabe-aus-anderen-tools.de",
+      "tool_id": "audiokonverter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Dateien aus dem Audio-Schneider an den Konverter übergeben",
+      "keywords": [
+        "übergabe",
+        "übergeben",
+        "audio-schneider",
+        "audio cutter",
+        "geschnittene datei",
+        "aus anderem tool",
+        "weitergeben",
+        "übergebene datei"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/app",
+      "content": "Andere KodiniTools-Werkzeuge, etwa der Audio-Schneider, können ihr Ergebnis direkt an den Audio-Konverter weitergeben. Der Konverter öffnet sich dann mit der Datei in der Liste und meldet „1 übergebene Datei übernommen“. Wählen Sie Format und Qualität und klicken Sie auf „Konvertieren“.\nDie Übergabe läuft über den Speicher Ihres Browsers, nicht über den Server. Erscheint „Übergebene Dateien konnten nicht gelesen werden“, laden Sie die Datei im anderen Werkzeug herunter und fügen Sie sie hier mit „Dateien wählen“ hinzu.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/composables/useSharedImport.ts",
+          "lines": "1-35"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/App.vue",
+          "lines": "60-89"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/services/SharedFileRepository.ts",
+          "lines": "1-80"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.bedienung.uebergabe-aus-anderen-tools.en",
+      "tool_id": "audiokonverter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Hand files from the Audio Cutter to the converter",
+      "keywords": [
+        "hand over",
+        "handed over",
+        "audio cutter",
+        "cut file",
+        "from another tool",
+        "pass on",
+        "handed-over file"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/app?lang=en",
+      "content": "Other KodiniTools tools, such as the Audio Cutter, can pass their result straight to the Audio Converter. The converter then opens with the file in the list and shows “1 handed-over file added”. Choose format and quality and click “Convert”.\nThe hand-over uses your browser's storage, not the server. If you see “Handed-over files could not be read”, download the file in the other tool and add it here with “Choose files”.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/composables/useSharedImport.ts",
+          "lines": "1-35"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/App.vue",
+          "lines": "60-89"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/services/SharedFileRepository.ts",
+          "lines": "1-80"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.bedienung.format-waehlen.de",
+      "tool_id": "audiokonverter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Zielformat im Audio-Konverter wählen",
+      "keywords": [
+        "format",
+        "zielformat",
+        "ausgabeformat",
+        "format wählen",
+        "in mp3 umwandeln",
+        "in wav umwandeln",
+        "in flac umwandeln",
+        "auswahl",
+        "dropdown"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/app",
+      "content": "Wählen Sie rechts unter „Einstellungen“ im Feld „Format“ das Zielformat: MP3, WAV, FLAC, OGG, AAC, M4A, OPUS, AIFF oder WMA. Darunter steht ein kurzer Hinweis, wofür das Format gedacht ist, etwa bei MP3 „Klein & überall kompatibel“.\nDas Format gilt für alle wartenden Dateien des nächsten Laufs; unterschiedliche Formate in einem Lauf gehen nicht. Während einer Umwandlung sind Format und Qualität gesperrt. Ihre Wahl merkt sich der Browser für den nächsten Besuch.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/components/ConversionSettings.vue"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.bedienung.format-waehlen.en",
+      "tool_id": "audiokonverter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Choose the target format in the Audio Converter",
+      "keywords": [
+        "format",
+        "target format",
+        "output format",
+        "choose format",
+        "convert to mp3",
+        "convert to wav",
+        "convert to flac",
+        "select",
+        "dropdown"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/app?lang=en",
+      "content": "On the right under “Settings”, choose the target format in the “Format” field: MP3, WAV, FLAC, OGG, AAC, M4A, OPUS, AIFF or WMA. A short note below says what the format is for, e.g. for MP3 “Small & universally compatible”.\nThe format applies to all waiting files of the next run; different formats in one run are not possible. During a conversion, format and quality are locked. Your browser remembers your choice for the next visit.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/components/ConversionSettings.vue"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.technik.welches-format.de",
+      "tool_id": "audiokonverter",
+      "lang": "de",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Welches Audioformat soll ich wählen?",
+      "keywords": [
+        "welches format",
+        "bestes format",
+        "soll ich nehmen",
+        "nehmen",
+        "mp3 oder wav",
+        "mp3 oder flac",
+        "unterschied",
+        "verlustfrei",
+        "verlustbehaftet",
+        "kompatibel",
+        "podcast",
+        "archiv",
+        "iphone",
+        "apple"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/app",
+      "content": "- MP3: klein und auf jedem Gerät abspielbar; gut für Musik, Podcasts und zum Verschicken.\n- AAC / M4A: bei gleicher Größe meist besser als MP3; Standard auf Apple-Geräten (M4A für iTunes und iOS).\n- OPUS: sehr gute Qualität schon bei kleinen Dateien, ideal für Sprache und Streaming; ältere Geräte spielen es teils nicht ab.\n- OGG (Vorbis): freie Alternative zu MP3.\n- FLAC: verlustfrei und kleiner als WAV; gut zum Archivieren.\n- WAV / AIFF: verlustfrei und unkomprimiert, sehr groß; für Schnitt und Studio (AIFF vor allem am Mac).\n- WMA: nur für ältere Windows-Geräte.\nWichtig: Aus einer MP3 wird durch Umwandeln in WAV oder FLAC keine bessere Qualität, nur eine größere Datei.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.technik.welches-format.en",
+      "tool_id": "audiokonverter",
+      "lang": "en",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Which audio format should I choose?",
+      "keywords": [
+        "which format",
+        "best format",
+        "mp3 or wav",
+        "mp3 or flac",
+        "difference",
+        "lossless",
+        "lossy",
+        "compatible",
+        "podcast",
+        "archive",
+        "iphone",
+        "apple"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/app?lang=en",
+      "content": "- MP3: small and plays on every device; good for music, podcasts and sending.\n- AAC / M4A: usually better than MP3 at the same size; standard on Apple devices (M4A for iTunes and iOS).\n- OPUS: very good quality even with small files, ideal for speech and streaming; some older devices cannot play it.\n- OGG (Vorbis): free alternative to MP3.\n- FLAC: lossless and smaller than WAV; good for archiving.\n- WAV / AIFF: lossless and uncompressed, very large; for editing and studio work (AIFF mainly on Mac).\n- WMA: only for older Windows devices.\nImportant: converting an MP3 to WAV or FLAC does not improve its quality, it only makes the file larger.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.bedienung.qualitaet.de",
+      "tool_id": "audiokonverter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Qualität einstellen: der Regler von Niedrig bis Maximum",
+      "keywords": [
+        "qualität",
+        "qualitätsregler",
+        "regler",
+        "bitrate",
+        "kbps",
+        "niedrig",
+        "mittel",
+        "hoch",
+        "maximum",
+        "standard",
+        "dateigröße",
+        "qualitätseinstellung"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/app",
+      "content": "Unter „Qualität“ stellen Sie mit dem Regler eine von 10 Stufen ein. Die Beschriftung zeigt die Gruppe: Stufe 1–3 „Niedrig“, 4–6 „Mittel“, 7–8 „Hoch“, 9–10 „Maximum“. Voreingestellt ist Stufe 7 („Hoch“).\nUnter dem Regler steht, was die Stufe beim gewählten Format bedeutet, etwa „256 kbps“ bei MP3, „Q7“ bei OGG, „Lossless (Level 5)“ bei FLAC oder „24-bit PCM“ bei WAV.\nGrundregel: höhere Stufe = besserer Klang und größere Datei. Bei FLAC ändert die Stufe nur die Kompression; der Klang bleibt immer verlustfrei. Die Einstellung merkt sich der Browser.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/components/ConversionSettings.vue"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/config/codecProfiles.ts"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.bedienung.qualitaet.en",
+      "tool_id": "audiokonverter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Set the quality: the slider from Low to Maximum",
+      "keywords": [
+        "quality",
+        "quality slider",
+        "slider",
+        "bitrate",
+        "kbps",
+        "low",
+        "medium",
+        "high",
+        "maximum",
+        "default",
+        "file size",
+        "quality setting"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/app?lang=en",
+      "content": "Under “Quality”, the slider sets one of 10 levels. The label shows the group: level 1–3 “Low”, 4–6 “Medium”, 7–8 “High”, 9–10 “Maximum”. The default is level 7 (“High”).\nBelow the slider you see what the level means for the chosen format, e.g. “256 kbps” for MP3, “Q7” for OGG, “Lossless (Level 5)” for FLAC or “24-bit PCM” for WAV.\nRule of thumb: higher level = better sound and larger file. For FLAC the level only changes the compression; the sound always stays lossless. Your browser remembers the setting.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/components/ConversionSettings.vue"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/config/codecProfiles.ts"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.technik.qualitaet-werte.de",
+      "tool_id": "audiokonverter",
+      "lang": "de",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Welche Bitrate gehört zu welcher Qualitätsstufe?",
+      "keywords": [
+        "bitrate",
+        "kbps",
+        "qualitätsstufe",
+        "tabelle",
+        "320 kbps",
+        "128 kbps",
+        "192 kbps",
+        "bittiefe",
+        "16 bit",
+        "24 bit",
+        "32 bit",
+        "float",
+        "kompressionsstufe"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/app",
+      "content": "Werte je Stufe 1 bis 10:\n- MP3, AAC, M4A, WMA: 64, 96, 128, 160, 192, 224, 256, 320, 320, 320 kbps.\n- OPUS: 32, 48, 64, 96, 128, 160, 192, 256, 256, 256 kbps.\n- OGG: Vorbis-Qualität Q1 bis Q10.\n- FLAC: Kompressionsstufe 0, 0, 1, 2, 3, 4, 5, 6, 7, 8 (immer verlustfrei).\n- WAV: Stufe 1–4 16 Bit, 5–7 24 Bit, 8–10 32 Bit Gleitkomma.\n- AIFF: Stufe 1–4 16 Bit, 5–7 24 Bit, 8–10 32 Bit.\nAbtastrate und Kanäle (Mono/Stereo) bleiben wie im Original; nur WMA wird immer mit 44,1 kHz gespeichert.\nTipp: Für Sprache reicht MP3 mit 128 kbps; für Musik sind 192 bis 320 kbps üblich. 32-Bit-WAV können manche ältere Programme nicht öffnen; nehmen Sie dann Stufe 4 (16 Bit) oder 7 (24 Bit).",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "backend/codecProfiles.json"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/config/codecProfiles.ts"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.technik.qualitaet-werte.en",
+      "tool_id": "audiokonverter",
+      "lang": "en",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Which bitrate belongs to which quality level?",
+      "keywords": [
+        "bitrate",
+        "kbps",
+        "quality level",
+        "table",
+        "320 kbps",
+        "128 kbps",
+        "192 kbps",
+        "bit depth",
+        "16 bit",
+        "24 bit",
+        "32 bit",
+        "float",
+        "compression level",
+        "bits",
+        "how many bits"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/app?lang=en",
+      "content": "Values for levels 1 to 10:\n- MP3, AAC, M4A, WMA: 64, 96, 128, 160, 192, 224, 256, 320, 320, 320 kbps.\n- OPUS: 32, 48, 64, 96, 128, 160, 192, 256, 256, 256 kbps.\n- OGG: Vorbis quality Q1 to Q10.\n- FLAC: compression level 0, 0, 1, 2, 3, 4, 5, 6, 7, 8 (always lossless).\n- WAV: levels 1–4 16-bit, 5–7 24-bit, 8–10 32-bit float.\n- AIFF: levels 1–4 16-bit, 5–7 24-bit, 8–10 32-bit.\nSample rate and channels (mono/stereo) stay as in the original; only WMA is always saved at 44.1 kHz.\nTip: for speech, MP3 at 128 kbps is enough; for music 192 to 320 kbps is common. Some older programs cannot open 32-bit WAV; use level 4 (16-bit) or 7 (24-bit) instead.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "backend/codecProfiles.json"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/config/codecProfiles.ts"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.technik.einstellungen-gespeichert.de",
+      "tool_id": "audiokonverter",
+      "lang": "de",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Merkt sich der Audio-Konverter meine Einstellungen?",
+      "keywords": [
+        "einstellungen speichern",
+        "gemerkt",
+        "nächster besuch",
+        "voreinstellung",
+        "zurücksetzen",
+        "standardwerte",
+        "localstorage"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/app",
+      "content": "Ja, aber nur Format und Qualität. Beide speichert Ihr Browser und stellt sie beim nächsten Besuch wieder ein. Ohne gespeicherte Werte gilt MP3 mit Stufe 7 („Hoch“).\nDie Dateiliste und die Ergebnisse werden nicht gespeichert: Nach dem Neuladen oder Schließen des Tabs ist die Liste verschwunden. Laden Sie fertige Dateien also vorher herunter.\nZurücksetzen: Format auf MP3 und Regler auf Stufe 7 stellen, oder die Websitedaten von kodinitools.com im Browser löschen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/stores/audioStore.ts"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.technik.einstellungen-gespeichert.en",
+      "tool_id": "audiokonverter",
+      "lang": "en",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Does the Audio Converter remember my settings?",
+      "keywords": [
+        "save settings",
+        "remembered",
+        "next visit",
+        "preset",
+        "reset",
+        "default values",
+        "localstorage"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/app?lang=en",
+      "content": "Yes, but only format and quality. Your browser stores both and restores them on your next visit. Without stored values, MP3 at level 7 (“High”) applies.\nThe file list and the results are not stored: after reloading or closing the tab the list is empty. So download finished files beforehand.\nTo reset: set the format to MP3 and the slider to level 7, or clear the site data of kodinitools.com in your browser.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/stores/audioStore.ts"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.bedienung.konvertieren.de",
+      "tool_id": "audiokonverter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Dateien umwandeln: Konvertieren und Fortschritt",
+      "keywords": [
+        "konvertieren",
+        "umwandeln",
+        "starten",
+        "wie wandle ich um",
+        "fortschritt",
+        "prozent",
+        "läuft",
+        "fertig",
+        "wird vorbereitet",
+        "reihenfolge",
+        "gleichzeitig"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/app",
+      "content": "1. Dateien hinzufügen, rechts „Format“ und „Qualität“ wählen.\n2. „Konvertieren“ klicken. Der Knopf zeigt „Läuft...“; kurz kann vorher „Wird vorbereitet…“ erscheinen, während der Browser-Konverter lädt.\n3. Jede Zeile zeigt „Läuft...“ mit einem Fortschrittskreis in Prozent, danach „Fertig“ oder „Fehler“. Bei Server-Dateien zählt das Hochladen bis 50 %, die Umwandlung den Rest.\n4. Zum Schluss erscheint „Fertig!“ mit „… von … Dateien konvertiert“.\nIm Browser wird eine Datei nach der anderen umgewandelt, auf dem Server bis zu drei gleichzeitig; beides läuft nebeneinander. „Konvertieren“ verarbeitet alle wartenden und fehlgeschlagenen Dateien; fertige bleiben unberührt.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/components/ConversionSettings.vue"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/stores/audioStore.ts"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/components/FileList.vue"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/components/StatusDisplay.vue"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.bedienung.konvertieren.en",
+      "tool_id": "audiokonverter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Convert files: Convert and progress",
+      "keywords": [
+        "convert",
+        "start",
+        "how do i convert",
+        "progress",
+        "percent",
+        "converting",
+        "done",
+        "preparing",
+        "order",
+        "at the same time"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/app?lang=en",
+      "content": "1. Add files, choose “Format” and “Quality” on the right.\n2. Click “Convert”. The button shows “Converting...”; “Preparing…” may appear briefly before that while the browser converter loads.\n3. Each row shows “Processing...” with a progress circle in percent, then “Done” or “Error”. For server files, uploading counts up to 50 % and the conversion the rest.\n4. Finally “Done!” appears with “… of … files converted”.\nIn the browser one file is converted after another, on the server up to three at once; both run side by side. “Convert” processes all waiting and failed files; finished ones are left alone.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/components/ConversionSettings.vue"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/stores/audioStore.ts"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/components/FileList.vue"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/components/StatusDisplay.vue"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.bedienung.abbrechen.de",
+      "tool_id": "audiokonverter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Eine laufende Umwandlung abbrechen",
+      "keywords": [
+        "abbrechen",
+        "stoppen",
+        "anhalten",
+        "cancel",
+        "wird abgebrochen",
+        "konvertierung abgebrochen",
+        "umwandlung stoppen"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/app",
+      "content": "Während der Umwandlung erscheint unter „Konvertieren“ der Knopf „Abbrechen“. Ein Klick zeigt kurz „Wird abgebrochen...“ und dann „Konvertierung abgebrochen“.\nFertige Dateien behalten ihr Ergebnis. Laufende und noch wartende Dateien stehen wieder auf wartend und lassen sich später mit „Konvertieren“ erneut starten; auf dem Server wird die laufende Umwandlung beendet.\nAuch „Entfernen“ (×) bei einer laufenden Datei oder „Leeren“ bricht deren Umwandlung ab.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/components/ConversionSettings.vue"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/stores/audioStore.ts"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/services/serverJob.ts"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.bedienung.abbrechen.en",
+      "tool_id": "audiokonverter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Cancel a running conversion",
+      "keywords": [
+        "cancel",
+        "stop",
+        "halt",
+        "cancelling",
+        "conversion cancelled",
+        "stop converting"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/app?lang=en",
+      "content": "During the conversion, a “Cancel” button appears below “Convert”. Clicking it briefly shows “Cancelling...” and then “Conversion cancelled”.\nFinished files keep their result. Running and waiting files go back to waiting and can be started again later with “Convert”; on the server the running conversion is stopped.\n“Remove” (×) on a running file or “Clear” also cancels its conversion.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/components/ConversionSettings.vue"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/stores/audioStore.ts"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/services/serverJob.ts"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.bedienung.dateiliste.de",
+      "tool_id": "audiokonverter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Die Dateiliste: Anzeige und Knöpfe je Datei",
+      "keywords": [
+        "dateiliste",
+        "liste",
+        "zeile",
+        "symbole",
+        "knöpfe",
+        "lokal",
+        "server",
+        "größe",
+        "pfeil",
+        "status",
+        "wiederholen",
+        "entfernen"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/app",
+      "content": "Über der Liste steht die Zahl der Dateien und ihre Gesamtgröße. Jede Zeile zeigt Name und Größe, nach der Umwandlung zusätzlich das Ergebnis, z. B. „→ MP3 3,2 MB“.\nRechts in der Zeile:\n- Schild „Lokal“ oder „Server“: wo die Datei umgewandelt wird bzw. wurde.\n- Status „Läuft...“ mit Prozent, „Fertig“ oder „Fehler“ (die Ursache steht darunter).\n- Download-Pfeil und „Teilen“ (nach der Umwandlung).\n- „Wiederholen“ (bei Fehler) und „Entfernen“ (×).\nEin Klick auf Name oder Abspiel-Symbol spielt die Datei in der Player-Leiste unten ab.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/components/FileList.vue"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.bedienung.dateiliste.en",
+      "tool_id": "audiokonverter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "The file list: display and buttons per file",
+      "keywords": [
+        "file list",
+        "list",
+        "row",
+        "icons",
+        "buttons",
+        "local",
+        "server",
+        "size",
+        "arrow",
+        "status",
+        "retry",
+        "remove"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/app?lang=en",
+      "content": "Above the list you see the number of files and their total size. Each row shows name and size, and after conversion also the result, e.g. “→ MP3 3.2 MB”.\nOn the right of the row:\n- “Local” or “Server” label: where the file is or was converted.\n- Status “Processing...” with percent, “Done” or “Error” (the cause is shown below).\n- Download arrow and “Share” (after conversion).\n- “Retry” (on error) and “Remove” (×).\nClicking the name or the play icon plays the file in the player bar at the bottom.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/components/FileList.vue"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.bedienung.anhoeren.de",
+      "tool_id": "audiokonverter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Dateien im Audio-Konverter anhören",
+      "keywords": [
+        "anhören",
+        "abspielen",
+        "vorhören",
+        "player",
+        "player-leiste",
+        "wiedergabe",
+        "lautstärke",
+        "spulen",
+        "probehören",
+        "kein titel ausgewählt"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/app",
+      "content": "Sobald Dateien in der Liste sind, erscheint unten eine Player-Leiste. Klicken Sie in der Liste auf eine Datei (oder drücken Sie auf ihr Enter bzw. Leertaste), um sie abzuspielen; ein zweiter Klick pausiert.\nVor der Umwandlung hören Sie das Original, danach das Ergebnis. So prüfen Sie z. B., ob die gewählte Qualität reicht.\nIn der Leiste: Abspielen/Pause, Zeitleiste zum Spulen mit Laufzeit, Lautstärkeregler. Ohne gewählte Datei steht dort „Kein Titel ausgewählt – Datei in der Liste anklicken“.\nHinweis: Abgespielt wird mit dem Player Ihres Browsers. WMA, AIFF und teils OPUS kann nicht jeder Browser abspielen; die Datei selbst ist trotzdem in Ordnung.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/components/StickyPlayer.vue"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/composables/useAudioPlayer.ts",
+          "lines": "1-158"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.bedienung.anhoeren.en",
+      "tool_id": "audiokonverter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Listen to files in the Audio Converter",
+      "keywords": [
+        "listen",
+        "play",
+        "preview",
+        "player",
+        "player bar",
+        "playback",
+        "volume",
+        "seek",
+        "no track selected"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/app?lang=en",
+      "content": "As soon as there are files in the list, a player bar appears at the bottom. Click a file in the list (or press Enter or Space on it) to play it; a second click pauses.\nBefore converting you hear the original, afterwards the result. This lets you check, for example, whether the chosen quality is enough.\nIn the bar: play/pause, a timeline for seeking with the running time, and a volume slider. With no file chosen it says “No track selected – click a file in the list”.\nNote: playback uses your browser's player. Not every browser can play WMA, AIFF and partly OPUS; the file itself is still fine.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/components/StickyPlayer.vue"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/composables/useAudioPlayer.ts",
+          "lines": "1-158"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.bedienung.herunterladen.de",
+      "tool_id": "audiokonverter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Umgewandelte Dateien herunterladen: einzeln, alle oder als ZIP",
+      "keywords": [
+        "herunterladen",
+        "download",
+        "speichern",
+        "alle laden",
+        "zip download",
+        "alle herunterladen",
+        "als zip",
+        "speicherort",
+        "speichern unter",
+        "converted-audio-files.zip"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/app",
+      "content": "- Einzeln: in der Zeile auf den Download-Pfeil klicken.\n- „Alle laden“: lädt alle fertigen Dateien nacheinander einzeln herunter.\n- „ZIP Download“: packt alle fertigen Dateien in „converted-audio-files.zip“. Doppelte Namen werden durchnummeriert, z. B. „song (2).mp3“.\nIn Chrome und Edge öffnet sich ein Speichern-Dialog, in dem Sie Name und Ort wählen; brechen Sie ihn bei „Alle laden“ ab, stoppt der Rest. Andere Browser speichern direkt in den Download-Ordner.\nWurde die Datei auf dem Server umgewandelt, laden Sie sie bitte innerhalb von 6 Stunden herunter; danach ist sie dort gelöscht.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/components/FileList.vue"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/components/GlobalActions.vue"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/composables/useDownload.ts"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/utils/fileSaver.ts",
+          "lines": "1-95"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/utils/zip.ts",
+          "lines": "1-45"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.bedienung.herunterladen.en",
+      "tool_id": "audiokonverter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Download converted files: one by one, all, or as ZIP",
+      "keywords": [
+        "download",
+        "save",
+        "download all",
+        "zip download",
+        "as zip",
+        "save location",
+        "save as",
+        "converted-audio-files.zip"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/app?lang=en",
+      "content": "- One file: click the download arrow in its row.\n- “Download All”: downloads all finished files one after another.\n- “ZIP Download”: packs all finished files into “converted-audio-files.zip”. Duplicate names are numbered, e.g. “song (2).mp3”.\nIn Chrome and Edge a save dialog opens where you choose name and location; if you cancel it during “Download All”, the rest stops. Other browsers save straight to the downloads folder.\nIf the file was converted on the server, please download it within 6 hours; after that it is deleted there.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/components/FileList.vue"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/components/GlobalActions.vue"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/composables/useDownload.ts"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/utils/fileSaver.ts",
+          "lines": "1-95"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/utils/zip.ts",
+          "lines": "1-45"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.technik.dateiname.de",
+      "tool_id": "audiokonverter",
+      "lang": "de",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Wie heißen die umgewandelten Dateien?",
+      "keywords": [
+        "dateiname",
+        "name",
+        "umbenennen",
+        "endung",
+        "dateiendung",
+        "heißt",
+        "neuer name",
+        "doppelter name"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/app",
+      "content": "Das Ergebnis behält den Namen des Originals und bekommt die neue Endung: Aus „Interview.wav“ wird „Interview.mp3“. Beim Einzel-Download können Sie in Chrome und Edge im Speichern-Dialog einen anderen Namen eingeben.\nIm „ZIP Download“ werden doppelte Namen durchnummeriert (etwa wenn „song.wav“ und „song.flac“ beide zu „song.mp3“ wurden): „song.mp3“, „song (2).mp3“.\nTitel, Interpret und andere Angaben in der Datei werden übernommen, soweit das Zielformat sie speichern kann; reines AAC (.aac) speichert keine.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/stores/audioStore.ts"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "backend/server.js"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.technik.dateiname.en",
+      "tool_id": "audiokonverter",
+      "lang": "en",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "What are the converted files called?",
+      "keywords": [
+        "file name",
+        "name",
+        "rename",
+        "extension",
+        "file extension",
+        "called",
+        "new name",
+        "same name"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/app?lang=en",
+      "content": "The result keeps the name of the original and gets the new extension: “Interview.wav” becomes “Interview.mp3”. For a single download in Chrome and Edge you can enter a different name in the save dialog.\nIn the “ZIP Download”, duplicate names are numbered (for example when “song.wav” and “song.flac” both became “song.mp3”): “song.mp3”, “song (2).mp3”.\nTitle, artist and other tags in the file are carried over as far as the target format can store them; plain AAC (.aac) stores none.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/stores/audioStore.ts"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "backend/server.js"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.technik.metadaten-cover.de",
+      "tool_id": "audiokonverter",
+      "lang": "de",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Bleiben Titel, Interpret und Cover beim Umwandeln erhalten?",
+      "keywords": [
+        "metadaten",
+        "tags",
+        "id3",
+        "titel",
+        "interpret",
+        "album",
+        "cover",
+        "albumcover",
+        "bild",
+        "artwork",
+        "videospur",
+        "abtastrate",
+        "mono",
+        "stereo"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/app",
+      "content": "Titel, Interpret, Album und ähnliche Angaben werden übernommen, soweit das Zielformat sie speichern kann (MP3, FLAC, M4A, OGG, OPUS, WMA, WAV, AIFF). Reines AAC (.aac) hat keine solchen Angaben.\nEin eingebettetes Cover-Bild bleibt bei MP3 und FLAC erhalten. Bei allen anderen Zielformaten wird es weggelassen; es entsteht nur die Tonspur.\nAbtastrate und Kanäle bleiben wie im Original, aus Mono wird also kein Stereo. Ausnahme: WMA wird immer mit 44,1 kHz gespeichert. Klang und Pegel werden nicht bearbeitet.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "backend/codecProfiles.json"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/config/codecProfiles.ts"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "backend/codecArgs.js"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.technik.metadaten-cover.en",
+      "tool_id": "audiokonverter",
+      "lang": "en",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Are title, artist and cover preserved when converting?",
+      "keywords": [
+        "metadata",
+        "tags",
+        "id3",
+        "title",
+        "artist",
+        "album",
+        "cover",
+        "album art",
+        "image",
+        "artwork",
+        "video track",
+        "sample rate",
+        "mono",
+        "stereo"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/app?lang=en",
+      "content": "Title, artist, album and similar tags are carried over as far as the target format can store them (MP3, FLAC, M4A, OGG, OPUS, WMA, WAV, AIFF). Plain AAC (.aac) has no such tags.\nAn embedded cover image stays for MP3 and FLAC. For all other target formats it is left out; only the audio track is created.\nSample rate and channels stay as in the original, so mono does not become stereo. Exception: WMA is always saved at 44.1 kHz. Sound and levels are not processed.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "backend/codecProfiles.json"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/config/codecProfiles.ts"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "backend/codecArgs.js"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.bedienung.teilen.de",
+      "tool_id": "audiokonverter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Umgewandelte Dateien teilen (WhatsApp, E-Mail, AirDrop)",
+      "keywords": [
+        "teilen",
+        "alle teilen",
+        "whatsapp",
+        "e-mail",
+        "airdrop",
+        "senden",
+        "verschicken",
+        "teilen-menü",
+        "jetzt teilen",
+        "facebook"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/app",
+      "content": "Kann Ihr Browser Dateien teilen (meist auf Smartphone und Tablet, teils am Mac und unter Windows), erscheinen bei fertigen Dateien der Knopf „Teilen“ in der Zeile und „Alle teilen“ rechts. Er öffnet das Teilen-Menü des Geräts, etwa für WhatsApp, E-Mail oder AirDrop.\nDauert das Vorbereiten zu lange, meldet der Konverter „Dateien sind bereit zum Teilen“ mit dem Knopf „Jetzt teilen“. Kann der Browser die Datei nicht teilen, erscheint „Teilen hier nicht möglich“ und die Datei wird heruntergeladen (mehrere als ZIP).\n„Auf Facebook teilen“ unten auf der Seite teilt nur den Link zum Audio-Konverter, keine Dateien.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/composables/useShare.ts"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/utils/fileSharer.ts",
+          "lines": "1-70"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/components/ShareButton.vue"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.bedienung.teilen.en",
+      "tool_id": "audiokonverter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Share converted files (WhatsApp, email, AirDrop)",
+      "keywords": [
+        "share",
+        "share all",
+        "whatsapp",
+        "email",
+        "airdrop",
+        "send",
+        "share sheet",
+        "share now",
+        "facebook"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/app?lang=en",
+      "content": "If your browser can share files (mostly on phones and tablets, partly on Mac and Windows), finished files get a “Share” button in their row and “Share all” on the right. It opens the device's share menu, e.g. for WhatsApp, email or AirDrop.\nIf preparing takes too long, the converter shows “Files are ready to share” with a “Share now” button. If the browser cannot share the file, “Sharing not available here” appears and the file is downloaded instead (several as a ZIP).\n“Share on Facebook” at the bottom of the page only shares the link to the Audio Converter, no files.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/composables/useShare.ts"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/utils/fileSharer.ts",
+          "lines": "1-70"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/components/ShareButton.vue"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.bedienung.wie-geht-es-weiter.de",
+      "tool_id": "audiokonverter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "„Wie geht es weiter?“: Ergebnisse in anderen Werkzeugen öffnen",
+      "keywords": [
+        "wie geht es weiter",
+        "weiter",
+        "playlist erstellen",
+        "visualizer",
+        "normalisieren",
+        "equalizer",
+        "anderes tool",
+        "weitergeben",
+        "übergeben",
+        "neue dateien konvertieren"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/app",
+      "content": "Sind alle Dateien fertig, erscheint unter der Liste „Wie geht es weiter?“ mit vier Karten:\n- „Playlist erstellen“ (Playlist-Generator)\n- „Im Visualizer ansehen“ (Audio Visualizer)\n- „Lautstärke normalisieren“ (Audio-Normalizer)\n- „Im Equalizer anpassen“ (Equalizer 19)\nEin Klick öffnet das Werkzeug in einem neuen Tab und gibt alle fertigen Dateien mit („… Dateien übergeben“). Die Übergabe läuft über den Speicher Ihres Browsers. Ist eine Server-Datei schon gelöscht (nach 6 Stunden), meldet der Konverter das, statt eine leere Datei zu übergeben.\n„Neue Dateien konvertieren“ leert die Liste für den nächsten Durchgang.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/components/StatusDisplay.vue"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/services/SharedFileRepository.ts",
+          "lines": "1-80"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.bedienung.wie-geht-es-weiter.en",
+      "tool_id": "audiokonverter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "“What's next?”: open results in other tools",
+      "keywords": [
+        "whats next",
+        "next",
+        "create playlist",
+        "visualizer",
+        "normalize",
+        "equalizer",
+        "other tool",
+        "pass on",
+        "hand over",
+        "convert new files"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/app?lang=en",
+      "content": "When all files are done, “What's next?” appears below the list with four cards:\n- “Create Playlist” (Playlist Generator)\n- “View in Visualizer” (Audio Visualizer)\n- “Normalize volume” (Audio Normalizer)\n- “Adjust in Equalizer” (Equalizer 19)\nA click opens the tool in a new tab and passes all finished files along (“… files handed over”). The hand-over uses your browser's storage. If a server file has already been deleted (after 6 hours), the converter says so instead of passing on an empty file.\n“Convert new files” clears the list for the next round.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/components/StatusDisplay.vue"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/services/SharedFileRepository.ts",
+          "lines": "1-80"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.bedienung.entfernen-leeren.de",
+      "tool_id": "audiokonverter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Dateien aus der Liste entfernen oder alle leeren",
+      "keywords": [
+        "entfernen",
+        "löschen",
+        "leeren",
+        "leere",
+        "dateiliste leeren",
+        "liste leeren",
+        "alle löschen",
+        "datei entfernen",
+        "neu anfangen",
+        "zurücksetzen"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/app",
+      "content": "- Eine Datei: in ihrer Zeile auf „Entfernen“ (×) klicken.\n- Alle Dateien: rechts auf „Leeren“ klicken und die Frage „Möchten Sie wirklich alle Dateien löschen?“ mit „Bestätigen“ beantworten. Die Meldung „Alle gelöscht“ bestätigt es.\n- Nach einem fertigen Lauf: „Neue Dateien konvertieren“.\nLäuft die Datei gerade, wird ihre Umwandlung abgebrochen. Entfernt wird nur die Zeile im Konverter; Ihre Originaldatei auf dem Gerät bleibt unberührt. Ein Ergebnis auf dem Server wird unabhängig davon nach spätestens 6 Stunden gelöscht.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/components/FileList.vue"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/components/GlobalActions.vue"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/stores/audioStore.ts"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.bedienung.entfernen-leeren.en",
+      "tool_id": "audiokonverter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Remove files from the list or clear all",
+      "keywords": [
+        "remove",
+        "delete",
+        "clear",
+        "clear list",
+        "delete all",
+        "remove file",
+        "start over",
+        "reset"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/app?lang=en",
+      "content": "- One file: click “Remove” (×) in its row.\n- All files: click “Clear” on the right and answer “Are you sure you want to delete all files?” with “Confirm”. The message “All cleared” confirms it.\n- After a finished run: “Convert new files”.\nIf the file is being converted, its conversion is cancelled. Only the row in the converter is removed; your original file on your device is not touched. A result on the server is deleted after 6 hours at the latest regardless.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/components/FileList.vue"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/components/GlobalActions.vue"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/stores/audioStore.ts"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.bedienung.erneut-anderes-format.de",
+      "tool_id": "audiokonverter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Dieselbe Datei noch in ein zweites Format umwandeln",
+      "keywords": [
+        "zweites format",
+        "anderes format",
+        "noch einmal",
+        "erneut konvertieren",
+        "nochmal umwandeln",
+        "mehrere formate",
+        "konvertieren ausgegraut",
+        "konvertieren geht nicht"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/app",
+      "content": "„Konvertieren“ verarbeitet nur wartende oder fehlgeschlagene Dateien. Fertige Dateien werden nicht noch einmal umgewandelt, auch wenn Sie das Format ändern; ist alles fertig, bleibt der Knopf ausgegraut.\nSo bekommen Sie ein zweites Format:\n1. Die erste Fassung herunterladen.\n2. Die Zeile mit „Entfernen“ (×) löschen oder „Neue Dateien konvertieren“ klicken.\n3. Die Originaldatei erneut hinzufügen, das neue Format wählen und „Konvertieren“ klicken.\nMehrere Formate in einem Lauf sind nicht möglich.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/components/ConversionSettings.vue"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/stores/audioStore.ts"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.bedienung.erneut-anderes-format.en",
+      "tool_id": "audiokonverter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Convert the same file into a second format",
+      "keywords": [
+        "second format",
+        "other format",
+        "again",
+        "convert again",
+        "reconvert",
+        "several formats",
+        "convert greyed out",
+        "convert does not work"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/app?lang=en",
+      "content": "“Convert” only processes waiting or failed files. Finished files are not converted again, even if you change the format; when everything is done the button stays greyed out.\nTo get a second format:\n1. Download the first version.\n2. Delete the row with “Remove” (×) or click “Convert new files”.\n3. Add the original file again, choose the new format and click “Convert”.\nSeveral formats in one run are not possible.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/components/ConversionSettings.vue"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/stores/audioStore.ts"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.bedienung.sprache-design.de",
+      "tool_id": "audiokonverter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Sprache und hellen/dunklen Modus im Audio-Konverter umstellen",
+      "keywords": [
+        "sprache",
+        "englisch",
+        "deutsch",
+        "english",
+        "dunkelmodus",
+        "dark mode",
+        "hell",
+        "dunkel",
+        "design",
+        "theme"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/",
+      "content": "Sprache (Deutsch/Englisch) und hellen bzw. dunklen Modus stellen Sie in der oberen Navigation von KodiniTools um. Der Konverter übernimmt die Wahl sofort, ohne die Seite neu zu laden; laufende Umwandlungen und die Dateiliste bleiben erhalten.\nDie englische Fassung erreichen Sie auch direkt über den Zusatz „?lang=en“ in der Adresse.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "index.html"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/components/NavControls.vue"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/stores/themeStore.ts",
+          "lines": "1-123"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.bedienung.sprache-design.en",
+      "tool_id": "audiokonverter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Switch language and light/dark mode in the Audio Converter",
+      "keywords": [
+        "language",
+        "english",
+        "german",
+        "deutsch",
+        "dark mode",
+        "light",
+        "dark",
+        "theme",
+        "design"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/?lang=en",
+      "content": "You switch the language (German/English) and light or dark mode in the top KodiniTools navigation. The converter applies your choice immediately without reloading the page; running conversions and the file list are kept.\nYou can also open the English version directly by adding “?lang=en” to the address.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "index.html"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/components/NavControls.vue"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/stores/themeStore.ts",
+          "lines": "1-123"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.bedienung.mobil.de",
+      "tool_id": "audiokonverter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Funktioniert der Audio-Konverter auf dem Handy?",
+      "keywords": [
+        "handy",
+        "smartphone",
+        "iphone",
+        "android",
+        "tablet",
+        "ipad",
+        "mobil",
+        "mobile",
+        "unterwegs",
+        "sprachmemo",
+        "sprachnachricht"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/app",
+      "content": "Ja. Auf Smartphone und Tablet wählen Sie Dateien über „Dateien wählen“ (z. B. aus der Dateien-App). „Ordner wählen“ und Hineinziehen gehen auf vielen Mobilgeräten nicht.\nFertige Dateien laden Sie mit dem Download-Pfeil herunter oder schicken sie mit „Teilen“ direkt an WhatsApp, E-Mail oder AirDrop.\nTipp: Große Dateien über 20 MB werden auf den Server hochgeladen; nutzen Sie dafür am besten WLAN. Lassen Sie den Tab während der Umwandlung geöffnet.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/components/FileUpload.vue"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/composables/useShare.ts"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.bedienung.mobil.en",
+      "tool_id": "audiokonverter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Does the Audio Converter work on my phone?",
+      "keywords": [
+        "phone",
+        "smartphone",
+        "iphone",
+        "android",
+        "tablet",
+        "ipad",
+        "mobile",
+        "on the go",
+        "voice memo",
+        "voice message"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/app?lang=en",
+      "content": "Yes. On phones and tablets, choose files with “Choose files” (e.g. from the Files app). “Choose folder” and drag and drop do not work on many mobile devices.\nDownload finished files with the download arrow or send them straight to WhatsApp, email or AirDrop with “Share”.\nTip: large files over 20 MB are uploaded to the server; Wi-Fi is best for that. Keep the tab open during the conversion.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/components/FileUpload.vue"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/composables/useShare.ts"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.technik.eingabeformate.de",
+      "tool_id": "audiokonverter",
+      "lang": "de",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Welche Dateien kann ich in den Audio-Konverter laden?",
+      "keywords": [
+        "eingabeformate",
+        "welche dateien",
+        "unterstützt",
+        "mp3",
+        "wav",
+        "flac",
+        "ogg",
+        "aac",
+        "m4a",
+        "opus",
+        "aiff",
+        "aif",
+        "wma",
+        "webm",
+        "weba",
+        "zip",
+        "video",
+        "nicht unterstützt",
+        "nimmt",
+        "annehmen"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/app",
+      "content": "Angenommen werden MP3, WAV, FLAC, OGG, AAC, M4A, OPUS, AIFF (.aiff, .aif), WMA und WebM (.webm, .weba), außerdem ZIP-Archive mit solchen Dateien. Erkannt wird am Dateityp oder an der Endung.\nWebM-Dateien sind oft Aufnahmen aus dem Browser; enthalten sie ein Video, wird nur der Ton umgewandelt.\nAndere Dateien (z. B. Bilder, PDF, Playlists wie M3U) werden übersprungen; die Meldung „Format nicht unterstützt“ nennt, wie viele Dateien übersprungen wurden. Für Videos wie MP4 oder MOV ist der Videokonverter gedacht.\nHöchstgröße: 300 MB pro Datei.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/utils/audioFiles.ts",
+          "lines": "1-63"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/components/FileUpload.vue"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.technik.eingabeformate.en",
+      "tool_id": "audiokonverter",
+      "lang": "en",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Which files can I load into the Audio Converter?",
+      "keywords": [
+        "input formats",
+        "which files",
+        "supported",
+        "mp3",
+        "wav",
+        "flac",
+        "ogg",
+        "aac",
+        "m4a",
+        "opus",
+        "aiff",
+        "aif",
+        "wma",
+        "webm",
+        "weba",
+        "zip",
+        "video",
+        "not supported"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/app?lang=en",
+      "content": "Accepted are MP3, WAV, FLAC, OGG, AAC, M4A, OPUS, AIFF (.aiff, .aif), WMA and WebM (.webm, .weba), plus ZIP archives containing such files. Files are recognised by their type or extension.\nWebM files are often browser recordings; if they contain video, only the sound is converted.\nOther files (e.g. images, PDF, playlists such as M3U) are skipped; the message “Format not supported” says how many files were skipped. For videos such as MP4 or MOV, use the Video Converter.\nMaximum size: 300 MB per file.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/utils/audioFiles.ts",
+          "lines": "1-63"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/components/FileUpload.vue"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.technik.browser-oder-server.de",
+      "tool_id": "audiokonverter",
+      "lang": "de",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Wann wandelt der Audio-Konverter im Browser um, wann auf dem Server?",
+      "keywords": [
+        "browser oder server",
+        "lokal",
+        "server",
+        "20 mb",
+        "hochgeladen",
+        "upload",
+        "wo wird umgewandelt",
+        "webassembly",
+        "ffmpeg",
+        "offline",
+        "schild"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/app",
+      "content": "- Dateien bis 20 MB wandelt Ihr Browser selbst um (mit FFmpeg als WebAssembly). Sie werden nicht hochgeladen; die Zeile zeigt „Lokal“. Beim ersten Mal lädt der Browser dafür einmalig den Konverter (rund 30 MB); „Konvertieren“ zeigt solange „Wird vorbereitet…“.\n- Dateien über 20 MB werden auf den KodiniTools-Server hochgeladen und dort umgewandelt; die Zeile zeigt „Server“.\n- Kann Ihr Browser den Konverter nicht laden oder scheitert die Umwandlung im Browser, übernimmt der Server auch kleine Dateien. Die Zeile zeigt dann „Server“, und nach dem Lauf erscheint ein Hinweis, wie viele Dateien auf dem Server umgewandelt wurden.\nOb Sie selbst etwas einstellen können: nein, der Weg ergibt sich aus Größe und Browser.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/services/WasmAudioService.ts"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/stores/audioStore.ts"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/components/FileList.vue"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "backend/server.js"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.technik.browser-oder-server.en",
+      "tool_id": "audiokonverter",
+      "lang": "en",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "When does the Audio Converter work in the browser, when on the server?",
+      "keywords": [
+        "browser or server",
+        "local",
+        "server",
+        "20 mb",
+        "uploaded",
+        "upload",
+        "where is it converted",
+        "webassembly",
+        "ffmpeg",
+        "offline",
+        "label"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/app?lang=en",
+      "content": "- Files up to 20 MB are converted by your browser itself (with FFmpeg as WebAssembly). They are not uploaded; the row shows “Local”. The first time, the browser loads the converter once (about 30 MB); “Convert” shows “Preparing…” meanwhile.\n- Files over 20 MB are uploaded to the KodiniTools server and converted there; the row shows “Server”.\n- If your browser cannot load the converter or the conversion fails in the browser, the server takes over small files too. The row then shows “Server”, and after the run a note tells you how many files were converted on the server.\nCan you choose yourself? No, the route depends on size and browser.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/services/WasmAudioService.ts"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/stores/audioStore.ts"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/components/FileList.vue"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "backend/server.js"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.technik.datenschutz.de",
+      "tool_id": "audiokonverter",
+      "lang": "de",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Datenschutz: Was passiert mit meinen Audiodateien auf dem Server?",
+      "keywords": [
+        "datenschutz",
+        "sicher",
+        "privat",
+        "gelöscht",
+        "löschung",
+        "6 stunden",
+        "dsgvo",
+        "wer sieht",
+        "vertraulich",
+        "sprachnachricht",
+        "interview"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/app",
+      "content": "Dateien, die im Browser umgewandelt werden („Lokal“), verlassen Ihr Gerät nicht.\nBei Server-Umwandlung wird die Datei mit dem gewählten Format und der Qualität hochgeladen. Dann gilt laut Code:\n- Die hochgeladene Originaldatei wird direkt nach der Umwandlung gelöscht, auch bei Fehler oder Abbruch.\n- Das Ergebnis liegt zum Herunterladen bereit und wird spätestens nach 6 Stunden automatisch gelöscht, auch wenn Sie es schon heruntergeladen haben.\n- Der Download-Link enthält eine zufällige Kennung und ist nicht erratbar; eine Liste der Dateien ist nicht abrufbar.\nEs gibt kein Konto und keine Verknüpfung mit Ihrer Person. Bei vertraulichen Aufnahmen über 20 MB können Sie die Datei vorher kürzen oder teilen, damit sie im Browser bleibt.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "backend/server.js"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "backend/jobs.js",
+          "lines": "1-60"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/stores/audioStore.ts"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.technik.datenschutz.en",
+      "tool_id": "audiokonverter",
+      "lang": "en",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Privacy: what happens to my audio files on the server, and when are they deleted?",
+      "keywords": [
+        "privacy",
+        "safe",
+        "private",
+        "deleted",
+        "deletion",
+        "stay on the server",
+        "remain on the server",
+        "6 hours",
+        "gdpr",
+        "who can see",
+        "confidential",
+        "voice message",
+        "interview"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/app?lang=en",
+      "content": "Files processed in the browser (“Local”) do not leave your device.\nFor server processing, the file is uploaded together with the chosen format and quality. Then, according to the code:\n- The uploaded original is deleted right after the conversion, also on error or cancellation.\n- The result stays ready for download and is deleted automatically after 6 hours at the latest, even if you have already downloaded it; no file stays on the server any longer.\n- The download link contains a random identifier and cannot be guessed; no list of files can be retrieved.\nThere is no account and no link to your person. For confidential recordings over 20 MB you can shorten or split the file beforehand so it stays in the browser.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "backend/server.js"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "backend/jobs.js",
+          "lines": "1-60"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/stores/audioStore.ts"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.technik.grenzen.de",
+      "tool_id": "audiokonverter",
+      "lang": "de",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Größengrenzen und Anzahl der Dateien im Audio-Konverter",
+      "keywords": [
+        "grenze",
+        "limit",
+        "maximal",
+        "wie groß",
+        "wie viele dateien",
+        "300 mb",
+        "500 mb",
+        "2 gb",
+        "dateigröße",
+        "große dateien",
+        "lange aufnahme",
+        "stunden"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/app",
+      "content": "- Pro Audiodatei höchstens 300 MB.\n- ZIP-Archiv höchstens 500 MB und 1.000 Einträge, entpackt zusammen höchstens 2 GB.\n- Bis 20 MB wird im Browser umgewandelt, darüber auf dem Server.\n- Eine feste Höchstzahl an Dateien gibt es nicht. Auf dem Server laufen bis zu drei Dateien gleichzeitig, im Browser eine nach der anderen.\n- Auf dem Server darf eine Umwandlung etwa 2 Minuten plus die Länge der Aufnahme dauern, höchstens 30 Minuten.\nSehr viele große Dateien belasten den Arbeitsspeicher Ihres Browsers; teilen Sie riesige Mengen besser in mehrere Durchgänge.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/utils/audioFiles.ts",
+          "lines": "1-2"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/utils/unzipAudio.ts",
+          "lines": "21-26"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "backend/server.js"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/stores/audioStore.ts"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.technik.grenzen.en",
+      "tool_id": "audiokonverter",
+      "lang": "en",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Size limits and number of files in the Audio Converter",
+      "keywords": [
+        "limit",
+        "maximum",
+        "how large",
+        "how many files",
+        "300 mb",
+        "500 mb",
+        "2 gb",
+        "file size",
+        "large files",
+        "long recording",
+        "hours"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/app?lang=en",
+      "content": "- Each audio file at most 300 MB.\n- ZIP archive at most 500 MB and 1,000 entries, at most 2 GB extracted in total.\n- Up to 20 MB the conversion runs in the browser, above that on the server.\n- There is no fixed maximum number of files. On the server up to three files run at once, in the browser one after another.\n- On the server a conversion may take about 2 minutes plus the length of the recording, 30 minutes at most.\nVery many large files strain your browser's memory; better split huge batches into several rounds.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/utils/audioFiles.ts",
+          "lines": "1-2"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/utils/unzipAudio.ts",
+          "lines": "21-26"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "backend/server.js"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/stores/audioStore.ts"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.technik.browser-anforderungen.de",
+      "tool_id": "audiokonverter",
+      "lang": "de",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Welcher Browser eignet sich für den Audio-Konverter?",
+      "keywords": [
+        "browser",
+        "chrome",
+        "firefox",
+        "safari",
+        "edge",
+        "unterstützt",
+        "webassembly",
+        "alter browser",
+        "kompatibel"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/app",
+      "content": "Der Konverter läuft in aktuellen Versionen von Chrome, Edge, Firefox und Safari, am Computer wie mobil.\nUnterschiede:\n- Umwandlung im Browser braucht WebAssembly. Fehlt sie oder lädt der Konverter nicht, übernimmt der Server (die Zeile zeigt „Server“).\n- Speichern-Dialog mit Wahl von Name und Ort: Chrome und Edge. Firefox und Safari speichern in den Download-Ordner.\n- „Teilen“ erscheint nur, wenn der Browser Dateien teilen kann (vor allem mobil).\n- Abspielen in der Player-Leiste: WMA und AIFF spielen nicht alle Browser ab.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/services/WasmAudioService.ts"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/utils/fileSaver.ts",
+          "lines": "1-95"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/utils/fileSharer.ts",
+          "lines": "1-70"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.technik.browser-anforderungen.en",
+      "tool_id": "audiokonverter",
+      "lang": "en",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Which browser works with the Audio Converter?",
+      "keywords": [
+        "browser",
+        "chrome",
+        "firefox",
+        "safari",
+        "edge",
+        "supported",
+        "webassembly",
+        "old browser",
+        "compatible"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/app?lang=en",
+      "content": "The converter runs in current versions of Chrome, Edge, Firefox and Safari, on computers and mobile devices.\nDifferences:\n- Converting in the browser needs WebAssembly. If it is missing or the converter does not load, the server takes over (the row shows “Server”).\n- Save dialog with choice of name and location: Chrome and Edge. Firefox and Safari save to the downloads folder.\n- “Share” only appears if the browser can share files (mainly on mobile).\n- Playback in the player bar: not all browsers play WMA and AIFF.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/services/WasmAudioService.ts"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/utils/fileSaver.ts",
+          "lines": "1-95"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/utils/fileSharer.ts",
+          "lines": "1-70"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.fehler.fehler-hinzufuegen.de",
+      "tool_id": "audiokonverter",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "Datei lässt sich nicht hinzufügen: „Zu groß“ oder „Nicht unterstützt“",
+      "keywords": [
+        "zu groß",
+        "nicht unterstützt",
+        "wird nicht angenommen",
+        "datei wird abgelehnt",
+        "fehler beim hinzufügen",
+        "max. 300mb",
+        "übersprungen",
+        "kein gültiges zip"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/app",
+      "content": "- „Zu groß (max. 300MB)“: Die Datei ist größer als 300 MB. Teilen Sie die Aufnahme in kürzere Teile oder wählen Sie beim Speichern ein komprimiertes Format.\n- „Format nicht unterstützt“ mit „… Dateien übersprungen (kein unterstütztes Audioformat)“: Weder Typ noch Endung passen (z. B. Bild, Video, M3U). Prüfen Sie die Endung; Videos gehören in den Videokonverter.\n- „Archiv zu groß (max. 500MB)“ / „Archiv enthält zu viele Einträge (max. 1000)“: ZIP in mehrere kleinere aufteilen.\n- „Kein gültiges oder ein verschlüsseltes ZIP-Archiv“: beschädigt oder mit Passwort; selbst entpacken.\n- „Enthält keine unterstützten Audiodateien“ / „Konnte nicht entpackt werden“ / „Entpack-Limit von 2GB erreicht …“: Inhalt prüfen bzw. Archiv aufteilen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/components/FileUpload.vue"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/utils/unzipAudio.ts",
+          "lines": "1-161"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.fehler.fehler-hinzufuegen.en",
+      "tool_id": "audiokonverter",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "A file cannot be added: “Too large” or “Not supported”",
+      "keywords": [
+        "too large",
+        "not supported",
+        "says not supported",
+        "message",
+        "not accepted",
+        "file rejected",
+        "error adding",
+        "max. 300mb",
+        "skipped",
+        "not a valid zip"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/app?lang=en",
+      "content": "- “Too large (max. 300MB)”: the file is larger than 300 MB. Split the recording into shorter parts or save it in a compressed format.\n- “Format not supported” with “… files skipped (not a supported audio format)”: neither type nor extension match (e.g. image, video, M3U). Check the extension; videos belong in the Video Converter.\n- “Archive too large (max. 500MB)” / “Archive has too many entries (max. 1000)”: split the ZIP into smaller ones.\n- “Not a valid ZIP archive, or it is encrypted”: damaged or password-protected; extract it yourself.\n- “Contains no supported audio files” / “Could not be extracted” / “Extraction limit of 2GB reached …”: check the contents or split the archive.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/components/FileUpload.vue"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/utils/unzipAudio.ts",
+          "lines": "1-161"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.fehler.fehler-umwandlung.de",
+      "tool_id": "audiokonverter",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "Umwandlung fehlgeschlagen: Meldungen und was hilft",
+      "keywords": [
+        "fehler",
+        "fehlgeschlagen",
+        "konvertierung fehlgeschlagen",
+        "geht nicht",
+        "funktioniert nicht",
+        "beschädigt",
+        "wiederholen",
+        "netzwerkfehler",
+        "zu lange gedauert",
+        "error"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/app",
+      "content": "Schlägt eine Datei fehl, zeigt ihre Zeile „Fehler“ und darunter den Grund. Mit „Wiederholen“ (Pfeil im Kreis) starten Sie nur diese Datei neu; „Konvertieren“ startet alle fehlgeschlagenen Dateien ebenfalls neu.\n- „Netzwerkfehler. Bitte prüfen Sie die Verbindung …“: Upload oder Verbindung zum Server abgebrochen. Verbindung prüfen, „Wiederholen“.\n- „Der Server ist gerade ausgelastet …“: In einer Minute „Wiederholen“.\n- „Die Umwandlung hat zu lange gedauert.“: Sehr lange Aufnahme; in kürzere Teile zerlegen und einzeln umwandeln.\n- „Die Datei konnte nicht umgewandelt werden. Ist sie beschädigt …“: Datei im Player-Leiste anhören. Spielt sie nicht, ist sie wahrscheinlich beschädigt oder hat die falsche Endung; aus der Quelle neu exportieren.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/stores/audioStore.ts"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/components/FileList.vue"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "backend/server.js"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.fehler.fehler-umwandlung.en",
+      "tool_id": "audiokonverter",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "Conversion failed: messages and what helps",
+      "keywords": [
+        "error",
+        "failed",
+        "conversion failed",
+        "does not work",
+        "not working",
+        "damaged",
+        "corrupt",
+        "retry",
+        "network error",
+        "took too long"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/app?lang=en",
+      "content": "If a file fails, its row shows “Error” with the reason below. “Retry” (circular arrow) restarts only this file; “Convert” takes all failed files along again.\n- “Network error. Please check your connection …”: the upload or the connection to the server broke off. Check the connection, click “Retry”.\n- “The server is busy right now …”: click “Retry” in a minute.\n- “The conversion took too long.”: very long recording; split it into shorter parts and convert them one by one.\n- “The file could not be converted. Is it damaged …”: play the file in the player bar. If it does not play, it is probably damaged or has the wrong extension; export it again from its source.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/stores/audioStore.ts"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/components/FileList.vue"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "backend/server.js"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.fehler.fehler-haengt.de",
+      "tool_id": "audiokonverter",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "Umwandlung hängt oder dauert sehr lange",
+      "keywords": [
+        "hängt",
+        "bleibt stehen",
+        "dauert lange",
+        "langsam",
+        "stockt",
+        "fortschritt bewegt sich nicht",
+        "50 prozent",
+        "wird vorbereitet",
+        "ewig"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/app",
+      "content": "- Bleibt der Fortschritt einer Server-Datei unter 50 %, läuft noch der Upload; das hängt von Ihrer Verbindung ab (300 MB brauchen bei langsamer Leitung mehrere Minuten).\n- „Wird vorbereitet…“ beim ersten Klick: Der Browser lädt einmalig den Konverter (rund 30 MB). Klappt das nicht binnen 30 Sekunden, übernimmt der Server.\n- Im Browser wird eine Datei nach der anderen umgewandelt; lange Aufnahmen brauchen auf langsamen Geräten länger als auf dem Server.\nWas hilft: Tab im Vordergrund und offen lassen, „Abbrechen“ und dann „Konvertieren“ erneut klicken, oder sehr lange Aufnahmen vorher teilen. Bricht die Verbindung ab, erscheint eine Fehlermeldung mit „Wiederholen“.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/stores/audioStore.ts"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/services/serverJob.ts"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/services/WasmAudioService.ts"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.fehler.fehler-haengt.en",
+      "tool_id": "audiokonverter",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "Conversion is stuck or takes very long",
+      "keywords": [
+        "stuck",
+        "hangs",
+        "takes long",
+        "slow",
+        "progress not moving",
+        "50 percent",
+        "preparing",
+        "forever"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/app?lang=en",
+      "content": "- If the progress of a server file stays below 50 %, the upload is still running; that depends on your connection (300 MB take several minutes on a slow line).\n- “Preparing…” on the first click: the browser loads the converter once (about 30 MB). If that fails within 30 seconds, the server takes over.\n- In the browser one file is converted after another; long recordings take longer on slow devices than on the server.\nWhat helps: keep the tab open and in the foreground, click “Cancel” and then “Convert” again, or split very long recordings beforehand. If the connection breaks off, an error message with “Retry” appears.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/stores/audioStore.ts"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/services/serverJob.ts"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/services/WasmAudioService.ts"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.fehler.fehler-download.de",
+      "tool_id": "audiokonverter",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "Download klappt nicht oder die Datei ist weg",
+      "keywords": [
+        "download klappt nicht",
+        "download fehlgeschlagen",
+        "datei weg",
+        "nicht mehr auf dem server",
+        "abgelaufen",
+        "zip download fehlgeschlagen",
+        "liste leer",
+        "nach neuladen",
+        "verschwunden",
+        "6 stunden"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/app",
+      "content": "- „Die Datei liegt nicht mehr auf dem Server …“: Server-Ergebnisse werden nach 6 Stunden gelöscht. Original erneut hinzufügen und neu konvertieren.\n- „ZIP-Download fehlgeschlagen“ / „Download fehlgeschlagen“: meist Verbindung weg oder eine Datei abgelaufen; Dateien einzeln laden oder neu konvertieren.\n- Liste leer nach Neuladen: Die Liste lebt nur im geöffneten Tab. Laden Sie Ergebnisse herunter, bevor Sie den Tab schließen oder neu laden.\n- Kein Speichern-Dialog: In Firefox und Safari landet die Datei direkt im Download-Ordner. Blockiert der Browser mehrere Downloads, erlauben Sie sie für kodinitools.com oder nehmen Sie „ZIP Download“.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/composables/useDownload.ts"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/components/GlobalActions.vue"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "backend/server.js"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.fehler.fehler-download.en",
+      "tool_id": "audiokonverter",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "Download does not work or the file is gone",
+      "keywords": [
+        "download not working",
+        "download failed",
+        "file gone",
+        "no longer on the server",
+        "expired",
+        "zip download failed",
+        "list empty",
+        "after reload",
+        "disappeared",
+        "6 hours"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/app?lang=en",
+      "content": "- “The file is no longer on the server …”: server results are deleted after 6 hours. Add the original again and convert it anew.\n- “ZIP download failed” / “Download failed”: usually the connection dropped or a file expired; download files one by one or convert again.\n- List empty after reloading: the list only lives in the open tab. Download results before closing or reloading the tab.\n- No save dialog: in Firefox and Safari the file goes straight to the downloads folder. If the browser blocks multiple downloads, allow them for kodinitools.com or use “ZIP Download”.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/composables/useDownload.ts"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/components/GlobalActions.vue"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "backend/server.js"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.fehler.fehler-abspielen.de",
+      "tool_id": "audiokonverter",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "Die umgewandelte Datei spielt nicht ab",
+      "keywords": [
+        "spielt nicht ab",
+        "kein ton",
+        "lässt sich nicht öffnen",
+        "player kann nicht",
+        "wma spielt nicht",
+        "aiff",
+        "opus spielt nicht",
+        "32 bit",
+        "auto",
+        "handy spielt nicht",
+        "inkompatibel"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/app",
+      "content": "- In der Player-Leiste stumm oder kein Abspielen: Ihr Browser kann das Format nicht abspielen (häufig WMA, AIFF, teils OPUS). Die Datei ist trotzdem in Ordnung; prüfen Sie sie in einem Programm wie VLC.\n- Älteres Programm oder Gerät öffnet WAV nicht: Bei Qualität 8–10 entsteht 32-Bit-Gleitkomma-WAV. Stellen Sie Stufe 7 (24 Bit) oder 4 (16 Bit) ein und wandeln Sie neu um.\n- Auto, alte Player, Smart-TV: MP3 ist am verträglichsten. OPUS und OGG kennen viele ältere Geräte nicht.\n- iPhone/iTunes: M4A oder MP3 wählen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "backend/codecProfiles.json"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/components/StickyPlayer.vue"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.fehler.fehler-abspielen.en",
+      "tool_id": "audiokonverter",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "The converted file does not play",
+      "keywords": [
+        "does not play",
+        "no sound",
+        "cannot open",
+        "player cannot",
+        "wma does not play",
+        "aiff",
+        "opus does not play",
+        "32 bit",
+        "car",
+        "phone does not play",
+        "incompatible"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/app?lang=en",
+      "content": "- Silent or not playing in the player bar: your browser cannot play the format (often WMA, AIFF, partly OPUS). The file is still fine; check it in a program such as VLC.\n- Older program or device does not open the WAV: quality 8–10 produces 32-bit float WAV. Set level 7 (24-bit) or 4 (16-bit) and convert again.\n- Car, old players, smart TV: MP3 is the most compatible. Many older devices do not know OPUS and OGG.\n- iPhone/iTunes: choose M4A or MP3.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "backend/codecProfiles.json"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/components/StickyPlayer.vue"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.fehler.fehler-teilen.de",
+      "tool_id": "audiokonverter",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "Teilen funktioniert nicht oder der Knopf fehlt",
+      "keywords": [
+        "teilen geht nicht",
+        "teilen fehlt",
+        "teilen hier nicht möglich",
+        "teilen fehlgeschlagen",
+        "kein teilen knopf",
+        "whatsapp geht nicht"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/app",
+      "content": "- Kein „Teilen“-Knopf: Ihr Browser kann keine Dateien teilen (z. B. Firefox am Computer). Laden Sie die Datei herunter und verschicken Sie sie selbst.\n- „Teilen hier nicht möglich“: Der Browser lehnt diese Dateien ab; der Konverter lädt sie stattdessen herunter (mehrere als ZIP).\n- „Dateien sind bereit zum Teilen“: Das Vorbereiten hat zu lange gedauert; klicken Sie auf „Jetzt teilen“.\n- „Teilen fehlgeschlagen“: oft ist eine Server-Datei schon abgelaufen (nach 6 Stunden); neu konvertieren.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/composables/useShare.ts"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.fehler.fehler-teilen.en",
+      "tool_id": "audiokonverter",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "Sharing does not work or the button is missing",
+      "keywords": [
+        "sharing not working",
+        "share missing",
+        "sharing not available here",
+        "sharing failed",
+        "no share button",
+        "whatsapp not working"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/app?lang=en",
+      "content": "- No “Share” button: your browser cannot share files (e.g. Firefox on desktop). Download the file and send it yourself.\n- “Sharing not available here”: the browser rejects these files; the converter downloads them instead (several as a ZIP).\n- “Files are ready to share”: preparing took too long; click “Share now”.\n- “Sharing failed”: often a server file has already expired (after 6 hours); convert again.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/composables/useShare.ts"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.anleitung.wav-in-mp3.de",
+      "tool_id": "audiokonverter",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Anleitung: WAV in MP3 umwandeln (auch viele Dateien)",
+      "keywords": [
+        "wav in mp3",
+        "wav zu mp3",
+        "mp3 erstellen",
+        "schritt für schritt",
+        "anleitung",
+        "flac in mp3",
+        "m4a in mp3",
+        "ogg in mp3",
+        "kleiner machen"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/app",
+      "content": "1. Audio-Konverter öffnen („Audio konvertieren →“).\n2. WAV-Dateien mit „Dateien wählen“ oder „Ordner wählen“ hinzufügen oder hineinziehen.\n3. „Format“: MP3. „Qualität“: Stufe 5 (192 kbps) für gute, Stufe 8 (320 kbps) für sehr gute Qualität; für Sprache reicht Stufe 3 (128 kbps).\n4. „Konvertieren“ klicken und warten, bis alle Zeilen „Fertig“ zeigen.\n5. Mit dem Download-Pfeil einzeln, mit „Alle laden“ oder mit „ZIP Download“ gesammelt speichern.\nGleich geht es mit FLAC, M4A oder OGG als Ausgangsformat. Eine WAV wird als MP3 bei 192 kbps etwa siebenmal kleiner.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/components/ConversionSettings.vue"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/components/GlobalActions.vue"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.anleitung.wav-in-mp3.en",
+      "tool_id": "audiokonverter",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Guide: convert WAV to MP3 (also many files)",
+      "keywords": [
+        "wav to mp3",
+        "make mp3",
+        "step by step",
+        "guide",
+        "flac to mp3",
+        "m4a to mp3",
+        "ogg to mp3",
+        "make smaller"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/app?lang=en",
+      "content": "1. Open the Audio Converter (“Convert audio →”).\n2. Add WAV files with “Choose files” or “Choose folder”, or drag them in.\n3. “Format”: MP3. “Quality”: level 5 (192 kbps) for good, level 8 (320 kbps) for very good quality; for speech level 3 (128 kbps) is enough.\n4. Click “Convert” and wait until all rows show “Done”.\n5. Save with the download arrow one by one, with “Download All” or bundled with “ZIP Download”.\nIt works the same with FLAC, M4A or OGG as the source format. A WAV becomes roughly seven times smaller as MP3 at 192 kbps.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/components/ConversionSettings.vue"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/components/GlobalActions.vue"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.anleitung.sprachaufnahme.de",
+      "tool_id": "audiokonverter",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Anleitung: Sprachaufnahme, Podcast oder Sprachnachricht verkleinern",
+      "keywords": [
+        "sprachaufnahme",
+        "podcast",
+        "sprachnachricht",
+        "sprachmemo",
+        "diktat",
+        "interview",
+        "hörbuch",
+        "kleiner",
+        "verkleinern",
+        "e-mail anhang",
+        "webm aufnahme"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/app",
+      "content": "1. Aufnahme hinzufügen (auch WebM-Aufnahmen aus dem Browser oder M4A vom Handy).\n2. Für größte Verträglichkeit „Format“ MP3 und Qualität Stufe 2–3 (96–128 kbps). Für möglichst kleine Dateien OPUS mit Stufe 2–4 (48–96 kbps); OPUS klingt bei Sprache schon so sehr gut, spielt aber nicht auf jedem älteren Gerät.\n3. „Konvertieren“, kurz in der Player-Leiste gegenhören, dann herunterladen oder „Teilen“.\nTipp: Mono-Aufnahmen bleiben Mono. Höhere Stufen bringen bei Sprache kaum hörbaren Gewinn, nur größere Dateien.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "backend/codecProfiles.json"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/components/ConversionSettings.vue"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.anleitung.sprachaufnahme.en",
+      "tool_id": "audiokonverter",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Guide: shrink a voice recording, podcast or voice message",
+      "keywords": [
+        "voice recording",
+        "podcast",
+        "voice message",
+        "voice memo",
+        "dictation",
+        "interview",
+        "audiobook",
+        "smaller",
+        "shrink",
+        "email attachment",
+        "webm recording"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/app?lang=en",
+      "content": "1. Add the recording (also WebM recordings from the browser or M4A from a phone).\n2. For the widest compatibility, “Format” MP3 and quality level 2–3 (96–128 kbps). For the smallest files, OPUS at level 2–4 (48–96 kbps); OPUS already sounds very good for speech this way, but does not play on every older device.\n3. “Convert”, listen briefly in the player bar, then download or “Share”.\nTip: mono recordings stay mono. Higher levels bring hardly any audible gain for speech, only larger files.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "backend/codecProfiles.json"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/components/ConversionSettings.vue"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.anleitung.verlustfrei-archivieren.de",
+      "tool_id": "audiokonverter",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Anleitung: Musik verlustfrei als FLAC archivieren",
+      "keywords": [
+        "flac",
+        "archivieren",
+        "verlustfrei",
+        "wav in flac",
+        "aiff in flac",
+        "cd",
+        "sammlung",
+        "platz sparen",
+        "lossless",
+        "backup"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/app",
+      "content": "1. WAV- oder AIFF-Dateien hinzufügen, am einfachsten mit „Ordner wählen“.\n2. „Format“: FLAC. Die Qualitätsstufe ändert nur die Kompression („Lossless (Level …)“), nicht den Klang; Stufe 10 (Level 8) macht die Dateien am kleinsten, braucht aber etwas länger.\n3. „Konvertieren“, danach „ZIP Download“.\nFLAC spart gegenüber WAV meist rund die Hälfte des Platzes bei identischem Klang. Titel und Interpret werden übernommen. Für Apple-Geräte ohne FLAC-Unterstützung eignet sich AIFF oder M4A.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "backend/codecProfiles.json"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/components/ConversionSettings.vue"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.anleitung.verlustfrei-archivieren.en",
+      "tool_id": "audiokonverter",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Guide: archive music losslessly as FLAC",
+      "keywords": [
+        "flac",
+        "archive",
+        "lossless",
+        "wav to flac",
+        "aiff to flac",
+        "cd",
+        "collection",
+        "save space",
+        "backup"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/app?lang=en",
+      "content": "1. Add WAV or AIFF files, easiest with “Choose folder”.\n2. “Format”: FLAC. The quality level only changes the compression (“Lossless (Level …)”), not the sound; level 10 (Level 8) makes the smallest files but needs a little more time.\n3. “Convert”, then “ZIP Download”.\nCompared with WAV, FLAC usually saves about half the space with identical sound. Title and artist are carried over. For Apple devices without FLAC support, AIFF or M4A are suitable.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "backend/codecProfiles.json"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/components/ConversionSettings.vue"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.anleitung.fuer-apple.de",
+      "tool_id": "audiokonverter",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Anleitung: Audio für iPhone, iTunes oder Apple Music umwandeln",
+      "keywords": [
+        "iphone",
+        "itunes",
+        "apple music",
+        "m4a",
+        "aac",
+        "ipad",
+        "mac",
+        "apple",
+        "klingelton",
+        "ios"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/app",
+      "content": "1. Dateien hinzufügen.\n2. „Format“: M4A (AAC im Apple-Container, ideal für iTunes und iOS). Qualität Stufe 5–7 (192–256 kbps) reicht für Musik.\n3. „Konvertieren“, herunterladen oder auf dem iPhone direkt mit „Teilen“ weitergeben.\nHinweise: Reines „AAC“ (.aac) spielt ebenfalls, speichert aber keine Titel- und Interpretenangaben; nehmen Sie daher besser M4A. Für verlustfreie Qualität am Mac eignet sich AIFF. Ein Cover-Bild wird bei M4A nicht übernommen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "backend/codecProfiles.json"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/components/ConversionSettings.vue"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    },
+    {
+      "id": "audiokonverter.anleitung.fuer-apple.en",
+      "tool_id": "audiokonverter",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Guide: convert audio for iPhone, iTunes or Apple Music",
+      "keywords": [
+        "iphone",
+        "itunes",
+        "apple music",
+        "m4a",
+        "aac",
+        "ipad",
+        "mac",
+        "apple",
+        "ringtone",
+        "ios"
+      ],
+      "public_url": "https://kodinitools.com/audiokonverter/app?lang=en",
+      "content": "1. Add the files.\n2. “Format”: M4A (AAC in an Apple container, ideal for iTunes and iOS). Quality level 5–7 (192–256 kbps) is enough for music.\n3. “Convert”, download, or on the iPhone pass it on directly with “Share”.\nNotes: plain “AAC” (.aac) also plays but stores no title and artist tags, so M4A is the better choice. For lossless quality on a Mac, AIFF is suitable. A cover image is not carried over to M4A.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "backend/codecProfiles.json"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/components/ConversionSettings.vue"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "0fa0aa19da",
+          "path": "src/locales/de.ts"
+        }
+      ]
+    }
+  ]
+}
