@@ -165,5 +165,7 @@ describe('Testfragen gegen die echte Wissensbasis', () => {
     } finally {
       index.close();
     }
-  });
+    // Läuft über die ganze Wissensbasis und wächst mit jedem Tool: auf CI-Runnern
+    // dauerte er schon knapp 6 s, die 5-s-Vorgabe von Vitest ist dafür zu knapp.
+  }, 30_000);
 });
