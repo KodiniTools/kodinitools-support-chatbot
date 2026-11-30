@@ -18,24 +18,43 @@
         "preset"
       ],
       "public_url": "https://kodinitools.com/alarmtool/app/",
-      "content": "1. Öffnen Sie das Alarmtool und wählen Sie ein Alarm-Preset; mit „Abspielen“ hören Sie es an. Klang, Wellenform und Filter können Sie anpassen.\n2. Starten Sie den Alarm, wählen Sie unter „Dauer:“ 30 Sekunden bis 5 Minuten und bei Bedarf unter „Umwandeln in:“ MP3 oder WAV.\n3. Klicken Sie auf „Aufnahme starten“. Nach der gewählten Dauer erscheint „Download“.\nTastenkürzel: Leertaste startet und pausiert, Esc stoppt, M schaltet stumm, L wiederholt.",
+      "content": "1. Öffnen Sie das Alarmtool und wählen Sie im Reiter „Presets“ einen Alarmton; „Abspielen“ startet ihn in der Player-Leiste. Klang, Wellenform und Filter können Sie in den Reitern „Oszillatoren“ und „Filter“ anpassen.\n2. Lassen Sie den Alarm laufen und wählen Sie im Reiter „Aufnahme“ unter „Dauer:“ 30 Sekunden bis 5 Minuten, dazu „Format:“ und „Kanäle“.\n3. Klicken Sie auf „Aufnahme starten“. Nach der gewählten Dauer oder mit „Aufnahme beenden“ stoppt der Alarm und es erscheinen „Download“ und „Umwandeln in:“ MP3 oder WAV. Original und umgewandelte Datei können Sie nacheinander herunterladen.\nTastenkürzel: Leertaste startet und pausiert, Esc stoppt, M schaltet stumm.",
       "facts": [],
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
-          "path": "src/i18n/de.ts",
-          "lines": "145-171"
+          "commit": "21c7ef8581",
+          "path": "src/components/RecorderControl.vue"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "21c7ef8581",
+          "path": "src/components/recorder/RecordingConvert.vue"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "21c7ef8581",
+          "path": "src/composables/useRecorder.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "21c7ef8581",
+          "path": "src/composables/usePlayer.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "21c7ef8581",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "21c7ef8581",
           "path": "src/i18n/en.ts"
         }
       ],
       "approved": {
-        "hash": "4fd414107935e3350b57bb13f4dbd4af3111afe8da3d2d1e0501502e0282d1ef",
-        "date": "2026-11-28",
+        "hash": "7d9c86508a26d1c40dfb591c6519848df1df6288aec0c8966c7ec5876d66617f",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
@@ -56,24 +75,43 @@
         "preset"
       ],
       "public_url": "https://kodinitools.com/alarmtool/app/?lang=en",
-      "content": "1. Open the Alarm Tool and pick an alarm preset; “Play” lets you listen to it. You can adjust sound, waveform and filter.\n2. Start the alarm, choose a duration from 30 seconds to 5 minutes and, if you like, MP3 or WAV under “Convert to:”.\n3. Click “Start Recording”. After the chosen duration, “Download” appears.\nShortcuts: Space starts and pauses, Esc stops, M mutes, L loops.",
+      "content": "1. Open the Alarm Tool and pick an alarm sound in the “Presets” tab; “Play” starts it in the player bar. You can adjust sound, waveform and filter in the “Oscillators” and “Filter” tabs.\n2. Keep the alarm playing and, in the “Recording” tab, choose 30 seconds to 5 minutes under “Duration:”, plus “Format:” and “Channels”.\n3. Click “Start Recording”. After the chosen duration or with “Stop Recording” the alarm stops and “Download” and “Convert to:” MP3 or WAV appear. You can download the original and the converted file one after the other.\nShortcuts: Space starts and pauses, Esc stops, M mutes.",
       "facts": [],
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
-          "path": "src/i18n/de.ts",
-          "lines": "145-171"
+          "commit": "21c7ef8581",
+          "path": "src/components/RecorderControl.vue"
         },
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "21c7ef8581",
+          "path": "src/components/recorder/RecordingConvert.vue"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "21c7ef8581",
+          "path": "src/composables/useRecorder.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "21c7ef8581",
+          "path": "src/composables/usePlayer.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "21c7ef8581",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "21c7ef8581",
           "path": "src/i18n/en.ts"
         }
       ],
       "approved": {
-        "hash": "19f7c5af7f93eabc252a369395456896f81212de02fd60ab52081cf6f244eba8",
-        "date": "2026-11-28",
+        "hash": "a3799769bb5ae887d19f563097db488b2f22a0811dea31dac852b89443fbbc8d",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },

@@ -983,7 +983,10 @@
         "link ändern",
         "formatierung entfernen",
         "strg+b",
-        "strg+k"
+        "strg+k",
+        "füge",
+        "link ein",
+        "füge einen link ein"
       ],
       "public_url": "https://kodinitools.com/texteditor/app",
       "content": "Markieren Sie zuerst den Text und klicken Sie dann unter „Stil“ in der Format-Leiste auf Fett (Strg+B), Kursiv (Strg+I), Unterstrichen (Strg+U), Durchgestrichen (Strg+Shift+X) oder Hervorheben (Strg+Shift+H).\n- Textfarbe: unter „Farbe“ eine der acht Schnellfarben oder den Farbwähler „Eigene Textfarbe wählen“. Mit Markierung wird nur der markierte Text eingefärbt, ohne Markierung der ganze Text. „Automatisch (Design)“ nimmt die eigene Farbe wieder weg.\n- Link: Text markieren, „Link“ oder Strg+K, Adresse eingeben, „Übernehmen“. Steht der Cursor in einem Link, öffnet „Link“ das Feld erneut; dort ändern Sie die Adresse oder löschen den Link mit „Entfernen“. Ohne Markierung erscheint „Bitte zuerst Text markieren, um einen Link zu setzen“.\n- Formatierung entfernen: Strg+\\ für den markierten Text.",
@@ -1011,8 +1014,8 @@
         }
       ],
       "approved": {
-        "hash": "77ffb9cc347fce9809f3a22eb99822fe26147cf85f5b0d4da2abd7446e279419",
-        "date": "2026-11-29",
+        "hash": "3da1863eadaf3bb79f2e83f070921f74917b25571a4ccc11a0c461184735d5bf",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
