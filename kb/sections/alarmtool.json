@@ -6,7 +6,7 @@
       "tool_id": "alarmtool",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Einen Alarmton erstellen und als Datei speichern",
       "keywords": [
         "alarm",
@@ -51,14 +51,19 @@
           "commit": "21c7ef8581",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "7d9c86508a26d1c40dfb591c6519848df1df6288aec0c8966c7ec5876d66617f",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
     },
     {
       "id": "alarmtool.bedienung.aufnehmen.en",
       "tool_id": "alarmtool",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Create an alarm sound and save it as a file",
       "keywords": [
         "alarm",
@@ -103,7 +108,12 @@
           "commit": "21c7ef8581",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "a3799769bb5ae887d19f563097db488b2f22a0811dea31dac852b89443fbbc8d",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
     },
     {
       "id": "alarmtool.technik.verarbeitung.de",

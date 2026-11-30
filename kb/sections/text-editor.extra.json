@@ -964,7 +964,7 @@
       "tool_id": "text-editor",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Fett, kursiv, Textfarbe, Hervorheben und Links im Texteditor",
       "keywords": [
         "fett",
@@ -1012,7 +1012,12 @@
           "commit": "2f35722ea3",
           "path": "src/i18n/messages.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "3da1863eadaf3bb79f2e83f070921f74917b25571a4ccc11a0c461184735d5bf",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
     },
     {
       "id": "text-editor.bedienung.auszeichnung-farbe-link.en",
