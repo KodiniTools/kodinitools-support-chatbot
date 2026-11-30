@@ -117,12 +117,12 @@
         "verständlich"
       ],
       "public_url": "https://kodinitools.com/blog/audio-normalisieren/",
-      "content": "Audio Normalizer öffnen\nBesuchen Sie kodinitools.com/audionormalisierer und klicken Sie auf „Jetzt starten“.\nAudiodateien laden\nMP3, WAV, FLAC, OGG oder M4A über „Dateien auswählen“, „Ordner auswählen“ oder per Ziehen. Die Dateien bleiben in Ihrem Browser, nichts wird hochgeladen.\nZielwert wählen\nUnter „Plattform-Presets“ zum Beispiel Podcast (-16 LUFS), Spotify, YouTube oder TikTok (-14 LUFS); für den Rundfunk „EBU R128 (-23 LUFS)“. Ein Klick wendet den Wert auf alle markierten Dateien an.\nErgebnis prüfen\nMit dem Player Original und bearbeitete Fassung vergleichen und mit „Alle analysieren“ LUFS und True Peak kontrollieren.\nSpeichern\nJede Datei einzeln über „Exportieren“ oder alle bearbeiteten mit „Bearbeitete exportieren (ZIP)“, als WAV, MP3 (320 kbps) oder WebM/Opus.",
+      "content": "Audio Normalizer öffnen\nBesuchen Sie kodinitools.com/audionormalisierer\nAudiodateien laden\nMP3, WAV, FLAC, OGG oder M4A über „Dateien auswählen“, „Ordner auswählen“ oder per Ziehen. Die Dateien bleiben in Ihrem Browser, nichts wird hochgeladen.\nZielwert (LUFS) wählen\nUnter „Plattform-Presets“ – Podcast: -16 LUFS · Musik / YouTube / TikTok: -14 LUFS · Rundfunk: -23 LUFS („EBU R128“). Ein Klick wendet den Wert auf alle markierten Dateien an.\nErgebnis prüfen\nIhr Browser misst die Lautheit und passt sie auf den Zielwert an. Mit dem Player vergleichen Sie Original und bearbeitete Fassung, „Alle analysieren“ zeigt LUFS und True Peak.\nSpeichern\nJede Datei einzeln über „Exportieren“ oder alle bearbeiteten mit „Bearbeitete exportieren (ZIP)“ – als WAV, MP3 (320 kbps) oder WebM/Opus.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "7acd892b46",
+          "commit": "b01260b426",
           "path": "src/content/blog/de/audio-normalisieren.html"
         }
       ]
@@ -165,7 +165,7 @@
       "tool_id": "audio-normalizer",
       "lang": "de",
       "topic": "anleitung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Audio Lautstärke normalisieren: LUFS & dBFS verständlich erklärt: Häufige Fehler beim Normalisieren",
       "keywords": [
         "häufige",
@@ -178,15 +178,20 @@
         "dbfs"
       ],
       "public_url": "https://kodinitools.com/blog/audio-normalisieren/",
-      "content": "Fehler 1: Nur Peak-Normalisierung verwenden\nPeak zeigt an, wie laut der lauteste Moment ist – nicht wie laut die Datei wahrgenommen wird. Zwei Dateien mit identischen Peak-Werten können komplett unterschiedlich laut klingen. Verwenden Sie für konsistente Ergebnisse LUFS, im Audio-Normalizer über die Plattform-Presets.\nFehler 2: Mehrfach normalisieren\nJede Normalisierung von MP3-Dateien kann Qualität kosten, weil MP3 beim Speichern erneut komprimiert wird. Besser: Ausgangsmaterial als WAV behalten, normalisieren, dann ins Zielformat exportieren.\nFehler 3: Komprimierung übersehen\nNormalisierung ändert die Lautheit gleichmäßig. Für gleichmäßigere Dynamik, etwa bei Podcasts mit unterschiedlich lautem Sprechen, hilft zusätzlich ein Kompressor. Im Audio-Normalizer gilt dabei: Presets und EBU R128 starten immer vom Original und verwerfen eine vorherige Kompression. Wenden Sie deshalb zuerst das Preset an, danach „Dynamikkompression“, und heben Sie den Pegel anschließend mit „dB anwenden“ wieder an.",
+      "content": "Fehler 1: Nur Peak-Normalisierung verwenden\nPeak zeigt an, wie laut der lauteste Moment ist – nicht wie laut die Datei wahrgenommen wird. Zwei Dateien mit identischen Peak-Werten können komplett unterschiedlich laut klingen. Verwenden Sie immer LUFS für konsistente Ergebnisse.\nFehler 2: Mehrfach normalisieren\nJede Normalisierung von MP3-Dateien kann Qualität kosten, weil MP3 beim Speichern erneut komprimiert wird. Besser: Ausgangsmaterial als WAV behalten, normalisieren, dann ins Zielformat exportieren.\nFehler 3: Komprimierung übersehen\nNormalisierung ändert die Lautheit gleichmässig. Für konsistente Dynamik – z.B. bei Podcasts mit unterschiedlich lautem Sprechen – braucht man zusätzlich einen Kompressor. Erst komprimieren, dann normalisieren.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "7acd892b46",
+          "commit": "252ea346bf",
           "path": "src/content/blog/de/audio-normalisieren.html"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "a088da25b09ae2cebb1b80db1a1601e7bc905b944ed5df462d317023440b7897",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "audio-normalizer.anleitung.blog-audio-normalisieren-7.de",
@@ -206,12 +211,12 @@
         "lufs"
       ],
       "public_url": "https://kodinitools.com/blog/audio-normalisieren/",
-      "content": "Für Apple Podcasts, Spotify Podcasts und alle anderen Plattformen empfehlen wir im Audio-Normalizer diese Reihenfolge:\n- Preset „Podcast“ anwenden (-16 LUFS, Spitzen höchstens -1 dBTP)\n- Bei hörbarem Grundrauschen „Rauschunterdrückung“\n- Bei Bedarf „Dynamikkompression“ (feste Einstellung: Schwelle -24 dB, Verhältnis 12:1) und danach mit „dB anwenden“ wieder anheben\n- Mit „Alle analysieren“ den LUFS-Wert prüfen\n- Als MP3 (320 kbps) oder WAV exportieren\nDas Preset kommt zuerst, weil es immer vom Original startet und spätere Schritte sonst verwerfen würde. Eine kleinere MP3-Bitrate wie 128 kbps erstellen Sie anschließend mit dem MP3-Konverter.",
+      "content": "Für Apple Podcasts, Spotify Podcasts und alle anderen Plattformen empfehlen wir folgende Reihenfolge:\n- Rauschen entfernen (Noise Reduction)\n- Dynamik glätten („Dynamikkompression“, feste Einstellung: Schwelle -24 dB, Verhältnis 12:1)\n- Auf -16 LUFS normalisieren\n- Als MP3 (320 kbps) oder WAV exportieren; eine kleinere Bitrate wie 128 kbps erstellen Sie anschliessend mit dem MP3-Konverter",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "7acd892b46",
+          "commit": "b01260b426",
           "path": "src/content/blog/de/audio-normalisieren.html"
         }
       ]
@@ -326,12 +331,12 @@
         "explained"
       ],
       "public_url": "https://kodinitools.com/en/blog/normalize-audio-online/",
-      "content": "Open the Audio Normalizer\nVisit kodinitools.com/audionormalisierer and click “Get Started”.\nLoad your audio files\nMP3, WAV, FLAC, OGG or M4A via “Select Files”, “Select Folder” or by dragging. The files stay in your browser; nothing is uploaded.\nChoose the target\nUnder “Platform Presets”, for example Podcast (-16 LUFS), Spotify, YouTube or TikTok (-14 LUFS); for broadcasting “EBU R128 (-23 LUFS)”. One click applies the value to all selected files.\nCheck the result\nCompare original and processed version with the player and check LUFS and true peak with “Analyze All”.\nSave\nEach file individually via “Export”, or all processed ones with “Export Processed (ZIP)”, as WAV, MP3 (320 kbps) or WebM/Opus.",
+      "content": "Open the Audio Normalizer\nVisit kodinitools.com/audionormalisierer\nLoad your audio files\nMP3, WAV, FLAC, OGG or M4A via “Select Files”, “Select Folder” or by dragging. The files stay in your browser; nothing is uploaded.\nChoose the target level (LUFS)\nUnder “Platform Presets” — Podcast: -16 LUFS · Music / YouTube / TikTok: -14 LUFS · Broadcasting: -23 LUFS (“EBU R128”). One click applies the value to all selected files.\nCheck the result\nYour browser measures the loudness and adjusts it to the target level. Compare original and processed version with the player; “Analyze All” shows LUFS and true peak.\nSave\nEach file individually via “Export”, or all processed ones with “Export Processed (ZIP)” — as WAV, MP3 (320 kbps) or WebM/Opus.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "7acd892b46",
+          "commit": "b01260b426",
           "path": "src/content/blog/en/normalize-audio-online.html"
         }
       ]
@@ -374,7 +379,7 @@
       "tool_id": "audio-normalizer",
       "lang": "en",
       "topic": "anleitung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "How to Normalize Audio: LUFS & dBFS Explained: Common Normalization Mistakes",
       "keywords": [
         "common",
@@ -387,15 +392,20 @@
         "explained"
       ],
       "public_url": "https://kodinitools.com/en/blog/normalize-audio-online/",
-      "content": "Mistake 1: Using only peak normalization\nPeak shows how loud the loudest moment is — not how loud the file is perceived. Two files with identical peak values can sound completely different in loudness. Use LUFS for consistent results; in the Audio Normalizer via the platform presets.\nMistake 2: Normalizing multiple times\nEach normalization of MP3 files can cost quality because MP3 recompresses on saving. Better approach: keep the source material as WAV, normalize it, then export to the target format.\nMistake 3: Ignoring compression\nNormalization changes loudness uniformly. For more even dynamics, e.g. in podcasts with varying speaking volumes, a compressor helps as well. In the Audio Normalizer note: presets and EBU R128 always start from the original and discard a previous compression. So apply the preset first, then “Dynamic Compression”, and afterwards raise the level again with “Apply dB”.",
+      "content": "Mistake 1: Using only peak normalization\nPeak shows how loud the loudest moment is — not how loud the file is perceived . Two files with identical peak values can sound completely different in loudness. Always use LUFS for consistent results.\nMistake 2: Normalizing multiple times\nEach normalization of MP3 files can cost quality because MP3 recompresses on saving. Better approach: keep the source material as WAV, normalize it, then export to the target format.\nMistake 3: Ignoring compression\nNormalization changes loudness uniformly. For consistent dynamics — e.g. in podcasts with varying speaking volumes — you additionally need a compressor. Compress first, then normalize.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "7acd892b46",
+          "commit": "252ea346bf",
           "path": "src/content/blog/en/normalize-audio-online.html"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "f0f8ba7c44f0f4cab1f6f1f5a45797230d67d71c635e0329fa3f8a3776ec94ff",
+        "date": "2026-11-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "audio-normalizer.anleitung.blog-audio-normalisieren-7.en",
@@ -415,12 +425,12 @@
         "dbfs"
       ],
       "public_url": "https://kodinitools.com/en/blog/normalize-audio-online/",
-      "content": "For Apple Podcasts, Spotify Podcasts and all other platforms we recommend this order in the Audio Normalizer:\n- Apply the “Podcast” preset (-16 LUFS, peaks at most -1 dBTP)\n- If there is audible background noise, “Noise Reduction”\n- If needed, “Dynamic Compression” (fixed setting: threshold -24 dB, ratio 12:1) and then raise the level again with “Apply dB”\n- Check the LUFS value with “Analyze All”\n- Export as MP3 (320 kbps) or WAV\nThe preset comes first because it always starts from the original and would otherwise discard later steps. Create a lower MP3 bitrate such as 128 kbps afterwards with the MP3 Converter.",
+      "content": "For Apple Podcasts, Spotify Podcasts, and all other platforms, we recommend this workflow:\n- Remove noise (noise reduction)\n- Smooth dynamics (“Dynamic Compression”, fixed setting: threshold -24 dB, ratio 12:1)\n- Normalize to -16 LUFS\n- Export as MP3 (320 kbps) or WAV; create a lower bitrate such as 128 kbps afterwards with the MP3 Converter",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "7acd892b46",
+          "commit": "b01260b426",
           "path": "src/content/blog/en/normalize-audio-online.html"
         }
       ]
@@ -516,19 +526,20 @@
       "lang": "de",
       "topic": "faq",
       "status": "entwurf",
-      "title": "Wie funktioniert die Stille-Erkennung?",
+      "title": "Kann der Audio Normalizer Stille entfernen?",
       "keywords": [
-        "funktioniert",
+        "audio",
+        "normalizer",
         "stille",
-        "erkennung"
+        "entfernen"
       ],
       "public_url": "https://kodinitools.com/audionormalisierer/",
-      "content": "Eine Stille-Erkennung gibt es im Audio-Normalizer derzeit nicht; Anfang und Ende werden nicht gekürzt, die Länge der Datei bleibt gleich. Zum Entfernen von Stille nutzen Sie zuerst den Audio-Schneider von KodiniTools und geben die Datei von dort an den Normalizer weiter. Pausen innerhalb der Datei berücksichtigt der Normalizer beim Messen: RMS und dB messen nur die lautere Hälfte, LUFS blendet sehr leise Abschnitte aus.",
+      "content": "Nein. Der Audio Normalizer passt nur die Lautstärke an, die Länge der Datei bleibt gleich. Um Stille am Anfang oder Ende zu entfernen, nutzen Sie zuerst den Audio-Schneider von KodiniTools.",
       "facts": [],
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         }
       ]
@@ -538,7 +549,7 @@
       "tool_id": "audio-normalizer",
       "lang": "de",
       "topic": "faq",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Kann ich mehrere Dateien gleichzeitig verarbeiten?",
       "keywords": [
         "mehrere",
@@ -547,20 +558,15 @@
         "verarbeiten"
       ],
       "public_url": "https://kodinitools.com/audionormalisierer/",
-      "content": "Ja! Der Audio Normalizer unterstützt Batch-Verarbeitung. Sie können mehrere Audio-Dateien gleichzeitig hochladen und verarbeiten lassen.",
+      "content": "Ja! Der Audio Normalizer unterstützt Batch-Verarbeitung. Sie können mehrere Audio-Dateien gleichzeitig laden und verarbeiten lassen.",
       "facts": [],
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         }
-      ],
-      "approved": {
-        "hash": "950a1719c26f2b0a41351566d8b381ec0854bfe5027925ebacb07700949d0558",
-        "date": "2026-11-28",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "audio-normalizer.faq.faq6-q.de",
@@ -680,19 +686,20 @@
       "lang": "en",
       "topic": "faq",
       "status": "entwurf",
-      "title": "How does silence detection work?",
+      "title": "Can the Audio Normalizer remove silence?",
       "keywords": [
-        "silence",
-        "detection",
-        "work"
+        "audio",
+        "normalizer",
+        "remove",
+        "silence"
       ],
       "public_url": "https://kodinitools.com/audionormalisierer/?lang=en",
-      "content": "The Audio Normalizer currently has no silence detection; the start and end are not trimmed and the file length stays the same. To remove silence, use the KodiniTools Audio Cutter first and pass the file from there to the Normalizer. The Normalizer takes pauses within the file into account when measuring: RMS and dB measure only the louder half, LUFS ignores very quiet sections.",
+      "content": "No. The Audio Normalizer only adjusts the volume; the length of the file stays the same. To remove silence at the start or end, use the KodiniTools Audio Cutter first.",
       "facts": [],
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -702,7 +709,7 @@
       "tool_id": "audio-normalizer",
       "lang": "en",
       "topic": "faq",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Can I process multiple files at once?",
       "keywords": [
         "process",
@@ -711,20 +718,15 @@
         "once"
       ],
       "public_url": "https://kodinitools.com/audionormalisierer/?lang=en",
-      "content": "Yes! Audio Normalizer supports batch processing. You can upload and process multiple audio files simultaneously.",
+      "content": "Yes! Audio Normalizer supports batch processing. You can load and process multiple audio files simultaneously.",
       "facts": [],
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
-      ],
-      "approved": {
-        "hash": "20fb0fd1702476d621efac9ef6af9c64ea728139c3f432d880483b5906d9499d",
-        "date": "2026-11-28",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "audio-normalizer.faq.faq6-q.en",

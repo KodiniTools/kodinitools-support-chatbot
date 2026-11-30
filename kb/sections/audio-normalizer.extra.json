@@ -29,28 +29,28 @@
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/views/AudioApp.vue"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/router/index.ts",
           "lines": "8-34"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/HeaderControls.vue"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -84,28 +84,28 @@
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/views/AudioApp.vue"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/router/index.ts",
           "lines": "8-34"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/HeaderControls.vue"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -134,34 +134,34 @@
         "unterordner"
       ],
       "public_url": "https://kodinitools.com/audionormalisierer/app",
-      "content": "Sie haben vier Wege:\n- „Dateien auswählen“ öffnet die Dateiauswahl, mehrere Dateien sind möglich.\n- „Ordner auswählen“ übernimmt alle Audiodateien eines Ordners.\n- Ziehen Sie Dateien oder ganze Ordner auf das Feld „Dateien oder Ordner hier ablegen“; Unterordner werden mit eingelesen.\n- Mit Strg+V fügen Sie Audiodateien aus der Zwischenablage ein.\nDie Dateien erscheinen in der Playliste und sind dort sofort markiert, damit die nächste Bearbeitung für sie gilt. Die Meldung „… Datei(en) erfolgreich hochgeladen“ bestätigt das Laden. Trotz des Wortes „hochgeladen“ bleiben die Dateien in Ihrem Browser; nichts wird an einen Server gesendet. Weitere Dateien werden an die Liste angehängt, bereits geladene bleiben erhalten.",
+      "content": "Sie haben vier Wege:\n- „Dateien auswählen“ öffnet die Dateiauswahl, mehrere Dateien sind möglich.\n- „Ordner auswählen“ übernimmt alle Audiodateien eines Ordners.\n- Ziehen Sie Dateien oder ganze Ordner auf das Feld „Dateien oder Ordner hier ablegen“; Unterordner werden mit eingelesen.\n- Mit Strg+V fügen Sie Audiodateien aus der Zwischenablage ein.\nDie Dateien erscheinen in der Playliste und sind dort sofort markiert, damit die nächste Bearbeitung für sie gilt. Die Meldung „… Datei(en) geladen“ bestätigt das Laden. Die Dateien bleiben in Ihrem Browser; nichts wird an einen Server gesendet. Ist eine Datei kein Audio, meldet das Tool „… ist keine gültige Audiodatei“, auch beim Ziehen und Einfügen. Weitere Dateien werden an die Liste angehängt, bereits geladene bleiben erhalten.",
       "facts": [],
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/AppDropZone.vue"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/composables/useFileDrop.ts",
-          "lines": "9-78"
+          "lines": "8-77"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/stores/audioStore.ts",
-          "lines": "563-610"
+          "lines": "546-593"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -190,34 +190,34 @@
         "subfolder"
       ],
       "public_url": "https://kodinitools.com/audionormalisierer/app?lang=en",
-      "content": "You have four ways:\n- “Select Files” opens the file picker; several files are possible.\n- “Select Folder” takes all audio files of a folder.\n- Drag files or whole folders onto the field “Drop files or folders here”; subfolders are read as well.\n- Ctrl+V pastes audio files from the clipboard.\nThe files appear in the playlist and are selected right away, so the next edit applies to them. The message “… file(s) uploaded successfully” confirms loading. Despite the word “uploaded”, the files stay in your browser; nothing is sent to a server. New files are appended to the list; files already loaded stay.",
+      "content": "You have four ways:\n- “Select Files” opens the file picker; several files are possible.\n- “Select Folder” takes all audio files of a folder.\n- Drag files or whole folders onto the field “Drop files or folders here”; subfolders are read as well.\n- Ctrl+V pastes audio files from the clipboard.\nThe files appear in the playlist and are selected right away, so the next edit applies to them. The message “… file(s) loaded” confirms loading. The files stay in your browser; nothing is sent to a server. If a file is not audio, the tool reports “… is not a valid audio file”, also when dragging and pasting. New files are appended to the list; files already loaded stay.",
       "facts": [],
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/AppDropZone.vue"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/composables/useFileDrop.ts",
-          "lines": "9-78"
+          "lines": "8-77"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/stores/audioStore.ts",
-          "lines": "563-610"
+          "lines": "546-593"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -255,29 +255,29 @@
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/utils/audioUtils.ts",
-          "lines": "152-153"
+          "lines": "165-166"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/stores/audioStore.ts",
-          "lines": "525-535"
+          "lines": "526-536"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/AppDropZone.vue"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -315,29 +315,29 @@
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/utils/audioUtils.ts",
-          "lines": "152-153"
+          "lines": "165-166"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/stores/audioStore.ts",
-          "lines": "525-535"
+          "lines": "526-536"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/AppDropZone.vue"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -369,28 +369,28 @@
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/PlaylistPanel.vue"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/stores/audioStore.ts",
-          "lines": "72-96, 700-706"
+          "lines": "77-101, 679-685"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/AudioFileItem.vue"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -422,28 +422,28 @@
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/PlaylistPanel.vue"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/stores/audioStore.ts",
-          "lines": "72-96, 700-706"
+          "lines": "77-101, 679-685"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/AudioFileItem.vue"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -475,39 +475,39 @@
         "rms oder lufs nehmen"
       ],
       "public_url": "https://kodinitools.com/audionormalisierer/app",
-      "content": "Der Audio-Normalizer bietet vier Wege, die alle nur für markierte Dateien gelten:\n- Plattform-Presets (z. B. Spotify -14 LUFS): Lautheit nach Gehör (LUFS) auf den Wert der Plattform. Für Streaming, Videos und Podcasts die beste Wahl.\n- „EBU R128 (-23 LUFS)“: dasselbe Verfahren mit dem Rundfunk-Zielwert.\n- „RMS anwenden“: gleicht den durchschnittlichen Pegel auf einen Wert zwischen 0 und 1 an.\n- „dB anwenden“: wie RMS, aber als Pegel in dB angegeben (-60 bis 0).\nAlle Verfahren begrenzen danach die Spitzen auf höchstens -1 dBTP (Hörbuch -3 dBTP); ist der Zielwert dafür zu laut, wird die ganze Datei entsprechend leiser.\nWichtig: Presets und EBU R128 starten immer vom Original. RMS, dB und die Effekte bauen auf dem aktuellen Stand auf. Wollen Sie mehrere Titel eines Albums gemeinsam anpassen, schalten Sie vorher den „Album-Modus“ ein.",
+      "content": "Der Audio-Normalizer bietet vier Wege, die alle nur für markierte Dateien gelten:\n- Plattform-Presets (z. B. Spotify -14 LUFS): Lautheit nach Gehör (LUFS) auf den Wert der Plattform. Für Streaming, Videos und Podcasts die beste Wahl.\n- „EBU R128 (-23 LUFS)“: dasselbe Verfahren mit dem Rundfunk-Zielwert.\n- „RMS anwenden“: gleicht den durchschnittlichen Pegel auf einen Wert von 0,01 bis 1 an.\n- „dB anwenden“: wie RMS, aber als Pegel in dB angegeben (-60 bis 0).\nAlle Verfahren begrenzen danach die Spitzen auf höchstens -1 dBTP (Hörbuch -3 dBTP); ist der Zielwert dafür zu laut, wird die ganze Datei entsprechend leiser.\nAlle Verfahren und Effekte bauen auf dem aktuellen Stand auf; vorher angewendete Schritte bleiben erhalten. Wollen Sie mehrere Titel eines Albums gemeinsam anpassen, schalten Sie vorher den „Album-Modus“ ein.",
       "facts": [],
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/stores/audioStore.ts",
-          "lines": "750-858"
+          "lines": "738-859"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/workers/dspCore.ts",
-          "lines": "294-310"
+          "lines": "294-316"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/NormalizationControls.vue"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/PresetSelector.vue"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -538,39 +538,39 @@
         "should i use"
       ],
       "public_url": "https://kodinitools.com/audionormalisierer/app?lang=en",
-      "content": "The Audio Normalizer offers four ways, all of which only apply to selected files:\n- Platform presets (e.g. Spotify -14 LUFS): perceived loudness (LUFS) to the platform’s value. The best choice for streaming, videos and podcasts.\n- “EBU R128 (-23 LUFS)”: the same method with the broadcast target.\n- “Apply RMS”: evens out the average level to a value between 0 and 1.\n- “Apply dB”: like RMS, but given as a level in dB (-60 to 0).\nAfterwards every method limits the peaks to at most -1 dBTP (audiobook -3 dBTP); if the target is too loud for that, the whole file is turned down accordingly.\nImportant: presets and EBU R128 always start from the original. RMS, dB and the effects build on the current state. To adjust several tracks of an album together, turn on “Album mode” first.",
+      "content": "The Audio Normalizer offers four ways, all of which only apply to selected files:\n- Platform presets (e.g. Spotify -14 LUFS): perceived loudness (LUFS) to the platform’s value. The best choice for streaming, videos and podcasts.\n- “EBU R128 (-23 LUFS)”: the same method with the broadcast target.\n- “Apply RMS”: evens out the average level to a value from 0.01 to 1.\n- “Apply dB”: like RMS, but given as a level in dB (-60 to 0).\nAfterwards every method limits the peaks to at most -1 dBTP (audiobook -3 dBTP); if the target is too loud for that, the whole file is turned down accordingly.\nAll methods and effects build on the current state; steps applied before are kept. To adjust several tracks of an album together, turn on “Album mode” first.",
       "facts": [],
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/stores/audioStore.ts",
-          "lines": "750-858"
+          "lines": "738-859"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/workers/dspCore.ts",
-          "lines": "294-310"
+          "lines": "294-316"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/NormalizationControls.vue"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/PresetSelector.vue"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -600,30 +600,30 @@
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/NormalizationControls.vue",
           "lines": "4-25"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/stores/audioStore.ts",
-          "lines": "52, 750-755"
+          "lines": "57, 738-747"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/workers/dspCore.ts",
-          "lines": "126-152, 279-302"
+          "lines": "126-152, 279-303"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -653,30 +653,30 @@
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/NormalizationControls.vue",
           "lines": "4-25"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/stores/audioStore.ts",
-          "lines": "52, 750-755"
+          "lines": "57, 738-747"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/workers/dspCore.ts",
-          "lines": "126-152, 279-302"
+          "lines": "126-152, 279-303"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -707,30 +707,30 @@
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/NormalizationControls.vue",
           "lines": "26-47"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/stores/audioStore.ts",
-          "lines": "53, 757-762"
+          "lines": "58, 750-759"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/utils/audioUtils.ts",
           "lines": "45"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -761,30 +761,30 @@
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/NormalizationControls.vue",
           "lines": "26-47"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/stores/audioStore.ts",
-          "lines": "53, 757-762"
+          "lines": "58, 750-759"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/utils/audioUtils.ts",
           "lines": "45"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -813,41 +813,41 @@
         "warnung"
       ],
       "public_url": "https://kodinitools.com/audionormalisierer/app",
-      "content": "Klicken Sie auf „EBU R128 (-23 LUFS)“. Alle markierten Dateien werden auf eine integrierte Lautheit von -23 LUFS gebracht, gemessen nach ITU-R BS.1770-4 mit K-Gewichtung und den üblichen Schwellen (-70 LUFS absolut, -10 LU relativ). Danach liegen die Spitzen höchstens bei -1 dBTP. Die Meldung lautet „EBU R128 Normalisierung abgeschlossen“.\nGut zu wissen:\n- Das Verfahren startet immer vom Original. Vorher angewendete Effekte oder RMS-/dB-Schritte gehen dabei verloren.\n- Mehrfaches Anwenden ergibt dasselbe Ergebnis.\n- Anschließend erscheint der Hinweis „EBU R128 wurde bereits angewendet …“: Wenden Sie danach noch RMS oder dB an, ist der -23-LUFS-Wert nicht mehr gewährleistet.\n- Mit eingeschaltetem „Album-Modus“ erhalten alle markierten Titel einen gemeinsamen Gain.",
+      "content": "Klicken Sie auf „EBU R128 (-23 LUFS)“. Alle markierten Dateien werden auf eine integrierte Lautheit von -23 LUFS gebracht, gemessen nach ITU-R BS.1770-4 mit K-Gewichtung und den üblichen Schwellen (-70 LUFS absolut, -10 LU relativ). Danach liegen die Spitzen höchstens bei -1 dBTP. Die Meldung lautet „EBU R128 Normalisierung abgeschlossen“.\nGut zu wissen:\n- Das Verfahren baut auf dem aktuellen Stand auf; vorher angewendete Effekte bleiben erhalten. Die Lautheit wird dabei neu gemessen.\n- Ist eine Datei (fast) still, meldet das Tool „…: Datei ist zu leise zum Skalieren“ und lässt sie unverändert, statt nur Rauschen anzuheben.\n- Mehrfaches Anwenden ergibt dasselbe Ergebnis.\n- Anschließend erscheint der Hinweis „EBU R128 wurde bereits angewendet …“: Wenden Sie danach noch RMS oder dB an, ist der -23-LUFS-Wert nicht mehr gewährleistet.\n- Mit eingeschaltetem „Album-Modus“ erhalten alle markierten Titel einen gemeinsamen Gain.",
       "facts": [],
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/NormalizationControls.vue",
           "lines": "49-70"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/stores/audioStore.ts",
-          "lines": "823-839"
+          "lines": "824-840"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/workers/dspCore.ts",
-          "lines": "154-193, 304-310"
+          "lines": "154-193, 305-316"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/utils/loudnessMath.ts",
           "lines": "16-28"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -874,41 +874,41 @@
         "warning"
       ],
       "public_url": "https://kodinitools.com/audionormalisierer/app?lang=en",
-      "content": "Click “EBU R128 (-23 LUFS)”. All selected files are brought to an integrated loudness of -23 LUFS, measured to ITU-R BS.1770-4 with K-weighting and the usual gates (-70 LUFS absolute, -10 LU relative). Afterwards the peaks are at most -1 dBTP. The message reads “EBU R128 normalization complete”.\nGood to know:\n- The method always starts from the original. Effects or RMS/dB steps applied before are lost.\n- Applying it several times gives the same result.\n- Afterwards the note “EBU R128 has already been applied …” appears: if you then apply RMS or dB, the -23 LUFS value is no longer guaranteed.\n- With “Album mode” on, all selected tracks get one shared gain.",
+      "content": "Click “EBU R128 (-23 LUFS)”. All selected files are brought to an integrated loudness of -23 LUFS, measured to ITU-R BS.1770-4 with K-weighting and the usual gates (-70 LUFS absolute, -10 LU relative). Afterwards the peaks are at most -1 dBTP. The message reads “EBU R128 normalization complete”.\nGood to know:\n- The method builds on the current state; effects applied before are kept. The loudness is measured anew.\n- If a file is (almost) silent, the tool reports “…: file is too quiet to scale” and leaves it unchanged instead of only raising noise.\n- Applying it several times gives the same result.\n- Afterwards the note “EBU R128 has already been applied …” appears: if you then apply RMS or dB, the -23 LUFS value is no longer guaranteed.\n- With “Album mode” on, all selected tracks get one shared gain.",
       "facts": [],
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/NormalizationControls.vue",
           "lines": "49-70"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/stores/audioStore.ts",
-          "lines": "823-839"
+          "lines": "824-840"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/workers/dspCore.ts",
-          "lines": "154-193, 304-310"
+          "lines": "154-193, 305-316"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/utils/loudnessMath.ts",
           "lines": "16-28"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -941,33 +941,33 @@
         "streaming"
       ],
       "public_url": "https://kodinitools.com/audionormalisierer/app",
-      "content": "Unter „Plattform-Presets“ genügt ein Klick auf eine Plattform; es gibt keine zusätzliche Bestätigung. Die markierten Dateien werden auf diese Werte gebracht:\n- Spotify, YouTube, Amazon Music, TikTok: -14 LUFS, Spitzen höchstens -1 dBTP\n- Apple Music: -16 LUFS, -1 dBTP\n- Podcast: -16 LUFS, -1 dBTP\n- Hörbuch (ACX): -19 LUFS, -3 dBTP\n- Broadcast: -23 LUFS, -1 dBTP\nFahren Sie mit der Maus über eine Schaltfläche, sehen Sie beide Werte. Die Meldung „Preset „…“ angewendet (… LUFS, … dBTP)“ nennt die Zielwerte, nicht den erreichten Messwert; prüfen Sie ihn mit „Alle analysieren“.\nPresets starten immer vom Original, ein anderes Preset ersetzt also das vorige. Mit „Album-Modus“ erhalten alle markierten Titel einen gemeinsamen Gain.",
+      "content": "Unter „Plattform-Presets“ genügt ein Klick auf eine Plattform; es gibt keine zusätzliche Bestätigung. Die markierten Dateien werden auf diese Werte gebracht:\n- Spotify, YouTube, Amazon Music, TikTok: -14 LUFS, Spitzen höchstens -1 dBTP\n- Apple Music: -16 LUFS, -1 dBTP\n- Podcast: -16 LUFS, -1 dBTP\n- Hörbuch (ACX): -19 LUFS, -3 dBTP\n- Broadcast: -23 LUFS, -1 dBTP\nFahren Sie mit der Maus über eine Schaltfläche, sehen Sie beide Werte. Die Meldung, etwa „Preset „Hörbuch (ACX)“ angewendet (-19 LUFS, -3 dBTP)“, nennt die Zielwerte, nicht den erreichten Messwert; prüfen Sie ihn mit „Alle analysieren“.\nPresets bauen auf dem aktuellen Stand auf und messen die Lautheit neu; ein anderes Preset bringt die Datei also einfach auf den neuen Zielwert, vorherige Effekte bleiben erhalten. Mit „Album-Modus“ erhalten alle markierten Titel einen gemeinsamen Gain.",
       "facts": [],
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/PresetSelector.vue"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/data/presets.ts"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/stores/audioStore.ts",
-          "lines": "841-858"
+          "lines": "842-859"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -1000,33 +1000,33 @@
         "streaming"
       ],
       "public_url": "https://kodinitools.com/audionormalisierer/app?lang=en",
-      "content": "Under “Platform Presets” one click on a platform is enough; there is no extra confirmation. The selected files are brought to these values:\n- Spotify, YouTube, Amazon Music, TikTok: -14 LUFS, peaks at most -1 dBTP\n- Apple Music: -16 LUFS, -1 dBTP\n- Podcast: -16 LUFS, -1 dBTP\n- Audiobook (ACX): -19 LUFS, -3 dBTP\n- Broadcast: -23 LUFS, -1 dBTP\nHover over a button to see both values. The message “Preset “…” applied (… LUFS, … dBTP)” names the targets, not the measured result; check it with “Analyze All”.\nPresets always start from the original, so another preset replaces the previous one. With “Album mode” all selected tracks get one shared gain.",
+      "content": "Under “Platform Presets” one click on a platform is enough; there is no extra confirmation. The selected files are brought to these values:\n- Spotify, YouTube, Amazon Music, TikTok: -14 LUFS, peaks at most -1 dBTP\n- Apple Music: -16 LUFS, -1 dBTP\n- Podcast: -16 LUFS, -1 dBTP\n- Audiobook (ACX): -19 LUFS, -3 dBTP\n- Broadcast: -23 LUFS, -1 dBTP\nHover over a button to see both values. The message, e.g. “Preset “Audiobook (ACX)” applied (-19 LUFS, -3 dBTP)”, names the targets, not the measured result; check it with “Analyze All”.\nPresets build on the current state and measure the loudness anew; another preset simply brings the file to the new target, and previous effects are kept. With “Album mode” all selected tracks get one shared gain.",
       "facts": [],
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/PresetSelector.vue"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/data/presets.ts"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/stores/audioStore.ts",
-          "lines": "841-858"
+          "lines": "842-859"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -1053,40 +1053,40 @@
         "ep"
       ],
       "public_url": "https://kodinitools.com/audionormalisierer/app",
-      "content": "Schalten Sie unter den Zielwerten den „Album-Modus“ ein und wählen Sie dann „EBU R128 (-23 LUFS)“ oder ein Plattform-Preset. Alle markierten Titel erhalten denselben Gain:\n- Das Tool misst die gemeinsame Lautheit aller markierten Titel (Anzeige „Album-Lautheit messen“) und bringt sie auf den Zielwert.\n- Würde dabei der lauteste Titel die Spitzengrenze überschreiten, wird der Gain für alle gleich weit gesenkt.\n- Ein ruhiger Titel bleibt so im Verhältnis leiser als ein lauter; die Abstimmung des Albums bleibt erhalten.\nDie Meldung lautet zum Beispiel „Album normalisiert: 10 Titel, gemeinsamer Gain +3.2 dB (vorher -17.2 LUFS)“. Gemessen wird immer am Original.\nDer Album-Modus wirkt nur auf EBU R128 und Presets, nicht auf „RMS anwenden“, „dB anwenden“ oder die Effekte. Ohne Album-Modus wird jede Datei einzeln auf den Zielwert gebracht.",
+      "content": "Schalten Sie unter den Zielwerten den „Album-Modus“ ein und wählen Sie dann „EBU R128 (-23 LUFS)“ oder ein Plattform-Preset. Alle markierten Titel erhalten denselben Gain:\n- Das Tool misst die gemeinsame Lautheit aller markierten Titel (Anzeige „Album-Lautheit messen“) und bringt sie auf den Zielwert.\n- Würde dabei der lauteste Titel die Spitzengrenze überschreiten, wird der Gain für alle gleich weit gesenkt.\n- Ein ruhiger Titel bleibt so im Verhältnis leiser als ein lauter; die Abstimmung des Albums bleibt erhalten.\nDie Meldung lautet zum Beispiel „Album normalisiert: 10 Titel, gemeinsamer Gain +3.2 dB (vorher -17.2 LUFS)“. Gemessen wird der aktuelle Stand der Titel.\nDer Album-Modus wirkt nur auf EBU R128 und Presets, nicht auf „RMS anwenden“, „dB anwenden“ oder die Effekte. Ohne Album-Modus wird jede Datei einzeln auf den Zielwert gebracht.",
       "facts": [],
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/NormalizationControls.vue",
           "lines": "73-79"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/stores/audioStore.ts",
-          "lines": "764-821"
+          "lines": "762-822"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/utils/loudnessMath.ts",
           "lines": "44-61"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "tests/albumMode.spec.ts"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -1112,40 +1112,40 @@
         "ep"
       ],
       "public_url": "https://kodinitools.com/audionormalisierer/app?lang=en",
-      "content": "Turn on “Album mode” below the targets and then choose “EBU R128 (-23 LUFS)” or a platform preset. All selected tracks get the same gain:\n- The tool measures the combined loudness of all selected tracks (shown as “Measuring album loudness”) and brings it to the target.\n- If the loudest track would exceed the peak limit, the gain is lowered by the same amount for all.\n- A quiet track thus stays quieter than a loud one; the balance of the album is kept.\nThe message reads, for example, “Album normalized: 10 tracks, shared gain +3.2 dB (before -17.2 LUFS)”. It always measures the original.\nAlbum mode only affects EBU R128 and presets, not “Apply RMS”, “Apply dB” or the effects. Without album mode each file is brought to the target on its own.",
+      "content": "Turn on “Album mode” below the targets and then choose “EBU R128 (-23 LUFS)” or a platform preset. All selected tracks get the same gain:\n- The tool measures the combined loudness of all selected tracks (shown as “Measuring album loudness”) and brings it to the target.\n- If the loudest track would exceed the peak limit, the gain is lowered by the same amount for all.\n- A quiet track thus stays quieter than a loud one; the balance of the album is kept.\nThe message reads, for example, “Album normalized: 10 tracks, shared gain +3.2 dB (before -17.2 LUFS)”. It measures the current state of the tracks.\nAlbum mode only affects EBU R128 and presets, not “Apply RMS”, “Apply dB” or the effects. Without album mode each file is brought to the target on its own.",
       "facts": [],
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/NormalizationControls.vue",
           "lines": "73-79"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/stores/audioStore.ts",
-          "lines": "764-821"
+          "lines": "762-822"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/utils/loudnessMath.ts",
           "lines": "44-61"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "tests/albumMode.spec.ts"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -1168,32 +1168,35 @@
         "individuell",
         "pro datei",
         "einzeln bearbeiten",
-        "datei anpassen"
+        "datei anpassen",
+        "jedem klick",
+        "bei jedem klick leiser",
+        "anwenden leiser"
       ],
       "public_url": "https://kodinitools.com/audionormalisierer/app",
-      "content": "In jeder Zeile der Playliste stehen die Felder „RMS“ und „Peak“ sowie die Schaltfläche „Anwenden“.\n- Tragen Sie bei „RMS“ einen Wert zwischen 0 und 1 ein und klicken Sie auf „Anwenden“. Nur diese Datei wird angepasst, auch wenn sie nicht markiert ist. Die Meldung lautet „Dateiname aktualisiert“.\n- „Peak“ zeigt die aktuelle Spitze und lässt sich nicht bearbeiten.\n- Es gelten dieselben Regeln wie bei „RMS anwenden“: lautere Hälfte gemessen, höchstens +20 dB, Spitzen höchstens -1 dBTP, Aufbau auf dem aktuellen Stand.\nDas RMS-Feld ist mit dem aktuell angezeigten RMS-Wert der Datei vorbelegt. Weil die Anpassung anders misst (nur die lautere Hälfte), wird die Datei beim Klick auf „Anwenden“ ohne geänderten Wert meist etwas leiser. Ändern Sie den Wert also immer bewusst. Für eine Plattform-Lautheit markieren Sie nur diese Datei und wählen ein Preset.",
+      "content": "In jeder Zeile der Playliste stehen die Felder „RMS“ und „Peak“ sowie die Schaltfläche „Anwenden“.\n- Tragen Sie bei „RMS“ einen Wert von 0,01 bis 1 ein und klicken Sie auf „Anwenden“. Nur diese Datei wird angepasst, auch wenn sie nicht markiert ist. Danach zeigt die Zeile genau diesen RMS-Wert (gemessen über die ganze Datei), sofern die Spitzengrenze es zulässt. Die Meldung lautet „Dateiname aktualisiert“.\n- „Peak“ zeigt die aktuelle Spitze und lässt sich nicht bearbeiten.\n- Höchstens +20 dB Verstärkung, Spitzen danach höchstens -1 dBTP, Aufbau auf dem aktuellen Stand.\nDas RMS-Feld ist mit dem aktuellen RMS-Wert der Datei vorbelegt. Klicken Sie „Anwenden“ ohne geänderten Wert, bleibt die Datei unverändert („…: Wert unverändert, nichts angewendet“); mehrfaches Klicken auf „Anwenden“ mit demselben Wert macht sie also nicht leiser. Ein leeres Feld oder ein Wert außerhalb von 0,01 bis 1 wird mit einem Hinweis abgelehnt. Für eine Plattform-Lautheit markieren Sie nur diese Datei und wählen ein Preset.",
       "facts": [],
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/AudioFileItem.vue",
-          "lines": "95-138, 160-185"
+          "lines": "95-143, 165-198"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/stores/audioStore.ts",
-          "lines": "938-977"
+          "lines": "941-990"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -1216,32 +1219,35 @@
         "individual",
         "per file",
         "edit individually",
-        "adjust file"
+        "adjust file",
+        "every time i click",
+        "quieter every time",
+        "click apply"
       ],
       "public_url": "https://kodinitools.com/audionormalisierer/app?lang=en",
-      "content": "Each playlist row has the fields “RMS” and “Peak” and the button “Apply”.\n- Enter a value between 0 and 1 for “RMS” and click “Apply”. Only this file is adjusted, even if it is not selected. The message reads “file name updated”.\n- “Peak” shows the current peak and cannot be edited.\n- The same rules as for “Apply RMS” apply: louder half measured, at most +20 dB, peaks at most -1 dBTP, building on the current state.\nThe RMS field is prefilled with the file’s currently displayed RMS value. Because the adjustment measures differently (only the louder half), clicking “Apply” without changing the value usually makes the file a little quieter. So always change the value deliberately. For a platform loudness, select only this file and choose a preset.",
+      "content": "Each playlist row has the fields “RMS” and “Peak” and the button “Apply”.\n- Enter a value from 0.01 to 1 for “RMS” and click “Apply”. Only this file is adjusted, even if it is not selected. Afterwards the row shows exactly this RMS value (measured over the whole file) as far as the peak limit allows. The message reads “file name updated”.\n- “Peak” shows the current peak and cannot be edited.\n- At most +20 dB gain, peaks afterwards at most -1 dBTP, building on the current state.\nThe RMS field is prefilled with the file’s current RMS value. If you click “Apply” without changing the value, the file stays unchanged (“…: value unchanged, nothing applied”); clicking “Apply” again and again with the same value does not make it quieter. An empty field or a value outside 0.01 to 1 is rejected with a note. For a platform loudness, select only this file and choose a preset.",
       "facts": [],
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/AudioFileItem.vue",
-          "lines": "95-138, 160-185"
+          "lines": "95-143, 165-198"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/stores/audioStore.ts",
-          "lines": "938-977"
+          "lines": "941-990"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -1270,41 +1276,41 @@
         "entfernen"
       ],
       "public_url": "https://kodinitools.com/audionormalisierer/app",
-      "content": "Markieren Sie die Dateien und klicken Sie auf „Rauschunterdrückung“. Die Meldung lautet „Rauschunterdrückung abgeschlossen“.\nSo arbeitet sie: Das Tool sucht die leisesten 20 % jeder Datei (typischerweise Pausen), erstellt daraus ein Rauschprofil und zieht es im Frequenzbereich vom ganzen Signal ab, mit einem Rest-Grundpegel, damit es natürlich bleibt. Das hilft gegen gleichmäßiges Rauschen wie Rauschen von Mikrofon oder Verstärker, Lüfter oder leises Zischen. Klicks, Stimmen im Hintergrund oder wechselnde Geräusche entfernt es kaum. Einstellungen gibt es nicht.\nTipps:\n- Die Aufnahme sollte Pausen enthalten; ohne Pausen hält das Tool leise Musik für Rauschen.\n- Sehr kurze Dateien (unter etwa 2048 Samples) bleiben unverändert.\n- Der Schritt baut auf dem aktuellen Stand auf. Ein Preset oder EBU R128 danach startet wieder vom Original und verwirft die Rauschunterdrückung.",
+      "content": "Markieren Sie die Dateien und klicken Sie auf „Rauschunterdrückung“. Die Meldung lautet „Rauschunterdrückung abgeschlossen“.\nSo arbeitet sie: Das Tool sucht die leisesten 20 % jeder Datei (typischerweise Pausen), erstellt daraus ein Rauschprofil und zieht es im Frequenzbereich vom ganzen Signal ab, mit einem Rest-Grundpegel, damit es natürlich bleibt. Das hilft gegen gleichmäßiges Rauschen wie Rauschen von Mikrofon oder Verstärker, Lüfter oder leises Zischen. Klicks, Stimmen im Hintergrund oder wechselnde Geräusche entfernt es kaum. Einstellungen gibt es nicht.\nTipps:\n- Die Aufnahme sollte Pausen enthalten; ohne Pausen hält das Tool leise Musik für Rauschen.\n- Sehr kurze Dateien (unter etwa 2048 Samples) bleiben unverändert.\n- Der Schritt baut auf dem aktuellen Stand auf und bleibt auch bei einem späteren Preset oder EBU R128 erhalten.",
       "facts": [],
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/EffectsStrip.vue",
           "lines": "7-14"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/stores/audioStore.ts",
-          "lines": "860-865"
+          "lines": "861-866"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/workers/dspCore.ts",
-          "lines": "385-503"
+          "lines": "391-509"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/utils/audioUtils.ts",
           "lines": "9-14"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -1330,41 +1336,41 @@
         "remove background noise"
       ],
       "public_url": "https://kodinitools.com/audionormalisierer/app?lang=en",
-      "content": "Select the files and click “Noise Reduction”. The message reads “Noise reduction complete”.\nHow it works: the tool looks for the quietest 20% of each file (typically pauses), builds a noise profile from it and subtracts it from the whole signal in the frequency domain, keeping a residual floor so it stays natural. This helps against steady noise such as microphone or amplifier hiss, fans or faint hissing. It hardly removes clicks, voices in the background or changing sounds. There are no settings.\nTips:\n- The recording should contain pauses; without pauses the tool takes quiet music for noise.\n- Very short files (below about 2048 samples) stay unchanged.\n- The step builds on the current state. A preset or EBU R128 afterwards starts from the original again and discards the noise reduction.",
+      "content": "Select the files and click “Noise Reduction”. The message reads “Noise reduction complete”.\nHow it works: the tool looks for the quietest 20% of each file (typically pauses), builds a noise profile from it and subtracts it from the whole signal in the frequency domain, keeping a residual floor so it stays natural. This helps against steady noise such as microphone or amplifier hiss, fans or faint hissing. It hardly removes clicks, voices in the background or changing sounds. There are no settings.\nTips:\n- The recording should contain pauses; without pauses the tool takes quiet music for noise.\n- Very short files (below about 2048 samples) stay unchanged.\n- The step builds on the current state and is kept when you apply a preset or EBU R128 later.",
       "facts": [],
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/EffectsStrip.vue",
           "lines": "7-14"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/stores/audioStore.ts",
-          "lines": "860-865"
+          "lines": "861-866"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/workers/dspCore.ts",
-          "lines": "385-503"
+          "lines": "391-509"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/utils/audioUtils.ts",
           "lines": "9-14"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -1393,41 +1399,41 @@
         "reparieren"
       ],
       "public_url": "https://kodinitools.com/audionormalisierer/app",
-      "content": "Markieren Sie die Dateien und klicken Sie auf „Clipping reduzieren“. Die Meldung lautet „Clipping Reduktion abgeschlossen“.\nDie Funktion rundet nur Spitzen oberhalb von 90 % des Maximalpegels weich ab; alles darunter bleibt unverändert. Liegt nichts darüber, ändert sich die Datei gar nicht. Harte Kanten übersteuerter Stellen klingen dadurch etwas weicher. Bereits aufgenommene Verzerrungen kann sie aber nicht rückgängig machen oder fehlende Signalanteile wiederherstellen.\nDer Schritt baut auf dem aktuellen Stand auf und gilt nur für markierte Dateien. Ein Preset oder EBU R128 danach startet vom Original und verwirft ihn.",
+      "content": "Markieren Sie die Dateien und klicken Sie auf „Clipping reduzieren“. Die Meldung lautet „Clipping Reduktion abgeschlossen“.\nDie Funktion rundet nur Spitzen oberhalb von 90 % des Maximalpegels weich ab; alles darunter bleibt unverändert. Liegt nichts darüber, ändert sich die Datei gar nicht. Harte Kanten übersteuerter Stellen klingen dadurch etwas weicher. Bereits aufgenommene Verzerrungen kann sie aber nicht rückgängig machen oder fehlende Signalanteile wiederherstellen.\nDer Schritt baut auf dem aktuellen Stand auf, gilt nur für markierte Dateien und bleibt bei einem späteren Preset erhalten.",
       "facts": [],
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/EffectsStrip.vue",
           "lines": "15-21"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/stores/audioStore.ts",
-          "lines": "867-870"
+          "lines": "868-871"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/workers/dspCore.ts",
-          "lines": "505-523"
+          "lines": "511-529"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/utils/audioUtils.ts",
           "lines": "17-18"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -1455,41 +1461,41 @@
         "repair"
       ],
       "public_url": "https://kodinitools.com/audionormalisierer/app?lang=en",
-      "content": "Select the files and click “Reduce Clipping”. The message reads “Clipping reduction complete”.\nThe function only softly rounds off peaks above 90% of full scale; everything below stays unchanged. If nothing lies above, the file does not change at all. Hard edges of overloaded passages then sound a little softer. It cannot undo distortion that was recorded or restore missing parts of the signal.\nThe step builds on the current state and only applies to selected files. A preset or EBU R128 afterwards starts from the original and discards it.",
+      "content": "Select the files and click “Reduce Clipping”. The message reads “Clipping reduction complete”.\nThe function only softly rounds off peaks above 90% of full scale; everything below stays unchanged. If nothing lies above, the file does not change at all. Hard edges of overloaded passages then sound a little softer. It cannot undo distortion that was recorded or restore missing parts of the signal.\nThe step builds on the current state, only applies to selected files and is kept when you apply a preset later.",
       "facts": [],
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/EffectsStrip.vue",
           "lines": "15-21"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/stores/audioStore.ts",
-          "lines": "867-870"
+          "lines": "868-871"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/workers/dspCore.ts",
-          "lines": "505-523"
+          "lines": "511-529"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/utils/audioUtils.ts",
           "lines": "17-18"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -1516,41 +1522,41 @@
         "leiser nach kompression"
       ],
       "public_url": "https://kodinitools.com/audionormalisierer/app",
-      "content": "Markieren Sie die Dateien und klicken Sie auf „Dynamikkompression“. Die Meldung lautet „Dynamikkompression abgeschlossen“.\nDer Kompressor senkt laute Stellen ab und verringert so den Abstand zu leisen. Die Werte sind fest und lassen sich nicht einstellen:\n- Schwelle -24 dB, weicher Übergang 30 dB\n- Verhältnis 12:1\n- Ansprechzeit 3 ms, Rücklaufzeit 250 ms\n- beide Kanäle gemeinsam geregelt\nEs gibt keinen automatischen Ausgleich: Die Datei ist danach leiser. Heben Sie den Pegel anschließend mit „RMS anwenden“ oder „dB anwenden“ an; diese bauen auf dem komprimierten Stand auf. Ein Preset oder EBU R128 danach würde vom Original starten und die Kompression verwerfen. Das Verhältnis 12:1 ist kräftig; bei Musik kann es flach klingen, prüfen Sie das Ergebnis mit dem Original-Vergleich.",
+      "content": "Markieren Sie die Dateien und klicken Sie auf „Dynamikkompression“. Die Meldung lautet „Dynamikkompression abgeschlossen“.\nDer Kompressor senkt laute Stellen ab und verringert so den Abstand zu leisen. Die Werte sind fest und lassen sich nicht einstellen:\n- Schwelle -24 dB, weicher Übergang 30 dB\n- Verhältnis 12:1\n- Ansprechzeit 3 ms, Rücklaufzeit 250 ms\n- beide Kanäle gemeinsam geregelt\nEs gibt keinen automatischen Ausgleich: Die Datei ist danach leiser. Bringen Sie sie anschließend mit einem Preset oder EBU R128 auf den Zielwert, oder heben Sie sie mit „dB anwenden“ an; alle bauen auf dem komprimierten Stand auf. Das Verhältnis 12:1 ist kräftig; bei Musik kann es flach klingen, prüfen Sie das Ergebnis mit dem Original-Vergleich.",
       "facts": [],
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/EffectsStrip.vue",
           "lines": "22-28"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/stores/audioStore.ts",
-          "lines": "872-879"
+          "lines": "873-880"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/workers/dspCore.ts",
-          "lines": "525-573"
+          "lines": "531-579"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/utils/audioUtils.ts",
           "lines": "3-8"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -1576,41 +1582,41 @@
         "quieter after compression"
       ],
       "public_url": "https://kodinitools.com/audionormalisierer/app?lang=en",
-      "content": "Select the files and click “Dynamic Compression”. The message reads “Dynamic compression complete”.\nThe compressor lowers loud passages and so reduces the gap to quiet ones. The values are fixed and cannot be changed:\n- threshold -24 dB, soft knee 30 dB\n- ratio 12:1\n- attack 3 ms, release 250 ms\n- both channels controlled together\nThere is no automatic make-up gain: the file is quieter afterwards. Raise the level afterwards with “Apply RMS” or “Apply dB”; they build on the compressed state. A preset or EBU R128 afterwards would start from the original and discard the compression. The ratio 12:1 is strong; music can sound flat, so check the result with the original comparison.",
+      "content": "Select the files and click “Dynamic Compression”. The message reads “Dynamic compression complete”.\nThe compressor lowers loud passages and so reduces the gap to quiet ones. The values are fixed and cannot be changed:\n- threshold -24 dB, soft knee 30 dB\n- ratio 12:1\n- attack 3 ms, release 250 ms\n- both channels controlled together\nThere is no automatic make-up gain: the file is quieter afterwards. Then bring it to the target with a preset or EBU R128, or raise it with “Apply dB”; all of them build on the compressed state. The ratio 12:1 is strong; music can sound flat, so check the result with the original comparison.",
       "facts": [],
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/EffectsStrip.vue",
           "lines": "22-28"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/stores/audioStore.ts",
-          "lines": "872-879"
+          "lines": "873-880"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/workers/dspCore.ts",
-          "lines": "525-573"
+          "lines": "531-579"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/utils/audioUtils.ts",
           "lines": "3-8"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -1621,7 +1627,7 @@
       "lang": "de",
       "topic": "bedienung",
       "status": "entwurf",
-      "title": "In welcher Reihenfolge bearbeite ich im Audio-Normalizer? (Effekte gehen verloren)",
+      "title": "In welcher Reihenfolge bearbeite ich im Audio-Normalizer?",
       "keywords": [
         "reihenfolge",
         "zuerst",
@@ -1637,29 +1643,29 @@
         "podcast vorbereiten"
       ],
       "public_url": "https://kodinitools.com/audionormalisierer/app",
-      "content": "Die Schritte verhalten sich unterschiedlich:\n- Plattform-Presets, „EBU R128 (-23 LUFS)“ und der Album-Modus starten immer vom Original. Alles, was Sie vorher angewendet haben (Rauschunterdrückung, Clipping, Kompression, RMS oder dB), geht dabei ohne Rückfrage verloren.\n- „RMS anwenden“, „dB anwenden“, „Anwenden“ in einer Zeile, „Rauschunterdrückung“, „Clipping reduzieren“ und „Dynamikkompression“ bauen auf dem aktuellen Stand auf.\nDaraus folgt:\n1. Zuerst das Preset bzw. EBU R128 anwenden.\n2. Danach bei Bedarf Rauschunterdrückung, Clipping oder Kompression.\n3. Nach einer Kompression ist die Datei leiser; heben Sie sie mit „dB anwenden“ an und prüfen Sie den LUFS-Wert mit „Alle analysieren“.\nEinen genauen LUFS-Zielwert und einen Effekt gleichzeitig erreichen Sie derzeit nur annähernd. Haben Sie versehentlich ein Preset nach einem Effekt angewendet, holt „Rückgängig“ (Strg+Z) den vorherigen Stand zurück.",
+      "content": "Alle Schritte bauen auf dem aktuellen Stand auf: Plattform-Presets, „EBU R128 (-23 LUFS)“, der Album-Modus, „RMS anwenden“, „dB anwenden“, „Anwenden“ in einer Zeile, „Rauschunterdrückung“, „Clipping reduzieren“ und „Dynamikkompression“. Vorher angewendete Effekte bleiben also erhalten, auch wenn Sie danach ein Preset wählen.\nEmpfohlene Reihenfolge:\n1. Zuerst die Effekte: Rauschunterdrückung, Clipping reduzieren, Dynamikkompression.\n2. Zum Schluss das Preset bzw. EBU R128. Es misst die Lautheit neu und bringt die Datei genau auf den Zielwert, auch wenn die Kompression sie vorher leiser gemacht hat.\n3. Mit „Alle analysieren“ den LUFS-Wert prüfen.\nEin Effekt nach dem Preset verändert die Lautheit wieder; wenden Sie das Preset dann einfach erneut an. Jeden Schritt holt „Rückgängig“ (Strg+Z) zurück.",
       "facts": [],
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/stores/audioStore.ts",
-          "lines": "687-748, 830-858"
+          "lines": "670-736, 831-859"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/workers/dspCore.ts",
-          "lines": "294-310"
+          "lines": "294-316"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -1670,7 +1676,7 @@
       "lang": "en",
       "topic": "bedienung",
       "status": "entwurf",
-      "title": "In which order do I edit in the Audio Normalizer? (effects get lost)",
+      "title": "In which order do I edit in the Audio Normalizer?",
       "keywords": [
         "order",
         "first",
@@ -1686,29 +1692,29 @@
         "prepare podcast"
       ],
       "public_url": "https://kodinitools.com/audionormalisierer/app?lang=en",
-      "content": "The steps behave differently:\n- Platform presets, “EBU R128 (-23 LUFS)” and album mode always start from the original. Everything you applied before (noise reduction, clipping, compression, RMS or dB) is lost without a prompt.\n- “Apply RMS”, “Apply dB”, “Apply” in a row, “Noise Reduction”, “Reduce Clipping” and “Dynamic Compression” build on the current state.\nThis means:\n1. Apply the preset or EBU R128 first.\n2. Then, if needed, noise reduction, clipping or compression.\n3. After compression the file is quieter; raise it with “Apply dB” and check the LUFS value with “Analyze All”.\nAt the moment you can only approximately reach an exact LUFS target together with an effect. If you accidentally applied a preset after an effect, “Undo” (Ctrl+Z) brings back the previous state.",
+      "content": "All steps build on the current state: platform presets, “EBU R128 (-23 LUFS)”, album mode, “Apply RMS”, “Apply dB”, “Apply” in a row, “Noise Reduction”, “Reduce Clipping” and “Dynamic Compression”. So effects applied before are kept, even if you choose a preset afterwards.\nRecommended order:\n1. Effects first: noise reduction, reduce clipping, dynamic compression.\n2. The preset or EBU R128 last. It measures the loudness anew and brings the file exactly to the target, even if compression made it quieter before.\n3. Check the LUFS value with “Analyze All”.\nAn effect after the preset changes the loudness again; then simply apply the preset once more. “Undo” (Ctrl+Z) brings back any step.",
       "facts": [],
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/stores/audioStore.ts",
-          "lines": "687-748, 830-858"
+          "lines": "670-736, 831-859"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/workers/dspCore.ts",
-          "lines": "294-310"
+          "lines": "294-316"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -1744,36 +1750,36 @@
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/EffectsStrip.vue",
           "lines": "3-6"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/stores/audioStore.ts",
-          "lines": "881-919"
+          "lines": "882-920"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/workers/dspCore.ts",
-          "lines": "575-587"
+          "lines": "581-593"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/AudioFileItem.vue",
           "lines": "33-73, 87-92"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -1809,36 +1815,36 @@
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/EffectsStrip.vue",
           "lines": "3-6"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/stores/audioStore.ts",
-          "lines": "881-919"
+          "lines": "882-920"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/workers/dspCore.ts",
-          "lines": "575-587"
+          "lines": "581-593"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/AudioFileItem.vue",
           "lines": "33-73, 87-92"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -1869,35 +1875,35 @@
         "anzeige"
       ],
       "public_url": "https://kodinitools.com/audionormalisierer/app",
-      "content": "Die Werte in der Playliste und im Report:\n- Peak: höchster Samplewert, 0 bis 1 (1 = Vollaussteuerung). Der Balken zeigt ihn an.\n- RMS: durchschnittlicher Pegel über die ganze Datei, 0 bis 1.\n- LUFS: integrierte Lautheit nach ITU-R BS.1770-4, so wie das Gehör sie wahrnimmt. Streaming-Plattformen rechnen damit.\n- TP (True Peak) in dBTP: die echte Spitze einschließlich Spitzen zwischen den Samples, mit 4-facher Überabtastung gemessen. 0 dBTP ist das Maximum.\n- LRA in LU: Lautheitsumfang nach EBU Tech 3342, also wie stark leise und laute Passagen schwanken. Unter 3 Sekunden Länge ist er 0.\n- PLR (nur im Report): Abstand zwischen True Peak und LUFS; ein großer Wert bedeutet viel Dynamik.\nHinweis: Das RMS in der Zeile misst die ganze Datei mit Pausen. „RMS anwenden“ misst dagegen nur die lautere Hälfte. Deshalb zeigt die Zeile nach dem Anwenden einen niedrigeren RMS-Wert als eingestellt.",
+      "content": "Die Werte in der Playliste und im Report:\n- Peak: höchster Samplewert, 0 bis 1 (1 = Vollaussteuerung). Der Balken zeigt ihn an.\n- RMS: durchschnittlicher Pegel über die ganze Datei, 0 bis 1.\n- LUFS: integrierte Lautheit nach ITU-R BS.1770-4, so wie das Gehör sie wahrnimmt. Streaming-Plattformen rechnen damit.\n- TP (True Peak) in dBTP: die echte Spitze einschließlich Spitzen zwischen den Samples, mit 4-facher Überabtastung gemessen. 0 dBTP ist das Maximum.\n- LRA in LU: Lautheitsumfang nach EBU Tech 3342, also wie stark leise und laute Passagen schwanken. Unter 3 Sekunden Länge ist er 0.\n- PLR (nur im Report): Abstand zwischen True Peak und LUFS; ein großer Wert bedeutet viel Dynamik.\nHinweis: Das RMS in der Zeile misst die ganze Datei mit Pausen. „RMS anwenden“ und „dB anwenden“ messen dagegen nur die lautere Hälfte; deshalb zeigt die Zeile danach oft einen niedrigeren RMS-Wert als eingestellt. „Anwenden“ in der Zeile misst wie die Anzeige.",
       "facts": [],
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/AudioFileItem.vue",
           "lines": "33-73"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/workers/dspCore.ts",
           "lines": "103-124, 195-270"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/utils/loudnessReport.ts",
           "lines": "1-30"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -1928,35 +1934,35 @@
         "display"
       ],
       "public_url": "https://kodinitools.com/audionormalisierer/app?lang=en",
-      "content": "The values in the playlist and in the report:\n- Peak: highest sample value, 0 to 1 (1 = full scale). The bar shows it.\n- RMS: average level over the whole file, 0 to 1.\n- LUFS: integrated loudness to ITU-R BS.1770-4, as the ear perceives it. Streaming platforms use it.\n- TP (true peak) in dBTP: the real peak including peaks between samples, measured with 4× oversampling. 0 dBTP is the maximum.\n- LRA in LU: loudness range to EBU Tech 3342, i.e. how much quiet and loud passages vary. Below 3 seconds of length it is 0.\n- PLR (report only): gap between true peak and LUFS; a large value means a lot of dynamics.\nNote: the RMS in the row measures the whole file including pauses. “Apply RMS”, in contrast, measures only the louder half. That is why the row shows a lower RMS value than the one you set.",
+      "content": "The values in the playlist and in the report:\n- Peak: highest sample value, 0 to 1 (1 = full scale). The bar shows it.\n- RMS: average level over the whole file, 0 to 1.\n- LUFS: integrated loudness to ITU-R BS.1770-4, as the ear perceives it. Streaming platforms use it.\n- TP (true peak) in dBTP: the real peak including peaks between samples, measured with 4× oversampling. 0 dBTP is the maximum.\n- LRA in LU: loudness range to EBU Tech 3342, i.e. how much quiet and loud passages vary. Below 3 seconds of length it is 0.\n- PLR (report only): gap between true peak and LUFS; a large value means a lot of dynamics.\nNote: the RMS in the row measures the whole file including pauses. “Apply RMS” and “Apply dB”, in contrast, measure only the louder half; that is why the row often shows a lower RMS value afterwards than the one you set. “Apply” in the row measures like the display.",
       "facts": [],
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/AudioFileItem.vue",
           "lines": "33-73"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/workers/dspCore.ts",
           "lines": "103-124, 195-270"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/utils/loudnessReport.ts",
           "lines": "1-30"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -1989,35 +1995,35 @@
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/EffectsStrip.vue",
           "lines": "29-42"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/stores/audioStore.ts",
-          "lines": "921-934"
+          "lines": "922-935"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/utils/loudnessReport.ts",
           "lines": "1-70"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "tests/loudnessReport.spec.ts"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -2050,35 +2056,35 @@
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/EffectsStrip.vue",
           "lines": "29-42"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/stores/audioStore.ts",
-          "lines": "921-934"
+          "lines": "922-935"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/utils/loudnessReport.ts",
           "lines": "1-70"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "tests/loudnessReport.spec.ts"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -2108,29 +2114,29 @@
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/WaveformView.vue"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/utils/waveform.ts",
           "lines": "1-27"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/AudioFileItem.vue",
           "lines": "81-85"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -2159,29 +2165,29 @@
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/WaveformView.vue"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/utils/waveform.ts",
           "lines": "1-27"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/AudioFileItem.vue",
           "lines": "81-85"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -2219,29 +2225,29 @@
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/PlayerBar.vue"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/stores/audioStore.ts",
-          "lines": "99-123"
+          "lines": "104-128"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/AudioFileItem.vue",
           "lines": "16-24"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -2276,29 +2282,29 @@
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/PlayerBar.vue"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/stores/audioStore.ts",
-          "lines": "99-123"
+          "lines": "104-128"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/AudioFileItem.vue",
           "lines": "16-24"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -2328,24 +2334,24 @@
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/PlayerBar.vue",
           "lines": "63-72, 150-174, 226-264"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/stores/audioStore.ts",
-          "lines": "99-110"
+          "lines": "104-115"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -2375,24 +2381,24 @@
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/PlayerBar.vue",
           "lines": "63-72, 150-174, 226-264"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/stores/audioStore.ts",
-          "lines": "99-110"
+          "lines": "104-115"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -2418,41 +2424,41 @@
         "dateiname"
       ],
       "public_url": "https://kodinitools.com/audionormalisierer/app",
-      "content": "In der Zeile jeder Datei wählen Sie unter „Format“ WAV, „MP3 320 kbps“ oder „WebM / Opus“ und klicken auf „Exportieren“.\n- In Chrome und Edge öffnet sich ein „Speichern unter“-Dialog; Sie wählen Ordner und Namen selbst. Die Meldung lautet „Dateiname gespeichert“. Schließen Sie den Dialog, erscheint „Export von … abgebrochen“.\n- In anderen Browsern, etwa Firefox und Safari, landet die Datei im Download-Ordner („… heruntergeladen“).\nDer Dateiname ist der ursprüngliche Name mit passender Endung, etwa „Lied.mp3“ aus „Lied.flac“. Bei MP3 und WebM zeigt ein Fortschrittsbalken die Umwandlung.\nExportiert wird der aktuelle Stand. Ist die Datei unbearbeitet, erhalten Sie das Original im gewählten Format; so lässt sich das Tool auch zum Umwandeln nutzen.\nDas Format in der Zeile wird beim Laden der Datei aus dem globalen „Exportformat“ übernommen; spätere Änderungen am globalen Feld ändern es nicht mehr.",
+      "content": "In der Zeile jeder Datei wählen Sie unter „Format“ WAV, „MP3 320 kbps“ oder „WebM / Opus“ und klicken auf „Exportieren“.\n- In Chrome und Edge öffnet sich ein „Speichern unter“-Dialog; Sie wählen Ordner und Namen selbst. Die Meldung lautet „Dateiname gespeichert“. Schließen Sie den Dialog, erscheint „Export von … abgebrochen“.\n- In anderen Browsern, etwa Firefox und Safari, landet die Datei im Download-Ordner („… heruntergeladen“).\nDer Dateiname ist der ursprüngliche Name mit passender Endung, etwa „Lied.mp3“ aus „Lied.flac“. Bei MP3 und WebM zeigt ein Fortschrittsbalken die Umwandlung.\nExportiert wird der aktuelle Stand. Ist die Datei unbearbeitet, erhalten Sie das Original im gewählten Format; so lässt sich das Tool auch zum Umwandeln nutzen.\nDas Format in der Zeile folgt dem globalen „Exportformat“, bis Sie es in der Zeile selbst ändern; danach bleibt Ihre Wahl für diese Datei bestehen.",
       "facts": [],
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/AudioFileItem.vue",
-          "lines": "127-138"
+          "lines": "127-143"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/composables/useAudioExport.ts",
           "lines": "206-255"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/utils/audioUtils.ts",
-          "lines": "97-150"
+          "lines": "110-163"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/stores/audioStore.ts",
-          "lines": "1073-1096"
+          "lines": "1086-1109"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -2476,41 +2482,41 @@
         "file name"
       ],
       "public_url": "https://kodinitools.com/audionormalisierer/app?lang=en",
-      "content": "In each file’s row, choose WAV, “MP3 320 kbps” or “WebM / Opus” under “Format” and click “Export”.\n- In Chrome and Edge a “Save as” dialog opens; you choose folder and name yourself. The message reads “file name saved”. If you close the dialog, “Export of … cancelled” appears.\n- In other browsers such as Firefox and Safari the file goes to your download folder (“… downloaded”).\nThe file name is the original name with a new extension, e.g. “Song.mp3” from “Song.flac”. For MP3 and WebM a progress bar shows the conversion.\nThe current state is exported. If the file is unprocessed, you get the original in the chosen format, so the tool can also be used for converting.\nThe format in the row is taken from the global “Export Format” when the file is loaded; later changes to the global field no longer change it.",
+      "content": "In each file’s row, choose WAV, “MP3 320 kbps” or “WebM / Opus” under “Format” and click “Export”.\n- In Chrome and Edge a “Save as” dialog opens; you choose folder and name yourself. The message reads “file name saved”. If you close the dialog, “Export of … cancelled” appears.\n- In other browsers such as Firefox and Safari the file goes to your download folder (“… downloaded”).\nThe file name is the original name with a new extension, e.g. “Song.mp3” from “Song.flac”. For MP3 and WebM a progress bar shows the conversion.\nThe current state is exported. If the file is unprocessed, you get the original in the chosen format, so the tool can also be used for converting.\nThe format in the row follows the global “Export Format” until you change it in the row itself; after that your choice stays for this file.",
       "facts": [],
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/AudioFileItem.vue",
-          "lines": "127-138"
+          "lines": "127-143"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/composables/useAudioExport.ts",
           "lines": "206-255"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/utils/audioUtils.ts",
-          "lines": "97-150"
+          "lines": "110-163"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/stores/audioStore.ts",
-          "lines": "1073-1096"
+          "lines": "1086-1109"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -2535,35 +2541,35 @@
         "batch export"
       ],
       "public_url": "https://kodinitools.com/audionormalisierer/app",
-      "content": "Klicken Sie in der Werkzeugleiste auf „Bearbeitete exportieren (ZIP)“. Die Zahl auf der Schaltfläche zeigt, wie viele Dateien enthalten sind.\n- Enthalten sind alle bearbeiteten Dateien, unabhängig von der Markierung. Unbearbeitete Dateien fehlen; solange keine Datei bearbeitet ist, ist die Schaltfläche ausgegraut („Erst nach der Bearbeitung verfügbar“).\n- Das Format kommt aus dem globalen Feld „Exportformat“, nicht aus den Zeilen.\n- Das Archiv heißt „audio-normalized-JJJJ-MM-TT.zip“. In Chrome und Edge wählen Sie den Speicherort im Dialog, sonst landet es im Download-Ordner.\n- Während der Erstellung zeigt ein Fortschrittsbalken jede Datei und danach „ZIP wird finalisiert…“. Die Meldung lautet „… Datei(en) als ZIP gespeichert“ bzw. „heruntergeladen“.\nAchtung: Haben zwei Dateien denselben Namen ohne Endung (etwa „Intro.mp3“ und „Intro.wav“), steht im ZIP nur eine davon. Benennen Sie solche Dateien vorher um oder exportieren Sie sie einzeln.",
+      "content": "Klicken Sie in der Werkzeugleiste auf „Bearbeitete exportieren (ZIP)“. Die Zahl auf der Schaltfläche zeigt, wie viele Dateien enthalten sind.\n- Enthalten sind alle bearbeiteten Dateien, unabhängig von der Markierung. Unbearbeitete Dateien fehlen; solange keine Datei bearbeitet ist, ist die Schaltfläche ausgegraut („Erst nach der Bearbeitung verfügbar“).\n- Das Format kommt aus dem globalen Feld „Exportformat“, nicht aus den Zeilen.\n- Das Archiv heißt „audio-normalized-JJJJ-MM-TT.zip“. In Chrome und Edge wählen Sie den Speicherort im Dialog, sonst landet es im Download-Ordner.\n- Während der Erstellung zeigt ein Fortschrittsbalken jede Datei und danach „ZIP wird finalisiert…“. Die Meldung lautet „… Datei(en) als ZIP gespeichert“ bzw. „heruntergeladen“.\nHaben zwei Dateien denselben Namen ohne Endung (etwa „Intro.mp3“ und „Intro.wav“), erhält die zweite im ZIP den Zusatz „ (2)“, also „Intro (2).wav“; es fehlt keine Datei.",
       "facts": [],
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/AppToolbar.vue",
           "lines": "3-11"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/stores/audioStore.ts",
-          "lines": "1098-1121"
+          "lines": "1111-1134"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/composables/useAudioExport.ts",
-          "lines": "257-323"
+          "lines": "272-339"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -2587,35 +2593,35 @@
         "batch export"
       ],
       "public_url": "https://kodinitools.com/audionormalisierer/app?lang=en",
-      "content": "Click “Export Processed (ZIP)” in the toolbar. The number on the button shows how many files are included.\n- All processed files are included, regardless of the selection. Unprocessed files are left out; as long as no file is processed, the button is greyed out (“Available after processing”).\n- The format comes from the global “Export Format” field, not from the rows.\n- The archive is called “audio-normalized-YYYY-MM-DD.zip”. In Chrome and Edge you choose the location in a dialog, otherwise it goes to your download folder.\n- While it is created, a progress bar shows each file and then “Finalizing ZIP...”. The message reads “… file(s) saved as ZIP” or “downloaded as ZIP”.\nCaution: if two files have the same name without extension (e.g. “Intro.mp3” and “Intro.wav”), the ZIP contains only one of them. Rename such files first or export them individually.",
+      "content": "Click “Export Processed (ZIP)” in the toolbar. The number on the button shows how many files are included.\n- All processed files are included, regardless of the selection. Unprocessed files are left out; as long as no file is processed, the button is greyed out (“Available after processing”).\n- The format comes from the global “Export Format” field, not from the rows.\n- The archive is called “audio-normalized-YYYY-MM-DD.zip”. In Chrome and Edge you choose the location in a dialog, otherwise it goes to your download folder.\n- While it is created, a progress bar shows each file and then “Finalizing ZIP...”. The message reads “… file(s) saved as ZIP” or “downloaded as ZIP”.\nIf two files have the same name without extension (e.g. “Intro.mp3” and “Intro.wav”), the second one gets “ (2)” in the ZIP, i.e. “Intro (2).wav”; no file is missing.",
       "facts": [],
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/AppToolbar.vue",
           "lines": "3-11"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/stores/audioStore.ts",
-          "lines": "1098-1121"
+          "lines": "1111-1134"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/composables/useAudioExport.ts",
-          "lines": "257-323"
+          "lines": "272-339"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -2651,36 +2657,36 @@
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/NormalizationControls.vue",
           "lines": "55-62"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/composables/useAudioExport.ts",
           "lines": "17-202"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/workers/mp3Worker.ts",
           "lines": "1-43"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/utils/audioUtils.ts",
-          "lines": "15-16, 47-83"
+          "lines": "15-16, 60-96"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -2716,36 +2722,36 @@
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/NormalizationControls.vue",
           "lines": "55-62"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/composables/useAudioExport.ts",
           "lines": "17-202"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/workers/mp3Worker.ts",
           "lines": "1-43"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/utils/audioUtils.ts",
-          "lines": "15-16, 47-83"
+          "lines": "15-16, 60-96"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -2774,41 +2780,41 @@
         "bearbeitung rückgängig"
       ],
       "public_url": "https://kodinitools.com/audionormalisierer/app",
-      "content": "Mit „Rückgängig“ und „Wiederherstellen“ in der Werkzeugleiste oder per Tastatur nehmen Sie Schritte zurück:\n- Strg+Z: rückgängig\n- Strg+Shift+Z oder Strg+Y: wiederherstellen\n- Auf dem Mac Cmd statt Strg.\nFahren Sie über die Schaltfläche, sehen Sie, welcher Schritt betroffen ist, etwa „Rückgängig: Preset „Spotify“ · 3 Datei(en) (Strg+Z)“.\nErfasst werden alle Bearbeitungen, Zurücksetzen, Hinzufügen und Entfernen von Dateien sowie „Alle löschen“. Nicht erfasst werden Markierungen, Wiedergabe und die Werte in den Eingabefeldern.\nGespeichert werden bis zu 50 Schritte oder 512 MiB an Audiodaten; ältere Schritte fallen dann weg. Steht der Cursor in einem Eingabefeld, gilt Strg+Z für das Feld. Während einer laufenden Bearbeitung ist Rückgängig gesperrt. Beim Neuladen der Seite geht der Verlauf verloren.",
+      "content": "Mit „Rückgängig“ und „Wiederherstellen“ in der Werkzeugleiste oder per Tastatur nehmen Sie Schritte zurück:\n- Strg+Z: rückgängig\n- Strg+Shift+Z oder Strg+Y: wiederherstellen\n- Auf dem Mac Cmd statt Strg.\nFahren Sie über die Schaltfläche, sehen Sie, welcher Schritt betroffen ist, etwa „Rückgängig: Preset „Spotify“ · 3 Datei(en) (Strg+Z)“.\nErfasst werden alle Bearbeitungen, Zurücksetzen, Hinzufügen und Entfernen von Dateien sowie „Alle löschen“. Nicht erfasst werden Markierungen, Wiedergabe und die Werte in den Eingabefeldern.\nGespeichert werden bis zu 50 Schritte oder 512 MiB an Audiodaten; ältere Schritte fallen dann weg. Steht der Cursor in einem Eingabefeld, gilt Strg+Z für das Feld. Während einer laufenden Bearbeitung ist Rückgängig gesperrt. Beim Neuladen der Seite geht der Verlauf verloren; der Browser fragt vorher nach.",
       "facts": [],
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/AppToolbar.vue",
           "lines": "27-46"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/composables/useUndoRedoShortcuts.ts",
           "lines": "1-41"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/utils/history.ts",
           "lines": "20-34"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/stores/audioStore.ts",
-          "lines": "125-397"
+          "lines": "130-398"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -2835,41 +2841,41 @@
         "undo a normalization"
       ],
       "public_url": "https://kodinitools.com/audionormalisierer/app?lang=en",
-      "content": "With “Undo” and “Redo” in the toolbar or by keyboard you take steps back:\n- Ctrl+Z: undo\n- Ctrl+Shift+Z or Ctrl+Y: redo\n- On a Mac use Cmd instead of Ctrl.\nHover over the button to see which step is affected, e.g. “Undo: Preset “Spotify” · 3 file(s) (Ctrl+Z)”.\nAll edits, resets, adding and removing files and “Delete All” are recorded. Selections, playback and the values in the input fields are not.\nUp to 50 steps or 512 MiB of audio data are kept; older steps are dropped then. If the cursor is in an input field, Ctrl+Z applies to that field. Undo is locked while an edit is running. Reloading the page loses the history.",
+      "content": "With “Undo” and “Redo” in the toolbar or by keyboard you take steps back:\n- Ctrl+Z: undo\n- Ctrl+Shift+Z or Ctrl+Y: redo\n- On a Mac use Cmd instead of Ctrl.\nHover over the button to see which step is affected, e.g. “Undo: Preset “Spotify” · 3 file(s) (Ctrl+Z)”.\nAll edits, resets, adding and removing files and “Delete All” are recorded. Selections, playback and the values in the input fields are not.\nUp to 50 steps or 512 MiB of audio data are kept; older steps are dropped then. If the cursor is in an input field, Ctrl+Z applies to that field. Undo is locked while an edit is running. Reloading the page loses the history; the browser asks for confirmation first.",
       "facts": [],
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/AppToolbar.vue",
           "lines": "27-46"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/composables/useUndoRedoShortcuts.ts",
           "lines": "1-41"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/utils/history.ts",
           "lines": "20-34"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/stores/audioStore.ts",
-          "lines": "125-397"
+          "lines": "130-398"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -2898,23 +2904,23 @@
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/HistoryMenu.vue"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/stores/audioStore.ts",
-          "lines": "368-397"
+          "lines": "370-398"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -2942,23 +2948,23 @@
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/HistoryMenu.vue"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/stores/audioStore.ts",
-          "lines": "368-397"
+          "lines": "370-398"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -2988,30 +2994,30 @@
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/AppToolbar.vue",
           "lines": "12-26, 87-93"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/AudioFileItem.vue",
           "lines": "76-79, 119-126"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/stores/audioStore.ts",
-          "lines": "979-1069"
+          "lines": "992-1082"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -3041,30 +3047,30 @@
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/AppToolbar.vue",
           "lines": "12-26, 87-93"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/AudioFileItem.vue",
           "lines": "76-79, 119-126"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/stores/audioStore.ts",
-          "lines": "979-1069"
+          "lines": "992-1082"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -3090,40 +3096,40 @@
         "weitergeben"
       ],
       "public_url": "https://kodinitools.com/audionormalisierer/app",
-      "content": "Unter „Weiterleiten an“ stehen drei Ziele: „Musik-Player“ (Ultimativer Musikplayer), „Playlist Generator“ und „Playlist Konverter“ (Playlist zu WebM). Die Schaltflächen sind aktiv, sobald mindestens eine Datei bearbeitet ist; vorher steht dort „Erst nach der Normalisierung verfügbar“.\nEin Klick öffnet das Ziel-Tool in einem neuen Tab, die Schaltfläche zeigt kurz „Geöffnet!“, und die Meldung lautet „An … weitergeleitet“. Das Ziel-Tool übernimmt die Dateien beim Öffnen.\nÜbergeben werden alle geladenen Dateien als WAV: bearbeitete in der bearbeiteten Fassung, unbearbeitete als Original. Möchten Sie nur bestimmte Dateien weitergeben, entfernen Sie die übrigen vorher mit dem X aus der Liste.\nDie Übergabe läuft über den Speicher Ihres Browsers auf Ihrem Gerät, ohne Server. Blockiert Ihr Browser neue Tabs, erlauben Sie Pop-ups für kodinitools.com.",
+      "content": "Unter „Weiterleiten an“ stehen drei Ziele: „Musik-Player“ (Ultimativer Musikplayer), „Playlist Generator“ und „Playlist Konverter“ (Playlist zu WebM). Die Schaltflächen sind aktiv, sobald mindestens eine Datei bearbeitet ist; vorher steht dort „Erst nach der Normalisierung verfügbar“.\nEin Klick öffnet einen neuen Tab, legt die Dateien im Speicher Ihres Browsers ab und lädt danach das Ziel-Tool; die Schaltfläche zeigt kurz „Geöffnet!“, und die Meldung lautet „An … weitergeleitet“. Das Ziel-Tool übernimmt die Dateien beim Öffnen. Bei vielen langen Dateien bleibt der neue Tab einen Moment leer.\nÜbergeben werden alle geladenen Dateien als WAV: bearbeitete in der bearbeiteten Fassung, unbearbeitete als Original. Möchten Sie nur bestimmte Dateien weitergeben, entfernen Sie die übrigen vorher mit dem X aus der Liste.\nDie Übergabe läuft über den Speicher Ihres Browsers auf Ihrem Gerät, ohne Server. Blockiert Ihr Browser neue Tabs, erlauben Sie Pop-ups für kodinitools.com.",
       "facts": [],
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/SendToPanel.vue"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/composables/useSendToTool.ts",
-          "lines": "11-69"
+          "lines": "11-71"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/stores/audioStore.ts",
-          "lines": "543-559"
+          "lines": "544-544"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/utils/sharedFileRepository.ts",
           "lines": "1-67"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -3148,40 +3154,40 @@
         "pass on"
       ],
       "public_url": "https://kodinitools.com/audionormalisierer/app?lang=en",
-      "content": "Under “Send to” there are three targets: “Music Player” (Ultimate Music Player), “Playlist Generator” and “Playlist Converter” (playlist to WebM). The buttons are active as soon as at least one file has been processed; before that it says “Available after normalization”.\nA click opens the target tool in a new tab, the button briefly shows “Opened!” and the message reads “Sent to …”. The target tool takes over the files when it opens.\nAll loaded files are passed on as WAV: processed ones in the processed version, unprocessed ones as the original. To pass on only certain files, remove the others from the list with the X first.\nThe hand-over uses your browser’s storage on your device, without a server. If your browser blocks new tabs, allow pop-ups for kodinitools.com.",
+      "content": "Under “Send to” there are three targets: “Music Player” (Ultimate Music Player), “Playlist Generator” and “Playlist Converter” (playlist to WebM). The buttons are active as soon as at least one file has been processed; before that it says “Available after normalization”.\nA click opens a new tab, stores the files in your browser’s storage and then loads the target tool; the button briefly shows “Opened!” and the message reads “Sent to …”. The target tool takes over the files when it opens. With many long files the new tab stays blank for a moment.\nAll loaded files are passed on as WAV: processed ones in the processed version, unprocessed ones as the original. To pass on only certain files, remove the others from the list with the X first.\nThe hand-over uses your browser’s storage on your device, without a server. If your browser blocks new tabs, allow pop-ups for kodinitools.com.",
       "facts": [],
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/SendToPanel.vue"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/composables/useSendToTool.ts",
-          "lines": "11-69"
+          "lines": "11-71"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/stores/audioStore.ts",
-          "lines": "543-559"
+          "lines": "544-544"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/utils/sharedFileRepository.ts",
           "lines": "1-67"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -3213,36 +3219,36 @@
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/composables/useSharedFiles.ts",
           "lines": "1-71"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/utils/sharedFileRepository.ts",
           "lines": "9-15"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/router/index.ts",
           "lines": "62-69"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/stores/audioStore.ts",
-          "lines": "612-653"
+          "lines": "595-636"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -3272,36 +3278,36 @@
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/composables/useSharedFiles.ts",
           "lines": "1-71"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/utils/sharedFileRepository.ts",
           "lines": "9-15"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/router/index.ts",
           "lines": "62-69"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/stores/audioStore.ts",
-          "lines": "612-653"
+          "lines": "595-636"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -3335,28 +3341,28 @@
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/ToastStack.vue"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/LoadingOverlay.vue"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/stores/audioStore.ts",
-          "lines": "399-432"
+          "lines": "400-433"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -3390,28 +3396,28 @@
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/ToastStack.vue"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/LoadingOverlay.vue"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/stores/audioStore.ts",
-          "lines": "399-432"
+          "lines": "400-433"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -3442,29 +3448,29 @@
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/composables/useI18n.ts",
           "lines": "14-20, 120-130"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/composables/useTheme.ts",
           "lines": "1-40"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/utils/localeUrl.ts"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -3494,29 +3500,29 @@
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/composables/useI18n.ts",
           "lines": "14-20, 120-130"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/composables/useTheme.ts",
           "lines": "1-40"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/utils/localeUrl.ts"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -3541,38 +3547,38 @@
         "handbuch"
       ],
       "public_url": "https://kodinitools.com/audionormalisierer/app",
-      "content": "- In der Anwendung öffnet das „?“ oben rechts die „Detaillierte Anleitung“ mit Inhaltsverzeichnis: Hauptfunktionen, Normalisierungsmethoden, Audio-Verbesserung, Batch-Operationen, Export sowie Tipps & Best Practices.\n- Auf der Startseite des Audio-Normalizers führt die Leiste zu „Start“, „Funktionen“, „Blog“, „FAQ“ und „Anleitung“.\n- „Blog“ zeigt den Beitrag „Audio normalisieren“ mit Erklärungen zu LUFS und dBFS.\nEinige Angaben in Anleitung und Startseite weichen vom aktuellen Stand der Anwendung ab, etwa die Stille-Erkennung, die es nicht gibt. Im Zweifel gilt, was die Anwendung anzeigt; fragen Sie gern hier nach.",
+      "content": "- In der Anwendung öffnet das „?“ oben rechts die „Detaillierte Anleitung“ mit Inhaltsverzeichnis: Hauptfunktionen, Normalisierungsmethoden, Audio-Verbesserung, Batch-Operationen, Export sowie Tipps & Best Practices.\n- Auf der Startseite des Audio-Normalizers führt die Leiste zu „Start“, „Funktionen“, „Blog“, „FAQ“ und „Anleitung“.\n- „Blog“ zeigt den Beitrag „Audio normalisieren“ mit Erklärungen zu LUFS und dBFS.\nDie Anleitung nennt auch die festen Werte der Dynamikkompression und die Messwerte von „Alle analysieren“. Fragen zu einzelnen Schaltflächen beantworte ich gern hier.",
       "facts": [],
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/HeaderControls.vue"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/router/index.ts",
           "lines": "19-34"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/HeroNav.vue"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/utils/blogEmbed.ts"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -3597,38 +3603,38 @@
         "manual"
       ],
       "public_url": "https://kodinitools.com/audionormalisierer/app?lang=en",
-      "content": "- In the app, the “?” at the top right opens the “Detailed Guide” with a table of contents: main functions, normalization methods, audio enhancement, batch operations, export and tips & best practices.\n- On the Audio Normalizer start page, the bar leads to “Home”, “Features”, “Blog”, “FAQ” and “Guide”.\n- “Blog” shows the article on normalizing audio with explanations of LUFS and dBFS.\nSome statements in the guide and on the start page differ from the current app, e.g. silence detection, which does not exist. When in doubt, what the app shows applies; feel free to ask here.",
+      "content": "- In the app, the “?” at the top right opens the “Detailed Guide” with a table of contents: main functions, normalization methods, audio enhancement, batch operations, export and tips & best practices.\n- On the Audio Normalizer start page, the bar leads to “Home”, “Features”, “Blog”, “FAQ” and “Guide”.\n- “Blog” shows the article on normalizing audio with explanations of LUFS and dBFS.\nThe guide also lists the fixed settings of dynamic compression and the readings of “Analyze All”. Feel free to ask here about individual buttons.",
       "facts": [],
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/HeaderControls.vue"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/router/index.ts",
           "lines": "19-34"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/HeroNav.vue"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/utils/blogEmbed.ts"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -3653,29 +3659,29 @@
         "silence"
       ],
       "public_url": "https://kodinitools.com/audionormalisierer/app",
-      "content": "Nein. Eine Stille-Erkennung oder ein Kürzen von Anfang und Ende gibt es im Audio-Normalizer nicht, auch wenn die Startseite sie noch nennt. Die Länge Ihrer Datei bleibt bei allen Bearbeitungen gleich.\nZum Kürzen nutzen Sie zuerst den Audio-Schneider von KodiniTools und geben die Datei von dort an den Audio-Normalizer weiter. Pausen innerhalb der Datei berücksichtigt der Normalizer beim Messen: RMS und dB messen nur die lautere Hälfte, LUFS blendet sehr leise Abschnitte aus.",
+      "content": "Nein. Eine Stille-Erkennung oder ein Kürzen von Anfang und Ende gibt es im Audio-Normalizer nicht. Die Länge Ihrer Datei bleibt bei allen Bearbeitungen gleich.\nZum Kürzen nutzen Sie zuerst den Audio-Schneider von KodiniTools und geben die Datei von dort an den Audio-Normalizer weiter. Pausen innerhalb der Datei berücksichtigt der Normalizer beim Messen: RMS und dB messen nur die lautere Hälfte, LUFS blendet sehr leise Abschnitte aus.",
       "facts": [],
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/stores/audioStore.ts",
-          "lines": "1-60"
+          "lines": "1-65"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/workers/dspCore.ts",
-          "lines": "606-634"
+          "lines": "612-640"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -3699,29 +3705,29 @@
         "dead air"
       ],
       "public_url": "https://kodinitools.com/audionormalisierer/app?lang=en",
-      "content": "No. The Audio Normalizer has no silence detection and does not trim the start and end, even though the start page still mentions it. The length of your file stays the same with all edits.\nTo trim, use the KodiniTools Audio Cutter first and pass the file from there to the Audio Normalizer. The Normalizer takes pauses within the file into account when measuring: RMS and dB measure only the louder half, LUFS ignores very quiet sections.",
+      "content": "No. The Audio Normalizer has no silence detection and does not trim the start and end. The length of your file stays the same with all edits.\nTo trim, use the KodiniTools Audio Cutter first and pass the file from there to the Audio Normalizer. The Normalizer takes pauses within the file into account when measuring: RMS and dB measure only the louder half, LUFS ignores very quiet sections.",
       "facts": [],
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/stores/audioStore.ts",
-          "lines": "1-60"
+          "lines": "1-65"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/workers/dspCore.ts",
-          "lines": "606-634"
+          "lines": "612-640"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -3751,30 +3757,30 @@
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/AudioFileItem.vue",
-          "lines": "87-92, 491-525"
+          "lines": "87-92, 504-538"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/PresetSelector.vue",
           "lines": "140-152"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/stores/audioStore.ts",
-          "lines": "434-457"
+          "lines": "435-458"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -3804,30 +3810,30 @@
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/AudioFileItem.vue",
-          "lines": "87-92, 491-525"
+          "lines": "87-92, 504-538"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/PresetSelector.vue",
           "lines": "140-152"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/stores/audioStore.ts",
-          "lines": "434-457"
+          "lines": "435-458"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -3855,41 +3861,41 @@
         "daten"
       ],
       "public_url": "https://kodinitools.com/audionormalisierer/app",
-      "content": "Nein. Der Audio-Normalizer verarbeitet alles in Ihrem Browser auf Ihrem Gerät: Laden, Messen, Bearbeiten und die Umwandlung in WAV, MP3 oder WebM. Die Rechenarbeit läuft in Hintergrundprozessen des Browsers. Ihre Audiodateien werden an keinen Server gesendet.\nWas auf Ihrem Gerät bleibt:\n- Für „Weiterleiten an“ legt das Tool nach jeder Bearbeitung eine WAV-Kopie aller geladenen Dateien im Speicher Ihres Browsers (IndexedDB) ab. Sie bleibt auch nach dem Schließen des Tabs, bis die nächste Weitergabe sie ersetzt oder ein Ziel-Tool sie übernimmt. Entfernen lässt sie sich über die Website-Daten von kodinitools.com in den Browser-Einstellungen.\n- Sprache und Design merkt sich der Browser.\nIhre Arbeit selbst wird nicht gespeichert: Schließen oder Neuladen des Tabs verwirft geladene Dateien und Verlauf ohne Rückfrage. Exportieren Sie Ergebnisse daher vorher. Die Seite selbst muss beim Öffnen aus dem Internet geladen werden.",
+      "content": "Nein. Der Audio-Normalizer verarbeitet alles in Ihrem Browser auf Ihrem Gerät: Laden, Messen, Bearbeiten und die Umwandlung in WAV, MP3 oder WebM. Die Rechenarbeit läuft in Hintergrundprozessen des Browsers. Ihre Audiodateien werden an keinen Server gesendet.\nWas auf Ihrem Gerät bleibt:\n- Nur wenn Sie „Weiterleiten an“ klicken, legt das Tool eine WAV-Kopie aller geladenen Dateien im Speicher Ihres Browsers (IndexedDB) ab. Sie bleibt auch nach dem Schließen des Tabs, bis die nächste Weitergabe sie ersetzt oder ein Ziel-Tool sie übernimmt. Ohne Weiterleiten speichert das Tool keine Audiodaten im Browser. Entfernen lässt sie sich über die Website-Daten von kodinitools.com in den Browser-Einstellungen.\n- Sprache und Design merkt sich der Browser.\nIhre Arbeit selbst wird nicht gespeichert: Schließen oder Neuladen des Tabs verwirft geladene Dateien und Verlauf; solange Dateien geladen sind, fragt der Browser vorher nach. Exportieren Sie Ergebnisse daher vorher. Die Seite selbst muss beim Öffnen aus dem Internet geladen werden.",
       "facts": [],
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/stores/audioStore.ts",
-          "lines": "525-559"
+          "lines": "526-544"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/utils/dspPool.ts",
           "lines": "1-30"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/utils/sharedFileRepository.ts",
           "lines": "1-101"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/composables/useI18n.ts",
           "lines": "14-20"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -3917,41 +3923,41 @@
         "data"
       ],
       "public_url": "https://kodinitools.com/audionormalisierer/app?lang=en",
-      "content": "No. The Audio Normalizer processes everything in your browser on your device: loading, measuring, editing and converting to WAV, MP3 or WebM. The computing runs in background processes of the browser. Your audio files are not sent to any server.\nWhat stays on your device:\n- For “Send to”, after every edit the tool stores a WAV copy of all loaded files in your browser’s storage (IndexedDB). It remains after closing the tab until the next hand-over replaces it or a target tool takes it over. You can delete it via the site data of kodinitools.com in your browser settings.\n- The browser remembers language and design.\nYour work itself is not saved: closing or reloading the tab discards loaded files and history without asking. So export results beforehand. The page itself has to be loaded from the internet when you open it.",
+      "content": "No. The Audio Normalizer processes everything in your browser on your device: loading, measuring, editing and converting to WAV, MP3 or WebM. The computing runs in background processes of the browser. Your audio files are not sent to any server.\nWhat stays on your device:\n- Only when you click “Send to” does the tool store a WAV copy of all loaded files in your browser’s storage (IndexedDB). It remains after closing the tab until the next hand-over replaces it or a target tool takes it over. Without sending, the tool stores no audio data in the browser. You can delete it via the site data of kodinitools.com in your browser settings.\n- The browser remembers language and design.\nYour work itself is not saved: closing or reloading the tab discards loaded files and history; while files are loaded, the browser asks for confirmation first. So export results beforehand. The page itself has to be loaded from the internet when you open it.",
       "facts": [],
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/stores/audioStore.ts",
-          "lines": "525-559"
+          "lines": "526-544"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/utils/dspPool.ts",
           "lines": "1-30"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/utils/sharedFileRepository.ts",
           "lines": "1-101"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/composables/useI18n.ts",
           "lines": "14-20"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -3986,30 +3992,30 @@
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/stores/audioStore.ts",
-          "lines": "434-457, 525-530"
+          "lines": "435-458, 526-531"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/utils/history.ts",
           "lines": "20-34"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/utils/dspPool.ts",
           "lines": "20-30"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -4043,30 +4049,30 @@
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/stores/audioStore.ts",
-          "lines": "434-457, 525-530"
+          "lines": "435-458, 526-531"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/utils/history.ts",
           "lines": "20-34"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/utils/dspPool.ts",
           "lines": "20-30"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -4092,35 +4098,35 @@
         "itunes"
       ],
       "public_url": "https://kodinitools.com/audionormalisierer/app",
-      "content": "Je nach Meldung:\n- „… ist keine gültige Audiodatei“: Die Datei ist kein Audio (etwa ein Foto oder Video) oder hat eine unbekannte Endung. Wandeln Sie sie zuerst um, zum Beispiel mit dem Audio-Konverter.\n- „Keine gültigen Audio-Dateien gefunden“: Keine der gewählten Dateien kam in Frage oder alle ließen sich nicht lesen.\n- „Fehler bei Dateiname“: Ihr Browser kann das Format nicht entschlüsseln, die Datei ist beschädigt oder kopiergeschützt (etwa ältere gekaufte Titel mit DRM). Probieren Sie einen anderen Browser oder wandeln Sie die Datei in WAV oder MP3 um.\n- Keine Meldung nach dem Ziehen oder Einfügen: Beim Ablegen und bei Strg+V werden Nicht-Audio-Dateien still übergangen. Nutzen Sie „Dateien auswählen“, dann sehen Sie die Meldung.\nSehr große Dateien brauchen beim Laden einen Moment; der Balken „Upload“ zeigt den Fortschritt, obwohl nichts hochgeladen wird.",
+      "content": "Je nach Meldung:\n- „… ist keine gültige Audiodatei“: Die Datei ist kein Audio (etwa ein Foto oder Video) oder hat eine unbekannte Endung. Wandeln Sie sie zuerst um, zum Beispiel mit dem Audio-Konverter.\n- „Keine gültigen Audio-Dateien gefunden“: Keine der gewählten Dateien kam in Frage oder alle ließen sich nicht lesen.\n- „Fehler bei Dateiname“: Ihr Browser kann das Format nicht entschlüsseln, die Datei ist beschädigt oder kopiergeschützt (etwa ältere gekaufte Titel mit DRM). Probieren Sie einen anderen Browser oder wandeln Sie die Datei in WAV oder MP3 um.\nDiese Meldungen erscheinen bei „Dateien auswählen“, beim Ziehen und bei Strg+V gleichermaßen. Sehr große Dateien brauchen beim Laden einen Moment; der Balken „Laden“ zeigt den Fortschritt.",
       "facts": [],
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/stores/audioStore.ts",
-          "lines": "563-610"
+          "lines": "546-593"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/composables/useFileDrop.ts",
-          "lines": "46-72"
+          "lines": "45-71"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/utils/audioUtils.ts",
-          "lines": "152-153"
+          "lines": "165-166"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -4146,35 +4152,35 @@
         "itunes"
       ],
       "public_url": "https://kodinitools.com/audionormalisierer/app?lang=en",
-      "content": "Depending on the message:\n- “… is not a valid audio file”: the file is not audio (e.g. an image or video) or has an unknown extension. Convert it first, for example with the Audio Converter.\n- “No valid audio files found”: none of the selected files qualified or none could be read.\n- “Error with file name”: your browser cannot decode the format, the file is damaged or copy-protected (e.g. older purchased tracks with DRM). Try another browser or convert the file to WAV or MP3.\n- No message after dragging or pasting: when dropping and with Ctrl+V, non-audio files are skipped silently. Use “Select Files”, then you see the message.\nVery large files take a moment to load; the “Upload” bar shows the progress, although nothing is uploaded.",
+      "content": "Depending on the message:\n- “… is not a valid audio file”: the file is not audio (e.g. an image or video) or has an unknown extension. Convert it first, for example with the Audio Converter.\n- “No valid audio files found”: none of the selected files qualified or none could be read.\n- “Error with file name”: your browser cannot decode the format, the file is damaged or copy-protected (e.g. older purchased tracks with DRM). Try another browser or convert the file to WAV or MP3.\nThese messages appear with “Select Files”, when dragging and with Ctrl+V alike. Very large files take a moment to load; the “Loading” bar shows the progress.",
       "facts": [],
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/stores/audioStore.ts",
-          "lines": "563-610"
+          "lines": "546-593"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/composables/useFileDrop.ts",
-          "lines": "46-72"
+          "lines": "45-71"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/utils/audioUtils.ts",
-          "lines": "152-153"
+          "lines": "165-166"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -4200,35 +4206,35 @@
         "kein ton nach bearbeitung"
       ],
       "public_url": "https://kodinitools.com/audionormalisierer/app",
-      "content": "Typische Fälle:\n- Schaltflächen ausgegraut: Es ist keine Datei geladen oder ein Vorgang läuft noch.\n- „Bitte markieren Sie mindestens eine Datei in der Playliste“: Setzen Sie das Häkchen bei den Dateien oder klicken Sie „Alle auswählen“.\n- „…: Datei ist zu leise zum Skalieren“: Die Datei ist (fast) still; RMS und dB lassen sie unverändert.\n- „Die markierten Titel sind zu leise für den Album-Modus“ bzw. „Die Album-Lautheit konnte nicht gemessen werden“: Entfernen Sie stille oder fehlerhafte Titel aus der Markierung oder schalten Sie den Album-Modus aus.\n- Datei ist nach „RMS anwenden“ stumm: Das Feld „Globaler RMS-Zielwert“ war leer oder 0. Machen Sie den Schritt mit Strg+Z rückgängig und tragen Sie einen Wert über 0 ein, etwa 0,15.\n- Erfolgsmeldung, aber keine Änderung: Dann ist die Bearbeitung im Hintergrund gescheitert. Laden Sie die Seite neu, laden Sie die Datei erneut und versuchen Sie es mit weniger Dateien.",
+      "content": "Typische Fälle:\n- Schaltflächen ausgegraut: Es ist keine Datei geladen oder ein Vorgang läuft noch.\n- „Bitte markieren Sie mindestens eine Datei in der Playliste“: Setzen Sie das Häkchen bei den Dateien oder klicken Sie „Alle auswählen“.\n- „…: Datei ist zu leise zum Skalieren“: Die Datei ist (fast) still; RMS, dB, EBU R128 und Presets lassen sie unverändert.\n- „Die markierten Titel sind zu leise für den Album-Modus“ bzw. „Die Album-Lautheit konnte nicht gemessen werden“: Entfernen Sie stille oder fehlerhafte Titel aus der Markierung oder schalten Sie den Album-Modus aus.\n- „Bitte einen RMS-Wert von 0.01 bis 1 eingeben“ bzw. „Bitte einen dB-Wert von -60 bis 0 eingeben“: Das Feld ist leer oder der Wert liegt außerhalb des Bereichs. Die Dateien bleiben unverändert.\n- „…: Wert unverändert, nichts angewendet“: In der Zeile wurde „Anwenden“ ohne neuen RMS-Wert geklickt.\n- „Fehler bei … Datei(en): …“: Die Bearbeitung dieser Dateien ist im Hintergrund gescheitert, meist aus Speichermangel. Versuchen Sie es mit weniger oder kürzeren Dateien.",
       "facts": [],
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/stores/audioStore.ts",
-          "lines": "687-821"
+          "lines": "670-822"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/NormalizationControls.vue",
           "lines": "10-21, 49-53"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/workers/dspCore.ts",
-          "lines": "294-302"
+          "lines": "294-303"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -4254,35 +4260,35 @@
         "no sound after editing"
       ],
       "public_url": "https://kodinitools.com/audionormalisierer/app?lang=en",
-      "content": "Typical cases:\n- Buttons greyed out: no file is loaded or an operation is still running.\n- “Please select at least one file in the playlist”: tick the files or click “Select All”.\n- “…: file is too quiet to scale”: the file is (almost) silent; RMS and dB leave it unchanged.\n- “The selected tracks are too quiet for album mode” or “The album loudness could not be measured”: remove silent or faulty tracks from the selection or turn album mode off.\n- File is silent after “Apply RMS”: the “Global RMS Target” field was empty or 0. Undo the step with Ctrl+Z and enter a value above 0, e.g. 0.15.\n- Success message but no change: then the editing failed in the background. Reload the page, load the file again and try with fewer files.",
+      "content": "Typical cases:\n- Buttons greyed out: no file is loaded or an operation is still running.\n- “Please select at least one file in the playlist”: tick the files or click “Select All”.\n- “…: file is too quiet to scale”: the file is (almost) silent; RMS, dB, EBU R128 and presets leave it unchanged.\n- “The selected tracks are too quiet for album mode” or “The album loudness could not be measured”: remove silent or faulty tracks from the selection or turn album mode off.\n- “Please enter an RMS value from 0.01 to 1” or “Please enter a dB value from -60 to 0”: the field is empty or the value is out of range. The files stay unchanged.\n- “…: value unchanged, nothing applied”: “Apply” in the row was clicked without a new RMS value.\n- “Error with … file(s): …”: editing these files failed in the background, usually for lack of memory. Try with fewer or shorter files.",
       "facts": [],
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/stores/audioStore.ts",
-          "lines": "687-821"
+          "lines": "670-822"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/NormalizationControls.vue",
           "lines": "10-21, 49-53"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/workers/dspCore.ts",
-          "lines": "294-302"
+          "lines": "294-303"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -4308,35 +4314,35 @@
         "lauter machen"
       ],
       "public_url": "https://kodinitools.com/audionormalisierer/app",
-      "content": "Der häufigste Grund ist die Spitzenbegrenzung: Nach jeder Normalisierung dürfen die Spitzen höchstens -1 dBTP erreichen (Hörbuch -3 dBTP). Würde der Zielwert lautere Spitzen erzeugen, senkt das Tool die ganze Datei so weit ab, dass die Grenze eingehalten wird. Es gibt keinen Limiter, der nur die Spitzen drückt. Sehr dynamische Aufnahmen wie Klassik, Live-Mitschnitte oder Sprache mit lauten Lachern erreichen -14 LUFS deshalb oft nicht.\nWeitere Gründe:\n- RMS und dB verstärken höchstens um +20 dB.\n- Das RMS in der Zeile misst die ganze Datei mit Pausen, die Anpassung nur die lautere Hälfte; die Anzeige liegt daher unter dem eingestellten Wert.\n- Im Album-Modus richtet sich der gemeinsame Gain nach dem lautesten Titel.\nPrüfen Sie das Ergebnis mit „Alle analysieren“. Lauter wird die Datei, wenn Sie vorher „Dynamikkompression“ anwenden und dann mit „dB anwenden“ anheben; ein Preset danach würde die Kompression wieder verwerfen.",
+      "content": "Der häufigste Grund ist die Spitzenbegrenzung: Nach jeder Normalisierung dürfen die Spitzen höchstens -1 dBTP erreichen (Hörbuch -3 dBTP). Würde der Zielwert lautere Spitzen erzeugen, senkt das Tool die ganze Datei so weit ab, dass die Grenze eingehalten wird. Es gibt keinen Limiter, der nur die Spitzen drückt. Sehr dynamische Aufnahmen wie Klassik, Live-Mitschnitte oder Sprache mit lauten Lachern erreichen -14 LUFS deshalb oft nicht.\nWeitere Gründe:\n- RMS und dB verstärken höchstens um +20 dB.\n- Das RMS in der Zeile misst die ganze Datei mit Pausen, „RMS anwenden“ und „dB anwenden“ nur die lautere Hälfte; die Anzeige liegt danach oft unter dem eingestellten Wert.\n- Im Album-Modus richtet sich der gemeinsame Gain nach dem lautesten Titel.\nPrüfen Sie das Ergebnis mit „Alle analysieren“. Lauter wird die Datei, wenn Sie vorher „Dynamikkompression“ anwenden und danach das Preset erneut wählen; die Kompression bleibt dabei erhalten.",
       "facts": [],
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/workers/dspCore.ts",
-          "lines": "279-310"
+          "lines": "279-316"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/stores/audioStore.ts",
-          "lines": "841-858"
+          "lines": "842-859"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/utils/loudnessMath.ts",
           "lines": "49-61"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -4362,35 +4368,35 @@
         "make louder"
       ],
       "public_url": "https://kodinitools.com/audionormalisierer/app?lang=en",
-      "content": "The most common reason is the peak limit: after every normalization the peaks may reach at most -1 dBTP (audiobook -3 dBTP). If the target would create louder peaks, the tool turns the whole file down until the limit is met. There is no limiter that only pushes down the peaks. Very dynamic recordings such as classical music, live recordings or speech with loud laughter therefore often do not reach -14 LUFS.\nOther reasons:\n- RMS and dB amplify by at most +20 dB.\n- The RMS in the row measures the whole file including pauses, the adjustment only the louder half; so the display is below the value you set.\n- In album mode the shared gain follows the loudest track.\nCheck the result with “Analyze All”. The file gets louder if you apply “Dynamic Compression” first and then raise it with “Apply dB”; a preset afterwards would discard the compression again.",
+      "content": "The most common reason is the peak limit: after every normalization the peaks may reach at most -1 dBTP (audiobook -3 dBTP). If the target would create louder peaks, the tool turns the whole file down until the limit is met. There is no limiter that only pushes down the peaks. Very dynamic recordings such as classical music, live recordings or speech with loud laughter therefore often do not reach -14 LUFS.\nOther reasons:\n- RMS and dB amplify by at most +20 dB.\n- The RMS in the row measures the whole file including pauses, “Apply RMS” and “Apply dB” only the louder half; so the display is often below the value you set afterwards.\n- In album mode the shared gain follows the loudest track.\nCheck the result with “Analyze All”. The file gets louder if you apply “Dynamic Compression” first and then choose the preset again; the compression is kept.",
       "facts": [],
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/workers/dspCore.ts",
-          "lines": "279-310"
+          "lines": "279-316"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/stores/audioStore.ts",
-          "lines": "841-858"
+          "lines": "842-859"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/utils/loudnessMath.ts",
           "lines": "49-61"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -4417,35 +4423,35 @@
         "datei nicht gefunden"
       ],
       "public_url": "https://kodinitools.com/audionormalisierer/app",
-      "content": "Je nach Situation:\n- „Bearbeitete exportieren (ZIP)“ ausgegraut oder „Keine bearbeiteten Dateien zum Exportieren“: Bearbeiten Sie zuerst mindestens eine Datei; unbearbeitete exportieren Sie einzeln über „Exportieren“ in der Zeile.\n- „Export von … abgebrochen“ bzw. „ZIP-Export abgebrochen“: Der „Speichern unter“-Dialog wurde geschlossen. Klicken Sie erneut und wählen Sie einen Speicherort.\n- „Fehler beim Exportieren von …“ oder „Fehler beim Erstellen der ZIP-Datei“: Meist fehlt Arbeitsspeicher. Exportieren Sie weniger Dateien auf einmal, wählen Sie WAV oder versuchen Sie es in Chrome oder Edge.\n- Export dauert lange: MP3 und WebM werden im Browser umgewandelt. Ohne WebCodecs (etwa in manchen Firefox- oder Safari-Versionen) läuft WebM in Echtzeit, ein 4-minütiger Titel braucht also etwa 4 Minuten.\n- Datei nicht gefunden: Ohne Dialog landet sie im Download-Ordner des Browsers.\n- Im ZIP fehlt eine Datei: Zwei Dateien hatten denselben Namen ohne Endung.",
+      "content": "Je nach Situation:\n- „Bearbeitete exportieren (ZIP)“ ausgegraut oder „Keine bearbeiteten Dateien zum Exportieren“: Bearbeiten Sie zuerst mindestens eine Datei; unbearbeitete exportieren Sie einzeln über „Exportieren“ in der Zeile.\n- „Export von … abgebrochen“ bzw. „ZIP-Export abgebrochen“: Der „Speichern unter“-Dialog wurde geschlossen. Klicken Sie erneut und wählen Sie einen Speicherort.\n- „Fehler beim Exportieren von …“ oder „Fehler beim Erstellen der ZIP-Datei“: Meist fehlt Arbeitsspeicher. Exportieren Sie weniger Dateien auf einmal, wählen Sie WAV oder versuchen Sie es in Chrome oder Edge.\n- Export dauert lange: MP3 und WebM werden im Browser umgewandelt. Ohne WebCodecs (etwa in manchen Firefox- oder Safari-Versionen) läuft WebM in Echtzeit, ein 4-minütiger Titel braucht also etwa 4 Minuten.\n- Datei nicht gefunden: Ohne Dialog landet sie im Download-Ordner des Browsers.",
       "facts": [],
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/composables/useAudioExport.ts",
-          "lines": "206-323"
+          "lines": "206-339"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/AppToolbar.vue",
           "lines": "3-11"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/stores/audioStore.ts",
-          "lines": "1098-1105"
+          "lines": "1111-1118"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -4472,35 +4478,35 @@
         "file not found"
       ],
       "public_url": "https://kodinitools.com/audionormalisierer/app?lang=en",
-      "content": "Depending on the situation:\n- “Export Processed (ZIP)” greyed out or “No processed files to export”: process at least one file first; export unprocessed files individually via “Export” in the row.\n- “Export of … cancelled” or “ZIP export cancelled”: the “Save as” dialog was closed. Click again and choose a location.\n- “Error exporting …” or “Error creating ZIP file”: usually memory ran short. Export fewer files at once, choose WAV or try Chrome or Edge.\n- Export takes long: MP3 and WebM are converted in the browser. Without WebCodecs (e.g. in some Firefox or Safari versions) WebM runs in real time, so a 4-minute track takes about 4 minutes.\n- File not found: without a dialog it goes to the browser’s download folder.\n- A file is missing in the ZIP: two files had the same name without extension.",
+      "content": "Depending on the situation:\n- “Export Processed (ZIP)” greyed out or “No processed files to export”: process at least one file first; export unprocessed files individually via “Export” in the row.\n- “Export of … cancelled” or “ZIP export cancelled”: the “Save as” dialog was closed. Click again and choose a location.\n- “Error exporting …” or “Error creating ZIP file”: usually memory ran short. Export fewer files at once, choose WAV or try Chrome or Edge.\n- Export takes long: MP3 and WebM are converted in the browser. Without WebCodecs (e.g. in some Firefox or Safari versions) WebM runs in real time, so a 4-minute track takes about 4 minutes.\n- File not found: without a dialog it goes to the browser’s download folder.",
       "facts": [],
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/composables/useAudioExport.ts",
-          "lines": "206-323"
+          "lines": "206-339"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/AppToolbar.vue",
           "lines": "3-11"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/stores/audioStore.ts",
-          "lines": "1098-1105"
+          "lines": "1111-1118"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -4524,34 +4530,34 @@
         "falsche dateien"
       ],
       "public_url": "https://kodinitools.com/audionormalisierer/app",
-      "content": "Je nach Situation:\n- Schaltflächen ausgegraut, Hinweis „Erst nach der Normalisierung verfügbar“: Bearbeiten Sie mindestens eine Datei, etwa mit einem Preset.\n- Kein neuer Tab: Der Browser blockiert Pop-ups. Erlauben Sie sie für kodinitools.com und klicken Sie erneut.\n- „Weiterleiten an … fehlgeschlagen“: Die Dateien ließen sich nicht im Browser-Speicher ablegen, etwa im privaten Modus oder bei vollem Speicher. Exportieren Sie die Dateien und laden Sie sie im Ziel-Tool selbst.\n- Im Ziel-Tool fehlen Dateien oder es meldet, dass nichts gefunden wurde: Laden Sie den Tab des Ziel-Tools neu oder leiten Sie erneut weiter.\n- Im Ziel-Tool sind auch unbearbeitete Dateien: Weitergegeben werden alle geladenen Dateien. Entfernen Sie die übrigen vorher mit dem X.",
+      "content": "Je nach Situation:\n- Schaltflächen ausgegraut, Hinweis „Erst nach der Normalisierung verfügbar“: Bearbeiten Sie mindestens eine Datei, etwa mit einem Preset.\n- Kein neuer Tab: Der Browser blockiert Pop-ups. Erlauben Sie sie für kodinitools.com und klicken Sie erneut.\n- „Weiterleiten an … fehlgeschlagen“: Die Dateien ließen sich nicht im Browser-Speicher ablegen, etwa im privaten Modus oder bei vollem Speicher. Exportieren Sie die Dateien und laden Sie sie im Ziel-Tool selbst.\n- Im Ziel-Tool fehlen Dateien oder es meldet, dass nichts gefunden wurde: Leiten Sie erneut weiter; das Ziel-Tool wird erst geladen, wenn die Dateien bereitliegen.\n- Im Ziel-Tool sind auch unbearbeitete Dateien: Weitergegeben werden alle geladenen Dateien. Entfernen Sie die übrigen vorher mit dem X.",
       "facts": [],
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/composables/useSendToTool.ts",
-          "lines": "26-66"
+          "lines": "26-68"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/SendToPanel.vue"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/composables/useSharedFiles.ts",
           "lines": "20-70"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -4575,34 +4581,34 @@
         "wrong files"
       ],
       "public_url": "https://kodinitools.com/audionormalisierer/app?lang=en",
-      "content": "Depending on the situation:\n- Buttons greyed out, note “Available after normalization”: process at least one file, e.g. with a preset.\n- No new tab: the browser blocks pop-ups. Allow them for kodinitools.com and click again.\n- “Could not send to …”: the files could not be stored in the browser storage, e.g. in private mode or with full storage. Export the files and load them in the target tool yourself.\n- Files are missing in the target tool or it reports that nothing was found: reload the target tool’s tab or send again.\n- The target tool also has unprocessed files: all loaded files are passed on. Remove the others with the X first.",
+      "content": "Depending on the situation:\n- Buttons greyed out, note “Available after normalization”: process at least one file, e.g. with a preset.\n- No new tab: the browser blocks pop-ups. Allow them for kodinitools.com and click again.\n- “Could not send to …”: the files could not be stored in the browser storage, e.g. in private mode or with full storage. Export the files and load them in the target tool yourself.\n- Files are missing in the target tool or it reports that nothing was found: send again; the target tool is only loaded once the files are ready.\n- The target tool also has unprocessed files: all loaded files are passed on. Remove the others with the X first.",
       "facts": [],
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/composables/useSendToTool.ts",
-          "lines": "26-66"
+          "lines": "26-68"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/SendToPanel.vue"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/composables/useSharedFiles.ts",
           "lines": "20-70"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -4631,18 +4637,18 @@
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/PlayerBar.vue",
           "lines": "1-118, 183-264"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -4671,18 +4677,18 @@
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/components/PlayerBar.vue",
           "lines": "1-118, 183-264"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -4706,35 +4712,35 @@
         "alter schritt"
       ],
       "public_url": "https://kodinitools.com/audionormalisierer/app",
-      "content": "Mögliche Gründe:\n- Der Cursor steht in einem Eingabefeld (etwa „Globaler RMS-Zielwert“): Dort macht Strg+Z die Eingabe im Feld rückgängig. Klicken Sie neben das Feld oder nutzen Sie die Schaltfläche „Rückgängig“.\n- Ein Vorgang läuft noch: Während Bearbeitung oder Export ist Rückgängig gesperrt.\n- „Nichts rückgängig zu machen“: Es gibt keinen Schritt. Markierungen und Feldwerte werden nicht im Verlauf erfasst.\n- Ältere Schritte fehlen: Gespeichert werden höchstens 50 Schritte oder 512 MiB Audiodaten.\n- Seite neu geladen oder Tab geschlossen: Dateien und Verlauf sind dann verloren und lassen sich nicht wiederherstellen. Laden Sie die Dateien neu; Ihre Originale auf dem Gerät sind unverändert.",
+      "content": "Mögliche Gründe:\n- Der Cursor steht in einem Eingabefeld (etwa „Globaler RMS-Zielwert“): Dort macht Strg+Z die Eingabe im Feld rückgängig. Klicken Sie neben das Feld oder nutzen Sie die Schaltfläche „Rückgängig“.\n- Ein Vorgang läuft noch: Während Bearbeitung oder Export ist Rückgängig gesperrt.\n- „Nichts rückgängig zu machen“: Es gibt keinen Schritt. Markierungen und Feldwerte werden nicht im Verlauf erfasst.\n- Ältere Schritte fehlen: Gespeichert werden höchstens 50 Schritte oder 512 MiB Audiodaten.\n- Seite trotz Rückfrage des Browsers neu geladen oder Tab geschlossen: Dateien und Verlauf sind dann verloren und lassen sich nicht wiederherstellen. Laden Sie die Dateien neu; Ihre Originale auf dem Gerät sind unverändert.",
       "facts": [],
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/composables/useUndoRedoShortcuts.ts",
           "lines": "1-41"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/stores/audioStore.ts",
-          "lines": "329-366"
+          "lines": "334-368"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/utils/history.ts",
           "lines": "20-48"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -4758,35 +4764,35 @@
         "old step"
       ],
       "public_url": "https://kodinitools.com/audionormalisierer/app?lang=en",
-      "content": "Possible reasons:\n- The cursor is in an input field (e.g. “Global RMS Target”): there Ctrl+Z undoes the typing in the field. Click outside the field or use the “Undo” button.\n- An operation is still running: undo is locked during editing or export.\n- “Nothing to undo”: there is no step. Selections and field values are not recorded in the history.\n- Older steps are missing: at most 50 steps or 512 MiB of audio data are kept.\n- Page reloaded or tab closed: files and history are then lost and cannot be restored. Load the files again; your originals on the device are unchanged.",
+      "content": "Possible reasons:\n- The cursor is in an input field (e.g. “Global RMS Target”): there Ctrl+Z undoes the typing in the field. Click outside the field or use the “Undo” button.\n- An operation is still running: undo is locked during editing or export.\n- “Nothing to undo”: there is no step. Selections and field values are not recorded in the history.\n- Older steps are missing: at most 50 steps or 512 MiB of audio data are kept.\n- Page reloaded or tab closed despite the browser’s prompt: files and history are then lost and cannot be restored. Load the files again; your originals on the device are unchanged.",
       "facts": [],
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/composables/useUndoRedoShortcuts.ts",
           "lines": "1-41"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/stores/audioStore.ts",
-          "lines": "329-366"
+          "lines": "334-368"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/utils/history.ts",
           "lines": "20-48"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -4813,34 +4819,34 @@
         "empfohlene einstellungen"
       ],
       "public_url": "https://kodinitools.com/audionormalisierer/app",
-      "content": "So gehen Sie im Audio-Normalizer vor:\n1. Dateien laden und alle markieren.\n2. Preset „Podcast“ (-16 LUFS) wählen, für Hörbücher „Hörbuch (ACX)“ (-19 LUFS, Spitzen -3 dBTP).\n3. Bei hörbarem Grundrauschen „Rauschunterdrückung“ anwenden; die Aufnahme sollte dafür Sprechpausen enthalten.\n4. Mit dem Player und dem Wellensymbol Original und Ergebnis vergleichen.\n5. „Alle analysieren“ prüft LUFS und True Peak.\n6. Als „MP3 320 kbps“ exportieren oder als WAV, wenn Sie danach noch schneiden.\nDie Reihenfolge ist wichtig: Ein Preset startet immer vom Original. Wenden Sie Rauschunterdrückung oder Kompression daher nach dem Preset an. Die Kompression senkt den Pegel; heben Sie danach mit „dB anwenden“ an und kontrollieren Sie den LUFS-Wert. Eine kleinere MP3-Bitrate als 320 kbps bietet das Tool nicht; dafür eignet sich der MP3-Konverter.",
+      "content": "So gehen Sie im Audio-Normalizer vor:\n1. Dateien laden und alle markieren.\n2. Bei hörbarem Grundrauschen „Rauschunterdrückung“ anwenden; die Aufnahme sollte dafür Sprechpausen enthalten. Bei stark schwankender Lautstärke danach „Dynamikkompression“.\n3. Zum Schluss das Preset „Podcast“ (-16 LUFS) wählen, für Hörbücher „Hörbuch (ACX)“ (-19 LUFS, Spitzen -3 dBTP).\n4. Mit dem Player und dem Wellensymbol Original und Ergebnis vergleichen.\n5. „Alle analysieren“ prüft LUFS und True Peak.\n6. Als „MP3 320 kbps“ exportieren oder als WAV, wenn Sie danach noch schneiden.\nDas Preset kommt zuletzt, weil es die Lautheit neu misst und die vorherigen Schritte beibehält; so landet die Datei genau auf dem Zielwert, auch wenn die Kompression sie leiser gemacht hat. Eine kleinere MP3-Bitrate als 320 kbps bietet das Tool nicht; dafür eignet sich der MP3-Konverter.",
       "facts": [],
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/stores/audioStore.ts",
-          "lines": "841-879"
+          "lines": "842-880"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/data/presets.ts"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/workers/dspCore.ts",
-          "lines": "385-573"
+          "lines": "391-579"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
@@ -4867,34 +4873,34 @@
         "recommended settings"
       ],
       "public_url": "https://kodinitools.com/audionormalisierer/app?lang=en",
-      "content": "This is how to proceed in the Audio Normalizer:\n1. Load the files and select them all.\n2. Choose the “Podcast” preset (-16 LUFS), for audiobooks “Audiobook (ACX)” (-19 LUFS, peaks -3 dBTP).\n3. If there is audible background noise, apply “Noise Reduction”; the recording should contain speech pauses for that.\n4. Compare original and result with the player and the wave icon.\n5. “Analyze All” checks LUFS and true peak.\n6. Export as “MP3 320 kbps”, or as WAV if you still want to cut.\nThe order matters: a preset always starts from the original. So apply noise reduction or compression after the preset. Compression lowers the level; raise it afterwards with “Apply dB” and check the LUFS value. The tool does not offer an MP3 bitrate lower than 320 kbps; the MP3 Converter is suited for that.",
+      "content": "This is how to proceed in the Audio Normalizer:\n1. Load the files and select them all.\n2. If there is audible background noise, apply “Noise Reduction”; the recording should contain speech pauses for that. If the volume varies a lot, then “Dynamic Compression”.\n3. Finally choose the “Podcast” preset (-16 LUFS), for audiobooks “Audiobook (ACX)” (-19 LUFS, peaks -3 dBTP).\n4. Compare original and result with the player and the wave icon.\n5. “Analyze All” checks LUFS and true peak.\n6. Export as “MP3 320 kbps”, or as WAV if you still want to cut.\nThe preset comes last because it measures the loudness anew and keeps the previous steps; so the file lands exactly on the target even if compression made it quieter. The tool does not offer an MP3 bitrate lower than 320 kbps; the MP3 Converter is suited for that.",
       "facts": [],
       "provenance": [
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/stores/audioStore.ts",
-          "lines": "841-879"
+          "lines": "842-880"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/data/presets.ts"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/workers/dspCore.ts",
-          "lines": "385-573"
+          "lines": "391-579"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         },
         {
           "repo": "Audio-Normalizer",
-          "commit": "9c3a8c07f9",
+          "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
       ]
