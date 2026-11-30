@@ -23,13 +23,13 @@
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "252ea346bf",
+          "commit": "9fe9362a07",
           "path": "src/content/blog/de/audiodatei-format-aendern.html"
         }
       ],
       "approved": {
         "hash": "5aacf9dc63502223ea94151068a4b52ccee334a5f638d29f920afee59da71690",
-        "date": "2026-11-28",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
@@ -56,13 +56,13 @@
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "252ea346bf",
+          "commit": "9fe9362a07",
           "path": "src/content/blog/de/audiodatei-format-aendern.html"
         }
       ],
       "approved": {
         "hash": "81181175f26efa8a29e3f7038501a6e296959242129d72f126fc6b593c02e63a",
-        "date": "2026-11-28",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
@@ -89,13 +89,13 @@
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "252ea346bf",
+          "commit": "9fe9362a07",
           "path": "src/content/blog/de/audiodatei-format-aendern.html"
         }
       ],
       "approved": {
         "hash": "9a469a6e320293b2743f01468a429f96fd0f0ecd1ddfadb389878e067061c706",
-        "date": "2026-11-28",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
@@ -117,18 +117,18 @@
         "online"
       ],
       "public_url": "https://kodinitools.com/blog/audiodatei-format-aendern/",
-      "content": "Audio Konverter öffnen\nBesuchen Sie kodinitools.com/audiokonverter – DSGVO-konform, keine Registrierung.\nAudiodatei hochladen\nUnterstützt werden MP3, WAV, OGG, FLAC, AAC, M4A, AIFF und weitere gängige Formate.\nZielformat auswählen\nWählen Sie das gewünschte Ausgabeformat aus dem Dropdown-Menü.\nQualität / Bitrate einstellen (optional)\nFür MP3: 192 kbps (gut) oder 320 kbps (sehr gut). Für Podcasts: 128 kbps reicht aus.\nKonvertieren & herunterladen\nDie Datei wird auf unseren sicheren Servern verarbeitet und nach dem Download automatisch gelöscht.",
+      "content": "Audio Konverter öffnen\nBesuchen Sie kodinitools.com/audiokonverter – DSGVO-konform, keine Registrierung.\nAudiodatei hochladen\nUnterstützt werden MP3, WAV, OGG, FLAC, AAC, M4A, AIFF und weitere gängige Formate.\nZielformat auswählen\nWählen Sie das gewünschte Ausgabeformat aus dem Dropdown-Menü.\nQualität einstellen (optional)\nMit dem Regler von „Niedrig“ bis „Maximum“; unter dem Regler steht die Bitrate. Für MP3 sind 192 kbps (Stufe 5) gut, 320 kbps (ab Stufe 8) sehr gut; für Podcasts reichen 128 kbps (Stufe 3).\nKonvertieren & herunterladen\nDateien bis 20 MB werden direkt in Ihrem Browser umgewandelt. Größere Dateien verarbeitet unser Server; die Originaldatei wird danach sofort gelöscht, das Ergebnis spätestens nach 6 Stunden.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "252ea346bf",
+          "commit": "9fe9362a07",
           "path": "src/content/blog/de/audiodatei-format-aendern.html"
         }
       ],
       "approved": {
-        "hash": "90a4d82e7bfbb074e1000fe92c1ae686c8371855efe092c86d73965a6ffc6702",
-        "date": "2026-11-28",
+        "hash": "9c281350c9c34e73ec9df0efe70243e6d683a3757b798180106fbbdecdc8e5ac",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
@@ -150,18 +150,19 @@
         "ändern"
       ],
       "public_url": "https://kodinitools.com/blog/audiodatei-format-aendern/",
-      "content": "Viele kostenlose Online-Konverter aus dem Nicht-EU-Ausland speichern Ihre hochgeladenen Dateien dauerhaft oder geben sie an Dritte weiter. Das ist in der EU problematisch – besonders bei Dateien mit personenbezogenen Inhalten (Sprachnachrichten, Interviews, Meetings).\nDSGVO-konform bedeutet konkret:\n- Server-Standort in der EU (oder Schweiz mit Angemessenheitsbeschluss)\n- Hochgeladene Dateien werden nach der Konvertierung automatisch gelöscht\n- Keine Weitergabe der Dateien an Drittanbieter\n- Klare Datenschutzerklärung mit Angabe der Speicherdauer\nKodiniTools Audio Konverter: Alle hochgeladenen Audiodateien werden nach der Verarbeitung automatisch von unseren Servern gelöscht. Der Standort ist in der EU/Schweiz, vollständig DSGVO-konform.",
+      "content": "Viele kostenlose Online-Konverter aus dem Nicht-EU-Ausland speichern Ihre hochgeladenen Dateien dauerhaft oder geben sie an Dritte weiter. Das ist in der EU problematisch – besonders bei Dateien mit personenbezogenen Inhalten (Sprachnachrichten, Interviews, Meetings).\nDSGVO-konform bedeutet konkret:\n- Server-Standort in der EU (oder Schweiz mit Angemessenheitsbeschluss)\n- Hochgeladene Dateien werden nach der Konvertierung automatisch gelöscht\n- Keine Weitergabe der Dateien an Drittanbieter\n- Klare Datenschutzerklärung mit Angabe der Speicherdauer\nKodiniTools Audio Konverter: Dateien bis 20 MB werden im Browser umgewandelt und nicht hochgeladen. Hochgeladene Originaldateien werden direkt nach der Umwandlung gelöscht, die Ergebnisse spätestens nach 6 Stunden. Der Standort ist in der EU/Schweiz, vollständig DSGVO-konform.",
       "facts": [],
+      "review_note": "Text behauptet reine Browser-Verarbeitung; laut Code verarbeitet das Tool teilweise auf dem Server.",
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "252ea346bf",
+          "commit": "9fe9362a07",
           "path": "src/content/blog/de/audiodatei-format-aendern.html"
         }
       ],
       "approved": {
-        "hash": "68d817aaa28ee3bb800941d34cccc82d02da81641fcfee66677be5dd18fc8571",
-        "date": "2026-11-28",
+        "hash": "488872ebbabb8f80e1ab61658b15d9aa2264197dd094dadb1faf6dd50fb7a715",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
@@ -188,13 +189,13 @@
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "252ea346bf",
+          "commit": "9fe9362a07",
           "path": "src/content/blog/de/audiodatei-format-aendern.html"
         }
       ],
       "approved": {
         "hash": "c89543bf3b2c4c06a5d68e280d6615d615fd76a73290b8f09f15c15ed7c41cde",
-        "date": "2026-11-28",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
@@ -220,13 +221,13 @@
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "252ea346bf",
+          "commit": "9fe9362a07",
           "path": "src/content/blog/en/change-audio-file-format.html"
         }
       ],
       "approved": {
         "hash": "a5436df58ce4cf96dbfe03f376a2f158a31a62ce5d19dd6a8343bfdef64f49e6",
-        "date": "2026-11-28",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
@@ -253,13 +254,13 @@
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "252ea346bf",
+          "commit": "9fe9362a07",
           "path": "src/content/blog/en/change-audio-file-format.html"
         }
       ],
       "approved": {
         "hash": "22af11eaff6d20deb568734773e37eadd04d444e9cefb5fc3eddd282bc90673e",
-        "date": "2026-11-28",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
@@ -286,13 +287,13 @@
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "252ea346bf",
+          "commit": "9fe9362a07",
           "path": "src/content/blog/en/change-audio-file-format.html"
         }
       ],
       "approved": {
         "hash": "5526f578ad81a9c48381cb5818d1d3678210cb05aff511bbff10938ad768a14b",
-        "date": "2026-11-28",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
@@ -314,18 +315,18 @@
         "free"
       ],
       "public_url": "https://kodinitools.com/en/blog/change-audio-file-format/",
-      "content": "Open the Audio Converter\nVisit kodinitools.com/audiokonverter — GDPR compliant, no registration.\nUpload your audio file\nSupported formats include MP3, WAV, OGG, FLAC, AAC, M4A, AIFF and other common formats.\nSelect the target format\nChoose your desired output format from the dropdown menu.\nSet quality / bitrate (optional)\nFor MP3: 192 kbps (good) or 320 kbps (very good). For podcasts: 128 kbps is sufficient.\nConvert & download\nThe file is processed on our secure servers and automatically deleted after download.",
+      "content": "Open the Audio Converter\nVisit kodinitools.com/audiokonverter — GDPR compliant, no registration.\nUpload your audio file\nSupported formats include MP3, WAV, OGG, FLAC, AAC, M4A, AIFF and other common formats.\nSelect the target format\nChoose your desired output format from the dropdown menu.\nSet quality (optional)\nUse the slider from “Low” to “Maximum”; the bitrate is shown below it. For MP3, 192 kbps (level 5) is good and 320 kbps (level 8 and up) very good; for podcasts 128 kbps (level 3) is enough.\nConvert & download\nFiles up to 20 MB are converted directly in your browser. Larger files are processed on our server; the original is deleted right afterwards, the result after 6 hours at the latest.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "252ea346bf",
+          "commit": "9fe9362a07",
           "path": "src/content/blog/en/change-audio-file-format.html"
         }
       ],
       "approved": {
-        "hash": "a9df2dbf3b63415b74b173d8a341754c27844243369e92e85edc7543b8d422e8",
-        "date": "2026-11-28",
+        "hash": "1e8cfcb046ae57a7eaf1889d1efdbe19e3608784cb3b6668ad10d3b4cbd09ce0",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
@@ -347,18 +348,19 @@
         "format"
       ],
       "public_url": "https://kodinitools.com/en/blog/change-audio-file-format/",
-      "content": "Many free online converters from outside the EU permanently store your uploaded files or share them with third parties. This is problematic in the EU — especially for files with personal content (voice messages, interviews, meetings).\nGDPR-compliant means specifically:\n- Server location in the EU (or Switzerland with adequacy decision)\n- Uploaded files are automatically deleted after conversion\n- No sharing of files with third-party providers\n- Clear privacy policy stating the retention period\nKodiniTools Audio Converter: All uploaded audio files are automatically deleted from our servers after processing. Server location is in the EU/Switzerland, fully GDPR compliant.",
+      "content": "Many free online converters from outside the EU permanently store your uploaded files or share them with third parties. This is problematic in the EU — especially for files with personal content (voice messages, interviews, meetings).\nGDPR-compliant means specifically:\n- Server location in the EU (or Switzerland with adequacy decision)\n- Uploaded files are automatically deleted after conversion\n- No sharing of files with third-party providers\n- Clear privacy policy stating the retention period\nKodiniTools Audio Converter: Files up to 20 MB are converted in your browser and not uploaded. Uploaded originals are deleted right after conversion, the results after 6 hours at the latest. Server location is in the EU/Switzerland, fully GDPR compliant.",
       "facts": [],
+      "review_note": "Text behauptet reine Browser-Verarbeitung; laut Code verarbeitet das Tool teilweise auf dem Server.",
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "252ea346bf",
+          "commit": "9fe9362a07",
           "path": "src/content/blog/en/change-audio-file-format.html"
         }
       ],
       "approved": {
-        "hash": "01cbfe2e9d8857be77055a8f6181a13a17c1d437c141ccb7282848293f3c43b1",
-        "date": "2026-11-28",
+        "hash": "26abb306b27fe083e4f3a58731660da1ad93ce218b561ce7d29207fb34d20308",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
@@ -385,13 +387,13 @@
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "252ea346bf",
+          "commit": "9fe9362a07",
           "path": "src/content/blog/en/change-audio-file-format.html"
         }
       ],
       "approved": {
         "hash": "466fc788f3b1b462a964ed5ea4c5af090249d7a4f06543ed1e0adbcabff55644",
-        "date": "2026-11-28",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
@@ -413,13 +415,13 @@
       "provenance": [
         {
           "repo": "Audiokonverter",
-          "commit": "c8c8a868b9",
+          "commit": "0fa0aa19da",
           "path": "src/locales/de.ts"
         }
       ],
       "approved": {
         "hash": "1adfe36adebaf65676e382b2babd8b9daa89f1d8261d3baf55afd023ed2acd05",
-        "date": "2026-11-28",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
@@ -436,18 +438,18 @@
         "audiokonverter"
       ],
       "public_url": "https://kodinitools.com/audiokonverter/",
-      "content": "Höhere Qualität = besserer Sound, größere Datei.",
+      "content": "Mit dem Regler wählen Sie eine von 10 Stufen, von „Niedrig“ bis „Maximum“ (Standard: Stufe 7). Unter dem Regler steht, was die Stufe beim gewählten Format bedeutet, etwa 256 kbps bei MP3 oder 24 Bit bei WAV. Höhere Stufe heißt besserer Klang und größere Datei; bei FLAC ändert sich nur die Kompression, der Klang bleibt verlustfrei.",
       "facts": [],
       "provenance": [
         {
           "repo": "Audiokonverter",
-          "commit": "c8c8a868b9",
+          "commit": "0fa0aa19da",
           "path": "src/locales/de.ts"
         }
       ],
       "approved": {
-        "hash": "f4214814ed8372845c0bae9a1a34318de7163b07bbdfe5a418e0e9c70d5d0e53",
-        "date": "2026-11-28",
+        "hash": "dc1f88526d4bd1522e91534c11d5a61b1dad278dc77cb7f7f09dba43209a2cb0",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
@@ -464,18 +466,18 @@
         "sicher"
       ],
       "public_url": "https://kodinitools.com/audiokonverter/",
-      "content": "Dateien bis 20 MB werden direkt in Ihrem Browser umgewandelt und verlassen Ihr Gerät nicht. Größere Dateien werden auf den KodiniTools-Server übertragen und dort umgewandelt. Die Originaldatei wird nach der Umwandlung gelöscht, das Ergebnis spätestens nach 6 Stunden automatisch entfernt.",
+      "content": "Dateien bis 20 MB werden direkt in Ihrem Browser umgewandelt und verlassen Ihr Gerät nicht. Größere Dateien, und kleine nur dann, wenn die Umwandlung im Browser nicht möglich ist, werden auf den KodiniTools-Server übertragen; die Dateiliste zeigt dann „Server“. Dort wird die Originaldatei direkt nach der Umwandlung gelöscht, das Ergebnis spätestens nach 6 Stunden.",
       "facts": [],
       "provenance": [
         {
           "repo": "Audiokonverter",
-          "commit": "c8c8a868b9",
+          "commit": "0fa0aa19da",
           "path": "src/locales/de.ts"
         }
       ],
       "approved": {
-        "hash": "88618f3456b69f0e49e7fe3e05222a43ba66aa0ee9ab8c52c17e3321540ea81c",
-        "date": "2026-11-28",
+        "hash": "10bd8f3b8efdfb6ef1f894c3ca776f5795a4b003f6ae3770d891bd084d7fed9a",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
@@ -493,18 +495,18 @@
         "konvertieren"
       ],
       "public_url": "https://kodinitools.com/audiokonverter/",
-      "content": "Klar! Einfach mehrere Dateien hochladen.",
+      "content": "Ja. Wählen Sie mehrere Dateien, einen ganzen Ordner oder ein ZIP-Archiv. „Konvertieren“ wandelt alle in das gewählte Format um; danach laden Sie sie einzeln, mit „Alle laden“ oder als „ZIP Download“ herunter.",
       "facts": [],
       "provenance": [
         {
           "repo": "Audiokonverter",
-          "commit": "c8c8a868b9",
+          "commit": "0fa0aa19da",
           "path": "src/locales/de.ts"
         }
       ],
       "approved": {
-        "hash": "2ad83281bcb9e7a7ac8856673ad5769c6128f5cc5f8deeb228e182916ca00650",
-        "date": "2026-11-28",
+        "hash": "248caa3c90379317bdeada09638a02a189bcaa32fee76a4470c4139d426d988c",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
@@ -526,13 +528,13 @@
       "provenance": [
         {
           "repo": "Audiokonverter",
-          "commit": "c8c8a868b9",
+          "commit": "0fa0aa19da",
           "path": "src/locales/en.ts"
         }
       ],
       "approved": {
         "hash": "29b13c58d4daf1f46725a2419294c2a7df681cfd321786f5bd8811b463aabb97",
-        "date": "2026-11-28",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
@@ -549,18 +551,18 @@
         "mean"
       ],
       "public_url": "https://kodinitools.com/audiokonverter/?lang=en",
-      "content": "Higher quality = better sound, larger file.",
+      "content": "The slider sets one of 10 levels, from “Low” to “Maximum” (default: level 7). Below the slider you see what the level means for the chosen format, e.g. 256 kbps for MP3 or 24-bit for WAV. A higher level means better sound and a larger file; for FLAC only the compression changes and the sound stays lossless.",
       "facts": [],
       "provenance": [
         {
           "repo": "Audiokonverter",
-          "commit": "c8c8a868b9",
+          "commit": "0fa0aa19da",
           "path": "src/locales/en.ts"
         }
       ],
       "approved": {
-        "hash": "9e6569e5ea366321b43bd47399396166cad1e3fde23a0987449bf16ba0b6ecac",
-        "date": "2026-11-28",
+        "hash": "36e4b325b0b822cd295d93b449dfd1b06139bcf71efc294f38d2dcd8799ee3ce",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
@@ -577,18 +579,18 @@
         "audiokonverter"
       ],
       "public_url": "https://kodinitools.com/audiokonverter/?lang=en",
-      "content": "Files up to 20 MB are converted directly in your browser and do not leave your device. Larger files are sent to the KodiniTools server and converted there. The original is deleted after conversion, the result is removed automatically after 6 hours at the latest.",
+      "content": "Files up to 20 MB are converted directly in your browser and do not leave your device. Larger files, and small ones only if the browser cannot convert them, are sent to the KodiniTools server; the file list then shows “Server”. There the original is deleted right after the conversion, the result after 6 hours at the latest.",
       "facts": [],
       "provenance": [
         {
           "repo": "Audiokonverter",
-          "commit": "c8c8a868b9",
+          "commit": "0fa0aa19da",
           "path": "src/locales/en.ts"
         }
       ],
       "approved": {
-        "hash": "57f41e5f1e97a134aa7fda49f0c5459b88666d206edf9f53a9be7be084344d7f",
-        "date": "2026-11-28",
+        "hash": "29f27e5811e7353370531248791e8fc1267a39d0189bb22553f1f9a484b035f1",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
@@ -606,18 +608,18 @@
         "once"
       ],
       "public_url": "https://kodinitools.com/audiokonverter/?lang=en",
-      "content": "Sure! Just upload multiple files.",
+      "content": "Yes. Choose several files, a whole folder or a ZIP archive. “Convert” turns them all into the chosen format; then download them one by one, with “Download All” or as a “ZIP Download”.",
       "facts": [],
       "provenance": [
         {
           "repo": "Audiokonverter",
-          "commit": "c8c8a868b9",
+          "commit": "0fa0aa19da",
           "path": "src/locales/en.ts"
         }
       ],
       "approved": {
-        "hash": "7a546bf12d9b7cd930e8d3d5781175477b0bf3ac2b1b94d41d83f0d8386c9e88",
-        "date": "2026-11-28",
+        "hash": "50d7b0ec83a214e13624cc624991f55d3cbd179ad289a00d47cd7950fc2772c8",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     }

@@ -335,20 +335,6 @@
       "source_hash": "7f43b7943c38"
     },
     {
-      "id": "audiokonverter.faq.faq-questions-privacy-q.de",
-      "verdict": "korrigiert",
-      "reason": "Text: Ergebnis wird nach der Konvertierung gelöscht. Code: Original wird nach der Umwandlung gelöscht, das Ergebnis spätestens nach 6 Stunden; Grenze für den Browser ist „bis 20 MB“ (WasmAudioService.ts:7,23; backend/server.js).",
-      "source_hash": "b4bc5e3bcb5e",
-      "content": "Dateien bis 20 MB werden direkt in Ihrem Browser umgewandelt und verlassen Ihr Gerät nicht. Größere Dateien werden auf den KodiniTools-Server übertragen und dort umgewandelt. Die Originaldatei wird nach der Umwandlung gelöscht, das Ergebnis spätestens nach 6 Stunden automatisch entfernt."
-    },
-    {
-      "id": "audiokonverter.faq.faq-questions-privacy-q.en",
-      "verdict": "korrigiert",
-      "reason": "Text: Ergebnis wird nach der Konvertierung gelöscht. Code: Original wird nach der Umwandlung gelöscht, das Ergebnis spätestens nach 6 Stunden; Grenze für den Browser ist „bis 20 MB“ (WasmAudioService.ts:7,23; backend/server.js).",
-      "source_hash": "9e973a05b464",
-      "content": "Files up to 20 MB are converted directly in your browser and do not leave your device. Larger files are sent to the KodiniTools server and converted there. The original is deleted after conversion, the result is removed automatically after 6 hours at the latest."
-    },
-    {
       "id": "bildkonverter.faq.faq-items-privacy-question.de",
       "verdict": "korrigiert",
       "reason": "Text nennt Löschung „spätestens innerhalb von 15 Minuten“. Code (Stand 23edabb): Upload nur im Arbeitsspeicher bzw. temporäre Datei, die direkt nach der Umwandlung gelöscht wird (backend-deploy/routes/convert.js:12,150-162,219); Browser/Server-Aufteilung nach src/utils/formatInfo.ts und src/utils/fileUtils.ts (AVIF-Speichern über Server, HEIC nicht lesbar, HEIF und BMP keine Ausgabeformate).",
