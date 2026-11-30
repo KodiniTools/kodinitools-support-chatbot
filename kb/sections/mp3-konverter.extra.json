@@ -114,31 +114,35 @@
         "zu groß"
       ],
       "public_url": "https://kodinitools.com/mp3konverter/app/",
-      "content": "- „Bitte wählen Sie gültige Audiodateien aus“: Die Datei ist keine Audiodatei. Möglich sind z. B. MP3, WAV, OGG, M4A, FLAC, AAC und WMA.\n- „Fehler bei der Konvertierung: …“: Die Datei ist möglicherweise beschädigt, größer als 100 MB oder die Umwandlung dauerte zu lange. Versuchen Sie es mit „Erneut versuchen“ oder mit einer anderen Datei.\n- „Konvertierung abgebrochen“: Sie haben „Abbrechen“ gewählt. Bereits umgewandelte Dateien stehen weiter unter „Konvertierte Dateien“.",
+      "content": "- „Bitte wählen Sie gültige Audiodateien aus“: Unter den gewählten Dateien ist keine Audiodatei. Möglich sind z. B. MP3, WAV, OGG, M4A, FLAC, AAC und WMA.\n- „„…“ ist größer als 100 MB und wurde nicht hinzugefügt“: Pro Datei sind höchstens 100 MB möglich; der Audio-Konverter nimmt bis 300 MB an.\n- „„…“ konnte nicht gelesen werden. Ist es eine intakte Audiodatei?“: Die Datei ist beschädigt oder kein echtes Audio. Die übrigen Dateien werden weiter umgewandelt; „Erneut versuchen“ wiederholt nur die fehlgeschlagenen.\n- „Die Umwandlung von „…“ hat zu lange gedauert.“: Kürzen oder teilen Sie die Datei.\n- „Konvertierung abgebrochen“: Sie haben „Abbrechen“ gewählt. Bereits umgewandelte Dateien stehen weiter unter „Konvertierte Dateien“.",
       "facts": [
         "mp3-konverter.ui_limit"
       ],
       "provenance": [
         {
           "repo": "MP3-Konverter",
-          "commit": "0795dae592",
+          "commit": "3a9f77974a",
+          "path": "src/stores/converter.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "backend/server.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
           "path": "src/locales/de.json"
         },
         {
           "repo": "MP3-Konverter",
-          "commit": "0795dae592",
+          "commit": "3a9f77974a",
           "path": "src/locales/en.json"
-        },
-        {
-          "repo": "MP3-Konverter",
-          "commit": "0795dae592",
-          "path": "backend/server.js",
-          "lines": "40-55,236-242"
         }
       ],
       "approved": {
-        "hash": "771f44fb40523fdf2dc14f1b891350dd0d8899d78634cf05e98afb04325648a0",
-        "date": "2026-11-28",
+        "hash": "bef501acaf6cec3d87fc00e802d188f88041233c61832c071f720d5594e9199a",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
@@ -157,31 +161,3370 @@
         "too large"
       ],
       "public_url": "https://kodinitools.com/mp3konverter/app/?lang=en",
-      "content": "- “Please select valid audio files”: the file is not an audio file. Supported are, for example, MP3, WAV, OGG, M4A, FLAC, AAC and WMA.\n- “Conversion failed: …”: the file may be damaged, larger than 100 MB, or the conversion took too long. Use “Retry” or try another file.\n- “Conversion cancelled”: you chose “Cancel”. Files that were already converted remain under “Converted Files”.",
+      "content": "- “Please select valid audio files”: none of the selected files is an audio file. Supported are, for example, MP3, WAV, OGG, M4A, FLAC, AAC and WMA.\n- ““…” is larger than 100 MB and was not added”: at most 100 MB per file are possible; the Audio Converter accepts up to 300 MB.\n- ““…” could not be read. Is it an intact audio file?”: the file is damaged or not real audio. The other files continue to be converted; “Retry” repeats only the failed ones.\n- “Converting “…” took too long.”: shorten or split the file.\n- “Conversion cancelled”: you chose “Cancel”. Files that were already converted remain under “Converted Files”.",
       "facts": [
         "mp3-konverter.ui_limit"
       ],
       "provenance": [
         {
           "repo": "MP3-Konverter",
-          "commit": "0795dae592",
+          "commit": "3a9f77974a",
+          "path": "src/stores/converter.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "backend/server.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
           "path": "src/locales/de.json"
         },
         {
           "repo": "MP3-Konverter",
-          "commit": "0795dae592",
+          "commit": "3a9f77974a",
           "path": "src/locales/en.json"
-        },
-        {
-          "repo": "MP3-Konverter",
-          "commit": "0795dae592",
-          "path": "backend/server.js",
-          "lines": "40-55,236-242"
         }
       ],
       "approved": {
-        "hash": "10d9f0746605c313338ad98db9469a1dfb2438dc6a1f1a939917b8f808a568c5",
-        "date": "2026-11-28",
+        "hash": "675a89f06431785512984fa17957659b7821a02a8e73366fb02f601697c485d1",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.ueberblick.ueberblick.de",
+      "tool_id": "mp3-konverter",
+      "lang": "de",
+      "topic": "ueberblick",
+      "status": "freigegeben",
+      "title": "Was kann der MP3-Konverter? Aufbau der Seite",
+      "keywords": [
+        "überblick",
+        "was kann",
+        "funktionen",
+        "welche funktionen",
+        "aufbau",
+        "aufgebaut",
+        "mp3-konverter",
+        "mp3 konverter",
+        "in mp3 umwandeln",
+        "wo finde ich",
+        "startseite",
+        "app"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/",
+      "content": "Der MP3-Konverter wandelt Audiodateien in MP3 oder AAC um, einzeln oder mehrere nacheinander. Er ist kostenlos und ohne Anmeldung nutzbar. Die Umwandlung läuft auf dem KodiniTools-Server.\nDie Startseite erklärt Vorteile, Ablauf und häufige Fragen; „Jetzt Audiodateien konvertieren“ oder der Reiter „App“ öffnet das Werkzeug. Mit „Startseite“ kommen Sie zurück.\nIn der App stehen untereinander: das Ablagefeld mit „Dateien auswählen“, die „Playliste“ mit Ihren Dateien zum Vorhören, die „Konvertierungsoptionen“ („Audio-Codec:“ und „Bitrate:“), der Knopf „Konvertieren“ mit Fortschrittsbalken und darunter „Konvertierte Dateien“ mit „Speichern“. Beim Vorhören erscheint unten eine Player-Leiste.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/views/LandingView.vue"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/views/ConverterView.vue"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/router/index.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/components/layout/AppHeader.vue",
+          "lines": "1-20"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/de.json"
+        }
+      ],
+      "approved": {
+        "hash": "86b3640d05d6172cce0544dcd70c914f60520367625e46d74c6b31a56c09041d",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.ueberblick.ueberblick.en",
+      "tool_id": "mp3-konverter",
+      "lang": "en",
+      "topic": "ueberblick",
+      "status": "freigegeben",
+      "title": "What can the MP3 Converter do? Page layout",
+      "keywords": [
+        "overview",
+        "what can it do",
+        "features",
+        "what features",
+        "layout",
+        "laid out",
+        "mp3 converter",
+        "convert to mp3",
+        "where do i find",
+        "home page",
+        "app"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/?lang=en",
+      "content": "The MP3 Converter converts audio files to MP3 or AAC, one file or several one after another. It is free and needs no sign-up. The conversion runs on the KodiniTools server.\nThe start page explains benefits, workflow and common questions; “Convert audio files now” or the “App” tab opens the tool. “Home” takes you back.\nIn the app, from top to bottom: the drop area with “Select Files”, the “Playlist” with your files for preview, the “Conversion Options” (“Audio Codec:” and “Bitrate:”), the “Convert” button with a progress bar and below it “Converted Files” with “Save”. When you preview a file, a player bar appears at the bottom.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/views/LandingView.vue"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/views/ConverterView.vue"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/router/index.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/components/layout/AppHeader.vue",
+          "lines": "1-20"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/de.json"
+        }
+      ],
+      "approved": {
+        "hash": "6611256ff5dbfeacf4098a338f502074e0f53a9725e07797abe5ecc3c6077e90",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.faq.kosten.de",
+      "tool_id": "mp3-konverter",
+      "lang": "de",
+      "topic": "faq",
+      "status": "freigegeben",
+      "title": "Kostet der MP3-Konverter etwas? Brauche ich ein Konto?",
+      "keywords": [
+        "kosten",
+        "kostenlos",
+        "gratis",
+        "preis",
+        "anmeldung",
+        "registrierung",
+        "konto",
+        "account",
+        "login",
+        "premium"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/",
+      "content": "Nein. Der MP3-Konverter ist kostenlos und ohne Anmeldung oder Konto nutzbar. Es gibt keine Premium-Funktionen. Es gilt nur die Größengrenze von 100 MB pro Datei.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/de.json"
+        }
+      ],
+      "approved": {
+        "hash": "bf7e33759c090fe01cf98637d08688829d9f181ed8776583188294d8a9910568",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.faq.kosten.en",
+      "tool_id": "mp3-konverter",
+      "lang": "en",
+      "topic": "faq",
+      "status": "freigegeben",
+      "title": "Does the MP3 Converter cost anything? Do I need an account?",
+      "keywords": [
+        "cost",
+        "free",
+        "price",
+        "sign up",
+        "registration",
+        "account",
+        "login",
+        "premium"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/?lang=en",
+      "content": "No. The MP3 Converter is free and can be used without signing up or an account. There are no premium features. Only the size limit of 100 MB per file applies.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/de.json"
+        }
+      ],
+      "approved": {
+        "hash": "1b7b5b14328f51a4535627d2c889a576e8ab190bdd545f0806afe549fff4a34f",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.faq.unterschied-audiokonverter.de",
+      "tool_id": "mp3-konverter",
+      "lang": "de",
+      "topic": "faq",
+      "status": "freigegeben",
+      "title": "MP3-Konverter oder Audio-Konverter: Welches Werkzeug passt?",
+      "keywords": [
+        "unterschied",
+        "audio-konverter",
+        "audiokonverter",
+        "welches werkzeug",
+        "welches tool",
+        "vergleich",
+        "besser",
+        "wav",
+        "flac",
+        "anderes format",
+        "im browser"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/",
+      "content": "Beide wandeln Audiodateien um, sie unterscheiden sich so:\n- MP3-Konverter: Ziel nur MP3 oder AAC (.m4a), Bitrate 128 bis 320 kbps, bis 100 MB pro Datei. Jede Datei wird auf den KodiniTools-Server hochgeladen und dort umgewandelt.\n- Audio-Konverter: neun Zielformate (MP3, WAV, FLAC, OGG, AAC, M4A, OPUS, AIFF, WMA), bis 300 MB pro Datei, auch Ordner und ZIP-Archive. Dateien bis 20 MB wandelt er direkt im Browser um, sie verlassen Ihr Gerät nicht.\nFür eine schnelle MP3 oder eine kleinere Bitrate genügt der MP3-Konverter. Brauchen Sie WAV, FLAC oder ein anderes Format, oder sollen kleine Dateien Ihr Gerät nicht verlassen, nehmen Sie den Audio-Konverter.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/stores/converter.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "backend/server.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/de.json"
+        }
+      ],
+      "approved": {
+        "hash": "b9b475d2f1104565a6021401a0486f77f864202c60f4278d154cd1b338515fe0",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.faq.unterschied-audiokonverter.en",
+      "tool_id": "mp3-konverter",
+      "lang": "en",
+      "topic": "faq",
+      "status": "freigegeben",
+      "title": "MP3 Converter or Audio Converter: which tool fits?",
+      "keywords": [
+        "difference",
+        "audio converter",
+        "which tool",
+        "compare",
+        "comparison",
+        "better",
+        "wav",
+        "flac",
+        "other format",
+        "in the browser"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/?lang=en",
+      "content": "Both convert audio files; they differ like this:\n- MP3 Converter: target MP3 or AAC (.m4a) only, bitrate 128 to 320 kbps, up to 100 MB per file. Every file is uploaded to the KodiniTools server and converted there.\n- Audio Converter: nine target formats (MP3, WAV, FLAC, OGG, AAC, M4A, OPUS, AIFF, WMA), up to 300 MB per file, also folders and ZIP archives. Files up to 20 MB are converted right in the browser and do not leave your device.\nFor a quick MP3 or a smaller bitrate, the MP3 Converter is enough. If you need WAV, FLAC or another format, or small files should not leave your device, use the Audio Converter.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/stores/converter.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "backend/server.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/de.json"
+        }
+      ],
+      "approved": {
+        "hash": "ed85b3f922c70b78c2e7122ec6401669ad2b5dc12a31232de20b384922d03920",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.technik.eingabeformate.de",
+      "tool_id": "mp3-konverter",
+      "lang": "de",
+      "topic": "technik",
+      "status": "freigegeben",
+      "title": "Welche Dateien kann ich in den MP3-Konverter laden?",
+      "keywords": [
+        "eingabeformate",
+        "formate",
+        "welche dateien",
+        "unterstützt",
+        "wav",
+        "flac",
+        "ogg",
+        "m4a",
+        "aac",
+        "wma",
+        "mp3",
+        "opus",
+        "aiff",
+        "dateityp",
+        "endung"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/app/",
+      "content": "Angenommen werden Audiodateien, zum Beispiel MP3, WAV, FLAC, OGG, M4A, AAC und WMA. Erkannt wird am Dateityp (Audio) oder an diesen Endungen; meldet Ihr System eine Datei als Audio (etwa OPUS oder AIFF), wird sie ebenfalls angenommen und auf dem Server umgewandelt, soweit sie lesbar ist.\nNicht angenommen werden Videos (z. B. MP4, MOV), Bilder, Dokumente, Ordner, ZIP-Archive und Wiedergabelisten wie M3U. Dann erscheint „Bitte wählen Sie gültige Audiodateien aus“; die Audiodateien einer gemischten Auswahl werden trotzdem übernommen.\nHöchstgröße: 100 MB pro Datei.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/stores/converter.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/views/ConverterView.vue"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/components/converter/FileUpload.vue",
+          "lines": "30-38"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/de.json"
+        }
+      ],
+      "approved": {
+        "hash": "c0968644d7983b91df7f2ef011ef2bfff4f4cff30bfbcf9e8c45516ed62c0c16",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.technik.eingabeformate.en",
+      "tool_id": "mp3-konverter",
+      "lang": "en",
+      "topic": "technik",
+      "status": "freigegeben",
+      "title": "Which files can I load into the MP3 Converter?",
+      "keywords": [
+        "input formats",
+        "formats",
+        "which files",
+        "supported",
+        "wav",
+        "flac",
+        "ogg",
+        "m4a",
+        "aac",
+        "wma",
+        "mp3",
+        "opus",
+        "aiff",
+        "file type",
+        "extension"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/app/?lang=en",
+      "content": "Audio files are accepted, for example MP3, WAV, FLAC, OGG, M4A, AAC and WMA. They are recognised by file type (audio) or by these extensions; if your system reports a file as audio (such as OPUS or AIFF), it is accepted too and converted on the server, as long as it is readable.\nNot accepted are videos (e.g. MP4, MOV), images, documents, folders, ZIP archives and playlists such as M3U. Then “Please select valid audio files” appears; the audio files of a mixed selection are still added.\nMaximum size: 100 MB per file.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/stores/converter.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/views/ConverterView.vue"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/components/converter/FileUpload.vue",
+          "lines": "30-38"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/de.json"
+        }
+      ],
+      "approved": {
+        "hash": "178d337a62e0cff5ee466773dde01ba6a101470f75139fd7b78550f12b6ab841",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.technik.ausgabeformate.de",
+      "tool_id": "mp3-konverter",
+      "lang": "de",
+      "topic": "technik",
+      "status": "freigegeben",
+      "title": "In welche Formate wandelt der MP3-Konverter um? MP3 oder AAC?",
+      "keywords": [
+        "ausgabeformat",
+        "zielformat",
+        "aac",
+        "m4a",
+        "mp3",
+        "lame",
+        "audio-codec",
+        "codec",
+        "welches format",
+        "mp3 oder aac",
+        "unterschied"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/app/",
+      "content": "Unter „Audio-Codec:“ wählen Sie „MP3 (LAME)“ (voreingestellt) oder „AAC“. Der Hinweis „Ausgabe: MP3 · 192 kbps“ zeigt die aktuelle Wahl.\n- MP3 läuft auf praktisch jedem Gerät, Auto-Radio und Player. Titel, Künstler und Cover der Quelldatei werden übernommen.\n- AAC wird als .m4a-Datei gespeichert. Bei gleicher Bitrate klingt AAC meist etwas besser als MP3; Apple-Geräte, Android und aktuelle Browser spielen es ab. Titel und Künstler werden übernommen, ein Cover nicht.\nAndere Zielformate wie WAV, FLAC oder OGG bietet der Audio-Konverter.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/components/converter/ConversionOptions.vue",
+          "lines": "9-48"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/stores/converter.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "backend/server.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/de.json"
+        }
+      ],
+      "approved": {
+        "hash": "cd31bdcbc744a855751923abf86995652c30d737ac332c48c738a30caba98b45",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.technik.ausgabeformate.en",
+      "tool_id": "mp3-konverter",
+      "lang": "en",
+      "topic": "technik",
+      "status": "freigegeben",
+      "title": "Which formats does the MP3 Converter convert to? MP3 or AAC?",
+      "keywords": [
+        "output format",
+        "target format",
+        "aac",
+        "m4a",
+        "mp3",
+        "lame",
+        "audio codec",
+        "codec",
+        "which format",
+        "mp3 or aac",
+        "difference"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/app/?lang=en",
+      "content": "Under “Audio Codec:” choose “MP3 (LAME)” (preset) or “AAC”. The note “Output: MP3 · 192 kbps” shows the current choice.\n- MP3 plays on practically every device, car radio and player. Title, artist and cover of the source file are kept.\n- AAC is saved as an .m4a file. At the same bitrate, AAC usually sounds slightly better than MP3; Apple devices, Android and current browsers play it. Title and artist are kept, a cover is not.\nOther target formats such as WAV, FLAC or OGG are offered by the Audio Converter.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/components/converter/ConversionOptions.vue",
+          "lines": "9-48"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/stores/converter.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "backend/server.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/de.json"
+        }
+      ],
+      "approved": {
+        "hash": "83ca20a4c2738071e3cff94b03325fa686cfbfdc0e6246f74e66d5f80124aff8",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.bedienung.app-oeffnen.de",
+      "tool_id": "mp3-konverter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Wie öffne ich den MP3-Konverter?",
+      "keywords": [
+        "öffnen",
+        "starten",
+        "wo ist",
+        "app öffnen",
+        "zum konverter",
+        "jetzt audiodateien konvertieren",
+        "link",
+        "adresse"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/app/",
+      "content": "Klicken Sie auf der Startseite des MP3-Konverters auf „Jetzt Audiodateien konvertieren“, unten auf „Zum MP3 Konverter“ oder oben auf den Reiter „App“. Direkt erreichbar ist das Werkzeug unter kodinitools.com/mp3konverter/app/.\nMit dem Reiter „Startseite“ kommen Sie zurück; Ihre Dateien und Ergebnisse bleiben dabei erhalten, solange Sie die Seite nicht neu laden.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/components/layout/HeroSection.vue",
+          "lines": "14-17"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/router/index.js",
+          "lines": "13-22"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/de.json"
+        }
+      ],
+      "approved": {
+        "hash": "db7f4168d5ef0da7c58ffb4b13823c051fa48612cd2166bf0b1b7d6458824702",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.bedienung.app-oeffnen.en",
+      "tool_id": "mp3-konverter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "How do I open the MP3 Converter?",
+      "keywords": [
+        "open",
+        "start",
+        "where is",
+        "open app",
+        "to the converter",
+        "convert audio files now",
+        "link",
+        "address"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/app/?lang=en",
+      "content": "On the MP3 Converter start page, click “Convert audio files now”, “Open MP3 Converter” at the bottom, or the “App” tab at the top. The tool is directly available at kodinitools.com/mp3konverter/app/?lang=en.\nThe “Home” tab takes you back; your files and results stay as long as you do not reload the page.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/components/layout/HeroSection.vue",
+          "lines": "14-17"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/router/index.js",
+          "lines": "13-22"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/de.json"
+        }
+      ],
+      "approved": {
+        "hash": "796e752c1e69ee791b340c97c1f997b21593077d3a95b12af32c3f1102ee0206",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.bedienung.dateien-hinzufuegen.de",
+      "tool_id": "mp3-konverter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Wie lade ich Audiodateien in den MP3-Konverter?",
+      "keywords": [
+        "hochladen",
+        "hinzufügen",
+        "dateien auswählen",
+        "ziehen",
+        "drag and drop",
+        "ablegen",
+        "laden",
+        "importieren",
+        "strg+o",
+        "öffnen"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/app/",
+      "content": "So fügen Sie Dateien hinzu:\n- Klicken Sie auf „Dateien auswählen“ oder irgendwo in das Feld „Audiodateien hierher ziehen oder klicken zum Auswählen“ und wählen Sie eine oder mehrere Dateien.\n- Oder ziehen Sie Dateien aus Ihrem Ordner in dieses Feld.\n- Oder drücken Sie Strg+O (öffnet die Dateiauswahl) bzw. fügen Sie Dateien mit Strg+V ein.\nDie Dateien erscheinen in der „Playliste“; weitere Dateien werden angehängt. Hochgeladen wird erst, wenn Sie auf „Konvertieren“ klicken. Dateien über 100 MB werden nicht übernommen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/components/converter/FileUpload.vue",
+          "lines": "1-60"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/views/ConverterView.vue"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/stores/converter.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/de.json"
+        }
+      ],
+      "approved": {
+        "hash": "d4cd6c3fc0422fe914eaf6df69f49b1fa7ffafb27bc94834f7bc2f30704cc693",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.bedienung.dateien-hinzufuegen.en",
+      "tool_id": "mp3-konverter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "How do I load audio files into the MP3 Converter?",
+      "keywords": [
+        "upload",
+        "add",
+        "select files",
+        "drag",
+        "drag and drop",
+        "drop",
+        "load",
+        "import",
+        "ctrl+o",
+        "open"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/app/?lang=en",
+      "content": "To add files:\n- Click “Select Files” or anywhere in the area “Drag & drop audio files here, or click to select” and choose one or more files.\n- Or drag files from your folder into this area.\n- Or press Ctrl+O (opens the file dialog) or paste files with Ctrl+V.\nThe files appear in the “Playlist”; more files are appended. Nothing is uploaded until you click “Convert”. Files over 100 MB are not added.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/components/converter/FileUpload.vue",
+          "lines": "1-60"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/views/ConverterView.vue"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/stores/converter.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/de.json"
+        }
+      ],
+      "approved": {
+        "hash": "705d579351e1c121ba869ac649a344f27a3689b2f2f4f1479e81b72dc5e67725",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.bedienung.zwischenablage.de",
+      "tool_id": "mp3-konverter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Kann ich im MP3-Konverter Dateien mit Strg+V einfügen?",
+      "keywords": [
+        "strg+v",
+        "ctrl+v",
+        "einfügen",
+        "zwischenablage",
+        "kopieren",
+        "cmd+v",
+        "paste",
+        "zwischenablage.mp3"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/app/",
+      "content": "Ja. Kopieren Sie Audiodateien im Explorer oder Finder (Strg+C bzw. Cmd+C), klicken Sie in die Seite des MP3-Konverters und drücken Sie Strg+V bzw. Cmd+V. Die Dateien landen in der „Playliste“.\nDas klappt nicht, solange ein Eingabefeld den Fokus hat. Hat eine eingefügte Datei keinen Namen (z. B. aus einer anderen App), heißt sie „zwischenablage.mp3“ oder ähnlich. Nicht-Audio-Inhalte wie Text oder Bilder werden ignoriert.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/views/ConverterView.vue"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/de.json"
+        }
+      ],
+      "approved": {
+        "hash": "a020505d8b9dda72b51a3b5800c4cc05b7b2b28908bfd5837b55270e38d9ee7a",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.bedienung.zwischenablage.en",
+      "tool_id": "mp3-konverter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Can I paste files with Ctrl+V in the MP3 Converter?",
+      "keywords": [
+        "ctrl+v",
+        "paste",
+        "clipboard",
+        "copy",
+        "cmd+v",
+        "zwischenablage.mp3"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/app/?lang=en",
+      "content": "Yes. Copy audio files in Explorer or Finder (Ctrl+C or Cmd+C), click into the MP3 Converter page and press Ctrl+V or Cmd+V. The files are added to the “Playlist”.\nThis does not work while an input field has focus. If a pasted file has no name (e.g. from another app), it is called “zwischenablage.mp3” or similar. Non-audio content such as text or images is ignored.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/views/ConverterView.vue"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/de.json"
+        }
+      ],
+      "approved": {
+        "hash": "d5911a08baee547e68c051bcf067cb2276e7cf5d6e93dcdbb0914a05af4fd551",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.bedienung.mehrere-dateien.de",
+      "tool_id": "mp3-konverter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Kann ich mehrere Dateien auf einmal in MP3 umwandeln?",
+      "keywords": [
+        "mehrere dateien",
+        "viele dateien",
+        "stapel",
+        "batch",
+        "gleichzeitig",
+        "auf einmal",
+        "alle",
+        "reihenfolge",
+        "nacheinander"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/app/",
+      "content": "Ja. Fügen Sie alle Dateien zur „Playliste“ hinzu und klicken Sie einmal auf „Konvertieren“. Die Dateien werden nacheinander hochgeladen und umgewandelt; der Balken zeigt den Gesamtfortschritt, die Statuszeile die aktuelle Datei („Konvertiere …“).\nEine feste Höchstzahl gibt es nicht. Jede Datei ergibt eine eigene Ergebnisdatei unter „Konvertierte Dateien“, die Sie einzeln speichern. Kann eine Datei nicht umgewandelt werden, wird sie in der Playliste markiert und die übrigen laufen weiter.\nMehrere Dateien zu einer einzigen MP3 zusammenfügen kann der Wiedergabelisten-Konverter.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/stores/converter.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/components/converter/ProgressSection.vue",
+          "lines": "1-22"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/de.json"
+        }
+      ],
+      "approved": {
+        "hash": "3fa707761bfe7c9aee8169d94958f02c644245956753c2d7f95fd6c9d214f344",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.bedienung.mehrere-dateien.en",
+      "tool_id": "mp3-konverter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Can I convert several files to MP3 at once?",
+      "keywords": [
+        "several files",
+        "many files",
+        "batch",
+        "bulk",
+        "at once",
+        "all",
+        "order",
+        "one after another"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/app/?lang=en",
+      "content": "Yes. Add all files to the “Playlist” and click “Convert” once. The files are uploaded and converted one after another; the bar shows the overall progress, the status line the current file (“Converting …”).\nThere is no fixed maximum number. Each file results in its own file under “Converted Files”, which you save one by one. If a file cannot be converted, it is marked in the playlist and the others continue.\nTo join several files into one single MP3, use the Playlist Converter.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/stores/converter.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/components/converter/ProgressSection.vue",
+          "lines": "1-22"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/de.json"
+        }
+      ],
+      "approved": {
+        "hash": "436f6762c0580061b3e3a8f904f82478a9c605536f8421fd20f4eb285fdce5c6",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.bedienung.playliste.de",
+      "tool_id": "mp3-konverter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Die Playliste im MP3-Konverter: Dateien entfernen und Liste leeren",
+      "keywords": [
+        "playliste",
+        "playlist",
+        "liste",
+        "entfernen",
+        "löschen",
+        "datei entfernen",
+        "liste leeren",
+        "esc",
+        "doppelt",
+        "versehentlich"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/app/",
+      "content": "Unter „Playliste“ stehen alle hinzugefügten Dateien mit Name und Größe.\n- Eine Datei entfernen: Klicken Sie rechts in der Zeile auf das ×.\n- Alle entfernen: Drücken Sie Esc (nicht während einer Umwandlung).\n- Eine Datei kann versehentlich doppelt in der Liste stehen; sie würde dann zweimal umgewandelt. Entfernen Sie den doppelten Eintrag.\nDie Reihenfolge entspricht der Reihenfolge beim Hinzufügen; sortieren lässt sie sich nicht. Bereits umgewandelte Ergebnisse bleiben beim Entfernen erhalten.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/components/converter/FileList.vue"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/views/ConverterView.vue"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/de.json"
+        }
+      ],
+      "approved": {
+        "hash": "5701e4e77a1262681cc48fcede60bb1cf6d76d1ffd8633be1f834f46480cb092",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.bedienung.playliste.en",
+      "tool_id": "mp3-konverter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "The playlist in the MP3 Converter: remove files and clear the list",
+      "keywords": [
+        "playlist",
+        "list",
+        "remove",
+        "delete",
+        "remove file",
+        "clear list",
+        "esc",
+        "duplicate",
+        "wrong file"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/app/?lang=en",
+      "content": "Under “Playlist” you see all added files with name and size.\n- Remove a file: click the × on the right of the row.\n- Remove all: press Esc (not during a conversion).\n- A file can accidentally be in the list twice; it would then be converted twice. Remove the duplicate entry.\nThe order is the order in which you added the files; it cannot be sorted. Results already converted stay when you remove files.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/components/converter/FileList.vue"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/views/ConverterView.vue"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/de.json"
+        }
+      ],
+      "approved": {
+        "hash": "aa0d689be48ed8b8b312881e0f3ab8bbd337b074d780d520899696c8adf5175a",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.bedienung.vorhoeren.de",
+      "tool_id": "mp3-konverter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Kann ich die Dateien im MP3-Konverter vorher anhören?",
+      "keywords": [
+        "vorhören",
+        "anhören",
+        "abspielen",
+        "player",
+        "player-leiste",
+        "lautstärke",
+        "stumm",
+        "nächster titel",
+        "spulen",
+        "wiedergabe"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/app/",
+      "content": "Ja. Klicken Sie in der „Playliste“ auf den Abspielknopf oder auf den Dateinamen. Unten erscheint eine Player-Leiste mit Dateiname, Position (z. B. „2 / 5“), „Vorheriger Titel“, Abspielen/Pausieren, „Nächster Titel“, Zeitleiste zum Spulen, Lautstärke, Stummschalten und × zum Schließen. In der Liste steht „Läuft“ oder „Pausiert“.\nAm Ende eines Titels geht es mit dem nächsten weiter, nach dem letzten wieder mit dem ersten. Die Lautstärke merkt sich der Browser.\nAbgespielt werden Ihre Originaldateien direkt im Browser, nicht die umgewandelten. Formate, die der Browser nicht abspielen kann (z. B. WMA), lassen sich nicht vorhören, aber trotzdem umwandeln.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/components/converter/FileList.vue"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/components/converter/PlayerStickyBar.vue"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/stores/converter.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/de.json"
+        }
+      ],
+      "approved": {
+        "hash": "35a7080a9e9e22fb34c7ce42770995ab948806c16b4631361d7dc4350139572b",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.bedienung.vorhoeren.en",
+      "tool_id": "mp3-konverter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Can I listen to the files in the MP3 Converter first?",
+      "keywords": [
+        "preview",
+        "listen",
+        "play",
+        "player",
+        "player bar",
+        "volume",
+        "mute",
+        "next track",
+        "seek",
+        "playback"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/app/?lang=en",
+      "content": "Yes. In the “Playlist”, click the play button or the file name. A player bar appears at the bottom with the file name, position (e.g. “2 / 5”), “Previous track”, play/pause, “Next track”, a timeline to seek, volume, mute and × to close. The list shows “Playing” or “Paused”.\nAt the end of a track the next one starts, after the last one the first again. The browser remembers the volume.\nYour original files are played right in the browser, not the converted ones. Formats your browser cannot play (e.g. WMA) cannot be previewed but can still be converted.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/components/converter/FileList.vue"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/components/converter/PlayerStickyBar.vue"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/stores/converter.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/de.json"
+        }
+      ],
+      "approved": {
+        "hash": "af4dcd5cc869ffddb0e8761c53a3582f2757e3b8a4fb4bfefc657bf990ebb73c",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.bedienung.bitrate.de",
+      "tool_id": "mp3-konverter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Welche Bitrate soll ich im MP3-Konverter wählen?",
+      "keywords": [
+        "bitrate",
+        "kbps",
+        "qualität",
+        "128",
+        "192",
+        "256",
+        "320",
+        "kleiner",
+        "dateigröße",
+        "podcast",
+        "hörbuch",
+        "musik",
+        "beste qualität"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/app/",
+      "content": "Unter „Bitrate:“ wählen Sie 128, 192 (voreingestellt), 256 oder 320 kbps. Höhere Bitrate bedeutet bessere Qualität und größere Datei:\n- 128 kbps: Sprache, Podcasts, Hörbücher; etwa 1 MB pro Minute.\n- 192 kbps: guter Standard für Musik; etwa 1,4 MB pro Minute.\n- 256 oder 320 kbps: Musik in hoher Qualität; etwa 1,9 bzw. 2,4 MB pro Minute.\nDie Werte gelten für MP3 und AAC gleich. Eine höhere Bitrate als die der Quelle verbessert den Klang nicht, die Datei wird nur größer.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/components/converter/ConversionOptions.vue",
+          "lines": "29-55"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/stores/converter.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/de.json"
+        }
+      ],
+      "approved": {
+        "hash": "dbb49e334b5e72bd376bafcc0d3af685b959d1b50d390f292382308a336ef3b0",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.bedienung.bitrate.en",
+      "tool_id": "mp3-konverter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Which bitrate should I choose in the MP3 Converter?",
+      "keywords": [
+        "bitrate",
+        "kbps",
+        "quality",
+        "128",
+        "192",
+        "256",
+        "320",
+        "smaller",
+        "file size",
+        "podcast",
+        "audiobook",
+        "music",
+        "best quality"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/app/?lang=en",
+      "content": "Under “Bitrate:” choose 128, 192 (preset), 256 or 320 kbps. A higher bitrate means better quality and a larger file:\n- 128 kbps: speech, podcasts, audiobooks; about 1 MB per minute.\n- 192 kbps: a good default for music; about 1.4 MB per minute.\n- 256 or 320 kbps: high-quality music; about 1.9 or 2.4 MB per minute.\nThe values apply to MP3 and AAC alike. A higher bitrate than the source does not improve the sound, the file just gets larger.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/components/converter/ConversionOptions.vue",
+          "lines": "29-55"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/stores/converter.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/de.json"
+        }
+      ],
+      "approved": {
+        "hash": "5399298080b5834c999ae32d0496bdcf23a3c286571aa6969a22d094383b237a",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.anleitung.mp3-verkleinern.de",
+      "tool_id": "mp3-konverter",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "freigegeben",
+      "title": "Eine MP3 verkleinern oder die Bitrate einer MP3 ändern",
+      "keywords": [
+        "mp3 verkleinern",
+        "mp3 komprimieren",
+        "kleiner machen",
+        "bitrate ändern",
+        "mp3 zu mp3",
+        "mp3 in mp3",
+        "dateigröße reduzieren",
+        "e-mail",
+        "speicherplatz",
+        "320 auf 128"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/app/",
+      "content": "Eine MP3 komprimieren Sie mit dem MP3-Konverter, auch wenn die Datei schon eine MP3 ist:\n1. Fügen Sie die MP3 hinzu.\n2. Lassen Sie „Audio-Codec:“ auf „MP3 (LAME)“ und wählen Sie eine kleinere „Bitrate:“, z. B. 128 kbps für Sprache.\n3. Klicken Sie auf „Konvertieren“ und dann auf „Speichern“.\nDie Datei wird neu kodiert. Eine 320-kbps-MP3 wird mit 128 kbps etwa 60 % kleiner. Speichern Sie das Ergebnis nicht über die Originaldatei, falls Sie sie behalten möchten; der vorgeschlagene Name ist derselbe.\nUmgekehrt bringt eine höhere Bitrate keine bessere Qualität: Was bei der ersten MP3-Kodierung verloren ging, kommt nicht zurück.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "backend/server.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/stores/converter.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/de.json"
+        }
+      ],
+      "approved": {
+        "hash": "3eb6ee83958a71c5e75cdbb160722ce7066127d73e8fd7b029b76230192bf863",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.anleitung.mp3-verkleinern.en",
+      "tool_id": "mp3-konverter",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "freigegeben",
+      "title": "Make an MP3 smaller or change the bitrate of an MP3",
+      "keywords": [
+        "shrink mp3",
+        "compress mp3",
+        "make smaller",
+        "change bitrate",
+        "mp3 to mp3",
+        "reduce file size",
+        "email",
+        "storage",
+        "320 to 128"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/app/?lang=en",
+      "content": "You can compress an MP3 with the MP3 Converter, even if the file is already an MP3:\n1. Add the MP3.\n2. Leave “Audio Codec:” at “MP3 (LAME)” and choose a lower “Bitrate:”, e.g. 128 kbps for speech.\n3. Click “Convert” and then “Save”.\nThe file is re-encoded. A 320 kbps MP3 becomes about 60% smaller at 128 kbps. Do not save the result over the original file if you want to keep it; the suggested name is the same.\nConversely, a higher bitrate does not bring better quality: what was lost in the first MP3 encoding does not come back.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "backend/server.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/stores/converter.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/de.json"
+        }
+      ],
+      "approved": {
+        "hash": "a150e50542351dd8a5125b01eecb83895ed3b6c124f9089da6f39819bf5723a8",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.technik.abtastrate-kanaele.de",
+      "tool_id": "mp3-konverter",
+      "lang": "de",
+      "topic": "technik",
+      "status": "freigegeben",
+      "title": "Abtastrate und Kanäle: Bleibt Mono Mono? Gibt es 48 kHz?",
+      "keywords": [
+        "abtastrate",
+        "samplerate",
+        "44,1 khz",
+        "48 khz",
+        "khz",
+        "mono",
+        "stereo",
+        "kanäle",
+        "5.1",
+        "surround",
+        "einstellung"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/app/",
+      "content": "Der MP3-Konverter gibt immer 44,1 kHz und Stereo aus; einstellen lässt sich das nicht.\n- Quellen mit 48 kHz oder 96 kHz werden auf 44,1 kHz umgerechnet.\n- Eine Mono-Aufnahme wird zu Stereo mit zwei gleichen Kanälen; sie klingt gleich, die Datei braucht bei gleicher Bitrate aber gleich viel Platz.\n- Mehrkanal-Ton (z. B. 5.1) wird zu Stereo zusammengemischt.\nFür Mono-Ausgabe oder andere Abtastraten nutzen Sie den Audio-Konverter.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/stores/converter.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "backend/server.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/de.json"
+        }
+      ],
+      "approved": {
+        "hash": "e272f5961f314c3257eeea49720dbd09915911abb8bf8f322dcf070f4bd8c254",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.technik.abtastrate-kanaele.en",
+      "tool_id": "mp3-konverter",
+      "lang": "en",
+      "topic": "technik",
+      "status": "freigegeben",
+      "title": "Sample rate and channels: does mono stay mono? Is there 48 kHz?",
+      "keywords": [
+        "sample rate",
+        "samplerate",
+        "44.1 khz",
+        "48 khz",
+        "khz",
+        "mono",
+        "stereo",
+        "channels",
+        "5.1",
+        "surround",
+        "setting"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/app/?lang=en",
+      "content": "The MP3 Converter always outputs 44.1 kHz stereo; this cannot be changed.\n- Sources with 48 kHz or 96 kHz are resampled to 44.1 kHz.\n- A mono recording becomes stereo with two identical channels; it sounds the same, but the file needs the same space at the same bitrate.\n- Multichannel audio (e.g. 5.1) is mixed down to stereo.\nFor mono output or other sample rates, use the Audio Converter.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/stores/converter.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "backend/server.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/de.json"
+        }
+      ],
+      "approved": {
+        "hash": "76e03e26917a5be17e1c22aa94b3f0614abad10ef4f668539e4f6c4f3987a485",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.technik.tags-cover.de",
+      "tool_id": "mp3-konverter",
+      "lang": "de",
+      "topic": "technik",
+      "status": "freigegeben",
+      "title": "Bleiben Titel, Künstler und Cover beim Umwandeln erhalten?",
+      "keywords": [
+        "tags",
+        "metadaten",
+        "id3",
+        "titel",
+        "künstler",
+        "interpret",
+        "album",
+        "cover",
+        "albumcover",
+        "bild",
+        "verloren"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/app/",
+      "content": "Bei MP3-Ausgabe ja: Titel, Künstler, Album und ein eingebettetes Cover der Quelldatei werden übernommen, auch aus FLAC- oder M4A-Dateien. Hat die Quelle keine Angaben (oft bei WAV), hat auch die MP3 keine.\nBei AAC-Ausgabe (.m4a) werden Titel, Künstler und Album übernommen, das Cover nicht.\nÄndern oder neu eintragen lassen sich die Angaben im MP3-Konverter nicht. Der Dateiname der Quelle bleibt erhalten, nur die Endung ändert sich.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "backend/server.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/de.json"
+        }
+      ],
+      "approved": {
+        "hash": "a564d1462e76678fd28ddccb8eb13fb433a75764aa38a775f34a51f8e0da546f",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.technik.tags-cover.en",
+      "tool_id": "mp3-konverter",
+      "lang": "en",
+      "topic": "technik",
+      "status": "freigegeben",
+      "title": "Are title, artist and cover kept when converting?",
+      "keywords": [
+        "tags",
+        "metadata",
+        "id3",
+        "title",
+        "artist",
+        "album",
+        "cover",
+        "album art",
+        "image",
+        "lost"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/app/?lang=en",
+      "content": "With MP3 output, yes: title, artist, album and an embedded cover of the source file are kept, also from FLAC or M4A files. If the source has no details (common with WAV), the MP3 has none either.\nWith AAC output (.m4a), title, artist and album are kept, the cover is not.\nThe MP3 Converter cannot edit or add these details. The source file name is kept, only the extension changes.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "backend/server.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/de.json"
+        }
+      ],
+      "approved": {
+        "hash": "822375b8904b390f25fb9dd52b119227600a612bb800cae216a780f4c39f5f8c",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.bedienung.konvertieren.de",
+      "tool_id": "mp3-konverter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Wie starte ich die Umwandlung im MP3-Konverter?",
+      "keywords": [
+        "konvertieren",
+        "umwandeln",
+        "starten",
+        "start",
+        "enter",
+        "fortschritt",
+        "prozent",
+        "wie lange",
+        "dauer",
+        "ausgegraut"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/app/",
+      "content": "Klicken Sie auf „Konvertieren“ oder drücken Sie Enter (wenn kein Knopf oder Feld ausgewählt ist). Der Knopf zeigt dann „Konvertiere...“, der Balken den Fortschritt in Prozent und die Statuszeile „Konvertiere [Dateiname]...“.\nJede Datei wird hochgeladen, auf dem Server umgewandelt und zurückgeladen. Die Dauer hängt vor allem von Ihrer Upload-Geschwindigkeit ab; die Umwandlung selbst dauert meist nur Sekunden.\nAm Ende erscheint „… Datei(en) konvertiert – jetzt speichern“. „Konvertieren“ ist ausgegraut, solange die Playliste leer ist oder eine Umwandlung läuft.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/components/converter/ActionButtons.vue"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/stores/converter.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/views/ConverterView.vue"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/de.json"
+        }
+      ],
+      "approved": {
+        "hash": "4f63fc3f526f31e31431d029ee9c5d0fac780340be51ff77016f5b5a8b0ce51a",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.bedienung.konvertieren.en",
+      "tool_id": "mp3-konverter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "How do I start the conversion in the MP3 Converter?",
+      "keywords": [
+        "convert",
+        "start",
+        "enter",
+        "progress",
+        "percent",
+        "how long",
+        "duration",
+        "greyed out",
+        "disabled"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/app/?lang=en",
+      "content": "Click “Convert” or press Enter (when no button or field is selected). The button then shows “Converting...”, the bar the progress in percent and the status line “Converting [file name]...”.\nEach file is uploaded, converted on the server and loaded back. The duration depends mainly on your upload speed; the conversion itself usually takes only seconds.\nAt the end, “… file(s) converted – save now” appears. “Convert” is greyed out while the playlist is empty or a conversion is running.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/components/converter/ActionButtons.vue"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/stores/converter.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/views/ConverterView.vue"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/de.json"
+        }
+      ],
+      "approved": {
+        "hash": "b62a816a0e6707e247ee9a48a7609f3d32c9c842954bdffd81b411701285211b",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.bedienung.abbrechen.de",
+      "tool_id": "mp3-konverter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Wie breche ich die Umwandlung im MP3-Konverter ab?",
+      "keywords": [
+        "abbrechen",
+        "stoppen",
+        "anhalten",
+        "cancel",
+        "wird abgebrochen",
+        "konvertierung abgebrochen",
+        "versehentlich gestartet"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/app/",
+      "content": "Klicken Sie während der Umwandlung neben „Konvertiere...“ auf „Abbrechen“. Der Knopf zeigt kurz „Wird abgebrochen...“, danach „Konvertierung abgebrochen“ oder „Abgebrochen – 2 Datei(en) fertig, 5 in der Liste“.\nBereits fertige Dateien bleiben unter „Konvertierte Dateien“ und lassen sich speichern; die Playliste bleibt unverändert. Die gerade laufende Datei wird auch auf dem Server abgebrochen und gelöscht.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/components/converter/ActionButtons.vue"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/stores/converter.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "backend/server.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/de.json"
+        }
+      ],
+      "approved": {
+        "hash": "08ad0821e2eed4ce54b45a1116ee664db56950c4dbdb9f03cb290d5fa89c91da",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.bedienung.abbrechen.en",
+      "tool_id": "mp3-konverter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "How do I cancel the conversion in the MP3 Converter?",
+      "keywords": [
+        "cancel",
+        "stop",
+        "abort",
+        "cancelling",
+        "conversion cancelled",
+        "started by mistake"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/app/?lang=en",
+      "content": "While converting, click “Cancel” next to “Converting...”. The button briefly shows “Cancelling...”, then “Conversion cancelled” or “Cancelled – 2 file(s) done, 5 in the list”.\nFiles that are already done stay under “Converted Files” and can be saved; the playlist stays unchanged. The file in progress is also stopped and deleted on the server.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/components/converter/ActionButtons.vue"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/stores/converter.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "backend/server.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/de.json"
+        }
+      ],
+      "approved": {
+        "hash": "2d6bcb344f223cdf207f89a7570ca4793ec0235966596bf1ae910ca6bebf7bba",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.bedienung.speichern.de",
+      "tool_id": "mp3-konverter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Wie speichere ich die umgewandelte Datei? Wo ist der Download?",
+      "keywords": [
+        "speichern",
+        "herunterladen",
+        "download",
+        "wo ist die datei",
+        "speicherort",
+        "dateiname",
+        "umbenennen",
+        "download-ordner",
+        "alle speichern",
+        "speichern unter"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/app/",
+      "content": "Unter „Konvertierte Dateien“ steht jede fertige Datei mit Name und Größe. Klicken Sie daneben auf „Speichern“.\n- In Chrome und Edge am Computer öffnet sich ein „Speichern unter“-Dialog: Sie wählen Ordner und Dateinamen selbst. Danach erscheint „Gespeichert: …“.\n- In anderen Browsern (Firefox, Safari, Handy) wird die Datei in Ihren Download-Ordner geladen: „Heruntergeladen: …“.\nVorgeschlagen wird der Name der Quelle mit neuer Endung, z. B. „Interview.mp3“. Nach dem Speichern verschwindet der Eintrag aus der Liste, und die Datei wird vom Server gelöscht. Einen Knopf „Alle speichern“ gibt es nicht; speichern Sie jede Datei einzeln.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/components/converter/ConvertedFiles.vue"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/stores/converter.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/de.json"
+        }
+      ],
+      "approved": {
+        "hash": "6ee4894adc7e4ac9d1e0ba7149daa9ae560f9b3b896d007b26e8bc711fa62e35",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.bedienung.speichern.en",
+      "tool_id": "mp3-konverter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "How do I save the converted file? Where is the download?",
+      "keywords": [
+        "save",
+        "download",
+        "where is the file",
+        "location",
+        "file name",
+        "rename",
+        "downloads folder",
+        "save all",
+        "save as"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/app/?lang=en",
+      "content": "Under “Converted Files” each finished file is listed with name and size. Click “Save” next to it.\n- In Chrome and Edge on a computer, a “Save as” dialog opens: you choose folder and file name yourself. Then “Saved: …” appears.\n- In other browsers (Firefox, Safari, phones) the file goes to your downloads folder: “Downloaded: …”.\nThe suggested name is the source name with the new extension, e.g. “Interview.mp3”. After saving, the entry disappears from the list and the file is deleted from the server. There is no “Save all” button; save each file one by one.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/components/converter/ConvertedFiles.vue"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/stores/converter.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/de.json"
+        }
+      ],
+      "approved": {
+        "hash": "1ae3a5b812bfb2ea0a4688801459706132b9c435d80db96d20982455c529ad19",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.bedienung.verwerfen.de",
+      "tool_id": "mp3-konverter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Ein umgewandeltes Ergebnis verwerfen",
+      "keywords": [
+        "verwerfen",
+        "ergebnis löschen",
+        "nicht speichern",
+        "andere bitrate",
+        "entfernen",
+        "konvertierte datei löschen"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/app/",
+      "content": "Klicken Sie unter „Konvertierte Dateien“ rechts neben „Speichern“ auf das ×. Das Ergebnis verschwindet aus der Liste und wird sofort vom Server gelöscht. Die Quelldatei bleibt in der Playliste, Sie können sie mit anderen Einstellungen erneut umwandeln.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/components/converter/ConvertedFiles.vue"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/stores/converter.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/de.json"
+        }
+      ],
+      "approved": {
+        "hash": "92dbfdddfce5dc8443b419b53a1512d07cc2a72fc970f1bc87510f23a4faafb0",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.bedienung.verwerfen.en",
+      "tool_id": "mp3-konverter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Discard a converted result",
+      "keywords": [
+        "discard",
+        "delete result",
+        "do not save",
+        "wrong bitrate",
+        "remove",
+        "delete converted file"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/app/?lang=en",
+      "content": "Under “Converted Files”, click the × to the right of “Save”. The result disappears from the list and is deleted from the server immediately. The source file stays in the playlist, so you can convert it again with other settings.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/components/converter/ConvertedFiles.vue"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/stores/converter.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/de.json"
+        }
+      ],
+      "approved": {
+        "hash": "2f04056ecbef8ad6593a0d77950896f8b635e7bb5fa51bed48344681ea662d19",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.bedienung.neu-konvertieren.de",
+      "tool_id": "mp3-konverter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Mit anderen Einstellungen neu umwandeln oder neue Dateien umwandeln",
+      "keywords": [
+        "neu konvertieren",
+        "nochmal",
+        "erneut umwandeln",
+        "andere bitrate",
+        "andere einstellung",
+        "nächste dateien",
+        "neue dateien",
+        "von vorn"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/app/",
+      "content": "Ein Klick auf „Konvertieren“ wandelt immer alle Dateien der Playliste um. Noch nicht gespeicherte Ergebnisse werden dabei ersetzt; vorher fragt der MP3-Konverter „… konvertierte Datei(en) sind noch nicht gespeichert. Trotzdem neu konvertieren?“.\n- Andere Einstellung testen: „Audio-Codec:“ oder „Bitrate:“ ändern und erneut „Konvertieren“.\n- Nur neue Dateien umwandeln: Leeren Sie die Playliste (Esc oder × je Datei), fügen Sie die neuen Dateien hinzu und klicken Sie auf „Konvertieren“.\nSpeichern Sie Ergebnisse, die Sie behalten möchten, vorher.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/stores/converter.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/views/ConverterView.vue"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/de.json"
+        }
+      ],
+      "approved": {
+        "hash": "9653348debdc4aa0c4e5994db0a8d4d150120ea2a8ba60897c44419a83502932",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.bedienung.neu-konvertieren.en",
+      "tool_id": "mp3-konverter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Convert again with other settings or convert new files",
+      "keywords": [
+        "convert again",
+        "again",
+        "reconvert",
+        "other bitrate",
+        "other setting",
+        "next files",
+        "new files",
+        "start over"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/app/?lang=en",
+      "content": "Clicking “Convert” always converts all files in the playlist. Results not yet saved are replaced; before that, the MP3 Converter asks “… converted file(s) have not been saved yet. Convert again anyway?”.\n- Try another setting: change “Audio Codec:” or “Bitrate:” and click “Convert” again.\n- Convert only new files: clear the playlist (Esc or × per file), add the new files and click “Convert”.\nSave results you want to keep beforehand.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/stores/converter.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/views/ConverterView.vue"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/de.json"
+        }
+      ],
+      "approved": {
+        "hash": "3385cd777026cdbe82875c6ba81c901c6fee92bf78dd297742878f55b217eca8",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.bedienung.tastenkuerzel.de",
+      "tool_id": "mp3-konverter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Tastenkürzel im MP3-Konverter",
+      "keywords": [
+        "tastenkürzel",
+        "tastatur",
+        "shortcut",
+        "strg+o",
+        "strg+v",
+        "enter",
+        "esc",
+        "escape",
+        "tasten"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/app/",
+      "content": "- Strg+O: Dateiauswahl öffnen.\n- Strg+V (Mac: Cmd+V): Audiodateien aus der Zwischenablage einfügen.\n- Enter: „Konvertieren“ starten.\n- Esc: Playliste leeren (nicht während einer Umwandlung).\nEnter und Esc wirken nur, wenn gerade kein Knopf, Auswahlfeld oder Link ausgewählt ist; dort haben die Tasten ihre normale Funktion. Unter den Optionen erinnert ein Hinweis an Enter und Esc.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/views/ConverterView.vue"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/components/converter/ConversionOptions.vue",
+          "lines": "60-66"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/de.json"
+        }
+      ],
+      "approved": {
+        "hash": "8661806594b8ab9e5858730eb9c894b0e6a66a7d9be37ed754cf500ec6578c7e",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.bedienung.tastenkuerzel.en",
+      "tool_id": "mp3-konverter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Keyboard shortcuts in the MP3 Converter",
+      "keywords": [
+        "shortcuts",
+        "keyboard",
+        "hotkey",
+        "ctrl+o",
+        "ctrl+v",
+        "enter",
+        "esc",
+        "escape",
+        "keys"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/app/?lang=en",
+      "content": "- Ctrl+O: open the file dialog.\n- Ctrl+V (Mac: Cmd+V): paste audio files from the clipboard.\n- Enter: start “Convert”.\n- Esc: clear the playlist (not during a conversion).\nEnter and Esc only act when no button, select field or link is selected; there the keys keep their normal function. A hint below the options reminds you of Enter and Esc.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/views/ConverterView.vue"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/components/converter/ConversionOptions.vue",
+          "lines": "60-66"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/de.json"
+        }
+      ],
+      "approved": {
+        "hash": "9582be766863f0c222dcbe05e99964866935e21c679a80bf5de12d9a8c15a081",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.technik.fertig-signal.de",
+      "tool_id": "mp3-konverter",
+      "lang": "de",
+      "topic": "technik",
+      "status": "freigegeben",
+      "title": "Ton und Benachrichtigung, wenn die Umwandlung fertig ist",
+      "keywords": [
+        "ton",
+        "signal",
+        "piepton",
+        "benachrichtigung",
+        "mitteilung",
+        "erlauben",
+        "notification",
+        "fertig",
+        "abgeschlossen"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/app/",
+      "content": "Wenn alle Dateien umgewandelt sind, spielt der MP3-Konverter einen kurzen Signalton und zeigt eine Browser-Benachrichtigung „Konvertierung abgeschlossen!“. Beim ersten Mal fragt der Browser, ob die Seite Benachrichtigungen anzeigen darf. Ob Sie zustimmen, ändert nichts an der Umwandlung; Sie können die Erlaubnis in den Website-Einstellungen Ihres Browsers jederzeit ändern.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/stores/converter.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/de.json"
+        }
+      ],
+      "approved": {
+        "hash": "904c31237b599798b66432289eb10b346babcb9e1076dd6c3d79cf6d8fa9224c",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.technik.fertig-signal.en",
+      "tool_id": "mp3-konverter",
+      "lang": "en",
+      "topic": "technik",
+      "status": "freigegeben",
+      "title": "Sound and notification when the conversion is done",
+      "keywords": [
+        "sound",
+        "signal",
+        "beep",
+        "notification",
+        "allow",
+        "done",
+        "complete",
+        "finished"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/app/?lang=en",
+      "content": "When all files are converted, the MP3 Converter plays a short sound and shows a browser notification “Conversion complete!”. The first time, the browser asks whether the page may show notifications. Whether you agree does not affect the conversion; you can change the permission in your browser’s site settings at any time.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/stores/converter.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/de.json"
+        }
+      ],
+      "approved": {
+        "hash": "2b66dee6c3d6598c90b77650876b287c7fc603232d61f3189d853a04c6e7a086",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.technik.einstellungen-gespeichert.de",
+      "tool_id": "mp3-konverter",
+      "lang": "de",
+      "topic": "technik",
+      "status": "freigegeben",
+      "title": "Merkt sich der MP3-Konverter meine Einstellungen?",
+      "keywords": [
+        "einstellungen speichern",
+        "merken",
+        "voreinstellung",
+        "standard",
+        "zurückgesetzt",
+        "neu laden",
+        "beim nächsten mal"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/app/",
+      "content": "Nur teilweise. „Audio-Codec:“ und „Bitrate:“ stehen nach dem Neuladen wieder auf MP3 und 192 kbps. Gespeichert werden die Lautstärke der Player-Leiste und die Sprache. Playliste und Ergebnisse gehen beim Neuladen verloren.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/stores/converter.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/components/converter/PlayerStickyBar.vue"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/de.json"
+        }
+      ],
+      "approved": {
+        "hash": "bc6144c8f4197934f19d324ee2a63a25008402fddc162c607bca6c1f86f40fe9",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.technik.einstellungen-gespeichert.en",
+      "tool_id": "mp3-konverter",
+      "lang": "en",
+      "topic": "technik",
+      "status": "freigegeben",
+      "title": "Does the MP3 Converter remember my settings?",
+      "keywords": [
+        "save settings",
+        "remember",
+        "preset",
+        "default",
+        "reset",
+        "reload",
+        "next time"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/app/?lang=en",
+      "content": "Only partly. “Audio Codec:” and “Bitrate:” are back at MP3 and 192 kbps after reloading. The player bar volume and the language are saved. Playlist and results are lost when you reload.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/stores/converter.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/components/converter/PlayerStickyBar.vue"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/de.json"
+        }
+      ],
+      "approved": {
+        "hash": "8fc8351e37a6f207db70da349eb77b7197a34edbafe22f07b12b9891e429a7c3",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.technik.sprache.de",
+      "tool_id": "mp3-konverter",
+      "lang": "de",
+      "topic": "technik",
+      "status": "freigegeben",
+      "title": "Sprache des MP3-Konverters umstellen (Deutsch/Englisch)",
+      "keywords": [
+        "sprache",
+        "englisch",
+        "deutsch",
+        "english",
+        "umstellen",
+        "language",
+        "lang=en"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/",
+      "content": "Stellen Sie die Sprache über die Sprachauswahl in der Website-Navigation oben um. Die Oberfläche wechselt sofort zwischen Deutsch und Englisch; der Browser merkt sich Ihre Wahl. Die englische Fassung ist auch direkt über die Adresse mit „?lang=en“ erreichbar.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/stores/locale.js",
+          "lines": "30-90"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/i18n.js",
+          "lines": "1-24"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/de.json"
+        }
+      ],
+      "approved": {
+        "hash": "86c2fc184882ec628ed5a578da850005ced540c4cd9d1bdc16cca096bcb10555",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.technik.sprache.en",
+      "tool_id": "mp3-konverter",
+      "lang": "en",
+      "topic": "technik",
+      "status": "freigegeben",
+      "title": "Switch the language of the MP3 Converter (German/English)",
+      "keywords": [
+        "language",
+        "english",
+        "german",
+        "deutsch",
+        "switch",
+        "change language",
+        "lang=en"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/?lang=en",
+      "content": "Switch the language with the language selector in the website navigation at the top. The interface changes immediately between German and English, and your choice is saved. The English version can also be opened directly with “?lang=en” in the address.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/stores/locale.js",
+          "lines": "30-90"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/i18n.js",
+          "lines": "1-24"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/de.json"
+        }
+      ],
+      "approved": {
+        "hash": "dfcda287b44823f1950e11b0dcd92d552807f5c630a68791c3ee54409dcf767d",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.technik.datenschutz.de",
+      "tool_id": "mp3-konverter",
+      "lang": "de",
+      "topic": "technik",
+      "status": "freigegeben",
+      "title": "Datenschutz: Was passiert mit meinen Dateien im MP3-Konverter?",
+      "keywords": [
+        "datenschutz",
+        "privat",
+        "sicher",
+        "hochgeladen",
+        "server",
+        "gelöscht",
+        "löschung",
+        "dsgvo",
+        "vertraulich"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/",
+      "content": "Der MP3-Konverter wandelt auf dem KodiniTools-Server um. Beim Klick auf „Konvertieren“ wird jede Datei mit dem gewählten Codec und der Bitrate hochgeladen. Dann gilt laut Code:\n- Die hochgeladene Originaldatei wird direkt nach der Umwandlung gelöscht, auch bei Fehler.\n- Das Ergebnis wird gelöscht, sobald Sie es speichern oder verwerfen, eine neue Umwandlung starten oder die Seite verlassen, spätestens nach 60 Minuten.\n- Der Abruf-Link enthält eine zufällige Kennung; eine Liste der Dateien ist nicht abrufbar. Es gibt kein Konto und keine Verknüpfung mit Ihrer Person.\nVorhören in der Playliste läuft nur im Browser, dafür wird nichts hochgeladen. Sollen Dateien Ihr Gerät gar nicht verlassen: Der Audio-Konverter wandelt Dateien bis 20 MB im Browser um.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "backend/server.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/stores/converter.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/de.json"
+        }
+      ],
+      "approved": {
+        "hash": "d88aa9b03c63c1e9eda7cac0e7160bcaf9af446ecba6dbd6df430fbcefeb2e9a",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.technik.datenschutz.en",
+      "tool_id": "mp3-konverter",
+      "lang": "en",
+      "topic": "technik",
+      "status": "freigegeben",
+      "title": "Privacy: what happens to my files in the MP3 Converter?",
+      "keywords": [
+        "privacy",
+        "private",
+        "secure",
+        "uploaded",
+        "server",
+        "deleted",
+        "deletion",
+        "stored",
+        "how long",
+        "gdpr",
+        "confidential"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/?lang=en",
+      "content": "The MP3 Converter converts on the KodiniTools server. When you click “Convert”, each file is uploaded together with the chosen codec and bitrate. Then, according to the code:\n- The uploaded original file is deleted right after the conversion, also on error.\n- The result is deleted as soon as you save or discard it, start a new conversion or leave the page, at the latest after 60 minutes.\n- The retrieval link contains a random ID; a list of files cannot be retrieved. There is no account and no link to your person.\nPreviewing in the playlist runs in the browser only; nothing is uploaded for it. If files should not leave your device at all: the Audio Converter converts files up to 20 MB in the browser.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "backend/server.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/stores/converter.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/de.json"
+        }
+      ],
+      "approved": {
+        "hash": "6fc725bef837656a88a5a5059524213281e60c88d9ca75c9976ef319d3185431",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.technik.grenzen.de",
+      "tool_id": "mp3-konverter",
+      "lang": "de",
+      "topic": "technik",
+      "status": "freigegeben",
+      "title": "Wie groß darf eine Datei sein? Wie viele Dateien gehen?",
+      "keywords": [
+        "größe",
+        "grenze",
+        "limit",
+        "100 mb",
+        "maximal",
+        "wie groß",
+        "wie viele",
+        "anzahl",
+        "lange aufnahme",
+        "zeitlimit",
+        "große datei"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/app/",
+      "content": "- Pro Datei höchstens 100 MB. Größere Dateien werden beim Hinzufügen abgewiesen.\n- Eine feste Höchstzahl an Dateien gibt es nicht; sie werden nacheinander umgewandelt.\n- Auf dem Server darf eine einzelne Umwandlung höchstens 2 Minuten dauern. Bei Dateien bis 100 MB reicht das in der Regel.\nFür Dateien bis 300 MB oder viele Dateien als ZIP-Archiv eignet sich der Audio-Konverter. Eine sehr große WAV-Datei können Sie auch vorher mit dem Audio-Schneider teilen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/stores/converter.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "backend/server.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/de.json"
+        }
+      ],
+      "approved": {
+        "hash": "47e87bb12794eb4fbded369e7d1f833db773fc6eeeeac74f0372e54e2126160d",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.technik.grenzen.en",
+      "tool_id": "mp3-konverter",
+      "lang": "en",
+      "topic": "technik",
+      "status": "freigegeben",
+      "title": "How large may a file be? How many files are possible?",
+      "keywords": [
+        "size",
+        "limit",
+        "100 mb",
+        "maximum",
+        "how large",
+        "how many",
+        "number",
+        "long recording",
+        "time limit",
+        "large file"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/app/?lang=en",
+      "content": "- At most 100 MB per file. Larger files are rejected when you add them.\n- There is no fixed maximum number of files; they are converted one after another.\n- On the server, a single conversion may take at most 2 minutes. For files up to 100 MB this is normally enough.\nFor files up to 300 MB or many files as a ZIP archive, the Audio Converter is suitable. You can also split a very large WAV file beforehand with the Audio Cutter.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/stores/converter.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "backend/server.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/de.json"
+        }
+      ],
+      "approved": {
+        "hash": "76fe320200ac10dbedb3625c64258d2c365291be5afa63b0763926c38e2a58d5",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.technik.browser-geraete.de",
+      "tool_id": "mp3-konverter",
+      "lang": "de",
+      "topic": "technik",
+      "status": "freigegeben",
+      "title": "Funktioniert der MP3-Konverter auf dem Handy und in jedem Browser?",
+      "keywords": [
+        "handy",
+        "smartphone",
+        "iphone",
+        "android",
+        "tablet",
+        "ipad",
+        "mobil",
+        "browser",
+        "firefox",
+        "safari",
+        "chrome",
+        "edge"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/app/",
+      "content": "Ja, der MP3-Konverter läuft in aktuellen Browsern am Computer, Tablet und Handy, weil die Umwandlung auf dem Server stattfindet. Unterschiede:\n- „Speichern unter“-Dialog nur in Chrome und Edge am Computer; sonst landet die Datei im Download-Ordner (iPhone/iPad: in der App „Dateien“ unter „Downloads“).\n- Vorhören hängt vom Browser ab; WMA spielt kaum ein Browser ab, die Umwandlung klappt trotzdem.\n- Ziehen und Strg+V sind am Handy meist nicht möglich; nutzen Sie dort „Dateien auswählen“.\nBleiben Sie während der Umwandlung auf der Seite; im Hintergrund kann das Handy die Verbindung unterbrechen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/stores/converter.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/components/converter/PlayerStickyBar.vue"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/de.json"
+        }
+      ],
+      "approved": {
+        "hash": "d860ec444151d50341752dc5ae1c7035087abde96070aed97235cff3741fbecb",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.technik.browser-geraete.en",
+      "tool_id": "mp3-konverter",
+      "lang": "en",
+      "topic": "technik",
+      "status": "freigegeben",
+      "title": "Does the MP3 Converter work on a phone and in every browser?",
+      "keywords": [
+        "phone",
+        "smartphone",
+        "iphone",
+        "android",
+        "tablet",
+        "ipad",
+        "mobile",
+        "browser",
+        "firefox",
+        "safari",
+        "chrome",
+        "edge"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/app/?lang=en",
+      "content": "Yes, the MP3 Converter runs in current browsers on computers, tablets and phones, because the conversion happens on the server. Differences:\n- “Save as” dialog only in Chrome and Edge on a computer; otherwise the file goes to the downloads folder (iPhone/iPad: in the “Files” app under “Downloads”).\n- Preview depends on the browser; hardly any browser plays WMA, but the conversion still works.\n- Dragging and Ctrl+V are usually not possible on phones; use “Select Files” there.\nStay on the page while converting; in the background, the phone may interrupt the connection.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/stores/converter.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/components/converter/PlayerStickyBar.vue"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/de.json"
+        }
+      ],
+      "approved": {
+        "hash": "f9ae2fff2c14c740f9225558d3728fa6f690d4af5b5c7f5e9698f26e0b8ee4ef",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.anleitung.podcast.de",
+      "tool_id": "mp3-konverter",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "freigegeben",
+      "title": "Podcast oder Hörbuch als MP3 vorbereiten",
+      "keywords": [
+        "podcast",
+        "hörbuch",
+        "sprachaufnahme",
+        "interview",
+        "veröffentlichen",
+        "spotify",
+        "kleine datei",
+        "lautstärke",
+        "normalisieren"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/",
+      "content": "1. Gleichen Sie die Lautstärke bei Bedarf zuerst im Audio-Normalizer an und exportieren Sie als WAV oder MP3.\n2. Laden Sie die Datei in den MP3-Konverter, wählen Sie „MP3 (LAME)“ und 128 kbps (reine Sprache) oder 192 kbps (mit Musik).\n3. „Konvertieren“, dann „Speichern“.\nTitel und Künstler aus der Quelldatei bleiben erhalten; eintragen lassen sie sich im MP3-Konverter nicht. Eine Stunde Sprache bei 128 kbps ergibt etwa 58 MB.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "backend/server.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/stores/converter.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/de.json"
+        }
+      ],
+      "approved": {
+        "hash": "b4d8e8e55c720b39c058c1d595a09ef13f072d7e1c849f64c6f9507fcf67f2f5",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.anleitung.podcast.en",
+      "tool_id": "mp3-konverter",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "freigegeben",
+      "title": "Prepare a podcast or audiobook as MP3",
+      "keywords": [
+        "podcast",
+        "audiobook",
+        "voice recording",
+        "interview",
+        "publish",
+        "spotify",
+        "small file",
+        "loudness",
+        "normalize"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/?lang=en",
+      "content": "1. If needed, first even out the loudness in the Audio Normalizer and export as WAV or MP3.\n2. Load the file into the MP3 Converter, choose “MP3 (LAME)” and 128 kbps (speech only) or 192 kbps (with music).\n3. “Convert”, then “Save”.\nTitle and artist from the source file are kept; they cannot be entered in the MP3 Converter. One hour of speech at 128 kbps is about 58 MB.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "backend/server.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/stores/converter.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/de.json"
+        }
+      ],
+      "approved": {
+        "hash": "71633abaa49023538027557962fc80f1ac57a59aacb9f4d6f0878f834ce6bd5c",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.faq.andere-zielformate.de",
+      "tool_id": "mp3-konverter",
+      "lang": "de",
+      "topic": "faq",
+      "status": "freigegeben",
+      "title": "Kann der MP3-Konverter MP3 in WAV, FLAC oder OGG umwandeln?",
+      "keywords": [
+        "mp3 in wav",
+        "mp3 zu wav",
+        "wav ausgabe",
+        "flac ausgabe",
+        "ogg",
+        "opus",
+        "anderes format",
+        "zielformat",
+        "verlustfrei"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/",
+      "content": "Nein. Der MP3-Konverter gibt nur MP3 oder AAC (.m4a) aus. Für WAV, FLAC, OGG, OPUS, AIFF oder WMA nutzen Sie den Audio-Konverter. Beachten Sie: Eine MP3 in WAV oder FLAC umzuwandeln, stellt die verlorene Qualität nicht wieder her.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/components/converter/ConversionOptions.vue",
+          "lines": "9-28"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/de.json"
+        }
+      ],
+      "approved": {
+        "hash": "176cbc7ff55223da1b7f4a05bd304ffb13d4ea1af05461c87d0b5d5951e3d65d",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.faq.andere-zielformate.en",
+      "tool_id": "mp3-konverter",
+      "lang": "en",
+      "topic": "faq",
+      "status": "freigegeben",
+      "title": "Can the MP3 Converter convert MP3 to WAV, FLAC or OGG?",
+      "keywords": [
+        "mp3 to wav",
+        "wav output",
+        "flac output",
+        "ogg",
+        "opus",
+        "other format",
+        "target format",
+        "lossless"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/?lang=en",
+      "content": "No. The MP3 Converter outputs only MP3 or AAC (.m4a). For WAV, FLAC, OGG, OPUS, AIFF or WMA, use the Audio Converter. Note: converting an MP3 to WAV or FLAC does not restore the lost quality.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/components/converter/ConversionOptions.vue",
+          "lines": "9-28"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/de.json"
+        }
+      ],
+      "approved": {
+        "hash": "d983bbbba5561c4e756c6b6da519caa76ae26006ca786423f055b4230ab61a13",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.faq.video-zu-mp3.de",
+      "tool_id": "mp3-konverter",
+      "lang": "de",
+      "topic": "faq",
+      "status": "freigegeben",
+      "title": "Kann ich den Ton aus einem Video (MP4) als MP3 speichern?",
+      "keywords": [
+        "video",
+        "mp4",
+        "mov",
+        "youtube",
+        "ton aus video",
+        "audio aus video",
+        "video in mp3",
+        "webm",
+        "extrahieren"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/app/",
+      "content": "Nicht mit dem MP3-Konverter: Videodateien wie MP4 oder MOV werden nicht angenommen („Bitte wählen Sie gültige Audiodateien aus“). Der Audio-Konverter nimmt WebM-Dateien an und wandelt bei Videos nur den Ton um. Videos von Plattformen wie YouTube zu laden, bietet KodiniTools nicht an.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/stores/converter.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/de.json"
+        }
+      ],
+      "approved": {
+        "hash": "d6b7e3e7d67a8b25ad77ce2833c935f0a6e7645b415258314197812053657c82",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.faq.video-zu-mp3.en",
+      "tool_id": "mp3-konverter",
+      "lang": "en",
+      "topic": "faq",
+      "status": "freigegeben",
+      "title": "Can I save the audio from a video (MP4) as MP3?",
+      "keywords": [
+        "video",
+        "mp4",
+        "mov",
+        "youtube",
+        "audio from video",
+        "extract audio",
+        "video to mp3",
+        "webm",
+        "extract"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/app/?lang=en",
+      "content": "Not with the MP3 Converter: video files such as MP4 or MOV are not accepted (“Please select valid audio files”). The Audio Converter accepts WebM files and converts only the audio of videos. KodiniTools does not offer downloading videos from platforms such as YouTube.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/stores/converter.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/de.json"
+        }
+      ],
+      "approved": {
+        "hash": "7310f6e61a0324cb46be4393dc31a259b69a3f5a269e638111b763031c2c959e",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.faq.zusammenfuegen.de",
+      "tool_id": "mp3-konverter",
+      "lang": "de",
+      "topic": "faq",
+      "status": "freigegeben",
+      "title": "Kann der MP3-Konverter mehrere Dateien zu einer MP3 zusammenfügen?",
+      "keywords": [
+        "zusammenfügen",
+        "verbinden",
+        "eine datei",
+        "zusammenführen",
+        "mergen",
+        "aneinanderhängen",
+        "album",
+        "mix"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/app/",
+      "content": "Nein, der MP3-Konverter erzeugt für jede Datei eine eigene Ergebnisdatei. Zum Zusammenfügen mehrerer Tracks in eine MP3 nutzen Sie den Wiedergabelisten-Konverter; dort können Sie auch Reihenfolge, Übergänge und Tags festlegen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/stores/converter.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/de.json"
+        }
+      ],
+      "approved": {
+        "hash": "03678e9787ae97ceb4d33513adc772044ae199076488e92c026b286456a1f51d",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.faq.zusammenfuegen.en",
+      "tool_id": "mp3-konverter",
+      "lang": "en",
+      "topic": "faq",
+      "status": "freigegeben",
+      "title": "Can the MP3 Converter join several files into one MP3?",
+      "keywords": [
+        "join",
+        "merge",
+        "one file",
+        "combine",
+        "concatenate",
+        "album",
+        "mix"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/app/?lang=en",
+      "content": "No, the MP3 Converter creates a separate file for each file. To join several tracks into one MP3, use the Playlist Converter; there you can also set the order, transitions and tags.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/stores/converter.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/de.json"
+        }
+      ],
+      "approved": {
+        "hash": "dcdadf324f8772b531b42a03324e814de0985ff3c6cca8fb84a64d2c315d1492",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.fehler.ungueltige-dateien.de",
+      "tool_id": "mp3-konverter",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "„Bitte wählen Sie gültige Audiodateien aus“",
+      "keywords": [
+        "gültige audiodateien",
+        "ungültig",
+        "nicht angenommen",
+        "wird nicht hinzugefügt",
+        "datei fehlt",
+        "nicht unterstützt"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/app/",
+      "content": "Diese Meldung erscheint, wenn unter den gewählten Dateien keine Audiodatei ist, zum Beispiel bei Videos (MP4, MOV), Bildern, PDF, ZIP-Archiven oder Wiedergabelisten (M3U).\n- Prüfen Sie Endung und Art der Datei; angenommen werden u. a. MP3, WAV, FLAC, OGG, M4A, AAC und WMA.\n- Hat eine Audiodatei keine oder eine unpassende Endung, benennen Sie sie passend um (z. B. „.mp3“).\n- Für Ton aus Videos im WebM-Format nutzen Sie den Audio-Konverter.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/stores/converter.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/de.json"
+        }
+      ],
+      "approved": {
+        "hash": "1a0f34fb5f18b0586f0582b38885edbba44cf551250079045d1c00c11db97b59",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.fehler.ungueltige-dateien.en",
+      "tool_id": "mp3-konverter",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "“Please select valid audio files”",
+      "keywords": [
+        "valid audio files",
+        "invalid",
+        "not accepted",
+        "not added",
+        "file missing",
+        "wrong format",
+        "not supported"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/app/?lang=en",
+      "content": "This message appears when none of the selected files is an audio file, for example videos (MP4, MOV), images, PDF, ZIP archives or playlists (M3U).\n- Check the extension and type of the file; accepted are e.g. MP3, WAV, FLAC, OGG, M4A, AAC and WMA.\n- If an audio file has no or a wrong extension, rename it accordingly (e.g. “.mp3”).\n- For audio from WebM videos, use the Audio Converter.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/stores/converter.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/de.json"
+        }
+      ],
+      "approved": {
+        "hash": "f3cbb5f943bdf3b7168d18747f7585a3860a4c4f9b1ef9806e5e084626f3cf65",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.fehler.zu-gross.de",
+      "tool_id": "mp3-konverter",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "„… ist größer als 100 MB und wurde nicht hinzugefügt“",
+      "keywords": [
+        "zu groß",
+        "größer als 100 mb",
+        "nicht hinzugefügt",
+        "file too large",
+        "dateigröße",
+        "limit überschritten"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/app/",
+      "content": "Der MP3-Konverter nimmt höchstens 100 MB pro Datei an. Möglichkeiten:\n- Den Audio-Konverter nutzen: Er nimmt Dateien bis 300 MB an.\n- Die Aufnahme mit dem Audio-Schneider in kleinere Teile schneiden und diese einzeln umwandeln.\n- Bei WAV oder FLAC: zuerst im Audio-Konverter in MP3 umwandeln; die MP3 ist meist deutlich kleiner.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/stores/converter.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "backend/server.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/de.json"
+        }
+      ],
+      "approved": {
+        "hash": "2e6a87fce8beb68225829a36516307a32fcfb36c2ffa21856b8f73c2664c1338",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.fehler.zu-gross.en",
+      "tool_id": "mp3-konverter",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "“… is larger than 100 MB and was not added”",
+      "keywords": [
+        "too large",
+        "larger than 100 mb",
+        "not added",
+        "file too large",
+        "file size",
+        "limit exceeded"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/app/?lang=en",
+      "content": "The MP3 Converter accepts at most 100 MB per file. Options:\n- Use the Audio Converter: it accepts files up to 300 MB.\n- Cut the recording into smaller parts with the Audio Cutter and convert them one by one.\n- For WAV or FLAC: convert to MP3 in the Audio Converter first; the MP3 is usually much smaller.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/stores/converter.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "backend/server.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/de.json"
+        }
+      ],
+      "approved": {
+        "hash": "d9130d7eac6965a7a707c2980f0f55af2a7df95fd753e884924818c151812f16",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.fehler.konvertierung-fehlgeschlagen.de",
+      "tool_id": "mp3-konverter",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "Eine Datei konnte nicht umgewandelt werden",
+      "keywords": [
+        "fehler",
+        "fehlgeschlagen",
+        "konnte nicht gelesen werden",
+        "beschädigt",
+        "kaputt",
+        "zu lange gedauert",
+        "keine verbindung",
+        "erneut versuchen",
+        "funktioniert nicht"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/app/",
+      "content": "Schlägt eine Datei fehl, wird sie in der Playliste mit „Fehler“ markiert, die übrigen Dateien laufen weiter. Am Ende steht z. B. „2 von 3 Datei(en) konvertiert, 1 fehlgeschlagen“. Je nach Grund:\n- „„…“ konnte nicht gelesen werden. Ist es eine intakte Audiodatei?“: Die Datei ist beschädigt, unvollständig übertragen oder kein echtes Audio. Spielen Sie sie testweise in einem Player ab oder exportieren Sie sie neu.\n- „Die Umwandlung von „…“ hat zu lange gedauert.“: Kürzen oder teilen Sie die Datei.\n- „Keine Verbindung zum Server …“: Internetverbindung prüfen.\n- „„…“ konnte nicht umgewandelt werden. Bitte versuchen Sie es erneut.“: Ein anderer Fehler auf dem Server; meist hilft „Erneut versuchen“.\n„Erneut versuchen“ wandelt nur die fehlgeschlagenen Dateien noch einmal um; fertige Ergebnisse bleiben.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/stores/converter.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "backend/server.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/de.json"
+        }
+      ],
+      "approved": {
+        "hash": "41785dae130a5bf15450b3a582c4000574b2a81ac2292f1fa8daf43e289904c3",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.fehler.konvertierung-fehlgeschlagen.en",
+      "tool_id": "mp3-konverter",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "A file could not be converted",
+      "keywords": [
+        "error",
+        "failed",
+        "could not be read",
+        "damaged",
+        "corrupt",
+        "took too long",
+        "no connection",
+        "retry",
+        "not working"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/app/?lang=en",
+      "content": "If a file fails, it is marked “Error” in the playlist and the other files continue. At the end you see e.g. “2 of 3 file(s) converted, 1 failed”. Depending on the reason:\n- ““…” could not be read. Is it an intact audio file?”: the file is damaged, incompletely downloaded or not real audio. Try playing it in a player or export it again.\n- “Converting “…” took too long.”: shorten or split the file.\n- “No connection to the server …”: check your internet connection.\n- ““…” could not be converted. Please try again.”: another error on the server; “Retry” usually helps.\n“Retry” converts only the failed files again; finished results stay.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/stores/converter.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "backend/server.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/de.json"
+        }
+      ],
+      "approved": {
+        "hash": "4b2c3f6ab66d29080b6cd204c664883f3fdd98b79d9ee93d45ef649d7a8409c4",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.fehler.vorhoeren-geht-nicht.de",
+      "tool_id": "mp3-konverter",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "Vorhören im MP3-Konverter funktioniert nicht",
+      "keywords": [
+        "kein ton",
+        "spielt nicht ab",
+        "vorhören geht nicht",
+        "player stumm",
+        "kann nicht vorgehört werden",
+        "wiedergabe geht nicht"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/app/",
+      "content": "- „„…“ kann in diesem Browser nicht vorgehört werden …“: Ihr Browser kennt das Format nicht (typisch: WMA, in älterem Safari auch OGG oder FLAC). Die Umwandlung funktioniert trotzdem.\n- Kein Ton, obwohl die Zeit läuft: Lautstärke und Stummschaltung in der Player-Leiste und am Gerät prüfen.\n- Nichts passiert beim ersten Klick: Manche Browser blockieren die Wiedergabe; klicken Sie erneut auf Abspielen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/components/converter/PlayerStickyBar.vue"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/de.json"
+        }
+      ],
+      "approved": {
+        "hash": "705dca3d38582c397cb40345d653be3378efdc6e9f1ceebf169d8931bc3924ac",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.fehler.vorhoeren-geht-nicht.en",
+      "tool_id": "mp3-konverter",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "Preview in the MP3 Converter does not work",
+      "keywords": [
+        "no sound",
+        "does not play",
+        "preview not working",
+        "player silent",
+        "cannot be previewed",
+        "playback not working"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/app/?lang=en",
+      "content": "- ““…” cannot be previewed in this browser …”: your browser does not support the format (typically WMA, in older Safari also OGG or FLAC). The conversion still works.\n- No sound although time is running: check volume and mute in the player bar and on the device.\n- Nothing happens on the first click: some browsers block playback; click play again.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/components/converter/PlayerStickyBar.vue"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/de.json"
+        }
+      ],
+      "approved": {
+        "hash": "079dec58dbcc4d1a36dacf11bb4420e3d5af1be53c9b8fdd9322c19f16403969",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.fehler.ergebnis-weg.de",
+      "tool_id": "mp3-konverter",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "Umgewandelte Ergebnisse sind aus der Liste verschwunden",
+      "keywords": [
+        "verschwunden",
+        "weg",
+        "verloren",
+        "nicht mehr da",
+        "neu geladen",
+        "liste leer",
+        "ergebnis fehlt",
+        "wo sind"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/app/",
+      "content": "Umgewandelte Dateien stehen nur so lange unter „Konvertierte Dateien“, bis Sie sie speichern oder verwerfen. Sie gehen auch verloren, wenn Sie die Seite neu laden oder schließen (der Browser fragt vorher nach) oder eine neue Umwandlung bestätigen. Auf dem Server werden sie nach spätestens 60 Minuten gelöscht.\nHaben Sie eine Datei schon mit „Speichern“ gesichert, liegt sie im gewählten Ordner bzw. im Download-Ordner. Sonst wandeln Sie die Dateien erneut um.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/stores/converter.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "backend/server.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/de.json"
+        }
+      ],
+      "approved": {
+        "hash": "6b0c112a2db057496f465d60beb1bb82c6419621a61832b1291ea7bc37a87398",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.fehler.ergebnis-weg.en",
+      "tool_id": "mp3-konverter",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "Converted results have disappeared from the list",
+      "keywords": [
+        "disappeared",
+        "gone",
+        "lost",
+        "no longer there",
+        "reloaded",
+        "list empty",
+        "result missing",
+        "where are"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/app/?lang=en",
+      "content": "Converted files stay under “Converted Files” only until you save or discard them. They are also lost if you reload or close the page (the browser asks first) or confirm a new conversion. On the server they are deleted after 60 minutes at the latest.\nIf you have already saved, the file is in the chosen folder or your downloads folder. Otherwise convert the files again.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/stores/converter.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "backend/server.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/de.json"
+        }
+      ],
+      "approved": {
+        "hash": "daaab75b39190810f02bd0ef2a0240ad19b8e6500e315a30782b6b5082e6973e",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.fehler.speichern-probleme.de",
+      "tool_id": "mp3-konverter",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "Speichern im MP3-Konverter: kein Dialog oder Datei nicht gefunden",
+      "keywords": [
+        "kein dialog",
+        "speichern geht nicht",
+        "datei nicht gefunden",
+        "download fehlt",
+        "wo gespeichert",
+        "heruntergeladen",
+        "speichern abgebrochen"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/app/",
+      "content": "- Kein „Speichern unter“-Dialog: Den gibt es nur in Chrome und Edge am Computer. In anderen Browsern wird direkt in den Download-Ordner geladen („Heruntergeladen: …“).\n- Dialog abgebrochen: Es passiert nichts, das Ergebnis bleibt in der Liste; klicken Sie erneut auf „Speichern“.\n- Datei nicht gefunden: Schauen Sie im Download-Ordner oder in der Download-Liste des Browsers nach (Strg+J), auf dem iPhone in „Dateien“ unter „Downloads“.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/stores/converter.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/de.json"
+        }
+      ],
+      "approved": {
+        "hash": "22b1ecb77ff4acff57a0193e8f839ae909ba3db99aca9736fc56be4c52858381",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.fehler.speichern-probleme.en",
+      "tool_id": "mp3-konverter",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "Saving in the MP3 Converter: no dialog or file not found",
+      "keywords": [
+        "no dialog",
+        "save not working",
+        "file not found",
+        "download missing",
+        "where saved",
+        "downloaded",
+        "save cancelled"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/app/?lang=en",
+      "content": "- No “Save as” dialog: it only exists in Chrome and Edge on a computer. Other browsers download directly to the downloads folder (“Downloaded: …”).\n- Dialog cancelled: nothing happens, the result stays in the list; click “Save” again.\n- File not found: look in the downloads folder or the browser’s download list (Ctrl+J), on iPhone in “Files” under “Downloads”.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/stores/converter.js"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/de.json"
+        }
+      ],
+      "approved": {
+        "hash": "fcdf2fa852e3da509ac093accbb607d5c54ad44d88c518910035a3cc43ca0a56",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.fehler.knopf-ausgegraut.de",
+      "tool_id": "mp3-konverter",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "„Konvertieren“ ist ausgegraut oder reagiert nicht",
+      "keywords": [
+        "ausgegraut",
+        "grau",
+        "reagiert nicht",
+        "nicht klickbar",
+        "deaktiviert",
+        "knopf geht nicht",
+        "button"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/app/",
+      "content": "„Konvertieren“ ist gesperrt, solange die Playliste leer ist oder bereits eine Umwandlung läuft („Konvertiere...“). Fügen Sie zuerst Dateien hinzu bzw. warten Sie oder klicken Sie auf „Abbrechen“.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/views/ConverterView.vue"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/components/converter/ActionButtons.vue"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/de.json"
+        }
+      ],
+      "approved": {
+        "hash": "757a2491826ad4d11c84c0289f6180fe5e9545a19b5fbf8466627b1ccdb3bc00",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.fehler.knopf-ausgegraut.en",
+      "tool_id": "mp3-konverter",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "“Convert” is greyed out or does not respond",
+      "keywords": [
+        "greyed out",
+        "grey",
+        "does not respond",
+        "not clickable",
+        "disabled",
+        "button not working"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/app/?lang=en",
+      "content": "“Convert” is locked while the playlist is empty or a conversion is already running (“Converting...”). Add files first, or wait or click “Cancel”.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/views/ConverterView.vue"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/components/converter/ActionButtons.vue"
+        },
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/de.json"
+        }
+      ],
+      "approved": {
+        "hash": "7f536001a67530f652c87eff9bfc6cc376013a56d071dd591166393f3ef4b3b1",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     }
