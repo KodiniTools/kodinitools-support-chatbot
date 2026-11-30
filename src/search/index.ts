@@ -84,7 +84,7 @@ interface RawHit {
 const MIN_COVERAGE = 0.5;
 
 /** Mindestanteil des besten Treffers eines Tools am besten Treffer des führenden Tools für eine Rückfrage. */
-const MIN_BEST_HIT_RATIO = 0.85;
+const MIN_BEST_HIT_RATIO = 0.88;
 
 /** Bevorzugte Themen, wenn die Anfrage nur aus dem Tool-Namen besteht. */
 const OVERVIEW_TOPICS: Topic[] = [

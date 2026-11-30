@@ -889,6 +889,78 @@
       "reason": "Text: “set resolution to 300 DPI”. Code: no DPI setting; the export file has the canvas pixel size (src/lib/export-engine); without “Keep original resolution” images are reduced to 2000 px.",
       "source_hash": "93bdf3e82ecb",
       "content": "For photo printing, we recommend these settings:\n- Set the canvas under “Canvas” > “Canvas Size” to the pixels for 300 dpi (2480×3508 pixels for A4); there is no separate DPI setting\n- Turn on “Keep original resolution” before uploading so the photos are not reduced to 2000 pixels\n- Export as JPEG at 95–100% quality or as PNG\n- Confirm the print format (A4, A3, square) with the print service\n- Request a proof PDF before ordering"
+    },
+    {
+      "id": "audio-normalizer.faq.faq4-q.de",
+      "verdict": "ok",
+      "reason": "Stimmt mit dem Code überein (nach Audio-Normalizer #122): keine Stille-Erkennung, die Länge bleibt gleich; Verweis auf den Audio-Schneider (src/workers/dspCore.ts runOp, keine Kürzung).",
+      "source_hash": "83785a66afce"
+    },
+    {
+      "id": "audio-normalizer.faq.faq4-q.en",
+      "verdict": "ok",
+      "reason": "Matches the code (after Audio-Normalizer #122): no silence detection, the length stays the same; refers to the Audio Cutter (src/workers/dspCore.ts runOp, no trimming).",
+      "source_hash": "eeb0d7f8d7e6"
+    },
+    {
+      "id": "audio-normalizer.faq.faq5-q.de",
+      "verdict": "ok",
+      "reason": "Stimmt mit dem Code überein: mehrere Dateien gleichzeitig, alles lokal („laden“ statt „hochladen“ seit #122).",
+      "source_hash": "3502371d9239"
+    },
+    {
+      "id": "audio-normalizer.faq.faq5-q.en",
+      "verdict": "ok",
+      "reason": "Matches the code: several files at once, all local (“load” instead of “upload” since #122).",
+      "source_hash": "5a33ae4de02e"
+    },
+    {
+      "id": "audio-normalizer.anleitung.blog-audio-normalisieren-4.de",
+      "verdict": "ok",
+      "reason": "Stimmt mit dem Code überein (nach Kodinitools-Home #550): Verarbeitung im Browser, Plattform-Presets/EBU R128, Export WAV, MP3 320 kbps, WebM/Opus (src/composables/useAudioExport.ts).",
+      "source_hash": "389393ee76db"
+    },
+    {
+      "id": "audio-normalizer.anleitung.blog-audio-normalisieren-4.en",
+      "verdict": "ok",
+      "reason": "Matches the code (after Kodinitools-Home #550): processing in the browser, platform presets/EBU R128, export WAV, MP3 320 kbps, WebM/Opus (src/composables/useAudioExport.ts).",
+      "source_hash": "2d7f7c15a84d"
+    },
+    {
+      "id": "audio-normalizer.anleitung.blog-audio-normalisieren-6.de",
+      "verdict": "ok",
+      "reason": "Stimmt mit dem Code überein (nach Audio-Normalizer #122): Presets bauen auf dem aktuellen Stand auf, „Erst komprimieren, dann normalisieren“ ist richtig (src/stores/audioStore.ts runDspBatch).",
+      "source_hash": "6e60b6c5eef3"
+    },
+    {
+      "id": "audio-normalizer.anleitung.blog-audio-normalisieren-6.en",
+      "verdict": "ok",
+      "reason": "Matches the code (after Audio-Normalizer #122): presets build on the current state, “compress first, then normalize” is right (src/stores/audioStore.ts runDspBatch).",
+      "source_hash": "f88c4d786a68"
+    },
+    {
+      "id": "audio-normalizer.anleitung.blog-audio-normalisieren-7.de",
+      "verdict": "ok",
+      "reason": "Stimmt mit dem Code überein (nach #122/#550): Reihenfolge Rauschen → Kompressor (fest -24 dB, 12:1) → -16 LUFS; MP3 320 kbps (src/utils/audioUtils.ts:3-15).",
+      "source_hash": "c37c27c9883c"
+    },
+    {
+      "id": "audio-normalizer.anleitung.blog-audio-normalisieren-7.en",
+      "verdict": "ok",
+      "reason": "Matches the code (after #122/#550): order noise → compressor (fixed -24 dB, 12:1) → -16 LUFS; MP3 320 kbps (src/utils/audioUtils.ts:3-15).",
+      "source_hash": "3fb342121b96"
+    },
+    {
+      "id": "startseite.faq.faq-questions-q16-question.de",
+      "verdict": "ok",
+      "reason": "Stimmt mit dem Code überein (nach Kodinitools-Home #550): Zielwert bzw. Preset wählen, das Tool bringt markierte Dateien auf die Lautheit; lokal im Browser.",
+      "source_hash": "b612c5a3271b"
+    },
+    {
+      "id": "startseite.faq.faq-questions-q16-question.en",
+      "verdict": "ok",
+      "reason": "Matches the code (after Kodinitools-Home #550): choose a target or preset, the tool brings selected files to that loudness; local in the browser.",
+      "source_hash": "fe4900911a4d"
     }
   ]
 }
