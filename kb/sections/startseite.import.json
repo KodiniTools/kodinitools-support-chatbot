@@ -965,7 +965,7 @@
       "tool_id": "startseite",
       "lang": "de",
       "topic": "faq",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Wie normalisiere ich die Lautstärke meiner Audiodateien?",
       "keywords": [
         "normalisiere",
@@ -982,7 +982,12 @@
           "commit": "b01260b426",
           "path": "src/locales/de.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "ad02aa32aa61085680dba431b72b20bf314a3527a1b32bcd7265b366c2ca1cc6",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
     },
     {
       "id": "startseite.faq.faq-questions-q17-question.de",
@@ -1621,7 +1626,7 @@
       "tool_id": "startseite",
       "lang": "en",
       "topic": "faq",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "How do I normalize the volume of my audio files?",
       "keywords": [
         "normalize",
@@ -1638,7 +1643,12 @@
           "commit": "b01260b426",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "7a50c6844ddcdddb1f8aa5c185e9aaf06df3c9105dfe849e4a70522daaff91a0",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
     },
     {
       "id": "startseite.faq.faq-questions-q17-question.en",

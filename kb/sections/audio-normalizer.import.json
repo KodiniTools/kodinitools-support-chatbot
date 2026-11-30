@@ -104,7 +104,7 @@
       "tool_id": "audio-normalizer",
       "lang": "de",
       "topic": "anleitung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Audio Lautstärke normalisieren: LUFS & dBFS verständlich erklärt: Schritt-für-Schritt: Audio normalisieren mit KodiniTools",
       "keywords": [
         "schritt",
@@ -125,7 +125,12 @@
           "commit": "b01260b426",
           "path": "src/content/blog/de/audio-normalisieren.html"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "24d1f9170127d85dd00e8d0b84b76993f40524318a4e87343c60462453eeee39",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
     },
     {
       "id": "audio-normalizer.anleitung.blog-audio-normalisieren-5.de",
@@ -198,7 +203,7 @@
       "tool_id": "audio-normalizer",
       "lang": "de",
       "topic": "anleitung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Audio Lautstärke normalisieren: LUFS & dBFS verständlich erklärt: Audiodateien für Podcasts professionell vorbereiten",
       "keywords": [
         "audiodateien",
@@ -219,7 +224,12 @@
           "commit": "b01260b426",
           "path": "src/content/blog/de/audio-normalisieren.html"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "268550a1b2175b9503f098d9e61da14e3107a8fa380c845cb816f72e51f85456",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
     },
     {
       "id": "audio-normalizer.anleitung.blog-audio-normalisieren-1.en",
@@ -319,7 +329,7 @@
       "tool_id": "audio-normalizer",
       "lang": "en",
       "topic": "anleitung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "How to Normalize Audio: LUFS & dBFS Explained: Step-by-Step: Normalize Audio with KodiniTools",
       "keywords": [
         "step",
@@ -339,7 +349,12 @@
           "commit": "b01260b426",
           "path": "src/content/blog/en/normalize-audio-online.html"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "288649ff16f24e939ba7ad8ea53f86270b042e709502a41df408abb1491bb357",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
     },
     {
       "id": "audio-normalizer.anleitung.blog-audio-normalisieren-5.en",
@@ -412,7 +427,7 @@
       "tool_id": "audio-normalizer",
       "lang": "en",
       "topic": "anleitung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "How to Normalize Audio: LUFS & dBFS Explained: Preparing Audio Files for Podcasts Professionally",
       "keywords": [
         "preparing",
@@ -433,7 +448,12 @@
           "commit": "b01260b426",
           "path": "src/content/blog/en/normalize-audio-online.html"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "b1b2097986cc0d97fca6550450f02b3607fc3b01e064f207f15eef847da495d3",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
     },
     {
       "id": "audio-normalizer.faq.faq1-q.de",
@@ -525,7 +545,7 @@
       "tool_id": "audio-normalizer",
       "lang": "de",
       "topic": "faq",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Kann der Audio Normalizer Stille entfernen?",
       "keywords": [
         "audio",
@@ -542,14 +562,19 @@
           "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "c9d559e88c95308f4c6dabd21023dc437d5549f85f90641144dbc3342a4344ec",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
     },
     {
       "id": "audio-normalizer.faq.faq5-q.de",
       "tool_id": "audio-normalizer",
       "lang": "de",
       "topic": "faq",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Kann ich mehrere Dateien gleichzeitig verarbeiten?",
       "keywords": [
         "mehrere",
@@ -566,7 +591,12 @@
           "commit": "acf1e0153d",
           "path": "src/locales/de.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "da2ae304004d7d7d6b79af26effdd8d767c5ad7b5f7e0d06d1d931cad71f5f4c",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
     },
     {
       "id": "audio-normalizer.faq.faq6-q.de",
@@ -685,7 +715,7 @@
       "tool_id": "audio-normalizer",
       "lang": "en",
       "topic": "faq",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Can the Audio Normalizer remove silence?",
       "keywords": [
         "audio",
@@ -702,14 +732,19 @@
           "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "bc3340c4ef0f5252307f084e5e2cf5491fc8672a5c83507f8dd070212a8f9346",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
     },
     {
       "id": "audio-normalizer.faq.faq5-q.en",
       "tool_id": "audio-normalizer",
       "lang": "en",
       "topic": "faq",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Can I process multiple files at once?",
       "keywords": [
         "process",
@@ -726,7 +761,12 @@
           "commit": "acf1e0153d",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "2feb06c4cc629644b691775d9bd104212124e73bd420c80858ff342b34c6d610",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
     },
     {
       "id": "audio-normalizer.faq.faq6-q.en",

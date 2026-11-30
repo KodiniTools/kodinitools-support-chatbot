@@ -6,7 +6,7 @@
       "tool_id": "audio-normalizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Lautstärke mehrerer Audiodateien angleichen",
       "keywords": [
         "normalisieren",
@@ -53,14 +53,19 @@
           "commit": "9c3a8c07f9",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "c9aa469fa2e8807bc8ed4087fd32e2ec80d0d764298c773f263e1a12ba7145b9",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
     },
     {
       "id": "audio-normalizer.bedienung.lautstaerke.en",
       "tool_id": "audio-normalizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Even out the loudness of several audio files",
       "keywords": [
         "normalize",
@@ -107,14 +112,19 @@
           "commit": "9c3a8c07f9",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "1cfbfffc5f665ab61ad593702dafc307c43243f8baaac21a6c531076ce47f598",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
     },
     {
       "id": "audio-normalizer.technik.verarbeitung.de",
       "tool_id": "audio-normalizer",
       "lang": "de",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Wird beim Audio-Normalizer etwas hochgeladen? Exportformate",
       "keywords": [
         "upload",
@@ -159,14 +169,19 @@
           "commit": "9c3a8c07f9",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "207e60e5c5b9f3609c47a559e4444e9e2f83df4cf6593fbdd6806d4c9b324f90",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
     },
     {
       "id": "audio-normalizer.technik.verarbeitung.en",
       "tool_id": "audio-normalizer",
       "lang": "en",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Does the Audio Normalizer upload anything? Export formats",
       "keywords": [
         "upload",
@@ -211,7 +226,12 @@
           "commit": "9c3a8c07f9",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "778f981a718483c68bc7573c0a068739ab19f54b99356dacd86a665932b4cc40",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
     }
   ]
 }
