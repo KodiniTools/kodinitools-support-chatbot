@@ -23,13 +23,13 @@
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "252ea346bf",
+          "commit": "37ca292abc",
           "path": "src/content/blog/de/farbextraktor-farbpalette.html"
         }
       ],
       "approved": {
         "hash": "12fc85c668cd4357b773362e75283b2c369ec3364dc6d00678351d9a6423109b",
-        "date": "2026-11-28",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
@@ -51,18 +51,18 @@
         "kostenlos"
       ],
       "public_url": "https://kodinitools.com/blog/farbextraktor-farbpalette/",
-      "content": "Der Extraktor analysiert ein Bild und ermittelt die Farben, die es prägen. Jede Farbe erscheint als Kachel mit HEX- und RGB-Wert, ein Klick auf das Kopiersymbol legt den Code in die Zwischenablage. Im Bild selbst zeigen Marker, wo die jeweilige Farbe herkommt.\nWas Sie einstellen können\n- Bildquelle: Eigenes Foto hochladen oder eines der Beispielbilder anklicken, um das Tool sofort auszuprobieren.\n- Anzahl Farben: Wie viele Farben extrahiert werden, etwa 5 für eine kompakte Palette.\n- Format: Ausgabe der Farbwerte als HEX oder RGB, je nachdem, was Ihr Design-Tool erwartet.\n- Bildbearbeitung: Zoom, Helligkeit, Kontrast, Sättigung und Farbton lassen sich per Regler verändern. Die Extraktion reagiert darauf, so lässt sich zum Beispiel eine kräftigere oder gedämpftere Palette aus demselben Foto gewinnen.\n- Effekte: Weichzeichnen glättet Details und liefert ruhigere Mischfarben, Graustufen reduziert das Bild auf Helligkeitswerte.\n- Export: Das bearbeitete Bild als PNG in wählbarer Grösse herunterladen – und die extrahierte Palette in neun Formaten, von der einfachen HEX-Liste bis zu Design Tokens.\nSchritt-für-Schritt: Farben aus einem Bild auslesen\nFarbextraktor öffnen\nBesuchen Sie kodinitools.com/kodini-color-extractor – kostenlos, keine Registrierung.\nBild laden\nÜber den Upload-Button ein Foto auswählen oder ein Beispielbild anklicken. Das Bild erscheint in der Mitte, die Farben werden sofort berechnet.\nAnzahl und Format festlegen\nMehr Farben für Detailanalysen, weniger für eine klare Markenpalette. HEX für CSS und Design-Tools, RGB für Bildbearbeitung.\nBild anpassen (optional)\nMit Sättigung, Kontrast oder Farbton experimentieren, bis die Palette passt. Jeder Regler hat ein eigenes Zurücksetzen-Symbol.\nFarbcodes kopieren\nEinzelne Werte per Kopiersymbol übernehmen, die ganze Palette in einem der neun Export-Formate herunterladen oder das Bild als PNG exportieren.",
+      "content": "Der Extraktor analysiert ein Bild und ermittelt die Farben, die es prägen. Jede Farbe erscheint mit ihrem Farbwert im gewählten Format, ein Klick auf das Kopiersymbol legt den Code in die Zwischenablage. Im Bild selbst zeigen Marker, wo die jeweilige Farbe herkommt.\nWas Sie einstellen können\n- Bildquelle: Eigenes Foto hochladen oder eines der Beispielbilder anklicken, um das Tool sofort auszuprobieren.\n- Anzahl Farben: Wie viele Farben extrahiert werden, etwa 5 für eine kompakte Palette.\n- Format: Schreibweise der Farbwerte, von HEX und RGB bis zu CSS-Variablen, Tailwind oder Design Tokens, je nachdem, was Ihr Werkzeug erwartet. Danach richten sich Anzeige, Kopieren und Download.\n- Bildbearbeitung: Zoom, Helligkeit, Kontrast, Sättigung und Farbton lassen sich per Regler verändern. Die Extraktion reagiert darauf, so lässt sich zum Beispiel eine kräftigere oder gedämpftere Palette aus demselben Foto gewinnen.\n- Effekte: Weichzeichnen glättet Details und liefert ruhigere Mischfarben, Graustufen reduziert das Bild auf Helligkeitswerte.\n- Export: Die Palette als Bild (PNG, JPG oder WebP, 400 bis 1600 Pixel breit) herunterladen – und als Datei in zwölf Formaten, von der einfachen HEX-Liste bis zu Design Tokens und Adobe-Farbfeldern.\nSchritt-für-Schritt: Farben aus einem Bild auslesen\nFarbextraktor öffnen\nBesuchen Sie kodinitools.com/kodini-color-extractor – kostenlos, keine Registrierung.\nBild laden\nÜber den Upload-Button ein Foto auswählen oder ein Beispielbild anklicken. Das Bild erscheint in der Mitte, die Farben werden sofort berechnet.\nAnzahl und Format festlegen\nMehr Farben für Detailanalysen, weniger für eine klare Markenpalette. HEX für CSS und Design-Tools, RGB für Bildbearbeitung.\nBild anpassen (optional)\nMit Sättigung, Kontrast oder Farbton experimentieren, bis die Palette passt. Jeder Regler hat ein eigenes Zurücksetzen-Symbol.\nFarbcodes kopieren\nEinzelne Werte per Kopiersymbol übernehmen, die ganze Palette in einem der zwölf Export-Formate herunterladen oder die Palette als Bild speichern.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "252ea346bf",
+          "commit": "37ca292abc",
           "path": "src/content/blog/de/farbextraktor-farbpalette.html"
         }
       ],
       "approved": {
-        "hash": "597571fe39f7b8475e3b4f8089c0bc4236dbecf44911bf0bce258471d8cee8c5",
-        "date": "2026-11-28",
+        "hash": "0b8b0dd3c1376ec338b79aa0fc7c38d93cf95e22e7fcbde02194c247e484699c",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
@@ -84,18 +84,18 @@
         "generieren"
       ],
       "public_url": "https://kodinitools.com/blog/farbextraktor-farbpalette/",
-      "content": "Wer keine Bildvorlage hat oder eine Palette von Grund auf entwerfen will, nutzt den Generator unter kodinitools.com/kodini-color-extractor/generator . Er erzeugt auf Knopfdruck harmonische Farbkombinationen nach Farbtheorie, zum Beispiel monochrome Abstufungen eines Grundtons. Die Leertaste liefert jeweils eine neue Variante, bis eine gefällt.\nFunktionen im Überblick\n- Harmonie: Regel auswählen, nach der die Farben zueinander passen, etwa Monochrom.\n- Farben: Anzahl der Felder in der Palette festlegen.\n- Generieren per Leertaste: Schnell durch viele Vorschläge blättern, ohne die Maus zu bewegen.\n- Farben sperren: Gefällt ein Ton, wird er fixiert und bleibt beim nächsten Generieren erhalten.\n- Anpassungen: Helligkeit, Kontrast, Sättigung und Farbton für alle Farben gemeinsam oder für ein einzelnes Feld verändern. Rückgängig, Wiederholen und Zurücksetzen sind vorhanden.\n- Farbe wählen: Ein Feld anklicken und den Ton direkt im Farbwähler feinjustieren.\n- Kopieren: Einzelne HEX-Werte per Klick oder die ganze Palette über „Alle kopieren\".\n- Export: Dieselben neun Formate wie im Extraktor – die erzeugte Palette geht direkt als CSS, SCSS, Tailwind-Config oder Design Tokens ins Projekt.\nBeide Teile kombinieren: Farben aus einem Referenzfoto extrahieren, den Hauptton in den Generator übernehmen und dort passende Abstufungen für Buttons, Hintergründe und Texte erzeugen. So entsteht aus einem Bild ein vollständiges Farbschema.",
+      "content": "Wer keine Bildvorlage hat oder eine Palette von Grund auf entwerfen will, nutzt den Generator unter kodinitools.com/kodini-color-extractor/generator . Er erzeugt auf Knopfdruck harmonische Farbkombinationen nach Farbtheorie, zum Beispiel monochrome Abstufungen eines Grundtons. Die Leertaste liefert jeweils eine neue Variante, bis eine gefällt.\nFunktionen im Überblick\n- Harmonie: Regel auswählen, nach der die Farben zueinander passen, etwa Monochrom.\n- Farben: Anzahl der Felder in der Palette festlegen.\n- Generieren per Leertaste: Schnell durch viele Vorschläge blättern, ohne die Maus zu bewegen.\n- Farben sperren: Gefällt ein Ton, wird er fixiert und bleibt beim nächsten Generieren erhalten.\n- Anpassungen: Helligkeit, Kontrast, Sättigung und Farbton für alle Farben gemeinsam oder für ein einzelnes Feld verändern. Rückgängig, Wiederholen und Zurücksetzen sind vorhanden.\n- Farbe wählen: Ein Feld anklicken und den Ton direkt im Farbwähler feinjustieren.\n- Kopieren: Einzelne Farbwerte per Klick (im gewählten Exportformat) oder alle HEX-Werte über „Alle kopieren\".\n- Export: Dieselben zwölf Formate wie im Extraktor – die erzeugte Palette geht direkt als CSS, SCSS, Tailwind-Config oder Design Tokens ins Projekt.\nBeide Teile kombinieren: Farben aus einem Referenzfoto extrahieren, die Palette mit „Im Generator bearbeiten\" übernehmen (die Farben sind dort gesperrt) und passende Abstufungen für Buttons, Hintergründe und Texte erzeugen. So entsteht aus einem Bild ein vollständiges Farbschema.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "252ea346bf",
+          "commit": "37ca292abc",
           "path": "src/content/blog/de/farbextraktor-farbpalette.html"
         }
       ],
       "approved": {
-        "hash": "9318f6828089121e1619f483b8ecb84634e7c164a6272d2b26b19fce00e71b78",
-        "date": "2026-11-28",
+        "hash": "d3989a3f8e5f0be9f291c0dca8fc496bb1b4854fb40fcc0232b94f6761f87e4a",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
@@ -105,9 +105,9 @@
       "lang": "de",
       "topic": "anleitung",
       "status": "freigegeben",
-      "title": "Farben aus Bild extrahieren & Farbpalette generieren: Kostenlos im Browser: Neun Export-Formate in beiden Werkzeugen",
+      "title": "Farben aus Bild extrahieren & Farbpalette generieren: Kostenlos im Browser: Zwölf Export-Formate in beiden Werkzeugen",
       "keywords": [
-        "neun",
+        "zwölf",
         "export",
         "formate",
         "beiden",
@@ -117,18 +117,18 @@
         "extrahieren"
       ],
       "public_url": "https://kodinitools.com/blog/farbextraktor-farbpalette/",
-      "content": "Farben sind erst dann nützlich, wenn sie im Projekt ankommen. Extraktor und Paletten-Generator bieten deshalb dieselben neun Export-Formate an. Sie wählen das Format, das Ihr Werkzeug versteht, und laden die fertige Datei herunter – kein Abtippen, kein Umformatieren.\nFormat\nDatei\nIdealer Einsatz\nHEX | .txt | Der Klassiker – Liste für Design-Tools, Dokumentation, E-Mails\nRGB | .txt | Bildbearbeitung und Programme, die Kanalwerte erwarten\nRGBA | .txt | Wie RGB, zusätzlich mit Alphakanal für Transparenzen\nHSL | .txt | Farbton, Sättigung, Helligkeit – ideal zum Ableiten von Abstufungen\nHSLA | .txt | Wie HSL, zusätzlich mit Alphakanal\nCSS Custom Properties | .css | Direkt als Variablen in jedes Stylesheet einbinden\nSCSS-Variablen | .scss | Für Sass-Projekte mit Variablen und Mixins\nTailwind-v3-Config | .js | Farben in die tailwind.config.js übernehmen\nW3C-DTCG Design Tokens | .json | Standardisierte Tokens für Figma, Style Dictionary und Design-Systeme\nDie ersten fünf Formate sind schlichte Listen als Textdatei: eine Farbe pro Zeile, genau in der Schreibweise, die Sie brauchen. Die vier übrigen sind fertige Code-Dateien. Die CSS-Datei enthält Custom Properties, die SCSS-Datei benannte Variablen, die Tailwind-Datei einen Farbblock für die Konfiguration und die JSON-Datei Design Tokens nach dem Standard der W3C Design Tokens Community Group.\nWelches Format wofür? Für eine klassische Website reicht CSS. Arbeiten Sie mit Sass, nehmen Sie SCSS. Nutzt Ihr Team Tailwind, sparen Sie sich mit der fertigen Config jede Handarbeit. Und wenn die Farben sprachübergreifend in Design und Code gelten sollen, sind Design Tokens die richtige Wahl.",
+      "content": "Farben sind erst dann nützlich, wenn sie im Projekt ankommen. Extraktor und Paletten-Generator bieten deshalb dieselben zwölf Export-Formate an. Sie wählen das Format, das Ihr Werkzeug versteht, und laden die fertige Datei herunter – kein Abtippen, kein Umformatieren.\nFormat\nDatei\nIdealer Einsatz\nHEX | .txt | Der Klassiker – Liste für Design-Tools, Dokumentation, E-Mails\nRGB | .txt | Bildbearbeitung und Programme, die Kanalwerte erwarten\nRGBA | .txt | Wie RGB, zusätzlich mit Alphakanal für Transparenzen\nHSL | .txt | Farbton, Sättigung, Helligkeit – ideal zum Ableiten von Abstufungen\nHSLA | .txt | Wie HSL, zusätzlich mit Alphakanal\nCSS Custom Properties | .css | Direkt als Variablen in jedes Stylesheet einbinden\nSCSS-Variablen | .scss | Für Sass-Projekte mit Variablen und Mixins\nTailwind-v4-Theme | .css | Farben als @theme -Block für Tailwind CSS v4\nTailwind-v3-Config | .js | Farben in die tailwind.config.js übernehmen\nW3C-DTCG Design Tokens | .json | Standardisierte Tokens für Figma, Style Dictionary und Design-Systeme\nGIMP/Inkscape-Palette | .gpl | Palette für GIMP, Inkscape und Krita\nAdobe-Farbfelder | .ase | Farbfelder für Photoshop, Illustrator und InDesign\nDie ersten fünf Formate sind schlichte Listen als Textdatei: eine Farbe pro Zeile, genau in der Schreibweise, die Sie brauchen. Die übrigen sind fertige Code- und Palettendateien. Die CSS-Datei enthält Custom Properties, die SCSS-Datei benannte Variablen, die Tailwind-Dateien einen Farbblock für v4 oder v3, die JSON-Datei Design Tokens nach dem Standard der W3C Design Tokens Community Group, und die GPL- und ASE-Dateien laden Sie als Farbpalette in Ihr Grafikprogramm.\nWelches Format wofür? Für eine klassische Website reicht CSS. Arbeiten Sie mit Sass, nehmen Sie SCSS. Nutzt Ihr Team Tailwind, sparen Sie sich mit der fertigen Config jede Handarbeit. Und wenn die Farben sprachübergreifend in Design und Code gelten sollen, sind Design Tokens die richtige Wahl.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "252ea346bf",
+          "commit": "37ca292abc",
           "path": "src/content/blog/de/farbextraktor-farbpalette.html"
         }
       ],
       "approved": {
-        "hash": "2544000191251fd726ca17c0f8a489ccd8ea18d552019dddcb62225fd2b92747",
-        "date": "2026-11-28",
+        "hash": "4f3477de6485273bb8b5aaf266917384cc0ed73654966c03a9252c37dae99aed",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
@@ -155,13 +155,13 @@
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "252ea346bf",
+          "commit": "37ca292abc",
           "path": "src/content/blog/de/farbextraktor-farbpalette.html"
         }
       ],
       "approved": {
         "hash": "feafcc5e19cbb3e89c175ebab9c036d10195aa8ef55fce5a2bda785fb9098c93",
-        "date": "2026-11-28",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
@@ -188,13 +188,13 @@
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "252ea346bf",
+          "commit": "37ca292abc",
           "path": "src/content/blog/de/farbextraktor-farbpalette.html"
         }
       ],
       "approved": {
         "hash": "800ae2f4c2a855a092dbb4184313e6c58ce848e80f2fa1d40593d7ce46cec30e",
-        "date": "2026-11-28",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
@@ -221,13 +221,13 @@
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "252ea346bf",
+          "commit": "37ca292abc",
           "path": "src/content/blog/en/color-extractor-palette-generator.html"
         }
       ],
       "approved": {
         "hash": "eecfba1096a3cd1c9712bba23fd7bab97e69eae771e9e19300a5e5637741056c",
-        "date": "2026-11-28",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
@@ -249,18 +249,18 @@
         "palette"
       ],
       "public_url": "https://kodinitools.com/en/blog/color-extractor-palette-generator/",
-      "content": "The extractor analyzes an image and identifies the colors that define it. Each color appears as a tile with its HEX and RGB value; one click on the copy icon puts the code on the clipboard. Markers on the image show where each color comes from.\nWhat You Can Adjust\n- Image source: upload your own photo or click one of the sample images to try the tool right away.\n- Number of colors: how many colors are extracted, for example 5 for a compact palette.\n- Format: output color values as HEX or RGB, depending on what your design tool expects.\n- Image editing: zoom, brightness, contrast, saturation and hue can be changed with sliders. The extraction responds to them, so you can get a stronger or more muted palette from the same photo.\n- Effects: blur smooths details and yields calmer blended colors, grayscale reduces the image to brightness values.\n- Export: download the edited image as PNG in a selectable size — and the extracted palette in nine formats, from a plain HEX list to design tokens.\nStep by Step: Reading Colors from an Image\nOpen the Color Extractor\nGo to kodinitools.com/kodini-color-extractor — free, no registration.\nLoad an image\nSelect a photo via the upload button or click a sample image. The image appears in the center and the colors are calculated immediately.\nSet number and format\nMore colors for detailed analysis, fewer for a clear brand palette. HEX for CSS and design tools, RGB for image editing.\nAdjust the image (optional)\nExperiment with saturation, contrast or hue until the palette fits. Every slider has its own reset icon.\nCopy the color codes\nTake over individual values via the copy icon, download the whole palette in one of the nine export formats, or export the image as PNG.",
+      "content": "The extractor analyzes an image and identifies the colors that define it. Each color appears with its value in the chosen format; one click on the copy icon puts the code on the clipboard. Markers on the image show where each color comes from.\nWhat You Can Adjust\n- Image source: upload your own photo or click one of the sample images to try the tool right away.\n- Number of colors: how many colors are extracted, for example 5 for a compact palette.\n- Format: the notation of the color values, from HEX and RGB to CSS variables, Tailwind or design tokens, depending on what your tool expects. Display, copying and download follow it.\n- Image editing: zoom, brightness, contrast, saturation and hue can be changed with sliders. The extraction responds to them, so you can get a stronger or more muted palette from the same photo.\n- Effects: blur smooths details and yields calmer blended colors, grayscale reduces the image to brightness values.\n- Export: download the palette as an image (PNG, JPG or WebP, 400 to 1600 pixels wide) — and as a file in twelve formats, from a plain HEX list to design tokens and Adobe swatches.\nStep by Step: Reading Colors from an Image\nOpen the Color Extractor\nGo to kodinitools.com/kodini-color-extractor — free, no registration.\nLoad an image\nSelect a photo via the upload button or click a sample image. The image appears in the center and the colors are calculated immediately.\nSet number and format\nMore colors for detailed analysis, fewer for a clear brand palette. HEX for CSS and design tools, RGB for image editing.\nAdjust the image (optional)\nExperiment with saturation, contrast or hue until the palette fits. Every slider has its own reset icon.\nCopy the color codes\nTake over individual values via the copy icon, download the whole palette in one of the twelve export formats, or save the palette as an image.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "252ea346bf",
+          "commit": "37ca292abc",
           "path": "src/content/blog/en/color-extractor-palette-generator.html"
         }
       ],
       "approved": {
-        "hash": "ce5cb94b80df16be88078b7e984c37c314b5007fa13f02480c045906e104718d",
-        "date": "2026-11-28",
+        "hash": "8e03e5888cd5abd499bb080e204af946a09e81a8dca7ca5c4683e3f8c946ce9f",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
@@ -282,18 +282,18 @@
         "generate"
       ],
       "public_url": "https://kodinitools.com/en/blog/color-extractor-palette-generator/",
-      "content": "If you have no reference image or want to design a palette from scratch, use the generator at kodinitools.com/kodini-color-extractor/generator . At the push of a button it creates harmonious color combinations based on color theory, for example monochromatic shades of a base tone. The spacebar delivers a new variant each time until one fits.\nFeatures at a Glance\n- Harmony: choose the rule by which the colors relate to each other, such as monochromatic.\n- Colors: set the number of fields in the palette.\n- Generate with the spacebar: flip through many suggestions quickly without touching the mouse.\n- Lock colors: if you like a tone, lock it and it survives the next generation.\n- Adjustments: change brightness, contrast, saturation and hue for all colors together or for a single field. Undo, redo and reset are available.\n- Pick color: click a field and fine-tune the tone directly in the color picker.\n- Copy: individual HEX values with one click, or the whole palette via \"Copy all\".\n- Export: the same nine formats as in the extractor — the generated palette goes straight into your project as CSS, SCSS, a Tailwind config or design tokens.\nCombine both parts: extract colors from a reference photo, take the main tone into the generator and create matching shades for buttons, backgrounds and text there. That turns one image into a complete color scheme.",
+      "content": "If you have no reference image or want to design a palette from scratch, use the generator at kodinitools.com/kodini-color-extractor/generator . At the push of a button it creates harmonious color combinations based on color theory, for example monochromatic shades of a base tone. The spacebar delivers a new variant each time until one fits.\nFeatures at a Glance\n- Harmony: choose the rule by which the colors relate to each other, such as monochromatic.\n- Colors: set the number of fields in the palette.\n- Generate with the spacebar: flip through many suggestions quickly without touching the mouse.\n- Lock colors: if you like a tone, lock it and it survives the next generation.\n- Adjustments: change brightness, contrast, saturation and hue for all colors together or for a single field. Undo, redo and reset are available.\n- Pick color: click a field and fine-tune the tone directly in the color picker.\n- Copy: individual color values with one click (in the chosen export format), or all HEX values via \"Copy all\".\n- Export: the same twelve formats as in the extractor — the generated palette goes straight into your project as CSS, SCSS, a Tailwind config or design tokens.\nCombine both parts: extract colors from a reference photo, open the palette in the generator with \"Edit in generator\" (its colors are locked there) and create matching shades for buttons, backgrounds and text there. That turns one image into a complete color scheme.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "252ea346bf",
+          "commit": "37ca292abc",
           "path": "src/content/blog/en/color-extractor-palette-generator.html"
         }
       ],
       "approved": {
-        "hash": "d7e21985ff25c6429c0212ddd22aebdade428b14a89ca37e2b2c1b9829a7002d",
-        "date": "2026-11-28",
+        "hash": "66256e69d6e56abe4701ec8089d386722a82892543befb7e9f60fa5bc5a35105",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
@@ -303,9 +303,9 @@
       "lang": "en",
       "topic": "anleitung",
       "status": "freigegeben",
-      "title": "Extract Colors from an Image & Generate a Color Palette: Free in Your Browser: Nine Export Formats in Both Tools",
+      "title": "Extract Colors from an Image & Generate a Color Palette: Free in Your Browser: Twelve Export Formats in Both Tools",
       "keywords": [
-        "nine",
+        "twelve",
         "export",
         "formats",
         "both",
@@ -315,18 +315,18 @@
         "image"
       ],
       "public_url": "https://kodinitools.com/en/blog/color-extractor-palette-generator/",
-      "content": "Colors are only useful once they reach your project. That is why the extractor and the palette generator offer the same nine export formats. Pick the one your tooling understands and download the finished file — no retyping, no reformatting.\nFormat\nFile\nBest for\nHEX | .txt | The classic — a list for design tools, documentation, emails\nRGB | .txt | Image editing and programs that expect channel values\nRGBA | .txt | Like RGB, plus an alpha channel for transparency\nHSL | .txt | Hue, saturation, lightness — ideal for deriving shades\nHSLA | .txt | Like HSL, plus an alpha channel\nCSS custom properties | .css | Drop straight into any stylesheet as variables\nSCSS variables | .scss | For Sass projects with variables and mixins\nTailwind v3 config | .js | Move the colors into your tailwind.config.js\nW3C DTCG design tokens | .json | Standardized tokens for Figma, Style Dictionary and design systems\nThe first five formats are plain text lists: one color per line, in exactly the notation you need. The other four are ready-made code files. The CSS file holds custom properties, the SCSS file named variables, the Tailwind file a color block for your configuration, and the JSON file design tokens following the standard of the W3C Design Tokens Community Group.\nWhich format for what? For a classic website, CSS is enough. Working with Sass? Take SCSS. If your team uses Tailwind, the ready-made config saves you every bit of manual work. And when the colors need to hold across design and code alike, design tokens are the right choice.",
+      "content": "Colors are only useful once they reach your project. That is why the extractor and the palette generator offer the same twelve export formats. Pick the one your tooling understands and download the finished file — no retyping, no reformatting.\nFormat\nFile\nBest for\nHEX | .txt | The classic — a list for design tools, documentation, emails\nRGB | .txt | Image editing and programs that expect channel values\nRGBA | .txt | Like RGB, plus an alpha channel for transparency\nHSL | .txt | Hue, saturation, lightness — ideal for deriving shades\nHSLA | .txt | Like HSL, plus an alpha channel\nCSS custom properties | .css | Drop straight into any stylesheet as variables\nSCSS variables | .scss | For Sass projects with variables and mixins\nTailwind v4 theme | .css | Colors as an @theme block for Tailwind CSS v4\nTailwind v3 config | .js | Move the colors into your tailwind.config.js\nW3C DTCG design tokens | .json | Standardized tokens for Figma, Style Dictionary and design systems\nGIMP/Inkscape palette | .gpl | Palette for GIMP, Inkscape and Krita\nAdobe swatches | .ase | Swatches for Photoshop, Illustrator and InDesign\nThe first five formats are plain text lists: one color per line, in exactly the notation you need. The rest are ready-made code and palette files. The CSS file holds custom properties, the SCSS file named variables, the Tailwind files a color block for v4 or v3, the JSON file design tokens following the standard of the W3C Design Tokens Community Group, and the GPL and ASE files load as a color palette into your graphics app.\nWhich format for what? For a classic website, CSS is enough. Working with Sass? Take SCSS. If your team uses Tailwind, the ready-made config saves you every bit of manual work. And when the colors need to hold across design and code alike, design tokens are the right choice.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "252ea346bf",
+          "commit": "37ca292abc",
           "path": "src/content/blog/en/color-extractor-palette-generator.html"
         }
       ],
       "approved": {
-        "hash": "281629623317d07b31af151badd96a202829620b915b0a1370c85cc8da374b57",
-        "date": "2026-11-28",
+        "hash": "a744e6f3b8c6b114183aa58e2530c34a408628de1635c67d0912ef7f908dfa6a",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
@@ -353,13 +353,13 @@
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "252ea346bf",
+          "commit": "37ca292abc",
           "path": "src/content/blog/en/color-extractor-palette-generator.html"
         }
       ],
       "approved": {
         "hash": "afd33a2907329d62f4354fc77a240f4e2d3f9ef0ce2029788c09f7a036c01116",
-        "date": "2026-11-28",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
@@ -386,13 +386,13 @@
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "252ea346bf",
+          "commit": "37ca292abc",
           "path": "src/content/blog/en/color-extractor-palette-generator.html"
         }
       ],
       "approved": {
         "hash": "5faa25c2c88f6854dff1e22cf3f55eec99a155344ca4c9840005b940dfe3eb3b",
-        "date": "2026-11-28",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
@@ -415,13 +415,13 @@
       "provenance": [
         {
           "repo": "Kodini-Color-Extractor",
-          "commit": "5a900644f8",
+          "commit": "6ef206ddbd",
           "path": "src/i18n/translations.ts"
         }
       ],
       "approved": {
         "hash": "a9ccfa6ee647a0da63a25e23eacf743e7b2c91414a3e2c8ec1b0796c2d44fc73",
-        "date": "2026-11-28",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
@@ -440,18 +440,18 @@
         "hochgeladen"
       ],
       "public_url": "https://kodinitools.com/kodini-color-extractor/",
-      "content": "Nein, deine Bilder werden nirgendwo hochgeladen. Die gesamte Verarbeitung erfolgt direkt in deinem Browser mit der HTML5 Canvas API. Deine Bilder und extrahierten Farben bleiben vollständig privat auf deinem Gerät.",
+      "content": "Nein, Ihre Bilder werden nirgendwo hochgeladen. Die gesamte Verarbeitung erfolgt direkt in Ihrem Browser mit der HTML5 Canvas API. Ihre Bilder und extrahierten Farben bleiben vollständig privat auf Ihrem Gerät.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodini-Color-Extractor",
-          "commit": "5a900644f8",
+          "commit": "6ef206ddbd",
           "path": "src/i18n/translations.ts"
         }
       ],
       "approved": {
-        "hash": "fb6bf8dafe8943367627041d117ab0a49467b2f8e65e2579deaea78642e3ae0d",
-        "date": "2026-11-28",
+        "hash": "52562fbc7691d0bc0ce6f6b8369b5ae7826c5ff44dc92e0aad006c9a0e2b4827",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
@@ -468,18 +468,18 @@
         "unterstützt"
       ],
       "public_url": "https://kodinitools.com/kodini-color-extractor/",
-      "content": "Das Tool unterstützt alle gängigen Bildformate wie JPEG, PNG, WebP, GIF und BMP. Du kannst Dateien per Drag & Drop, aus der Zwischenablage oder über die Dateiauswahl laden.",
+      "content": "Das Tool liest alle Bildformate, die Ihr Browser anzeigen kann, etwa JPEG, PNG, WebP, GIF, BMP und AVIF. HEIC- und TIFF-Fotos kann meist nur Safari lesen; speichern Sie diese sonst als JPG oder PNG. Sie können Dateien hineinziehen, mit Strg+V aus der Zwischenablage einfügen oder über die Dateiauswahl laden.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodini-Color-Extractor",
-          "commit": "5a900644f8",
+          "commit": "6ef206ddbd",
           "path": "src/i18n/translations.ts"
         }
       ],
       "approved": {
-        "hash": "43ec9c01e7b4c314b7686334871ca9adcdeb3537d529b90189601a8076d35b9e",
-        "date": "2026-11-28",
+        "hash": "122402724e98f6e8fb540ed90060fee79d5643b5de3d424121c6383d0d1f527c",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
@@ -498,18 +498,18 @@
         "bild"
       ],
       "public_url": "https://kodinitools.com/kodini-color-extractor/",
-      "content": "Nach dem Laden deines Bildes siehst du Farbindikatoren auf dem Bild. Ziehe diese Indikatoren einfach an eine beliebige Position, um die exakte Farbe an diesem Pixel zu extrahieren. Eine 12x12 Pixel Lupe hilft dir bei der präzisen Positionierung.",
+      "content": "Nach dem Laden Ihres Bildes sehen Sie Farbpunkte auf dem Bild. Ziehen Sie einen Punkt an eine beliebige Stelle, um die exakte Farbe dieses Pixels aufzunehmen. Während des Ziehens zeigt eine Lupe die 24 × 24 Pixel um den Punkt vergrößert.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodini-Color-Extractor",
-          "commit": "5a900644f8",
+          "commit": "6ef206ddbd",
           "path": "src/i18n/translations.ts"
         }
       ],
       "approved": {
-        "hash": "47d44fc65788c35f319ebcbb0955a4caf97894c7ea2b18b5b0898da386cd644d",
-        "date": "2026-11-28",
+        "hash": "302ec155da20a6219ac3f153a60d8182e77ea0bd55d208b87f0a17e5762e15c6",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
@@ -526,18 +526,18 @@
         "farbextraktor"
       ],
       "public_url": "https://kodinitools.com/kodini-color-extractor/",
-      "content": "Du kannst deine Farbpalette in mehreren Formaten exportieren: HEX (#RRGGBB), RGB (rgb(r,g,b)), RGBA, HSL, HSLA, CSS- und SCSS-Variablen, Tailwind CSS (v4-Theme oder v3-Config), Design Tokens (JSON), GIMP/Inkscape-Paletten (.gpl) und Adobe-Farbfelder (.ase). Außerdem kannst du die Palette als Bild im PNG-, JPG- oder WebP-Format speichern.",
+      "content": "Sie können Ihre Farbpalette in mehreren Formaten exportieren: HEX (#RRGGBB), RGB (rgb(r,g,b)), RGBA, HSL, HSLA, CSS- und SCSS-Variablen, Tailwind CSS (v4-Theme oder v3-Config), Design Tokens (JSON), GIMP/Inkscape-Paletten (.gpl) und Adobe-Farbfelder (.ase). Außerdem können Sie die Palette als Bild im PNG-, JPG- oder WebP-Format speichern.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodini-Color-Extractor",
-          "commit": "5a900644f8",
+          "commit": "6ef206ddbd",
           "path": "src/i18n/translations.ts"
         }
       ],
       "approved": {
-        "hash": "56cd765c35749192ccec8606f617b175716bd94d06681fddcab0e25204e0b63b",
-        "date": "2026-11-28",
+        "hash": "c094647520c61d58525910b5ff09b08b0716cbe6a0962a3316f9f5a9919eb71e",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
@@ -554,18 +554,18 @@
         "anpassen"
       ],
       "public_url": "https://kodinitools.com/kodini-color-extractor/",
-      "content": "Ja, das Bildbearbeitungspanel ermöglicht die Anpassung von Zoom, Helligkeit, Kontrast, Sättigung und Farbton. Dies ist nützlich, wenn du Farben aus einer modifizierten Version deines Bildes extrahieren möchtest.",
+      "content": "Ja. Im Bereich „Bildbearbeitung“ ändern Sie Helligkeit, Kontrast, Sättigung, Farbton, Weichzeichnen und Graustufen; die Farbpunkte lesen die Farben dann aus dem bearbeiteten Bild. Zoom vergrößert nur die Ansicht und ändert keine Farben.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodini-Color-Extractor",
-          "commit": "5a900644f8",
+          "commit": "6ef206ddbd",
           "path": "src/i18n/translations.ts"
         }
       ],
       "approved": {
-        "hash": "16df12f811a19bbfc906ffb9160d3827243ebaa12a567d80efa1467057e8ea2c",
-        "date": "2026-11-28",
+        "hash": "ba2f9bc5d6e4c0f7c42b1926e3e483c6bbcf1ac23870759fd408bf138aa61109",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
@@ -582,18 +582,18 @@
         "geräten"
       ],
       "public_url": "https://kodinitools.com/kodini-color-extractor/",
-      "content": "Ja, Kodini Color Extractor ist vollständig responsiv und funktioniert auf Smartphones und Tablets. Die Oberfläche passt sich an kleinere Bildschirme an und behält dabei die volle Funktionalität.",
+      "content": "Ja, der Kodini Color Extractor ist vollständig responsiv und funktioniert auf Smartphones und Tablets. Die Oberfläche passt sich an kleinere Bildschirme an und behält dabei die volle Funktionalität.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodini-Color-Extractor",
-          "commit": "5a900644f8",
+          "commit": "6ef206ddbd",
           "path": "src/i18n/translations.ts"
         }
       ],
       "approved": {
-        "hash": "c309178ecaa990367a55abd38c314c5aac5744feee27b3f6d841564b4af0dd02",
-        "date": "2026-11-28",
+        "hash": "bd5ed816509293e4f893759544f0c8d91e8572b237ca4d66590efa63428744c7",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
@@ -610,18 +610,18 @@
         "farbextraktor"
       ],
       "public_url": "https://kodinitools.com/kodini-color-extractor/",
-      "content": "Ja, die Anwendung unterstützt sowohl helle als auch dunkle Themes. Klicke auf das Sonnen-/Mond-Symbol, um zwischen den Modi zu wechseln. Deine Präferenz wird lokal gespeichert.",
+      "content": "Ja, die Anwendung unterstützt sowohl helle als auch dunkle Themes. Klicken Sie auf das Sonnen-/Mond-Symbol, um zwischen den Modi zu wechseln. Ihre Einstellung wird lokal gespeichert.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodini-Color-Extractor",
-          "commit": "5a900644f8",
+          "commit": "6ef206ddbd",
           "path": "src/i18n/translations.ts"
         }
       ],
       "approved": {
-        "hash": "25b467ae317701d78763252da41ef20545210ef274d41f32f2ec6ac2c2ba4b9b",
-        "date": "2026-11-28",
+        "hash": "55db1e8342eb54c55612cad10f87f29d02f639b60fb31562ab80b4f747625441",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
@@ -640,18 +640,18 @@
         "farbgenerator"
       ],
       "public_url": "https://kodinitools.com/kodini-color-extractor/",
-      "content": "Der Color Extractor holt die dominanten Farben aus einem Bild heraus, das du hochlädst - ideal, um ein vorhandenes Foto oder Artwork weiterzuverwenden. Der Farbgenerator erstellt dagegen völlig neue, harmonische Paletten von Grund auf nach Farblehre - perfekt, wenn du kein Bild hast und einfach ein frisches Schema brauchst. Beide Tools sind kostenlos und laufen vollständig in deinem Browser.",
+      "content": "Der Color Extractor holt die dominanten Farben aus einem Bild heraus, das Sie hochladen - ideal, um ein vorhandenes Foto oder Artwork weiterzuverwenden. Der Farbgenerator erstellt dagegen völlig neue, harmonische Paletten von Grund auf nach Farblehre - perfekt, wenn Sie kein Bild haben und einfach ein frisches Schema brauchen. Beide Tools sind kostenlos und laufen vollständig in Ihrem Browser.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodini-Color-Extractor",
-          "commit": "5a900644f8",
+          "commit": "6ef206ddbd",
           "path": "src/i18n/translations.ts"
         }
       ],
       "approved": {
-        "hash": "c8258690adbbc08a08bedbceda5574c7a0ac5a056bacabd248cf4fe775a36cd3",
-        "date": "2026-11-28",
+        "hash": "e53f165e1dafa7f9bc6d05111a3e29fbde5ab768b44fdf1bdf8b49f9bd62b89e",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
@@ -668,18 +668,18 @@
         "generator"
       ],
       "public_url": "https://kodinitools.com/kodini-color-extractor/",
-      "content": "Der Generator bietet fünf Harmonie-Modi: Zufällig, Monochrom, Analog, Komplementär und Triadisch. Du kannst zwischen 3 und 8 Farben wählen, deine Favoriten sperren, mit der Leertaste den Rest neu generieren und jeden HEX-Wert mit einem Klick kopieren.",
+      "content": "Der Generator bietet fünf Harmonien der Farbtheorie (Zufällig, Monochrom, Analog, Komplementär, Triadisch) und fünf Stil-Vorlagen (Pastell, Neon, Erdtöne, Sonnenuntergang, Dark UI). Sie können zwischen 3 und 8 Farben wählen, Ihre Lieblingsfarben sperren, mit der Leertaste den Rest neu generieren und jeden Farbwert mit einem Klick kopieren.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodini-Color-Extractor",
-          "commit": "5a900644f8",
+          "commit": "6ef206ddbd",
           "path": "src/i18n/translations.ts"
         }
       ],
       "approved": {
-        "hash": "8c199473fe81f04696a055c769ad4ed337ee80ce49703ee702dac7cb1ed6d714",
-        "date": "2026-11-28",
+        "hash": "81ffcde35757c0dea450227924749b39a4f7fc3c9e90a846cee5cc1d7d1996a4",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
@@ -702,13 +702,13 @@
       "provenance": [
         {
           "repo": "Kodini-Color-Extractor",
-          "commit": "5a900644f8",
+          "commit": "6ef206ddbd",
           "path": "src/i18n/translations.ts"
         }
       ],
       "approved": {
         "hash": "c597504af43d5c3dedb70e86ab49defbb8f025c4af00e5fbb32882fae0aaee73",
-        "date": "2026-11-28",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
@@ -730,13 +730,13 @@
       "provenance": [
         {
           "repo": "Kodini-Color-Extractor",
-          "commit": "5a900644f8",
+          "commit": "6ef206ddbd",
           "path": "src/i18n/translations.ts"
         }
       ],
       "approved": {
         "hash": "b58d7fbb88048451964f01c1f5b985eb83c87538a14176fd3e924bb662ef1fc7",
-        "date": "2026-11-28",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
@@ -753,18 +753,18 @@
         "supported"
       ],
       "public_url": "https://kodinitools.com/kodini-color-extractor/?lang=en",
-      "content": "The tool supports all common image formats including JPEG, PNG, WebP, GIF, and BMP. You can drag & drop files, paste from clipboard, or use the file picker.",
+      "content": "The tool reads every image format your browser can display, such as JPEG, PNG, WebP, GIF, BMP and AVIF. HEIC and TIFF photos can usually only be read by Safari; otherwise save them as JPG or PNG. You can drag files in, paste them from the clipboard with Ctrl+V or use the file picker.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodini-Color-Extractor",
-          "commit": "5a900644f8",
+          "commit": "6ef206ddbd",
           "path": "src/i18n/translations.ts"
         }
       ],
       "approved": {
-        "hash": "b6ef95babe9944136acc483dbf4a32a43bdb3616289098398600b6d7adf0a5ca",
-        "date": "2026-11-28",
+        "hash": "40bbf597f435d6d661efaa1fef1206d4bd9695f496bfe586bfc722e1b1e95056",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
@@ -782,18 +782,18 @@
         "image"
       ],
       "public_url": "https://kodinitools.com/kodini-color-extractor/?lang=en",
-      "content": "After loading your image, you will see color indicators placed on the image. Simply drag these indicators to any position to extract the exact color at that pixel. A 12x12 pixel magnifier helps you with precision positioning.",
+      "content": "After loading your image, you will see color points on the image. Drag a point to any position to pick the exact color of that pixel. While you drag, a magnifier shows the 24 × 24 pixels around the point enlarged.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodini-Color-Extractor",
-          "commit": "5a900644f8",
+          "commit": "6ef206ddbd",
           "path": "src/i18n/translations.ts"
         }
       ],
       "approved": {
-        "hash": "ce7462d968ebca8711a11d9e6d08721126c2ede57ae5560623c86a3fd884353e",
-        "date": "2026-11-28",
+        "hash": "3bac0759295799d915df44376a41be3b8b1134d18b26b702b4ffe0f60ca11803",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
@@ -815,13 +815,13 @@
       "provenance": [
         {
           "repo": "Kodini-Color-Extractor",
-          "commit": "5a900644f8",
+          "commit": "6ef206ddbd",
           "path": "src/i18n/translations.ts"
         }
       ],
       "approved": {
         "hash": "023162bba498179c547154619951607fbe3a0e89e401d981f690db7747ed3884",
-        "date": "2026-11-28",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
@@ -840,18 +840,18 @@
         "colors"
       ],
       "public_url": "https://kodinitools.com/kodini-color-extractor/?lang=en",
-      "content": "Yes, the image edit panel allows you to adjust zoom, brightness, contrast, saturation, and hue. This is useful when you want to extract colors from a modified version of your image.",
+      "content": "Yes. In the “Image Editing” panel you change brightness, contrast, saturation, hue, blur and grayscale; the color points then read the colors from the edited image. Zoom only enlarges the view and does not change any colors.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodini-Color-Extractor",
-          "commit": "5a900644f8",
+          "commit": "6ef206ddbd",
           "path": "src/i18n/translations.ts"
         }
       ],
       "approved": {
-        "hash": "e6665365315e552a51d587405acb0eae431365b801a4aae11d7efb32499199a4",
-        "date": "2026-11-28",
+        "hash": "01063e172d5316ba36d37d34416fdf4490c63faa14ba52432ca7f3d5115a814a",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
@@ -873,13 +873,13 @@
       "provenance": [
         {
           "repo": "Kodini-Color-Extractor",
-          "commit": "5a900644f8",
+          "commit": "6ef206ddbd",
           "path": "src/i18n/translations.ts"
         }
       ],
       "approved": {
         "hash": "4d746355f81edbee546fd51c1f48e99ea30629d23ae0734c10630c9e17f40edc",
-        "date": "2026-11-28",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
@@ -901,13 +901,13 @@
       "provenance": [
         {
           "repo": "Kodini-Color-Extractor",
-          "commit": "5a900644f8",
+          "commit": "6ef206ddbd",
           "path": "src/i18n/translations.ts"
         }
       ],
       "approved": {
         "hash": "937fc0b014fbf0ee911010ae098d1be58b12a80f2970e0b532e585cd2bc87963",
-        "date": "2026-11-28",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
@@ -931,13 +931,13 @@
       "provenance": [
         {
           "repo": "Kodini-Color-Extractor",
-          "commit": "5a900644f8",
+          "commit": "6ef206ddbd",
           "path": "src/i18n/translations.ts"
         }
       ],
       "approved": {
         "hash": "eb017e1f4553cdb39e6ddc14bc8e227fe4781b261ddc4ee7e7df56c4dd4a7dfa",
-        "date": "2026-11-28",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
@@ -955,18 +955,18 @@
         "support"
       ],
       "public_url": "https://kodinitools.com/kodini-color-extractor/?lang=en",
-      "content": "The generator offers five harmony modes: random, monochromatic, analogous, complementary and triadic. You can choose between 3 and 8 colors, lock the ones you want to keep, press the spacebar to regenerate the rest, and copy any HEX value with a single click.",
+      "content": "The generator offers five colour-theory harmonies (random, monochromatic, analogous, complementary, triadic) and five style presets (pastel, neon, earthy, sunset, dark UI). You can choose between 3 and 8 colors, lock the ones you want to keep, press the spacebar to regenerate the rest, and copy any color value with a single click.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodini-Color-Extractor",
-          "commit": "5a900644f8",
+          "commit": "6ef206ddbd",
           "path": "src/i18n/translations.ts"
         }
       ],
       "approved": {
-        "hash": "a249801ca2f61d6e2d16b9fe60634eb992aa933a77d64dd50760d9db01e19e12",
-        "date": "2026-11-28",
+        "hash": "df1fbfce3ad98f4477eef4b214dd90e0cde83dfbe6a8b64e2add80b943a483cc",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     }

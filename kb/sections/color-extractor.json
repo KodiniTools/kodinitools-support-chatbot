@@ -17,19 +17,28 @@
         "bild"
       ],
       "public_url": "https://kodinitools.com/kodini-color-extractor/app",
-      "content": "1. Öffnen Sie den Kodini Farbextraktor und laden Sie ein Bild hoch, per Klick, Drag & Drop oder mit Strg+V.\n2. Stellen Sie die „Anzahl Farben“ ein (1 bis 20). Die Farbpunkte auf dem Bild können Sie verschieben, um andere Farben aufzunehmen.\n3. Wählen Sie das „Format“ (zum Beispiel HEX, RGB oder HSL). Ein Klick auf eine Farbe kopiert den Wert.\n4. Unter „Export“: „In Zwischenablage kopieren“ für die ganze Palette oder „Als Bild herunterladen“.",
+      "content": "1. Öffnen Sie den Kodini Farbextraktor und laden Sie ein Bild hoch: über das Hochladen-Symbol, per Drag & Drop oder mit Strg+V.\n2. Stellen Sie die „Anzahl Farben“ ein (1 bis 20). Die Farbpunkte auf dem Bild können Sie verschieben, um andere Farben aufzunehmen.\n3. Wählen Sie das „Format“ (zum Beispiel HEX, RGB oder HSL). Ein Klick auf eine Farbe wählt sie aus; ein Doppelklick oder der Kopier-Knopf neben der Farbe kopiert den Wert.\n4. Unter „Export“: „In Zwischenablage kopieren“ für die ganze Palette oder „Als Bild herunterladen“.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodini-Color-Extractor",
-          "commit": "5a900644f8",
-          "path": "src/i18n/translations.ts",
-          "lines": "7-18,346-358"
+          "commit": "6ef206ddbd",
+          "path": "src/components/ColorList.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/components/ImageUploader.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
         }
       ],
       "approved": {
-        "hash": "062c80a425daed3ff58c8c0d59752c219f3301e8f93ba844c9cbb30f13193c85",
-        "date": "2026-11-28",
+        "hash": "f971444fee142f7eb384d6da48b9f13355db139a7deadb43d52d4ff21aeced78",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
@@ -49,19 +58,28 @@
         "image"
       ],
       "public_url": "https://kodinitools.com/kodini-color-extractor/app?lang=en",
-      "content": "1. Open the Kodini Color Extractor and upload an image by clicking, drag and drop or Ctrl+V.\n2. Set the “Number of colors” (1 to 20). You can move the color points on the image to pick other colors.\n3. Choose the “Format” (for example HEX, RGB or HSL). Clicking a color copies its value.\n4. Under “Export”: “Copy to clipboard” for the whole palette or “Download as Image”.",
+      "content": "1. Open the Kodini Color Extractor and upload an image: with the upload icon, by drag and drop or with Ctrl+V.\n2. Set the “Number of colors” (1 to 20). You can move the color points on the image to pick other colors.\n3. Choose the “Format” (for example HEX, RGB or HSL). Clicking a color selects it; a double-click or the copy button next to the color copies its value.\n4. Under “Export”: “Copy to clipboard” for the whole palette or “Download as Image”.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodini-Color-Extractor",
-          "commit": "5a900644f8",
-          "path": "src/i18n/translations.ts",
-          "lines": "7-18,346-358"
+          "commit": "6ef206ddbd",
+          "path": "src/components/ColorList.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/components/ImageUploader.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
         }
       ],
       "approved": {
-        "hash": "601c9dc6cb05b79c22ee9cf84098f313bcd95098a81b07dcbc10f128651598fb",
-        "date": "2026-11-28",
+        "hash": "6a10f8e8adaaa3d8b37907acf6b1106c07e488d069fdb9f453ce1ab398c8c9b4",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
@@ -82,24 +100,28 @@
         "browser"
       ],
       "public_url": "https://kodinitools.com/kodini-color-extractor/",
-      "content": "Der Kodini Farbextraktor läuft vollständig in Ihrem Browser; das Bild wird nicht hochgeladen.\nFarbwerte gibt es als HEX, RGB, RGBA, HSL, HSLA, CSS-Variablen, SCSS, Tailwind und Design-Tokens (JSON). Die Palette als Bild speichern Sie als PNG, JPG oder WebP.",
+      "content": "Der Kodini Farbextraktor läuft vollständig in Ihrem Browser; das Bild wird nicht hochgeladen.\nFarbwerte gibt es in 12 Formaten: HEX, RGB, RGBA, HSL, HSLA, CSS-Variablen, SCSS, Tailwind-v4-Theme (.css), Tailwind-v3-Config (.js), Design Tokens (.json), GIMP/Inkscape-Palette (.gpl) und Adobe-Farbfelder (.ase). Die Palette als Bild speichern Sie als PNG, JPG oder WebP.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodini-Color-Extractor",
-          "commit": "5a900644f8",
+          "commit": "6ef206ddbd",
           "path": "src/lib/core/paletteExport.ts"
         },
         {
           "repo": "Kodini-Color-Extractor",
-          "commit": "5a900644f8",
-          "path": "CONTEXT.md",
-          "lines": "135-138"
+          "commit": "6ef206ddbd",
+          "path": "src/stores/palette.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
         }
       ],
       "approved": {
-        "hash": "c0745f0a10657a6888bde61d0a33a9f1437cbbd02fdc0331f61f23c40682050d",
-        "date": "2026-11-28",
+        "hash": "248d76fb810308be836c8669eed8d9e5b50ef5454bb71f1c4b64bca8e74910a4",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
@@ -120,24 +142,28 @@
         "browser"
       ],
       "public_url": "https://kodinitools.com/kodini-color-extractor/?lang=en",
-      "content": "The Kodini Color Extractor runs entirely in your browser; the image is not uploaded.\nColor values are available as HEX, RGB, RGBA, HSL, HSLA, CSS variables, SCSS, Tailwind and design tokens (JSON). You can save the palette as an image in PNG, JPG or WebP.",
+      "content": "The Kodini Color Extractor runs entirely in your browser; the image is not uploaded.\nColor values are available in 12 formats: HEX, RGB, RGBA, HSL, HSLA, CSS variables, SCSS, Tailwind v4 theme (.css), Tailwind v3 config (.js), design tokens (.json), GIMP/Inkscape palette (.gpl) and Adobe swatches (.ase). You can save the palette as an image in PNG, JPG or WebP.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodini-Color-Extractor",
-          "commit": "5a900644f8",
+          "commit": "6ef206ddbd",
           "path": "src/lib/core/paletteExport.ts"
         },
         {
           "repo": "Kodini-Color-Extractor",
-          "commit": "5a900644f8",
-          "path": "CONTEXT.md",
-          "lines": "135-138"
+          "commit": "6ef206ddbd",
+          "path": "src/stores/palette.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
         }
       ],
       "approved": {
-        "hash": "11d987761ce9f25935a389bb9183d701e98dbc12b2990c649857b4301d87e71c",
-        "date": "2026-11-28",
+        "hash": "3b0b989eaf2c63c6d5b5d3f58f9c66eb68b164b22786e6ae2e3411a47628a6cf",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     }

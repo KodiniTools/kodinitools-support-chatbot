@@ -1,0 +1,4351 @@
+{
+  "tool_id": "color-extractor",
+  "sections": [
+    {
+      "id": "color-extractor.ueberblick.ueberblick.de",
+      "tool_id": "color-extractor",
+      "lang": "de",
+      "topic": "ueberblick",
+      "status": "freigegeben",
+      "title": "Was kann der Kodini Color Extractor? Aufbau und Bereiche",
+      "keywords": [
+        "aufbau",
+        "aufgebaut",
+        "überblick",
+        "was kann",
+        "was kann der farbextraktor",
+        "funktionen",
+        "bereiche",
+        "menü",
+        "navigation",
+        "farbextraktor",
+        "farbgenerator",
+        "galerie",
+        "app öffnen",
+        "wo finde ich"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/",
+      "content": "Der Kodini Color Extractor (Farbextraktor) besteht aus zwei Werkzeugen und läuft vollständig im Browser:\n- Extraktor („App öffnen“): liest die dominanten Farben eines Bildes aus. Sie verschieben Farbpunkte auf dem Bild, passen das Bild an und exportieren die Palette.\n- Generator („Generator“): erzeugt Farbpaletten ohne Bild nach Farbharmonien und Stil-Vorlagen.\nOben stehen die Reiter „Start“ (Startseite), „App öffnen“, „Galerie“ (gesammelte Bilder, mit Anzahl), „Generator“, „FAQ“ und „Blog“ (Anleitung, öffnet sich in einem neuen Tab).\nIm Extraktor ist die Seite dreigeteilt: links „Farbextraktion“ mit „Bild“, „Einstellungen“, „Extrahierte Farben“ und „Export“, in der Mitte die Beispielbilder und das Bild mit den Farbpunkten, rechts „Bildbearbeitung“ (erscheint, sobald ein Bild geladen ist).",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/router/index.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/components/LandingNav.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/views/LandingPage.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "e62a7549b2c70f9bc683ff5c4c44fc3b5ef702fa3ac643f5c9e2af7910309211",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.ueberblick.ueberblick.en",
+      "tool_id": "color-extractor",
+      "lang": "en",
+      "topic": "ueberblick",
+      "status": "freigegeben",
+      "title": "What can the Kodini Color Extractor do? Layout and areas",
+      "keywords": [
+        "layout",
+        "laid out",
+        "overview",
+        "what can it do",
+        "what can the color extractor do",
+        "features",
+        "areas",
+        "menu",
+        "navigation",
+        "color extractor",
+        "color generator",
+        "gallery",
+        "open app",
+        "where do i find"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/?lang=en",
+      "content": "The Kodini Color Extractor consists of two tools and runs entirely in your browser:\n- Extractor (“Open App”): reads the dominant colors of an image. You move color points on the image, adjust the image and export the palette.\n- Generator (“Generator”): creates color palettes without an image, from color harmonies and style presets.\nAt the top are the tabs “Home” (start page), “Open App”, “Gallery” (collected images, with a count), “Generator”, “FAQ” and “Blog” (guide, opens in a new tab).\nThe extractor page has three parts: on the left “Color extraction” with “Image”, “Settings”, “Extracted colors” and “Export”; in the middle the sample images and the image with its color points; on the right “Image Editing” (appears once an image is loaded).",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/router/index.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/components/LandingNav.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/views/LandingPage.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "04e1bb54647b635986394c1d1fd4a0c2e82517af37612f1b6dd834e13957773b",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.ueberblick.extraktor-oder-generator.de",
+      "tool_id": "color-extractor",
+      "lang": "de",
+      "topic": "ueberblick",
+      "status": "freigegeben",
+      "title": "Extraktor oder Generator: was nehme ich wann?",
+      "keywords": [
+        "unterschied",
+        "extraktor oder generator",
+        "welches werkzeug",
+        "kein bild",
+        "ohne bild",
+        "palette erstellen",
+        "farbschema",
+        "farbpalette erstellen",
+        "kombinieren"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/",
+      "content": "Haben Sie ein Bild (Foto, Logo, Moodboard), nehmen Sie den Extraktor: Er liest bis zu 20 Farben aus dem Bild. Haben Sie kein Bild, nehmen Sie den Generator: Er erzeugt 3 bis 8 harmonische Farben auf Knopfdruck.\nBeides lässt sich kombinieren: Im Extraktor öffnet „Im Generator bearbeiten“ (unter „Export“) die ausgelesenen Farben im Generator. Sie sind dort gesperrt; mit „Generieren“ oder der Leertaste ergänzen Sie passende weitere Farben, wenn Sie die Anzahl erhöhen oder Farben entsperren.\nUnten in der linken Leiste wechseln „Probieren Sie den Farbgenerator“ und „Farben mit dem Color Extractor extrahieren“ zwischen beiden Werkzeugen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/views/AppPage.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/views/GeneratorPage.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/components/ToolCrossLink.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "13305a215c994f8e233db0853f292be1929d5cea97a7afc1e1c617606d30976b",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.ueberblick.extraktor-oder-generator.en",
+      "tool_id": "color-extractor",
+      "lang": "en",
+      "topic": "ueberblick",
+      "status": "freigegeben",
+      "title": "Extractor or generator: which one when?",
+      "keywords": [
+        "difference",
+        "extractor or generator",
+        "which tool",
+        "no image",
+        "without image",
+        "create palette",
+        "color scheme",
+        "make a color palette",
+        "combine"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/?lang=en",
+      "content": "If you have an image (photo, logo, moodboard), use the extractor: it reads up to 20 colors from the image. If you have no image, use the generator: it creates 3 to 8 harmonious colors at the push of a button.\nYou can combine both: in the extractor, “Edit in generator” (under “Export”) opens the extracted colors in the generator. They are locked there; with “Generate” or the spacebar you add matching colors once you raise the count or unlock colors.\nAt the bottom of the left panel, “Try the Color Generator” and “Extract its colors with the Color Extractor” switch between the two tools.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/views/AppPage.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/views/GeneratorPage.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/components/ToolCrossLink.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "6c39911b8f8f99dffd5cfd2839773622c8d5f6cd5c68baa934ac8d91b0f389a6",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.bedienung.bild-laden.de",
+      "tool_id": "color-extractor",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Bild in den Farbextraktor laden",
+      "keywords": [
+        "bild laden",
+        "bild hochladen",
+        "upload",
+        "hochladen",
+        "datei auswählen",
+        "drag and drop",
+        "hineinziehen",
+        "einfügen",
+        "strg+v",
+        "wie lade ich",
+        "foto laden"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/app",
+      "content": "Es gibt fünf Wege, ein Bild zu laden:\n1. Links unter „Bild“ auf das Feld mit dem Hochladen-Symbol klicken und eine Bilddatei wählen.\n2. Die Datei auf das Hochladen-Feld oder auf die große Bildfläche in der Mitte ziehen.\n3. Ein kopiertes Bild mit Strg+V (Mac: Cmd+V) einfügen.\n4. Eines der acht Beispielbilder über der Bildfläche anklicken.\n5. In der „Galerie“ ein gesammeltes Bild anklicken.\nEs ist immer genau ein Bild geladen; ein neues ersetzt das bisherige. Die Farben werden sofort ausgelesen, die Regler der Bildbearbeitung starten bei jedem neuen Bild neutral. Das Bild wird nicht hochgeladen, es bleibt in Ihrem Browser.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/components/ImageUploader.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/composables/useFileDrop.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/composables/useKeyboard.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/composables/useImageLoader.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/components/SampleImages.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "a8eecada926de03942450efff7d1263907c319eb781f9611dd0240bb1eb18ebc",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.bedienung.bild-laden.en",
+      "tool_id": "color-extractor",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Load an image into the color extractor",
+      "keywords": [
+        "load image",
+        "upload image",
+        "upload",
+        "choose file",
+        "drag and drop",
+        "drop",
+        "paste",
+        "ctrl+v",
+        "how do i load",
+        "open photo"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/app?lang=en",
+      "content": "There are five ways to load an image:\n1. On the left under “Image”, click the field with the upload icon and choose an image file.\n2. Drag the file onto the upload field or onto the large image area in the middle.\n3. Paste a copied image with Ctrl+V (Mac: Cmd+V).\n4. Click one of the eight sample images above the image area.\n5. In the “Gallery”, click a collected image.\nExactly one image is loaded at a time; a new one replaces the previous one. The colors are read right away, and the image editing sliders start neutral for every new image. The image is not uploaded; it stays in your browser.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/components/ImageUploader.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/composables/useFileDrop.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/composables/useKeyboard.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/composables/useImageLoader.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/components/SampleImages.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "2c2250af17664d0f1fd4072c149f3e7a7862b4c8dabaf24709bb64d57802f6fa",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.technik.bildformate.de",
+      "tool_id": "color-extractor",
+      "lang": "de",
+      "topic": "technik",
+      "status": "freigegeben",
+      "title": "Welche Bildformate liest der Farbextraktor?",
+      "keywords": [
+        "bildformate",
+        "dateiformate",
+        "jpg",
+        "jpeg",
+        "png",
+        "webp",
+        "gif",
+        "bmp",
+        "avif",
+        "heic",
+        "tiff",
+        "svg",
+        "unterstützt",
+        "transparenz",
+        "welche formate"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/app",
+      "content": "Der Farbextraktor liest jedes Bild, das Ihr Browser anzeigen kann, etwa JPG, PNG, WebP, GIF, BMP und AVIF. HEIC- und TIFF-Fotos (z. B. vom iPhone) kann meist nur Safari lesen; in anderen Browsern erscheint „Dieses Bild kann Ihr Browser nicht lesen …“. Speichern Sie das Foto dann als JPG oder PNG.\nHinweise:\n- Bei animierten GIFs wird das erste Bild ausgewertet.\n- Transparente und stark durchscheinende Bereiche (weniger als 50 % Deckkraft) zählen nicht mit.\n- SVG-Grafiken lassen sich im Extraktor laden, in die „Galerie“ dagegen nur Pixelbilder.\n- Eine feste Größengrenze gibt es nicht; sehr große Bilder brauchen etwas länger.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/components/ImageUploader.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/lib/core/dominantColors.ts",
+          "lines": "36-47, 65-100"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/lib/core/galleryUpload.ts",
+          "lines": "1-7"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "39ac468d327bf38605626375d5901ed216d11885a86c830515ad907b3a9d3f06",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.technik.bildformate.en",
+      "tool_id": "color-extractor",
+      "lang": "en",
+      "topic": "technik",
+      "status": "freigegeben",
+      "title": "Which image formats does the color extractor read?",
+      "keywords": [
+        "image formats",
+        "file formats",
+        "jpg",
+        "jpeg",
+        "png",
+        "webp",
+        "gif",
+        "bmp",
+        "avif",
+        "heic",
+        "tiff",
+        "svg",
+        "supported",
+        "transparency",
+        "which formats"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/app?lang=en",
+      "content": "The color extractor reads every image your browser can display, such as JPG, PNG, WebP, GIF, BMP and AVIF. HEIC and TIFF photos (e.g. from an iPhone) can usually only be read by Safari; in other browsers you see “Your browser cannot read this image …”. Save the photo as JPG or PNG in that case.\nNotes:\n- For animated GIFs, the first frame is analysed.\n- Transparent and strongly see-through areas (less than 50% opacity) are not counted.\n- SVG graphics can be loaded in the extractor, but only pixel images go into the “Gallery”.\n- There is no fixed size limit; very large images take a little longer.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/components/ImageUploader.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/lib/core/dominantColors.ts",
+          "lines": "36-47, 65-100"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/lib/core/galleryUpload.ts",
+          "lines": "1-7"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "dddadde9687c1c60aa74333403ead7f74819f81f57633bedd0a0761e4f4f9302",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.bedienung.einfuegen.de",
+      "tool_id": "color-extractor",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Bild aus der Zwischenablage einfügen (Strg+V)",
+      "keywords": [
+        "einfügen",
+        "zwischenablage",
+        "strg+v",
+        "cmd+v",
+        "screenshot",
+        "kopiertes bild",
+        "paste",
+        "bildschirmfoto"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/app",
+      "content": "Kopieren Sie ein Bild (z. B. einen Screenshot oder „Bild kopieren“ im Browser) und drücken Sie im Extraktor Strg+V (Mac: Cmd+V). Klicken Sie vorher nicht in ein Eingabefeld.\nJe nach Browser fragt dieser beim ersten Mal, ob die Seite die Zwischenablage lesen darf; erlauben Sie das. Meldungen:\n- „Bild aus Zwischenablage geladen“: hat geklappt.\n- „Kein Bild in Zwischenablage gefunden“: in der Zwischenablage liegt Text oder eine Datei, kein Bild.\n- „Zugriff auf Zwischenablage fehlgeschlagen“: der Browser hat den Zugriff verweigert. Laden Sie das Bild dann über das Hochladen-Feld.\nAuf Smartphones und Tablets ohne Tastatur nutzen Sie das Hochladen-Feld.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/composables/useKeyboard.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "d7517750c1e3d8b488576a889663e50bca6d79fd3f71ecfe5b56bfb1de9c7368",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.bedienung.einfuegen.en",
+      "tool_id": "color-extractor",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Paste an image from the clipboard (Ctrl+V)",
+      "keywords": [
+        "paste",
+        "clipboard",
+        "ctrl+v",
+        "cmd+v",
+        "screenshot",
+        "copied image",
+        "insert image"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/app?lang=en",
+      "content": "Copy an image (e.g. a screenshot or “Copy image” in the browser) and press Ctrl+V (Mac: Cmd+V) in the extractor. Do not click into an input field first.\nDepending on the browser, it asks the first time whether the page may read the clipboard; allow it. Messages:\n- “Image loaded from clipboard”: it worked.\n- “No image found in clipboard”: the clipboard holds text or a file, not an image.\n- “Could not access clipboard”: the browser refused access. Load the image via the upload field instead.\nOn phones and tablets without a keyboard, use the upload field.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/composables/useKeyboard.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "51085f199e9ec85487b5cca6acde227d9e91f597b9e7345e89ebfe3dfb783f1a",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.bedienung.beispielbilder.de",
+      "tool_id": "color-extractor",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Beispielbilder im Farbextraktor",
+      "keywords": [
+        "beispielbilder",
+        "beispielbild",
+        "testbild",
+        "ausprobieren",
+        "ohne eigenes bild",
+        "demo",
+        "mit beispielbildern testen"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/app",
+      "content": "Über der Bildfläche stehen unter „Mit Beispielbildern testen:“ acht Fotos. Ein Klick lädt das Bild wie ein eigenes: Die Farben werden ausgelesen, und Sie können alle Funktionen ausprobieren. Das gewählte Beispiel ist markiert.\nIst ein Vorschaubild noch nicht geladen (graues Symbol), reagiert es erst, wenn es erscheint.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/components/SampleImages.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "647addd08f65a3f31277017efe60b4ccb47dc3d42dcff4d11073d4fb9f6542fd",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.bedienung.beispielbilder.en",
+      "tool_id": "color-extractor",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Sample images in the color extractor",
+      "keywords": [
+        "sample images",
+        "sample image",
+        "test image",
+        "try out",
+        "without own image",
+        "demo",
+        "try with sample images"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/app?lang=en",
+      "content": "Above the image area, under “Try with sample images:”, there are eight photos. A click loads the image like your own: the colors are read and you can try every feature. The chosen sample is highlighted.\nIf a thumbnail has not loaded yet (grey icon), it only reacts once it appears.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/components/SampleImages.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "2bae99ce1d86f2884661282a957c0ff1bc09af9ee7285c77b46da2fd5603efb0",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.bedienung.anzahl-farben.de",
+      "tool_id": "color-extractor",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Anzahl der Farben einstellen (1 bis 20)",
+      "keywords": [
+        "anzahl farben",
+        "wie viele farben",
+        "wie viele farben aus einem bild",
+        "farben holen",
+        "maximal 20",
+        "mehr farben",
+        "weniger farben",
+        "20 farben",
+        "farbanzahl",
+        "number of colors",
+        "nur 3 farben"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/app",
+      "content": "Links unter „Einstellungen“ wählen Sie bei „Anzahl Farben“ 1 bis 20; voreingestellt sind 5. Nach der Änderung liest der Extraktor die Farben neu aus: Die Farbpunkte springen an neue Stellen, und der Rückgängig-Verlauf beginnt neu.\nHat ein Bild weniger unterschiedliche Farben als gewählt (z. B. eine Grafik mit drei Flächen), erscheinen entsprechend weniger Farben.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/views/AppPage.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/lib/core/dominantColors.ts",
+          "lines": "65-100"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "b59d74ed275c9942147f299b17bfec37088295a6d1cb48cfc0db487b5c8b3bf2",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.bedienung.anzahl-farben.en",
+      "tool_id": "color-extractor",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Set the number of colors (1 to 20)",
+      "keywords": [
+        "number of colors",
+        "how many colors",
+        "more colors",
+        "fewer colors",
+        "20 colors",
+        "color count",
+        "only 3 colors"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/app?lang=en",
+      "content": "On the left under “Settings”, choose 1 to 20 at “Number of colors”; the default is 5. After the change the extractor reads the colors again: the color points jump to new spots and the undo history starts over.\nIf an image has fewer distinct colors than chosen (e.g. a graphic with three areas), correspondingly fewer colors appear.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/views/AppPage.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/lib/core/dominantColors.ts",
+          "lines": "65-100"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "66cadf0e6b80680e0e5156ba4d392f109688f63a0fc59f75d212ccbc1ee8a915",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.technik.wie-funktioniert-extraktion.de",
+      "tool_id": "color-extractor",
+      "lang": "de",
+      "topic": "technik",
+      "status": "freigegeben",
+      "title": "Wie findet der Farbextraktor die Farben?",
+      "keywords": [
+        "wie funktioniert",
+        "algorithmus",
+        "dominante farben",
+        "häufigste farben",
+        "berechnung",
+        "warum diese farben",
+        "reihenfolge",
+        "sortiert"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/app",
+      "content": "Der Extraktor fasst alle Pixel des Bildes zu ähnlichen Farbgruppen zusammen (je Farbkanal in Stufen von 16) und nimmt die Gruppen, die am meisten Fläche haben. Die Liste ist nach Häufigkeit sortiert: Farbe 1 nimmt die größte Fläche ein.\nJeder Farbpunkt sitzt auf einem echten Pixel dieser Farbe, möglichst nahe an der Mitte der Fläche, die die Farbe einnimmt. Angezeigt wird genau die Farbe dieses Pixels.\nFolge: Kleine, auffällige Akzente (z. B. ein rotes Detail) erscheinen oft nicht, weil sie wenig Fläche haben. Ziehen Sie dann einen Farbpunkt auf die gewünschte Stelle.\nDie Berechnung läuft lokal in Ihrem Browser, im Hintergrund, damit die Seite bedienbar bleibt.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/lib/core/dominantColors.ts",
+          "lines": "36-164"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/workers/colorExtractor.worker.ts",
+          "lines": "1-22"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "d70fba2fe7c9e93c11992dcd8b125659718d8af867ee7d7a7c771b25e03e851f",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.technik.wie-funktioniert-extraktion.en",
+      "tool_id": "color-extractor",
+      "lang": "en",
+      "topic": "technik",
+      "status": "freigegeben",
+      "title": "How does the color extractor find the colors?",
+      "keywords": [
+        "how does it work",
+        "algorithm",
+        "dominant colors",
+        "most common colors",
+        "calculation",
+        "why these colors",
+        "order",
+        "sorted"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/app?lang=en",
+      "content": "The extractor groups all pixels of the image into similar color groups (in steps of 16 per color channel) and takes the groups that cover the most area. The list is sorted by frequency: color 1 covers the largest area.\nEach color point sits on a real pixel of that color, as close as possible to the centre of the area the color covers. The color shown is exactly that pixel’s color.\nAs a result, small, striking accents (e.g. a red detail) often do not appear because they cover little area. In that case, drag a color point to the spot you want.\nThe calculation runs locally in your browser, in the background, so the page stays usable.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/lib/core/dominantColors.ts",
+          "lines": "36-164"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/workers/colorExtractor.worker.ts",
+          "lines": "1-22"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "44f058d4c46f55580040e23ec457d203b401a62af36b8a8eb5021675f8f0b53e",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.bedienung.farbpunkte.de",
+      "tool_id": "color-extractor",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Farbpunkte auf dem Bild verschieben (bestimmte Farbe aufnehmen)",
+      "keywords": [
+        "farbpunkt",
+        "farbpunkte",
+        "marker",
+        "pipette",
+        "bestimmte farbe",
+        "farbe aufnehmen",
+        "farbe wählen",
+        "verschieben",
+        "ziehen",
+        "lupe",
+        "pixelgenau",
+        "genaue farbe"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/app",
+      "content": "Jede extrahierte Farbe hat einen runden Farbpunkt auf dem Bild. So nehmen Sie eine bestimmte Farbe auf:\n1. Fassen Sie einen Farbpunkt mit der Maus, dem Finger oder einem Stift an.\n2. Ziehen Sie ihn auf die gewünschte Stelle. Während des Ziehens zeigt eine Lupe die 24 × 24 Pixel um den Punkt vergrößert.\n3. Loslassen: Die Farbe des Pixels unter dem Punkt ersetzt die Farbe in der Liste „Extrahierte Farben“.\nEin Klick auf einen Punkt markiert ihn und die zugehörige Zeile in der Liste. Bei vergrößertem Bild (Zoom) bleiben die Punkte genau auf ihrem Pixel. Jedes Verschieben lässt sich mit „Rückgängig“ (Strg+Z) zurücknehmen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/composables/useCanvasDrag.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/components/PixelMagnifier.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/components/MainContent.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "13c9464cd620b8072f31b10cf4d38520282cee39470e1e7fb06a11d6af7cc937",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.bedienung.farbpunkte.en",
+      "tool_id": "color-extractor",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Move color points on the image (pick a specific color)",
+      "keywords": [
+        "color point",
+        "color points",
+        "marker",
+        "eyedropper",
+        "specific color",
+        "pick color",
+        "choose color",
+        "move",
+        "drag",
+        "magnifier",
+        "pixel precise",
+        "exact color"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/app?lang=en",
+      "content": "Each extracted color has a round color point on the image. To pick a specific color:\n1. Grab a color point with the mouse, a finger or a pen.\n2. Drag it to the spot you want. While you drag, a magnifier shows the 24 × 24 pixels around the point enlarged.\n3. Release: the color of the pixel under the point replaces the color in the “Extracted colors” list.\nClicking a point selects it and the matching row in the list. When the image is enlarged (zoom), the points stay exactly on their pixel. Every move can be undone with “Undo” (Ctrl+Z).",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/composables/useCanvasDrag.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/components/PixelMagnifier.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/components/MainContent.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "fb638025b4eece89caff53973dce6c1e6e7e5fcbdd4a67a7b0c8b92fda2bf66c",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.bedienung.farbliste.de",
+      "tool_id": "color-extractor",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Liste „Extrahierte Farben“: markieren und einzelne Farbe kopieren",
+      "keywords": [
+        "extrahierte farben",
+        "farbliste",
+        "farbe kopieren",
+        "einzelne farbe",
+        "doppelklick",
+        "kopieren",
+        "hex kopieren",
+        "farbcode kopieren",
+        "kopiersymbol"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/app",
+      "content": "Links unter „Extrahierte Farben“ steht jede Farbe als Zeile mit Farbfeld und Farbwert im gewählten „Format“. Bei RGB, RGBA, HSL und HSLA steht darunter zusätzlich der HEX-Wert.\n- Einfacher Klick auf eine Zeile: markiert die Farbe und ihren Punkt auf dem Bild.\n- Doppelklick auf die Zeile oder Klick auf das Kopiersymbol rechts: kopiert den Wert im gewählten Format. Meldung: „Farbe in Zwischenablage kopiert“.\n- Mit der Maus über einer Zeile zeigt ein Hinweis den HEX-Wert und „Doppelklick zum Kopieren“.\nMit der Tastatur: Pfeil hoch/runter wählt die vorige oder nächste Farbe, Strg+C oder Enter kopiert die markierte Farbe.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/components/ColorList.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "928bfe45bd13f5e0ce47e85344d2e85761ffbe26dbf0c42e46497ce15a06b890",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.bedienung.farbliste.en",
+      "tool_id": "color-extractor",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "“Extracted colors” list: select and copy a single color",
+      "keywords": [
+        "extracted colors",
+        "color list",
+        "copy color",
+        "single color",
+        "double-click",
+        "copy",
+        "copy hex",
+        "copy color code",
+        "copy icon"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/app?lang=en",
+      "content": "On the left under “Extracted colors”, each color is a row with a swatch and its value in the chosen “Format”. For RGB, RGBA, HSL and HSLA the HEX value is shown below as well.\n- Single click on a row: selects the color and its point on the image.\n- Double-click on the row or click the copy icon on the right: copies the value in the chosen format. Message: “Color copied to clipboard”.\n- Hovering over a row shows a hint with the HEX value and “Double-click to copy”.\nWith the keyboard: arrow up/down selects the previous or next color, Ctrl+C or Enter copies the selected color.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/components/ColorList.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "3cdbd1040e8a34640a25daacc08c41a2743c01f205deda39fd8cd1499290ff80",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.bedienung.format.de",
+      "tool_id": "color-extractor",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Farbformat wählen (HEX, RGB, HSL, CSS, Tailwind …)",
+      "keywords": [
+        "format",
+        "farbformat",
+        "hex",
+        "rgb",
+        "rgba",
+        "hsl",
+        "hsla",
+        "css",
+        "scss",
+        "tailwind",
+        "umstellen",
+        "schreibweise",
+        "farbcode format"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/app",
+      "content": "Links unter „Einstellungen“ legt „Format“ fest, in welcher Schreibweise die Farben erscheinen. Zur Wahl stehen: HEX-Liste, RGB-Liste, RGBA-Liste, HSL-Liste, HSLA-Liste (jeweils .txt), CSS-Variablen (.css), SCSS-Variablen (.scss), Tailwind-v4-Theme (.css), Tailwind-v3-Config (.js), Design Tokens (.json), GIMP/Inkscape-Palette (.gpl) und Adobe-Farbfelder (.ase). Voreingestellt ist HEX.\nDas Format gilt für die Anzeige in „Extrahierte Farben“, für das Kopieren einzelner Farben und der ganzen Palette, für „Palette herunterladen“ und für die Beschriftung beim Palettenbild. Bei Design Tokens, GIMP- und Adobe-Paletten zeigt die Liste je Farbe den HEX-Wert.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/views/AppPage.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/lib/core/paletteExport.ts",
+          "lines": "43-77"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "1f6817758c9ba5a65743473fe0563e3325be6dbb85acd0671b863688ce7e572d",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.bedienung.format.en",
+      "tool_id": "color-extractor",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Choose the color format (HEX, RGB, HSL, CSS, Tailwind …)",
+      "keywords": [
+        "format",
+        "color format",
+        "hex",
+        "rgb",
+        "rgba",
+        "hsl",
+        "hsla",
+        "css",
+        "scss",
+        "tailwind",
+        "switch",
+        "notation",
+        "color code format"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/app?lang=en",
+      "content": "On the left under “Settings”, “Format” sets the notation the colors appear in. The options are: HEX list, RGB list, RGBA list, HSL list, HSLA list (each .txt), CSS variables (.css), SCSS variables (.scss), Tailwind v4 theme (.css), Tailwind v3 config (.js), Design tokens (.json), GIMP/Inkscape palette (.gpl) and Adobe swatches (.ase). HEX is the default.\nThe format applies to the display in “Extracted colors”, to copying single colors and the whole palette, to “Download palette” and to the labels on the palette image. For design tokens, GIMP and Adobe palettes the list shows the HEX value per color.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/views/AppPage.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/lib/core/paletteExport.ts",
+          "lines": "43-77"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "96956f89cc219bd9da2b057afc8208832e8d2518ff4441c6d9b9ca2e4c37374e",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.technik.exportformate.de",
+      "tool_id": "color-extractor",
+      "lang": "de",
+      "topic": "technik",
+      "status": "freigegeben",
+      "title": "Was steht in den Exportdateien? (CSS, SCSS, Tailwind, Tokens, GPL, ASE)",
+      "keywords": [
+        "exportformate",
+        "exportdatei",
+        "inhalt",
+        "css variablen",
+        "scss",
+        "tailwind v4",
+        "tailwind v3",
+        "@theme",
+        "design tokens",
+        "json",
+        "gpl",
+        "gimp",
+        "inkscape",
+        "krita",
+        "ase",
+        "adobe",
+        "photoshop",
+        "illustrator",
+        "variablennamen",
+        "12 formate"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/app",
+      "content": "Extraktor und Generator bieten dieselben 12 Formate:\n- HEX, RGB, RGBA, HSL, HSLA: Textdatei, eine Farbe pro Zeile (RGBA/HSLA mit Deckkraft 1).\n- CSS-Variablen: Block „:root“ mit --color-1, --color-2 …\n- SCSS-Variablen: $color-1, $color-2 … und eine Liste $palette.\n- Tailwind-v4-Theme: Block „@theme“ mit --color-palette-1 … (ergibt Klassen wie bg-palette-1); unter @import \"tailwindcss\"; einfügen.\n- Tailwind-v3-Config: Abschnitt theme.extend.colors für die tailwind.config.js.\n- Design Tokens: JSON nach dem W3C-Format (Design Tokens Community Group), z. B. für Style Dictionary, Tokens Studio und Figma-Plugins.\n- GIMP/Inkscape-Palette (.gpl): auch für Krita.\n- Adobe-Farbfelder (.ase): für Photoshop, Illustrator und InDesign.\nDie Farben heißen nach ihrer Position: color-1 bzw. palette-1 ist die erste Farbe; in GPL und ASE zusätzlich mit HEX-Wert (z. B. „color-1 #49313E“).",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/lib/core/paletteExport.ts",
+          "lines": "117-334"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "39c62d5566d4b7e2bdf348d780352b0ce6c8b12f12d86d7c1d17ce975be9ffe4",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.technik.exportformate.en",
+      "tool_id": "color-extractor",
+      "lang": "en",
+      "topic": "technik",
+      "status": "freigegeben",
+      "title": "What is in the export files? (CSS, SCSS, Tailwind, tokens, GPL, ASE)",
+      "keywords": [
+        "export formats",
+        "export file",
+        "contents",
+        "css variables",
+        "scss",
+        "tailwind v4",
+        "tailwind v3",
+        "@theme",
+        "design tokens",
+        "json",
+        "gpl",
+        "gimp",
+        "inkscape",
+        "krita",
+        "ase",
+        "adobe",
+        "photoshop",
+        "illustrator",
+        "variable names",
+        "12 formats"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/app?lang=en",
+      "content": "The extractor and the generator offer the same 12 formats:\n- HEX, RGB, RGBA, HSL, HSLA: text file, one color per line (RGBA/HSLA with opacity 1).\n- CSS variables: a “:root” block with --color-1, --color-2 …\n- SCSS variables: $color-1, $color-2 … plus a $palette list.\n- Tailwind v4 theme: an “@theme” block with --color-palette-1 … (gives classes like bg-palette-1); add it below @import \"tailwindcss\";.\n- Tailwind v3 config: a theme.extend.colors section for tailwind.config.js.\n- Design tokens: JSON in the W3C format (Design Tokens Community Group), e.g. for Style Dictionary, Tokens Studio and Figma plugins.\n- GIMP/Inkscape palette (.gpl): also for Krita.\n- Adobe swatches (.ase): for Photoshop, Illustrator and InDesign.\nColors are named by position: color-1 or palette-1 is the first color; in GPL and ASE also with the HEX value (e.g. “color-1 #49313E”).",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/lib/core/paletteExport.ts",
+          "lines": "117-334"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "b9d3d85b70a4f337f9baca5ccb304803def2567205713292d36b04980b5e9d83",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.bedienung.export-datei.de",
+      "tool_id": "color-extractor",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Palette als Datei herunterladen oder kopieren (Extraktor)",
+      "keywords": [
+        "palette herunterladen",
+        "download",
+        "datei speichern",
+        "palette speichern",
+        "in zwischenablage kopieren",
+        "palette kopieren",
+        "alle farben kopieren",
+        "export",
+        "dateiname",
+        "txt"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/app",
+      "content": "Sobald Farben da sind, erscheint links der Bereich „Export“:\n- „Palette herunterladen“ speichert alle Farben als Datei im gewählten „Format“, z. B. color-palette-css.css oder color-palette-hex.txt. Meldung: „Download gestartet“.\n- „In Zwischenablage kopieren“ kopiert alle Farben als Text im gewählten Format. Bei „Adobe-Farbfelder (.ase)“ (eine Binärdatei) wird stattdessen die HEX-Liste kopiert. Meldung: „Palette in Zwischenablage kopiert“.\nBeides legt die Palette außerdem unter „Meine Paletten“ bei „Zuletzt verwendet“ ab.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/views/AppPage.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/stores/palette.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/lib/core/paletteExport.ts",
+          "lines": "336-353"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "fb74e904d9ad87ec1f35c9be11f8598721857a2409bf062146e2c0dccab21067",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.bedienung.export-datei.en",
+      "tool_id": "color-extractor",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Download or copy the palette as a file (extractor)",
+      "keywords": [
+        "download palette",
+        "download",
+        "save file",
+        "save palette",
+        "copy to clipboard",
+        "copy palette",
+        "copy all colors",
+        "export",
+        "file name",
+        "txt"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/app?lang=en",
+      "content": "As soon as there are colors, the “Export” area appears on the left:\n- “Download palette” saves all colors as a file in the chosen “Format”, e.g. color-palette-css.css or color-palette-hex.txt. Message: “Download started”.\n- “Copy to clipboard” copies all colors as text in the chosen format. For “Adobe swatches (.ase)” (a binary file), the HEX list is copied instead. Message: “Palette copied to clipboard”.\nBoth also put the palette under “My palettes” in “Recently used”.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/views/AppPage.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/stores/palette.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/lib/core/paletteExport.ts",
+          "lines": "336-353"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "3de074380a73e19a06e04247da63c9021402fc7a2c6eb857fd5f5fb870413606",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.bedienung.palettenbild.de",
+      "tool_id": "color-extractor",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Palette als Bild herunterladen (PNG, JPG, WebP)",
+      "keywords": [
+        "als bild herunterladen",
+        "palette als bild",
+        "farbpalette als bild speichern",
+        "bild speichern",
+        "palettenbild",
+        "png",
+        "jpg",
+        "webp",
+        "bildformat",
+        "bildgröße",
+        "farbkarte",
+        "bild der palette",
+        "grafik",
+        "swatches bild"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/app",
+      "content": "Unter „Export“ speichert „Als Bild herunterladen“ eine Palettenkarte: die Farbfelder auf weißem Grund, höchstens fünf pro Reihe, darunter der Farbwert im gewählten „Format“ (bei RGB/HSL zusätzlich HEX).\n- „Bildformat“: PNG (Standard), JPG oder WebP.\n- „Bildgröße“: Breite 400, 800 (Standard), 1200 oder 1600 Pixel; die Höhe ergibt sich aus der Anzahl der Farben.\nDer Dateiname lautet z. B. color-palette-hex.png. Wichtig: Gespeichert wird die Palette, nicht Ihr bearbeitetes Foto. Das bearbeitete Foto samt Palettenkarte können Sie mit „An Collage Maker senden“ weitergeben.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/views/AppPage.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/stores/palette.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "b7743140f74718c9345d452551db6b59082d12c89953de9fc1709215e75cdd4c",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.bedienung.palettenbild.en",
+      "tool_id": "color-extractor",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Download the palette as an image (PNG, JPG, WebP)",
+      "keywords": [
+        "download as image",
+        "palette image",
+        "png",
+        "jpg",
+        "webp",
+        "image format",
+        "image size",
+        "color card",
+        "image of the palette",
+        "graphic",
+        "swatch image"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/app?lang=en",
+      "content": "Under “Export”, “Download as Image” saves a palette card: the swatches on a white background, at most five per row, with the color value in the chosen “Format” below (for RGB/HSL also HEX).\n- “Image format”: PNG (default), JPG or WebP.\n- “Image size”: width 400, 800 (default), 1200 or 1600 pixels; the height follows from the number of colors.\nThe file name is e.g. color-palette-hex.png. Important: this saves the palette, not your edited photo. You can pass on the edited photo together with the palette card with “Send to Collage Maker”.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/views/AppPage.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/stores/palette.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "bb739aafc1e734a6265f2f611ef767f3b31a3f39fceed0fd188e911fa24bad4d",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.bedienung.bildbearbeitung.de",
+      "tool_id": "color-extractor",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Bild bearbeiten: Helligkeit, Kontrast, Sättigung, Farbton, Weichzeichnen, Graustufen",
+      "keywords": [
+        "bildbearbeitung",
+        "helligkeit",
+        "kontrast",
+        "sättigung",
+        "farbton",
+        "weichzeichnen",
+        "graustufen",
+        "regler",
+        "bild anpassen",
+        "heller",
+        "kräftiger",
+        "blasser",
+        "effekte"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/app",
+      "content": "Rechts unter „Bildbearbeitung“ (sichtbar, sobald ein Bild geladen ist) ändern Sie das Bild, aus dem die Farben gelesen werden:\n- „Anpassungen“: Zoom 25–400 %, Helligkeit, Kontrast und Sättigung je 0–200 % (100 % = unverändert), Farbton −180° bis 180°.\n- „Effekte“: Weichzeichnen 0–8 px (in 0,5er-Schritten) und Graustufen 0–100 %.\nAlle Farbpunkte lesen ihre Farbe sofort neu aus dem bearbeiteten Bild; so gewinnen Sie z. B. eine kräftigere oder gedämpftere Palette aus demselben Foto. Nur der Zoom ändert keine Farben.\nJeder Regler hat ein Zahlenfeld zum Eintippen oder Hochzählen und einen eigenen Zurücksetzen-Knopf; „Alles zurücksetzen“ stellt alle Regler neutral. Bei jedem neuen Bild starten die Regler neutral.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/components/ImageEditPanel.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/components/ui/SliderField.vue",
+          "lines": "1-120"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/stores/palette.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "7277008ecb67b0111f9090551c939f2cd33330dcd13d4770f149dc1df1acea35",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.bedienung.bildbearbeitung.en",
+      "tool_id": "color-extractor",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Edit the image: brightness, contrast, saturation, hue, blur, grayscale",
+      "keywords": [
+        "image editing",
+        "brightness",
+        "contrast",
+        "saturation",
+        "hue",
+        "blur",
+        "grayscale",
+        "sliders",
+        "adjust image",
+        "brighter",
+        "more vivid",
+        "paler",
+        "effects"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/app?lang=en",
+      "content": "On the right under “Image Editing” (visible once an image is loaded) you change the image the colors are read from:\n- “Adjustments”: zoom 25–400%, brightness, contrast and saturation 0–200% each (100% = unchanged), hue −180° to 180°.\n- “Effects”: blur 0–8 px (in steps of 0.5) and grayscale 0–100%.\nAll color points immediately re-read their color from the edited image, so you can get, for example, a more vivid or a more muted palette from the same photo. Only zoom does not change any colors.\nEach slider has a number field for typing or stepping and its own reset button; “Reset all” sets all sliders back to neutral. With every new image the sliders start neutral.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/components/ImageEditPanel.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/components/ui/SliderField.vue",
+          "lines": "1-120"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/stores/palette.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "9b2afaebea1743e40db6240fb5a0488db0c73f7c081e2f71ba14f25a6627c49a",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.bedienung.zoom.de",
+      "tool_id": "color-extractor",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Bild vergrößern und verschieben (Zoom, Zwei-Finger-Zoom)",
+      "keywords": [
+        "zoom",
+        "vergrößern",
+        "verkleinern",
+        "reinzoomen",
+        "heranzoomen",
+        "verschieben",
+        "pinch",
+        "zwei finger",
+        "bildausschnitt",
+        "details"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/app",
+      "content": "Zum genauen Platzieren der Farbpunkte vergrößern Sie das Bild:\n- Regler „Zoom“ unter „Bildbearbeitung“ → „Anpassungen“: 25 % bis 400 % (Standard 100 %).\n- Auf Touch-Geräten: mit zwei Fingern auf dem Bild auf- oder zuziehen (ebenfalls 25–400 %).\nAb mehr als 100 % verschieben Sie den Ausschnitt, indem Sie auf eine freie Stelle im Bild klicken (bzw. tippen) und ziehen. Bei 100 % oder weniger springt der Ausschnitt in die Mitte zurück.\nZoom und Ausschnitt ändern weder die Farben noch den Rückgängig-Verlauf; die Farbpunkte bleiben auf ihren Pixeln.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/composables/useCanvasPan.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/components/MainContent.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/components/ImageEditPanel.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "e0791d7864468e87f70937a823723c3e210fb37e7693dc65e313861643fca572",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.bedienung.zoom.en",
+      "tool_id": "color-extractor",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Enlarge and move the image (zoom, pinch zoom)",
+      "keywords": [
+        "zoom",
+        "enlarge",
+        "zoom out",
+        "zoom in",
+        "magnify",
+        "pan",
+        "pinch",
+        "two fingers",
+        "image section",
+        "details"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/app?lang=en",
+      "content": "To place the color points precisely, enlarge the image:\n- The “Zoom” slider under “Image Editing” → “Adjustments”: 25% to 400% (default 100%).\n- On touch devices: pinch the image with two fingers (also 25–400%).\nAbove 100% you move the visible section by clicking (or tapping) an empty spot in the image and dragging. At 100% or less the section snaps back to the centre.\nZoom and section change neither the colors nor the undo history; the color points stay on their pixels.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/composables/useCanvasPan.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/components/MainContent.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/components/ImageEditPanel.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "1bde0122b9c5bce94202ab67a15990da5df5057e3aa219fed88710b67f43b378",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.bedienung.vorher-nachher.de",
+      "tool_id": "color-extractor",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Vorher/Nachher-Vergleich der Bildbearbeitung",
+      "keywords": [
+        "vorher nachher",
+        "vergleich",
+        "vorschau",
+        "original",
+        "augensymbol",
+        "unterschied sehen",
+        "before after"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/app",
+      "content": "Rechts oben in „Bildbearbeitung“ öffnet das Augensymbol („Vorschau“) den „Vorher / Nachher Vergleich“. Links vom Trennstrich sehen Sie das Original („Vorher“), rechts das bearbeitete Bild („Nachher“). Ziehen Sie den Trennstrich mit Maus, Finger oder Stift.\nSchließen: Kreuz oben rechts, Klick neben das Fenster oder Esc.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/components/ImagePreviewModal.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/components/ImageEditPanel.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "53ecdb2ad4f87d17db10d4f2ef17dfef11d5ac972de9ccd7321a98abf7f42e1f",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.bedienung.vorher-nachher.en",
+      "tool_id": "color-extractor",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Before/after comparison of the image editing",
+      "keywords": [
+        "before after",
+        "comparison",
+        "preview",
+        "original",
+        "eye icon",
+        "see the difference",
+        "compare"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/app?lang=en",
+      "content": "At the top right of “Image Editing”, the eye icon (“Preview”) opens the “Before / After Comparison”. Left of the divider you see the original (“Before”), right of it the edited image (“After”). Drag the divider with the mouse, a finger or a pen.\nClose: the cross at the top right, a click next to the window or Esc.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/components/ImagePreviewModal.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/components/ImageEditPanel.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "d93014f33a76e673e6b8f0d01b540f6f8b86141d545f8c2a55e4e6c964910407",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.bedienung.rueckgaengig.de",
+      "tool_id": "color-extractor",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Rückgängig und Wiederholen im Farbextraktor",
+      "keywords": [
+        "rückgängig",
+        "wiederholen",
+        "undo",
+        "redo",
+        "strg+z",
+        "strg+y",
+        "zurück",
+        "schritt zurück",
+        "versehentlich",
+        "wie viele schritte"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/app",
+      "content": "Rechts unter „Bildbearbeitung“ stehen „Rückgängig“ und „Wiederholen“; per Tastatur Strg+Z (Mac: Cmd+Z) bzw. Strg+Y oder Umschalt+Strg+Z.\nZurückgenommen werden verschobene Farbpunkte und Reglerwerte (auch „Alles zurücksetzen“), bis zu 60 Schritte. Schnelle Bewegungen am selben Regler zählen als ein Schritt. Zoom und Bildausschnitt gehören nicht dazu.\nEin neues Bild und eine geänderte „Anzahl Farben“ starten den Verlauf neu.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/stores/palette.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/components/ImageEditPanel.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/composables/useKeyboard.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "a66571e6730f39d5138d34da77c1cd36a32c1e9713cbddd24982841593b2ebd8",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.bedienung.rueckgaengig.en",
+      "tool_id": "color-extractor",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Undo and redo in the color extractor",
+      "keywords": [
+        "undo",
+        "redo",
+        "ctrl+z",
+        "ctrl+y",
+        "go back",
+        "step back",
+        "by mistake",
+        "how many steps"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/app?lang=en",
+      "content": "On the right under “Image Editing” are “Undo” and “Redo”; on the keyboard Ctrl+Z (Mac: Cmd+Z) and Ctrl+Y or Shift+Ctrl+Z.\nMoved color points and slider values (including “Reset all”) are undone, up to 60 steps. Quick movements of the same slider count as one step. Zoom and the visible section are not part of it.\nA new image and a changed “Number of colors” start the history over.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/stores/palette.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/components/ImageEditPanel.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/composables/useKeyboard.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "9e83aca63bec088ac739106fa1c51a3850e10bcde739be538b0f3a172245dffd",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.bedienung.bild-loeschen.de",
+      "tool_id": "color-extractor",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Bild entfernen („Bild löschen“)",
+      "keywords": [
+        "bild löschen",
+        "bild entfernen",
+        "papierkorb",
+        "neu anfangen",
+        "zurücksetzen",
+        "leeren",
+        "anderes bild"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/app",
+      "content": "Rechts oben in „Bildbearbeitung“ entfernt das Papierkorb-Symbol („Bild löschen“) das Bild aus dem Extraktor, zusammen mit den Farben, den Reglerwerten und dem Rückgängig-Verlauf. Die Einstellungen „Anzahl Farben“, „Format“ und die Exporteinstellungen bleiben.\nGelöscht wird nur die Anzeige in dieser Seite; gespeichert war das Bild ohnehin nirgends. Für ein anderes Bild müssen Sie nicht löschen: ein neues ersetzt das alte. Danach können Sie auch dieselbe Datei erneut laden.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/components/ImageEditPanel.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/stores/palette.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "71f74d4768ee1b2fb77a41ce84c4049f08d706a6714d0d01b98ae571e3fdf0df",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.bedienung.bild-loeschen.en",
+      "tool_id": "color-extractor",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Remove the image (“Delete image”)",
+      "keywords": [
+        "delete image",
+        "remove image",
+        "trash",
+        "start over",
+        "reset",
+        "clear",
+        "another image"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/app?lang=en",
+      "content": "At the top right of “Image Editing”, the trash icon (“Delete image”) removes the image from the extractor, together with the colors, the slider values and the undo history. The “Number of colors”, “Format” and export settings stay.\nOnly the display on this page is removed; the image was not stored anywhere anyway. You do not need to delete to use another image: a new one replaces the old one. Afterwards you can also load the same file again.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/components/ImageEditPanel.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/stores/palette.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "e2b4c9d4c9ccd7e542823e86977e093d82e93973a94692fe630bc3c43e49a3ab",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.bedienung.tastatur.de",
+      "tool_id": "color-extractor",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Tastaturkürzel im Color Extractor",
+      "keywords": [
+        "tastaturkürzel",
+        "tastatur",
+        "shortcuts",
+        "kürzel",
+        "hotkeys",
+        "leertaste",
+        "pfeiltasten",
+        "strg+c",
+        "strg+v",
+        "strg+z",
+        "enter"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/app",
+      "content": "Extraktor:\n- Strg+V (Mac: Cmd+V): Bild aus der Zwischenablage einfügen.\n- Pfeil hoch/runter: vorige/nächste Farbe markieren.\n- Strg+C oder Enter: markierte Farbe im gewählten Format kopieren (ist Text auf der Seite markiert, kopiert Strg+C diesen).\n- Strg+Z: Rückgängig; Strg+Y oder Umschalt+Strg+Z: Wiederholen.\nGenerator:\n- Leertaste: neue Palette; Strg+Z / Strg+Y: Rückgängig / Wiederholen.\nDie Kürzel wirken nicht, solange ein Fenster (z. B. „Kontrast prüfen“) offen ist oder der Fokus in einem Eingabefeld liegt. Liegt der Fokus auf einem Knopf oder einer Auswahlliste, bedienen Pfeiltasten, Enter und Leertaste dieses Element.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/composables/useKeyboard.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/composables/useColorGenerator.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/composables/keyboardGuard.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "ebd0150b4971845389f9491c2a64991609bc211227da771b1eaf3f488104d42e",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.bedienung.tastatur.en",
+      "tool_id": "color-extractor",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Keyboard shortcuts in the Color Extractor",
+      "keywords": [
+        "keyboard shortcuts",
+        "keyboard",
+        "shortcuts",
+        "hotkeys",
+        "spacebar",
+        "arrow keys",
+        "ctrl+c",
+        "ctrl+v",
+        "ctrl+z",
+        "enter"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/app?lang=en",
+      "content": "Extractor:\n- Ctrl+V (Mac: Cmd+V): paste an image from the clipboard.\n- Arrow up/down: select the previous/next color.\n- Ctrl+C or Enter: copy the selected color in the chosen format (if text on the page is selected, Ctrl+C copies that).\n- Ctrl+Z: undo; Ctrl+Y or Shift+Ctrl+Z: redo.\nGenerator:\n- Spacebar: new palette; Ctrl+Z / Ctrl+Y: undo / redo.\nThe shortcuts do not work while a window (e.g. “Check contrast”) is open or the focus is in an input field. If the focus is on a button or a select list, the arrow keys, Enter and the spacebar operate that element.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/composables/useKeyboard.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/composables/useColorGenerator.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/composables/keyboardGuard.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "50cea6bcb725b79ef5665e4f7509387e59fd6d90d05f5a6de76c745db2cf0a70",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.bedienung.im-generator-bearbeiten.de",
+      "tool_id": "color-extractor",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Extrahierte Farben im Generator weiterbearbeiten",
+      "keywords": [
+        "im generator bearbeiten",
+        "an generator",
+        "generator übernehmen",
+        "palette weiterbearbeiten",
+        "farben übernehmen",
+        "ergänzen",
+        "passende farben"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/app",
+      "content": "Unter „Export“ öffnet „Im Generator bearbeiten“ den Generator mit Ihren ausgelesenen Farben. Meldung: „Palette übernommen, ihre Farben sind gesperrt“.\n- Der Generator fasst 3 bis 8 Farben. Bei mehr als 8 werden die ersten 8 übernommen („… die ersten 8 Farben sind gesperrt“), bei 1 oder 2 Farben ergänzt er passend zur gewählten Harmonie auf 3.\n- Die übernommenen Farben sind gesperrt und bleiben beim Generieren erhalten. Entsperren Sie eine Farbe (Schloss-Symbol), um sie zu ersetzen, oder erhöhen Sie „Farben“, um neue hinzuzufügen.\nDie Palette landet außerdem unter „Meine Paletten“ bei „Zuletzt verwendet“.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/views/AppPage.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/composables/useColorGenerator.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/lib/core/paletteLink.ts",
+          "lines": "1-60"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "82550fe4e7b004bf5e39d378045a182850d8c1c040936054ba46c0c887ad7c95",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.bedienung.im-generator-bearbeiten.en",
+      "tool_id": "color-extractor",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Continue editing the extracted colors in the generator",
+      "keywords": [
+        "edit in generator",
+        "keep editing",
+        "extracted colors in the generator",
+        "to generator",
+        "open in generator",
+        "continue editing palette",
+        "take over colors",
+        "extend",
+        "matching colors"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/app?lang=en",
+      "content": "Under “Export”, “Edit in generator” opens the generator with your extracted colors. Message: “Palette loaded, its colors are locked”.\n- The generator holds 3 to 8 colors. With more than 8, the first 8 are taken (“… the first 8 colors are locked”); with 1 or 2 colors it fills up to 3 to match the chosen harmony.\n- The taken colors are locked and stay when you generate. Unlock a color (lock icon) to replace it, or raise “Colors” to add new ones.\nThe palette also lands under “My palettes” in “Recently used”.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/views/AppPage.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/composables/useColorGenerator.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/lib/core/paletteLink.ts",
+          "lines": "1-60"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "1fe729de3a6d0a580938947a42b5e5434748f152566b690b96634ca99444b02b",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.bedienung.collage-maker.de",
+      "tool_id": "color-extractor",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Bild und Palette an den Collage Maker senden",
+      "keywords": [
+        "collage maker",
+        "an collage maker senden",
+        "collage",
+        "weitergeben",
+        "senden",
+        "fotocollage",
+        "bild und palette",
+        "zu groß für den browser-speicher"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/app",
+      "content": "Unter „Export“ schickt „An Collage Maker senden“ zwei Bilder an den Collage Maker von KodiniTools und öffnet ihn: Ihr Foto mit den aktuellen Bildanpassungen und die Palettenkarte (wie bei „Als Bild herunterladen“). Beide werden als JPG übergeben, höchstens 1200 Pixel breit.\nDie Übergabe läuft über den Speicher Ihres Browsers, nicht über einen Server. Ist er voll oder gesperrt, erscheint „Senden fehlgeschlagen: Das Bild ist zu groß für den Browser-Speicher.“ Speichern Sie die Palette dann mit „Als Bild herunterladen“ und laden Sie sie im Collage Maker selbst hoch.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/views/AppPage.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/lib/core/collageHandoff.ts",
+          "lines": "1-60"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/lib/core/handoff.js",
+          "lines": "1-120"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "17fc15e07e3127c4f0c04882b4e28b4eeb07131b7dffffd6abca76f616dea59e",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.bedienung.collage-maker.en",
+      "tool_id": "color-extractor",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Send image and palette to the Collage Maker",
+      "keywords": [
+        "collage maker",
+        "send to collage maker",
+        "collage",
+        "pass on",
+        "send",
+        "photo collage",
+        "image and palette",
+        "too large for browser storage"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/app?lang=en",
+      "content": "Under “Export”, “Send to Collage Maker” sends two images to the KodiniTools Collage Maker and opens it: your photo with the current image adjustments and the palette card (as with “Download as Image”). Both are handed over as JPG, at most 1200 pixels wide.\nThe handover runs through your browser’s storage, not through a server. If it is full or blocked, you see “Could not send: the image is too large for browser storage.” In that case, save the palette with “Download as Image” and upload it in the Collage Maker yourself.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/views/AppPage.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/lib/core/collageHandoff.ts",
+          "lines": "1-60"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/lib/core/handoff.js",
+          "lines": "1-120"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "4aa7e75b08ef9f457c3fbe3ffe81b381f9947b3d8db522be89b372cc90435b02",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.bedienung.kontrast.de",
+      "tool_id": "color-extractor",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Kontrast prüfen (WCAG) für Text auf Palettenfarben",
+      "keywords": [
+        "kontrast",
+        "kontrast prüfen",
+        "wcag",
+        "barrierefreiheit",
+        "lesbarkeit",
+        "aa",
+        "aaa",
+        "textfarbe",
+        "hintergrund",
+        "kontrastverhältnis",
+        "lesbar"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/app",
+      "content": "„Kontrast prüfen“ (im Extraktor unter „Export“, im Generator ebenso) öffnet den „Kontrast-Check (WCAG)“. Er misst, wie gut jede Palettenfarbe als Text auf den anderen lesbar ist (Kontrastverhältnis nach WCAG 2.2):\n- Stufen: „AAA“ ab 7:1 (jeder Text), „AA“ ab 4,5:1 (Fließtext), „AA groß“ ab 3:1 (nur großer Text, 18 pt oder 14 pt fett), „Nicht bestanden“ unter 3:1.\n- „Am besten lesbare Paare“: bis zu fünf Paare ab 3:1 mit „Beispieltext“.\n- „Lesbarer Text auf jeder Farbe“: die beste Palettenfarbe als Text; erreicht keine AA, wird Weiß oder Schwarz empfohlen.\n- „Alle Kombinationen“: Tabelle, Zeilen = Textfarbe, Spalten = Hintergrund.\nNötig sind mindestens zwei verschiedene Farben. Im Generator gelten die angezeigten Farben samt Anpassungen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/components/ContrastDialog.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/lib/core/contrast.ts",
+          "lines": "1-148"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "dd4042e62710dad1241ac82571d79ebd410091ae88f8c9984872e260cd555977",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.bedienung.kontrast.en",
+      "tool_id": "color-extractor",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Check contrast (WCAG) for text on palette colors",
+      "keywords": [
+        "contrast",
+        "check contrast",
+        "wcag",
+        "accessibility",
+        "readability",
+        "aa",
+        "aaa",
+        "text color",
+        "background",
+        "contrast ratio",
+        "readable"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/app?lang=en",
+      "content": "“Check contrast” (in the extractor under “Export”, likewise in the generator) opens the “Contrast check (WCAG)”. It measures how readable each palette color is as text on the others (WCAG 2.2 contrast ratio):\n- Levels: “AAA” from 7:1 (any text), “AA” from 4.5:1 (body text), “AA large” from 3:1 (large text only, 18pt or 14pt bold), “Fail” below 3:1.\n- “Most readable pairs”: up to five pairs from 3:1 with “Sample text”.\n- “Readable text on each color”: the best palette color as text; if none reaches AA, white or black is suggested.\n- “All combinations”: a table, rows = text color, columns = background.\nAt least two different colors are needed. In the generator, the displayed colors including adjustments count.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/components/ContrastDialog.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/lib/core/contrast.ts",
+          "lines": "1-148"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "4025584ef6e40df770874db7ae44f06bfe0a5f2ee14e53cf3a67f7c224d7c3e2",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.bedienung.farbsehschwaeche.de",
+      "tool_id": "color-extractor",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Farbsehschwäche simulieren (Farbenblindheit)",
+      "keywords": [
+        "farbsehschwäche",
+        "farbenblindheit",
+        "farbenblind",
+        "rot-grün",
+        "protanopie",
+        "deuteranopie",
+        "tritanopie",
+        "achromatopsie",
+        "simulieren",
+        "barrierefrei",
+        "verwechslung"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/app",
+      "content": "„Farbsehschwäche simulieren“ (Extraktor unter „Export“, ebenso im Generator) zeigt die Palette so, wie Menschen mit Farbsehschwäche sie etwa sehen:\n- „Normales Farbsehen“ als Vergleich,\n- „Protanopie“ (keine Rotwahrnehmung), „Deuteranopie“ (keine Grünwahrnehmung, die häufigste Form), „Tritanopie“ (keine Blauwahrnehmung, selten), „Achromatopsie“ (keine Farbwahrnehmung, sehr selten).\nUnter jeder Zeile steht „Keine neuen Verwechslungen“ oder „Schwer zu unterscheiden: n“ mit den Farbpaaren, die normal klar verschieden sind, dort aber fast gleich wirken. Ersetzen Sie dann eine der Farben oder ändern Sie ihre Helligkeit.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/components/ColorVisionDialog.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/lib/core/colorVision.ts",
+          "lines": "1-133"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "a4936105cb46e3b44767664a27dc2c712ba86353f46d27c63db8d80a64d3f0de",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.bedienung.farbsehschwaeche.en",
+      "tool_id": "color-extractor",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Simulate color blindness",
+      "keywords": [
+        "color blindness",
+        "colour blindness",
+        "color blind",
+        "red-green",
+        "protanopia",
+        "deuteranopia",
+        "tritanopia",
+        "achromatopsia",
+        "simulate",
+        "accessible",
+        "mix-up"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/app?lang=en",
+      "content": "“Simulate color blindness” (extractor under “Export”, likewise in the generator) shows the palette roughly as people with color vision deficiencies see it:\n- “Normal vision” for comparison,\n- “Protanopia” (no red perception), “Deuteranopia” (no green perception, the most common type), “Tritanopia” (no blue perception, rare), “Achromatopsia” (no color perception, very rare).\nBelow each row it says “No new mix-ups” or “Hard to tell apart: n” with the color pairs that are clearly different with normal vision but look almost the same there. Replace one of the colors or change its brightness.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/components/ColorVisionDialog.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/lib/core/colorVision.ts",
+          "lines": "1-133"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "e97c5df5402e2ded96a27c8ec4b483f67fe1a4bb0eb8e543c4b3dc948c8d51b6",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.bedienung.meine-paletten.de",
+      "tool_id": "color-extractor",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "„Meine Paletten“: zuletzt verwendet und Favoriten",
+      "keywords": [
+        "meine paletten",
+        "gespeicherte paletten",
+        "wo finde ich meine paletten",
+        "paletten finden",
+        "palette speichern",
+        "favoriten",
+        "favorit",
+        "zuletzt verwendet",
+        "verlauf",
+        "palette merken",
+        "wiederfinden",
+        "stern"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/app",
+      "content": "„Meine Paletten“ (Extraktor unter „Export“, ebenso im Generator) ist eine gemeinsame Liste beider Werkzeuge:\n- „Zuletzt verwendet“: Paletten, die Sie kopiert, heruntergeladen, geteilt, im Generator geöffnet oder an den Collage Maker gesendet haben, automatisch, die letzten 30. Gleiche Farben in gleicher Reihenfolge sind ein Eintrag.\n- „Favoriten“: per Stern markiert, bis zu 200; sie fallen nicht aus der Liste. „Aktuelle Palette merken“ legt die gerade angezeigte Palette direkt als Favorit ab.\nJeder Eintrag zeigt Anzahl, Herkunft („Aus Bild“ oder „Generator“) und Zeitpunkt. „Im Generator öffnen“ lädt ihn (gesperrt) in den Generator, das Papierkorb-Symbol löscht ihn.\nGespeichert wird nur in diesem Browser auf diesem Gerät; es gibt kein Konto und keine Synchronisierung.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/components/PaletteLibraryDialog.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/lib/core/paletteLibrary.ts",
+          "lines": "1-196"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/composables/usePaletteLibrary.ts",
+          "lines": "1-90"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "81437d1cfd3bcf00e7a59e66c5c86ef11fae519a4bd92821c162e3949329fe63",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.bedienung.meine-paletten.en",
+      "tool_id": "color-extractor",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "“My palettes”: recently used and favorites",
+      "keywords": [
+        "my palettes",
+        "saved palettes",
+        "save palette",
+        "favorites",
+        "favourite",
+        "recently used",
+        "history",
+        "keep palette",
+        "find again",
+        "star"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/app?lang=en",
+      "content": "“My palettes” (extractor under “Export”, likewise in the generator) is one list shared by both tools:\n- “Recently used”: palettes you copied, downloaded, shared, opened in the generator or sent to the Collage Maker, automatically, the last 30. The same colors in the same order are one entry.\n- “Favorites”: marked with the star, up to 200; they do not drop out of the list. “Save current palette” stores the palette on screen directly as a favorite.\nEach entry shows the count, the source (“From image” or “Generator”) and the time. “Open in generator” loads it (locked) into the generator; the trash icon deletes it.\nEverything is stored only in this browser on this device; there is no account and no sync.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/components/PaletteLibraryDialog.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/lib/core/paletteLibrary.ts",
+          "lines": "1-196"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/composables/usePaletteLibrary.ts",
+          "lines": "1-90"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "3665e15420e306506f945fb5a3f66dfc83983df08d252834b7fdf0d46316081b",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.bedienung.galerie.de",
+      "tool_id": "color-extractor",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Galerie: mehrere Bilder sammeln und nacheinander auswerten",
+      "keywords": [
+        "galerie",
+        "mehrere bilder",
+        "bilder sammeln",
+        "bilder hinzufügen",
+        "mehrere dateien",
+        "nacheinander",
+        "galerie leeren",
+        "aus der galerie entfernen",
+        "stapel"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/app/gallery",
+      "content": "Der Reiter „Galerie“ (die Zahl daneben zeigt die Anzahl der Bilder) sammelt mehrere Bilder, die Sie nacheinander auswerten:\n1. Auf „Bilder hinzufügen“ klicken oder Dateien hineinziehen, auch mehrere auf einmal. Meldung z. B. „3 Bilder hinzugefügt“.\n2. Ein Bild anklicken: Es öffnet sich im Extraktor, die Farben werden ausgelesen.\n3. Über den Reiter „Galerie“ zurück und das nächste Bild wählen.\nDas Kreuz an einem Bild entfernt es, „Galerie leeren“ entfernt alle. Jede Karte zeigt Name und Größe in Pixeln.\nDie Galerie gilt nur in diesem Browser-Tab bis zum Neuladen der Seite. SVG-Dateien und Dateien, die der Browser nicht lesen kann, werden übersprungen („… wurde übersprungen …“).",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/views/GalleryView.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/components/features/GalleryUploader.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/lib/core/galleryUpload.ts",
+          "lines": "1-50"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/stores/handoff.ts",
+          "lines": "1-40"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "476987b315f0f24d04206b0bb89238fc3818d4296180ed41b3a20d9cdaf68edf",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.bedienung.galerie.en",
+      "tool_id": "color-extractor",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Gallery: collect several images and analyse them one by one",
+      "keywords": [
+        "gallery",
+        "several images",
+        "multiple images",
+        "collect images",
+        "add images",
+        "multiple files",
+        "one by one",
+        "clear gallery",
+        "remove from gallery",
+        "batch"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/app/gallery?lang=en",
+      "content": "The “Gallery” tab (the number next to it shows how many images it holds) collects several images that you analyse one after another:\n1. Click “Add images” or drag files in, several at once if you like. Message e.g. “3 images added”.\n2. Click an image: it opens in the extractor and its colors are read.\n3. Go back via the “Gallery” tab and choose the next image.\nThe cross on an image removes it, “Clear gallery” removes all. Each card shows the name and size in pixels.\nThe gallery only lasts in this browser tab until the page is reloaded. SVG files and files the browser cannot read are skipped (“… was skipped …”).",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/views/GalleryView.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/components/features/GalleryUploader.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/lib/core/galleryUpload.ts",
+          "lines": "1-50"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/stores/handoff.ts",
+          "lines": "1-40"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "d70920697bf590f967b853e0493e091b77d7e56875e2ee64f504d095cb888533",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.bedienung.bilder-aus-anderen-tools.de",
+      "tool_id": "color-extractor",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Bilder aus anderen KodiniTools empfangen (z. B. Bildergalerie)",
+      "keywords": [
+        "bilder empfangen",
+        "übernehmen",
+        "verwerfen",
+        "bildergalerie",
+        "aus anderem tool",
+        "übergabe",
+        "gesendet",
+        "banner",
+        "bilder empfangen von"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/app/gallery",
+      "content": "Senden Sie Bilder aus einem anderen Werkzeug von KodiniTools (z. B. der Bildergalerie) an den Farbextraktor, öffnet sich die „Galerie“ mit dem Hinweis „n Bilder empfangen von …“:\n- „Übernehmen“ fügt die Bilder der Galerie hinzu („n Bilder in die Galerie übernommen“). Vorhandene Galerie-Bilder bleiben.\n- „Verwerfen“ verwirft die Übergabe; die Galerie bleibt unverändert.\nDie Übergabe läuft über den Speicher Ihres Browsers und gilt 5 Minuten; übernommen werden JPG, PNG, WebP und GIF. Der Hinweis erscheint beim Öffnen der Seite; solange Sie nicht entschieden haben, steht er beim nächsten Besuch der Galerie wieder dort.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/components/features/HandoffReceiver.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/lib/core/handoff.js",
+          "lines": "1-190"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/router/index.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "df778bfe4e8a779979c9535eb34ae3db3ed72d0bba8342cadfe441715e991fa4",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.bedienung.bilder-aus-anderen-tools.en",
+      "tool_id": "color-extractor",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Receive images from other KodiniTools (e.g. the image gallery)",
+      "keywords": [
+        "receive images",
+        "accept",
+        "dismiss",
+        "image gallery",
+        "bildergalerie",
+        "from another tool",
+        "handover",
+        "sent",
+        "banner",
+        "images received from"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/app/gallery?lang=en",
+      "content": "When you send images from another KodiniTools tool (e.g. the image gallery) to the color extractor, the “Gallery” opens with the notice “n images received from …”:\n- “Accept” adds the images to the gallery (“n images added to the gallery”). Existing gallery images stay.\n- “Dismiss” discards the handover; the gallery stays unchanged.\nThe handover runs through your browser’s storage and is valid for 5 minutes; JPG, PNG, WebP and GIF are accepted. The notice appears when the page opens; as long as you have not decided, it is shown again on your next visit to the gallery.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/components/features/HandoffReceiver.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/lib/core/handoff.js",
+          "lines": "1-190"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/router/index.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "4cc7dca878736c64971a08bc8c0ec44086d541458d0bb087e8a4aceec7654dbb",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.bedienung.generator.de",
+      "tool_id": "color-extractor",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Farbpaletten-Generator: Palette ohne Bild erzeugen",
+      "keywords": [
+        "generator",
+        "farbgenerator",
+        "farbpaletten-generator",
+        "palette generieren",
+        "palette erzeugen",
+        "zufällige palette",
+        "generieren",
+        "leertaste",
+        "neue palette",
+        "ohne bild"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/generator",
+      "content": "Öffnen Sie oben den Reiter „Generator“ (oder „Farbgenerator öffnen“ auf der Startseite). Beim Öffnen steht eine zufällige Palette mit 5 Farben bereit.\n1. Links unter „Einstellungen“ die „Harmonie“ wählen (z. B. Analog, Pastell) und bei „Farben“ 3 bis 8.\n2. „Generieren“ klicken oder die Leertaste drücken, bis eine Palette gefällt. Ein Wechsel der Harmonie erzeugt sofort eine neue Palette.\n3. Gefällt eine Farbe, sperren Sie sie mit dem Schloss oben auf dem Farbfeld; sie bleibt beim nächsten Generieren erhalten.\n4. Feinschliff rechts unter „Anpassungen“, dann kopieren, herunterladen oder als Link teilen (links unter „Export“).",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/views/GeneratorPage.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/composables/useColorGenerator.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/components/features/generator/PaletteStrip.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "06d40d6f824cf54b2db18252d47f20e3c30cc8dfb9e3ef63882f53ad28cf357e",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.bedienung.generator.en",
+      "tool_id": "color-extractor",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Color palette generator: create a palette without an image",
+      "keywords": [
+        "generator",
+        "color generator",
+        "palette generator",
+        "generate palette",
+        "create palette",
+        "random palette",
+        "generate",
+        "spacebar",
+        "new palette",
+        "without image"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/generator?lang=en",
+      "content": "Open the “Generator” tab at the top (or “Open Color Generator” on the start page). When it opens, a random palette with 5 colors is ready.\n1. On the left under “Settings”, choose the “Harmony” (e.g. Analogous, Pastel) and 3 to 8 at “Colors”.\n2. Click “Generate” or press the spacebar until you like a palette. Changing the harmony creates a new palette right away.\n3. If you like a color, lock it with the lock at the top of the swatch; it stays when you generate again.\n4. Fine-tune on the right under “Adjustments”, then copy, download or share it as a link (on the left under “Export”).",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/views/GeneratorPage.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/composables/useColorGenerator.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/components/features/generator/PaletteStrip.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "181bbc261dca76e14ec26bb40ee147975e23f6bea6a795e0f3c009068ec04f75",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.bedienung.harmonien.de",
+      "tool_id": "color-extractor",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Harmonien und Stil-Vorlagen im Generator",
+      "keywords": [
+        "harmonie",
+        "harmonien",
+        "farbharmonie",
+        "monochrom",
+        "analog",
+        "komplementär",
+        "triadisch",
+        "zufällig",
+        "pastell",
+        "neon",
+        "erdtöne",
+        "sonnenuntergang",
+        "dark ui",
+        "stil-vorlagen",
+        "farbtheorie",
+        "welche harmonien"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/generator",
+      "content": "Die Auswahl „Harmonie“ hat zwei Gruppen. Jede Variante würfelt bei jedem „Generieren“ neu.\n„Farbtheorie“:\n- Zufällig (Standard): freie, angenehme Farben.\n- Monochrom: ein Farbton von dunkel bis hell.\n- Analog: benachbarte Farbtöne im Farbkreis.\n- Komplementär: zwei gegenüberliegende Farbtöne im Wechsel.\n- Triadisch: drei gleichmäßig verteilte Farbtöne.\n„Stil-Vorlagen“:\n- Pastell: zarte, helle Töne.\n- Neon: leuchtende, sehr satte Töne.\n- Erdtöne: Terrakotta, Ocker, Oliv, Sand.\n- Sonnenuntergang: Verlauf von Violett über Rot und Orange zu Gold.\n- Dark UI: fast schwarze Flächen eines Farbtons plus ein bis zwei helle Akzente.\nGesperrte Farben bleiben, wie sie sind; die neuen Farben richten sich nicht nach ihnen, sondern nach der gewählten Harmonie.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/lib/core/colorGenerator.ts",
+          "lines": "227-373"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/views/GeneratorPage.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "e39868e71d7db515388aaf8a0aeccd9b4daa977848fb46cdcec3cc631990185e",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.bedienung.harmonien.en",
+      "tool_id": "color-extractor",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Harmonies and style presets in the generator",
+      "keywords": [
+        "harmony",
+        "harmonies",
+        "color harmony",
+        "monochromatic",
+        "analogous",
+        "complementary",
+        "triadic",
+        "random",
+        "pastel",
+        "neon",
+        "earthy",
+        "sunset",
+        "dark ui",
+        "style presets",
+        "colour theory",
+        "which harmonies"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/generator?lang=en",
+      "content": "The “Harmony” list has two groups. Every option rolls new colors on each “Generate”.\n“Colour theory”:\n- Random (default): free, pleasant colors.\n- Monochromatic: one hue from dark to light.\n- Analogous: neighbouring hues on the color wheel.\n- Complementary: two opposite hues, alternating.\n- Triadic: three evenly spaced hues.\n“Style presets”:\n- Pastel: soft, light tints.\n- Neon: bright, highly saturated hues.\n- Earthy: terracotta, ochre, olive, sand.\n- Sunset: a ramp from violet through red and orange to gold.\n- Dark UI: near-black surfaces in one hue plus one or two bright accents.\nLocked colors stay as they are; the new colors follow the chosen harmony, not the locked colors.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/lib/core/colorGenerator.ts",
+          "lines": "227-373"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/views/GeneratorPage.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "33af98b8a2d9945be864f5a4da17cb1fc5fade7e56a67014b03ec3dca1239ea9",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.bedienung.sperren.de",
+      "tool_id": "color-extractor",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Farben im Generator sperren und entsperren",
+      "keywords": [
+        "sperren",
+        "entsperren",
+        "schloss",
+        "farbe behalten",
+        "festhalten",
+        "fixieren",
+        "lock",
+        "alle entsperren",
+        "gesperrt"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/generator",
+      "content": "Oben auf jedem Farbfeld sitzt ein Schloss: „Farbe sperren“ bzw. „Farbe entsperren“.\n- Gesperrte Farben bleiben bei „Generieren“ und Leertaste an ihrem Platz und reagieren nicht auf die Regler unter „Anpassungen“. Sie lassen sich nicht auswählen.\n- Beim Entsperren übernimmt die Farbe die aktuellen Reglerwerte von „Alle Farben“.\n- Alle auf einmal entsperren: rechts unter „Auswahl“ auf „Alle Farben“ klicken und, wenn diese Ansicht schon aktiv ist, noch einmal klicken („Erneut klicken, um alle Farben zu entsperren“).\nPaletten aus dem Extraktor, aus „Meine Paletten“ oder aus einem geteilten Link kommen gesperrt an.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/components/features/generator/PaletteStrip.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/composables/useColorGenerator.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "aba29b8bd7fb19708f521d33d3d4840dea318cf27702823a280ef4c8a1d01772",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.bedienung.sperren.en",
+      "tool_id": "color-extractor",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Lock and unlock colors in the generator",
+      "keywords": [
+        "lock",
+        "unlock",
+        "padlock",
+        "keep color",
+        "hold",
+        "fix color",
+        "unlock all",
+        "locked"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/generator?lang=en",
+      "content": "At the top of each swatch there is a lock: “Lock color” or “Unlock color”.\n- Locked colors stay in place on “Generate” and the spacebar and do not react to the sliders under “Adjustments”. They cannot be selected.\n- When unlocked, the color takes on the current slider values of “All colors”.\n- Unlock all at once: on the right under “Selection”, click “All colors” and, if that view is already active, click it again (“Click again to unlock all colors”).\nPalettes from the extractor, from “My palettes” or from a shared link arrive locked.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/components/features/generator/PaletteStrip.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/composables/useColorGenerator.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "98c7c1e7e7b840171c3e4c14e55ed5cb20c32e22393ec51e9488b5e92742e24e",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.bedienung.anzahl-generator.de",
+      "tool_id": "color-extractor",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Anzahl der Farben im Generator (3 bis 8)",
+      "keywords": [
+        "anzahl farben generator",
+        "farben generator",
+        "wie viele farben generator",
+        "mehr als 8",
+        "8 farben",
+        "3 farben",
+        "farben hinzufügen"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/generator",
+      "content": "Links unter „Einstellungen“ wählen Sie bei „Farben“ 3 bis 8 (Standard 5).\n- Mehr Farben: Die nicht gesperrten Farben werden neu erzeugt und neue kommen hinzu; gesperrte bleiben.\n- Weniger Farben: Es entfallen die letzten Farben der Reihe, auch gesperrte.\nMehr als 8 Farben sind im Generator nicht möglich; im Extraktor können Sie bis zu 20 Farben aus einem Bild auslesen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/composables/useColorGenerator.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/views/GeneratorPage.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "df629c112ddb361ef1098b026c85129f53ae8f86f432b3c1721d4fc46216b95c",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.bedienung.anzahl-generator.en",
+      "tool_id": "color-extractor",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Number of colors in the generator (3 to 8)",
+      "keywords": [
+        "number of colors generator",
+        "colors generator",
+        "how many colors generator",
+        "more than 8",
+        "8 colors",
+        "3 colors",
+        "add colors"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/generator?lang=en",
+      "content": "On the left under “Settings”, choose 3 to 8 at “Colors” (default 5).\n- More colors: the unlocked colors are generated anew and new ones are added; locked ones stay.\n- Fewer colors: the last colors in the row are dropped, locked ones too.\nMore than 8 colors are not possible in the generator; in the extractor you can read up to 20 colors from an image.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/composables/useColorGenerator.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/views/GeneratorPage.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "8e121e18da39cd328c83713842ddabec0b46ab6bd23d35628f98b1d7c0d18a58",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.bedienung.anpassungen-generator.de",
+      "tool_id": "color-extractor",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Farben im Generator anpassen: Auswahl und Filter",
+      "keywords": [
+        "anpassungen",
+        "heller",
+        "dunkler",
+        "blasser",
+        "gedeckter",
+        "auswahl",
+        "alle farben",
+        "farbe auswählen",
+        "mehrere farben auswählen",
+        "helligkeit",
+        "kontrast",
+        "sättigung",
+        "farbton",
+        "filter",
+        "regler generator",
+        "einzelne farbe ändern"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/generator",
+      "content": "Rechts unter „Anpassungen“ ändern Sie die Farben mit Reglern:\n- „Auswahl“: „Alle Farben“ (Standard) oder einzelne Farben. Klicken Sie auf ein Farbfeld in der Palette oder auf einen Punkt neben „Alle Farben“; jeder weitere Klick fügt eine Farbe hinzu oder nimmt sie wieder heraus („n ausgewählt“). „Auswahl aufheben“ kehrt zu „Alle Farben“ zurück.\n- „Filter“: Helligkeit, Kontrast, Sättigung (je 0–200 %, 100 % = unverändert) und Farbton (0–360°). Sie wirken auf alle ausgewählten, nicht gesperrten Farben. Jeder Regler hat ein Zahlenfeld und einen eigenen Zurücksetzen-Knopf.\n- „Zurücksetzen“ oben stellt die Regler der aktuellen Auswahl neutral.\nAngezeigt, kopiert und exportiert werden immer die Farben mit Anpassungen. Gesperrte Farben behalten ihren Stand; ist nur Gesperrtes ausgewählt, steht dort „Diese Farbe ist gesperrt. Zum Anpassen entsperren.“",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/components/features/generator/AdjustmentsPanel.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/composables/useColorGenerator.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/lib/core/colorGenerator.ts",
+          "lines": "152-225"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "cc733a6f414262d076b3c0f28c3fce7c3854ec9712977d0db9bccb920cd72cc1",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.bedienung.anpassungen-generator.en",
+      "tool_id": "color-extractor",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Adjust colors in the generator: selection and filters",
+      "keywords": [
+        "adjustments",
+        "lighter",
+        "darker",
+        "more muted",
+        "paler",
+        "selection",
+        "all colors",
+        "select color",
+        "select several colors",
+        "brightness",
+        "contrast",
+        "saturation",
+        "hue",
+        "filters",
+        "generator sliders",
+        "change a single color"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/generator?lang=en",
+      "content": "On the right under “Adjustments” you change the colors with sliders:\n- “Selection”: “All colors” (default) or single colors. Click a swatch in the palette or a dot next to “All colors”; each further click adds a color or takes it out again (“n selected”). “Clear selection” returns to “All colors”.\n- “Filters”: brightness, contrast, saturation (0–200% each, 100% = unchanged) and hue (0–360°). They act on all selected, unlocked colors. Each slider has a number field and its own reset button.\n- “Reset” at the top sets the sliders of the current selection back to neutral.\nWhat is shown, copied and exported is always the color with its adjustments. Locked colors keep their state; if only locked colors are selected, it says “This color is locked. Unlock it to adjust.”",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/components/features/generator/AdjustmentsPanel.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/composables/useColorGenerator.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/lib/core/colorGenerator.ts",
+          "lines": "152-225"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "5e86ee54df0ff166aca1ffca039076befb1e2f1fbec8583372da65afc6ef3b9b",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.bedienung.farbe-waehlen.de",
+      "tool_id": "color-extractor",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Eigene Farbe im Generator wählen (Farbwähler)",
+      "keywords": [
+        "farbe wählen",
+        "farbwähler",
+        "eigene farbe",
+        "hex eingeben",
+        "farbe eingeben",
+        "pipette",
+        "color picker",
+        "bestimmte farbe generator",
+        "markenfarbe"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/generator",
+      "content": "So setzen Sie eine bestimmte Farbe (z. B. Ihre Markenfarbe) in die Palette:\n1. Genau ein nicht gesperrtes Farbfeld anklicken (bei „Alle Farben“ oder mehreren ausgewählten Farben ist der Farbwähler aus).\n2. Rechts unter „Auswahl“ auf das Farbfeld bei „Farbe wählen“ klicken. Es öffnet sich der Farbwähler Ihres Browsers; je nach Browser können Sie dort einen HEX-Wert eingeben oder mit einer Pipette eine Farbe vom Bildschirm aufnehmen.\n3. Die Farbe wird zur neuen Grundfarbe des Feldes, ihre Reglerwerte stehen wieder neutral.\nSperren Sie die Farbe danach, damit sie beim Generieren bleibt. Eine Auswahl im Farbwähler ist ein Schritt für „Rückgängig“.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/components/features/generator/AdjustmentsPanel.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/composables/useColorGenerator.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "8e4646a868228482ade707178f4cd1644a744f5e968eb79557477ca69da1dea7",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.bedienung.farbe-waehlen.en",
+      "tool_id": "color-extractor",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Choose your own color in the generator (color picker)",
+      "keywords": [
+        "pick color",
+        "color picker",
+        "own color",
+        "enter hex",
+        "type color",
+        "eyedropper",
+        "choose a specific color",
+        "brand color"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/generator?lang=en",
+      "content": "To put a specific color (e.g. your brand color) into the palette:\n1. Click exactly one unlocked swatch (with “All colors” or several selected colors the picker is off).\n2. On the right under “Selection”, click the color field at “Pick color”. Your browser’s color picker opens; depending on the browser you can type a HEX value there or pick a color from the screen with an eyedropper.\n3. The color becomes the swatch’s new base color, and its slider values are neutral again.\nLock the color afterwards so it stays when you generate. One pick in the color picker is one step for “Undo”.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/components/features/generator/AdjustmentsPanel.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/composables/useColorGenerator.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "cdcb07ccd89b112d10a42fd081a1b36d0e564f5c5c660c82a963e4664a506bd0",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.bedienung.kopieren-generator.de",
+      "tool_id": "color-extractor",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Farben aus dem Generator kopieren",
+      "keywords": [
+        "kopieren generator",
+        "alle kopieren",
+        "hex kopieren",
+        "farbwert kopieren",
+        "ausgewählte kopieren",
+        "zwischenablage generator",
+        "farbcode kopieren"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/generator",
+      "content": "Im Generator gibt es drei Wege:\n- Klick auf den Farbwert unten im Farbfeld: kopiert diese Farbe im unter „Exportieren als“ gewählten Format (Standard: CSS-Variable, z. B. --color-1: #2A9D8F;). Meldung: „… in Zwischenablage kopiert“.\n- „Alle kopieren“ (links unter „Export“): kopiert alle HEX-Werte, mit Komma getrennt.\n- „Ausgewählte kopieren (n)“ (rechts unter „Auswahl“, sobald Farben ausgewählt sind): kopiert nur deren HEX-Werte, mit Komma getrennt.\nFür eine fertige Datei im gewünschten Format nutzen Sie „Herunterladen“.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/composables/useColorGenerator.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/components/features/generator/PaletteStrip.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/components/features/generator/AdjustmentsPanel.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "ee93d119fa40ce02bf0a5a041c3ec6b2016f4da9a48a2a061a3a44fea8151e0a",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.bedienung.kopieren-generator.en",
+      "tool_id": "color-extractor",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Copy colors from the generator",
+      "keywords": [
+        "copy generator",
+        "copy all",
+        "copy hex",
+        "copy color value",
+        "copy selected",
+        "clipboard generator",
+        "copy color code"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/generator?lang=en",
+      "content": "The generator offers three ways:\n- Click the color value at the bottom of a swatch: copies that color in the format chosen at “Export as” (default: CSS variable, e.g. --color-1: #2A9D8F;). Message: “Copied … to clipboard”.\n- “Copy all” (on the left under “Export”): copies all HEX values, separated by commas.\n- “Copy selected (n)” (on the right under “Selection”, once colors are selected): copies only their HEX values, separated by commas.\nFor a ready-made file in the format you need, use “Download”.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/composables/useColorGenerator.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/components/features/generator/PaletteStrip.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/components/features/generator/AdjustmentsPanel.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "64886db62192d3ce8f6d27c72bc8bc9bab1575a656f979e50a378b981a72559c",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.bedienung.export-generator.de",
+      "tool_id": "color-extractor",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Palette aus dem Generator herunterladen",
+      "keywords": [
+        "herunterladen generator",
+        "exportieren als",
+        "download generator",
+        "palette exportieren",
+        "datei generator",
+        "kodini-palette",
+        "css datei",
+        "tailwind generator"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/generator",
+      "content": "Links unter „Export“ wählen Sie bei „Exportieren als“ eines der 12 Formate (Standard: CSS-Variablen) und klicken „Herunterladen“. Die Datei heißt kodini-palette mit passender Endung, z. B. kodini-palette.css; Meldung: „kodini-palette.css gespeichert“.\nExportiert werden die angezeigten Farben samt Anpassungen. Die Beschriftung der Farbfelder zeigt schon die Schreibweise des gewählten Formats. Die Palette landet außerdem unter „Meine Paletten“.\nEin Palettenbild (PNG/JPG/WebP) bietet nur der Extraktor; öffnen Sie die Palette dazu über „Meine Paletten“ im Generator oder kopieren Sie die HEX-Werte.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/views/GeneratorPage.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/composables/useColorGenerator.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "0cbe0f9c7fa733cb7f717faf81060b553bbfaf464be8b26df9d448beea0df519",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.bedienung.export-generator.en",
+      "tool_id": "color-extractor",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Download a palette from the generator",
+      "keywords": [
+        "download generator",
+        "export as",
+        "generator download",
+        "export palette",
+        "generator file",
+        "kodini-palette",
+        "css file",
+        "tailwind generator"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/generator?lang=en",
+      "content": "On the left under “Export”, choose one of the 12 formats at “Export as” (default: CSS variables) and click “Download”. The file is called kodini-palette with the matching extension, e.g. kodini-palette.css; message: “Saved kodini-palette.css”.\nThe displayed colors including adjustments are exported. The swatch labels already show the notation of the chosen format. The palette also lands under “My palettes”.\nA palette image (PNG/JPG/WebP) is only offered by the extractor; for that, copy the HEX values or keep the palette in “My palettes”.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/views/GeneratorPage.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/composables/useColorGenerator.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "57b2d1f8bb2da6205c113753956f22bc33c986c7eadece6e275d657ec110913c",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.bedienung.link-teilen.de",
+      "tool_id": "color-extractor",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Palette als Link teilen",
+      "keywords": [
+        "link teilen",
+        "teilen",
+        "link kopieren",
+        "link zum teilen",
+        "url",
+        "palette senden",
+        "weitergeben",
+        "share link"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/generator",
+      "content": "Links unter „Export“ kopiert „Link zum Teilen kopieren“ eine Adresse, die den Generator mit genau diesen Farben öffnet (Meldung: „Link zum Teilen in Zwischenablage kopiert“). Die Farben stehen im Link selbst (nach dem #); es wird nichts auf einem Server gespeichert.\nWer den Link öffnet, sieht die Farben gesperrt („Palette übernommen, ihre Farben sind gesperrt“) und kann sie weiterbearbeiten. Danach entfernt der Generator die Farben aus der Adresszeile; ein Neuladen startet frisch.\nÜbernommen werden bis zu 8 Farben. Der Link enthält die angezeigten Farben samt Anpassungen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/composables/useColorGenerator.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/lib/core/paletteLink.ts",
+          "lines": "1-60"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "26ffaa0a6b9c772da38efc658ff768541f2766872997ec124fd8638513cfc513",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.bedienung.link-teilen.en",
+      "tool_id": "color-extractor",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Share a palette as a link",
+      "keywords": [
+        "share link",
+        "share",
+        "copy link",
+        "link to share",
+        "url",
+        "send palette",
+        "pass on",
+        "shareable link"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/generator?lang=en",
+      "content": "On the left under “Export”, “Copy share link” copies an address that opens the generator with exactly these colors (message: “Share link copied to clipboard”). The colors are in the link itself (after the #); nothing is stored on a server.\nWhoever opens the link sees the colors locked (“Palette loaded, its colors are locked”) and can keep editing them. The generator then removes the colors from the address bar; reloading starts fresh.\nUp to 8 colors are taken. The link contains the displayed colors including adjustments.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/composables/useColorGenerator.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/lib/core/paletteLink.ts",
+          "lines": "1-60"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "afc75d62065e34bf501c8512c105d1cd1bfaed4fe080dc172f1abb1d95d178e1",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.bedienung.rueckgaengig-generator.de",
+      "tool_id": "color-extractor",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Rückgängig und Wiederholen im Generator",
+      "keywords": [
+        "rückgängig generator",
+        "wiederholen generator",
+        "vorherige palette",
+        "palette zurück",
+        "undo generator",
+        "strg+z generator",
+        "alte palette wiederherstellen"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/generator",
+      "content": "Rechts oben unter „Anpassungen“ stehen „Rückgängig“ und „Wiederholen“; per Tastatur Strg+Z (Mac: Cmd+Z) bzw. Strg+Y oder Umschalt+Strg+Z.\nZurückgenommen werden neue Paletten (Generieren), Sperren und Entsperren, Reglerwerte, Farbwahl und Änderungen der Anzahl, bis zu 60 Schritte. Eine versehentlich weggeklickte Palette holen Sie so zurück.\nEin Ziehen am selben Regler und eine Auswahl im Farbwähler zählen je als ein Schritt. Nach dem Neuladen der Seite ist der Verlauf leer.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/composables/useColorGenerator.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/components/features/generator/AdjustmentsPanel.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "e9afc6a44d2751df3339d2c98d66d1d11e44aa451c7781a3b7ad425f46848768",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.bedienung.rueckgaengig-generator.en",
+      "tool_id": "color-extractor",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Undo and redo in the generator",
+      "keywords": [
+        "undo generator",
+        "redo generator",
+        "previous palette",
+        "palette back",
+        "ctrl+z generator",
+        "restore old palette"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/generator?lang=en",
+      "content": "At the top right under “Adjustments” are “Undo” and “Redo”; on the keyboard Ctrl+Z (Mac: Cmd+Z) and Ctrl+Y or Shift+Ctrl+Z.\nNew palettes (Generate), locking and unlocking, slider values, color picks and count changes are undone, up to 60 steps. This brings back a palette you clicked away by mistake.\nA drag of the same slider and one pick in the color picker each count as one step. After reloading the page the history is empty.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/composables/useColorGenerator.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/components/features/generator/AdjustmentsPanel.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "0725fd32a78414e407f7e225d1aee1cc42c095de0540154dbf24a0b68be9b732",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.technik.datenschutz.de",
+      "tool_id": "color-extractor",
+      "lang": "de",
+      "topic": "technik",
+      "status": "freigegeben",
+      "title": "Datenschutz: Was bleibt im Browser, was wird gespeichert?",
+      "keywords": [
+        "datenschutz",
+        "upload",
+        "server",
+        "hochgeladen",
+        "privat",
+        "gespeichert",
+        "speicherung",
+        "lokal",
+        "offline",
+        "meine bilder",
+        "cookies",
+        "daten"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/",
+      "content": "Bilder werden nicht hochgeladen. Auslesen, Bildbearbeitung, Kontrast-Check und Generator laufen vollständig in Ihrem Browser.\nWas der Browser auf Ihrem Gerät speichert:\n- Sprache und Hell/Dunkel-Einstellung.\n- „Meine Paletten“ (nur Farbwerte, keine Bilder), bis Sie sie löschen.\n- Bei „An Collage Maker senden“ bzw. beim Empfang aus anderen Werkzeugen die übergebenen Bilder kurzzeitig im Browser-Speicher; sie gelten 5 Minuten und werden beim Übernehmen oder Verwerfen entfernt.\nDie Galerie und das geladene Bild bestehen nur bis zum Neuladen der Seite. Ein geteilter Palettenlink enthält nur die Farbwerte.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/composables/usePaletteLibrary.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/lib/core/handoff.js",
+          "lines": "1-120"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/composables/useI18n.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "index.html"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "a3ab55330b69ed809d1b92842761a802e5d64be79ac69e0ad58dfce77dd6ab0c",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.technik.datenschutz.en",
+      "tool_id": "color-extractor",
+      "lang": "en",
+      "topic": "technik",
+      "status": "freigegeben",
+      "title": "Privacy: what stays in the browser, what is stored?",
+      "keywords": [
+        "privacy",
+        "upload",
+        "server",
+        "uploaded",
+        "private",
+        "stored",
+        "storage",
+        "local",
+        "offline",
+        "my images",
+        "cookies",
+        "data"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/?lang=en",
+      "content": "Images are not uploaded. Extraction, image editing, the contrast check and the generator run entirely in your browser.\nWhat the browser stores on your device:\n- Language and light/dark setting.\n- “My palettes” (color values only, no images), until you delete them.\n- With “Send to Collage Maker”, or when receiving from other tools, the handed-over images briefly in browser storage; they are valid for 5 minutes and are removed when accepted or dismissed.\nThe gallery and the loaded image only last until the page is reloaded. A shared palette link contains only the color values.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/composables/usePaletteLibrary.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/lib/core/handoff.js",
+          "lines": "1-120"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/composables/useI18n.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "index.html"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "7cb9ccc8d50d4c50e1cfcc9a7106c27f14f1877bb8141b0a2e6335a15bfbf8eb",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.bedienung.mobil.de",
+      "tool_id": "color-extractor",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Color Extractor auf Smartphone und Tablet",
+      "keywords": [
+        "handy",
+        "smartphone",
+        "tablet",
+        "iphone",
+        "android",
+        "mobil",
+        "touch",
+        "finger",
+        "ipad",
+        "unterwegs"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/app",
+      "content": "Beide Werkzeuge laufen im Browser von Smartphone und Tablet:\n- Bild laden über das Hochladen-Feld (Galerie oder Kamera des Geräts, je nach Gerät) oder ein Beispielbild.\n- Farbpunkte mit dem Finger ziehen; die Lupe zeigt die Stelle vergrößert.\n- Mit zwei Fingern zoomen, bei Vergrößerung mit einem Finger auf einer freien Bildstelle verschieben.\n- Kopieren und Herunterladen funktionieren wie am Computer.\nStrg+V und die Tastaturkürzel brauchen eine Tastatur. iPhone-Fotos im HEIC-Format liest Safari; in anderen Browsern speichern Sie das Foto vorher als JPG.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/composables/useCanvasPan.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/composables/useCanvasDrag.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/__tests__/useCanvasPan.test.ts",
+          "lines": "1-137"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "a2cc7fe430fc4e4570993a532a8f46717e9e8e26c34c6f2ed415bf53fb0461ef",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.bedienung.mobil.en",
+      "tool_id": "color-extractor",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Color Extractor on phones and tablets",
+      "keywords": [
+        "phone",
+        "smartphone",
+        "tablet",
+        "iphone",
+        "android",
+        "mobile",
+        "touch",
+        "finger",
+        "ipad",
+        "on the go"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/app?lang=en",
+      "content": "Both tools run in the browser on phones and tablets:\n- Load an image via the upload field (gallery or camera of the device, depending on the device) or a sample image.\n- Drag color points with your finger; the magnifier shows the spot enlarged.\n- Zoom with two fingers; when enlarged, move the section with one finger on an empty spot of the image.\n- Copying and downloading work as on a computer.\nCtrl+V and the keyboard shortcuts need a keyboard. Safari reads iPhone photos in HEIC format; in other browsers, save the photo as JPG first.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/composables/useCanvasPan.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/composables/useCanvasDrag.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/__tests__/useCanvasPan.test.ts",
+          "lines": "1-137"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "fa920e1c6f6b18cf34802f30546f05626a72d72adc15ce9180d83ed3ed3d8eee",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.fehler.fehler-bild.de",
+      "tool_id": "color-extractor",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "Bild lässt sich nicht laden: „Dieses Bild kann Ihr Browser nicht lesen“",
+      "keywords": [
+        "bild lädt nicht",
+        "bild wird nicht angezeigt",
+        "kann ihr browser nicht lesen",
+        "fehlermeldung bild",
+        "keine farben",
+        "heic",
+        "tiff",
+        "datei ist kein bild",
+        "funktioniert nicht",
+        "upload geht nicht"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/app",
+      "content": "Meldungen beim Laden:\n- „Dieses Bild kann Ihr Browser nicht lesen. Speichern Sie es als JPG, PNG oder WebP und laden Sie es erneut.“: Die Datei ist beschädigt oder in einem Format, das Ihr Browser nicht darstellt (häufig HEIC oder TIFF außerhalb von Safari). Das Bild wird entfernt.\n- „Die Datei ist kein Bild. Bitte wählen Sie eine Bilddatei.“: z. B. eine PDF- oder Textdatei.\nAbhilfe: Bild in einem Bildprogramm oder am Gerät als JPG oder PNG speichern und neu laden; HEIC-Fotos alternativ in Safari öffnen. Lädt ein JPG oder PNG nicht, ist die Datei meist beschädigt; öffnen Sie sie zur Probe in einem anderen Programm.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/composables/useImageLoader.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/stores/palette.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/components/ImageUploader.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "a660a8a6767e3dcffe6d019df4afa3ffefc7bfe5a35c4daaece9faf2bb69c6e3",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.fehler.fehler-bild.en",
+      "tool_id": "color-extractor",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "Image does not load: “Your browser cannot read this image”",
+      "keywords": [
+        "image does not load",
+        "image not shown",
+        "browser cannot read",
+        "image error message",
+        "no colors",
+        "heic",
+        "tiff",
+        "file is not an image",
+        "does not work",
+        "upload not working"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/app?lang=en",
+      "content": "Messages when loading:\n- “Your browser cannot read this image. Save it as JPG, PNG or WebP and load it again.”: the file is damaged or in a format your browser does not display (often HEIC or TIFF outside Safari). The image is removed.\n- “This file is not an image. Please choose an image file.”: e.g. a PDF or text file.\nFix: save the image as JPG or PNG in an image program or on the device and load it again; alternatively open HEIC photos in Safari. If a JPG or PNG does not load, the file is usually damaged; try opening it in another program.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/composables/useImageLoader.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/stores/palette.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/components/ImageUploader.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "7d7f94fe4e953bf69ec60e593e3921a91a6dcbc41e02cc1150bea36557512a8e",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.fehler.fehler-kopieren.de",
+      "tool_id": "color-extractor",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "Kopieren klappt nicht: „Zugriff auf Zwischenablage fehlgeschlagen“",
+      "keywords": [
+        "kopieren geht nicht",
+        "kopieren funktioniert nicht",
+        "kopieren der farben",
+        "zwischenablage",
+        "zugriff auf zwischenablage fehlgeschlagen",
+        "nichts kopiert",
+        "einfügen leer",
+        "clipboard",
+        "berechtigung"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/app",
+      "content": "„Zugriff auf Zwischenablage fehlgeschlagen“ bedeutet: Der Browser hat der Seite den Zugriff verweigert, etwa wegen einer Einstellung, einer Erweiterung oder weil die Seite nicht im Vordergrund war.\nAbhilfe:\n1. In das Browserfenster klicken und erneut kopieren.\n2. In den Website-Einstellungen des Browsers die Zwischenablage für kodinitools.com erlauben.\n3. Alternativ „Palette herunterladen“ (Extraktor) bzw. „Herunterladen“ (Generator) nutzen und die Datei öffnen.\nBeim Einfügen mit Strg+V gilt dasselbe; laden Sie das Bild dann über das Hochladen-Feld. Hinweis: Wird bei „Adobe-Farbfelder (.ase)“ kopiert, landet die HEX-Liste in der Zwischenablage, das ist kein Fehler.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/composables/useKeyboard.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/components/ColorList.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/composables/useColorGenerator.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/views/AppPage.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "273c0704c68f723e54541f7d1cced7936fc47d1c35ef3f1945a9e3d030bcd4e8",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.fehler.fehler-kopieren.en",
+      "tool_id": "color-extractor",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "Copying fails: “Could not access clipboard”",
+      "keywords": [
+        "copy not working",
+        "clipboard",
+        "could not access clipboard",
+        "nothing copied",
+        "paste empty",
+        "permission"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/app?lang=en",
+      "content": "“Could not access clipboard” means the browser refused the page access, for example because of a setting, an extension or because the page was not in the foreground.\nFix:\n1. Click into the browser window and copy again.\n2. Allow the clipboard for kodinitools.com in the browser’s site settings.\n3. Alternatively use “Download palette” (extractor) or “Download” (generator) and open the file.\nThe same applies to pasting with Ctrl+V; load the image via the upload field instead. Note: when copying with “Adobe swatches (.ase)”, the HEX list goes to the clipboard; that is not an error.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/composables/useKeyboard.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/components/ColorList.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/composables/useColorGenerator.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/views/AppPage.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "60c52f603ab436f7cfc5b06de7768de38327cfd6fe2a56b57067bc76076c94cd",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.fehler.fehler-farben.de",
+      "tool_id": "color-extractor",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "Farben wirken falsch oder es fehlen Farben",
+      "keywords": [
+        "falsche farben",
+        "farbe fehlt",
+        "weniger farben",
+        "farben stimmen nicht",
+        "akzentfarbe fehlt",
+        "andere farben",
+        "farben weichen ab",
+        "nicht die richtige farbe",
+        "hex stimmt nicht"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/app",
+      "content": "Häufige Ursachen:\n- Regler unter „Bildbearbeitung“ verstellt: Die Farben werden aus dem bearbeiteten Bild gelesen. „Alles zurücksetzen“ stellt das Original her.\n- Kleine Akzentfarben fehlen: Der Extraktor wählt nach Fläche. Ziehen Sie einen Farbpunkt auf die Stelle oder erhöhen Sie „Anzahl Farben“.\n- Weniger Farben als eingestellt: Das Bild hat nicht genug unterschiedliche Farben, oder große Bereiche sind transparent (sie zählen nicht).\n- Farbe weicht vom Eindruck ab: Ein Farbpunkt nimmt genau ein Pixel auf, in Fotos sind Nachbarpixel oft heller oder dunkler. Vergrößern Sie das Bild (Zoom) und setzen Sie den Punkt mit Hilfe der Lupe.\n- Bildschirme zeigen Farben unterschiedlich; die HEX-Werte selbst sind exakt die Pixelwerte der Datei.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/lib/core/dominantColors.ts",
+          "lines": "36-164"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/stores/palette.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "dd360d4d06b6ca50c94e5483c63e2f6a590a57bc33aec756df70c8662761aa7a",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.fehler.fehler-farben.en",
+      "tool_id": "color-extractor",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "Colors look wrong or colors are missing",
+      "keywords": [
+        "wrong colors",
+        "color missing",
+        "fewer colors",
+        "colors do not match",
+        "accent color missing",
+        "different colors",
+        "colors differ",
+        "not the right color",
+        "hex is wrong"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/app?lang=en",
+      "content": "Common causes:\n- Sliders under “Image Editing” changed: the colors are read from the edited image. “Reset all” restores the original.\n- Small accent colors are missing: the extractor chooses by area. Drag a color point onto the spot or raise “Number of colors”.\n- Fewer colors than set: the image does not have enough distinct colors, or large areas are transparent (they do not count).\n- A color differs from the impression: a color point takes exactly one pixel, and in photos neighbouring pixels are often lighter or darker. Enlarge the image (zoom) and place the point with the help of the magnifier.\n- Screens display colors differently; the HEX values themselves are exactly the pixel values of the file.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/lib/core/dominantColors.ts",
+          "lines": "36-164"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/stores/palette.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "ddd51e781218cbf93b4e82334f4a94775f97f13e3b8af54da0625162842da6c7",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.fehler.fehler-paletten-speichern.de",
+      "tool_id": "color-extractor",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "„Meine Paletten“ ist nach dem Neuladen leer",
+      "keywords": [
+        "meine paletten leer",
+        "paletten weg",
+        "favoriten weg",
+        "nicht gespeichert",
+        "dieser browser erlaubt hier kein speichern",
+        "privater modus",
+        "inkognito",
+        "paletten verloren",
+        "anderes gerät"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/app",
+      "content": "Erscheint in „Meine Paletten“ der Hinweis „Dieser Browser erlaubt hier kein Speichern, die Liste geht beim Neuladen verloren.“, blockiert der Browser den Website-Speicher (häufig im privaten Modus oder bei streng eingestellten Datenschutzoptionen).\nAbhilfe: Die Seite in einem normalen Fenster öffnen oder Website-Daten für kodinitools.com erlauben. Wichtige Paletten zusätzlich herunterladen oder als Link teilen.\nAuch ohne Hinweis gilt: Die Liste liegt nur in diesem Browser auf diesem Gerät. In einem anderen Browser, auf einem anderen Gerät oder nach dem Löschen der Browserdaten ist sie leer.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/components/PaletteLibraryDialog.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/composables/usePaletteLibrary.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "d21e5ceba66439825f1e382933db201297b2d13f058023d2ce111adf51a9419e",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.fehler.fehler-paletten-speichern.en",
+      "tool_id": "color-extractor",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "“My palettes” is empty after reloading",
+      "keywords": [
+        "my palettes empty",
+        "palettes gone",
+        "favorites gone",
+        "not saved",
+        "browser does not allow saving",
+        "private mode",
+        "incognito",
+        "palettes lost",
+        "other device"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/app?lang=en",
+      "content": "If “My palettes” shows the notice “This browser does not allow saving here, so the list is lost when the page is reloaded.”, the browser blocks site storage (often in private mode or with strict privacy settings).\nFix: open the page in a normal window or allow site data for kodinitools.com. Also download important palettes or share them as a link.\nEven without the notice: the list lives only in this browser on this device. In another browser, on another device or after clearing browser data it is empty.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/components/PaletteLibraryDialog.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/composables/usePaletteLibrary.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "8863ea311d3abaa55a51546fcdd8d1913eb77c522b585d711d8493ad88a74ec8",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.fehler.meldungen.de",
+      "tool_id": "color-extractor",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "Was bedeuten die Meldungen im Color Extractor?",
+      "keywords": [
+        "meldung",
+        "meldungen",
+        "hinweis",
+        "benachrichtigung",
+        "download gestartet",
+        "palette kopiert",
+        "farbe kopiert",
+        "übersprungen",
+        "gemerkt",
+        "popup"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/app",
+      "content": "Kurze Meldungen erscheinen am Bildschirmrand und verschwinden von selbst (Fehler nach etwa 6 Sekunden):\n- „Farbe in Zwischenablage kopiert“, „Palette in Zwischenablage kopiert“, „Download gestartet“ (Extraktor).\n- „… in Zwischenablage kopiert“, „Palette in Zwischenablage kopiert“, „… gespeichert“, „Link zum Teilen in Zwischenablage kopiert“ (Generator).\n- „Palette übernommen, ihre Farben sind gesperrt“ bzw. „… die ersten 8 Farben sind gesperrt“ (Generator nach Übergabe oder Link).\n- „n Bilder hinzugefügt“, „n Dateien wurden übersprungen …“ (Galerie).\n- „Bild aus Zwischenablage geladen“, „Kein Bild in Zwischenablage gefunden“.\nFehlermeldungen erklären die Abschnitte zu Bild laden, Kopieren und „Meine Paletten“.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/views/AppPage.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/views/GalleryView.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/composables/useColorGenerator.ts"
+        }
+      ],
+      "approved": {
+        "hash": "b69fc54105a7ccce166dd937f3231f5f512628a10a27537f9988a51ca8732f3c",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.fehler.meldungen.en",
+      "tool_id": "color-extractor",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "What do the messages in the Color Extractor mean?",
+      "keywords": [
+        "message",
+        "messages",
+        "notice",
+        "notification",
+        "download started",
+        "palette copied",
+        "color copied",
+        "skipped",
+        "saved",
+        "popup"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/app?lang=en",
+      "content": "Short messages appear at the edge of the screen and disappear by themselves (errors after about 6 seconds):\n- “Color copied to clipboard”, “Palette copied to clipboard”, “Download started” (extractor).\n- “Copied … to clipboard”, “Palette copied to clipboard”, “Saved …”, “Share link copied to clipboard” (generator).\n- “Palette loaded, its colors are locked” or “… the first 8 colors are locked” (generator after a handover or link).\n- “n images added”, “n files were skipped …” (gallery).\n- “Image loaded from clipboard”, “No image found in clipboard”.\nError messages are explained in the sections on loading images, copying and “My palettes”.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/views/AppPage.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/views/GalleryView.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/composables/useColorGenerator.ts"
+        }
+      ],
+      "approved": {
+        "hash": "d295eb44b8c6070a07eaa088913d851a690398f59a36a5be44cb8cc534870a28",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.anleitung.marken-palette.de",
+      "tool_id": "color-extractor",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "freigegeben",
+      "title": "Anleitung: Aus einem Foto eine fertige Website-Palette machen",
+      "keywords": [
+        "anleitung",
+        "schritt für schritt",
+        "website farben",
+        "webdesign",
+        "css variablen aus foto",
+        "markenfarben",
+        "moodboard",
+        "farbschema aus bild",
+        "beispiel"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/app",
+      "content": "So wird aus einem Foto ein Farbschema für Ihre Website:\n1. Extraktor öffnen, Foto laden, „Anzahl Farben“ auf 5 bis 6 stellen.\n2. Fehlt ein Akzent, einen Farbpunkt auf die Stelle ziehen (bei Bedarf mit Zoom und Lupe).\n3. „Kontrast prüfen“: Welche Paare taugen für Text auf Hintergrund? „Farbsehschwäche simulieren“: Bleiben die Farben unterscheidbar?\n4. „Im Generator bearbeiten“: Die Farben kommen gesperrt an. Bei Bedarf eine Farbe entsperren und mit „Generieren“ eine passende ersetzen, oder mit den Reglern unter „Anpassungen“ anpassen.\n5. „Exportieren als“ CSS-Variablen oder Tailwind wählen und „Herunterladen“; zum Abstimmen mit anderen „Link zum Teilen kopieren“.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/views/AppPage.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/composables/useColorGenerator.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "24f8e8d523d84227776d9481ec1e40727318b83ebf9dc0ac1ef1d420de0f4a7f",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "color-extractor.anleitung.marken-palette.en",
+      "tool_id": "color-extractor",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "freigegeben",
+      "title": "Guide: turn a photo into a ready-made website palette",
+      "keywords": [
+        "guide",
+        "step by step",
+        "website colors",
+        "web design",
+        "css variables from photo",
+        "brand colors",
+        "moodboard",
+        "color scheme from image",
+        "example"
+      ],
+      "public_url": "https://kodinitools.com/kodini-color-extractor/app?lang=en",
+      "content": "This is how a photo becomes a color scheme for your website:\n1. Open the extractor, load the photo, set “Number of colors” to 5 or 6.\n2. If an accent is missing, drag a color point onto the spot (with zoom and the magnifier if needed).\n3. “Check contrast”: which pairs work for text on background? “Simulate color blindness”: do the colors stay distinguishable?\n4. “Edit in generator”: the colors arrive locked. If needed, unlock a color and replace it with “Generate”, or tune it with the sliders under “Adjustments”.\n5. Choose CSS variables or Tailwind at “Export as” and click “Download”; to agree on it with others, use “Copy share link”.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/views/AppPage.vue"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/composables/useColorGenerator.ts"
+        },
+        {
+          "repo": "Kodini-Color-Extractor",
+          "commit": "6ef206ddbd",
+          "path": "src/i18n/translations.ts"
+        }
+      ],
+      "approved": {
+        "hash": "16c29f86da0f92f640bff8822f7e7e0a1b3c4daeacf8c44e8d8d63f450c14336",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    }
+  ]
+}
