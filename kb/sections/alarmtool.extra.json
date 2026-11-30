@@ -1,0 +1,3958 @@
+{
+  "tool_id": "alarmtool",
+  "sections": [
+    {
+      "id": "alarmtool.bedienung.oberflaeche.de",
+      "tool_id": "alarmtool",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Aufbau des Alarmtools",
+      "keywords": [
+        "aufbau",
+        "oberfläche",
+        "wo finde ich",
+        "tabs",
+        "reiter",
+        "bereiche",
+        "app öffnen",
+        "alarmton erstellen",
+        "modernes alarm-tool",
+        "übersicht",
+        "menü",
+        "aufgebaut",
+        "aufbau der app"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/app/",
+      "content": "Auf der Startseite des Alarmtools öffnet „Alarmton erstellen“ die Anwendung „Modernes Alarm-Tool“. Oben stehen die Reiter:\n- „Start“ führt zurück zur Startseite des Alarmtools (ein laufender Alarm wird dabei gestoppt).\n- „Filter“ (ist beim Öffnen aktiv): globaler Klangfilter und die „Speicheroptionen“.\n- „Oszillatoren“: „Live-Vorschau“, die Liste der 12 Oszillatoren mit „Rückgängig“/„Wiederholen“ und der Editor des gewählten Oszillators.\n- „Aufnahme“: den Alarm als Audiodatei aufnehmen und herunterladen.\n- „Presets“: 14 fertige Alarmtöne.\n- „FAQ“: häufige Fragen; „Blog“ öffnet einen Anleitungsartikel in einem neuen Tab.\nUnten ist immer die Player-Leiste „Media Player“ mit Abspielen, Pause, Stoppen, Loop und Lautstärke sichtbar, egal welcher Reiter offen ist.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/views/AppPage.vue",
+          "lines": "1-92, 128-145"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/router/index.ts",
+          "lines": "15-29"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/landing/LandingHero.vue"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "alarmtool.bedienung.oberflaeche.en",
+      "tool_id": "alarmtool",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Layout of the Alarm Tool",
+      "keywords": [
+        "layout",
+        "interface",
+        "where do i find",
+        "tabs",
+        "areas",
+        "open app",
+        "create alarm sound",
+        "modern alarm tool",
+        "overview",
+        "menu",
+        "laid out",
+        "structure",
+        "parts of the app"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/app/?lang=en",
+      "content": "On the Alarm Tool start page, “Create alarm sound” opens the app “Modern Alarm Tool”. The tabs are at the top:\n- “Home” takes you back to the Alarm Tool start page (a running alarm is stopped).\n- “Filter” (active when the app opens): global sound filter and the “Save options”.\n- “Oscillators”: “Live preview”, the list of the 12 oscillators with “Undo”/“Redo” and the editor of the selected oscillator.\n- “Recording”: record the alarm as an audio file and download it.\n- “Presets”: 14 ready-made alarm sounds.\n- “FAQ”: frequently asked questions; “Blog” opens a guide article in a new tab.\nAt the bottom the player bar “Media Player” with play, pause, stop, loop and volume is always visible, whichever tab is open.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/views/AppPage.vue",
+          "lines": "1-92, 128-145"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/router/index.ts",
+          "lines": "15-29"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/landing/LandingHero.vue"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "alarmtool.bedienung.erster-ton.de",
+      "tool_id": "alarmtool",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Ersten Ton im Alarmtool abspielen",
+      "keywords": [
+        "erster ton",
+        "anfangen",
+        "loslegen",
+        "abspielen",
+        "ton hören",
+        "alarm starten",
+        "play",
+        "standard",
+        "grundeinstellung",
+        "wie fange ich an"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/app/",
+      "content": "Ein Klick auf den Abspielen-Knopf (▶) in der Player-Leiste unten startet den Alarm sofort; alternativ drücken Sie die Leertaste. Es gibt keinen eigenen Knopf „Alarm starten“.\nBeim ersten Öffnen sind die Oszillatoren 1 bis 3 eingeschaltet, jeweils mit Sinus, 440 Hz, Lautstärke 0,5 und dem Muster 1500,300 (1,5 Sekunden an, 0,3 Sekunden aus). Der Alarm läuft, bis Sie „Stoppen“ (Esc) klicken.\nSchneller zu einem typischen Alarmton kommen Sie über den Reiter „Presets“: „Abspielen“ bei einem Preset startet es direkt.\nHinweis: Senken Sie die Lautstärke vor dem ersten Abspielen, besonders mit Kopfhörern. Die Lautstärke regeln Sie in der Player-Leiste (Standard 80 %).",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/lib/oscillatorDefaults.ts",
+          "lines": "5-41"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/composables/usePlayer.ts",
+          "lines": "37-78"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/PlayerControl.vue"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "alarmtool.bedienung.erster-ton.en",
+      "tool_id": "alarmtool",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Play the first sound in the Alarm Tool",
+      "keywords": [
+        "first sound",
+        "get started",
+        "begin",
+        "play",
+        "hear sound",
+        "start alarm",
+        "default",
+        "default settings",
+        "how do i start"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/app/?lang=en",
+      "content": "Clicking the play button (▶) in the player bar at the bottom starts the alarm right away; you can also press the space bar. There is no separate “Start Alarm” button.\nWhen you first open the app, oscillators 1 to 3 are switched on, each with sine, 440 Hz, volume 0.5 and the pattern 1500,300 (1.5 seconds on, 0.3 seconds off). The alarm runs until you click “Stop” (Esc).\nFor a typical alarm sound more quickly, use the “Presets” tab: “Play” on a preset starts it directly.\nNote: lower the volume before playing for the first time, especially with headphones. You set the volume in the player bar (default 80%).",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/lib/oscillatorDefaults.ts",
+          "lines": "5-41"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/composables/usePlayer.ts",
+          "lines": "37-78"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/PlayerControl.vue"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "alarmtool.bedienung.player.de",
+      "tool_id": "alarmtool",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Die Player-Leiste „Media Player“",
+      "keywords": [
+        "player",
+        "media player",
+        "player-leiste",
+        "abspielen",
+        "pause",
+        "pausieren",
+        "fortsetzen",
+        "stoppen",
+        "stopp",
+        "lautstärke",
+        "stumm",
+        "status",
+        "zeit",
+        "fortschritt",
+        "benutzerdefiniert"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/app/",
+      "content": "Die Player-Leiste unten steuert die Wiedergabe für alle Reiter:\n- Abspielen (▶, Leertaste) startet den Alarm, nach einer Pause setzt er ihn fort.\n- Pause (Leertaste) hält ihn an, Stoppen (■, Esc) beendet ihn.\n- Die Statusanzeige zeigt „Bereit“, „Läuft“ oder „Pausiert“, daneben den Namen des Presets oder „Benutzerdefiniert“ für einen eigenen Klang und die Laufzeit.\n- Der Balken darunter füllt sich alle 30 Sekunden neu; er zeigt nur, dass der Alarm läuft, kein Ende.\n- Lautstärke: Regler von 0 bis 100 % (Standard 80 %); das Lautsprechersymbol (M) schaltet stumm und wieder laut.\n- Loop (L): siehe Abschnitt „Was macht Loop?“.\nDer Alarm spielt ohne Zeitbegrenzung weiter, bis Sie ihn stoppen. Die Player-Lautstärke wirkt auch auf Aufnahmen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/PlayerControl.vue"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/composables/usePlayer.ts",
+          "lines": "37-214"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/stores/playerStore.ts",
+          "lines": "4-13"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "alarmtool.bedienung.player.en",
+      "tool_id": "alarmtool",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "The “Media Player” bar",
+      "keywords": [
+        "player",
+        "media player",
+        "player bar",
+        "play",
+        "pause",
+        "resume",
+        "stop",
+        "volume",
+        "mute",
+        "status",
+        "time",
+        "progress",
+        "custom"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/app/?lang=en",
+      "content": "The player bar at the bottom controls playback for all tabs:\n- Play (▶, space bar) starts the alarm and resumes it after a pause.\n- Pause (space bar) holds it, Stop (■, Esc) ends it.\n- The status shows “Ready”, “Playing” or “Paused”, next to it the preset name or “Custom” for your own sound, and the running time.\n- The bar below refills every 30 seconds; it only shows that the alarm is running, not an end.\n- Volume: slider from 0 to 100% (default 80%); the speaker icon (M) mutes and unmutes.\n- Loop (L): see the section “What does Loop do?”.\nThe alarm keeps playing without a time limit until you stop it. The player volume also affects recordings.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/PlayerControl.vue"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/composables/usePlayer.ts",
+          "lines": "37-214"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/stores/playerStore.ts",
+          "lines": "4-13"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "alarmtool.bedienung.tastenkuerzel.de",
+      "tool_id": "alarmtool",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Tastenkürzel im Alarmtool",
+      "keywords": [
+        "tastenkürzel",
+        "tastatur",
+        "shortcut",
+        "leertaste",
+        "esc",
+        "taste m",
+        "taste l",
+        "strg+z",
+        "strg+y",
+        "hotkey"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/app/",
+      "content": "Das Alarmtool kennt diese Tastenkürzel:\n- Leertaste: Alarm abspielen, pausieren oder fortsetzen\n- Esc: Alarm stoppen\n- M: stumm schalten bzw. Ton wieder einschalten\n- L: Loop ein- oder ausschalten\n- Strg+Z (Mac: ⌘+Z): Klangänderung rückgängig machen\n- Strg+Y oder Strg+Shift+Z (Mac: ⌘): Wiederholen\nDie Kürzel wirken in allen Reitern, aber nicht, solange ein Eingabefeld, ein Regler oder eine Auswahlliste den Fokus hat. Klicken Sie dann kurz auf eine freie Stelle der Seite.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/composables/usePlayer.ts",
+          "lines": "216-245"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/oscillator/HistoryControls.vue",
+          "lines": "84-100"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "alarmtool.bedienung.tastenkuerzel.en",
+      "tool_id": "alarmtool",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Keyboard shortcuts in the Alarm Tool",
+      "keywords": [
+        "keyboard shortcuts",
+        "keyboard",
+        "shortcut",
+        "space bar",
+        "spacebar",
+        "esc",
+        "key m",
+        "key l",
+        "ctrl+z",
+        "ctrl+y",
+        "hotkey"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/app/?lang=en",
+      "content": "The Alarm Tool has these keyboard shortcuts:\n- Space bar: play, pause or resume the alarm\n- Esc: stop the alarm\n- M: mute or unmute\n- L: turn loop on or off\n- Ctrl+Z (Mac: ⌘+Z): undo a sound change\n- Ctrl+Y or Ctrl+Shift+Z (Mac: ⌘): redo\nThe shortcuts work in all tabs, but not while an input field, a slider or a drop-down list has the focus. In that case click an empty spot on the page first.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/composables/usePlayer.ts",
+          "lines": "216-245"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/oscillator/HistoryControls.vue",
+          "lines": "84-100"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "alarmtool.bedienung.loop.de",
+      "tool_id": "alarmtool",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Was macht Loop im Alarmtool?",
+      "keywords": [
+        "loop",
+        "schleife",
+        "wiederholen",
+        "endlos",
+        "dauerschleife",
+        "taste l",
+        "5 minuten",
+        "zyklus",
+        "wiederholung"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/app/",
+      "content": "Der Alarm wiederholt sein Muster immer, bis Sie ihn stoppen, auch ohne Loop. Am Klang ändert der Loop-Knopf (Pfeilsymbol, Taste L) derzeit nichts.\nMit Loop springt nur die Zeitanzeige der Player-Leiste nach 5 Minuten wieder auf 00:00 („Loop-Modus aktiviert (5 Min. Zyklus)“); ohne Loop zählt sie weiter. Der Alarm endet in beiden Fällen nicht von selbst.\nEine Datei mit fester Länge erhalten Sie über den Reiter „Aufnahme“ (30 Sekunden bis 5 Minuten).",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/composables/usePlayer.ts",
+          "lines": "9-11, 177-191, 211-214"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/PlayerControl.vue",
+          "lines": "58-68"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "alarmtool.bedienung.loop.en",
+      "tool_id": "alarmtool",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "What does Loop do in the Alarm Tool?",
+      "keywords": [
+        "loop",
+        "repeat",
+        "endless",
+        "continuous",
+        "key l",
+        "5 minutes",
+        "cycle",
+        "repetition",
+        "run endlessly",
+        "endlessly",
+        "keep running"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/app/?lang=en",
+      "content": "The alarm always repeats its pattern until you stop it, even without loop. The loop button (arrow icon, key L) currently does not change the sound.\nWith loop on, only the time display of the player bar jumps back to 00:00 after 5 minutes (“Loop mode enabled (5 min cycle)”); without loop it keeps counting. In both cases the alarm does not end by itself.\nFor a file with a fixed length, use the “Recording” tab (30 seconds to 5 minutes).",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/composables/usePlayer.ts",
+          "lines": "9-11, 177-191, 211-214"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/PlayerControl.vue",
+          "lines": "58-68"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "alarmtool.bedienung.presets-liste.de",
+      "tool_id": "alarmtool",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Welche Alarm-Presets gibt es?",
+      "keywords": [
+        "presets",
+        "voreinstellungen",
+        "vorlagen",
+        "fertige alarmtöne",
+        "sirene",
+        "notfallsirene",
+        "weckalarm",
+        "herzmonitor",
+        "luftschutzsirene",
+        "klaxon",
+        "roter alarm",
+        "tornado",
+        "evakuierung",
+        "einbruchalarm",
+        "nebelhorn",
+        "feueralarm"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/app/",
+      "content": "Der Reiter „Presets“ enthält 14 fertige Alarmtöne:\n- Klassische Notfallsirene: Zwei-Ton-Sirene 660/880 Hz\n- Industrielles Warnsignal: tiefer Warnton\n- Sanfter Weckalarm: C-Dur-Akkord mit langen Ein- und Ausblendzeiten, z. B. als Wecker oder Meditationstimer\n- Herzmonitor-Alarm: kurze Doppelpulse wie ein Klinikmonitor\n- Sci-Fi Stereo-Sweep: 9 Oszillatoren mit vollem Stereopanorama\n- Luftschutzsirene: auf- und abschwellende Heulsirene\n- Alarm-Klaxon: harter Hupton wie ein U-Boot-Tauchalarm\n- Panik-Alarm: hohes, schnelles Kreischen\n- Roter Alarm: Gefechtsalarm mit Tritonus\n- Systemfehler: chaotisches Glitch-Stottern\n- Tornado-Sirene: Heulsirene mit tiefem Grollen\n- Evakuierungsalarm: Dreifachstöße im T3-Feueralarm-Rhythmus\n- Einbruchalarm: schnelles, schrilles Zweiton-Kreischen\n- Nebelhorn: tiefes Orgel-Horn mit pulsierendem Signalton\nDie Schlagwörter auf jeder Karte nennen Wellenformen und Filter des Presets.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/data/presets.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/PresetsSection.vue"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "alarmtool.bedienung.presets-liste.en",
+      "tool_id": "alarmtool",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Which alarm presets are there?",
+      "keywords": [
+        "presets",
+        "templates",
+        "ready-made alarm sounds",
+        "siren",
+        "emergency siren",
+        "wake-up alarm",
+        "heart monitor",
+        "air raid siren",
+        "klaxon",
+        "red alert",
+        "tornado",
+        "evacuation",
+        "intruder alarm",
+        "foghorn",
+        "fire alarm"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/app/?lang=en",
+      "content": "The “Presets” tab contains 14 ready-made alarm sounds:\n- Classic Emergency Siren: two-tone siren 660/880 Hz\n- Industrial Warning Signal: low warning tone\n- Gentle Wake-Up Alarm: C major chord with long fade-in and fade-out, e.g. as an alarm clock or meditation timer\n- Heart Monitor Alarm: short double pulses like a hospital monitor\n- Sci-Fi Stereo Sweep: 9 oscillators with full stereo panorama\n- Air Raid Siren: rising and falling wailing siren\n- Alarm Klaxon: harsh horn like a submarine dive alarm\n- Panic Alarm: high, fast screeching\n- Red Alert: battle-stations alarm with a tritone\n- System Malfunction: chaotic glitch stutter\n- Tornado Siren: wailing siren with deep rumble\n- Evacuation Alarm: triple bursts in the T3 fire-alarm rhythm\n- Intruder Alarm: fast, shrill two-tone screech\n- Foghorn: deep organ horn with pulsing signal tone\nThe tags on each card name the waveforms and filter of the preset.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/data/presets.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/PresetsSection.vue"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "alarmtool.bedienung.presets-bedienung.de",
+      "tool_id": "alarmtool",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Preset abspielen, bearbeiten oder aufnehmen",
+      "keywords": [
+        "preset abspielen",
+        "preset bearbeiten",
+        "preset aufnehmen",
+        "preset laden",
+        "preset anpassen",
+        "aktives preset",
+        "preset wechseln",
+        "abspielen",
+        "bearbeiten",
+        "aufnehmen"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/app/",
+      "content": "Jede Preset-Karte hat drei Schaltflächen:\n- „Abspielen“ lädt das Preset in die Oszillatoren und den Filter und startet es in der Player-Leiste. Läuft schon ein Alarm, wechselt der Klang sofort.\n- „Bearbeiten“ lädt das Preset und öffnet den Reiter „Oszillatoren“, wo Sie es anpassen. Läuft gerade ein Alarm, wird das neue Preset gleich abgespielt, sonst bleibt es still.\n- „Aufnehmen“ spielt das Preset ab und öffnet den Reiter „Aufnahme“; dort wählen Sie Dauer und Format und klicken „Aufnahme starten“.\nÜber der Liste erscheint dann „Aktives Preset: …“ mit „Zurücksetzen“. Das Laden eines Presets ersetzt Ihren bisherigen Klang; mit „Rückgängig“ (Strg+Z) holen Sie ihn zurück.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/PresetsSection.vue",
+          "lines": "1-150"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/views/AppPage.vue",
+          "lines": "131-136"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "alarmtool.bedienung.presets-bedienung.en",
+      "tool_id": "alarmtool",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Play, edit or record a preset",
+      "keywords": [
+        "play preset",
+        "edit preset",
+        "record preset",
+        "load preset",
+        "adjust preset",
+        "active preset",
+        "switch preset",
+        "play",
+        "edit",
+        "record"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/app/?lang=en",
+      "content": "Each preset card has three buttons:\n- “Play” loads the preset into the oscillators and the filter and starts it in the player bar. If an alarm is already playing, the sound switches immediately.\n- “Edit” loads the preset and opens the “Oscillators” tab, where you adjust it. If an alarm is playing, the new preset plays right away; otherwise it stays silent.\n- “Record” plays the preset and opens the “Recording” tab; there you choose duration and format and click “Start Recording”.\nAbove the list “Active Preset: …” then appears with “Reset”. Loading a preset replaces your previous sound; “Undo” (Ctrl+Z) brings it back.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/PresetsSection.vue",
+          "lines": "1-150"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/views/AppPage.vue",
+          "lines": "131-136"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "alarmtool.bedienung.preset-zuruecksetzen.de",
+      "tool_id": "alarmtool",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Preset entfernen und auf Grundeinstellungen zurücksetzen",
+      "keywords": [
+        "zurücksetzen",
+        "grundeinstellungen",
+        "reset",
+        "preset entfernen",
+        "neu anfangen",
+        "standardwerte",
+        "alles zurücksetzen",
+        "werkseinstellungen"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/app/",
+      "content": "Nach dem Laden eines Presets steht über der Preset-Liste „Aktives Preset: …“ mit der Schaltfläche „Zurücksetzen“. Sie stoppt einen laufenden Alarm und setzt alles auf die Grundeinstellungen: Filter „Kein Filter“, Oszillatoren 1 bis 3 eingeschaltet, alle 12 mit Sinus, 440 Hz, Lautstärke 0,5, Pan 0, Attack 20 ms, Decay 50 ms, Sustain 0,8, Release 80 ms und Muster 1500,300.\nDie Meldung lautet „Preset entfernt. Oszillatoren auf Grundeinstellungen zurückgesetzt.“ Mit „Rückgängig“ (Strg+Z) holen Sie den vorherigen Klang zurück.\nDie Schaltfläche erscheint nur, nachdem Sie in dieser Sitzung ein Preset geladen haben. Ohne Preset setzen Sie die Werte einzeln zurück oder laden die Seite neu (nicht gespeicherte Änderungen gehen dabei verloren).",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/PresetsSection.vue",
+          "lines": "6-17, 152-174"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/lib/oscillatorDefaults.ts",
+          "lines": "5-47"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "alarmtool.bedienung.preset-zuruecksetzen.en",
+      "tool_id": "alarmtool",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Remove a preset and reset to defaults",
+      "keywords": [
+        "reset",
+        "defaults",
+        "remove preset",
+        "start over",
+        "default values",
+        "reset everything",
+        "factory settings"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/app/?lang=en",
+      "content": "After you load a preset, “Active Preset: …” with the “Reset” button appears above the preset list. It stops a running alarm and resets everything to the defaults: filter “No Filter”, oscillators 1 to 3 switched on, all 12 with sine, 440 Hz, volume 0.5, pan 0, attack 20 ms, decay 50 ms, sustain 0.8, release 80 ms and pattern 1500,300.\nThe message reads “Preset removed. Oscillators reset to defaults.” “Undo” (Ctrl+Z) brings back the previous sound.\nThe button only appears after you have loaded a preset in this session. Without a preset, reset the values one by one or reload the page (unsaved changes are lost).",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/PresetsSection.vue",
+          "lines": "6-17, 152-174"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/lib/oscillatorDefaults.ts",
+          "lines": "5-47"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "alarmtool.faq.eigene-presets.de",
+      "tool_id": "alarmtool",
+      "lang": "de",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Kann ich eigene Presets anlegen?",
+      "keywords": [
+        "eigenes preset",
+        "eigene presets",
+        "preset speichern",
+        "als preset sichern",
+        "mehrere klänge speichern",
+        "favoriten",
+        "sammlung",
+        "eigene alarmtöne speichern"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/app/",
+      "content": "Nein, die Preset-Liste enthält nur die 14 fest eingebauten Alarmtöne; eigene Einträge lassen sich dort nicht hinzufügen.\nIhren eigenen Klang sichern Sie unter „Speicheroptionen“ (im Reiter „Filter“ oder in der Seitenleiste des Reiters „Oszillatoren“):\n- „Speichern“ legt genau einen Klang im Browser ab; erneutes Speichern überschreibt ihn.\n- „Exportieren“ lädt den Klang als Datei alarmToolSettings.json herunter. So können Sie beliebig viele Klänge als Dateien aufbewahren (am besten umbenennen) und mit „Importieren“ wieder laden.\nAls Audiodatei speichern Sie den Klang im Reiter „Aufnahme“.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/SettingsPanel.vue",
+          "lines": "60-175"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/data/presets.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "alarmtool.faq.eigene-presets.en",
+      "tool_id": "alarmtool",
+      "lang": "en",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Can I create my own presets?",
+      "keywords": [
+        "own preset",
+        "custom presets",
+        "save preset",
+        "save as preset",
+        "save several sounds",
+        "favorites",
+        "collection",
+        "save my own alarm sounds"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/app/?lang=en",
+      "content": "No, the preset list only contains the 14 built-in alarm sounds; you cannot add your own entries there.\nYou keep your own sound under “Save options” (in the “Filter” tab or in the sidebar of the “Oscillators” tab):\n- “Save” stores exactly one sound in the browser; saving again overwrites it.\n- “Export” downloads the sound as the file alarmToolSettings.json. This way you can keep as many sounds as you like as files (best renamed) and load them again with “Import”.\nTo save the sound as an audio file, use the “Recording” tab.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/SettingsPanel.vue",
+          "lines": "60-175"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/data/presets.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "alarmtool.bedienung.oszillatoren.de",
+      "tool_id": "alarmtool",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Oszillatoren auswählen, ein- und ausschalten",
+      "keywords": [
+        "oszillator",
+        "oszillatoren",
+        "auswahl",
+        "einschalten",
+        "ausschalten",
+        "aktivieren",
+        "deaktivieren",
+        "12 oszillatoren",
+        "aktiv",
+        "stimme",
+        "mehrere töne",
+        "klangquelle"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/app/",
+      "content": "Im Reiter „Oszillatoren“ listet die Seitenleiste unter „Auswahl“ alle 12 Oszillatoren mit Wellenform-Kürzel und Frequenz; ausgeschaltete zeigen „Deaktiviert“. Oben steht, wie viele aktiv sind, z. B. „3/12 aktiv“.\n- Ein Klick auf eine Zeile öffnet den Oszillator rechts im Editor.\n- Der runde Schalter links in der Zeile oder der Schalter oben im Editor schaltet ihn ein oder aus („Oszillator aktivieren“/„Oszillator deaktivieren“).\nAlle eingeschalteten Oszillatoren klingen gleichzeitig; jeder hat eigene Wellenform, Frequenz, Lautstärke, Pan, Hüllkurve und Muster. Ein- und Ausschalten wirkt auch während der Wiedergabe sofort. Die Einstellungen eines ausgeschalteten Oszillators sind gesperrt, bleiben aber erhalten.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/OscillatorGrid.vue"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/oscillator/OscillatorListRow.vue"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/composables/useOscillators.ts",
+          "lines": "30-48"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "alarmtool.bedienung.oszillatoren.en",
+      "tool_id": "alarmtool",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Select oscillators and switch them on or off",
+      "keywords": [
+        "oscillator",
+        "oscillators",
+        "selection",
+        "switch on",
+        "switch off",
+        "enable",
+        "disable",
+        "12 oscillators",
+        "active",
+        "voice",
+        "several tones",
+        "sound source"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/app/?lang=en",
+      "content": "In the “Oscillators” tab the sidebar lists all 12 oscillators under “Selection” with waveform abbreviation and frequency; switched-off ones show “Disabled”. At the top you see how many are active, e.g. “3/12 active”.\n- Clicking a row opens the oscillator in the editor on the right.\n- The round switch on the left of the row or the switch at the top of the editor turns it on or off (“Enable oscillator”/“Disable oscillator”).\nAll switched-on oscillators sound at the same time; each has its own waveform, frequency, volume, pan, envelope and pattern. Switching on and off also takes effect immediately during playback. The settings of a switched-off oscillator are locked but kept.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/OscillatorGrid.vue"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/oscillator/OscillatorListRow.vue"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/composables/useOscillators.ts",
+          "lines": "30-48"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "alarmtool.bedienung.wellenformen.de",
+      "tool_id": "alarmtool",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Wellenformen im Alarmtool",
+      "keywords": [
+        "wellenform",
+        "wellenformen",
+        "sinus",
+        "rechteck",
+        "sägezahn",
+        "dreieck",
+        "puls",
+        "orgel",
+        "klangfarbe",
+        "welche wellenform"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/app/",
+      "content": "Unter „Wellenform“ im Editor wählen Sie eine von sechs Formen:\n- Sinus: rein und weich, z. B. für einen sanften Wecker\n- Rechteck: hohl und kräftig, klassischer Piepton\n- Sägezahn: scharf und obertonreich, setzt sich auch bei Lärm durch\n- Dreieck: weich mit leichtem Biss\n- Puls: Rechteck mit 25 % Tastverhältnis, schärfer und nasaler\n- Orgel: Grundton plus 2., 3., 4., 6. und 8. Oberton, voll und rund\nDie Wellenform wechselt auch während der Wiedergabe sofort. Rechteck, Sägezahn und Puls wirken bei gleicher Lautstärke deutlich lauter als Sinus.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/lib/waveforms.js",
+          "lines": "1-60"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/OscillatorItem.vue",
+          "lines": "36-64"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "alarmtool.bedienung.wellenformen.en",
+      "tool_id": "alarmtool",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Waveforms in the Alarm Tool",
+      "keywords": [
+        "waveform",
+        "waveforms",
+        "sine",
+        "square",
+        "sawtooth",
+        "triangle",
+        "pulse",
+        "organ",
+        "timbre",
+        "which waveform"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/app/?lang=en",
+      "content": "Under “Waveform” in the editor you choose one of six shapes:\n- Sine: pure and soft, e.g. for a gentle wake-up sound\n- Square: hollow and strong, the classic beep\n- Sawtooth: sharp and rich in overtones, cuts through noise\n- Triangle: soft with a slight bite\n- Pulse: square with a 25% duty cycle, sharper and more nasal\n- Organ: fundamental plus the 2nd, 3rd, 4th, 6th and 8th harmonic, full and round\nThe waveform also changes immediately during playback. Square, sawtooth and pulse sound noticeably louder than sine at the same volume.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/lib/waveforms.js",
+          "lines": "1-60"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/OscillatorItem.vue",
+          "lines": "36-64"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "alarmtool.bedienung.grundparameter.de",
+      "tool_id": "alarmtool",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Frequenz, Lautstärke und Pan eines Oszillators",
+      "keywords": [
+        "frequenz",
+        "tonhöhe",
+        "hz",
+        "hertz",
+        "lautstärke oszillator",
+        "pan",
+        "panorama",
+        "stereo",
+        "links",
+        "rechts",
+        "grundparameter",
+        "höher",
+        "tiefer"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/app/",
+      "content": "Unter „Grundparameter“ stellen Sie jeden Oszillator mit Regler oder Zahlenfeld ein:\n- „Frequenz (Hz)“: Tonhöhe von 50 bis 2000 Hz (Standard 440 Hz). Töne um 800 bis 1000 Hz sind gut hörbar.\n- „Lautstärke“: 0 bis 1 (Standard 0,5); bezieht sich auf diesen Oszillator, die Gesamtlautstärke regelt die Player-Leiste.\n- „Pan“: Stereoposition von -1 (links) über 0 (Mitte) bis 1 (rechts).\nFrequenz und Pan ändern sich während der Wiedergabe sofort, die Lautstärke ab dem nächsten Einsetzen des Tons im Muster.\nBei mehreren lauten Oszillatoren addieren sich die Pegel; klingt der Alarm verzerrt, senken Sie die Lautstärke einzelner Oszillatoren.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/OscillatorItem.vue",
+          "lines": "66-104"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/ui/SliderField.vue",
+          "lines": "1-32"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/composables/useOscillators.ts",
+          "lines": "56-72"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/composables/useOscillatorPattern.ts",
+          "lines": "20-50"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "alarmtool.bedienung.grundparameter.en",
+      "tool_id": "alarmtool",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Frequency, volume and pan of an oscillator",
+      "keywords": [
+        "frequency",
+        "pitch",
+        "hz",
+        "hertz",
+        "oscillator volume",
+        "pan",
+        "panorama",
+        "stereo",
+        "left",
+        "right",
+        "base parameters",
+        "higher",
+        "lower"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/app/?lang=en",
+      "content": "Under “Base parameters” you set each oscillator with a slider or number field:\n- “Frequency (Hz)”: pitch from 50 to 2000 Hz (default 440 Hz). Tones around 800 to 1000 Hz are easy to hear.\n- “Volume”: 0 to 1 (default 0.5); applies to this oscillator, the overall volume is set in the player bar.\n- “Pan”: stereo position from -1 (left) through 0 (centre) to 1 (right).\nFrequency and pan change immediately during playback, volume from the next time the tone starts in the pattern.\nWith several loud oscillators the levels add up; if the alarm sounds distorted, lower the volume of individual oscillators.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/OscillatorItem.vue",
+          "lines": "66-104"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/ui/SliderField.vue",
+          "lines": "1-32"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/composables/useOscillators.ts",
+          "lines": "56-72"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/composables/useOscillatorPattern.ts",
+          "lines": "20-50"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "alarmtool.bedienung.huellkurve.de",
+      "tool_id": "alarmtool",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Hüllkurve (Attack, Decay, Sustain, Release) einstellen",
+      "keywords": [
+        "hüllkurve",
+        "adsr",
+        "attack",
+        "decay",
+        "sustain",
+        "release",
+        "einblenden",
+        "ausblenden",
+        "weicher einsatz",
+        "ausklingen",
+        "hüllkurve & muster"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/app/",
+      "content": "Klicken Sie im Editor auf „Hüllkurve & Muster“, um den Bereich aufzuklappen. Die Hüllkurve formt jeden Ton des Musters:\n- „Attack (ms)“: Zeit bis zur vollen Lautstärke, 0 bis 2000 ms (Standard 20)\n- „Decay (ms)“: Zeit bis zum Haltepegel, 0 bis 2000 ms (Standard 50)\n- „Sustain“: Haltepegel als Anteil der Lautstärke, 0 bis 1 (Standard 0,8)\n- „Release (ms)“: Ausklingzeit nach dem Abschalten, 0 bis 2000 ms (Standard 80)\nKurzer Attack und Release ergeben harte Pieptöne, lange Werte weiche An- und Abschwellungen. Ein Wert von 0 bei Attack oder Release wird derzeit wie 20 bzw. 80 ms behandelt. Änderungen wirken ab dem nächsten Ton.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/OscillatorItem.vue",
+          "lines": "106-159"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/composables/useOscillatorPattern.ts",
+          "lines": "20-50"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/lib/oscillatorDefaults.ts",
+          "lines": "31-41"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "alarmtool.bedienung.huellkurve.en",
+      "tool_id": "alarmtool",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Set the envelope (attack, decay, sustain, release)",
+      "keywords": [
+        "envelope",
+        "adsr",
+        "attack",
+        "decay",
+        "sustain",
+        "release",
+        "fade in",
+        "fade out",
+        "soft start",
+        "ring out",
+        "envelope & pattern"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/app/?lang=en",
+      "content": "In the editor click “Envelope & Pattern” to expand the area. The envelope shapes every tone of the pattern:\n- “Attack (ms)”: time to full volume, 0 to 2000 ms (default 20)\n- “Decay (ms)”: time to the hold level, 0 to 2000 ms (default 50)\n- “Sustain”: hold level as a share of the volume, 0 to 1 (default 0.8)\n- “Release (ms)”: fade-out time after switching off, 0 to 2000 ms (default 80)\nShort attack and release give hard beeps, long values give soft swelling and fading. A value of 0 for attack or release is currently treated as 20 or 80 ms. Changes take effect from the next tone.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/OscillatorItem.vue",
+          "lines": "106-159"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/composables/useOscillatorPattern.ts",
+          "lines": "20-50"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/lib/oscillatorDefaults.ts",
+          "lines": "31-41"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "alarmtool.bedienung.muster.de",
+      "tool_id": "alarmtool",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Rhythmus mit dem Muster (Pattern) festlegen",
+      "keywords": [
+        "muster",
+        "pattern",
+        "rhythmus",
+        "takt",
+        "an aus",
+        "intervall",
+        "piepen",
+        "pause zwischen tönen",
+        "dauerton",
+        "millisekunden",
+        "beep"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/app/",
+      "content": "Im Feld „Pattern“ unter „Hüllkurve & Muster“ legen Sie den Rhythmus fest: Zeiten in Millisekunden, durch Komma getrennt, abwechselnd für an und aus. Beispiele:\n- 500,200: 0,5 s Ton, 0,2 s Pause\n- 150,100,150,600: zwei kurze Piepser, dann eine längere Pause\n- 1500,300: Standard\nRegeln: nur positive Zahlen und eine gerade Anzahl (mindestens zwei). Ist das Muster ungültig, etwa mit nur einer Zahl oder mit Buchstaben, verwendet das Tool ohne Hinweis 1500,300.\nFür einen fast durchgehenden Ton tragen Sie eine lange An-Zeit und eine sehr kurze Aus-Zeit ein, z. B. 60000,10. Mehrere Oszillatoren mit versetzten Mustern ergeben Wechseltöne wie bei einer Sirene. Änderungen wirken während der Wiedergabe ab dem nächsten Schritt.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/OscillatorItem.vue",
+          "lines": "161-173"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/lib/oscillatorPreview.ts",
+          "lines": "11-27"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/composables/useOscillatorPattern.ts",
+          "lines": "52-70"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "alarmtool.bedienung.muster.en",
+      "tool_id": "alarmtool",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Set the rhythm with the pattern",
+      "keywords": [
+        "pattern",
+        "rhythm",
+        "beat",
+        "on off",
+        "interval",
+        "beeping",
+        "pause between tones",
+        "continuous tone",
+        "milliseconds",
+        "beep"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/app/?lang=en",
+      "content": "In the “Pattern” field under “Envelope & Pattern” you set the rhythm: times in milliseconds, separated by commas, alternating on and off. Examples:\n- 500,200: 0.5 s tone, 0.2 s pause\n- 150,100,150,600: two short beeps, then a longer pause\n- 1500,300: default\nRules: positive numbers only and an even count (at least two). If the pattern is invalid, e.g. with a single number or with letters, the tool uses 1500,300 without notice.\nFor an almost continuous tone enter a long on time and a very short off time, e.g. 60000,10. Several oscillators with offset patterns give alternating tones like a siren. Changes take effect during playback from the next step.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/OscillatorItem.vue",
+          "lines": "161-173"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/lib/oscillatorPreview.ts",
+          "lines": "11-27"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/composables/useOscillatorPattern.ts",
+          "lines": "52-70"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "alarmtool.bedienung.kopieren-einfuegen.de",
+      "tool_id": "alarmtool",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Einstellungen eines Oszillators kopieren und einfügen",
+      "keywords": [
+        "kopieren",
+        "einfügen",
+        "einstellungen kopieren",
+        "einstellungen einfügen",
+        "übertragen",
+        "duplizieren",
+        "gleiche einstellungen",
+        "copy",
+        "paste"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/app/",
+      "content": "Oben im Editor eines Oszillators stehen „Einstellungen kopieren“ und „Einstellungen einfügen“.\n1. Öffnen Sie den Oszillator, dessen Klang Sie übernehmen möchten, und klicken Sie auf „Einstellungen kopieren“.\n2. Wählen Sie in der Liste einen anderen Oszillator und klicken Sie auf „Einstellungen einfügen“.\nÜbertragen werden Wellenform, Frequenz, Lautstärke, Pan, Attack, Decay, Sustain, Release und Muster, nicht aber der Ein/Aus-Zustand. Danach ändern Sie z. B. nur die Frequenz. „Einstellungen einfügen“ ist ausgegraut, solange nichts kopiert wurde; das Einfügen lässt sich mit „Rückgängig“ zurücknehmen. Die Kopie gilt nur bis zum Neuladen der Seite.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/OscillatorItem.vue",
+          "lines": "19-33, 220-235"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "alarmtool.bedienung.kopieren-einfuegen.en",
+      "tool_id": "alarmtool",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Copy and paste the settings of an oscillator",
+      "keywords": [
+        "copy",
+        "paste",
+        "copy settings",
+        "paste settings",
+        "transfer",
+        "duplicate",
+        "same settings"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/app/?lang=en",
+      "content": "At the top of an oscillator’s editor you find “Copy settings” and “Paste settings”.\n1. Open the oscillator whose sound you want to reuse and click “Copy settings”.\n2. Select another oscillator in the list and click “Paste settings”.\nWaveform, frequency, volume, pan, attack, decay, sustain, release and pattern are transferred, but not the on/off state. Then change, for example, only the frequency. “Paste settings” is greyed out until something has been copied; pasting can be taken back with “Undo”. The copy only lasts until the page is reloaded.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/OscillatorItem.vue",
+          "lines": "19-33, 220-235"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "alarmtool.bedienung.live-vorschau.de",
+      "tool_id": "alarmtool",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Was zeigt die Live-Vorschau?",
+      "keywords": [
+        "live-vorschau",
+        "vorschau",
+        "oszilloskop",
+        "visualisierung",
+        "kurve",
+        "welle anzeigen",
+        "summe",
+        "legende",
+        "grafik"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/app/",
+      "content": "Oben im Reiter „Oszillatoren“ zeichnet die „Live-Vorschau“ die eingeschalteten Oszillatoren in Blau und Grün und ihre „Summe“ in Gelb, darunter den Rhythmus aus Muster und Hüllkurve. Die Legende nennt Nummer, Wellenform und Frequenz jedes Oszillators; die Zeitangaben oben rechts sind die Fenster für Wellenform und Rhythmus.\nDie Vorschau wird aus den Einstellungen berechnet und reagiert sofort auf jede Änderung, auch ohne Wiedergabe. Während der Alarm läuft, zeigt sie „Wiedergabe“ und die aktuelle Position.\nIst kein Oszillator eingeschaltet, erscheint „Kein Oszillator aktiv. Schalte in der Auswahl einen Oszillator ein, um die Vorschau zu sehen.“ Die Vorschau bleibt auch im hellen Design dunkel.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/oscillator/OscillatorScope.vue"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/lib/oscillatorPreview.ts",
+          "lines": "1-101"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "alarmtool.bedienung.live-vorschau.en",
+      "tool_id": "alarmtool",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "What does the live preview show?",
+      "keywords": [
+        "live preview",
+        "preview",
+        "oscilloscope",
+        "visualization",
+        "curve",
+        "show wave",
+        "mix",
+        "legend",
+        "graph"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/app/?lang=en",
+      "content": "At the top of the “Oscillators” tab the “Live preview” draws the switched-on oscillators in blue and green and their “Mix” in yellow, with the rhythm from pattern and envelope below. The legend gives number, waveform and frequency of each oscillator; the times at the top right are the windows for waveform and rhythm.\nThe preview is calculated from the settings and reacts immediately to every change, even without playback. While the alarm is running it shows “Playing” and the current position.\nIf no oscillator is switched on, “No oscillator is active. Switch one on to see the preview.” appears. The preview stays dark even in the light theme.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/oscillator/OscillatorScope.vue"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/lib/oscillatorPreview.ts",
+          "lines": "1-101"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "alarmtool.bedienung.filter.de",
+      "tool_id": "alarmtool",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Globalen Filter einstellen",
+      "keywords": [
+        "filter",
+        "globaler filter",
+        "filtertyp",
+        "tiefpass",
+        "hochpass",
+        "bandpass",
+        "notch",
+        "grenzfrequenz",
+        "resonanz",
+        "q-faktor",
+        "bandbreite",
+        "dumpfer",
+        "schärfer",
+        "kein filter"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/app/",
+      "content": "Der Reiter „Filter“ („Globale Filtersteuerung“) verändert den Klang aller Oszillatoren gemeinsam. Unter „Filtertyp“ wählen Sie:\n- „Kein Filter“ (Standard)\n- „Tiefpass“: dämpft Frequenzen oberhalb der „Grenzfrequenz (Hz)“, der Ton wird dumpfer (Start 2000 Hz, Q 1)\n- „Hochpass“: dämpft Frequenzen unterhalb, der Ton wird dünner und schärfer (Start 200 Hz, Q 1)\n- „Bandpass“: lässt nur Frequenzen um die „Mittenfrequenz (Hz)“ durch (Start 1000 Hz, Q 5)\n- „Notch“: blendet Frequenzen um die „Sperrfrequenz (Hz)“ aus (Start 1000 Hz, Q 10)\nDie Frequenz stellen Sie von 20 bis 20 000 Hz ein. Der zweite Regler heißt je nach Typ „Resonanz (Q)“ (0,1 bis 20), „Bandbreite (Q)“ (0,5 bis 30) oder „Sperrbreite (Q)“ (1 bis 50); höhere Werte bedeuten stärkere Resonanz bzw. ein schmaleres Band. Beim Wechsel des Typs gelten dessen Startwerte. Änderungen hören Sie sofort.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/FilterControl.vue"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/lib/filterConfig.ts",
+          "lines": "19-29"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/composables/useAudioContext.ts",
+          "lines": "90-110"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "alarmtool.bedienung.filter.en",
+      "tool_id": "alarmtool",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Set the global filter",
+      "keywords": [
+        "filter",
+        "global filter",
+        "filter type",
+        "lowpass",
+        "low-pass",
+        "highpass",
+        "high-pass",
+        "bandpass",
+        "notch",
+        "cutoff frequency",
+        "resonance",
+        "q-factor",
+        "bandwidth",
+        "duller",
+        "sharper",
+        "no filter"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/app/?lang=en",
+      "content": "The “Filter” tab (“Global Filter Control”) changes the sound of all oscillators together. Under “Filter Type” you choose:\n- “No Filter” (default)\n- “Lowpass”: attenuates frequencies above the “Cutoff Frequency (Hz)”, the tone gets duller (start 2000 Hz, Q 1)\n- “Highpass”: attenuates frequencies below, the tone gets thinner and sharper (start 200 Hz, Q 1)\n- “Bandpass”: only lets frequencies around the “Center Frequency (Hz)” through (start 1000 Hz, Q 5)\n- “Notch”: removes frequencies around the “Notch Frequency (Hz)” (start 1000 Hz, Q 10)\nYou set the frequency from 20 to 20,000 Hz. Depending on the type, the second slider is called “Resonance (Q)” (0.1 to 20), “Bandwidth (Q)” (0.5 to 30) or “Notch Width (Q)” (1 to 50); higher values mean stronger resonance or a narrower band. When you change the type, its start values apply. You hear changes immediately.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/FilterControl.vue"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/lib/filterConfig.ts",
+          "lines": "19-29"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/composables/useAudioContext.ts",
+          "lines": "90-110"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "alarmtool.technik.hall-echo.de",
+      "tool_id": "alarmtool",
+      "lang": "de",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Warum hallt der Alarmton nach?",
+      "keywords": [
+        "hall",
+        "echo",
+        "nachhall",
+        "verzögerung",
+        "delay",
+        "reverb",
+        "effekt",
+        "raumklang",
+        "hallt nach",
+        "echo abschalten",
+        "trocken",
+        "verzögert"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/app/",
+      "content": "Das Alarmtool schickt den Klang immer durch einen festen Echo- und Halleffekt: eine Verzögerung von 0,3 Sekunden mit Wiederholungen und einen etwa 3 Sekunden langen Hall. Deshalb setzt der Ton kurz nach dem Abspielen ein und klingt nach dem Stoppen noch einige Zeit nach.\nDer Effekt gilt für alle Oszillatoren und Presets und ist auch in Aufnahmen enthalten. Eine Einstellung zum Abschalten gibt es derzeit nicht. Kürzere, trockenere Signale erreichen Sie nur begrenzt über kurze Release-Zeiten und längere Pausen im Muster.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/composables/useAudioContext.ts",
+          "lines": "13-38, 57-79"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/composables/useReverbImpulse.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "alarmtool.technik.hall-echo.en",
+      "tool_id": "alarmtool",
+      "lang": "en",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Why does the alarm sound echo?",
+      "keywords": [
+        "reverb",
+        "echo",
+        "reverberation",
+        "delay",
+        "effect",
+        "room sound",
+        "echoes",
+        "turn off echo",
+        "dry",
+        "delayed"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/app/?lang=en",
+      "content": "The Alarm Tool always sends the sound through a fixed echo and reverb effect: a delay of 0.3 seconds with repeats and a reverb about 3 seconds long. That is why the tone starts shortly after you press play and keeps ringing for a while after you stop.\nThe effect applies to all oscillators and presets and is also part of recordings. There is currently no setting to turn it off. You can only get shorter, drier signals to a limited extent with short release times and longer pauses in the pattern.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/composables/useAudioContext.ts",
+          "lines": "13-38, 57-79"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/composables/useReverbImpulse.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "alarmtool.bedienung.rueckgaengig.de",
+      "tool_id": "alarmtool",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Änderungen rückgängig machen und wiederholen",
+      "keywords": [
+        "rückgängig",
+        "wiederholen",
+        "undo",
+        "redo",
+        "verlauf",
+        "strg+z",
+        "strg+y",
+        "zurück",
+        "letzte änderung",
+        "versehentlich geändert",
+        "schritte"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/app/",
+      "content": "Oben in der Seitenleiste des Reiters „Oszillatoren“ stehen „Rückgängig“ und „Wiederholen“ mit der Zahl der verfügbaren Schritte; darunter zeigt „Zuletzt:“ die letzte Änderung, z. B. „Frequenz (Hz) · Oszillator 4“. Die Tastenkürzel Strg+Z sowie Strg+Y oder Strg+Shift+Z (Mac: ⌘) wirken in jedem Reiter.\nErfasst werden Klangänderungen: Oszillatoren ein/aus, alle Oszillator-Werte, Einfügen, Filter, das Laden eines Presets, „Zurücksetzen“ sowie „Laden“ und „Importieren“ von Einstellungen. Ein Zug am Regler zählt als ein Schritt. Gespeichert werden bis zu 50 Schritte bis zum Neuladen der Seite.\nNicht erfasst werden Player-Lautstärke, Stummschaltung, Loop und die Aufnahme-Einstellungen. Steht der Fokus in einem Eingabefeld, macht Strg+Z dort nur die Texteingabe rückgängig.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/oscillator/HistoryControls.vue"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/composables/useUndoRedo.ts",
+          "lines": "10-11, 133-168"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/lib/historyLabel.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "alarmtool.bedienung.rueckgaengig.en",
+      "tool_id": "alarmtool",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Undo and redo changes",
+      "keywords": [
+        "undo",
+        "redo",
+        "history",
+        "ctrl+z",
+        "ctrl+y",
+        "go back",
+        "last change",
+        "changed by mistake",
+        "steps",
+        "how many steps",
+        "go back steps"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/app/?lang=en",
+      "content": "At the top of the sidebar in the “Oscillators” tab you find “Undo” and “Redo” with the number of available steps; below, “Last change:” shows the latest change, e.g. “Frequency (Hz) · Oscillator 4”. The shortcuts Ctrl+Z and Ctrl+Y or Ctrl+Shift+Z (Mac: ⌘) work in every tab.\nSound changes are recorded: oscillators on/off, all oscillator values, paste, filter, loading a preset, “Reset” and “Load” and “Import” of settings. One drag of a slider counts as one step. Up to 50 steps are kept until the page is reloaded.\nPlayer volume, mute, loop and the recording settings are not recorded. If the focus is in an input field, Ctrl+Z only undoes the text input there.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/oscillator/HistoryControls.vue"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/composables/useUndoRedo.ts",
+          "lines": "10-11, 133-168"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/lib/historyLabel.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "alarmtool.bedienung.speichern-laden.de",
+      "tool_id": "alarmtool",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Klang speichern, laden, exportieren und importieren",
+      "keywords": [
+        "speichern",
+        "laden",
+        "exportieren",
+        "importieren",
+        "speicheroptionen",
+        "einstellungen speichern",
+        "json",
+        "alarmtoolsettings",
+        "sichern",
+        "anderes gerät",
+        "später weiterarbeiten"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/app/",
+      "content": "Die „Speicheroptionen“ finden Sie im Reiter „Filter“ unter dem Filter und in der Seitenleiste des Reiters „Oszillatoren“ (zum Aufklappen):\n- Browser: „Speichern“ legt den aktuellen Klang im Speicher Ihres Browsers ab (ein Speicherplatz, wird überschrieben), „Laden“ holt ihn zurück.\n- Datei: „Exportieren“ lädt die Datei alarmToolSettings.json herunter, „Importieren“ öffnet eine solche JSON-Datei, etwa auf einem anderen Gerät.\nGespeichert werden der Filter und Wellenform, Frequenz, Lautstärke, Pan, Hüllkurve und Muster aller 12 Oszillatoren. Derzeit nicht enthalten ist, welche Oszillatoren ein- oder ausgeschaltet sind: Beim Laden bleibt der aktuelle Ein/Aus-Zustand bestehen. Prüfen Sie nach dem Laden die Auswahl im Reiter „Oszillatoren“. Auch Player-Lautstärke und Aufnahme-Einstellungen werden nicht gespeichert.\nLaden und Importieren lassen sich mit „Rückgängig“ zurücknehmen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/SettingsPanel.vue"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/views/AppPage.vue",
+          "lines": "45-62"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/lib/oscillatorDefaults.ts",
+          "lines": "49-76"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "alarmtool.bedienung.speichern-laden.en",
+      "tool_id": "alarmtool",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Save, load, export and import a sound",
+      "keywords": [
+        "save",
+        "load",
+        "export",
+        "import",
+        "save options",
+        "save settings",
+        "json",
+        "alarmtoolsettings",
+        "back up",
+        "other device",
+        "continue later"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/app/?lang=en",
+      "content": "You find the “Save options” in the “Filter” tab below the filter and in the sidebar of the “Oscillators” tab (expandable):\n- Browser: “Save” stores the current sound in your browser’s storage (one slot, overwritten), “Load” brings it back.\n- File: “Export” downloads the file alarmToolSettings.json, “Import” opens such a JSON file, for example on another device.\nSaved are the filter and waveform, frequency, volume, pan, envelope and pattern of all 12 oscillators. Currently not included is which oscillators are switched on or off: when loading, the current on/off state stays as it is. After loading, check the selection in the “Oscillators” tab. Player volume and recording settings are not saved either.\nLoading and importing can be taken back with “Undo”.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/SettingsPanel.vue"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/views/AppPage.vue",
+          "lines": "45-62"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/lib/oscillatorDefaults.ts",
+          "lines": "49-76"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "alarmtool.bedienung.aufnahme.de",
+      "tool_id": "alarmtool",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Alarmton aufnehmen: Schritt für Schritt",
+      "keywords": [
+        "aufnahme",
+        "aufnehmen",
+        "aufnahme starten",
+        "dauer",
+        "kanäle",
+        "mono",
+        "stereo",
+        "mitschneiden",
+        "als datei",
+        "herunterladen",
+        "download",
+        "aufnahmedauer",
+        "alarmton aufnehmen",
+        "nehme",
+        "wie lange"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/app/",
+      "content": "Den Alarm speichern Sie als Audiodatei im Reiter „Aufnahme“:\n1. Starten Sie den Alarm in der Player-Leiste (oder bei einem Preset mit „Aufnehmen“). Ohne laufenden Alarm ist „Aufnahme starten“ ausgegraut.\n2. Wählen Sie unter „Dauer:“ 30 Sekunden, 1 Minute (Standard), 2, 3 oder 5 Minuten.\n3. Wählen Sie unter „Format:“ das Aufnahmeformat und unter „Kanäle“ „Mono (1 Kanal)“ (Standard) oder „Stereo (2 Kanäle)“. Für Presets mit Stereopanorama wählen Sie Stereo.\n4. Klicken Sie auf „Aufnahme starten“. Eine Anzeige zeigt die Restzeit und einen Fortschrittsbalken.\n5. Nach Ablauf stoppt der Alarm automatisch und es erscheinen „Download“, „Abbrechen“ und „Umwandeln in:“ MP3 oder WAV.\nDie Aufnahme enthält genau das, was Sie hören, einschließlich Player-Lautstärke, Echo und Hall.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/RecorderControl.vue"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/composables/useRecorder.ts",
+          "lines": "21-84"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/recorder/RecordingProgress.vue"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "alarmtool.bedienung.aufnahme.en",
+      "tool_id": "alarmtool",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Record an alarm sound: step by step",
+      "keywords": [
+        "recording",
+        "record",
+        "start recording",
+        "duration",
+        "channels",
+        "mono",
+        "stereo",
+        "capture",
+        "as a file",
+        "download",
+        "recording length",
+        "record my alarm sound",
+        "record alarm sound",
+        "how long",
+        "recording be"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/app/?lang=en",
+      "content": "You save the alarm as an audio file in the “Recording” tab:\n1. Start the alarm in the player bar (or use “Record” on a preset). Without a running alarm, “Start Recording” is greyed out.\n2. Under “Duration:” choose 30 seconds, 1 minute (default), 2, 3 or 5 minutes.\n3. Under “Format:” choose the recording format and under “Channels” “Mono (1 channel)” (default) or “Stereo (2 channels)”. For presets with a stereo panorama choose stereo.\n4. Click “Start Recording”. A display shows the remaining time and a progress bar.\n5. When the time is up, the alarm stops automatically and “Download”, “Dismiss” and “Convert to:” MP3 or WAV appear.\nThe recording contains exactly what you hear, including player volume, echo and reverb.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/RecorderControl.vue"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/composables/useRecorder.ts",
+          "lines": "21-84"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/recorder/RecordingProgress.vue"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "alarmtool.technik.aufnahme-formate.de",
+      "tool_id": "alarmtool",
+      "lang": "de",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "In welchen Formaten nimmt das Alarmtool auf?",
+      "keywords": [
+        "format",
+        "aufnahmeformat",
+        "webm",
+        "ogg",
+        "opus",
+        "wav",
+        "mp4",
+        "automatisch",
+        "beste qualität",
+        "dateiformat",
+        "dateiname",
+        "alarm_recording",
+        "welches format"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/app/",
+      "content": "Die Aufnahme übernimmt Ihr Browser. Unter „Format:“ erscheinen nur die Formate, die er aufnehmen kann:\n- „WebM (Opus)“ und „OGG (Opus)“: komprimiert, 320 kbit/s\n- „WAV (unkomprimiert)“: nur in Browsern, die WAV direkt aufnehmen\n- „Automatisch (beste Qualität)“: erscheint, wenn mehrere Formate möglich sind; das Tool nimmt dann das erste verfügbare aus WAV, WebM/Opus, OGG/Opus, WebM und MP4.\nKann Ihr Browser keines der drei Formate, steht nur „Automatisch“ zur Wahl; die Aufnahme wird dann zum Beispiel als MP4 gespeichert.\nDie Datei heißt alarm_recording_<Datum und Uhrzeit>_HQ mit der passenden Endung (.webm, .ogg, .wav oder .mp4). Brauchen Sie MP3 oder WAV, wandeln Sie die fertige Aufnahme mit „Umwandeln in:“ um.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/lib/recordingFormats.ts",
+          "lines": "15-38"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/composables/useRecordingStream.ts",
+          "lines": "7-28"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/composables/useRecordingDownload.ts",
+          "lines": "4-41"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "alarmtool.technik.aufnahme-formate.en",
+      "tool_id": "alarmtool",
+      "lang": "en",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Which formats does the Alarm Tool record in?",
+      "keywords": [
+        "format",
+        "recording format",
+        "webm",
+        "ogg",
+        "opus",
+        "wav",
+        "mp4",
+        "automatic",
+        "best quality",
+        "file format",
+        "file name",
+        "alarm_recording",
+        "which format"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/app/?lang=en",
+      "content": "Your browser does the recording. Under “Format:” only the formats it can record are listed:\n- “WebM (Opus)” and “OGG (Opus)”: compressed, 320 kbit/s\n- “WAV (uncompressed)”: only in browsers that record WAV directly\n- “Automatic (best quality)”: appears when several formats are possible; the tool then takes the first available one of WAV, WebM/Opus, OGG/Opus, WebM and MP4.\nIf your browser supports none of the three formats, only “Automatic” is offered; the recording is then saved as MP4, for example.\nThe file is named alarm_recording_<date and time>_HQ with the matching extension (.webm, .ogg, .wav or .mp4). If you need MP3 or WAV, convert the finished recording with “Convert to:”.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/lib/recordingFormats.ts",
+          "lines": "15-38"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/composables/useRecordingStream.ts",
+          "lines": "7-28"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/composables/useRecordingDownload.ts",
+          "lines": "4-41"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "alarmtool.bedienung.umwandeln.de",
+      "tool_id": "alarmtool",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Aufnahme in MP3 oder WAV umwandeln",
+      "keywords": [
+        "mp3",
+        "wav",
+        "umwandeln",
+        "konvertieren",
+        "umwandeln in",
+        "als mp3 speichern",
+        "als wav speichern",
+        "konvertierung",
+        "bitrate",
+        "klingelton mp3"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/app/",
+      "content": "Nach einer Aufnahme erscheint „Umwandeln in:“ mit den Knöpfen „MP3“ und „WAV“:\n1. Klicken Sie auf „MP3“ (192 kbit/s) oder „WAV“ (16 Bit, unkomprimiert). Während „Konvertierung läuft...“ zeigt ein Balken den Fortschritt.\n2. Danach erscheint „Download alarm_recording_…_HQ.mp3“ bzw. „.wav“; ein Klick speichert die Datei.\nWichtig: Wandeln Sie um, bevor Sie die Originalaufnahme mit „Download“ speichern. Nach dem Klick auf „Download“ verschwinden Aufnahme und Umwandlungsangebot; für eine weitere Datei müssen Sie neu aufnehmen.\nSteht „Kanäle“ beim Umwandeln auf „Mono (1 Kanal)“, wird die Datei in Mono erzeugt. Die Umwandlung läuft in Ihrem Browser, es wird nichts hochgeladen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/recorder/RecordingConvert.vue"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/composables/useFormatConverter.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/composables/audioEncoding.ts",
+          "lines": "41-123"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/RecorderControl.vue",
+          "lines": "49-82, 140-151"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "alarmtool.bedienung.umwandeln.en",
+      "tool_id": "alarmtool",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Convert a recording to MP3 or WAV",
+      "keywords": [
+        "mp3",
+        "wav",
+        "convert",
+        "conversion",
+        "convert to",
+        "save as mp3",
+        "save as wav",
+        "bitrate",
+        "ringtone mp3"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/app/?lang=en",
+      "content": "After a recording, “Convert to:” appears with the buttons “MP3” and “WAV”:\n1. Click “MP3” (192 kbit/s) or “WAV” (16 bit, uncompressed). While “Converting...” is shown, a bar displays the progress.\n2. Then “Download alarm_recording_…_HQ.mp3” or “.wav” appears; one click saves the file.\nImportant: convert before you save the original recording with “Download”. After clicking “Download”, the recording and the conversion offer disappear; for another file you have to record again.\nIf “Channels” is set to “Mono (1 channel)” when you convert, the file is created in mono. The conversion runs in your browser; nothing is uploaded.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/recorder/RecordingConvert.vue"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/composables/useFormatConverter.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/composables/audioEncoding.ts",
+          "lines": "41-123"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/RecorderControl.vue",
+          "lines": "49-82, 140-151"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "alarmtool.bedienung.aufnahme-abbrechen.de",
+      "tool_id": "alarmtool",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Aufnahme abbrechen oder verwerfen",
+      "keywords": [
+        "aufnahme abbrechen",
+        "aufnahme stoppen",
+        "aufnahme beenden",
+        "verwerfen",
+        "abbrechen",
+        "aufnahme löschen",
+        "vorzeitig",
+        "früher beenden"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/app/",
+      "content": "Eine laufende Aufnahme lässt sich derzeit nicht vorzeitig beenden; sie läuft bis zum Ende der gewählten Dauer. Stoppen (Esc) oder pausieren Sie den Alarm vorher, nimmt sie den Rest ohne Ton auf. Wählen Sie deshalb vor dem Start die kürzeste passende Dauer.\nNach Ende der Aufnahme verwirft „Abbrechen“ die fertige Datei („Aufnahme verworfen.“). Eine umgewandelte Datei entfernen Sie mit dem roten ×-Knopf daneben.\nDie Aufnahme liegt nur im Arbeitsspeicher des Browsers. Laden Sie die Seite neu oder wechseln Sie über „Start“ zur Startseite, ist sie ohne Download verloren.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/RecorderControl.vue",
+          "lines": "38-68, 127-151"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/composables/useRecorder.ts",
+          "lines": "57-94"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/composables/usePlayer.ts",
+          "lines": "111-137"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "alarmtool.bedienung.aufnahme-abbrechen.en",
+      "tool_id": "alarmtool",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Cancel or discard a recording",
+      "keywords": [
+        "cancel recording",
+        "stop recording",
+        "end recording",
+        "discard",
+        "dismiss",
+        "delete recording",
+        "early",
+        "finish earlier"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/app/?lang=en",
+      "content": "A running recording currently cannot be ended early; it runs until the end of the chosen duration. If you stop (Esc) or pause the alarm before that, it records the rest without sound. So choose the shortest suitable duration before you start.\nAfter the recording has finished, “Dismiss” discards the finished file (“Recording dismissed.”). You remove a converted file with the red × button next to it.\nThe recording is only held in the browser’s memory. If you reload the page or go to the start page via “Home”, it is lost without a download.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/RecorderControl.vue",
+          "lines": "38-68, 127-151"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/composables/useRecorder.ts",
+          "lines": "57-94"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/composables/usePlayer.ts",
+          "lines": "111-137"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "alarmtool.technik.aufnahme-lautstaerke.de",
+      "tool_id": "alarmtool",
+      "lang": "de",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Warum ist meine Aufnahme leise oder stumm?",
+      "keywords": [
+        "aufnahme leise",
+        "aufnahme stumm",
+        "aufnahme ohne ton",
+        "lautstärke aufnahme",
+        "zu leise",
+        "stille",
+        "leere aufnahme",
+        "aufnahme lauter"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/app/",
+      "content": "Das Alarmtool nimmt das Signal nach der Player-Lautstärke auf. Deshalb gilt:\n- Die Lautstärke der Player-Leiste bestimmt auch die Lautstärke der Datei. Für eine kräftige Aufnahme stellen Sie sie hoch (z. B. 100 %) und regeln das Mithören lieber leiser über Ihr Gerät.\n- Ist der Ton stumm geschaltet (M) oder der Alarm pausiert, wird an dieser Stelle Stille aufgenommen.\n- Die Lautstärke der einzelnen Oszillatoren und ein starker Filter wirken ebenfalls mit.\nDie Lautstärke Ihres Geräts oder Betriebssystems hat dagegen keinen Einfluss auf die Datei.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/composables/useAudioContext.ts",
+          "lines": "13-38"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/composables/useRecordingStream.ts",
+          "lines": "30-52"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/composables/usePlayer.ts",
+          "lines": "80-109, 193-209"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "alarmtool.technik.aufnahme-lautstaerke.en",
+      "tool_id": "alarmtool",
+      "lang": "en",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Why is my recording quiet or silent?",
+      "keywords": [
+        "recording quiet",
+        "recording silent",
+        "recording without sound",
+        "recording volume",
+        "too quiet",
+        "silence",
+        "empty recording",
+        "louder recording"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/app/?lang=en",
+      "content": "The Alarm Tool records the signal after the player volume. Therefore:\n- The volume in the player bar also sets the volume of the file. For a strong recording set it high (e.g. 100%) and turn down monitoring on your device instead.\n- If the sound is muted (M) or the alarm is paused, silence is recorded at that point.\n- The volume of the individual oscillators and a strong filter also play a part.\nYour device or operating system volume, on the other hand, has no effect on the file.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/composables/useAudioContext.ts",
+          "lines": "13-38"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/composables/useRecordingStream.ts",
+          "lines": "30-52"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/composables/usePlayer.ts",
+          "lines": "80-109, 193-209"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "alarmtool.anleitung.klingelton.de",
+      "tool_id": "alarmtool",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Alarmton als Klingel- oder Weckton verwenden",
+      "keywords": [
+        "klingelton",
+        "weckton",
+        "handy",
+        "smartphone",
+        "wecker",
+        "benachrichtigungston",
+        "als klingelton",
+        "auf das handy",
+        "signalton",
+        "timer-ton"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/app/",
+      "content": "Das Alarmtool erzeugt die Audiodatei; als Klingel- oder Weckton stellen Sie sie anschließend auf Ihrem Gerät ein:\n1. Klang wählen oder bauen, z. B. Preset „Sanfter Weckalarm“ mit „Aufnehmen“.\n2. Im Reiter „Aufnahme“ eine kurze Dauer wählen (30 Sekunden reichen für die meisten Töne) und „Aufnahme starten“.\n3. Nach dem Ende mit „Umwandeln in:“ „MP3“ wählen, die MP3-Datei herunterladen.\n4. Die Datei auf Ihr Smartphone oder in Ihre App übertragen und dort als Klingel-, Wecker- oder Benachrichtigungston auswählen.\nDas Tool selbst klingelt nicht zu einer bestimmten Uhrzeit.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/RecorderControl.vue"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/composables/useFormatConverter.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "alarmtool.anleitung.klingelton.en",
+      "tool_id": "alarmtool",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Use an alarm sound as a ringtone or wake-up tone",
+      "keywords": [
+        "ringtone",
+        "wake-up tone",
+        "phone",
+        "smartphone",
+        "alarm clock",
+        "notification sound",
+        "as ringtone",
+        "to my phone",
+        "signal tone",
+        "timer sound"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/app/?lang=en",
+      "content": "The Alarm Tool creates the audio file; you then set it as a ringtone or wake-up tone on your device:\n1. Choose or build a sound, e.g. the preset “Gentle Wake-Up Alarm” with “Record”.\n2. In the “Recording” tab choose a short duration (30 seconds is enough for most tones) and “Start Recording”.\n3. When it has finished, choose “MP3” under “Convert to:” and download the MP3 file.\n4. Transfer the file to your smartphone or app and select it there as a ringtone, alarm or notification sound.\nThe tool itself does not ring at a set time.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/RecorderControl.vue"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/composables/useFormatConverter.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "alarmtool.faq.kein-wecker.de",
+      "tool_id": "alarmtool",
+      "lang": "de",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Kann das Alarmtool zu einer Uhrzeit klingeln oder eigene Audiodateien abspielen?",
+      "keywords": [
+        "wecker stellen",
+        "uhrzeit",
+        "timer",
+        "countdown",
+        "zeitgesteuert",
+        "eigene audiodatei",
+        "mp3 hochladen",
+        "eigene musik",
+        "datei öffnen",
+        "erinnerung",
+        "weckzeit"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/app/",
+      "content": "Nein. Das Alarmtool erzeugt Alarmtöne aus Oszillatoren und spielt sie ab, sobald Sie auf Abspielen klicken. Eine Weck- oder Timerfunktion, die zu einer Uhrzeit oder nach Ablauf einer Zeit von selbst startet, gibt es nicht, und Sie können keine eigenen Audiodateien laden oder abspielen. Der einzige Dateiimport betrifft gespeicherte Klangeinstellungen (JSON).\nFür einen Wecker nehmen Sie Ihren Ton im Reiter „Aufnahme“ auf, wandeln ihn in MP3 um und stellen die Datei in der Wecker-App Ihres Geräts ein.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/views/AppPage.vue"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/SettingsPanel.vue"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/composables/usePlayer.ts",
+          "lines": "37-78"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "alarmtool.faq.kein-wecker.en",
+      "tool_id": "alarmtool",
+      "lang": "en",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Can the Alarm Tool ring at a set time or play my own audio files?",
+      "keywords": [
+        "set alarm clock",
+        "time of day",
+        "timer",
+        "countdown",
+        "scheduled",
+        "own audio file",
+        "upload mp3",
+        "my own music",
+        "open file",
+        "reminder",
+        "wake-up time"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/app/?lang=en",
+      "content": "No. The Alarm Tool generates alarm sounds from oscillators and plays them as soon as you click play. There is no alarm clock or timer function that starts by itself at a time or after a period, and you cannot load or play your own audio files. The only file import is for saved sound settings (JSON).\nFor an alarm clock, record your tone in the “Recording” tab, convert it to MP3 and set the file in your device’s alarm app.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/views/AppPage.vue"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/SettingsPanel.vue"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/composables/usePlayer.ts",
+          "lines": "37-78"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "alarmtool.bedienung.sprache-design.de",
+      "tool_id": "alarmtool",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Sprache und helles oder dunkles Design im Alarmtool",
+      "keywords": [
+        "sprache",
+        "englisch",
+        "deutsch",
+        "sprache umstellen",
+        "design",
+        "dunkel",
+        "hell",
+        "dark mode",
+        "light mode",
+        "theme",
+        "farbschema"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/app/",
+      "content": "Das Alarmtool gibt es auf Deutsch und Englisch. Sprache und Design wechseln Sie oben in der Navigationsleiste der Website; das Tool übernimmt die Wahl sofort und merkt sie sich im Browser. Über die Adresse …/alarmtool/app/?lang=en öffnen Sie es direkt auf Englisch.\nStandard ist das dunkle Design; das helle Design schalten Sie ebenfalls in der Navigationsleiste ein. Die „Live-Vorschau“ der Oszillatoren bleibt auch im hellen Design dunkel.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/App.vue",
+          "lines": "1-45"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/stores/settingsStore.ts",
+          "lines": "16-75"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "alarmtool.bedienung.sprache-design.en",
+      "tool_id": "alarmtool",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Language and light or dark theme in the Alarm Tool",
+      "keywords": [
+        "language",
+        "english",
+        "german",
+        "change language",
+        "theme",
+        "dark",
+        "light",
+        "dark mode",
+        "light mode",
+        "colour scheme"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/app/?lang=en",
+      "content": "The Alarm Tool is available in German and English. You switch language and theme in the website’s navigation bar at the top; the tool adopts your choice right away and remembers it in the browser. The address …/alarmtool/app/?lang=en opens it directly in English.\nThe dark theme is the default; you also switch on the light theme in the navigation bar. The oscillators’ “Live preview” stays dark even in the light theme.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/App.vue",
+          "lines": "1-45"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/stores/settingsStore.ts",
+          "lines": "16-75"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "alarmtool.technik.gehoerschutz.de",
+      "tool_id": "alarmtool",
+      "lang": "de",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Gehörschutz-Hinweis und sichere Lautstärke",
+      "keywords": [
+        "gehörschutz",
+        "gehör",
+        "zu laut",
+        "kopfhörer",
+        "lautstärke",
+        "warnung",
+        "hinweis",
+        "verstanden",
+        "schrill",
+        "ohren"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/app/",
+      "content": "Beim ersten Öffnen erscheint über der Player-Leiste der „Gehörschutz-Hinweis“: Alarmtöne können sehr laut sein. Mit „Verstanden“ blenden Sie ihn aus; der Browser merkt sich das, sodass er nicht erneut erscheint (in privaten Fenstern kann er wiederkommen).\nEmpfehlungen: Senken Sie vor dem Abspielen die Lautstärke in der Player-Leiste (Standard 80 %) und am Gerät, besonders mit Kopfhörern. Rechteck, Sägezahn und Puls sowie hohe Frequenzen wirken lauter als Sinus; beginnen Sie mit etwa 0,5 pro Oszillator. M schaltet sofort stumm, Esc stoppt.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/HearingWarning.vue"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/stores/playerStore.ts",
+          "lines": "4-13"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "alarmtool.technik.gehoerschutz.en",
+      "tool_id": "alarmtool",
+      "lang": "en",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Hearing safety notice and safe volume",
+      "keywords": [
+        "hearing safety",
+        "hearing",
+        "too loud",
+        "headphones",
+        "volume",
+        "warning",
+        "notice",
+        "got it",
+        "shrill",
+        "ears"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/app/?lang=en",
+      "content": "When you first open the app, the “Hearing safety notice” appears above the player bar: alarm tones can be very loud. “Got it” hides it; the browser remembers this so it does not appear again (in private windows it may come back).\nRecommendations: before playing, lower the volume in the player bar (default 80%) and on your device, especially with headphones. Square, sawtooth and pulse as well as high frequencies sound louder than sine; start at about 0.5 per oscillator. M mutes immediately, Esc stops.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/HearingWarning.vue"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/stores/playerStore.ts",
+          "lines": "4-13"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "alarmtool.technik.datenschutz.de",
+      "tool_id": "alarmtool",
+      "lang": "de",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Welche Daten speichert das Alarmtool?",
+      "keywords": [
+        "datenschutz",
+        "daten",
+        "speichert",
+        "upload",
+        "server",
+        "lokal",
+        "browser",
+        "localstorage",
+        "cookies",
+        "privat",
+        "hochgeladen",
+        "gespeichert"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/app/",
+      "content": "Das Alarmtool erzeugt, nimmt auf und wandelt alles in Ihrem Browser um; Klänge und Aufnahmen werden an keinen Server übertragen.\nIm Speicher Ihres Browsers legt es nur ab:\n- Ihren Klang, wenn Sie unter „Speicheroptionen“ auf „Speichern“ klicken\n- dass Sie den Gehörschutz-Hinweis mit „Verstanden“ bestätigt haben\n- Ihre Sprache und Ihr Design\nAufnahmen und umgewandelte Dateien liegen nur im Arbeitsspeicher, bis Sie sie herunterladen oder die Seite verlassen. „Exportieren“ erzeugt eine Datei direkt auf Ihrem Gerät. Gespeicherte Einstellungen löschen Sie, indem Sie die Websitedaten von kodinitools.com in Ihrem Browser entfernen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/SettingsPanel.vue"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/HearingWarning.vue"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/stores/settingsStore.ts",
+          "lines": "14-41"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/composables/useRecordingDownload.ts",
+          "lines": "25-53"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "alarmtool.technik.datenschutz.en",
+      "tool_id": "alarmtool",
+      "lang": "en",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "What data does the Alarm Tool store?",
+      "keywords": [
+        "privacy",
+        "data",
+        "stores",
+        "upload",
+        "server",
+        "local",
+        "browser",
+        "localstorage",
+        "cookies",
+        "private",
+        "uploaded",
+        "saved"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/app/?lang=en",
+      "content": "The Alarm Tool generates, records and converts everything in your browser; sounds and recordings are not sent to any server.\nIn your browser’s storage it only keeps:\n- your sound, when you click “Save” under “Save options”\n- that you confirmed the hearing safety notice with “Got it”\n- your language and theme\nRecordings and converted files are only held in memory until you download them or leave the page. “Export” creates a file directly on your device. You delete saved settings by removing the site data of kodinitools.com in your browser.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/SettingsPanel.vue"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/HearingWarning.vue"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/stores/settingsStore.ts",
+          "lines": "14-41"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/composables/useRecordingDownload.ts",
+          "lines": "25-53"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "alarmtool.technik.browser.de",
+      "tool_id": "alarmtool",
+      "lang": "de",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Welche Browser und Geräte braucht das Alarmtool?",
+      "keywords": [
+        "browser",
+        "chrome",
+        "firefox",
+        "safari",
+        "edge",
+        "handy",
+        "smartphone",
+        "tablet",
+        "mobil",
+        "voraussetzungen",
+        "web audio",
+        "unterstützt",
+        "iphone",
+        "android"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/app/",
+      "content": "Das Alarmtool läuft in aktuellen Browsern mit Web Audio, etwa Chrome, Firefox, Safari und Edge, ohne Installation und ohne Konto. Für die Aufnahme braucht der Browser zusätzlich die Aufnahmefunktion MediaRecorder; welche Formate er aufnehmen kann, sehen Sie unter „Format:“ im Reiter „Aufnahme“.\nDer Ton startet erst nach einem Klick auf Abspielen; Browser lassen Audio nicht ohne Ihre Aktion starten. Die Tastenkürzel brauchen eine Tastatur; auf Touch-Geräten nutzen Sie die Knöpfe der Player-Leiste.\nBleibt es auf einem Gerät stumm, prüfen Sie dessen Lautstärke und Stummschaltung und probieren Sie einen anderen Browser.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/composables/useAudioContext.ts",
+          "lines": "13-43"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/lib/recordingFormats.ts",
+          "lines": "28-38"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/composables/usePlayer.ts",
+          "lines": "216-245"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "alarmtool.technik.browser.en",
+      "tool_id": "alarmtool",
+      "lang": "en",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Which browsers and devices does the Alarm Tool need?",
+      "keywords": [
+        "browser",
+        "chrome",
+        "firefox",
+        "safari",
+        "edge",
+        "phone",
+        "smartphone",
+        "tablet",
+        "mobile",
+        "requirements",
+        "web audio",
+        "supported",
+        "iphone",
+        "android"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/app/?lang=en",
+      "content": "The Alarm Tool runs in current browsers with Web Audio, such as Chrome, Firefox, Safari and Edge, without installation and without an account. For recording the browser also needs the MediaRecorder recording feature; which formats it can record is shown under “Format:” in the “Recording” tab.\nThe sound only starts after you click play; browsers do not let audio start without your action. The keyboard shortcuts need a keyboard; on touch devices use the buttons in the player bar.\nIf a device stays silent, check its volume and mute switch and try another browser.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/composables/useAudioContext.ts",
+          "lines": "13-43"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/lib/recordingFormats.ts",
+          "lines": "28-38"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/composables/usePlayer.ts",
+          "lines": "216-245"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "alarmtool.fehler.fehler-kein-ton.de",
+      "tool_id": "alarmtool",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "Das Alarmtool spielt keinen Ton",
+      "keywords": [
+        "kein ton",
+        "nichts zu hören",
+        "stumm",
+        "höre nichts",
+        "ton fehlt",
+        "spielt nicht",
+        "still",
+        "fehler beim starten des alarms",
+        "funktioniert nicht"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/app/",
+      "content": "Prüfen Sie der Reihe nach:\n1. Läuft der Alarm? Die Statusanzeige muss „Läuft“ zeigen; „Pausiert“ bedeutet: Leertaste oder ▶ drücken.\n2. Stummschaltung: Das Lautsprechersymbol in der Player-Leiste darf nicht durchgestrichen sein (Taste M), der Regler nicht auf 0 %.\n3. Oszillatoren: Im Reiter „Oszillatoren“ muss mindestens einer aktiv sein („Kein Oszillator aktiv“ heißt: einen einschalten) und eine Lautstärke über 0 haben.\n4. Filter: Ein Bandpass oder Hochpass weit weg von den Frequenzen der Oszillatoren kann den Ton fast auslöschen; testen Sie „Kein Filter“.\n5. Gerät: Lautstärke, Ausgabegerät und Stummschalter prüfen.\nDer Ton setzt wegen des eingebauten Echos etwa 0,3 Sekunden verzögert ein. Erscheint „Fehler beim Starten des Alarms.“, laden Sie die Seite neu oder nutzen Sie einen anderen Browser.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/composables/usePlayer.ts",
+          "lines": "37-78"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/oscillator/OscillatorScope.vue"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/composables/useAudioContext.ts",
+          "lines": "13-38"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "alarmtool.fehler.fehler-kein-ton.en",
+      "tool_id": "alarmtool",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "The Alarm Tool plays no sound",
+      "keywords": [
+        "no sound",
+        "cannot hear anything",
+        "silent",
+        "hear nothing",
+        "sound missing",
+        "does not play",
+        "quiet",
+        "error starting the alarm",
+        "not working",
+        "alarm does not play",
+        "not playing"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/app/?lang=en",
+      "content": "Check in this order:\n1. Is the alarm running? The status must show “Playing”; “Paused” means: press the space bar or ▶.\n2. Mute: the speaker icon in the player bar must not be crossed out (key M), and the slider must not be at 0%.\n3. Oscillators: in the “Oscillators” tab at least one must be active (“No oscillator is active” means: switch one on) and have a volume above 0.\n4. Filter: a bandpass or highpass far away from the oscillators’ frequencies can almost cancel the tone; try “No Filter”.\n5. Device: check volume, output device and mute switch.\nBecause of the built-in echo the tone starts about 0.3 seconds late. If “Error starting the alarm.” appears, reload the page or use another browser.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/composables/usePlayer.ts",
+          "lines": "37-78"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/oscillator/OscillatorScope.vue"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/composables/useAudioContext.ts",
+          "lines": "13-38"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "alarmtool.fehler.fehler-aufnahme.de",
+      "tool_id": "alarmtool",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "Aufnahme startet nicht oder meldet einen Fehler",
+      "keywords": [
+        "aufnahme startet nicht",
+        "aufnahme starten ausgegraut",
+        "aufnahme fehler",
+        "bitte starte zuerst den alarm",
+        "browser unterstützt diese aufnahmefunktion nicht",
+        "sicherheitsfehler",
+        "ungültigen zustand",
+        "aufnahme-fehler",
+        "fehler beim erstellen der aufnahme-datei"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/app/",
+      "content": "„Aufnahme starten“ ist ausgegraut, solange kein Alarm läuft oder bereits eine Aufnahme läuft. Starten Sie den Alarm in der Player-Leiste und warten Sie gegebenenfalls das Ende der laufenden Aufnahme ab.\nMeldungen und Abhilfe:\n- „Bitte starte zuerst den Alarm, bevor du eine Aufnahme beginnst.“: Alarm abspielen, dann aufnehmen.\n- „Bitte wähle eine gültige Aufnahmedauer.“: unter „Dauer:“ eine Dauer wählen.\n- „Dein Browser unterstützt diese Aufnahmefunktion nicht.“: anderes Format unter „Format:“ oder anderen aktuellen Browser wählen.\n- „Sicherheitsfehler: Aufnahme nicht erlaubt.“, „Aufnahme befindet sich in einem ungültigen Zustand.“, „Aufnahme-Fehler aufgetreten.“, „Fehler beim Starten der Aufnahme.“ oder „Fehler beim Erstellen der Aufnahme-Datei.“: Alarm stoppen, Seite neu laden und erneut aufnehmen; hilft das nicht, einen anderen Browser nutzen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/RecorderControl.vue",
+          "lines": "127-138"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/composables/useRecorder.ts",
+          "lines": "21-107"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/composables/useRecordingDownload.ts",
+          "lines": "25-45"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "alarmtool.fehler.fehler-aufnahme.en",
+      "tool_id": "alarmtool",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "Recording does not start or shows an error",
+      "keywords": [
+        "recording does not start",
+        "start recording greyed out",
+        "recording error",
+        "please start the alarm first",
+        "browser does not support this recording feature",
+        "security error",
+        "invalid state",
+        "a recording error occurred",
+        "error creating the recording file"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/app/?lang=en",
+      "content": "“Start Recording” is greyed out while no alarm is playing or a recording is already running. Start the alarm in the player bar and, if needed, wait for the running recording to finish.\nMessages and remedies:\n- “Please start the alarm first before recording.”: play the alarm, then record.\n- “Please select a valid recording duration.”: choose a duration under “Duration:”.\n- “Your browser does not support this recording feature.”: choose another format under “Format:” or another current browser.\n- “Security error: Recording not allowed.”, “Recording is in an invalid state.”, “A recording error occurred.”, “Error starting the recording.” or “Error creating the recording file.”: stop the alarm, reload the page and record again; if that does not help, use another browser.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/RecorderControl.vue",
+          "lines": "127-138"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/composables/useRecorder.ts",
+          "lines": "21-107"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/composables/useRecordingDownload.ts",
+          "lines": "25-45"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "alarmtool.fehler.fehler-umwandeln.de",
+      "tool_id": "alarmtool",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "Umwandlung schlägt fehl oder Download ist verschwunden",
+      "keywords": [
+        "fehler bei der konvertierung",
+        "umwandlung fehlgeschlagen",
+        "mp3 geht nicht",
+        "download verschwunden",
+        "download weg",
+        "umwandeln fehlt",
+        "konvertierung",
+        "download nochmal",
+        "zweiter download"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/app/",
+      "content": "„Fehler bei der Konvertierung. Dein Browser unterstützt dieses Format möglicherweise nicht.“ bedeutet, dass Ihr Browser die eigene Aufnahme nicht öffnen konnte. Abhilfe: Wählen Sie unter „Format:“ ein anderes Format, nehmen Sie erneut auf und wandeln Sie dann um, oder nutzen Sie einen anderen Browser.\nDownload und „Umwandeln in:“ verschwunden? Nach einem Klick auf „Download“ entfernt das Tool die Aufnahme; das Gleiche gilt für den Download der umgewandelten Datei. Möchten Sie Original und MP3/WAV, wandeln Sie zuerst um, laden die umgewandelte Datei und danach das Original herunter. Sonst hilft nur eine neue Aufnahme.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/composables/useFormatConverter.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/composables/audioEncoding.ts",
+          "lines": "1-11"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/RecorderControl.vue",
+          "lines": "49-82, 140-145"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "alarmtool.fehler.fehler-umwandeln.en",
+      "tool_id": "alarmtool",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "Conversion fails or the download has disappeared",
+      "keywords": [
+        "conversion error",
+        "conversion failed",
+        "mp3 does not work",
+        "download disappeared",
+        "download gone",
+        "convert missing",
+        "converting",
+        "download again",
+        "second download"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/app/?lang=en",
+      "content": "“Conversion error. Your browser may not support this format.” means your browser could not open its own recording. Remedy: choose another format under “Format:”, record again and then convert, or use another browser.\nDownload and “Convert to:” gone? After a click on “Download” the tool removes the recording; the same applies to downloading the converted file. If you want the original and MP3/WAV, convert first, download the converted file and then the original. Otherwise only a new recording helps.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/composables/useFormatConverter.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/composables/audioEncoding.ts",
+          "lines": "1-11"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/RecorderControl.vue",
+          "lines": "49-82, 140-145"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "alarmtool.fehler.fehler-speichern-laden.de",
+      "tool_id": "alarmtool",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "Einstellungen lassen sich nicht laden oder klingen anders",
+      "keywords": [
+        "keine gespeicherten einstellungen gefunden",
+        "import fehlgeschlagen",
+        "laden geht nicht",
+        "einstellungen weg",
+        "fehler beim laden",
+        "fehler beim speichern",
+        "klingt anders",
+        "falsche oszillatoren",
+        "json fehler",
+        "import funktioniert nicht"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/app/",
+      "content": "- „Keine gespeicherten Einstellungen gefunden.“: In diesem Browser wurde noch nicht gespeichert, die Websitedaten wurden gelöscht, oder Sie nutzen ein privates Fenster bzw. einen anderen Browser. Nutzen Sie für den Wechsel „Exportieren“ und „Importieren“.\n- „Fehler beim Speichern der Einstellungen.“: Der Browser erlaubt keinen Speicher (z. B. privater Modus); exportieren Sie stattdessen als Datei.\n- „Import fehlgeschlagen. Bitte stelle sicher, dass die JSON-Datei korrekt ist.“: Die Datei ist keine gültige JSON-Datei. Verwenden Sie eine mit „Exportieren“ erzeugte, unveränderte Datei.\n- Klang nach dem Laden anders: Der Ein/Aus-Zustand der Oszillatoren wird derzeit nicht gespeichert. Schalten Sie im Reiter „Oszillatoren“ die gewünschten Oszillatoren ein oder aus.\n- Import meldet Erfolg, aber Oszillatoren ändern sich nicht: Die Datei muss alle 12 Oszillatoren enthalten; sonst wird nur der Filter übernommen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/SettingsPanel.vue"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/lib/oscillatorDefaults.ts",
+          "lines": "49-76"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "alarmtool.fehler.fehler-speichern-laden.en",
+      "tool_id": "alarmtool",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "Settings cannot be loaded or sound different",
+      "keywords": [
+        "no saved settings found",
+        "import failed",
+        "load does not work",
+        "settings gone",
+        "error loading settings",
+        "error saving settings",
+        "sounds different",
+        "wrong oscillators",
+        "json error",
+        "import not working"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/app/?lang=en",
+      "content": "- “No saved settings found.”: nothing has been saved in this browser yet, the site data was deleted, or you are using a private window or another browser. To switch, use “Export” and “Import”.\n- “Error saving settings.”: the browser does not allow storage (e.g. private mode); export as a file instead.\n- “Import failed. Please make sure the JSON file is valid.”: the file is not a valid JSON file. Use an unchanged file created with “Export”.\n- Sound differs after loading: the on/off state of the oscillators is currently not saved. Switch the desired oscillators on or off in the “Oscillators” tab.\n- Import reports success but the oscillators do not change: the file must contain all 12 oscillators; otherwise only the filter is applied.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/SettingsPanel.vue"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/lib/oscillatorDefaults.ts",
+          "lines": "49-76"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "alarmtool.fehler.fehler-tastenkuerzel.de",
+      "tool_id": "alarmtool",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "Leertaste oder Strg+Z funktioniert im Alarmtool nicht",
+      "keywords": [
+        "leertaste funktioniert nicht",
+        "tastenkürzel gehen nicht",
+        "strg+z geht nicht",
+        "esc funktioniert nicht",
+        "taste m",
+        "shortcut reagiert nicht",
+        "tastatur reagiert nicht"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/app/",
+      "content": "Die Tastenkürzel (Leertaste, Esc, M, L, Strg+Z, Strg+Y) sind abgeschaltet, solange ein Eingabefeld, ein Regler oder eine Auswahlliste den Fokus hat, damit Sie dort normal tippen können. Das passiert zum Beispiel direkt nach dem Verschieben eines Reglers, dem Tippen im Feld „Pattern“ oder der Wahl unter „Dauer:“.\nAbhilfe: Klicken Sie auf eine freie Stelle der Seite und drücken Sie die Taste erneut. Alternativ nutzen Sie die Knöpfe der Player-Leiste bzw. „Rückgängig“ und „Wiederholen“ im Reiter „Oszillatoren“.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/composables/usePlayer.ts",
+          "lines": "216-221"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/oscillator/HistoryControls.vue",
+          "lines": "84-90"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "alarmtool.fehler.fehler-tastenkuerzel.en",
+      "tool_id": "alarmtool",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "Space bar or Ctrl+Z does not work in the Alarm Tool",
+      "keywords": [
+        "space bar does not work",
+        "shortcuts not working",
+        "ctrl+z not working",
+        "esc does not work",
+        "key m",
+        "shortcut not responding",
+        "keyboard not responding"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/app/?lang=en",
+      "content": "The keyboard shortcuts (space bar, Esc, M, L, Ctrl+Z, Ctrl+Y) are switched off while an input field, a slider or a drop-down list has the focus, so you can type there normally. This happens, for example, right after moving a slider, typing in the “Pattern” field or choosing under “Duration:”.\nRemedy: click an empty spot on the page and press the key again. Alternatively use the buttons in the player bar or “Undo” and “Redo” in the “Oscillators” tab.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/composables/usePlayer.ts",
+          "lines": "216-221"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/oscillator/HistoryControls.vue",
+          "lines": "84-90"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "alarmtool.fehler.fehler-verzerrt.de",
+      "tool_id": "alarmtool",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "Der Alarmton klingt verzerrt oder kratzt",
+      "keywords": [
+        "verzerrt",
+        "kratzt",
+        "übersteuert",
+        "knistert",
+        "clipping",
+        "zu laut",
+        "schnarrt",
+        "klirrt",
+        "rauscht"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/app/",
+      "content": "Die Pegel aller eingeschalteten Oszillatoren addieren sich. Mehrere laute Oszillatoren, besonders mit Rechteck, Sägezahn oder Puls, und eine hohe Player-Lautstärke können das Signal übersteuern; es klingt dann verzerrt. So beheben Sie es:\n- Lautstärke der einzelnen Oszillatoren senken, z. B. auf 0,2 bis 0,4 bei vier oder mehr Oszillatoren.\n- Die Lautstärke in der Player-Leiste etwas zurücknehmen.\n- Im Zahlenfeld „Lautstärke“ keine Werte über 1 eintragen; das Feld lässt sie derzeit zu.\n- Einen starken Resonanzwert (Q) beim Filter verringern.\nSehr kurze Attack- oder Release-Zeiten erzeugen zudem hörbare Klicks beim Ein- und Ausschalten der Töne.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/composables/useOscillatorPattern.ts",
+          "lines": "20-50"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/ui/SliderField.vue",
+          "lines": "17-28"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/stores/playerStore.ts",
+          "lines": "4-13"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "alarmtool.fehler.fehler-verzerrt.en",
+      "tool_id": "alarmtool",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "The alarm sound is distorted or crackles",
+      "keywords": [
+        "distorted",
+        "crackles",
+        "overdriven",
+        "crackling",
+        "clipping",
+        "too loud",
+        "buzzing",
+        "rattles",
+        "noise"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/app/?lang=en",
+      "content": "The levels of all switched-on oscillators add up. Several loud oscillators, especially with square, sawtooth or pulse, and a high player volume can overdrive the signal; it then sounds distorted. How to fix it:\n- Lower the volume of the individual oscillators, e.g. to 0.2 to 0.4 with four or more oscillators.\n- Turn down the volume in the player bar a little.\n- Do not enter values above 1 in the “Volume” number field; the field currently accepts them.\n- Reduce a strong resonance value (Q) in the filter.\nVery short attack or release times also produce audible clicks when the tones switch on and off.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/composables/useOscillatorPattern.ts",
+          "lines": "20-50"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/ui/SliderField.vue",
+          "lines": "17-28"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/stores/playerStore.ts",
+          "lines": "4-13"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "alarmtool.fehler.meldungen.de",
+      "tool_id": "alarmtool",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "Was bedeuten die Meldungen im Alarmtool?",
+      "keywords": [
+        "meldung",
+        "meldungen",
+        "hinweis",
+        "benachrichtigung",
+        "toast",
+        "popup",
+        "alarm gestartet",
+        "alarm gestoppt",
+        "preset geladen",
+        "loop-modus",
+        "einstellungen kopiert"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/app/",
+      "content": "Kurze Meldungen erscheinen am Bildschirmrand und verschwinden nach einigen Sekunden von selbst (Fehler nach etwa 6 Sekunden); höchstens fünf sind gleichzeitig sichtbar. Häufige Meldungen:\n- „Alarm gestartet. Leertaste = Pause, Esc = Stop.“, „Alarm pausiert.“, „Alarm fortgesetzt.“, „Alarm gestoppt.“\n- „Ton stummgeschaltet.“ / „Ton wieder aktiviert.“ (Taste M)\n- „Loop-Modus aktiviert (5 Min. Zyklus).“ (Taste L, ändert den Klang nicht)\n- „Preset geladen.“, „Preset entfernt. …“, „Oszillator-Einstellungen kopiert.“ / „… eingefügt.“\n- „Rückgängig: …“ / „Wiederholt: …“ mit der betroffenen Änderung\n- „Aufnahme abgeschlossen! Klicke auf Download, um die Datei zu speichern.“, „Konvertierung abgeschlossen! Klicke auf Download.“\nFehlermeldungen zu Aufnahme, Umwandlung und Speichern erklären die jeweiligen Fehler-Abschnitte.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/composables/useToast.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/ToastContainer.vue"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "alarmtool.fehler.meldungen.en",
+      "tool_id": "alarmtool",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "What do the messages in the Alarm Tool mean?",
+      "keywords": [
+        "message",
+        "messages",
+        "notice",
+        "notification",
+        "toast",
+        "popup",
+        "alarm started",
+        "alarm stopped",
+        "preset loaded",
+        "loop mode",
+        "settings copied"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/app/?lang=en",
+      "content": "Short messages appear at the edge of the screen and disappear by themselves after a few seconds (errors after about 6 seconds); at most five are visible at once. Common messages:\n- “Alarm started. Space = Pause, Esc = Stop.”, “Alarm paused.”, “Alarm resumed.”, “Alarm stopped.”\n- “Sound muted.” / “Sound unmuted.” (key M)\n- “Loop mode enabled (5 min cycle).” (key L, does not change the sound)\n- “Preset loaded.”, “Preset removed. …”, “Oscillator settings copied.” / “… pasted.”\n- “Undone: …” / “Redone: …” with the change concerned\n- “Recording complete! Click Download to save the file.”, “Conversion complete! Click Download.”\nError messages about recording, conversion and saving are explained in the respective error sections.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/composables/useToast.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/ToastContainer.vue"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "alarmtool.anleitung.alarm-bauen.de",
+      "tool_id": "alarmtool",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Eigenen Alarmton bauen: Beispiel Zweiton-Sirene",
+      "keywords": [
+        "eigenen alarmton",
+        "alarmton bauen",
+        "sirene bauen",
+        "zweiton",
+        "beispiel",
+        "anleitung",
+        "schritt für schritt",
+        "tatütata",
+        "wechselton",
+        "eigener sound"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/app/",
+      "content": "So bauen Sie eine einfache Zweiton-Sirene (ähnlich dem Preset „Klassische Notfallsirene“):\n1. Reiter „Oszillatoren“: Oszillator 1 wählen, Wellenform Sinus, Frequenz 660 Hz, Lautstärke 0,6.\n2. „Hüllkurve & Muster“ aufklappen, Attack 80 ms, Release 80 ms, „Pattern“ 700,700.\n3. Mit „Einstellungen kopieren“ und bei Oszillator 2 „Einstellungen einfügen“ übertragen, dann Frequenz 880 Hz und „Pattern“ 1,700,700,1 eintragen. So wechseln sich die Töne ab.\n4. Oszillator 3 ausschalten, damit nur die beiden Töne klingen.\n5. In der Player-Leiste abspielen und anpassen; die „Live-Vorschau“ zeigt den Wechsel.\n6. Unter „Speicheroptionen“ „Speichern“ oder „Exportieren“, im Reiter „Aufnahme“ als Datei aufnehmen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/OscillatorItem.vue",
+          "lines": "1-176"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/OscillatorGrid.vue"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/data/presets.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "alarmtool.anleitung.alarm-bauen.en",
+      "tool_id": "alarmtool",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Build your own alarm sound: two-tone siren example",
+      "keywords": [
+        "own alarm sound",
+        "build alarm sound",
+        "build a siren",
+        "two-tone",
+        "example",
+        "guide",
+        "step by step",
+        "nee-naw",
+        "alternating tone",
+        "custom sound"
+      ],
+      "public_url": "https://kodinitools.com/alarmtool/app/?lang=en",
+      "content": "This is how you build a simple two-tone siren (similar to the preset “Classic Emergency Siren”):\n1. “Oscillators” tab: select oscillator 1, waveform sine, frequency 660 Hz, volume 0.6.\n2. Expand “Envelope & Pattern”, attack 80 ms, release 80 ms, “Pattern” 700,700.\n3. Transfer with “Copy settings” and, on oscillator 2, “Paste settings”, then enter frequency 880 Hz and “Pattern” 1,700,700,1. This makes the tones alternate.\n4. Switch off oscillator 3 so only the two tones sound.\n5. Play in the player bar and adjust; the “Live preview” shows the alternation.\n6. Under “Save options” use “Save” or “Export”, and record it as a file in the “Recording” tab.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/OscillatorItem.vue",
+          "lines": "1-176"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/components/OscillatorGrid.vue"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/data/presets.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Alarmtool",
+          "commit": "8fd921d99f",
+          "path": "src/i18n/en.ts"
+        }
+      ]
+    }
+  ]
+}
