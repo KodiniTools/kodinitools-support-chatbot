@@ -1,0 +1,3488 @@
+{
+  "tool_id": "playliste-konverter",
+  "sections": [
+    {
+      "id": "playliste-konverter.ueberblick.ueberblick.de",
+      "tool_id": "playliste-konverter",
+      "lang": "de",
+      "topic": "ueberblick",
+      "status": "entwurf",
+      "title": "Was kann der Wiedergabelisten-Konverter? Aufbau der Seite",
+      "keywords": [
+        "überblick",
+        "was kann",
+        "funktionen",
+        "welche funktionen",
+        "aufbau",
+        "aufgebaut",
+        "wiedergabelisten-konverter",
+        "playlist konverter",
+        "mp3 zusammenfügen",
+        "audio zusammenfügen",
+        "tracks verbinden",
+        "eine datei",
+        "wo finde ich"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/",
+      "content": "Der Wiedergabelisten-Konverter fügt mehrere Audiodateien in der von Ihnen gewählten Reihenfolge zu einer einzigen Datei zusammen, zum Beispiel ein Album, einen DJ-Mix oder eine Hörbuch-Sammlung. Er ist kostenlos und ohne Anmeldung nutzbar.\nDie Startseite erklärt die Funktionen; „Jetzt starten“ oder der Reiter „Konverter“ öffnet das Werkzeug. Daneben gibt es „FAQ“ und „Anleitung“.\nIm Konverter liegt links das Ablagefeld mit „Dateien auswählen“ und „Ordner auswählen“, darunter die Playlist. Rechts stehen die Einstellungen: „Voreinstellung“, „Ausgabeformat“, „Audioqualität“, „Übergänge und Bearbeitung“ sowie aufklappbar „Dateiname und Tags“. Mit „Track(s) konvertieren“ werden die Dateien hochgeladen und auf dem KodiniTools-Server zusammengefügt. Danach können Sie die Datei herunterladen, eine Tracklist speichern, die Datei an den Musikplayer oder den Audio-Normalizer weitergeben oder ein Bild der Playlist erstellen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "index.html"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/App.vue"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/components/FormatSelector.vue"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/components/MixOptions.vue"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/components/OutputDetails.vue"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.ueberblick.ueberblick.en",
+      "tool_id": "playliste-konverter",
+      "lang": "en",
+      "topic": "ueberblick",
+      "status": "entwurf",
+      "title": "What can the Playlist Converter do? Page layout",
+      "keywords": [
+        "overview",
+        "what can it do",
+        "features",
+        "what features",
+        "layout",
+        "laid out",
+        "playlist converter",
+        "merge mp3",
+        "join audio files",
+        "combine tracks",
+        "one file",
+        "where do i find"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/?lang=en",
+      "content": "The Playlist Converter joins several audio files, in the order you choose, into one single file, for example an album, a DJ mix or an audiobook collection. It is free and needs no sign-up.\nThe start page explains the features; “Get Started” or the “Converter” tab opens the tool. There are also “FAQ” and “Guide”.\nIn the converter, the drop area with “Select files” and “Select folder” is on the left, with the playlist below it. The settings are on the right: “Preset”, “Output Format”, “Audio Quality”, “Transitions and editing” and, expandable, “File name and tags”. “Convert track(s)” uploads the files and joins them on the KodiniTools server. Afterwards you can download the file, save a track list, send the file to the music player or the Audio Normalizer, or create an image of the playlist.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "index.html"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/App.vue"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/components/FormatSelector.vue"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/components/MixOptions.vue"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/components/OutputDetails.vue"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.faq.kosten.de",
+      "tool_id": "playliste-konverter",
+      "lang": "de",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Kostet der Wiedergabelisten-Konverter etwas? Brauche ich ein Konto?",
+      "keywords": [
+        "kosten",
+        "kostenlos",
+        "gratis",
+        "preis",
+        "anmeldung",
+        "registrierung",
+        "konto",
+        "account",
+        "login"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/",
+      "content": "Nein. Der Wiedergabelisten-Konverter ist kostenlos und ohne Anmeldung oder Konto nutzbar. Es gelten nur die Größengrenzen: höchstens 500 MB pro Datei und 5 GB pro Playlist.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "index.html"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.faq.kosten.en",
+      "tool_id": "playliste-konverter",
+      "lang": "en",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Does the Playlist Converter cost anything? Do I need an account?",
+      "keywords": [
+        "cost",
+        "free",
+        "price",
+        "sign up",
+        "registration",
+        "account",
+        "login"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/?lang=en",
+      "content": "No. The Playlist Converter is free and can be used without signing up or an account. Only the size limits apply: at most 500 MB per file and 5 GB per playlist.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "index.html"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.ueberblick.formate.de",
+      "tool_id": "playliste-konverter",
+      "lang": "de",
+      "topic": "ueberblick",
+      "status": "entwurf",
+      "title": "Welche Formate kann der Wiedergabelisten-Konverter zusammenfügen?",
+      "keywords": [
+        "formate",
+        "eingabeformate",
+        "ausgabeformat",
+        "mp3",
+        "wav",
+        "flac",
+        "m4a",
+        "aac",
+        "ogg",
+        "opus",
+        "webm",
+        "welche dateien",
+        "unterstützt",
+        "mischen"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/app.html",
+      "content": "Eingabe: MP3, WAV, FLAC, M4A, AAC, OGG und OPUS (.mp3, .wav, .flac, .m4a, .aac, .ogg, .opus). Sie können die Formate in einer Playlist beliebig mischen, auch mit unterschiedlichen Abtastraten oder Mono und Stereo.\nAusgabe: eine Datei als MP3 (Standard), WebM (Opus) oder OGG (Vorbis), mit 64 bis 320 kbps; WebM höchstens 256 kbps.\nEntscheidend ist die Dateiendung. Andere Dateien wie Bilder oder Videos werden beim Hinzufügen übersprungen. WAV oder FLAC als Ausgabe gibt es nicht.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/constants.ts"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "server/config.js",
+          "lines": "26-55"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.ueberblick.formate.en",
+      "tool_id": "playliste-konverter",
+      "lang": "en",
+      "topic": "ueberblick",
+      "status": "entwurf",
+      "title": "Which formats can the Playlist Converter join?",
+      "keywords": [
+        "formats",
+        "input formats",
+        "output format",
+        "mp3",
+        "wav",
+        "flac",
+        "m4a",
+        "aac",
+        "ogg",
+        "opus",
+        "webm",
+        "which files",
+        "supported",
+        "mix formats"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/app.html?lang=en",
+      "content": "Input: MP3, WAV, FLAC, M4A, AAC, OGG and OPUS (.mp3, .wav, .flac, .m4a, .aac, .ogg, .opus). You can mix the formats freely in one playlist, even with different sample rates or mono and stereo.\nOutput: one file as MP3 (default), WebM (Opus) or OGG (Vorbis), at 64 to 320 kbps; WebM at most 256 kbps.\nThe file extension is what counts. Other files such as images or videos are skipped when adding. WAV or FLAC output is not available.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/constants.ts"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "server/config.js",
+          "lines": "26-55"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.faq.unterschied-generator.de",
+      "tool_id": "playliste-konverter",
+      "lang": "de",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Unterschied zwischen Wiedergabelisten-Konverter und Wiedergabelisten-Generator",
+      "keywords": [
+        "unterschied",
+        "playlist generator",
+        "wiedergabelisten-generator",
+        "m3u erstellen",
+        "welches tool",
+        "zusammenfügen oder playlist",
+        "verwechseln",
+        "nur eine liste",
+        "playlist-datei",
+        "neue audiodatei"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/",
+      "content": "Der Wiedergabelisten-Konverter fügt Ihre Audiodateien zu einer einzigen neuen Audiodatei zusammen (MP3, WebM oder OGG). Die Dateien werden dafür auf den KodiniTools-Server hochgeladen.\nDer Wiedergabelisten-Generator erstellt dagegen eine Playlist-Datei (zum Beispiel M3U), die nur auf Ihre vorhandenen Dateien verweist; die Audiodateien bleiben unverändert und getrennt.\nKurz: Eine durchgehende Datei zum Abspielen oder Weitergeben → Konverter. Eine Liste für Ihren Player → Generator. Der Konverter bietet nach dem Zusammenfügen zusätzlich eine Tracklist als M3U oder PLS an.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "index.html"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.faq.unterschied-generator.en",
+      "tool_id": "playliste-konverter",
+      "lang": "en",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Difference between the Playlist Converter and the Audio Playlist Generator",
+      "keywords": [
+        "difference",
+        "playlist generator",
+        "create m3u",
+        "which tool",
+        "merge or playlist",
+        "confuse",
+        "just a list",
+        "playlist file",
+        "new audio file"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/?lang=en",
+      "content": "The Playlist Converter joins your audio files into one single new audio file (MP3, WebM or OGG). The files are uploaded to the KodiniTools server for this.\nThe Audio Playlist Generator instead creates a playlist file (for example M3U) that only points to your existing files; the audio files stay unchanged and separate.\nIn short: one continuous file to play or share → Converter. A list for your player → Generator. After joining, the Converter also offers a track list as M3U or PLS.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "index.html"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.bedienung.dateien-hinzufuegen.de",
+      "tool_id": "playliste-konverter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Audiodateien in den Wiedergabelisten-Konverter laden",
+      "keywords": [
+        "hinzufügen",
+        "hochladen",
+        "datei laden",
+        "dateien auswählen",
+        "drag and drop",
+        "hineinziehen",
+        "ablegen",
+        "wie lade ich",
+        "mehrere dateien",
+        "nachträglich hinzufügen"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/app.html",
+      "content": "So fügen Sie Dateien hinzu:\n1. Auf „Dateien auswählen“ klicken und eine oder mehrere Audiodateien markieren.\n2. Auf „Ordner auswählen“ klicken, um alle Audiodateien eines Ordners samt Unterordnern zu übernehmen.\n3. Dateien oder Ordner auf das Feld „Audio-Dateien hier ablegen“ ziehen; Sie können sie auch irgendwo sonst auf der App fallen lassen.\n4. Kopierte Dateien mit Strg+V (Mac: Cmd+V) einfügen.\nNeue Dateien kommen ans Ende der Playlist; Sie können also mehrmals nacheinander hinzufügen. Eine Meldung bestätigt „… Dateien hinzugefügt“. Hochgeladen wird erst beim Klick auf „Track(s) konvertieren“.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/components/FileUploader.vue"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/stores/converter.ts"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.bedienung.dateien-hinzufuegen.en",
+      "tool_id": "playliste-konverter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Load audio files into the Playlist Converter",
+      "keywords": [
+        "add files",
+        "upload",
+        "load file",
+        "select files",
+        "drag and drop",
+        "drop",
+        "how do i load",
+        "several files",
+        "add more later"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/app.html?lang=en",
+      "content": "This is how you add files:\n1. Click “Select files” and select one or more audio files.\n2. Click “Select folder” to take all audio files of a folder including subfolders.\n3. Drag files or folders onto the “Drop audio files here” area; you can also drop them anywhere else on the app.\n4. Paste copied files with Ctrl+V (Mac: Cmd+V).\nNew files are added to the end of the playlist, so you can add several times in a row. A message confirms “… files added”. Nothing is uploaded until you click “Convert track(s)”.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/components/FileUploader.vue"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/stores/converter.ts"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.bedienung.ordner.de",
+      "tool_id": "playliste-konverter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Einen ganzen Ordner (zum Beispiel ein Album) übernehmen",
+      "keywords": [
+        "ordner",
+        "ordner auswählen",
+        "verzeichnis",
+        "unterordner",
+        "album",
+        "ganzer ordner",
+        "cover bilder",
+        "übersprungen"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/app.html",
+      "content": "Klicken Sie auf „Ordner auswählen“ und wählen Sie den Ordner, oder ziehen Sie ihn auf das Ablagefeld. Übernommen werden alle Audiodateien, auch aus Unterordnern.\nAndere Dateien im Ordner, etwa Cover-Bilder, Textdateien oder Playlists, werden übersprungen; dazu erscheint „… Dateien übersprungen (kein unterstütztes Audioformat)“.\nDie Reihenfolge entspricht dem, was der Browser liefert. Mit „Sortieren“ → „Tracknummer“ oder „A–Z“ bringen Sie ein Album danach in die richtige Reihenfolge.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/components/FileUploader.vue"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/stores/converter.ts"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.bedienung.ordner.en",
+      "tool_id": "playliste-konverter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Take a whole folder (for example an album)",
+      "keywords": [
+        "folder",
+        "select folder",
+        "directory",
+        "subfolders",
+        "album",
+        "whole folder",
+        "cover images",
+        "skipped"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/app.html?lang=en",
+      "content": "Click “Select folder” and choose the folder, or drag it onto the drop area. All audio files are taken, including those in subfolders.\nOther files in the folder, such as cover images, text files or playlists, are skipped; a message “… files skipped (unsupported audio format)” appears.\nThe order is whatever the browser delivers. Use “Sort” → “Track number” or “A–Z” to put an album in the right order afterwards.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/components/FileUploader.vue"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/stores/converter.ts"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.bedienung.zwischenablage.de",
+      "tool_id": "playliste-konverter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Audiodateien mit Strg+V einfügen",
+      "keywords": [
+        "strg+v",
+        "cmd+v",
+        "einfügen",
+        "zwischenablage",
+        "kopieren",
+        "paste"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/app.html",
+      "content": "Kopieren Sie Audiodateien im Datei-Explorer oder Finder und drücken Sie im Konverter Strg+V (Mac: Cmd+V). Die Dateien landen am Ende der Playlist.\nSind in der Zwischenablage keine Audiodateien, erscheint „Keine Audio-Dateien in der Zwischenablage gefunden“. Kopierter Text oder ein Link funktioniert nicht; es müssen Dateien sein.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/components/FileUploader.vue"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.bedienung.zwischenablage.en",
+      "tool_id": "playliste-konverter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Paste audio files with Ctrl+V",
+      "keywords": [
+        "ctrl+v",
+        "cmd+v",
+        "paste",
+        "clipboard",
+        "copy"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/app.html?lang=en",
+      "content": "Copy audio files in File Explorer or Finder and press Ctrl+V (Mac: Cmd+V) in the converter. The files are added to the end of the playlist.\nIf the clipboard holds no audio files, “No audio files found in clipboard” appears. Copied text or a link does not work; it has to be files.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/components/FileUploader.vue"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.bedienung.uebergabe-normalizer.de",
+      "tool_id": "playliste-konverter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Dateien aus dem Audio-Normalizer übernehmen",
+      "keywords": [
+        "übergabe",
+        "weiterleiten",
+        "audio-normalizer",
+        "normalisierer",
+        "geteilte dateien",
+        "aus anderem tool",
+        "source"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/app.html",
+      "content": "Im Audio-Normalizer öffnet „Weiterleiten an“ → „Playlist Konverter“ den Wiedergabelisten-Konverter in einem neuen Tab. Die normalisierten Dateien werden dabei im Browser übergeben (als WAV) und erscheinen automatisch in der Playlist; oben steht „… geteilte Dateien übernommen.“\nSteht dort „Keine gemeinsam genutzten Dateien gefunden.“, waren keine Dateien mehr hinterlegt; starten Sie die Weiterleitung im Normalizer erneut. Die Übergabe selbst lädt nichts hoch; erst „Track(s) konvertieren“ überträgt die Dateien zum Server.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/App.vue"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/utils/sharedFileRepository.ts"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/constants.ts"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.bedienung.uebergabe-normalizer.en",
+      "tool_id": "playliste-konverter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Take files from the Audio Normalizer",
+      "keywords": [
+        "hand over",
+        "send to",
+        "audio normalizer",
+        "shared files",
+        "from another tool",
+        "source"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/app.html?lang=en",
+      "content": "In the Audio Normalizer, “Send to” → “Playlist Converter” opens the Playlist Converter in a new tab. The normalized files are handed over in the browser (as WAV) and appear in the playlist automatically; a note says “… shared files added.”\nIf it says “No shared files found.”, no files were stored any more; start sending again in the Normalizer. The hand-over itself uploads nothing; only “Convert track(s)” sends the files to the server.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/App.vue"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/utils/sharedFileRepository.ts"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/constants.ts"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.fehler.uebersprungen-duplikate.de",
+      "tool_id": "playliste-konverter",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "„Dateien übersprungen“ oder „Duplikat“ beim Hinzufügen",
+      "keywords": [
+        "übersprungen",
+        "kein unterstütztes audioformat",
+        "duplikat",
+        "bereits in der playlist",
+        "doppelt",
+        "gleiche datei",
+        "wird nicht hinzugefügt"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/app.html",
+      "content": "- „… Dateien übersprungen (kein unterstütztes Audioformat)“: Diese Dateien haben keine der Endungen .mp3, .wav, .flac, .m4a, .aac, .ogg oder .opus und werden nicht übernommen. Wandeln Sie sie vorher zum Beispiel mit dem Audio-Konverter um.\n- „… Dateien sind bereits in der Playlist“: Eine Datei mit gleichem Namen und gleicher Größe steht schon in der Liste. Sie wird trotzdem hinzugefügt und in der Zeile als „Duplikat“ markiert. Soll sie nur einmal vorkommen, entfernen Sie die markierte Zeile.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/stores/converter.ts"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/utils/playlistOrder.ts"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/components/FileList.vue"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.fehler.uebersprungen-duplikate.en",
+      "tool_id": "playliste-konverter",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "“Files skipped” or “Duplicate” when adding",
+      "keywords": [
+        "skipped",
+        "unsupported audio format",
+        "duplicate",
+        "already in the playlist",
+        "twice",
+        "same file",
+        "not added"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/app.html?lang=en",
+      "content": "- “… files skipped (unsupported audio format)”: these files have none of the extensions .mp3, .wav, .flac, .m4a, .aac, .ogg or .opus and are not taken. Convert them first, for example with the Audio Converter.\n- “… files are already in the playlist”: a file with the same name and size is already in the list. It is added anyway and marked “Duplicate” in its row. If it should appear only once, remove the marked row.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/stores/converter.ts"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/utils/playlistOrder.ts"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/components/FileList.vue"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.bedienung.reihenfolge.de",
+      "tool_id": "playliste-konverter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Reihenfolge der Tracks ändern",
+      "keywords": [
+        "reihenfolge",
+        "verschieben",
+        "sortieren",
+        "nach oben",
+        "nach unten",
+        "ziehen",
+        "drag and drop",
+        "position",
+        "tastatur",
+        "alt pfeil",
+        "handy"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/app.html",
+      "content": "Die Tracks werden genau in der Reihenfolge der Playlist zusammengefügt. So ändern Sie sie:\n- Mit der Maus: Zeile anfassen und an die gewünschte Stelle ziehen.\n- Mit den Pfeilen „Nach oben“ und „Nach unten“ in jeder Zeile (auch auf dem Handy).\n- Mit der Tastatur: Fokus in eine Zeile setzen und Alt+↑ oder Alt+↓ drücken.\nFür ganze Listen gibt es „Sortieren“ (A–Z, Tracknummer, Umkehren, Zufall).",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/components/FileList.vue"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.bedienung.reihenfolge.en",
+      "tool_id": "playliste-konverter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Change the order of the tracks",
+      "keywords": [
+        "order",
+        "move",
+        "reorder",
+        "move up",
+        "move down",
+        "drag",
+        "drag and drop",
+        "position",
+        "keyboard",
+        "alt arrow",
+        "phone"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/app.html?lang=en",
+      "content": "The tracks are joined exactly in the order of the playlist. This is how you change it:\n- With the mouse: grab a row and drag it to the desired place.\n- With the “Move up” and “Move down” arrows in each row (also on a phone).\n- With the keyboard: put the focus in a row and press Alt+↑ or Alt+↓.\nFor whole lists there is “Sort” (A–Z, Track number, Reverse, Shuffle).",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/components/FileList.vue"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.bedienung.sortieren.de",
+      "tool_id": "playliste-konverter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Playlist sortieren: A–Z, Tracknummer, Umkehren, Zufall",
+      "keywords": [
+        "sortieren",
+        "a–z",
+        "alphabetisch",
+        "tracknummer",
+        "umkehren",
+        "zufall",
+        "mischen",
+        "shuffle",
+        "album reihenfolge"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/app.html",
+      "content": "Ab zwei Tracks steht über der Liste „Sortieren“:\n- „A–Z“: nach Dateiname, Zahlen natürlich sortiert („Track 2“ vor „Track 10“).\n- „Tracknummer“: nach der Nummer im Dateinamen, etwa „03 Titel.mp3“ oder „Album - 07 - Titel.mp3“. Jahreszahlen zählen nicht; Dateien ohne Nummer kommen ans Ende.\n- „Umkehren“: dreht die aktuelle Reihenfolge um.\n- „Zufall“: mischt die Playlist neu.\nDie Tags in den Dateien werden dafür nicht gelesen, nur der Dateiname. Danach können Sie einzelne Tracks noch verschieben.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/utils/playlistOrder.ts",
+          "lines": "1-90"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/components/FileList.vue"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.bedienung.sortieren.en",
+      "tool_id": "playliste-konverter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Sort the playlist: A–Z, track number, reverse, shuffle",
+      "keywords": [
+        "sort",
+        "a–z",
+        "alphabetical",
+        "track number",
+        "reverse",
+        "shuffle",
+        "random",
+        "album order"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/app.html?lang=en",
+      "content": "From two tracks on, “Sort” appears above the list:\n- “A–Z”: by file name, numbers sorted naturally (“Track 2” before “Track 10”).\n- “Track number”: by the number in the file name, e.g. “03 Title.mp3” or “Album - 07 - Title.mp3”. Years do not count; files without a number go to the end.\n- “Reverse”: reverses the current order.\n- “Shuffle”: mixes the playlist randomly.\nTags inside the files are not read for this, only the file name. You can still move single tracks afterwards.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/utils/playlistOrder.ts",
+          "lines": "1-90"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/components/FileList.vue"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.bedienung.entfernen.de",
+      "tool_id": "playliste-konverter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Tracks aus der Playlist entfernen",
+      "keywords": [
+        "entfernen",
+        "löschen",
+        "track entfernen",
+        "alle entfernen",
+        "liste leeren",
+        "kreuz"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/app.html",
+      "content": "Einen Track entfernen Sie mit dem X am Ende seiner Zeile („Entfernen“), alle auf einmal mit „Alle entfernen“ oben rechts in der Playlist. Eine Meldung bestätigt das Entfernen.\nDie Dateien auf Ihrem Gerät bleiben unberührt; vor dem Konvertieren liegt noch nichts auf dem Server.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/components/FileList.vue"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/stores/converter.ts"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.bedienung.entfernen.en",
+      "tool_id": "playliste-konverter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Remove tracks from the playlist",
+      "keywords": [
+        "remove",
+        "delete",
+        "remove track",
+        "remove all",
+        "clear list",
+        "x button"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/app.html?lang=en",
+      "content": "Remove one track with the X at the end of its row (“Remove”), all at once with “Remove all” at the top right of the playlist. A message confirms the removal.\nThe files on your device are not touched; before converting, nothing is on the server yet.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/components/FileList.vue"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/stores/converter.ts"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.bedienung.vorschau.de",
+      "tool_id": "playliste-konverter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Tracks vor dem Zusammenfügen anhören",
+      "keywords": [
+        "anhören",
+        "vorschau",
+        "abspielen",
+        "play",
+        "player",
+        "probehören",
+        "lautstärke",
+        "nächster track",
+        "spulen"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/app.html",
+      "content": "Klicken Sie in einer Zeile auf den Play-Knopf. Unten erscheint eine Player-Leiste mit „Vorheriger Track“, Play/Pause, „Nächster Track“, einer Zeitleiste zum Spulen und der Lautstärke. Am Ende eines Tracks springt die Wiedergabe zum nächsten.\nDie Wiedergabe läuft nur in Ihrem Browser. Die Lautstärke gilt nur für die Vorschau, nicht für die fertige Datei. Auch Zuschnitt, Übergänge und Lautstärke-Angleichung hören Sie erst im Ergebnis; die Vorschau spielt immer den ganzen Track.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/components/StickyPlayer.vue"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/stores/player.ts"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/components/FileList.vue"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.bedienung.vorschau.en",
+      "tool_id": "playliste-konverter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Listen to tracks before joining",
+      "keywords": [
+        "listen",
+        "preview",
+        "play",
+        "player",
+        "volume",
+        "next track",
+        "seek"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/app.html?lang=en",
+      "content": "Click the play button in a row. A player bar appears at the bottom with “Previous track”, play/pause, “Next track”, a timeline for seeking and the volume. At the end of a track, playback moves on to the next one.\nPlayback runs only in your browser. The volume applies to the preview only, not to the finished file. Trimming, transitions and loudness matching are also only heard in the result; the preview always plays the whole track.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/components/StickyPlayer.vue"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/stores/player.ts"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/components/FileList.vue"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.bedienung.gesamtdauer.de",
+      "tool_id": "playliste-konverter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Gesamtgröße und Gesamtdauer der Playlist",
+      "keywords": [
+        "gesamtdauer",
+        "gesamtgröße",
+        "wie lang",
+        "länge",
+        "dauer",
+        "wird ermittelt",
+        "größer gleich",
+        "mindestens"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/app.html",
+      "content": "Über der Playlist stehen die Zahl der Tracks, die „Gesamtgröße“ und die „Gesamtdauer“. Die Dauer zählt Zuschnitte, Pausen und Überblendungen schon mit; das Entfernen von Stille ist noch nicht eingerechnet.\n„wird ermittelt …“ heißt, dass der Browser die Längen noch liest. Ein „≥“ davor bedeutet, dass der Browser die Länge mindestens einer Datei nicht lesen konnte (zum Beispiel OGG/OPUS in Safari); die echte Dauer ist dann länger. Die Datei wird trotzdem normal zusammengefügt.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/components/FileList.vue"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/stores/converter.ts"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.bedienung.gesamtdauer.en",
+      "tool_id": "playliste-konverter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Total size and total duration of the playlist",
+      "keywords": [
+        "total duration",
+        "total size",
+        "how long",
+        "length",
+        "duration",
+        "calculating",
+        "greater or equal",
+        "at least"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/app.html?lang=en",
+      "content": "Above the playlist you see the number of tracks, the “Total size” and the “Total duration”. The duration already counts trims, pauses and crossfades; removing silence is not included yet.\n“calculating …” means the browser is still reading the lengths. A “≥” in front means the browser could not read the length of at least one file (for example OGG/OPUS in Safari); the real duration is then longer. The file is still joined normally.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/components/FileList.vue"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/stores/converter.ts"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.bedienung.zuschneiden.de",
+      "tool_id": "playliste-konverter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Einen Track zuschneiden (Start und Ende festlegen)",
+      "keywords": [
+        "zuschneiden",
+        "schneiden",
+        "kürzen",
+        "trimmen",
+        "start",
+        "ende",
+        "intro weg",
+        "nur teil",
+        "ganzen track verwenden"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/app.html",
+      "content": "1. Klicken Sie in der Zeile auf das Scheren-Symbol „Zuschneiden“.\n2. Tragen Sie „Start“ und/oder „Ende“ als Minuten:Sekunden ein, zum Beispiel 0:15 oder 3:02,5. Ein leeres Feld bedeutet Anfang bzw. Ende des Tracks.\n3. Mit Enter oder beim Verlassen des Feldes wird der Bereich übernommen; die Zeile zeigt dann „geschnitten 0:15–3:02,5“.\n„Ganzen Track verwenden“ hebt den Zuschnitt auf. Liegt das Ende vor dem Start oder hinter dem Track, erscheint „Ungültiger Bereich …“.\nDer Zuschnitt wirkt nur in der fertigen Datei, Ihre Originaldatei bleibt unverändert. Zugeschnittene Tracks werden neu kodiert.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/components/TrimEditor.vue"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/utils/format.ts"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "server/trim.js",
+          "lines": "20-140"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.bedienung.zuschneiden.en",
+      "tool_id": "playliste-konverter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Trim a track (set start and end)",
+      "keywords": [
+        "trim",
+        "cut",
+        "shorten",
+        "start",
+        "end",
+        "remove intro",
+        "only part",
+        "use whole track"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/app.html?lang=en",
+      "content": "1. Click the scissors icon “Trim” in the row.\n2. Enter “Start” and/or “End” as minutes:seconds, for example 0:15 or 3:02.5. An empty field means the start or end of the track.\n3. Press Enter or leave the field to apply the range; the row then shows “trimmed 0:15–3:02.5”.\n“Use whole track” removes the trim. If the end is before the start or beyond the track, “Invalid range …” appears.\nThe trim only affects the finished file; your original file stays unchanged. Trimmed tracks are re-encoded.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/components/TrimEditor.vue"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/utils/format.ts"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "server/trim.js",
+          "lines": "20-140"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.bedienung.voreinstellungen.de",
+      "tool_id": "playliste-konverter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Voreinstellungen „Sprache“, „Musik“ und „Archiv“",
+      "keywords": [
+        "voreinstellung",
+        "preset",
+        "sprache",
+        "musik",
+        "archiv",
+        "podcast",
+        "hörbuch",
+        "empfehlung",
+        "welche einstellung"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/app.html",
+      "content": "Die drei Knöpfe unter „Voreinstellung“ setzen Format, Bitrate und Kanäle auf einmal:\n- „Sprache“: MP3, 64 kbps, Mono. Für Podcasts, Hörbücher und Sprachaufnahmen; kleine Dateien.\n- „Musik“: MP3, 192 kbps, Stereo. Guter Standard für Musik.\n- „Archiv“: MP3, 320 kbps, Stereo. Höchste MP3-Qualität.\nÄndern Sie danach Format, Bitrate oder Mono selbst, ist keine Voreinstellung mehr hervorgehoben.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/components/FormatSelector.vue"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/constants.ts"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.bedienung.voreinstellungen.en",
+      "tool_id": "playliste-konverter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Presets “Speech”, “Music” and “Archive”",
+      "keywords": [
+        "preset",
+        "speech",
+        "music",
+        "archive",
+        "podcast",
+        "audiobook",
+        "recommendation",
+        "which setting"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/app.html?lang=en",
+      "content": "The three buttons under “Preset” set format, bitrate and channels at once:\n- “Speech”: MP3, 64 kbps, mono. For podcasts, audiobooks and voice recordings; small files.\n- “Music”: MP3, 192 kbps, stereo. A good default for music.\n- “Archive”: MP3, 320 kbps, stereo. Highest MP3 quality.\nIf you then change format, bitrate or mono yourself, no preset is highlighted any more.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/components/FormatSelector.vue"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/constants.ts"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.bedienung.format-waehlen.de",
+      "tool_id": "playliste-konverter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Ausgabeformat wählen: MP3, WebM oder OGG?",
+      "keywords": [
+        "ausgabeformat",
+        "format wählen",
+        "mp3 oder webm",
+        "webm",
+        "ogg",
+        "opus",
+        "vorbis",
+        "welches format",
+        "kompatibel",
+        "auto",
+        "handy"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/app.html",
+      "content": "Unter „Ausgabeformat“ wählen Sie:\n- „MP3“ (Standard, „Universell kompatibel“): spielt praktisch überall, auch im Auto und auf älteren Geräten. Nur MP3 kann ein Cover tragen.\n- „WebM (Opus)“ („Kompakt, modern“): bei gleicher Bitrate meist besser als MP3, ideal für Browser und Web; höchstens 256 kbps.\n- „OGG (Vorbis)“ („Open Source“): freies Format, verbreitet in Spielen und unter Linux.\nIm Zweifel MP3. Titel, Künstler, Album und Kapitel bekommen alle drei Formate.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/components/FormatSelector.vue"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/constants.ts"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.bedienung.format-waehlen.en",
+      "tool_id": "playliste-konverter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Choose the output format: MP3, WebM or OGG?",
+      "keywords": [
+        "output format",
+        "choose format",
+        "mp3 or webm",
+        "webm",
+        "ogg",
+        "opus",
+        "vorbis",
+        "which format",
+        "compatible",
+        "car",
+        "phone"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/app.html?lang=en",
+      "content": "Under “Output Format” you choose:\n- “MP3” (default, “Universal compatibility”): plays practically everywhere, also in cars and on older devices. Only MP3 can carry a cover.\n- “WebM (Opus)” (“Compact, modern”): usually better than MP3 at the same bitrate, ideal for browsers and the web; at most 256 kbps.\n- “OGG (Vorbis)” (“Open source”): a free format, common in games and on Linux.\nIf unsure, choose MP3. Title, artist, album and chapters are written in all three formats.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/components/FormatSelector.vue"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/constants.ts"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.technik.bitrate.de",
+      "tool_id": "playliste-konverter",
+      "lang": "de",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Audioqualität (Bitrate): was bedeuten 64 bis 320 kbps?",
+      "keywords": [
+        "bitrate",
+        "audioqualität",
+        "qualität",
+        "kbps",
+        "64",
+        "128",
+        "192",
+        "256",
+        "320",
+        "dateigröße",
+        "kleinere datei",
+        "maximum"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/app.html",
+      "content": "Unter „Audioqualität“ wählen Sie die Bitrate: 64 kbps „Niedrig“ (Sprache), 128 „Standard“, 192 „Hoch“ (Standard der App), 256 „Sehr hoch“ und 320 „Maximum“. Bei WebM endet die Auswahl bei 256 kbps.\nHöhere Bitrate bedeutet bessere Qualität und größere Datei. Grob gilt: 1 Stunde Audio sind bei 128 kbps etwa 58 MB, bei 320 kbps etwa 144 MB.\nDie fertige Datei ist nie größer als gewählt. Liegen alle Tracks schon als MP3 mit höchstens der gewählten Bitrate vor (und ist keine Bearbeitung gewählt), werden sie ohne Neukodierung übernommen; eine höhere Bitrate als die der Quelle würde die Qualität ohnehin nicht verbessern.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/components/FormatSelector.vue"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/constants.ts"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "server/audio.js"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "server/conversion.js"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.technik.bitrate.en",
+      "tool_id": "playliste-konverter",
+      "lang": "en",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Audio quality (bitrate): what do 64 to 320 kbps mean?",
+      "keywords": [
+        "bitrate",
+        "audio quality",
+        "quality",
+        "kbps",
+        "64",
+        "128",
+        "192",
+        "256",
+        "320",
+        "file size",
+        "smaller file",
+        "maximum"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/app.html?lang=en",
+      "content": "Under “Audio Quality” you choose the bitrate: 64 kbps “Low” (speech), 128 “Standard”, 192 “High” (the app default), 256 “Very high” and 320 “Maximum”. For WebM the choice ends at 256 kbps.\nA higher bitrate means better quality and a larger file. Roughly: 1 hour of audio is about 58 MB at 128 kbps and about 144 MB at 320 kbps.\nThe finished file is never larger than chosen. If all tracks are already MP3 at no more than the chosen bitrate (and no editing is selected), they are taken over without re-encoding; a higher bitrate than the source would not improve the quality anyway.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/components/FormatSelector.vue"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/constants.ts"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "server/audio.js"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "server/conversion.js"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.bedienung.mono.de",
+      "tool_id": "playliste-konverter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Ausgabe in Mono statt Stereo",
+      "keywords": [
+        "mono",
+        "mono-datei",
+        "monodatei",
+        "stereo",
+        "ein kanal",
+        "kanäle",
+        "sprache",
+        "podcast",
+        "kleiner"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/app.html",
+      "content": "Setzen Sie unter der Audioqualität das Häkchen „Mono (ein Kanal, z. B. für Sprache)“. Die Stereo-Spuren werden dann zu einem Kanal zusammengemischt. Das lohnt sich bei Sprachaufnahmen; bei Musik geht die Räumlichkeit verloren.\nDie Voreinstellung „Sprache“ setzt Mono automatisch, „Musik“ und „Archiv“ setzen Stereo.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/components/FormatSelector.vue"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "server/audio.js"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.bedienung.mono.en",
+      "tool_id": "playliste-konverter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Output in mono instead of stereo",
+      "keywords": [
+        "mono",
+        "mono file",
+        "stereo",
+        "one channel",
+        "channels",
+        "speech",
+        "podcast",
+        "smaller"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/app.html?lang=en",
+      "content": "Tick “Mono (one channel, e.g. for speech)” below the audio quality. The stereo tracks are then mixed down to one channel. This is worth it for voice recordings; for music the stereo image is lost.\nThe “Speech” preset sets mono automatically, “Music” and “Archive” set stereo.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/components/FormatSelector.vue"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "server/audio.js"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.technik.einstellungen-gespeichert.de",
+      "tool_id": "playliste-konverter",
+      "lang": "de",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Merkt sich der Wiedergabelisten-Konverter meine Einstellungen?",
+      "keywords": [
+        "gespeichert",
+        "merken",
+        "einstellungen",
+        "beim nächsten mal",
+        "standard",
+        "zurücksetzen",
+        "localstorage"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/app.html",
+      "content": "Ja, für Format, Bitrate, Mono, Übergang samt Dauer, „Lautstärke der Tracks angleichen“ und „Stille am Anfang und Ende entfernen“. Sie werden nur in Ihrem Browser gespeichert (localStorage) und gelten beim nächsten Besuch wieder.\nNicht gespeichert werden die Playlist selbst, Zuschnitte, Dateiname, Tags und Cover; die gelten nur für die aktuelle Playlist. Im privaten Modus gelten die Einstellungen nur bis zum Schließen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/utils/storage.ts"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/stores/converter.ts"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.technik.einstellungen-gespeichert.en",
+      "tool_id": "playliste-konverter",
+      "lang": "en",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Does the Playlist Converter remember my settings?",
+      "keywords": [
+        "saved",
+        "remember",
+        "settings",
+        "next time",
+        "default",
+        "reset",
+        "localstorage"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/app.html?lang=en",
+      "content": "Yes, for format, bitrate, mono, transition and its duration, “Even out track loudness” and “Remove silence at start and end”. They are stored only in your browser (localStorage) and apply again on your next visit.\nNot stored are the playlist itself, trims, file name, tags and cover; they apply only to the current playlist. In private mode the settings last only until you close the window.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/utils/storage.ts"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/stores/converter.ts"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.bedienung.uebergaenge.de",
+      "tool_id": "playliste-konverter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Pause oder Crossfade zwischen den Tracks",
+      "keywords": [
+        "übergang",
+        "crossfade",
+        "überblenden",
+        "überblendung",
+        "pause",
+        "lücke",
+        "stille zwischen",
+        "direkt",
+        "nahtlos",
+        "gapless",
+        "dj mix",
+        "dauer"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/app.html",
+      "content": "Unter „Übergänge und Bearbeitung“ → „Zwischen den Tracks“ wählen Sie:\n- „Direkt“ (Standard): die Tracks folgen ohne zusätzliche Pause aufeinander.\n- „Pause“: zwischen zwei Tracks wird Stille eingefügt.\n- „Crossfade“: das Ende eines Tracks wird in den Anfang des nächsten überblendet.\nBei „Pause“ und „Crossfade“ stellen Sie mit dem Regler „Dauer“ 0,5 bis 10 Sekunden in halben Sekunden ein (Standard 2 s). Ein Crossfade macht die Datei kürzer, eine Pause länger; die Gesamtdauer über der Liste rechnet das schon ein. Übergänge brauchen eine Neukodierung.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/components/MixOptions.vue"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "server/transitions.js",
+          "lines": "25-180"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.bedienung.uebergaenge.en",
+      "tool_id": "playliste-konverter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Pause or crossfade between the tracks",
+      "keywords": [
+        "transition",
+        "crossfade",
+        "fade",
+        "pause",
+        "gap",
+        "silence between",
+        "direct",
+        "seamless",
+        "gapless",
+        "dj mix",
+        "duration"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/app.html?lang=en",
+      "content": "Under “Transitions and editing” → “Between tracks” you choose:\n- “Direct” (default): the tracks follow each other without an extra pause.\n- “Pause”: silence is inserted between two tracks.\n- “Crossfade”: the end of one track fades into the start of the next.\nFor “Pause” and “Crossfade”, the “Duration” slider sets 0.5 to 10 seconds in half seconds (default 2 s). A crossfade makes the file shorter, a pause longer; the total duration above the list already accounts for this. Transitions require re-encoding.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/components/MixOptions.vue"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "server/transitions.js",
+          "lines": "25-180"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.bedienung.lautstaerke-angleichen.de",
+      "tool_id": "playliste-konverter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Lautstärke der Tracks angleichen (−16 LUFS)",
+      "keywords": [
+        "lautstärke angleichen",
+        "lautheit",
+        "normalisieren",
+        "lufs",
+        "zu leise",
+        "zu laut",
+        "gleich laut",
+        "unterschiedlich laut"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/app.html",
+      "content": "Setzen Sie unter „Übergänge und Bearbeitung“ das Häkchen „Lautstärke der Tracks angleichen“. Jeder Track wird dann auf eine Lautheit von −16 LUFS gebracht, mit Spitzen höchstens −1,5 dBTP. Leise und laute Tracks klingen danach etwa gleich laut.\nDie Angleichung braucht eine Neukodierung; die Konvertierung dauert dadurch etwas länger. Für genauere Einstellungen (anderer Zielwert, nur einzelne Dateien) gibt es den Audio-Normalizer, der im Browser arbeitet.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/components/MixOptions.vue"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "server/audio.js"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.bedienung.lautstaerke-angleichen.en",
+      "tool_id": "playliste-konverter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Even out track loudness (−16 LUFS)",
+      "keywords": [
+        "even out loudness",
+        "loudness",
+        "normalize",
+        "lufs",
+        "too quiet",
+        "too loud",
+        "same volume",
+        "different volume"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/app.html?lang=en",
+      "content": "Tick “Even out track loudness” under “Transitions and editing”. Every track is then brought to a loudness of −16 LUFS, with peaks at most −1.5 dBTP. Quiet and loud tracks then sound about equally loud.\nLoudness matching requires re-encoding, so the conversion takes a little longer. For finer control (another target value, single files only) there is the Audio Normalizer, which works in the browser.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/components/MixOptions.vue"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "server/audio.js"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.bedienung.stille-entfernen.de",
+      "tool_id": "playliste-konverter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Stille am Anfang und Ende der Tracks entfernen",
+      "keywords": [
+        "stille entfernen",
+        "stille",
+        "leise stellen",
+        "pause am anfang",
+        "pause am ende",
+        "lücken",
+        "abschneiden"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/app.html",
+      "content": "Setzen Sie unter „Übergänge und Bearbeitung“ das Häkchen „Stille am Anfang und Ende entfernen“. Der Server schneidet dann am Rand jedes Tracks stille Stellen ab, zum Beispiel vor dem Intro oder nach dem Ausklang. Als still gilt, was mindestens 0,2 Sekunden leiser als −50 dB ist.\nStille mitten im Track bleibt erhalten. Die Funktion lässt sich mit einem Zuschnitt kombinieren; es gilt dann der engere Bereich. Sie braucht eine Neukodierung.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/components/MixOptions.vue"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "server/trim.js",
+          "lines": "14-110"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.bedienung.stille-entfernen.en",
+      "tool_id": "playliste-konverter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Remove silence at the start and end of the tracks",
+      "keywords": [
+        "remove silence",
+        "silence",
+        "quiet parts",
+        "pause at start",
+        "pause at end",
+        "gaps",
+        "cut off"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/app.html?lang=en",
+      "content": "Tick “Remove silence at start and end” under “Transitions and editing”. The server then cuts silent parts at the edges of every track, for example before the intro or after the fade-out. Silent means quieter than −50 dB for at least 0.2 seconds.\nSilence in the middle of a track is kept. The option can be combined with a trim; the narrower range then applies. It requires re-encoding.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/components/MixOptions.vue"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "server/trim.js",
+          "lines": "14-110"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.technik.neukodierung.de",
+      "tool_id": "playliste-konverter",
+      "lang": "de",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Werden die Tracks neu kodiert? Verlustfrei oder nicht?",
+      "keywords": [
+        "neukodierung",
+        "verlustfrei",
+        "qualitätsverlust",
+        "ohne neukodierung",
+        "stream copy",
+        "abtastrate",
+        "samplerate",
+        "warum dauert",
+        "schneller"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/app.html",
+      "content": "Ohne Neukodierung (verlustfrei und am schnellsten) werden die Tracks nur übernommen, wenn alle MP3 sind, gleiche Abtastrate und Kanalzahl haben, keine über der gewählten Bitrate liegt und weder Übergang, Lautstärke-Angleichung, Stille-Entfernung noch Zuschnitt gewählt sind.\nIn allen anderen Fällen wird jeder Track dekodiert und im gewählten Format neu kodiert, auch beim Mischen von Formaten. Die Abtastrate ist dann 44,1 oder 48 kHz (bei WebM immer 48 kHz). Der Hinweis „Übergänge, Angleichung und Zuschnitt brauchen eine Neukodierung …“ erscheint, sobald eine solche Bearbeitung gewählt ist.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "server/conversion.js"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "server/audio.js"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "server/parallel.js",
+          "lines": "60-90"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.technik.neukodierung.en",
+      "tool_id": "playliste-konverter",
+      "lang": "en",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Are the tracks re-encoded? Lossless or not?",
+      "keywords": [
+        "re-encoding",
+        "lossless",
+        "quality loss",
+        "without re-encoding",
+        "stream copy",
+        "sample rate",
+        "why does it take",
+        "faster"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/app.html?lang=en",
+      "content": "Without re-encoding (lossless and fastest) the tracks are only taken over when all are MP3, have the same sample rate and channel count, none is above the chosen bitrate, and no transition, loudness matching, silence removal or trim is selected.\nIn all other cases every track is decoded and re-encoded in the chosen format, also when formats are mixed. The sample rate is then 44.1 or 48 kHz (always 48 kHz for WebM). The note “Transitions, loudness matching and trimming need re-encoding …” appears as soon as such editing is selected.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "server/conversion.js"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "server/audio.js"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "server/parallel.js",
+          "lines": "60-90"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.bedienung.dateiname.de",
+      "tool_id": "playliste-konverter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Dateinamen der fertigen Playlist festlegen",
+      "keywords": [
+        "dateiname",
+        "name der datei",
+        "umbenennen",
+        "playlist.mp3",
+        "download als",
+        "sonderzeichen"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/app.html",
+      "content": "Klappen Sie „Dateiname und Tags (optional)“ auf und tragen Sie unter „Dateiname“ den Namen ohne Endung ein, höchstens 100 Zeichen. Darunter steht „Download als: …“ mit dem fertigen Namen; die Endung (.mp3, .webm, .ogg) kommt automatisch dazu.\nOhne Eingabe heißt die Datei „playlist“. Zeichen wie / \\ : * ? \" < > | werden durch einen Unterstrich ersetzt; Umlaute und Leerzeichen bleiben erhalten.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/components/OutputDetails.vue"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "server/metadata.js",
+          "lines": "30-60"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.bedienung.dateiname.en",
+      "tool_id": "playliste-konverter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Set the file name of the finished playlist",
+      "keywords": [
+        "file name",
+        "filename",
+        "rename",
+        "playlist.mp3",
+        "downloads as",
+        "special characters"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/app.html?lang=en",
+      "content": "Expand “File name and tags (optional)” and enter the name without extension under “File name”, at most 100 characters. Below it, “Downloads as: …” shows the final name; the extension (.mp3, .webm, .ogg) is added automatically.\nWithout input the file is called “playlist”. Characters such as / \\ : * ? \" < > | are replaced by an underscore; umlauts and spaces are kept.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/components/OutputDetails.vue"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "server/metadata.js",
+          "lines": "30-60"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.bedienung.tags.de",
+      "tool_id": "playliste-konverter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Titel, Künstler und Album (Tags) eintragen",
+      "keywords": [
+        "tags",
+        "metadaten",
+        "titel",
+        "künstler",
+        "interpret",
+        "album",
+        "id3",
+        "id3-tags"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/app.html",
+      "content": "Unter „Dateiname und Tags (optional)“ gibt es die Felder „Titel“, „Künstler“ und „Album“ (je bis 200 Zeichen). Ausgefüllte Felder werden in die fertige Datei geschrieben, bei MP3 als ID3-Tags, bei WebM und OGG als Metadaten. Leere Felder werden weggelassen.\nDie Tags der einzelnen Tracks werden nicht übernommen; die Tracknamen stehen stattdessen in den Kapiteln.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/components/OutputDetails.vue"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "server/metadata.js",
+          "lines": "1-75"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.bedienung.tags.en",
+      "tool_id": "playliste-konverter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Enter title, artist and album (tags)",
+      "keywords": [
+        "tags",
+        "metadata",
+        "title",
+        "artist",
+        "album",
+        "id3",
+        "id3 tags"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/app.html?lang=en",
+      "content": "Under “File name and tags (optional)” there are the fields “Title”, “Artist” and “Album” (up to 200 characters each). Filled fields are written into the finished file, as ID3 tags for MP3 and as metadata for WebM and OGG. Empty fields are left out.\nThe tags of the individual tracks are not taken over; the track names are in the chapters instead.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/components/OutputDetails.vue"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "server/metadata.js",
+          "lines": "1-75"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.bedienung.cover.de",
+      "tool_id": "playliste-konverter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Ein Cover-Bild in die Playlist einbetten",
+      "keywords": [
+        "cover",
+        "coverbild",
+        "albumcover",
+        "bild einbetten",
+        "artwork",
+        "jpeg",
+        "png",
+        "cover fehlt",
+        "cover hinzufügen",
+        "cover einfügen"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/app.html",
+      "content": "Unter „Dateiname und Tags (optional)“ → „Cover“ klicken Sie auf „Bild wählen“ und nehmen ein JPEG- oder PNG-Bild bis 5 MB. Eine kleine Vorschau erscheint; „Bild ändern“ und „Entfernen“ stehen daneben.\nDas Cover wird nur bei MP3 eingebettet. Ist WebM oder OGG gewählt, erscheint „Das Cover wird nur bei MP3 eingebettet; für WebM/OGG bleibt es weg.“, und das Bild wird nicht hochgeladen. Andere Bildformate oder größere Dateien lehnt die App mit „Das Cover muss ein JPEG- oder PNG-Bild bis 5 MB sein.“ ab.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/components/OutputDetails.vue"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/constants.ts"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "server/metadata.js",
+          "lines": "60-100"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.bedienung.cover.en",
+      "tool_id": "playliste-konverter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Embed a cover image in the playlist",
+      "keywords": [
+        "cover",
+        "cover image",
+        "album art",
+        "embed image",
+        "artwork",
+        "jpeg",
+        "png",
+        "cover missing",
+        "add cover"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/app.html?lang=en",
+      "content": "Under “File name and tags (optional)” → “Cover”, click “Choose image” and pick a JPEG or PNG image up to 5 MB. A small preview appears; “Change image” and “Remove” are next to it.\nThe cover is embedded in MP3 only. If WebM or OGG is selected, “The cover is only embedded in MP3; it is left out for WebM/OGG.” appears and the image is not uploaded. Other image formats or larger files are rejected with “The cover must be a JPEG or PNG image up to 5 MB.”",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/components/OutputDetails.vue"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/constants.ts"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "server/metadata.js",
+          "lines": "60-100"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.bedienung.konvertieren.de",
+      "tool_id": "playliste-konverter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Konvertierung starten und Fortschritt verstehen",
+      "keywords": [
+        "konvertieren",
+        "starten",
+        "track(s) konvertieren",
+        "fortschritt",
+        "prozent",
+        "wie lange",
+        "dauer",
+        "hochladen",
+        "restzeit",
+        "geschwindigkeit"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/app.html",
+      "content": "Klicken Sie auf „… Track(s) konvertieren“ unter den Einstellungen. Dann passiert:\n1. „Dateien werden hochgeladen...“: die Tracks gehen einzeln nacheinander zum Server. Der Balken läuft dabei bis 30 %; daneben stehen Upload-Geschwindigkeit und „Verbleibend“.\n2. „Konvertierung läuft...“: der Server fügt die Tracks zusammen, der Balken läuft von 30 bis 100 %. Ist der Server ausgelastet, steht dort „In der Warteschlange – Position …“.\n3. „Konvertierung abgeschlossen!“ mit Dateigröße und Download-Knopf.\nDie Dauer hängt vor allem von Ihrer Upload-Geschwindigkeit ab, dazu von Größe und Bearbeitung. Lassen Sie den Tab offen; Schließen oder Neuladen bricht den Vorgang ab (die Seite fragt vorher nach).",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/App.vue"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/components/ConversionProgress.vue"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/stores/converter.ts"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/api/converter.ts"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.bedienung.konvertieren.en",
+      "tool_id": "playliste-konverter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Start the conversion and understand the progress",
+      "keywords": [
+        "convert",
+        "start",
+        "convert track(s)",
+        "progress",
+        "percent",
+        "how long",
+        "duration",
+        "upload",
+        "remaining time",
+        "speed"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/app.html?lang=en",
+      "content": "Click “… Convert track(s)” below the settings. Then:\n1. “Uploading files...”: the tracks are sent to the server one after another. The bar runs up to 30 %; upload speed and “Remaining” are shown next to it.\n2. “Converting...”: the server joins the tracks, the bar runs from 30 to 100 %. If the server is busy, it shows “Waiting in queue – position …”.\n3. “Conversion completed!” with the file size and the download button.\nThe time depends mainly on your upload speed, plus size and editing. Keep the tab open; closing or reloading cancels the process (the page asks first).",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/App.vue"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/components/ConversionProgress.vue"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/stores/converter.ts"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/api/converter.ts"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.bedienung.abbrechen.de",
+      "tool_id": "playliste-konverter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Eine laufende Konvertierung abbrechen",
+      "keywords": [
+        "abbrechen",
+        "stoppen",
+        "cancel",
+        "abbruch",
+        "aufhören",
+        "versehentlich gestartet"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/app.html",
+      "content": "Klicken Sie während Upload oder Konvertierung auf „Abbrechen“. Der Vorgang stoppt, der Server beendet die Verarbeitung und löscht die bereits hochgeladenen Dateien sofort; es erscheint „Vorgang abgebrochen“.\nIhre Playlist mit allen Einstellungen bleibt erhalten, Sie können direkt erneut „Track(s) konvertieren“ klicken.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/components/ConversionProgress.vue"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/stores/converter.ts"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "server/app.js"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.bedienung.abbrechen.en",
+      "tool_id": "playliste-konverter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Cancel a running conversion",
+      "keywords": [
+        "cancel",
+        "stop",
+        "abort",
+        "started by mistake"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/app.html?lang=en",
+      "content": "Click “Cancel” during the upload or conversion. The process stops, the server ends the processing and deletes the files already uploaded right away; “Cancelled” appears.\nYour playlist with all settings is kept, so you can click “Convert track(s)” again straight away.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/components/ConversionProgress.vue"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/stores/converter.ts"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "server/app.js"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.technik.warteschlange.de",
+      "tool_id": "playliste-konverter",
+      "lang": "de",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "„In der Warteschlange – Position …“: warum wartet meine Konvertierung?",
+      "keywords": [
+        "warteschlange",
+        "position",
+        "wartet",
+        "queue",
+        "ausgelastet",
+        "hängt",
+        "bleibt stehen",
+        "balken bewegt sich nicht"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/app.html",
+      "content": "Der Server wandelt höchstens drei Playlists gleichzeitig um. Weitere Aufträge warten der Reihe nach; die App zeigt „In der Warteschlange – Position …“, und der Balken steht so lange. Sobald ein Platz frei ist, startet Ihre Konvertierung von selbst.\nLassen Sie den Tab geöffnet; „Abbrechen“ nimmt den Auftrag aus der Warteschlange.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "server/queue.js",
+          "lines": "1-75"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "server/config.js",
+          "lines": "13"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.technik.warteschlange.en",
+      "tool_id": "playliste-konverter",
+      "lang": "en",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "“Waiting in queue – position …”: why is my conversion waiting?",
+      "keywords": [
+        "queue",
+        "position",
+        "waiting",
+        "busy",
+        "stuck",
+        "not moving",
+        "progress bar not moving"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/app.html?lang=en",
+      "content": "The server converts at most three playlists at the same time. Further jobs wait in turn; the app shows “Waiting in queue – position …” and the bar stands still meanwhile. As soon as a slot is free, your conversion starts by itself.\nKeep the tab open; “Cancel” removes the job from the queue.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "server/queue.js",
+          "lines": "1-75"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "server/config.js",
+          "lines": "13"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.bedienung.upload-fortsetzen.de",
+      "tool_id": "playliste-konverter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Upload unterbrochen: „Upload fortsetzen“",
+      "keywords": [
+        "upload unterbrochen",
+        "upload fortsetzen",
+        "verbindung unterbrochen",
+        "neuer versuch",
+        "wlan weg",
+        "abgebrochen",
+        "weitermachen"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/app.html",
+      "content": "Bricht die Verbindung beim Hochladen ab, versucht die App dieselbe Datei automatisch bis zu viermal erneut („Verbindung unterbrochen, neuer Versuch 1 von 4 …“).\nKlappt das nicht, erscheint „Der Upload wurde unterbrochen …“ mit dem Knopf „Upload fortsetzen“. Die schon übertragenen Dateien bleiben eine Stunde auf dem Server; beim Fortsetzen werden nur die fehlenden hochgeladen.\nÄndern Sie vorher die Playlist (Tracks, Reihenfolge), passt das Fortsetzen nicht mehr; dann einfach neu konvertieren. „Der unterbrochene Upload ist auf dem Server nicht mehr vorhanden“ heißt, die Stunde ist abgelaufen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/api/converter.ts",
+          "lines": "57-170"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/stores/converter.ts"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/App.vue"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.bedienung.upload-fortsetzen.en",
+      "tool_id": "playliste-konverter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Upload interrupted: “Resume upload”",
+      "keywords": [
+        "upload interrupted",
+        "resume upload",
+        "connection lost",
+        "retrying",
+        "wifi dropped",
+        "aborted",
+        "continue"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/app.html?lang=en",
+      "content": "If the connection drops during the upload, the app automatically retries the same file up to four times (“Connection lost, retrying (1 of 4) …”).\nIf that does not help, “The upload was interrupted …” appears with the button “Resume upload”. The files already sent stay on the server for one hour; resuming uploads only the missing ones.\nIf you change the playlist first (tracks, order), resuming no longer fits; simply convert again. “The interrupted upload is no longer on the server” means the hour has passed.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/api/converter.ts",
+          "lines": "57-170"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/stores/converter.ts"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/App.vue"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.bedienung.herunterladen.de",
+      "tool_id": "playliste-konverter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Die fertige Playlist herunterladen",
+      "keywords": [
+        "herunterladen",
+        "download",
+        "speichern",
+        "speichern unter",
+        "zweites mal",
+        "erneut herunterladen",
+        "wo ist die datei"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/app.html",
+      "content": "Klicken Sie nach „Konvertierung abgeschlossen!“ auf „„Name.mp3“ herunterladen“. In Chrome und Edge öffnet sich ein „Speichern unter“-Dialog, in dem Sie den Ort wählen; in anderen Browsern landet die Datei im Download-Ordner.\nNach dem ersten vollständigen Download wird die Datei auf dem Server gelöscht. Die App behält sie bis zum Schließen der Seite, sodass ein weiterer Klick oder die Weitergabe danach noch funktioniert (bei Dateien über 1 GB nur in Chrome und Edge). Brauchen Sie später noch eine Kopie, konvertieren Sie erneut.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/components/DownloadButton.vue"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "server/app.js"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.bedienung.herunterladen.en",
+      "tool_id": "playliste-konverter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Download the finished playlist",
+      "keywords": [
+        "download",
+        "save",
+        "save as",
+        "second time",
+        "download again",
+        "where is the file"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/app.html?lang=en",
+      "content": "After “Conversion completed!”, click “Download “Name.mp3””. In Chrome and Edge a “Save as” dialog opens where you pick the location; in other browsers the file goes to the downloads folder.\nAfter the first complete download the file is deleted on the server. The app keeps it until you close the page, so another click or sending it on still works afterwards (for files over 1 GB only in Chrome and Edge). If you need another copy later, convert again.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/components/DownloadButton.vue"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "server/app.js"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.bedienung.kapitel-tracklist.de",
+      "tool_id": "playliste-konverter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Kapitel und Tracklist (TXT, CUE, M3U, PLS, JSON)",
+      "keywords": [
+        "kapitel",
+        "tracklist",
+        "titelliste",
+        "cue",
+        "cue-sheet",
+        "m3u",
+        "pls",
+        "json",
+        "txt",
+        "zeitmarken",
+        "springen zu track"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/app.html",
+      "content": "Ab zwei Tracks schreibt der Server jeden Track als Kapitel in die Datei (MP3, WebM und OGG), mit dem Dateinamen als Kapiteltitel. Player mit Kapitel-Unterstützung zeigen dann die einzelnen Titel und können zu ihnen springen.\nNach dem Konvertieren steht „… Kapitel eingebettet. Tracklist:“ mit fünf Links: „Text (.txt)“ mit Startzeiten, „CUE-Sheet (.cue)“ für Brennprogramme und DJ-Software, „M3U (.m3u)“ und „PLS (.pls)“, die auf Ihre Originaldateien verweisen (im selben Ordner speichern), und „JSON (.json)“. Die Listen entstehen in Ihrem Browser.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/components/DownloadButton.vue"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/utils/tracklist.ts",
+          "lines": "1-156"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "server/chapters.js",
+          "lines": "1-140"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.bedienung.kapitel-tracklist.en",
+      "tool_id": "playliste-konverter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Chapters and track list (TXT, CUE, M3U, PLS, JSON)",
+      "keywords": [
+        "chapters",
+        "track list",
+        "tracklist",
+        "cue",
+        "cue sheet",
+        "m3u",
+        "pls",
+        "json",
+        "txt",
+        "timestamps",
+        "jump to track"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/app.html?lang=en",
+      "content": "From two tracks on, the server writes every track as a chapter into the file (MP3, WebM and OGG), with the file name as chapter title. Players with chapter support then show the single titles and can jump to them.\nAfter converting, “… chapters embedded. Track list:” appears with five links: “Text (.txt)” with start times, “CUE sheet (.cue)” for burning programs and DJ software, “M3U (.m3u)” and “PLS (.pls)”, which point to your original files (save them in the same folder), and “JSON (.json)”. The lists are created in your browser.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/components/DownloadButton.vue"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/utils/tracklist.ts",
+          "lines": "1-156"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "server/chapters.js",
+          "lines": "1-140"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.bedienung.weitergeben.de",
+      "tool_id": "playliste-konverter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Fertige Playlist an Musikplayer oder Audio-Normalizer weitergeben",
+      "keywords": [
+        "weitergeben",
+        "musikplayer",
+        "ultimativer musikplayer",
+        "audio-normalisierer",
+        "normalizer",
+        "öffnen in",
+        "abspielen",
+        "neuer tab"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/app.html",
+      "content": "Unter dem Download-Knopf stehen „An Ultimativen Musikplayer weitergeben“ und „Im Audio-Normalisierer öffnen“. Ein Klick öffnet das Werkzeug in einem neuen Tab und übergibt die fertige Datei direkt im Browser, ohne erneuten Upload.\nBlockiert der Browser das neue Fenster, öffnet sich das Werkzeug im selben Tab. Bei „Weitergabe an den … fehlgeschlagen“ laden Sie die Datei herunter und öffnen sie im Zielwerkzeug selbst.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/components/DownloadButton.vue"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/constants.ts"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.bedienung.weitergeben.en",
+      "tool_id": "playliste-konverter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Send the finished playlist to the music player or Audio Normalizer",
+      "keywords": [
+        "send to",
+        "music player",
+        "ultimate music player",
+        "audio normalizer",
+        "open in",
+        "play",
+        "new tab"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/app.html?lang=en",
+      "content": "Below the download button there are “Send to Ultimate Music Player” and “Open in Audio Normalizer”. A click opens the tool in a new tab and hands over the finished file directly in the browser, without another upload.\nIf the browser blocks the new window, the tool opens in the same tab. If “Could not send the playlist to the …” appears, download the file and open it in the target tool yourself.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/components/DownloadButton.vue"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/constants.ts"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.bedienung.playlist-bild.de",
+      "tool_id": "playliste-konverter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Die Playlist als Bild speichern (z. B. für Instagram)",
+      "keywords": [
+        "bild",
+        "playlist als bild",
+        "instagram",
+        "teilen",
+        "social media",
+        "png",
+        "jpeg",
+        "hintergrundbild",
+        "titelliste bild",
+        "story"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/app.html",
+      "content": "Nach dem Konvertieren klappen Sie „Playlist als Bild speichern“ auf. Das Bild zeigt Name, Titel mit Länge und Gesamtdauer. Einstellbar sind:\n- „Format“ 1:1 (1080×1080) oder 2:3 (1080×1620), „Farbschema“ Dunkel oder Hell, „Dateityp“ PNG oder JPEG.\n- „Textfarbe“, „Hintergrundfarbe“ (mit „Farben zurücksetzen“), „Textgröße“ und „Textdeckkraft“.\n- „Hintergrundbild wählen“: PNG, JPEG oder WebP bis 20 MB, mit „Bilddeckkraft“.\n„Bild speichern“ lädt es herunter, „Teilen“ (auf Handys) öffnet das Teilen-Menü. Passen nicht alle Titel aufs Bild, steht unten „+ … weitere Titel“. Das Bild entsteht nur in Ihrem Browser.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/components/PlaylistImage.vue"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/utils/playlistImage.ts",
+          "lines": "1-560"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.bedienung.playlist-bild.en",
+      "tool_id": "playliste-konverter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Save the playlist as an image (e.g. for Instagram)",
+      "keywords": [
+        "image",
+        "playlist as image",
+        "instagram",
+        "share",
+        "social media",
+        "png",
+        "jpeg",
+        "background image",
+        "track list image",
+        "story"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/app.html?lang=en",
+      "content": "After converting, expand “Save playlist as image”. The image shows the name, the titles with their length and the total duration. You can set:\n- “Format” 1:1 (1080×1080) or 2:3 (1080×1620), “Color scheme” Dark or Light, “File type” PNG or JPEG.\n- “Text color”, “Background color” (with “Reset colors”), “Text size” and “Text opacity”.\n- “Choose background image”: PNG, JPEG or WebP up to 20 MB, with “Image opacity”.\n“Save image” downloads it, “Share” (on phones) opens the share menu. If not all titles fit, “+ … more tracks” appears at the bottom. The image is created only in your browser.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/components/PlaylistImage.vue"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/utils/playlistImage.ts",
+          "lines": "1-560"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.bedienung.neue-konvertierung.de",
+      "tool_id": "playliste-konverter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Neue Konvertierung starten oder Einstellungen ändern",
+      "keywords": [
+        "neue konvertierung",
+        "neu starten",
+        "nochmal",
+        "andere einstellungen",
+        "zurücksetzen",
+        "von vorne",
+        "gleiche playlist"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/app.html",
+      "content": "„Neue Konvertierung starten“ unter dem Ergebnis leert die Playlist samt Dateiname, Tags und Cover; Format und andere Einstellungen bleiben.\nMöchten Sie dieselbe Playlist mit anderen Einstellungen erneut erzeugen, laden Sie die Tracks wieder hinein. Nach einem Fehler setzt „Zurücksetzen“ nur den Vorgang zurück, die Playlist bleibt erhalten.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/components/DownloadButton.vue"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/stores/converter.ts"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/App.vue"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.bedienung.neue-konvertierung.en",
+      "tool_id": "playliste-konverter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Start a new conversion or change settings",
+      "keywords": [
+        "new conversion",
+        "start again",
+        "again",
+        "other settings",
+        "reset",
+        "from scratch",
+        "same playlist"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/app.html?lang=en",
+      "content": "“Start new conversion” below the result clears the playlist together with file name, tags and cover; format and other settings stay.\nTo create the same playlist again with other settings, add the tracks again. After an error, “Reset” only resets the process; the playlist is kept.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/components/DownloadButton.vue"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/stores/converter.ts"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/App.vue"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.technik.datenschutz.de",
+      "tool_id": "playliste-konverter",
+      "lang": "de",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Datenschutz: Was wird hochgeladen und wann gelöscht?",
+      "keywords": [
+        "datenschutz",
+        "hochgeladen",
+        "server",
+        "gelöscht",
+        "löschung",
+        "privat",
+        "sicher",
+        "dsgvo",
+        "dritte"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/",
+      "content": "Das Zusammenfügen läuft auf dem KodiniTools-Server. Beim Klick auf „Track(s) konvertieren“ werden übertragen (per HTTPS): die Audiodateien, bei MP3 das Cover, außerdem Dateiname, Tags, Tracknamen und Zuschnitte. Vorher bleibt alles in Ihrem Browser; auch Vorschau, Tracklist und Playlist-Bild entstehen nur lokal.\nLöschung laut Code: direkt nach dem ersten vollständigen Download; bei „Abbrechen“ oder Schließen des Tabs während des Vorgangs sofort; sonst automatisch eine Stunde nach der letzten Aktivität (letzter Upload oder Ende der Konvertierung). Ein unterbrochener Upload bleibt dafür eine Stunde fortsetzbar.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "server/app.js"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "server/lifecycle.js"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/api/converter.ts",
+          "lines": "297-311"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/components/PlaylistImage.vue"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.technik.datenschutz.en",
+      "tool_id": "playliste-konverter",
+      "lang": "en",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Privacy: what is uploaded and when is it deleted?",
+      "keywords": [
+        "privacy",
+        "uploaded",
+        "server",
+        "deleted",
+        "deletion",
+        "private",
+        "safe",
+        "gdpr",
+        "third parties"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/?lang=en",
+      "content": "Joining runs on the KodiniTools server. When you click “Convert track(s)”, the following is sent (via HTTPS): the audio files, the cover for MP3, plus file name, tags, track names and trims. Before that everything stays in your browser; the preview, track list and playlist image are also created locally.\nDeletion according to the code: right after the first complete download; immediately on “Cancel” or when the tab is closed during the process; otherwise automatically one hour after the last activity (last upload or end of the conversion). An interrupted upload can be resumed within that hour.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "server/app.js"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "server/lifecycle.js"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/api/converter.ts",
+          "lines": "297-311"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/components/PlaylistImage.vue"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.technik.grenzen.de",
+      "tool_id": "playliste-konverter",
+      "lang": "de",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Wie viele Tracks und wie groß? Grenzen: 500 MB pro Datei, 5 GB pro Playlist",
+      "keywords": [
+        "grenze",
+        "limit",
+        "maximal",
+        "500 mb",
+        "5 gb",
+        "wie viele dateien",
+        "anzahl",
+        "wie viele tracks",
+        "tracks zusammenfügen",
+        "anzahl tracks",
+        "50 tracks",
+        "größenwarnung",
+        "zu groß",
+        "playlist zu groß"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/app.html",
+      "content": "- Pro Datei höchstens 500 MB. Größere Dateien markiert die App beim Hinzufügen mit „Zu groß (max. 500 MB)“; „Track(s) konvertieren“ ist dann gesperrt, bis Sie sie entfernen.\n- Pro Playlist höchstens 5 GB. Ab 2,5 GB erscheint „Größere Playlist“, ab 4 GB „Sehr große Playlist“, über 5 GB „Playlist zu groß!“ mit gesperrtem Knopf.\n- Die Zahl der Tracks ist nicht fest begrenzt, auch nicht auf 50; es zählt die Gesamtgröße.\nZum Vergleich: 5 GB sind etwa 50 WAV-Tracks à 10 Minuten oder viele Stunden MP3. Mehr passt, wenn Sie die Tracks vorher in MP3 umwandeln.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "server/config.js",
+          "lines": "13-24"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/constants.ts"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/components/SizeWarning.vue"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "server/app.js"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.technik.grenzen.en",
+      "tool_id": "playliste-konverter",
+      "lang": "en",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "How many tracks and how large? Limits: 500 MB per file, 5 GB per playlist",
+      "keywords": [
+        "limit",
+        "maximum",
+        "500 mb",
+        "5 gb",
+        "how many files",
+        "number",
+        "how many tracks",
+        "join tracks",
+        "number of tracks",
+        "50 tracks",
+        "size warning",
+        "too large",
+        "playlist too large"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/app.html?lang=en",
+      "content": "- At most 500 MB per file. The app marks larger files with “Too large (max. 500 MB)” when adding; “Convert track(s)” is then blocked until you remove them.\n- At most 5 GB per playlist. From 2.5 GB “Larger Playlist” appears, from 4 GB “Very Large Playlist”, above 5 GB “Playlist too large!” with the button blocked.\n- The number of tracks has no fixed limit, not 50 either; the total size counts.\nFor comparison: 5 GB are about 50 WAV tracks of 10 minutes each, or many hours of MP3. More fits if you convert the tracks to MP3 first.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "server/config.js",
+          "lines": "13-24"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/constants.ts"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/components/SizeWarning.vue"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "server/app.js"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.technik.browser-geraete.de",
+      "tool_id": "playliste-konverter",
+      "lang": "de",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Funktioniert der Wiedergabelisten-Konverter auf dem Handy und in Safari?",
+      "keywords": [
+        "handy",
+        "smartphone",
+        "tablet",
+        "iphone",
+        "android",
+        "safari",
+        "firefox",
+        "chrome",
+        "browser",
+        "mobil",
+        "mobile daten"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/app.html",
+      "content": "Ja, die App läuft in aktuellen Browsern auf Computer, Tablet und Smartphone. Unterschiede:\n- Safari spielt OGG und OPUS in der Vorschau meist nicht ab („… kann in diesem Browser nicht abgespielt werden“) und kennt deren Länge nicht. Zusammengefügt werden sie trotzdem, denn das macht der Server.\n- Den „Speichern unter“-Dialog gibt es nur in Chrome und Edge; sonst geht der Download in den Download-Ordner.\n- Auf dem Handy ist der Upload über Mobilfunk oft langsam; nutzen Sie bei großen Playlists WLAN und lassen Sie den Tab im Vordergrund.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/components/DownloadButton.vue"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/utils/audioDuration.ts"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/stores/player.ts"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.technik.browser-geraete.en",
+      "tool_id": "playliste-konverter",
+      "lang": "en",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Does the Playlist Converter work on a phone and in Safari?",
+      "keywords": [
+        "phone",
+        "smartphone",
+        "tablet",
+        "iphone",
+        "android",
+        "safari",
+        "firefox",
+        "chrome",
+        "browser",
+        "mobile",
+        "mobile data"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/app.html?lang=en",
+      "content": "Yes, the app runs in current browsers on computer, tablet and smartphone. Differences:\n- Safari usually cannot play OGG and OPUS in the preview (“… cannot be played in this browser”) and does not know their length. They are still joined, because the server does that.\n- The “Save as” dialog exists only in Chrome and Edge; otherwise the download goes to the downloads folder.\n- On a phone, uploading over mobile data is often slow; use Wi-Fi for large playlists and keep the tab in the foreground.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/components/DownloadButton.vue"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/utils/audioDuration.ts"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/stores/player.ts"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.fehler.meldungen-upload.de",
+      "tool_id": "playliste-konverter",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "Fehlermeldungen beim Hochladen und was hilft",
+      "keywords": [
+        "fehlermeldung",
+        "upload fehlgeschlagen",
+        "zu groß",
+        "größer als",
+        "zu wenig freien speicher",
+        "zu viele anfragen",
+        "keine verbindung",
+        "sitzung abgelaufen",
+        "fehler"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/app.html",
+      "content": "- „Zu groß (max. 500 MB)“ bzw. „… eine Datei ist größer als 500 MB“: die markierte Datei entfernen oder vorher kleiner umwandeln (zum Beispiel WAV → MP3).\n- „… die Playlist ist größer als 5 GB“: Dateien entfernen.\n- „Der Server hat gerade zu wenig freien Speicher …“: in ein paar Minuten erneut versuchen.\n- „Zu viele Anfragen in kurzer Zeit …“: kurz warten und erneut versuchen.\n- „Keine Verbindung zum Server …“: Internetverbindung prüfen.\n- „Der Upload ist fehlgeschlagen …“ oder „Der Upload wurde unterbrochen …“: „Upload fortsetzen“ oder erneut konvertieren.\n- „Die Sitzung ist abgelaufen …“: die Dateien wurden nach einer Stunde gelöscht; neu konvertieren.\n„Zurücksetzen“ schließt die Meldung, die Playlist bleibt.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/stores/converter.ts"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/App.vue"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "server/app.js"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.fehler.meldungen-upload.en",
+      "tool_id": "playliste-konverter",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "Error messages when uploading and what helps",
+      "keywords": [
+        "error message",
+        "upload failed",
+        "too large",
+        "larger than",
+        "low on free storage",
+        "too many requests",
+        "no connection",
+        "session expired",
+        "error"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/app.html?lang=en",
+      "content": "- “Too large (max. 500 MB)” or “… a file is larger than 500 MB”: remove the marked file or make it smaller first (for example WAV → MP3).\n- “… the playlist is larger than 5 GB”: remove files.\n- “The server is low on free storage right now …”: try again in a few minutes.\n- “Too many requests in a short time …”: wait a moment and try again.\n- “No connection to the server …”: check your internet connection.\n- “The upload failed …” or “The upload was interrupted …”: “Resume upload” or convert again.\n- “The session has expired …”: the files were deleted after one hour; convert again.\n“Reset” closes the message; the playlist is kept.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/stores/converter.ts"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/App.vue"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "server/app.js"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.fehler.konvertierung-fehlgeschlagen.de",
+      "tool_id": "playliste-konverter",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "„Konnte nicht gelesen werden“ oder „Konvertierung fehlgeschlagen“",
+      "keywords": [
+        "konvertierung fehlgeschlagen",
+        "konnte nicht gelesen werden",
+        "datei beschädigt",
+        "kaputt",
+        "verbindung verloren",
+        "status",
+        "interner serverfehler",
+        "abgebrochen"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/app.html",
+      "content": "- „„Name“ konnte nicht gelesen werden. Bitte die Datei entfernen oder ersetzen.“: Diese Datei ist beschädigt, leer oder nur dem Namen nach ein Audioformat (zum Beispiel eine umbenannte Videodatei). Entfernen Sie sie oder wandeln Sie sie vorher mit dem Audio-Konverter um.\n- „Die Konvertierung ist fehlgeschlagen.“ oder „Interner Serverfehler …“: erneut versuchen; bleibt der Fehler, die Playlist in kleinere Teile aufteilen und den Support informieren.\n- „Verbindung zum Server verloren“ / „Der Status der Konvertierung konnte nicht abgefragt werden.“: Netz prüfen und neu konvertieren.\n- „Diese Playlist wird bereits konvertiert.“: es läuft schon ein Auftrag; warten oder „Zurücksetzen“.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/stores/converter.ts"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "server/conversion.js"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "server/watchdog.js",
+          "lines": "1-40"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.fehler.konvertierung-fehlgeschlagen.en",
+      "tool_id": "playliste-konverter",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "“Could not be read” or “Conversion failed”",
+      "keywords": [
+        "conversion failed",
+        "could not be read",
+        "damaged file",
+        "broken",
+        "connection lost",
+        "status",
+        "internal server error",
+        "aborted"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/app.html?lang=en",
+      "content": "- ““Name” could not be read. Please remove or replace the file.”: this file is damaged, empty or only named like an audio format (for example a renamed video file). Remove it or convert it first with the Audio Converter.\n- “The conversion failed.” or “Internal server error …”: try again; if the error stays, split the playlist into smaller parts and contact support.\n- “Lost connection to the server” / “The conversion status could not be retrieved.”: check the network and convert again.\n- “This playlist is already being converted.”: a job is already running; wait or click “Reset”.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/stores/converter.ts"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "server/conversion.js"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "server/watchdog.js",
+          "lines": "1-40"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.fehler.vorschau-fehler.de",
+      "tool_id": "playliste-konverter",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "Vorschau spielt nicht ab",
+      "keywords": [
+        "spielt nicht",
+        "kein ton",
+        "vorschau geht nicht",
+        "kann nicht abgespielt werden",
+        "wiedergabe blockiert",
+        "play geht nicht"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/app.html",
+      "content": "- „„Name“ kann in diesem Browser nicht abgespielt werden.“: Ihr Browser kann dieses Format nicht abspielen, typisch OGG/OPUS in Safari. Das betrifft nur die Vorschau; die fertige Datei wird trotzdem korrekt zusammengefügt. Zum Anhören einen anderen Browser nutzen.\n- „Der Browser hat die Wiedergabe blockiert …“: noch einmal auf Play klicken.\n- Kein Ton trotz laufender Zeit: Lautstärke in der Player-Leiste und am Gerät prüfen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/stores/player.ts"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/utils/audioDuration.ts"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    },
+    {
+      "id": "playliste-konverter.fehler.vorschau-fehler.en",
+      "tool_id": "playliste-konverter",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "Preview does not play",
+      "keywords": [
+        "does not play",
+        "no sound",
+        "preview not working",
+        "cannot be played",
+        "playback blocked",
+        "play not working"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/app.html?lang=en",
+      "content": "- ““Name” cannot be played in this browser.”: your browser cannot play this format, typically OGG/OPUS in Safari. This only affects the preview; the finished file is still joined correctly. Use another browser to listen.\n- “The browser blocked playback …”: click play once more.\n- No sound although time is running: check the volume in the player bar and on the device.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/stores/player.ts"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/utils/audioDuration.ts"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
+        }
+      ]
+    }
+  ]
+}

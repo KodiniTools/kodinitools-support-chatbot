@@ -419,20 +419,6 @@
       "content": "With the Favicon Generator: upload an image (PNG, JPG, WebP, GIF, BMP or SVG, up to 10 MB) or enter text or an emoji, and get the complete package: favicon.ico (16, 32, 48 px), PNG at 16 and 32 px, Apple touch icon 180 px, Android icons 192 and 512 px (also maskable), site.webmanifest and the matching HTML code. With an SVG source you also get favicon.svg. The icons are created on the KodiniTools server; your image is uploaded for this, processed in memory only and not stored permanently."
     },
     {
-      "id": "startseite.faq.faq-questions-q23-question.de",
-      "verdict": "korrigiert",
-      "reason": "Text: bis zu 50 Tracks, Ausgabe MP3 oder WebM, Löschung nach dem Download. Code: keine 50er-Grenze (500 MB pro Datei, 5 GB pro Playlist, 200 Dateien pro Upload-Anfrage), Ausgabe MP3, WebM oder OGG, Löschung nach dem Download, spätestens nach 1 Stunde (server/config.js:18-27,53).",
-      "source_hash": "208ac9981397",
-      "content": "Mit dem Wiedergabelisten-Konverter: Audiodateien (MP3, WAV, FLAC, M4A, AAC, OGG oder Opus) per Drag-and-Drop hochladen, die Reihenfolge festlegen und alles in eine einzige MP3-, WebM- oder OGG-Datei umwandeln. Erlaubt sind bis 500 MB pro Datei und 5 GB pro Playlist. Die Verarbeitung läuft auf dem KodiniTools-Server mit Fortschrittsanzeige; die Dateien werden nach dem Download gelöscht, spätestens nach 1 Stunde."
-    },
-    {
-      "id": "startseite.faq.faq-questions-q23-question.en",
-      "verdict": "korrigiert",
-      "reason": "Text: bis zu 50 Tracks, Ausgabe MP3 oder WebM, Löschung nach dem Download. Code: keine 50er-Grenze (500 MB pro Datei, 5 GB pro Playlist, 200 Dateien pro Upload-Anfrage), Ausgabe MP3, WebM oder OGG, Löschung nach dem Download, spätestens nach 1 Stunde (server/config.js:18-27,53).",
-      "source_hash": "a0938f28b1be",
-      "content": "With the Audio Playlist Converter: drag and drop audio files (MP3, WAV, FLAC, M4A, AAC, OGG or Opus), set their order and convert everything into a single MP3, WebM or OGG file. Up to 500 MB per file and 5 GB per playlist are allowed. Processing runs on the KodiniTools server with a progress display; the files are deleted after download, at the latest after 1 hour."
-    },
-    {
       "id": "collage-maker.anleitung.blog-fotocollage-erstellen-5.de",
       "verdict": "korrigiert",
       "reason": "Text: je nach Layout bis zu 9 Bilder pro Collage. Code: keine Obergrenze für die Anzahl der Bilder; die größte Rastervorlage hat 3×3 Felder; Eingabe PNG, JPG/JPEG, WebP bis 50 MB pro Bild (src/components/ImageUploader.vue:90; public/templates/default-templates.json).",
@@ -1031,6 +1017,30 @@
       "verdict": "ok",
       "reason": "Quelltext in Alarmtool #116 bzw. Kodinitools-Home #551 korrigiert; stimmt mit dem Code überein (Alarmtool main nach #115/#116).",
       "source_hash": "d331c0b56165"
+    },
+    {
+      "id": "playliste-konverter.faq.1-q.de",
+      "verdict": "ok",
+      "reason": "Stimmt mit dem Code überein: Upload erst bei „Track(s) konvertieren“, Zusammenfügen auf dem Server; „nur in Ihrem Browser“ bezieht sich auf Vorschau, Tracklist und Playlist-Bild. Löschung nach Download, bei Abbruch sofort, sonst 1 h nach letzter Aktivität (server/lifecycle.js, server/app.js nach PR #126).",
+      "source_hash": "a0d7e34bbee9"
+    },
+    {
+      "id": "playliste-konverter.faq.1-q.en",
+      "verdict": "ok",
+      "reason": "Stimmt mit dem Code überein: Upload erst bei „Track(s) konvertieren“, Zusammenfügen auf dem Server; „nur in Ihrem Browser“ bezieht sich auf Vorschau, Tracklist und Playlist-Bild. Löschung nach Download, bei Abbruch sofort, sonst 1 h nach letzter Aktivität (server/lifecycle.js, server/app.js nach PR #126).",
+      "source_hash": "a32e7216daae"
+    },
+    {
+      "id": "playliste-konverter.faq.14-q.de",
+      "verdict": "ok",
+      "reason": "Stimmt mit dem Code überein: Ohne Dateidialog lädt die App die Ausgabe bis 1 GB in den Zwischenspeicher (BLOB_DOWNLOAD_LIMIT in src/components/DownloadButton.vue nach PR #126); der Server löscht nach dem ersten Download.",
+      "source_hash": "77d292c25e1c"
+    },
+    {
+      "id": "playliste-konverter.faq.14-q.en",
+      "verdict": "ok",
+      "reason": "Stimmt mit dem Code überein: Ohne Dateidialog lädt die App die Ausgabe bis 1 GB in den Zwischenspeicher (BLOB_DOWNLOAD_LIMIT in src/components/DownloadButton.vue nach PR #126); der Server löscht nach dem ersten Download.",
+      "source_hash": "9fce261249e1"
     }
   ]
 }
