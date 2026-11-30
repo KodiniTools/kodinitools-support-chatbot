@@ -1168,7 +1168,7 @@
       "tool_id": "startseite",
       "lang": "de",
       "topic": "faq",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Wie füge ich mehrere Audiodateien zu einer Datei zusammen?",
       "keywords": [
         "füge",
@@ -1186,7 +1186,12 @@
           "commit": "531f407fd6",
           "path": "src/locales/de.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "fe312570a3ba47fffde5ef53267042bba6740c7053117a985c70ec1384f7e826",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
     },
     {
       "id": "startseite.faq.faq-questions-q1-question.en",
@@ -1824,7 +1829,7 @@
       "tool_id": "startseite",
       "lang": "en",
       "topic": "faq",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "How do I merge several audio files into one file?",
       "keywords": [
         "merge",
@@ -1842,7 +1847,12 @@
           "commit": "531f407fd6",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "71fa52c08f7a128cc59c4308ffd9771211fd35317193760ddf60c1da63f2ee8b",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
     }
   ]
 }
