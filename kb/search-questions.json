@@ -1188,6 +1188,7 @@
     { "q": "What does the lowpass do in the Alarm Tool?", "lang": "en", "page": "alarmtool", "expect": "answer", "tool": "alarmtool", "hit": "alarmtool.bedienung.filter" },
     { "q": "Warum hallt der Alarmton nach?", "lang": "de", "page": "alarmtool", "expect": "answer", "tool": "alarmtool", "hit": "alarmtool.technik.hall-echo" },
     { "q": "Kann ich das Echo abschalten?", "lang": "de", "page": "alarmtool", "expect": "answer", "tool": "alarmtool", "hit": "alarmtool.technik.hall-echo" },
+    { "q": "Wo stelle ich den Hall ein?", "lang": "de", "page": "alarmtool", "expect": "answer", "tool": "alarmtool", "hit": "alarmtool.technik.hall-echo" },
     { "q": "Why does the alarm sound echo?", "lang": "en", "page": "alarmtool", "expect": "answer", "tool": "alarmtool", "hit": "alarmtool.technik.hall-echo" },
     { "q": "Can I turn off the echo?", "lang": "en", "page": "alarmtool", "expect": "answer", "tool": "alarmtool", "hit": "alarmtool.technik.hall-echo" },
     { "q": "Wie mache ich eine Änderung im Alarmtool rückgängig?", "lang": "de", "page": "alarmtool", "expect": "answer", "tool": "alarmtool", "hit": "alarmtool.bedienung.rueckgaengig" },
