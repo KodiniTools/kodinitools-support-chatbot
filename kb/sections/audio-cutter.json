@@ -34,7 +34,7 @@
       ],
       "approved": {
         "hash": "6254279bf58bcfefdd98431ed9f3a9a1a27d92f067aa9f02c5131b50ef470fa2",
-        "date": "2026-11-28",
+        "date": "2026-12-01",
         "by": "kodini"
       }
     },
@@ -70,7 +70,7 @@
       ],
       "approved": {
         "hash": "8036e7e892dd062119626b60c3a9481fbce0d98e762c54e0e472104397e9f596",
-        "date": "2026-11-28",
+        "date": "2026-12-01",
         "by": "kodini"
       }
     },
@@ -94,38 +94,49 @@
         "größe"
       ],
       "public_url": "https://kodinitools.com/audio-cutter/",
-      "content": "Standardmäßig schneidet der Audio-Schneider sample-genau direkt in Ihrem Browser, ohne Upload.\n- Export im Browser: WAV (16 Bit, 24 Bit oder 32 Bit Float), MP3 (voreingestellt 192 kbps) und FLAC. AAC (M4A) und Opus (WebM) nur, wenn Ihr Browser die nötige Kodierung unterstützt.\n- Für manche Formate wie OGG gibt es einen Server-Modus. Dabei wird die Datei auf den KodiniTools-Server übertragen (bis 300 MB) und nach der Verarbeitung sofort gelöscht. Die Meldung „Dieses Format ist nur im Server-Modus verfügbar.“ weist darauf hin.\nIm Browser-Modus hängt die mögliche Dateigröße vom Arbeitsspeicher Ihres Geräts ab.",
+      "content": "Geschnitten wird immer sample-genau direkt in Ihrem Browser, ohne Upload.\n- Export im Browser (voreingestellt): WAV (16 Bit, 24 Bit oder 32 Bit Float), MP3 (voreingestellt 192 kbps) und FLAC. AAC (M4A) und Opus (WebM) nur, wenn Ihr Browser diese Formate selbst erzeugen kann.\n- Server-Modus („Verarbeitung: Server“): nötig für OGG und für AAC/Opus, wenn der Browser sie nicht kann. Beim Export wird nur der fertig geschnittene Ausschnitt als WAV an den KodiniTools-Server übertragen (höchstens 300 MB, bei Stereo etwa 27 bis 30 Minuten), dort umgewandelt und direkt nach dem Zurücksenden gelöscht. Die Meldung „Dieses Format ist nur im Server-Modus verfügbar.“ weist darauf hin.\nDer Server-Modus hilft nicht bei großen Dateien, weil Laden und Schneiden immer im Browser passieren. Die mögliche Dateigröße hängt vom Arbeitsspeicher Ihres Geräts ab.",
       "facts": [
         "audio-cutter.server_max_mb"
       ],
       "provenance": [
         {
           "repo": "Audio-Cutter",
-          "commit": "bed9af2e28",
+          "commit": "d9d5c455ca",
           "path": "src/stores/audioCutter.ts",
-          "lines": "57-65"
+          "lines": "58, 262-273"
         },
         {
           "repo": "Audio-Cutter",
-          "commit": "bed9af2e28",
+          "commit": "d9d5c455ca",
+          "path": "src/pages/AudioCutterPage.vue",
+          "lines": "207-229"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
           "path": "server/index.js",
-          "lines": "17,76"
+          "lines": "17, 76-96, 214-224"
         },
         {
           "repo": "Audio-Cutter",
-          "commit": "bed9af2e28",
-          "path": "src/i18n/locales/de.ts",
-          "lines": "59,173-189"
+          "commit": "d9d5c455ca",
+          "path": "src/utils/formats.ts",
+          "lines": "30-69"
         },
         {
           "repo": "Audio-Cutter",
-          "commit": "bed9af2e28",
-          "path": "README.md"
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/locales/de.ts"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/locales/en.ts"
         }
       ],
       "approved": {
-        "hash": "3214a61728db7c1416be9935cf94c349217e8cb7d849d7e05aa8e23e67a78a47",
-        "date": "2026-11-28",
+        "hash": "3aae37e82e105de64b7e7aaead8a8475649964b4336ef58c61cda1280ad8bf2a",
+        "date": "2026-12-01",
         "by": "kodini"
       }
     },
@@ -149,38 +160,49 @@
         "size"
       ],
       "public_url": "https://kodinitools.com/audio-cutter/?lang=en",
-      "content": "By default the Audio Cutter cuts sample-accurately right in your browser, without an upload.\n- Export in the browser: WAV (16-bit, 24-bit or 32-bit float), MP3 (192 kbps preset) and FLAC. AAC (M4A) and Opus (WebM) only if your browser supports the required encoding.\n- For some formats such as OGG there is a server mode. The file is then sent to the KodiniTools server (up to 300 MB) and deleted right after processing.\nIn browser mode, the possible file size depends on your device's memory.",
+      "content": "Cutting always happens sample-accurately right in your browser, without upload.\n- Export in the browser (preset): WAV (16 bit, 24 bit or 32 bit float), MP3 (preset 192 kbps) and FLAC. AAC (M4A) and Opus (WebM) only if your browser can create these formats itself.\n- Server mode (“Processing: Server”): needed for OGG and for AAC/Opus if the browser cannot create them. On export, only the finished clip is sent as WAV to the KodiniTools server (at most 300 MB, about 27 to 30 minutes in stereo), converted there and deleted right after it is sent back. The message “This format is only available in server mode.” points this out.\nServer mode does not help with large files, because loading and cutting always happen in the browser. The possible file size depends on your device’s memory.",
       "facts": [
         "audio-cutter.server_max_mb"
       ],
       "provenance": [
         {
           "repo": "Audio-Cutter",
-          "commit": "bed9af2e28",
+          "commit": "d9d5c455ca",
           "path": "src/stores/audioCutter.ts",
-          "lines": "57-65"
+          "lines": "58, 262-273"
         },
         {
           "repo": "Audio-Cutter",
-          "commit": "bed9af2e28",
+          "commit": "d9d5c455ca",
+          "path": "src/pages/AudioCutterPage.vue",
+          "lines": "207-229"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
           "path": "server/index.js",
-          "lines": "17,76"
+          "lines": "17, 76-96, 214-224"
         },
         {
           "repo": "Audio-Cutter",
-          "commit": "bed9af2e28",
-          "path": "src/i18n/locales/de.ts",
-          "lines": "59,173-189"
+          "commit": "d9d5c455ca",
+          "path": "src/utils/formats.ts",
+          "lines": "30-69"
         },
         {
           "repo": "Audio-Cutter",
-          "commit": "bed9af2e28",
-          "path": "README.md"
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/locales/de.ts"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/locales/en.ts"
         }
       ],
       "approved": {
-        "hash": "1a5cb45062bec2abbb05197336987f0aaed6c9ccb36b8bd038f89b02aac5758a",
-        "date": "2026-11-28",
+        "hash": "6647f6e0d7c5bfabcccf44bdcecce292d3a49ccc898a0cad27986e1e64c53aea",
+        "date": "2026-12-01",
         "by": "kodini"
       }
     }

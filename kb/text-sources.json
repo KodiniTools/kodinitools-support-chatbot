@@ -221,18 +221,6 @@
   "skip": [],
   "checked": [
     {
-      "id": "audio-cutter.anleitung.blog-audio-schneiden-online-5.de",
-      "verdict": "ok",
-      "reason": "Stimmt mit dem Code überein: Der Browser-Modus ist voreingestellt; der Server-Modus wird nur bei bewusster Umschaltung genutzt (src/stores/audioCutter.ts:57,244).",
-      "source_hash": "11c3fa1d22b5"
-    },
-    {
-      "id": "audio-cutter.anleitung.blog-audio-schneiden-online-5.en",
-      "verdict": "ok",
-      "reason": "Stimmt mit dem Code überein: Der Browser-Modus ist voreingestellt; der Server-Modus wird nur bei bewusster Umschaltung genutzt (src/stores/audioCutter.ts:57,244).",
-      "source_hash": "01bc23d4c8b8"
-    },
-    {
       "id": "bilder-batchbearbeitung.anleitung.blog-einzelbild-editor-12.de",
       "verdict": "ok",
       "reason": "Stimmt: Einzelbild-Editor, PDF-Export, Wasserzeichen und Zwischenspeicher laufen im Browser; nur der SVG-Export nutzt den Server (backend/main.py: nur /api/convert-svg*).",
@@ -973,6 +961,46 @@
       "verdict": "ok",
       "reason": "Stimmt mit dem Code überein: Ohne Dateidialog lädt die App die Ausgabe bis 1 GB in den Zwischenspeicher (BLOB_DOWNLOAD_LIMIT in src/components/DownloadButton.vue nach PR #126); der Server löscht nach dem ersten Download.",
       "source_hash": "9fce261249e1"
+    },
+    {
+      "id": "audio-cutter.anleitung.blog-audio-schneiden-online-2.de",
+      "verdict": "korrigiert",
+      "reason": "„Marker folgen“ bewegt die Ansicht mit, der Abspielpunkt läuft immer (src/components/WaveformEditor.vue:339-347). Der Satz zum Server-Modus ist seit Kodinitools-Home PR #557 im Blog selbst richtig. Rest stimmt.",
+      "source_hash": "feb048aab37a",
+      "content": "- Millisekunden-genau: Start und Ende lassen sich als Zeit oder direkt in Millisekunden eingeben. Tasten für ±1, ±10 und ±100 ms verschieben die Marker ohne Zittern mit der Maus.\n- Wellenform mit Zoom: Ziehen zum Markieren, Ränder ziehen zum Feinjustieren, Mausrad zum Zoomen, Shift+Mausrad zum Verschieben. Die Anzeige zeigt Gesamtdauer, Auswahl, Cursorposition und Restdauer.\n- Vorschau: Die Auswahl vor dem Schnitt anhören, mit „Marker folgen\" wandert die Ansicht mit dem Abspielpunkt mit.\n- Fade-In und Fade-Out: Ein- und Ausblenden in Millisekunden, damit der Schnitt nicht knackt.\n- Mehrfach schneiden: Jeder Schnitt wirkt auf den bearbeiteten Puffer. Rückgängig und Wiederholen sichern jeden Schritt ab.\n- Browser oder Server: Geschnitten wird immer lokal im Browser. Nur für OGG (und für AAC/Opus, wenn der Browser sie nicht selbst erzeugen kann) wandelt optional der Server den fertigen Ausschnitt um. Bei grossen Dateien hilft der Server-Modus nicht."
+    },
+    {
+      "id": "audio-cutter.anleitung.blog-audio-schneiden-online-3.de",
+      "verdict": "korrigiert",
+      "reason": "„Garantiert unhörbar“ ist zu stark; nur ein Nulldurchgang plus kurzer Fade macht den Schnitt in der Regel unhörbar. Bei „Auswahl entfernen“ wirken die Fades vor und nach der Schnittstelle (Audio-Cutter PR #64, e09f7f0964: src/utils/sliceBuffer.ts:86-122, 169-204; src/utils/fadeEnvelope.ts:1-129). Rest stimmt.",
+      "source_hash": "8cd7707e5091",
+      "content": "Audio-Schneider öffnen\nBesuchen Sie kodinitools.com/audio-cutter – kostenlos, keine Registrierung.\nDatei laden\nAudiodatei auswählen. Oben erscheinen Dateiname, Abtastrate, Kanäle und Länge, darunter die Wellenform.\nAuswahl setzen\nIn der Wellenform den gewünschten Bereich aufziehen. Für Präzision die Werte unter „Start\" und „Ende\" tippen oder mit den ms-Tasten nachjustieren. Die Statuszeile zeigt, ob die Auswahl gültig ist.\nVorschau und Fades\n„Vorschau\" spielt nur die Auswahl ab. Bei Bedarf Fade-In und Fade-Out in Millisekunden eintragen, etwa 20 ms gegen Knacken oder 500 ms für weiche Übergänge.\nSchneiden und exportieren\nAktion wählen, „Schneiden\" anklicken, bei Bedarf weitere Schnitte setzen. Dann Verarbeitung und Format wählen und „Exportieren\" drücken. Erst schneiden, dann exportieren.\nTipp für exakte Schnitte: Zoomen Sie mit dem Mausrad in die Wellenform, bis einzelne Wellen sichtbar sind, und setzen Sie den Marker auf einen Nulldurchgang. Zusammen mit einem kurzen Fade von 5 bis 10 ms ist der Schnitt in der Regel unhörbar. Bei „Auswahl entfernen“ blendet das Fade-Out vor der Schnittstelle aus und das Fade-In danach wieder ein."
+    },
+    {
+      "id": "audio-cutter.anleitung.blog-audio-schneiden-online-2.en",
+      "verdict": "korrigiert",
+      "reason": "„Marker folgen“ bewegt die Ansicht mit, der Abspielpunkt läuft immer (src/components/WaveformEditor.vue:339-347). Der Satz zum Server-Modus ist seit Kodinitools-Home PR #557 im Blog selbst richtig. Rest stimmt.",
+      "source_hash": "f3dca6e402bc",
+      "content": "- Millisecond precision: start and end can be entered as time or directly in milliseconds. Buttons for ±1, ±10 and ±100 ms nudge the markers without mouse jitter.\n- Waveform with zoom: drag to select, drag the edges to fine-tune, wheel to zoom, Shift+wheel to pan. The display shows total duration, selection, cursor position and remaining time.\n- Preview: listen to the selection before cutting; with \"Follow marker\" the view moves along with the play position.\n- Fade-in and fade-out: fade in and out in milliseconds so the cut does not click.\n- Cut repeatedly: every cut applies to the edited buffer. Undo and redo protect every step.\n- Browser or server: cutting always runs locally in the browser. Only for OGG (and for AAC/Opus if the browser cannot create them itself) the server optionally converts the finished clip. Server mode does not help with large files."
+    },
+    {
+      "id": "audio-cutter.anleitung.blog-audio-schneiden-online-3.en",
+      "verdict": "korrigiert",
+      "reason": "„Garantiert unhörbar“ ist zu stark; nur ein Nulldurchgang plus kurzer Fade macht den Schnitt in der Regel unhörbar. Bei „Auswahl entfernen“ wirken die Fades vor und nach der Schnittstelle (Audio-Cutter PR #64, e09f7f0964: src/utils/sliceBuffer.ts:86-122, 169-204; src/utils/fadeEnvelope.ts:1-129). Rest stimmt.",
+      "source_hash": "d97fd049868b",
+      "content": "Open the Audio Cutter\nGo to kodinitools.com/audio-cutter — free, no registration.\nLoad a file\nSelect an audio file. File name, sample rate, channels and length appear at the top, the waveform below.\nSet the selection\nDrag across the waveform to mark the range you want. For precision, type the values under \"Start\" and \"End\" or nudge them with the ms buttons. The status line shows whether the selection is valid.\nPreview and fades\n\"Preview\" plays only the selection. If needed, enter fade-in and fade-out in milliseconds, about 20 ms against clicks or 500 ms for soft transitions.\nCut and export\nChoose the action, click \"Cut\", add further cuts if needed. Then pick processing and format and press \"Export\". Cut first, then export.\nTip for exact cuts: zoom into the waveform with the mouse wheel until individual waves are visible and place the marker on a zero crossing. Together with a short fade of 5 to 10 ms the cut is usually inaudible. With “Remove selection” the fade-out fades out before the cut point and the fade-in fades back in after it."
+    },
+    {
+      "id": "audio-cutter.anleitung.blog-audio-schneiden-online-5.de",
+      "verdict": "ok",
+      "reason": "Stimmt mit dem Code überein (Audio-Cutter 6126f45f0e): Der Browser-Modus ist voreingestellt und lädt nichts hoch; im Server-Modus wird beim Export nur der fertig geschnittene Ausschnitt als WAV übertragen (src/stores/audioCutter.ts:57, src/pages/AudioCutterPage.vue:220-262).",
+      "source_hash": "209150f63342"
+    },
+    {
+      "id": "audio-cutter.anleitung.blog-audio-schneiden-online-5.en",
+      "verdict": "ok",
+      "reason": "Stimmt mit dem Code überein (Audio-Cutter 6126f45f0e): Der Browser-Modus ist voreingestellt und lädt nichts hoch; im Server-Modus wird beim Export nur der fertig geschnittene Ausschnitt als WAV übertragen (src/stores/audioCutter.ts:57, src/pages/AudioCutterPage.vue:220-262).",
+      "source_hash": "eb7a7dc71af5"
     }
   ]
 }
