@@ -19,7 +19,7 @@
       "provenance": [
         {
           "repo": "MP3-Konverter",
-          "commit": "0795dae592",
+          "commit": "3a9f77974a",
           "path": "src/locales/de.json"
         }
       ],
@@ -42,18 +42,18 @@
         "unterstützt"
       ],
       "public_url": "https://kodinitools.com/mp3konverter/",
-      "content": "Eingangsformate sind z. B. MP3, WAV, OGG, M4A, FLAC, AAC und WMA. Ausgegeben wird wahlweise als MP3 oder AAC mit 128, 192, 256 oder 320 kbps.",
+      "content": "Eingangsformate sind z. B. MP3, WAV, FLAC, OGG, M4A, AAC und WMA. Ausgegeben wird wahlweise als MP3 oder als AAC (.m4a-Datei) mit 128, 192, 256 oder 320 kbps.",
       "facts": [],
       "provenance": [
         {
           "repo": "MP3-Konverter",
-          "commit": "0795dae592",
+          "commit": "3a9f77974a",
           "path": "src/locales/de.json"
         }
       ],
       "approved": {
-        "hash": "37c46871dcdcc35573a2da6384d17cef7b0320a23235eb69903e5ef15d70c9e6",
-        "date": "2026-11-28",
+        "hash": "57bac07086673eb85f87aa74de22f3bca49659fd841f54e7e1a7a061acb855b5",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
@@ -70,18 +70,18 @@
         "mp3 konverter"
       ],
       "public_url": "https://kodinitools.com/mp3konverter/",
-      "content": "Ja. Pro Datei sind bis zu 100 MB vorgesehen. Die Umwandlung läuft auf dem Server, daher spielt der Arbeitsspeicher Ihres Geräts keine Rolle.",
+      "content": "Ja. Pro Datei sind bis zu 100 MB möglich; größere Dateien werden beim Hinzufügen abgewiesen. Die Anzahl der Dateien ist nicht begrenzt, sie werden nacheinander umgewandelt.",
       "facts": [],
       "provenance": [
         {
           "repo": "MP3-Konverter",
-          "commit": "0795dae592",
+          "commit": "3a9f77974a",
           "path": "src/locales/de.json"
         }
       ],
       "approved": {
-        "hash": "c71311b1194ded171376e41d6e7f8675e9361fb1cec24b8e37ab8ad1b7ef16f7",
-        "date": "2026-11-28",
+        "hash": "4b499380633cbc35b9455d169cff01dfb09b305f258735de143fafd70adbe1c4",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
@@ -103,7 +103,7 @@
       "provenance": [
         {
           "repo": "MP3-Konverter",
-          "commit": "0795dae592",
+          "commit": "3a9f77974a",
           "path": "src/locales/de.json"
         }
       ],
@@ -132,13 +132,98 @@
       "provenance": [
         {
           "repo": "MP3-Konverter",
-          "commit": "0795dae592",
+          "commit": "3a9f77974a",
           "path": "src/locales/de.json"
         }
       ],
       "approved": {
         "hash": "bdb4b22514f0033a2dba351ff4c5cafcc241785612651fbd031be7014f1056af",
         "date": "2026-11-28",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.faq.faq-q6-question.de",
+      "tool_id": "mp3-konverter",
+      "lang": "de",
+      "topic": "faq",
+      "status": "freigegeben",
+      "title": "MP3 oder AAC – was soll ich wählen?",
+      "keywords": [
+        "soll",
+        "wählen",
+        "mp3 konverter"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/",
+      "content": "MP3 läuft auf praktisch jedem Gerät und übernimmt Titel, Künstler und Cover. AAC (.m4a) klingt bei gleicher Bitrate meist etwas besser und übernimmt Titel und Künstler, aber kein Cover.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/de.json"
+        }
+      ],
+      "approved": {
+        "hash": "fb42e75965b67fb0b2d7568801bfdbe337d7bb5a3a12a54d27fba335c2ac8ce8",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.faq.faq-q7-question.de",
+      "tool_id": "mp3-konverter",
+      "lang": "de",
+      "topic": "faq",
+      "status": "freigegeben",
+      "title": "Welche Bitrate ist die richtige?",
+      "keywords": [
+        "bitrate",
+        "richtige",
+        "mp3 konverter"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/",
+      "content": "128 kbps reicht für Sprache, Podcasts und Hörbücher (etwa 1 MB pro Minute). 192 kbps ist ein guter Standard für Musik, 256 oder 320 kbps für hohe Qualität. Eine höhere Bitrate als die der Quelle verbessert den Klang nicht.",
+      "facts": [],
+      "review_note": "Größenangabe 1 MB ist nicht durch einen geprüften Fakt belegt.",
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/de.json"
+        }
+      ],
+      "approved": {
+        "hash": "b859453f7c06f031fdc0369cf8937edcef029705f65f3347ed4cd18e02a3c0dd",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.faq.faq-q8-question.de",
+      "tool_id": "mp3-konverter",
+      "lang": "de",
+      "topic": "faq",
+      "status": "freigegeben",
+      "title": "Wo finde ich die fertigen Dateien?",
+      "keywords": [
+        "finde",
+        "fertigen",
+        "dateien"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/",
+      "content": "Unter „Konvertierte Dateien“ klicken Sie bei jeder Datei auf „Speichern“. In Chrome und Edge am Computer wählen Sie Ordner und Namen selbst, in anderen Browsern landet die Datei im Download-Ordner.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/de.json"
+        }
+      ],
+      "approved": {
+        "hash": "71033e2ee73d62a5e8b6763c2082201f982c2d74833cee1231a356b5707f457b",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
@@ -160,7 +245,7 @@
       "provenance": [
         {
           "repo": "MP3-Konverter",
-          "commit": "0795dae592",
+          "commit": "3a9f77974a",
           "path": "src/locales/en.json"
         }
       ],
@@ -183,18 +268,18 @@
         "mp3 konverter"
       ],
       "public_url": "https://kodinitools.com/mp3konverter/?lang=en",
-      "content": "Input formats include MP3, WAV, OGG, M4A, FLAC, AAC and WMA. Output is MP3 or AAC at 128, 192, 256 or 320 kbps.",
+      "content": "Input formats include MP3, WAV, FLAC, OGG, M4A, AAC and WMA. The output is either MP3 or AAC (.m4a file) at 128, 192, 256 or 320 kbps.",
       "facts": [],
       "provenance": [
         {
           "repo": "MP3-Konverter",
-          "commit": "0795dae592",
+          "commit": "3a9f77974a",
           "path": "src/locales/en.json"
         }
       ],
       "approved": {
-        "hash": "a8d43080b05ad32a20aecd5ed0920231cba550e4eb70afeddff97a9ad7ff5671",
-        "date": "2026-11-28",
+        "hash": "dd1575fc9efdc42aa212bb4f555af3ca36c9e2ddaf4ba7d99ab661568f917fd5",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
@@ -211,18 +296,18 @@
         "limits"
       ],
       "public_url": "https://kodinitools.com/mp3konverter/?lang=en",
-      "content": "Yes. Up to 100 MB per file are intended. The conversion runs on the server, so the memory of your device does not matter.",
+      "content": "Yes. Files of up to 100 MB each are possible; larger files are rejected when you add them. The number of files is not limited; they are converted one after another.",
       "facts": [],
       "provenance": [
         {
           "repo": "MP3-Konverter",
-          "commit": "0795dae592",
+          "commit": "3a9f77974a",
           "path": "src/locales/en.json"
         }
       ],
       "approved": {
-        "hash": "f7249fe08ad3e809ad58e306cb93b56cf2693c8ce47d7bc65640f59f2fc417b2",
-        "date": "2026-11-28",
+        "hash": "fed9ce7f2363315a85cb36f207ad958623b95e795a8c3ec3e9b5cd976bf9bf4c",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
@@ -244,7 +329,7 @@
       "provenance": [
         {
           "repo": "MP3-Konverter",
-          "commit": "0795dae592",
+          "commit": "3a9f77974a",
           "path": "src/locales/en.json"
         }
       ],
@@ -267,18 +352,103 @@
         "mp3 konverter"
       ],
       "public_url": "https://kodinitools.com/mp3konverter/?lang=en",
-      "content": "Only temporarily. The uploaded file is deleted right after the conversion. The result stays on the server until you save or discard it or leave the page, for at most 60 minutes.",
+      "content": "Only temporarily. The uploaded file is deleted right after the conversion. The result stays on the server until you save or discard it or leave the page, at most 60 minutes.",
       "facts": [],
       "provenance": [
         {
           "repo": "MP3-Konverter",
-          "commit": "0795dae592",
+          "commit": "3a9f77974a",
           "path": "src/locales/en.json"
         }
       ],
       "approved": {
-        "hash": "77c91008f23affe807fe5c378e10dc29449dc082b022258dd29f1b8a67885dc6",
-        "date": "2026-11-28",
+        "hash": "33e1c7a4258c6e4dea125e0890a7d9d0b4dfc39531299ec62bd3096246dd7755",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.faq.faq-q6-question.en",
+      "tool_id": "mp3-konverter",
+      "lang": "en",
+      "topic": "faq",
+      "status": "freigegeben",
+      "title": "MP3 or AAC – which should I choose?",
+      "keywords": [
+        "should",
+        "choose",
+        "mp3 konverter"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/?lang=en",
+      "content": "MP3 plays on practically every device and keeps title, artist and cover. AAC (.m4a) usually sounds slightly better at the same bitrate and keeps title and artist, but no cover.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/en.json"
+        }
+      ],
+      "approved": {
+        "hash": "9765cf8d05fe36255febd176af13d07efc444d9ee6625083934b2c10d73a8fbb",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.faq.faq-q7-question.en",
+      "tool_id": "mp3-konverter",
+      "lang": "en",
+      "topic": "faq",
+      "status": "freigegeben",
+      "title": "Which bitrate is right?",
+      "keywords": [
+        "bitrate",
+        "right",
+        "mp3 konverter"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/?lang=en",
+      "content": "128 kbps is enough for speech, podcasts and audiobooks (about 1 MB per minute). 192 kbps is a good default for music, 256 or 320 kbps for high quality. A higher bitrate than the source does not improve the sound.",
+      "facts": [],
+      "review_note": "Größenangabe 1 MB ist nicht durch einen geprüften Fakt belegt.",
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/en.json"
+        }
+      ],
+      "approved": {
+        "hash": "2669e090fe899c29f009d4e7f0601bd33ca2e1f7619435cf1e891a37498f6ae4",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "mp3-konverter.faq.faq-q8-question.en",
+      "tool_id": "mp3-konverter",
+      "lang": "en",
+      "topic": "faq",
+      "status": "freigegeben",
+      "title": "Where do I find the finished files?",
+      "keywords": [
+        "find",
+        "finished",
+        "files"
+      ],
+      "public_url": "https://kodinitools.com/mp3konverter/?lang=en",
+      "content": "Under “Converted Files”, click “Save” for each file. In Chrome and Edge on a computer you choose folder and name yourself; in other browsers the file goes to your downloads folder.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "MP3-Konverter",
+          "commit": "3a9f77974a",
+          "path": "src/locales/en.json"
+        }
+      ],
+      "approved": {
+        "hash": "f8667dd19324d08eb7879c06e09b4ca3cc2297045420a37cb43382029eab8200",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     }
