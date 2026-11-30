@@ -964,101 +964,87 @@
     },
     {
       "id": "alarmtool.faq.faq-q2.de",
-      "verdict": "korrigiert",
-      "reason": "Text: Knopf „Alarm starten“. Code: Es gibt keinen solchen Knopf; gestartet wird mit Abspielen (▶) in der Player-Leiste oder der Leertaste (src/components/PlayerControl.vue:25-34, src/composables/usePlayer.ts:216-231).",
-      "source_hash": "e9cdd986ec90",
-      "content": "Klicken Sie in der Player-Leiste unten auf Abspielen (▶) oder drücken Sie die Leertaste; einen eigenen Knopf „Alarm starten“ gibt es nicht. Es klingen alle eingeschalteten Oszillatoren, bis Sie mit Stoppen (Esc) beenden. Schneller geht es im Reiter „Presets“ mit „Abspielen“ bei einem fertigen Alarmton."
+      "verdict": "ok",
+      "reason": "Quelltext in Alarmtool #116 bzw. Kodinitools-Home #551 korrigiert; stimmt mit dem Code überein (Alarmtool main nach #115/#116).",
+      "source_hash": "336d1275863e"
     },
     {
       "id": "alarmtool.faq.faq-q2.en",
-      "verdict": "korrigiert",
-      "reason": "Text: button “Start Alarm”. Code: there is no such button; you start with Play (▶) in the player bar or the space bar (src/components/PlayerControl.vue:25-34, src/composables/usePlayer.ts:216-231).",
-      "source_hash": "0853fb6598f1",
-      "content": "Click Play (▶) in the player bar at the bottom or press the space bar; there is no separate “Start Alarm” button. All switched-on oscillators sound until you end it with Stop (Esc). Quicker still: “Play” on a ready-made alarm sound in the “Presets” tab."
+      "verdict": "ok",
+      "reason": "Quelltext in Alarmtool #116 bzw. Kodinitools-Home #551 korrigiert; stimmt mit dem Code überein (Alarmtool main nach #115/#116).",
+      "source_hash": "777b0c600e37"
     },
     {
       "id": "alarmtool.faq.faq-q3.de",
-      "verdict": "korrigiert",
-      "reason": "Text: Knöpfe „Einstellungen speichern“/„Einstellungen laden“. Code: „Speichern“/„Laden“ sowie „Exportieren“/„Importieren“ unter „Speicheroptionen“ (Reiter Filter, Seitenleiste Oszillatoren); seit PR #115 wird auch der Ein/Aus-Zustand der Oszillatoren gespeichert (src/components/SettingsPanel.vue, src/lib/soundSettings.ts).",
-      "source_hash": "19aa646293d6",
-      "content": "Ja. Unter „Speicheroptionen“ im Reiter „Filter“ oder in der Seitenleiste des Reiters „Oszillatoren“ legt „Speichern“ Ihren Klang im Browser ab und „Laden“ holt ihn zurück. „Exportieren“ und „Importieren“ sichern ihn als JSON-Datei, etwa für ein anderes Gerät. Gespeichert wird auch, welche Oszillatoren eingeschaltet sind."
+      "verdict": "ok",
+      "reason": "Quelltext in Alarmtool #116 bzw. Kodinitools-Home #551 korrigiert; stimmt mit dem Code überein (Alarmtool main nach #115/#116).",
+      "source_hash": "2f1e7b64d46b"
     },
     {
       "id": "alarmtool.faq.faq-q3.en",
-      "verdict": "korrigiert",
-      "reason": "Text: buttons “Save Settings”/“Load Settings”. Code: “Save”/“Load” and “Export”/“Import” under “Save options” (Filter tab, Oscillators sidebar); since PR #115 the on/off state of the oscillators is saved too (src/components/SettingsPanel.vue, src/lib/soundSettings.ts).",
-      "source_hash": "eb5c8bbe824f",
-      "content": "Yes. Under “Save options” in the “Filter” tab or in the sidebar of the “Oscillators” tab, “Save” stores your sound in the browser and “Load” brings it back. “Export” and “Import” keep it as a JSON file, for example for another device. Which oscillators are switched on is saved too."
+      "verdict": "ok",
+      "reason": "Quelltext in Alarmtool #116 bzw. Kodinitools-Home #551 korrigiert; stimmt mit dem Code überein (Alarmtool main nach #115/#116).",
+      "source_hash": "9fb44bce455a"
     },
     {
       "id": "alarmtool.faq.faq-q7.de",
-      "verdict": "korrigiert",
-      "reason": "Text DE: „Recording-Tab“, ohne Formate. Code: Reiter „Aufnahme“, Aufnahme 30 s bis 5 min, Umwandlung in MP3 (192 kbit/s) oder WAV (src/components/RecorderControl.vue, src/composables/audioEncoding.ts:96).",
-      "source_hash": "dfae9ca20112",
-      "content": "Ja. Im Reiter „Aufnahme“ nehmen Sie den laufenden Alarm 30 Sekunden bis 5 Minuten lang auf und laden ihn herunter, je nach Browser als WebM, OGG, WAV oder MP4. Danach können Sie die Aufnahme mit „Umwandeln in:“ in MP3 oder WAV umwandeln."
+      "verdict": "ok",
+      "reason": "Quelltext in Alarmtool #116 bzw. Kodinitools-Home #551 korrigiert; stimmt mit dem Code überein (Alarmtool main nach #115/#116).",
+      "source_hash": "0801e6000fb0"
     },
     {
       "id": "alarmtool.faq.faq-q7.en",
-      "verdict": "korrigiert",
-      "reason": "Text: no formats or durations named. Code: “Recording” tab, recording 30 s to 5 min, conversion to MP3 (192 kbit/s) or WAV (src/components/RecorderControl.vue, src/composables/audioEncoding.ts:96).",
-      "source_hash": "b01c572ff955",
-      "content": "Yes. In the “Recording” tab you record the running alarm for 30 seconds to 5 minutes and download it, depending on the browser as WebM, OGG, WAV or MP4. You can then convert the recording to MP3 or WAV with “Convert to:”."
+      "verdict": "ok",
+      "reason": "Quelltext in Alarmtool #116 bzw. Kodinitools-Home #551 korrigiert; stimmt mit dem Code überein (Alarmtool main nach #115/#116).",
+      "source_hash": "5b536c88e1f1"
     },
     {
       "id": "alarmtool.anleitung.blog-alarmtool-eigener-alarmton-1.de",
-      "verdict": "korrigiert",
-      "reason": "Text: „speichern es als Preset“. Code: keine eigenen Presets; Klang wird über „Speichern“/„Exportieren“ gesichert (src/components/SettingsPanel.vue, src/data/presets.ts).",
-      "source_hash": "3fdc8398d0be",
-      "content": "Der Standard-Wecker klingt wie bei allen anderen, das Benachrichtigungssignal in der App ist zu leise oder zu schrill, und für die Präsentation fehlt ein klarer Signalton. Das KodiniTools Alarmtool löst das im Browser: Sie bauen Alarm- und Signaltöne aus bis zu 12 Oszillatoren, hören das Ergebnis sofort, speichern die Einstellungen im Browser oder als Datei und nehmen den Ton als Audiodatei auf. Ohne Installation, ohne Registrierung."
+      "verdict": "ok",
+      "reason": "Quelltext in Alarmtool #116 bzw. Kodinitools-Home #551 korrigiert; stimmt mit dem Code überein (Alarmtool main nach #115/#116).",
+      "source_hash": "56a8e01fb9c9"
     },
     {
       "id": "alarmtool.anleitung.blog-alarmtool-eigener-alarmton-1.en",
-      "verdict": "korrigiert",
-      "reason": "Text: “save it as a preset”. Code: no custom presets; the sound is kept via “Save”/“Export” (src/components/SettingsPanel.vue, src/data/presets.ts).",
-      "source_hash": "0579c83c5c01",
-      "content": "The default alarm sounds like everyone else's, the notification in your app is too quiet or too shrill, and your presentation is missing a clear signal tone. The KodiniTools Alarm Tool solves this in the browser: build alarm and signal tones from up to 12 oscillators, hear the result instantly, save the settings in the browser or as a file and record the tone as an audio file. No installation, no registration."
+      "verdict": "ok",
+      "reason": "Quelltext in Alarmtool #116 bzw. Kodinitools-Home #551 korrigiert; stimmt mit dem Code überein (Alarmtool main nach #115/#116).",
+      "source_hash": "a853106c39ed"
     },
     {
       "id": "alarmtool.anleitung.blog-alarmtool-eigener-alarmton-2.de",
-      "verdict": "korrigiert",
-      "reason": "Text: Im Reiter Presets eigene Einstellungen ablegen und „Im Browser speichern“. Code: Presets enthält nur 14 feste Presets; Speichern/Laden/Export/Import liegen unter „Speicheroptionen“ in den Reitern Filter und Oszillatoren (src/views/AppPage.vue:45-72).",
-      "source_hash": "7e535c77e675",
-      "content": "Die Oberfläche ist in fünf Reiter gegliedert. Der Klang entsteht im Reiter „Oszillatoren“, die weiteren Reiter formen und exportieren ihn:\n- Filter: Frequenzanteile des Gesamtklangs beschneiden, damit ein Ton weicher oder durchdringender wird. Hier liegen auch die „Speicheroptionen“.\n- Oszillatoren: Bis zu 12 Klangquellen, einzeln ein- und ausschaltbar. Jede hat Wellenform, Frequenz, Lautstärke, Pan sowie Hüllkurve und Muster. Die Seitenleiste enthält Rückgängig/Wiederholen und ebenfalls die „Speicheroptionen“.\n- Aufnahme: Den fertigen Ton als Audiodatei mitschneiden und herunterladen.\n- Presets: 14 fertige Alarmtöne abspielen, bearbeiten oder aufnehmen.\n- FAQ: Kurze Antworten zu Bedienung und Export direkt im Tool.\nUnter „Speicheroptionen“ legt „Speichern“ Ihre Einstellungen im Browser ab, damit die Arbeit beim nächsten Besuch noch da ist; „Exportieren“ sichert sie als Datei."
+      "verdict": "ok",
+      "reason": "Quelltext in Alarmtool #116 bzw. Kodinitools-Home #551 korrigiert; stimmt mit dem Code überein (Alarmtool main nach #115/#116).",
+      "source_hash": "73a4b8fc38aa"
     },
     {
       "id": "alarmtool.anleitung.blog-alarmtool-eigener-alarmton-2.en",
-      "verdict": "korrigiert",
-      "reason": "Text: store your own settings in the Presets tab plus “Save to browser”. Code: Presets only holds 14 fixed presets; Save/Load/Export/Import are under “Save options” in the Filter and Oscillators tabs (src/views/AppPage.vue:45-72).",
-      "source_hash": "b5fb9c7a33c5",
-      "content": "The interface is divided into five tabs. The sound is created in the “Oscillators” tab; the other tabs shape and export it:\n- Filter: trim frequency content of the overall sound so a tone becomes softer or more piercing. The “Save options” are here too.\n- Oscillators: up to 12 sound sources, each switchable on and off. Every one has waveform, frequency, volume, pan plus envelope and pattern. The sidebar holds undo/redo and the “Save options” as well.\n- Recording: capture the finished tone as an audio file and download it.\n- Presets: play, edit or record 14 ready-made alarm sounds.\n- FAQ: short answers about operation and export right inside the tool.\nUnder “Save options”, “Save” stores your settings in the browser so your work is still there on the next visit; “Export” keeps them as a file."
+      "verdict": "ok",
+      "reason": "Quelltext in Alarmtool #116 bzw. Kodinitools-Home #551 korrigiert; stimmt mit dem Code überein (Alarmtool main nach #115/#116).",
+      "source_hash": "7a8e501af74f"
     },
     {
       "id": "alarmtool.anleitung.blog-alarmtool-eigener-alarmton-4.de",
-      "verdict": "korrigiert",
-      "reason": "Text: Loop einschalten, um den Ton im Kreis zu hören; „Als Preset sichern“; Lautstärkeregler „steuert nur die Vorschau“. Code (PR #115): Loop ist standardmäßig an und wiederholt den Alarm bis Stopp, ohne Loop endet er nach einem Durchlauf (src/composables/usePlayer.ts); keine eigenen Presets; die Aufnahme greift nach der Player-Lautstärke ab (src/composables/useAudioContext.ts:30-37, useRecordingStream.ts).",
-      "source_hash": "9f7023e59fb3",
-      "content": "Alarmtool öffnen\nBesuchen Sie kodinitools.com/alarmtool – kostenlos, keine Registrierung.\nErsten Oszillator einstellen\nIm Reiter „Oszillatoren“ Oszillator 1 aktivieren, Wellenform wählen und Frequenz setzen. 440 Hz ist ein guter Ausgangspunkt, höhere Werte um 800 bis 1000 Hz sind besser hörbar.\nWeitere Oszillatoren hinzufügen\nZwei bis drei aktive Oszillatoren reichen meist. Mit „Einstellungen kopieren“ und „Einstellungen einfügen“ übertragen Sie Parameter von einem Oszillator auf den nächsten und ändern dann nur die Frequenz. Rückgängig und Wiederholen sind jederzeit verfügbar.\nHüllkurve und Muster formen\nUnter „Hüllkurve & Muster“ bestimmen Sie, wie ein Ton einsetzt und ausklingt, und ob er als Dauerton oder in Intervallen erklingt. Ein kurzer, wiederholter Impuls wirkt dringlicher als ein Dauerton.\nAbhören, speichern, aufnehmen\nMit Abspielen, Pause und Stoppen in der Leiste unten testen; mit Loop (Standard) wiederholt sich der Alarm, bis Sie ihn stoppen, ohne Loop spielt er einen Durchlauf. Zufrieden? Unter „Speicheroptionen“ speichern oder exportieren und im Reiter „Aufnahme“ als Audiodatei aufnehmen.\nLautstärke beim Abhören begrenzen: Der Regler unten rechts steuert die Wiedergabe und damit auch die Lautstärke der Aufnahme. Sägezahn, Rechteck und Puls sind bei gleichem Wert deutlich lauter als Sinus; beginnen Sie mit 0,5 pro Oszillator und erhöhen Sie schrittweise."
+      "verdict": "ok",
+      "reason": "Quelltext in Alarmtool #116 bzw. Kodinitools-Home #551 korrigiert; stimmt mit dem Code überein (Alarmtool main nach #115/#116).",
+      "source_hash": "610994a57523"
     },
     {
       "id": "alarmtool.anleitung.blog-alarmtool-eigener-alarmton-4.en",
-      "verdict": "korrigiert",
-      "reason": "Text: enable loop to hear the tone repeatedly; “store it as a preset”; volume slider “only controls monitoring”. Code (PR #115): loop is on by default and repeats the alarm until stopped, without loop it ends after one pass (src/composables/usePlayer.ts); no custom presets; recording taps the signal after the player volume (src/composables/useAudioContext.ts:30-37, useRecordingStream.ts).",
-      "source_hash": "2ed6485fcfce",
-      "content": "Open the Alarm Tool\nGo to kodinitools.com/alarmtool — free, no registration.\nSet up the first oscillator\nIn the “Oscillators” tab, enable Oscillator 1, pick a waveform and set the frequency. 440 Hz is a good starting point; higher values around 800 to 1000 Hz are easier to hear.\nAdd more oscillators\nTwo or three active oscillators are usually enough. Use “Copy settings” and “Paste settings” to transfer parameters from one oscillator to the next and then change only the frequency. Undo and redo are always available.\nShape envelope and pattern\nUnder “Envelope & Pattern” you define how a tone starts and fades, and whether it plays continuously or in intervals. A short, repeated pulse feels more urgent than a steady tone.\nListen, save, record\nTest with play, pause and stop in the bar at the bottom; with loop on (default) the alarm repeats until you stop it, without loop it plays one pass. Happy with it? Save or export it under “Save options” and record it as an audio file in the “Recording” tab.\nKeep the volume in check while listening: the slider at the bottom right controls playback and therefore also the volume of the recording. Sawtooth, square and pulse are noticeably louder than sine at the same value; start at 0.5 per oscillator and increase step by step."
+      "verdict": "ok",
+      "reason": "Quelltext in Alarmtool #116 bzw. Kodinitools-Home #551 korrigiert; stimmt mit dem Code überein (Alarmtool main nach #115/#116).",
+      "source_hash": "ce8da987aa7a"
     },
     {
       "id": "alarmtool.anleitung.blog-alarmtool-eigener-alarmton-5.de",
-      "verdict": "korrigiert",
-      "reason": "Text: „laut Tool-Beschreibung auch mit eigenen Audiodateien und Timer-Einstellungen als Wecker nutzen“. Code: keine Weck-/Timerfunktion, kein Laden eigener Audiodateien; nur Import von Klang-Einstellungen (JSON) (src/views/AppPage.vue, src/components/SettingsPanel.vue).",
-      "source_hash": "9bec2ab0f2e1",
-      "content": "- Wecker und Erinnerungen: Ein selbst gebauter Ton, der sich von allen Handy-Standards unterscheidet, wird nicht überhört. Nehmen Sie ihn als MP3 auf und stellen Sie ihn in der Wecker-App Ihres Geräts ein; das Alarmtool selbst hat keine Weckzeit oder Timer.\n- Apps und Websites: Benachrichtigungs- und Fehlertöne, die zum Produkt passen, statt Stock-Sounds mit unklarer Lizenz.\n- Präsentationen und Quiz: Signaltöne für Zeitablauf, richtige oder falsche Antwort.\n- Werkstatt und Küche: Ein durchdringender Timer-Ton, der auch bei Maschinenlärm oder Dunstabzug ankommt."
+      "verdict": "ok",
+      "reason": "Quelltext in Alarmtool #116 bzw. Kodinitools-Home #551 korrigiert; stimmt mit dem Code überein (Alarmtool main nach #115/#116).",
+      "source_hash": "de37db8127f0"
     },
     {
       "id": "alarmtool.anleitung.blog-alarmtool-eigener-alarmton-5.en",
-      "verdict": "korrigiert",
-      "reason": "Text: “can also be used as an alarm clock with your own audio files and timer settings”. Code: no alarm clock/timer function, no loading of own audio files; only import of sound settings (JSON) (src/views/AppPage.vue, src/components/SettingsPanel.vue).",
-      "source_hash": "8efa7fd5f3ef",
-      "content": "- Alarm clocks and reminders: a self-made tone that differs from every phone default does not get ignored. Record it as MP3 and set it in your device’s alarm app; the Alarm Tool itself has no wake-up time or timer.\n- Apps and websites: notification and error sounds that match the product, instead of stock sounds with unclear licensing.\n- Presentations and quizzes: signal tones for time-up, right or wrong answer.\n- Workshop and kitchen: a piercing timer tone that gets through machine noise or a range hood."
+      "verdict": "ok",
+      "reason": "Quelltext in Alarmtool #116 bzw. Kodinitools-Home #551 korrigiert; stimmt mit dem Code überein (Alarmtool main nach #115/#116).",
+      "source_hash": "d331c0b56165"
     }
   ]
 }

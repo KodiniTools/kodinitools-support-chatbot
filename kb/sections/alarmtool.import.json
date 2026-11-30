@@ -22,7 +22,7 @@
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "ab34562af2",
+          "commit": "ee2d0e088b",
           "path": "src/content/blog/de/alarmtool-eigener-alarmton.html"
         }
       ]
@@ -44,12 +44,12 @@
         "aufnehmen"
       ],
       "public_url": "https://kodinitools.com/blog/alarmtool-eigener-alarmton/",
-      "content": "Die Oberfläche ist in fünf Reiter gegliedert. Der Klang entsteht im Reiter „Oszillatoren“, die weiteren Reiter formen und exportieren ihn:\n- Filter: Frequenzanteile des Gesamtklangs beschneiden, damit ein Ton weicher oder durchdringender wird. Hier liegen auch die „Speicheroptionen“.\n- Oszillatoren: Bis zu 12 Klangquellen, einzeln ein- und ausschaltbar. Jede hat Wellenform, Frequenz, Lautstärke, Pan sowie Hüllkurve und Muster. Die Seitenleiste enthält Rückgängig/Wiederholen und ebenfalls die „Speicheroptionen“.\n- Aufnahme: Den fertigen Ton als Audiodatei mitschneiden und herunterladen.\n- Presets: 14 fertige Alarmtöne abspielen, bearbeiten oder aufnehmen.\n- FAQ: Kurze Antworten zu Bedienung und Export direkt im Tool.\nUnter „Speicheroptionen“ legt „Speichern“ Ihre Einstellungen im Browser ab, damit die Arbeit beim nächsten Besuch noch da ist; „Exportieren“ sichert sie als Datei.",
+      "content": "Die Oberfläche ist in fünf Tabs gegliedert. Der Klang entsteht im Tab „Oszillatoren\", die weiteren Tabs formen, speichern und exportieren ihn:\n- Filter: Frequenzanteile des Gesamtklangs beschneiden, damit ein Ton weicher oder durchdringender wird. Hier liegen auch die „Speicheroptionen\".\n- Oszillatoren: Bis zu 12 Klangquellen, einzeln ein- und ausschaltbar. Jede hat Wellenform, Frequenz, Lautstärke, Pan sowie Hüllkurve und Muster.\n- Aufnahme: Den fertigen Ton als Audiodatei mitschneiden und herunterladen.\n- Presets: 14 fertige Alarmtöne abspielen, bearbeiten oder aufnehmen.\n- FAQ: Kurze Antworten zu Bedienung und Export direkt im Tool.\nEigene Klänge sichern Sie unter „Speicheroptionen\" in den Tabs „Filter\" und „Oszillatoren\": „Speichern\" legt die Einstellungen im Browser ab, damit die Arbeit beim nächsten Besuch noch da ist, „Exportieren\" sichert sie als Datei.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "ab34562af2",
+          "commit": "ee2d0e088b",
           "path": "src/content/blog/de/alarmtool-eigener-alarmton.html"
         }
       ]
@@ -105,12 +105,12 @@
         "aufnehmen"
       ],
       "public_url": "https://kodinitools.com/blog/alarmtool-eigener-alarmton/",
-      "content": "Alarmtool öffnen\nBesuchen Sie kodinitools.com/alarmtool – kostenlos, keine Registrierung.\nErsten Oszillator einstellen\nIm Reiter „Oszillatoren“ Oszillator 1 aktivieren, Wellenform wählen und Frequenz setzen. 440 Hz ist ein guter Ausgangspunkt, höhere Werte um 800 bis 1000 Hz sind besser hörbar.\nWeitere Oszillatoren hinzufügen\nZwei bis drei aktive Oszillatoren reichen meist. Mit „Einstellungen kopieren“ und „Einstellungen einfügen“ übertragen Sie Parameter von einem Oszillator auf den nächsten und ändern dann nur die Frequenz. Rückgängig und Wiederholen sind jederzeit verfügbar.\nHüllkurve und Muster formen\nUnter „Hüllkurve & Muster“ bestimmen Sie, wie ein Ton einsetzt und ausklingt, und ob er als Dauerton oder in Intervallen erklingt. Ein kurzer, wiederholter Impuls wirkt dringlicher als ein Dauerton.\nAbhören, speichern, aufnehmen\nMit Abspielen, Pause und Stoppen in der Leiste unten testen; mit Loop (Standard) wiederholt sich der Alarm, bis Sie ihn stoppen, ohne Loop spielt er einen Durchlauf. Zufrieden? Unter „Speicheroptionen“ speichern oder exportieren und im Reiter „Aufnahme“ als Audiodatei aufnehmen.\nLautstärke beim Abhören begrenzen: Der Regler unten rechts steuert die Wiedergabe und damit auch die Lautstärke der Aufnahme. Sägezahn, Rechteck und Puls sind bei gleichem Wert deutlich lauter als Sinus; beginnen Sie mit 0,5 pro Oszillator und erhöhen Sie schrittweise.",
+      "content": "Alarmtool öffnen\nBesuchen Sie kodinitools.com/alarmtool – kostenlos, keine Registrierung.\nErsten Oszillator einstellen\nIm Tab „Oszillatoren\" Oszillator 1 aktivieren, Wellenform wählen und Frequenz setzen. 440 Hz ist ein guter Ausgangspunkt, höhere Werte um 800 bis 1000 Hz sind besser hörbar.\nWeitere Oszillatoren hinzufügen\nZwei bis drei aktive Oszillatoren reichen meist. Mit „Einstellungen kopieren\" und „Einstellungen einfügen\" übertragen Sie Parameter von einem Oszillator auf den nächsten und ändern dann nur die Frequenz. Rückgängig und Wiederholen sind jederzeit verfügbar.\nHüllkurve und Muster formen\nUnter „Hüllkurve & Muster\" bestimmen Sie, wie ein Ton einsetzt und ausklingt, und ob er als Dauerton oder in Intervallen erklingt. Ein kurzer, wiederholter Impuls wirkt dringlicher als ein Dauerton.\nAbhören, speichern, aufnehmen\nMit Play, Pause und Stopp in der Leiste unten testen. Mit Loop (beim Öffnen eingeschaltet) wiederholt sich der Alarm, bis Sie ihn stoppen; ohne Loop spielt er einen Durchlauf. Zufrieden? Unter „Speicheroptionen\" speichern oder exportieren und im Tab „Aufnahme\" als Audiodatei aufnehmen.\nLautstärke im Tool beim Abhören begrenzen: Der Regler unten rechts steuert die Wiedergabe und damit auch die Lautstärke der Aufnahme. Sägezahn, Rechteck und Puls sind bei gleichem Wert deutlich lauter als Sinus, beginnen Sie mit 0.5 pro Oszillator und erhöhen Sie schrittweise.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "ab34562af2",
+          "commit": "ee2d0e088b",
           "path": "src/content/blog/de/alarmtool-eigener-alarmton.html"
         }
       ]
@@ -133,12 +133,12 @@
         "oszillatoren"
       ],
       "public_url": "https://kodinitools.com/blog/alarmtool-eigener-alarmton/",
-      "content": "- Wecker und Erinnerungen: Ein selbst gebauter Ton, der sich von allen Handy-Standards unterscheidet, wird nicht überhört. Nehmen Sie ihn als MP3 auf und stellen Sie ihn in der Wecker-App Ihres Geräts ein; das Alarmtool selbst hat keine Weckzeit oder Timer.\n- Apps und Websites: Benachrichtigungs- und Fehlertöne, die zum Produkt passen, statt Stock-Sounds mit unklarer Lizenz.\n- Präsentationen und Quiz: Signaltöne für Zeitablauf, richtige oder falsche Antwort.\n- Werkstatt und Küche: Ein durchdringender Timer-Ton, der auch bei Maschinenlärm oder Dunstabzug ankommt.",
+      "content": "- Wecker und Erinnerungen: Ein selbst gebauter Ton, der sich von allen Handy-Standards unterscheidet, wird nicht überhört. Nehmen Sie ihn als MP3 auf und stellen Sie ihn in der Wecker-App Ihres Geräts ein; das Alarmtool selbst hat keine Weckzeit und keinen Timer.\n- Apps und Websites: Benachrichtigungs- und Fehlertöne, die zum Produkt passen, statt Stock-Sounds mit unklarer Lizenz.\n- Präsentationen und Quiz: Signaltöne für Zeitablauf, richtige oder falsche Antwort.\n- Werkstatt und Küche: Ein durchdringender Timer-Ton, der auch bei Maschinenlärm oder Dunstabzug ankommt.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "ab34562af2",
+          "commit": "ee2d0e088b",
           "path": "src/content/blog/de/alarmtool-eigener-alarmton.html"
         }
       ]
@@ -148,7 +148,7 @@
       "tool_id": "alarmtool",
       "lang": "de",
       "topic": "anleitung",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Alarmtool: Eigenen Alarmton mit Oszillatoren erstellen und aufnehmen: Datenschutz: Alles bleibt im Browser",
       "keywords": [
         "datenschutz",
@@ -161,20 +161,15 @@
         "oszillatoren"
       ],
       "public_url": "https://kodinitools.com/blog/alarmtool-eigener-alarmton/",
-      "content": "Klangerzeugung, Presets und Aufnahme laufen vollständig lokal über die Web Audio API. „Im Browser speichern\" legt Ihre Einstellungen nur auf Ihrem Gerät ab, es wird nichts an einen Server übertragen.",
+      "content": "Klangerzeugung, Presets und Aufnahme laufen vollständig lokal über die Web Audio API. „Speichern\" legt Ihre Einstellungen nur auf Ihrem Gerät ab, es wird nichts an einen Server übertragen.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "252ea346bf",
+          "commit": "ee2d0e088b",
           "path": "src/content/blog/de/alarmtool-eigener-alarmton.html"
         }
-      ],
-      "approved": {
-        "hash": "70f7f3cb73d19f62565c880fd7e5b993d0233022802c6ace881305ef2fec6d8a",
-        "date": "2026-11-28",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "alarmtool.anleitung.blog-alarmtool-eigener-alarmton-1.en",
@@ -197,7 +192,7 @@
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "ab34562af2",
+          "commit": "ee2d0e088b",
           "path": "src/content/blog/en/alarm-tool-custom-alarm-sound.html"
         }
       ]
@@ -219,12 +214,12 @@
         "oscillators"
       ],
       "public_url": "https://kodinitools.com/en/blog/alarm-tool-custom-alarm-sound/",
-      "content": "The interface is divided into five tabs. The sound is created in the “Oscillators” tab; the other tabs shape and export it:\n- Filter: trim frequency content of the overall sound so a tone becomes softer or more piercing. The “Save options” are here too.\n- Oscillators: up to 12 sound sources, each switchable on and off. Every one has waveform, frequency, volume, pan plus envelope and pattern. The sidebar holds undo/redo and the “Save options” as well.\n- Recording: capture the finished tone as an audio file and download it.\n- Presets: play, edit or record 14 ready-made alarm sounds.\n- FAQ: short answers about operation and export right inside the tool.\nUnder “Save options”, “Save” stores your settings in the browser so your work is still there on the next visit; “Export” keeps them as a file.",
+      "content": "The interface is divided into five tabs. The sound is created in the \"Oscillators\" tab; the other tabs shape, store and export it:\n- Filter: trim frequency content of the overall sound so a tone becomes softer or more piercing. The \"Save options\" are here too.\n- Oscillators: up to 12 sound sources, each switchable on and off. Every one has waveform, frequency, volume, pan plus envelope and pattern.\n- Recording: capture the finished tone as an audio file and download it.\n- Presets: play, edit or record 14 ready-made alarm sounds.\n- FAQ: short answers about operation and export right inside the tool.\nYou keep your own sounds under \"Save options\" in the \"Filter\" and \"Oscillators\" tabs: \"Save\" stores the settings in the browser so your work is still there on the next visit, \"Export\" keeps them as a file.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "ab34562af2",
+          "commit": "ee2d0e088b",
           "path": "src/content/blog/en/alarm-tool-custom-alarm-sound.html"
         }
       ]
@@ -280,12 +275,12 @@
         "oscillators"
       ],
       "public_url": "https://kodinitools.com/en/blog/alarm-tool-custom-alarm-sound/",
-      "content": "Open the Alarm Tool\nGo to kodinitools.com/alarmtool — free, no registration.\nSet up the first oscillator\nIn the “Oscillators” tab, enable Oscillator 1, pick a waveform and set the frequency. 440 Hz is a good starting point; higher values around 800 to 1000 Hz are easier to hear.\nAdd more oscillators\nTwo or three active oscillators are usually enough. Use “Copy settings” and “Paste settings” to transfer parameters from one oscillator to the next and then change only the frequency. Undo and redo are always available.\nShape envelope and pattern\nUnder “Envelope & Pattern” you define how a tone starts and fades, and whether it plays continuously or in intervals. A short, repeated pulse feels more urgent than a steady tone.\nListen, save, record\nTest with play, pause and stop in the bar at the bottom; with loop on (default) the alarm repeats until you stop it, without loop it plays one pass. Happy with it? Save or export it under “Save options” and record it as an audio file in the “Recording” tab.\nKeep the volume in check while listening: the slider at the bottom right controls playback and therefore also the volume of the recording. Sawtooth, square and pulse are noticeably louder than sine at the same value; start at 0.5 per oscillator and increase step by step.",
+      "content": "Open the Alarm Tool\nGo to kodinitools.com/alarmtool — free, no registration.\nSet up the first oscillator\nIn the \"Oscillators\" tab, enable Oscillator 1, pick a waveform and set the frequency. 440 Hz is a good starting point; higher values around 800 to 1000 Hz are easier to hear.\nAdd more oscillators\nTwo or three active oscillators are usually enough. Use \"Copy settings\" and \"Paste settings\" to transfer parameters from one oscillator to the next and then change only the frequency. Undo and redo are always available.\nShape envelope and pattern\nUnder \"Envelope & Pattern\" you define how a tone starts and fades, and whether it plays continuously or in intervals. A short, repeated pulse feels more urgent than a steady tone.\nListen, save, record\nTest with play, pause and stop in the bar at the bottom, with loop (on when the tool opens) the alarm repeats until you stop it; without loop it plays one pass. Happy with it? Save or export it under \"Save options\" and record it as an audio file in the \"Recording\" tab.\nKeep the volume in check while listening: the slider at the bottom right controls playback and therefore also the volume of the recording. Sawtooth, square and pulse are noticeably louder than sine at the same value; start at 0.5 per oscillator and increase step by step.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "ab34562af2",
+          "commit": "ee2d0e088b",
           "path": "src/content/blog/en/alarm-tool-custom-alarm-sound.html"
         }
       ]
@@ -308,12 +303,12 @@
         "oscillators"
       ],
       "public_url": "https://kodinitools.com/en/blog/alarm-tool-custom-alarm-sound/",
-      "content": "- Alarm clocks and reminders: a self-made tone that differs from every phone default does not get ignored. Record it as MP3 and set it in your device’s alarm app; the Alarm Tool itself has no wake-up time or timer.\n- Apps and websites: notification and error sounds that match the product, instead of stock sounds with unclear licensing.\n- Presentations and quizzes: signal tones for time-up, right or wrong answer.\n- Workshop and kitchen: a piercing timer tone that gets through machine noise or a range hood.",
+      "content": "- Alarm clocks and reminders: a self-made tone that differs from every phone default does not get ignored. Record it as MP3 and set it in your device's alarm app; the Alarm Tool itself has no wake-up time or timer.\n- Apps and websites: notification and error sounds that match the product, instead of stock sounds with unclear licensing.\n- Presentations and quizzes: signal tones for time-up, right or wrong answer.\n- Workshop and kitchen: a piercing timer tone that gets through machine noise or a range hood.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "ab34562af2",
+          "commit": "ee2d0e088b",
           "path": "src/content/blog/en/alarm-tool-custom-alarm-sound.html"
         }
       ]
@@ -323,7 +318,7 @@
       "tool_id": "alarmtool",
       "lang": "en",
       "topic": "anleitung",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Alarm Tool: Create and Record Your Own Alarm Sound with Oscillators: Privacy: Everything Stays in Your Browser",
       "keywords": [
         "privacy",
@@ -336,20 +331,15 @@
         "record"
       ],
       "public_url": "https://kodinitools.com/en/blog/alarm-tool-custom-alarm-sound/",
-      "content": "Sound generation, presets and recording run entirely locally via the Web Audio API. \"Save to browser\" stores your settings only on your device; nothing is sent to a server.",
+      "content": "Sound generation, presets and recording run entirely locally via the Web Audio API. \"Save\" stores your settings only on your device; nothing is sent to a server.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "252ea346bf",
+          "commit": "ee2d0e088b",
           "path": "src/content/blog/en/alarm-tool-custom-alarm-sound.html"
         }
-      ],
-      "approved": {
-        "hash": "ad05df2bfab096413be6f7b27a7ebf1eb978f4367558cf4e7b61098b3b782e52",
-        "date": "2026-11-28",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "alarmtool.faq.faq-q1.de",
@@ -392,12 +382,12 @@
         "alarmtool"
       ],
       "public_url": "https://kodinitools.com/alarmtool/",
-      "content": "Klicken Sie in der Player-Leiste unten auf Abspielen (▶) oder drücken Sie die Leertaste; einen eigenen Knopf „Alarm starten“ gibt es nicht. Es klingen alle eingeschalteten Oszillatoren, bis Sie mit Stoppen (Esc) beenden. Schneller geht es im Reiter „Presets“ mit „Abspielen“ bei einem fertigen Alarmton.",
+      "content": "Stellen Sie die Oszillatoren ein oder wählen Sie ein Preset und klicken Sie in der Player-Leiste unten auf Abspielen (▶) oder drücken Sie die Leertaste. Die Töne werden sofort abgespielt.",
       "facts": [],
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "bb615d9bee",
+          "commit": "d2b1b8eae8",
           "path": "src/i18n/de.ts"
         }
       ]
@@ -415,12 +405,12 @@
         "speichern"
       ],
       "public_url": "https://kodinitools.com/alarmtool/",
-      "content": "Ja. Unter „Speicheroptionen“ im Reiter „Filter“ oder in der Seitenleiste des Reiters „Oszillatoren“ legt „Speichern“ Ihren Klang im Browser ab und „Laden“ holt ihn zurück. „Exportieren“ und „Importieren“ sichern ihn als JSON-Datei, etwa für ein anderes Gerät. Gespeichert wird auch, welche Oszillatoren eingeschaltet sind.",
+      "content": "Ja. Unter „Speicheroptionen“ sichern „Speichern“ und „Laden“ Ihren Klang im Browser, „Exportieren“ und „Importieren“ als JSON-Datei.",
       "facts": [],
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "bb615d9bee",
+          "commit": "d2b1b8eae8",
           "path": "src/i18n/de.ts"
         }
       ]
@@ -522,12 +512,12 @@
         "alarmtool"
       ],
       "public_url": "https://kodinitools.com/alarmtool/",
-      "content": "Ja. Im Reiter „Aufnahme“ nehmen Sie den laufenden Alarm 30 Sekunden bis 5 Minuten lang auf und laden ihn herunter, je nach Browser als WebM, OGG, WAV oder MP4. Danach können Sie die Aufnahme mit „Umwandeln in:“ in MP3 oder WAV umwandeln.",
+      "content": "Ja. Im Reiter „Aufnahme“ nehmen Sie den laufenden Alarm 30 Sekunden bis 5 Minuten lang auf, laden ihn herunter und wandeln ihn bei Bedarf in MP3 oder WAV um.",
       "facts": [],
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "bb615d9bee",
+          "commit": "d2b1b8eae8",
           "path": "src/i18n/de.ts"
         }
       ]
@@ -595,7 +585,7 @@
       "tool_id": "alarmtool",
       "lang": "de",
       "topic": "faq",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Ist das Tool kostenlos?",
       "keywords": [
         "tool",
@@ -603,20 +593,15 @@
         "alarmtool"
       ],
       "public_url": "https://kodinitools.com/alarmtool/",
-      "content": "Ja, das Alarm-Tool ist vollständig kostenlos und Open Source. Du kannst es frei nutzen und anpassen.",
+      "content": "Ja, das Alarm-Tool ist vollständig kostenlos und Open Source. Sie können es frei nutzen und anpassen.",
       "facts": [],
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "8fd921d99f",
+          "commit": "d2b1b8eae8",
           "path": "src/i18n/de.ts"
         }
-      ],
-      "approved": {
-        "hash": "1ffb1f4e76266abad343c3837cc151344f6a9ddcd276394a018a23392953ab32",
-        "date": "2026-11-28",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "alarmtool.faq.faq-q1.en",
@@ -659,12 +644,12 @@
         "alarmtool"
       ],
       "public_url": "https://kodinitools.com/alarmtool/?lang=en",
-      "content": "Click Play (▶) in the player bar at the bottom or press the space bar; there is no separate “Start Alarm” button. All switched-on oscillators sound until you end it with Stop (Esc). Quicker still: “Play” on a ready-made alarm sound in the “Presets” tab.",
+      "content": "Set up the oscillators or pick a preset, then click Play (▶) in the player bar at the bottom or press the space bar. The sounds play immediately.",
       "facts": [],
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "bb615d9bee",
+          "commit": "d2b1b8eae8",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -682,12 +667,12 @@
         "alarmtool"
       ],
       "public_url": "https://kodinitools.com/alarmtool/?lang=en",
-      "content": "Yes. Under “Save options” in the “Filter” tab or in the sidebar of the “Oscillators” tab, “Save” stores your sound in the browser and “Load” brings it back. “Export” and “Import” keep it as a JSON file, for example for another device. Which oscillators are switched on is saved too.",
+      "content": "Yes. Under “Save options”, “Save” and “Load” keep your sound in the browser, “Export” and “Import” as a JSON file.",
       "facts": [],
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "bb615d9bee",
+          "commit": "d2b1b8eae8",
           "path": "src/i18n/en.ts"
         }
       ]
@@ -789,12 +774,12 @@
         "alarmtool"
       ],
       "public_url": "https://kodinitools.com/alarmtool/?lang=en",
-      "content": "Yes. In the “Recording” tab you record the running alarm for 30 seconds to 5 minutes and download it, depending on the browser as WebM, OGG, WAV or MP4. You can then convert the recording to MP3 or WAV with “Convert to:”.",
+      "content": "Yes. In the “Recording” tab you record the running alarm for 30 seconds to 5 minutes, download it and convert it to MP3 or WAV if needed.",
       "facts": [],
       "provenance": [
         {
           "repo": "Alarmtool",
-          "commit": "bb615d9bee",
+          "commit": "d2b1b8eae8",
           "path": "src/i18n/en.ts"
         }
       ]
