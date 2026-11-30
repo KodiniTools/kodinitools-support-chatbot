@@ -7,25 +7,25 @@
       "lang": "de",
       "topic": "faq",
       "status": "freigegeben",
-      "title": "Was macht dieser Konverter?",
+      "title": "Was macht der Wiedergabelisten-Konverter?",
       "keywords": [
         "macht",
-        "konverter",
-        "wiedergabelisten-konverter"
+        "wiedergabelisten",
+        "konverter"
       ],
       "public_url": "https://kodinitools.com/playlistkonverter/",
-      "content": "Der Playlist Konverter kombiniert mehrere Audio-Dateien (z. B. MP3, WAV oder FLAC) zu einer einzigen Datei. Die Tracks werden in der von dir festgelegten Reihenfolge zusammengefügt. Du kannst zwischen verschiedenen Ausgabeformaten und Qualitätsstufen wählen.",
+      "content": "Der Wiedergabelisten-Konverter fügt mehrere Audiodateien (z. B. MP3, WAV oder FLAC) in der von Ihnen festgelegten Reihenfolge zu einer einzigen Datei zusammen – etwa ein Album, einen DJ-Mix oder eine Hörbuch-Sammlung. Sie wählen Ausgabeformat und Qualität und können Übergänge, Lautstärke-Angleichung, Zuschnitt, Tags und Cover festlegen.",
       "facts": [],
       "provenance": [
         {
           "repo": "Playliste-Konverter",
-          "commit": "eb9faed07c",
+          "commit": "e352c1ba09",
           "path": "faq.html"
         }
       ],
       "approved": {
-        "hash": "65b8fcaf5cb295d4b6859118e5b864d1c9127daf55e509218b6bde6e03e980a9",
-        "date": "2026-11-28",
+        "hash": "ee70eee3d548d13ec199aa24342c60bc1c9b197d11fee34668a67f108171caea",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
@@ -44,18 +44,18 @@
         "hochgeladen"
       ],
       "public_url": "https://kodinitools.com/playlistkonverter/",
-      "content": "Ja. Für die Konvertierung werden deine Dateien verschlüsselt per HTTPS auf unseren Server übertragen und dort zusammengefügt. Direkt nach dem Download – spätestens jedoch nach einer Stunde – werden sie automatisch und unwiderruflich gelöscht. Wir speichern sie nicht dauerhaft und geben sie nicht an Dritte weiter.",
+      "content": "Ja. Erst beim Klick auf „Track(s) konvertieren“ werden Ihre Dateien verschlüsselt per HTTPS auf unseren Server übertragen und dort zusammengefügt. Gelöscht werden sie direkt nach dem Download, bei „Abbrechen“ sofort, sonst automatisch eine Stunde nach der letzten Aktivität (letzter Upload oder Ende der Konvertierung). Wir speichern sie nicht dauerhaft und geben sie nicht an Dritte weiter. Vorschau, Tracklist und Playlist-Bild entstehen nur in Ihrem Browser.",
       "facts": [],
       "provenance": [
         {
           "repo": "Playliste-Konverter",
-          "commit": "eb9faed07c",
+          "commit": "e352c1ba09",
           "path": "faq.html"
         }
       ],
       "approved": {
-        "hash": "80818502894b958e5a456a9b734c59f766d884858ce9417cc794768e8a0773fb",
-        "date": "2026-11-28",
+        "hash": "c33cd3bed1f23a359a17a20e3f1d4f07f731f4cf2c458b0b97d57705fa462502",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
@@ -72,18 +72,18 @@
         "unterstützt"
       ],
       "public_url": "https://kodinitools.com/playlistkonverter/",
-      "content": "Unterstützt werden MP3, WAV, FLAC, M4A/AAC, OGG (Vorbis) und OPUS. Du kannst die Formate in einer Playlist beliebig mischen.",
+      "content": "Unterstützt werden MP3, WAV, FLAC, M4A/AAC, OGG (Vorbis) und OPUS. Sie können die Formate in einer Playlist beliebig mischen, auch mit unterschiedlicher Abtastrate oder Mono und Stereo.",
       "facts": [],
       "provenance": [
         {
           "repo": "Playliste-Konverter",
-          "commit": "eb9faed07c",
+          "commit": "e352c1ba09",
           "path": "faq.html"
         }
       ],
       "approved": {
-        "hash": "2bf7d20818c753293cf38f5ca409b748b0893d526526c0e497b9008cfcbfbcba",
-        "date": "2026-11-28",
+        "hash": "40176bd303e4fadb1475e0290d82ce4ff05ae7f087e1d6da5f99d7ade0dbbf39",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
@@ -100,18 +100,18 @@
         "wiedergabelisten-konverter"
       ],
       "public_url": "https://kodinitools.com/playlistkonverter/",
-      "content": "Du kannst zwischen drei Ausgabeformaten wählen: WebM (kompakt, modern mit Opus-Codec), MP3 (universell kompatibel) und OGG (Open Source mit Vorbis-Codec). Jedes Format hat seine Vorteile je nach Verwendungszweck.",
+      "content": "Sie wählen zwischen MP3 (Standard, universell kompatibel), WebM mit Opus-Codec (kompakt und modern, höchstens 256 kbps) und OGG mit Vorbis-Codec (Open Source). Im Zweifel ist MP3 die richtige Wahl; nur MP3 kann ein Cover enthalten.",
       "facts": [],
       "provenance": [
         {
           "repo": "Playliste-Konverter",
-          "commit": "eb9faed07c",
+          "commit": "e352c1ba09",
           "path": "faq.html"
         }
       ],
       "approved": {
-        "hash": "983d3c853ece887e9da2cd84a3ed4509e0d4438c7f692b65799e16edcde3884a",
-        "date": "2026-11-28",
+        "hash": "e96ee16f63d524da2a6b160c5a1f16dfb043b0f3cba864568a33ed891c21d637",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
@@ -128,18 +128,18 @@
         "bitraten"
       ],
       "public_url": "https://kodinitools.com/playlistkonverter/",
-      "content": "Die Bitrate bestimmt die Audioqualität und Dateigröße. Niedrig (64 kbps) eignet sich für Sprachaufnahmen, Standard (128 kbps) für normale Musik, Hoch (192 kbps) für bessere Qualität, Sehr hoch (256 kbps) für audiophile Ansprüche, und Maximum (320 kbps) für die beste verfügbare Qualität.",
+      "content": "Die Bitrate bestimmt Audioqualität und Dateigröße: Niedrig (64 kbps) für Sprache, Standard (128 kbps), Hoch (192 kbps) als guter Standard für Musik, Sehr hoch (256 kbps) und Maximum (320 kbps). Die fertige Datei ist nie größer als gewählt. Liegen alle Tracks bereits als MP3 mit höchstens der gewählten Bitrate vor, werden sie ohne Neukodierung übernommen – eine höhere Bitrate als die der Quelle würde die Qualität nicht verbessern.",
       "facts": [],
       "provenance": [
         {
           "repo": "Playliste-Konverter",
-          "commit": "eb9faed07c",
+          "commit": "e352c1ba09",
           "path": "faq.html"
         }
       ],
       "approved": {
-        "hash": "f961163ebd6fbe0fd8b34274b259cfcf601806951aeca9c56c591104ef226e23",
-        "date": "2026-11-28",
+        "hash": "8494b51536a9345bc14405c8ea41fdab373bdc00c05c371d278ef0679b2dc8ac",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
@@ -149,26 +149,27 @@
       "lang": "de",
       "topic": "faq",
       "status": "freigegeben",
-      "title": "Wie viele Dateien kann ich gleichzeitig konvertieren?",
+      "title": "Was machen die Voreinstellungen „Sprache“, „Musik“ und „Archiv“?",
       "keywords": [
-        "viele",
-        "dateien",
-        "gleichzeitig",
-        "konvertieren"
+        "machen",
+        "voreinstellungen",
+        "sprache",
+        "musik",
+        "archiv"
       ],
       "public_url": "https://kodinitools.com/playlistkonverter/",
-      "content": "Die Anzahl ist nicht begrenzt – entscheidend ist die Gesamtgröße von maximal 5 GB (höchstens 500 MB pro Datei). Die Dateien werden in der Reihenfolge zusammengefügt, die du per Drag & Drop festlegst.",
+      "content": "Sie setzen Format, Bitrate und Kanäle mit einem Klick: „Sprache“ = MP3, 64 kbps, Mono (Podcasts, Hörbücher); „Musik“ = MP3, 192 kbps, Stereo; „Archiv“ = MP3, 320 kbps, Stereo. Mono können Sie auch einzeln über das Häkchen unter der Audioqualität wählen.",
       "facts": [],
       "provenance": [
         {
           "repo": "Playliste-Konverter",
-          "commit": "eb9faed07c",
+          "commit": "e352c1ba09",
           "path": "faq.html"
         }
       ],
       "approved": {
-        "hash": "3dcd69a626ed6f3c18a2a585291aa0028d4b822822b2af3191d44533682f7c17",
-        "date": "2026-11-28",
+        "hash": "1c249ab7b8e24e0bd4f144e490cfec29388bf85a426319de1d48ae4bac1cbe7b",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
@@ -178,25 +179,26 @@
       "lang": "de",
       "topic": "faq",
       "status": "freigegeben",
-      "title": "Gibt es eine Größenbeschränkung?",
+      "title": "Wie viele Dateien oder Tracks kann ich zusammenfügen?",
       "keywords": [
-        "größenbeschränkung",
-        "wiedergabelisten-konverter",
-        "playlist konverter"
+        "viele",
+        "dateien",
+        "tracks",
+        "zusammenfügen"
       ],
       "public_url": "https://kodinitools.com/playlistkonverter/",
-      "content": "Eine Playlist darf insgesamt bis zu 5 GB groß sein. Die einzelnen Dateien werden nacheinander hochgeladen und auf dem Server zusammengefügt.",
+      "content": "Die Anzahl ist nicht begrenzt – entscheidend ist die Größe: höchstens 500 MB pro Datei und 5 GB pro Playlist. Größere Dateien markiert die App gleich beim Hinzufügen mit „Zu groß (max. 500 MB)“; „Track(s) konvertieren“ ist dann gesperrt, bis Sie sie entfernen.",
       "facts": [],
       "provenance": [
         {
           "repo": "Playliste-Konverter",
-          "commit": "eb9faed07c",
+          "commit": "e352c1ba09",
           "path": "faq.html"
         }
       ],
       "approved": {
-        "hash": "5f57c71588f9941a43b0f4220b2c57bfe6c9c79e3f23b095292119bfa11653c2",
-        "date": "2026-11-28",
+        "hash": "3d266ba1cb41e0032823c4b0516187bc31a16287c939bf974581e0c14f648e19",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
@@ -206,25 +208,25 @@
       "lang": "de",
       "topic": "faq",
       "status": "freigegeben",
-      "title": "Wie lange dauert die Konvertierung?",
+      "title": "Wie füge ich Dateien hinzu?",
       "keywords": [
-        "lange",
-        "dauert",
-        "konvertierung"
+        "füge",
+        "dateien",
+        "hinzu"
       ],
       "public_url": "https://kodinitools.com/playlistkonverter/",
-      "content": "Die Dauer hängt von der Anzahl und Größe deiner Dateien sowie deiner Upload-Geschwindigkeit ab. Zur eigentlichen Konvertierung auf dem Server kommt die Zeit für den Upload hinzu. Kleine Playlists sind in Sekunden fertig, größere können einige Minuten dauern.",
+      "content": "Über „Dateien auswählen“ oder „Ordner auswählen“ (ein ganzer Ordner samt Unterordnern), indem Sie Dateien auf die App ziehen, oder mit Strg+V (Mac: ⌘+V) aus der Zwischenablage. Neue Dateien kommen ans Ende der Playlist. Aus dem Audio-Normalizer können Sie Dateien direkt über „Weiterleiten an“ übernehmen.",
       "facts": [],
       "provenance": [
         {
           "repo": "Playliste-Konverter",
-          "commit": "eb9faed07c",
+          "commit": "e352c1ba09",
           "path": "faq.html"
         }
       ],
       "approved": {
-        "hash": "931d6db729d6497d2115607f8c35441a65e9d7d006e1047e91f97b8d0a220bb6",
-        "date": "2026-11-28",
+        "hash": "0772dc749852b0a0ed016a1cea9139bbb08008b56e910b8b6fe0ac07e0caf274",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
@@ -241,23 +243,226 @@
         "ändern"
       ],
       "public_url": "https://kodinitools.com/playlistkonverter/",
-      "content": "Ja! Du kannst die Tracks per Drag & Drop in der Liste verschieben, bevor du die Konvertierung startest. Die Tracks werden dann in genau dieser Reihenfolge zusammengefügt.",
+      "content": "Ja. Ziehen Sie einen Track mit der Maus an die gewünschte Stelle, nutzen Sie die Pfeile „Nach oben“/„Nach unten“ in jeder Zeile (auch auf dem Handy) oder drücken Sie Alt+↑/↓ auf einer Zeile. Über „Sortieren“ ordnen Sie die ganze Liste nach A–Z oder Tracknummer, kehren sie um oder mischen sie. Die Tracks werden genau in dieser Reihenfolge zusammengefügt.",
       "facts": [],
       "provenance": [
         {
           "repo": "Playliste-Konverter",
-          "commit": "eb9faed07c",
+          "commit": "e352c1ba09",
           "path": "faq.html"
         }
       ],
       "approved": {
-        "hash": "633e2e59929460281165c4f0a473224f16dd07653b3c4826b5e3e9af8acc12b4",
-        "date": "2026-11-28",
+        "hash": "c218253b21d18c5d54ad4d99e26bde906485aa1e877f8ed6f019f6bf10beafaa",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
     {
       "id": "playliste-konverter.faq.9-q.de",
+      "tool_id": "playliste-konverter",
+      "lang": "de",
+      "topic": "faq",
+      "status": "freigegeben",
+      "title": "Kann ich einen Track kürzen?",
+      "keywords": [
+        "track",
+        "kürzen",
+        "wiedergabelisten-konverter"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/",
+      "content": "Ja. Klicken Sie in der Zeile auf „Zuschneiden“ und tragen Sie Start und/oder Ende als Minuten:Sekunden ein, z. B. 0:15 oder 3:02,5. Ein leeres Feld steht für Anfang bzw. Ende. „Ganzen Track verwenden“ hebt den Zuschnitt auf. Ihre Originaldatei bleibt unverändert.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "faq.html"
+        }
+      ],
+      "approved": {
+        "hash": "5701ef1b83af208a8921e5ab3c3ae4bcd7f84e9fca88decc315cfff32a764f1b",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "playliste-konverter.faq.10-q.de",
+      "tool_id": "playliste-konverter",
+      "lang": "de",
+      "topic": "faq",
+      "status": "freigegeben",
+      "title": "Kann ich Pausen oder einen Crossfade zwischen den Tracks einfügen?",
+      "keywords": [
+        "pausen",
+        "crossfade",
+        "zwischen",
+        "tracks",
+        "einfügen"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/",
+      "content": "Ja. Unter „Übergänge und Bearbeitung“ wählen Sie „Direkt“, „Pause“ oder „Crossfade“ und stellen die Dauer zwischen 0,5 und 10 Sekunden ein. Dort können Sie außerdem die Lautstärke der Tracks angleichen (−16 LUFS) und Stille am Anfang und Ende jedes Tracks entfernen lassen. Diese Bearbeitungen brauchen eine Neukodierung, die Konvertierung dauert dadurch etwas länger.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "faq.html"
+        }
+      ],
+      "approved": {
+        "hash": "ecf128e1af694f79a5cb4356189026cf2782e72626e88dd1cf3e9dd6c9795054",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "playliste-konverter.faq.11-q.de",
+      "tool_id": "playliste-konverter",
+      "lang": "de",
+      "topic": "faq",
+      "status": "freigegeben",
+      "title": "Kann ich Dateinamen, Tags und ein Cover festlegen?",
+      "keywords": [
+        "dateinamen",
+        "tags",
+        "cover",
+        "festlegen"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/",
+      "content": "Ja. Unter „Dateiname und Tags (optional)“ tragen Sie Dateiname, Titel, Künstler und Album ein. Ein Cover (JPEG oder PNG bis 5 MB) wird nur bei MP3 eingebettet. Ab zwei Tracks enthält die fertige Datei außerdem Kapitel mit den Tracknamen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "faq.html"
+        }
+      ],
+      "approved": {
+        "hash": "7413e4cfb8cd48c93ae7067df3428123ec9767782e38f5ea12a5ba4f5c2c55c8",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "playliste-konverter.faq.12-q.de",
+      "tool_id": "playliste-konverter",
+      "lang": "de",
+      "topic": "faq",
+      "status": "freigegeben",
+      "title": "Wie lange dauert die Konvertierung?",
+      "keywords": [
+        "lange",
+        "dauert",
+        "konvertierung"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/",
+      "content": "Das hängt vor allem von Ihrer Upload-Geschwindigkeit ab, dazu von Größe und gewählter Bearbeitung. Der Balken läuft beim Hochladen bis 30 % und bei der Konvertierung von 30 bis 100 %. Ist der Server ausgelastet, erscheint „In der Warteschlange – Position …“. Lassen Sie den Tab geöffnet; die Seite fragt nach, bevor sie einen laufenden Vorgang beim Schließen abbricht.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "faq.html"
+        }
+      ],
+      "approved": {
+        "hash": "cb3f36817b3c7fbc1aa9a918acd7ebf3cb7f4ec65d2d9efcb7be7dcf924eba54",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "playliste-konverter.faq.13-q.de",
+      "tool_id": "playliste-konverter",
+      "lang": "de",
+      "topic": "faq",
+      "status": "freigegeben",
+      "title": "Der Upload wurde unterbrochen. Muss ich alles neu hochladen?",
+      "keywords": [
+        "upload",
+        "wurde",
+        "unterbrochen",
+        "muss",
+        "alles",
+        "hochladen"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/",
+      "content": "Nein. Die App versucht es zunächst automatisch erneut. Klappt das nicht, erscheint „Upload fortsetzen“: Bereits übertragene Dateien bleiben eine Stunde auf dem Server, und nur die fehlenden werden noch hochgeladen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "faq.html"
+        }
+      ],
+      "approved": {
+        "hash": "4b21a8a211a94ce443010c1b565f475334fde1aaa28ff0facac8e1dbcaed37e1",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "playliste-konverter.faq.14-q.de",
+      "tool_id": "playliste-konverter",
+      "lang": "de",
+      "topic": "faq",
+      "status": "freigegeben",
+      "title": "Kann ich die fertige Datei mehrmals herunterladen?",
+      "keywords": [
+        "fertige",
+        "datei",
+        "mehrmals",
+        "herunterladen"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/",
+      "content": "Nach dem ersten vollständigen Download wird die Datei auf dem Server gelöscht. Die App behält sie aber bis zum Schließen der Seite, sodass ein weiterer Download oder die Weitergabe danach funktioniert (bei Dateien über 1 GB nur in Chrome und Edge). In Chrome und Edge öffnet sich ein „Speichern unter“-Dialog, in anderen Browsern landet die Datei im Download-Ordner.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "faq.html"
+        }
+      ],
+      "approved": {
+        "hash": "d5fb0df33baeeb8e48dd4c5ed8238bc620d8d2e1c463a1ab625ecfb52c208254",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "playliste-konverter.faq.15-q.de",
+      "tool_id": "playliste-konverter",
+      "lang": "de",
+      "topic": "faq",
+      "status": "freigegeben",
+      "title": "Was kann ich nach dem Konvertieren noch tun?",
+      "keywords": [
+        "konvertieren",
+        "wiedergabelisten-konverter",
+        "playlist konverter"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/",
+      "content": "Sie können eine Tracklist als Text, CUE-Sheet, M3U, PLS oder JSON speichern, die Datei an den Ultimativen Musikplayer oder den Audio-Normalizer weitergeben und ein Bild der Playlist (z. B. für Instagram) erstellen. „Neue Konvertierung starten“ leert die Playlist für den nächsten Durchgang.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "faq.html"
+        }
+      ],
+      "approved": {
+        "hash": "f64c103c82ca7a260e77e0dbd17994d7102cf107fb42e92040ddccb32f6628c3",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "playliste-konverter.faq.16-q.de",
       "tool_id": "playliste-konverter",
       "lang": "de",
       "topic": "faq",
@@ -270,51 +475,23 @@
         "geräten"
       ],
       "public_url": "https://kodinitools.com/playlistkonverter/",
-      "content": "Ja, der Konverter ist vollständig responsiv und funktioniert auf Smartphones und Tablets. Beachte jedoch, dass der Upload je nach Mobilfunk- oder WLAN-Verbindung länger dauern kann.",
+      "content": "Ja, die App funktioniert auf Smartphones und Tablets. Der Upload kann über Mobilfunk deutlich länger dauern; nutzen Sie bei großen Playlists WLAN. Safari spielt OGG und OPUS in der Vorschau meist nicht ab – zusammengefügt werden sie trotzdem, denn das erledigt der Server.",
       "facts": [],
       "provenance": [
         {
           "repo": "Playliste-Konverter",
-          "commit": "eb9faed07c",
+          "commit": "e352c1ba09",
           "path": "faq.html"
         }
       ],
       "approved": {
-        "hash": "b08567d615f78b684e91f57dec200ef9a22c76758402158d644138568a8f5f30",
-        "date": "2026-11-28",
+        "hash": "f91614f07d1d3c55f3c1a743c9cdd39023738aee29819b26c1b9684763825def",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
     {
-      "id": "playliste-konverter.faq.10-q.de",
-      "tool_id": "playliste-konverter",
-      "lang": "de",
-      "topic": "faq",
-      "status": "freigegeben",
-      "title": "Was ist der Unterschied zwischen den Formaten?",
-      "keywords": [
-        "unterschied",
-        "zwischen",
-        "formaten"
-      ],
-      "public_url": "https://kodinitools.com/playlistkonverter/",
-      "content": "WebM mit Opus-Codec bietet die beste Kompression bei hoher Qualität und ist ideal für moderne Anwendungen. MP3 ist das universellste Format und wird von praktisch allen Geräten unterstützt. OGG mit Vorbis ist ein Open-Source-Format mit guter Qualität, das besonders in Spielen und Linux-Umgebungen beliebt ist.",
-      "facts": [],
-      "provenance": [
-        {
-          "repo": "Playliste-Konverter",
-          "commit": "eb9faed07c",
-          "path": "faq.html"
-        }
-      ],
-      "approved": {
-        "hash": "52943e1092fe328da9e25fb26809631154328ce6fecd6457bb8717a3f5db91f6",
-        "date": "2026-11-28",
-        "by": "kodini"
-      }
-    },
-    {
-      "id": "playliste-konverter.faq.11-q.de",
+      "id": "playliste-konverter.faq.17-q.de",
       "tool_id": "playliste-konverter",
       "lang": "de",
       "topic": "faq",
@@ -326,18 +503,18 @@
         "registrieren"
       ],
       "public_url": "https://kodinitools.com/playlistkonverter/",
-      "content": "Nein, der Playlist Konverter ist komplett kostenlos und erfordert keine Registrierung. Du kannst sofort loslegen.",
+      "content": "Nein, der Wiedergabelisten-Konverter ist komplett kostenlos und erfordert keine Registrierung. Sie können sofort loslegen.",
       "facts": [],
       "provenance": [
         {
           "repo": "Playliste-Konverter",
-          "commit": "eb9faed07c",
+          "commit": "e352c1ba09",
           "path": "faq.html"
         }
       ],
       "approved": {
-        "hash": "1538df4fee3d8268b8c928da3ec76c0f865c6cb89b4ceae86b3e7b570b0873be",
-        "date": "2026-11-28",
+        "hash": "b4beaecf1cf7f9fa983f290347b995b0a8675d9379ff536ded93b0caac96197f",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
@@ -347,25 +524,25 @@
       "lang": "en",
       "topic": "faq",
       "status": "freigegeben",
-      "title": "What does this converter do?",
+      "title": "What does the Playlist Converter do?",
       "keywords": [
+        "playlist",
         "converter",
-        "wiedergabelisten-konverter",
-        "playlist konverter"
+        "wiedergabelisten-konverter"
       ],
       "public_url": "https://kodinitools.com/playlistkonverter/?lang=en",
-      "content": "The Playlist Converter combines multiple audio files (e.g. MP3, WAV or FLAC) into a single file. The tracks are merged in the order you specify. You can choose between different output formats and quality levels.",
+      "content": "The Playlist Converter joins several audio files (e.g. MP3, WAV or FLAC) in the order you set into one single file – for example an album, a DJ mix or an audiobook collection. You choose the output format and quality and can set transitions, loudness matching, trimming, tags and a cover.",
       "facts": [],
       "provenance": [
         {
           "repo": "Playliste-Konverter",
-          "commit": "eb9faed07c",
+          "commit": "e352c1ba09",
           "path": "faq.html"
         }
       ],
       "approved": {
-        "hash": "7f37b252a0f120d420133a041a4159f6a330b12ef656c6753975a88a3e401533",
-        "date": "2026-11-28",
+        "hash": "aa9d9917c953152ae9a6e02abbde353911cf064c871ad9e0aee6559d59ccbf8b",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
@@ -382,18 +559,18 @@
         "server"
       ],
       "public_url": "https://kodinitools.com/playlistkonverter/?lang=en",
-      "content": "Yes. For the conversion, your files are transferred to our server via encrypted HTTPS and merged there. Right after the download – at the latest after one hour – they are automatically and permanently deleted. We do not store them long-term or share them with third parties.",
+      "content": "Yes. Only when you click “Convert track(s)” are your files transferred to our server via encrypted HTTPS and joined there. They are deleted right after the download, immediately on “Cancel”, otherwise automatically one hour after the last activity (last upload or end of the conversion). We do not store them long-term or share them with third parties. Preview, track list and playlist image are created only in your browser.",
       "facts": [],
       "provenance": [
         {
           "repo": "Playliste-Konverter",
-          "commit": "eb9faed07c",
+          "commit": "e352c1ba09",
           "path": "faq.html"
         }
       ],
       "approved": {
-        "hash": "a1009d9f16fc95d85572366653d897e686d66f9f22956cfac0fba89b68eb2d8b",
-        "date": "2026-11-28",
+        "hash": "df76793dedfba84c9cea94f3902766da1e9ffc90f6b5e69d2fd538509a718bef",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
@@ -410,18 +587,18 @@
         "supported"
       ],
       "public_url": "https://kodinitools.com/playlistkonverter/?lang=en",
-      "content": "MP3, WAV, FLAC, M4A/AAC, OGG (Vorbis) and OPUS are supported. You can mix the formats freely in one playlist.",
+      "content": "MP3, WAV, FLAC, M4A/AAC, OGG (Vorbis) and OPUS are supported. You can mix the formats freely in one playlist, even with different sample rates or mono and stereo.",
       "facts": [],
       "provenance": [
         {
           "repo": "Playliste-Konverter",
-          "commit": "eb9faed07c",
+          "commit": "e352c1ba09",
           "path": "faq.html"
         }
       ],
       "approved": {
-        "hash": "e3485b9815211b6e2ed812ee29ff76ba02eb2e83d31ec07eee27bedf723d79bd",
-        "date": "2026-11-28",
+        "hash": "e263c1ba69f758f480f9794f7a08bd90b95b84ec50240f7cca5d8dcc7e65ba15",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
@@ -438,18 +615,18 @@
         "available"
       ],
       "public_url": "https://kodinitools.com/playlistkonverter/?lang=en",
-      "content": "You can choose between three output formats: WebM (compact, modern with Opus codec), MP3 (universal compatibility), and OGG (open source with Vorbis codec). Each format has its advantages depending on your use case.",
+      "content": "You can choose MP3 (default, universally compatible), WebM with the Opus codec (compact and modern, at most 256 kbps) and OGG with the Vorbis codec (open source). If in doubt, MP3 is the right choice; only MP3 can contain a cover.",
       "facts": [],
       "provenance": [
         {
           "repo": "Playliste-Konverter",
-          "commit": "eb9faed07c",
+          "commit": "e352c1ba09",
           "path": "faq.html"
         }
       ],
       "approved": {
-        "hash": "0c9a86fdffb23b68a23443b50fdf96d8c36b1c158ae71abcbc7e7b34d4b9775f",
-        "date": "2026-11-28",
+        "hash": "ea3c3ee1457f8225e3342932d1b8478d51873a0d0edecb89fbc1769a7876c350",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
@@ -466,18 +643,18 @@
         "mean"
       ],
       "public_url": "https://kodinitools.com/playlistkonverter/?lang=en",
-      "content": "The bitrate determines audio quality and file size. Low (64 kbps) is suitable for voice recordings, Standard (128 kbps) for normal music, High (192 kbps) for better quality, Very High (256 kbps) for audiophile demands, and Maximum (320 kbps) for the best available quality.",
+      "content": "The bitrate determines audio quality and file size: Low (64 kbps) for speech, Standard (128 kbps), High (192 kbps) as a good default for music, Very High (256 kbps) and Maximum (320 kbps). The finished file is never larger than selected. If all tracks are already MP3 at no more than the selected bitrate, they are taken over without re-encoding – a higher bitrate than the source would not improve quality.",
       "facts": [],
       "provenance": [
         {
           "repo": "Playliste-Konverter",
-          "commit": "eb9faed07c",
+          "commit": "e352c1ba09",
           "path": "faq.html"
         }
       ],
       "approved": {
-        "hash": "0f39248dcd2068580681553b30189426238a88df142a1f1ba07a53a0c936f53d",
-        "date": "2026-11-28",
+        "hash": "1940a7ec0a04810409f3209a27ff524c6ce5d35a0883dcc011384ccd16d9164c",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
@@ -487,26 +664,26 @@
       "lang": "en",
       "topic": "faq",
       "status": "freigegeben",
-      "title": "How many files can I convert at once?",
+      "title": "What do the presets “Speech”, “Music” and “Archive” do?",
       "keywords": [
-        "many",
-        "files",
-        "convert",
-        "once"
+        "presets",
+        "speech",
+        "music",
+        "archive"
       ],
       "public_url": "https://kodinitools.com/playlistkonverter/?lang=en",
-      "content": "There is no limit on the number of files – what counts is the total size of up to 5 GB (at most 500 MB per file). The files will be merged in the order you set via drag & drop.",
+      "content": "They set format, bitrate and channels in one click: “Speech” = MP3, 64 kbps, mono (podcasts, audiobooks); “Music” = MP3, 192 kbps, stereo; “Archive” = MP3, 320 kbps, stereo. You can also choose mono on its own with the checkbox below the audio quality.",
       "facts": [],
       "provenance": [
         {
           "repo": "Playliste-Konverter",
-          "commit": "eb9faed07c",
+          "commit": "e352c1ba09",
           "path": "faq.html"
         }
       ],
       "approved": {
-        "hash": "1b0a600ad2c76f1868c42bc9cac5156b3feef7e960d07ce45a69af2b3c54f76f",
-        "date": "2026-11-28",
+        "hash": "d09aa90a01aee5e9e34ad0e60ed39b6a925812ef2477dcb3cddc096216e73851",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
@@ -516,25 +693,26 @@
       "lang": "en",
       "topic": "faq",
       "status": "freigegeben",
-      "title": "Is there a size limit?",
+      "title": "How many files or tracks can I join?",
       "keywords": [
-        "size",
-        "limit",
-        "wiedergabelisten-konverter"
+        "many",
+        "files",
+        "tracks",
+        "join"
       ],
       "public_url": "https://kodinitools.com/playlistkonverter/?lang=en",
-      "content": "A playlist can be up to 5 GB in total. The individual files are uploaded one after another and merged on the server.",
+      "content": "There is no limit on the number – what counts is the size: at most 500 MB per file and 5 GB per playlist. The app marks larger files right when you add them with “Too large (max. 500 MB)”; “Convert track(s)” stays disabled until you remove them.",
       "facts": [],
       "provenance": [
         {
           "repo": "Playliste-Konverter",
-          "commit": "eb9faed07c",
+          "commit": "e352c1ba09",
           "path": "faq.html"
         }
       ],
       "approved": {
-        "hash": "3333b0d6e2e71d6aea7c40b63ef71b5643c22304a64ff6ae5e6a60b91a159646",
-        "date": "2026-11-28",
+        "hash": "ac8f30a3bf17a89260572d116d6048b2f608a8057ec0926d13e171a7bd5797ae",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
@@ -544,25 +722,25 @@
       "lang": "en",
       "topic": "faq",
       "status": "freigegeben",
-      "title": "How long does the conversion take?",
+      "title": "How do I add files?",
       "keywords": [
-        "long",
-        "conversion",
-        "take"
+        "files",
+        "wiedergabelisten-konverter",
+        "playlist konverter"
       ],
       "public_url": "https://kodinitools.com/playlistkonverter/?lang=en",
-      "content": "The duration depends on the number and size of your files as well as your upload speed. In addition to the actual conversion on the server, there is the time needed to upload your files. Small playlists finish in seconds, larger ones may take a few minutes.",
+      "content": "Use “Select files” or “Select folder” (a whole folder including subfolders), drag files onto the app, or paste them from the clipboard with Ctrl+V (Mac: ⌘+V). New files are added at the end of the playlist. You can also take over files from the Audio Normalizer directly via “Forward to”.",
       "facts": [],
       "provenance": [
         {
           "repo": "Playliste-Konverter",
-          "commit": "eb9faed07c",
+          "commit": "e352c1ba09",
           "path": "faq.html"
         }
       ],
       "approved": {
-        "hash": "b4449da1da2d954588a1f806e87d65d8d5577918706242e103872c4d94ca6490",
-        "date": "2026-11-28",
+        "hash": "4fde148b5eacedb376729d1f246ef2de25cae58e33cecb6aad9d7057a8febeb7",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
@@ -579,23 +757,224 @@
         "tracks"
       ],
       "public_url": "https://kodinitools.com/playlistkonverter/?lang=en",
-      "content": "Yes! You can reorder tracks via drag & drop in the list before starting the conversion. The tracks will then be merged in exactly that order.",
+      "content": "Yes. Drag a track with the mouse to the desired position, use the “Move up”/“Move down” arrows in each row (also on phones), or press Alt+↑/↓ on a row. “Sort” orders the whole list by A–Z or track number, reverses it or shuffles it. The tracks are joined in exactly this order.",
       "facts": [],
       "provenance": [
         {
           "repo": "Playliste-Konverter",
-          "commit": "eb9faed07c",
+          "commit": "e352c1ba09",
           "path": "faq.html"
         }
       ],
       "approved": {
-        "hash": "0bdb4ca8ef521b8a4fe1c1890de10f79117065d15099a4d6fc88f34816a04fd2",
-        "date": "2026-11-28",
+        "hash": "77c07db09f4bb432a7c6905c6720ff3aed2494f8dce6d9c2a257ac764506465a",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
     {
       "id": "playliste-konverter.faq.9-q.en",
+      "tool_id": "playliste-konverter",
+      "lang": "en",
+      "topic": "faq",
+      "status": "freigegeben",
+      "title": "Can I shorten a track?",
+      "keywords": [
+        "shorten",
+        "track",
+        "wiedergabelisten-konverter"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/?lang=en",
+      "content": "Yes. Click “Trim” in the row and enter start and/or end as minutes:seconds, e.g. 0:15 or 3:02.5. An empty field means the start or end of the track. “Use whole track” removes the trim. Your original file stays unchanged.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "faq.html"
+        }
+      ],
+      "approved": {
+        "hash": "deb84d819eb91ad5c716a5ad05816a7edcd7f1a7eaebe5f847ac40f4931e859c",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "playliste-konverter.faq.10-q.en",
+      "tool_id": "playliste-konverter",
+      "lang": "en",
+      "topic": "faq",
+      "status": "freigegeben",
+      "title": "Can I add pauses or a crossfade between tracks?",
+      "keywords": [
+        "pauses",
+        "crossfade",
+        "between",
+        "tracks"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/?lang=en",
+      "content": "Yes. Under “Transitions and editing” choose “Direct”, “Pause” or “Crossfade” and set the duration between 0.5 and 10 seconds. There you can also even out the loudness of the tracks (−16 LUFS) and remove silence at the start and end of each track. These edits need re-encoding, so the conversion takes a little longer.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "faq.html"
+        }
+      ],
+      "approved": {
+        "hash": "677ee80590437f814163beb80169be34775075b14dcb26d663afa4b16d4f87d3",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "playliste-konverter.faq.11-q.en",
+      "tool_id": "playliste-konverter",
+      "lang": "en",
+      "topic": "faq",
+      "status": "freigegeben",
+      "title": "Can I set the file name, tags and a cover?",
+      "keywords": [
+        "file",
+        "name",
+        "tags",
+        "cover"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/?lang=en",
+      "content": "Yes. Under “File name and tags (optional)” enter the file name, title, artist and album. A cover (JPEG or PNG up to 5 MB) is embedded in MP3 only. With two or more tracks, the finished file also contains chapters with the track names.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "faq.html"
+        }
+      ],
+      "approved": {
+        "hash": "21a59b408564409b9e48520333c372c5f3827d5b70e17b12d7db621884aabe04",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "playliste-konverter.faq.12-q.en",
+      "tool_id": "playliste-konverter",
+      "lang": "en",
+      "topic": "faq",
+      "status": "freigegeben",
+      "title": "How long does the conversion take?",
+      "keywords": [
+        "long",
+        "conversion",
+        "take"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/?lang=en",
+      "content": "Mainly on your upload speed, plus size and the editing you chose. The bar runs up to 30 % while uploading and from 30 to 100 % during the conversion. If the server is busy, “Waiting in queue – position …” appears. Keep the tab open; the page asks before closing would cancel a running job.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "faq.html"
+        }
+      ],
+      "approved": {
+        "hash": "941554e70af91a1bf8542ba68f497a53d0203aff8d8cf371db725cab9fe70cc8",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "playliste-konverter.faq.13-q.en",
+      "tool_id": "playliste-konverter",
+      "lang": "en",
+      "topic": "faq",
+      "status": "freigegeben",
+      "title": "The upload was interrupted. Do I have to upload everything again?",
+      "keywords": [
+        "upload",
+        "interrupted",
+        "everything",
+        "again"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/?lang=en",
+      "content": "No. The app first retries automatically. If that fails, “Resume upload” appears: files already transferred stay on the server for one hour, and only the missing ones are uploaded.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "faq.html"
+        }
+      ],
+      "approved": {
+        "hash": "8bb875dcf968c3f447ac49ad07bcc06d19c53c7473038ef8ce2e50f4c8825e66",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "playliste-konverter.faq.14-q.en",
+      "tool_id": "playliste-konverter",
+      "lang": "en",
+      "topic": "faq",
+      "status": "freigegeben",
+      "title": "Can I download the finished file more than once?",
+      "keywords": [
+        "download",
+        "finished",
+        "file",
+        "than",
+        "once"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/?lang=en",
+      "content": "After the first complete download the file is deleted from the server. The app keeps it until you close the page, so another download or sending it on still works (for files over 1 GB only in Chrome and Edge). In Chrome and Edge a “Save as” dialog opens; in other browsers the file goes to your download folder.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "faq.html"
+        }
+      ],
+      "approved": {
+        "hash": "557a2a3a74be1b68aa96cc70b6c14753202ed62192cc510fb229869e91ca76e6",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "playliste-konverter.faq.15-q.en",
+      "tool_id": "playliste-konverter",
+      "lang": "en",
+      "topic": "faq",
+      "status": "freigegeben",
+      "title": "What else can I do after converting?",
+      "keywords": [
+        "else",
+        "converting",
+        "wiedergabelisten-konverter"
+      ],
+      "public_url": "https://kodinitools.com/playlistkonverter/?lang=en",
+      "content": "You can save a track list as text, CUE sheet, M3U, PLS or JSON, send the file to the Ultimate Music Player or the Audio Normalizer, and create an image of the playlist (e.g. for Instagram). “Start new conversion” clears the playlist for the next run.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "faq.html"
+        }
+      ],
+      "approved": {
+        "hash": "764bfc0bfbba131f16d1e0add2bc8517ccb36d32b9581022eb154eca104b1c0a",
+        "date": "2026-11-30",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "playliste-konverter.faq.16-q.en",
       "tool_id": "playliste-konverter",
       "lang": "en",
       "topic": "faq",
@@ -608,51 +987,23 @@
         "devices"
       ],
       "public_url": "https://kodinitools.com/playlistkonverter/?lang=en",
-      "content": "Yes, the converter is fully responsive and works on smartphones and tablets. However, note that the upload may take longer depending on your mobile or Wi-Fi connection.",
+      "content": "Yes, the app works on smartphones and tablets. Uploading over mobile data can take much longer; use Wi-Fi for large playlists. Safari usually cannot play OGG and OPUS in the preview – they are still joined, because the server does that.",
       "facts": [],
       "provenance": [
         {
           "repo": "Playliste-Konverter",
-          "commit": "eb9faed07c",
+          "commit": "e352c1ba09",
           "path": "faq.html"
         }
       ],
       "approved": {
-        "hash": "f61966e4df1c8c2f826d4946e35ee91d6f29dc704944e7ee156f172cdd8a7c94",
-        "date": "2026-11-28",
+        "hash": "0c2ed7afb7182ecfc83663aec5a1a4598491d8be9190d5b2bd1cc49f1b73899d",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
     {
-      "id": "playliste-konverter.faq.10-q.en",
-      "tool_id": "playliste-konverter",
-      "lang": "en",
-      "topic": "faq",
-      "status": "freigegeben",
-      "title": "What is the difference between the formats?",
-      "keywords": [
-        "difference",
-        "between",
-        "formats"
-      ],
-      "public_url": "https://kodinitools.com/playlistkonverter/?lang=en",
-      "content": "WebM with Opus codec offers the best compression with high quality and is ideal for modern applications. MP3 is the most universal format and is supported by virtually all devices. OGG with Vorbis is an open-source format with good quality, particularly popular in games and Linux environments.",
-      "facts": [],
-      "provenance": [
-        {
-          "repo": "Playliste-Konverter",
-          "commit": "eb9faed07c",
-          "path": "faq.html"
-        }
-      ],
-      "approved": {
-        "hash": "b93209ad5454487d7be20aed221007e0b6e0630556fb3dcc91af662d271d357f",
-        "date": "2026-11-28",
-        "by": "kodini"
-      }
-    },
-    {
-      "id": "playliste-konverter.faq.11-q.en",
+      "id": "playliste-konverter.faq.17-q.en",
       "tool_id": "playliste-konverter",
       "lang": "en",
       "topic": "faq",
@@ -669,13 +1020,13 @@
       "provenance": [
         {
           "repo": "Playliste-Konverter",
-          "commit": "eb9faed07c",
+          "commit": "e352c1ba09",
           "path": "faq.html"
         }
       ],
       "approved": {
         "hash": "50be592e747af6079146890e670094456bd11e2d05430c1bf84397621dd1b8c2",
-        "date": "2026-11-28",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     }

@@ -494,7 +494,7 @@
       "published": true,
       "name": {
         "de": "Wiedergabelisten-Konverter",
-        "en": "Playlist to WebM Converter"
+        "en": "Playlist Converter"
       },
       "repo": "Playliste-Konverter",
       "processing": "server",
@@ -514,8 +514,13 @@
         "tracks zusammenfügen",
         "audio zusammenfügen",
         "merge audio",
-        "playlist to webm",
-        "playlist converter"
+        "playlist converter",
+        "wiedergabeliste konverter",
+        "audio playlist converter",
+        "mp3 zusammenfügen",
+        "audiodateien zusammenfügen",
+        "join mp3",
+        "merge mp3"
       ],
       "allowed_files": [
         "src/i18n/locales/de.json",
@@ -547,7 +552,7 @@
         },
         {
           "id": "playliste-konverter.max_files",
-          "description": "Höchstzahl Dateien pro Upload",
+          "description": "Höchstzahl Dateien pro Upload-Anfrage (die App sendet jede Datei einzeln, keine feste Track-Grenze)",
           "expected": "200",
           "repo_check": {
             "repo": "Playliste-Konverter",

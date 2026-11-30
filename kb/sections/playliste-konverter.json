@@ -42,7 +42,7 @@
       ],
       "approved": {
         "hash": "c66526161f1647d56f49073039664d5fae1cd766fc1d7980616e1a3e9cdc190e",
-        "date": "2026-11-28",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
@@ -88,7 +88,7 @@
       ],
       "approved": {
         "hash": "cf15ffd5a4613b083f889cde6fa5dc11fbcd50d2633709ae83fb3da1e24190a5",
-        "date": "2026-11-28",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
@@ -111,7 +111,7 @@
         "gelöscht"
       ],
       "public_url": "https://kodinitools.com/playlistkonverter/",
-      "content": "Der Wiedergabelisten-Konverter fügt die Tracks auf dem KodiniTools-Server zusammen; Ihre Dateien werden dafür hochgeladen.\nGrenzen: höchstens 500 MB pro Datei und 5 GB pro Wiedergabeliste, bis zu 200 Dateien pro Upload.\nIhre Dateien werden nach 1 Stunde ohne Aktivität automatisch vom Server gelöscht.",
+      "content": "Der Wiedergabelisten-Konverter fügt die Tracks auf dem KodiniTools-Server zusammen; Ihre Dateien werden dafür beim Klick auf „Track(s) konvertieren“ hochgeladen.\nGrenzen: höchstens 500 MB pro Datei und 5 GB pro Wiedergabeliste. Die Zahl der Tracks ist nicht fest begrenzt.\nIhre Dateien werden direkt nach dem Download gelöscht, bei „Abbrechen“ sofort, sonst automatisch eine Stunde nach der letzten Aktivität (letzter Upload oder Ende der Konvertierung).",
       "facts": [
         "playliste-konverter.max_file_mb",
         "playliste-konverter.max_total_gb",
@@ -121,26 +121,33 @@
       "provenance": [
         {
           "repo": "Playliste-Konverter",
-          "commit": "eb9faed07c",
-          "path": "server/config.js",
-          "lines": "18-24"
+          "commit": "e352c1ba09",
+          "path": "server/config.js"
         },
         {
           "repo": "Playliste-Konverter",
-          "commit": "eb9faed07c",
-          "path": "server/app.js",
-          "lines": "115-514"
+          "commit": "e352c1ba09",
+          "path": "server/app.js"
         },
         {
           "repo": "Playliste-Konverter",
-          "commit": "eb9faed07c",
-          "path": "index.html",
-          "lines": "227,348"
+          "commit": "e352c1ba09",
+          "path": "server/lifecycle.js"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/constants.ts"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/de.json"
         }
       ],
       "approved": {
-        "hash": "ab724e88ced53839c6f9808c41620888afb89eba984a0249b35bf828b6ba18ed",
-        "date": "2026-11-28",
+        "hash": "192c285a649eac7de1a44b76a896fdf69c3c4eabb08fa4808ee92b7debe546ff",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     },
@@ -163,7 +170,7 @@
         "deleted"
       ],
       "public_url": "https://kodinitools.com/playlistkonverter/?lang=en",
-      "content": "The Playlist to WebM Converter joins the tracks on the KodiniTools server, so your files are uploaded.\nLimits: up to 500 MB per file and 5 GB per playlist, up to 200 files per upload.\nYour files are deleted from the server automatically after 1 hour without activity.",
+      "content": "The Playlist Converter joins the tracks on the KodiniTools server; your files are uploaded for this when you click “Convert track(s)”.\nLimits: at most 500 MB per file and 5 GB per playlist. The number of tracks has no fixed limit.\nYour files are deleted right after the download, immediately on “Cancel”, otherwise automatically one hour after the last activity (last upload or end of the conversion).",
       "facts": [
         "playliste-konverter.max_file_mb",
         "playliste-konverter.max_total_gb",
@@ -173,26 +180,33 @@
       "provenance": [
         {
           "repo": "Playliste-Konverter",
-          "commit": "eb9faed07c",
-          "path": "server/config.js",
-          "lines": "18-24"
+          "commit": "e352c1ba09",
+          "path": "server/config.js"
         },
         {
           "repo": "Playliste-Konverter",
-          "commit": "eb9faed07c",
-          "path": "server/app.js",
-          "lines": "115-514"
+          "commit": "e352c1ba09",
+          "path": "server/app.js"
         },
         {
           "repo": "Playliste-Konverter",
-          "commit": "eb9faed07c",
-          "path": "index.html",
-          "lines": "227,348"
+          "commit": "e352c1ba09",
+          "path": "server/lifecycle.js"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/constants.ts"
+        },
+        {
+          "repo": "Playliste-Konverter",
+          "commit": "e352c1ba09",
+          "path": "src/i18n/locales/en.json"
         }
       ],
       "approved": {
-        "hash": "1f379656937ada0fdfd583fadbd804a49c37a66257dc3ed8917e694a58ecebe6",
-        "date": "2026-11-28",
+        "hash": "a1faceed7e693912e6e6e349c44fb702f886b610217caeb824cfd096d8bce290",
+        "date": "2026-11-30",
         "by": "kodini"
       }
     }
