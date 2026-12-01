@@ -18,30 +18,41 @@
         "paket"
       ],
       "public_url": "https://kodinitools.com/favicon-tool/",
-      "content": "Quelle: ein Bild (PNG, JPG, WebP, GIF, BMP oder SVG, höchstens 10 MB) oder Text bzw. ein Emoji.\nEinzelne Datei: ICO, PNG, WebP, GIF, BMP oder SVG.\n- favicon.ico enthält als einzelne Datei standardmäßig die Größen 16, 32, 48 und 64 px; wählbar sind 16, 24, 32, 48, 64, 128 und 256 px.\n- Bei PNG, WebP, GIF und BMP werden mehrere Größen als ZIP geliefert.\n- GIF kennt nur ganz oder gar nicht transparente Pixel; weiche Kanten werden hart. BMP hat keine Transparenz; transparente Flächen werden weiß bzw. in der Hintergrundfarbe gefüllt.\n- SVG ist skalierbar und immer eine Datei. Ein hochgeladenes SVG bleibt ohne Gestaltung als Vektorgrafik erhalten, sonst wird das Bild eingebettet.\nKomplettes Favicon-Paket (ZIP): favicon.ico (16, 32, 48 px), PNG 16 und 32 px, Apple-Touch-Icon 180 px, Android-Icons 192 und 512 px (auch maskable), site.webmanifest, HTML-Code und bei SVG-Quelle favicon.svg.",
+      "content": "Quelle: ein Bild (PNG, JPG, WebP, GIF, BMP oder SVG, höchstens 10 MB) oder Text bzw. ein Emoji.\nEinzelne Datei: ICO, PNG, WebP, GIF, BMP oder SVG.\n- favicon.ico enthält als einzelne Datei immer die Größen 16, 32, 48 und 64 px.\n- Bei PNG, WebP, GIF und BMP wählen Sie die Größen selbst (16, 24, 32, 48, 64, 128 oder 256 px); mehrere Größen werden als ZIP geliefert.\n- GIF kennt nur ganz oder gar nicht transparente Pixel; weiche Kanten werden hart. BMP hat keine Transparenz; transparente Flächen werden weiß bzw. in der Hintergrundfarbe gefüllt.\n- SVG ist skalierbar und immer eine Datei. Ein hochgeladenes SVG bleibt ohne Gestaltung und ohne Zuschnitt als Vektorgrafik erhalten, sonst wird das Bild eingebettet.\nKomplettes Favicon-Paket (ZIP): favicon.ico (16, 32, 48 px), PNG 16 und 32 px, Apple-Touch-Icon 180 px, Android-Icons 192 und 512 px (auch maskable), site.webmanifest, HTML-Code und bei SVG-Quelle favicon.svg.",
       "facts": [],
       "provenance": [
         {
           "repo": "Favicon-Tool",
-          "commit": "f33378e28e",
+          "commit": "53034512a7",
           "path": "src/locales/de.ts",
-          "lines": "6-55"
+          "lines": "30-51"
         },
         {
           "repo": "Favicon-Tool",
-          "commit": "f33378e28e",
+          "commit": "53034512a7",
           "path": "src/locales/en.ts"
         },
         {
           "repo": "Favicon-Tool",
-          "commit": "f33378e28e",
+          "commit": "53034512a7",
+          "path": "src/stores/favicon.ts",
+          "lines": "86-91"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/components/SizeOptions.vue"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
           "path": "favicon_core.py",
-          "lines": "18-20"
+          "lines": "18-20,253-290"
         }
       ],
       "approved": {
-        "hash": "28130a961af507e5e54c10a8f99683d2dd53c73656a7ff82101bd23001631a58",
-        "date": "2026-11-28",
+        "hash": "87adf3e91a9b45bb90014dc1b350df1b1ae8a680ad36942a8930d0b04b8b157c",
+        "date": "2026-12-01",
         "by": "kodini"
       }
     },
@@ -62,30 +73,41 @@
         "package"
       ],
       "public_url": "https://kodinitools.com/favicon-tool/?lang=en",
-      "content": "Source: an image (PNG, JPG, WebP, GIF, BMP or SVG, up to 10 MB) or text or an emoji.\nSingle file: ICO, PNG, WebP, GIF, BMP or SVG.\n- As a single file, favicon.ico contains the sizes 16, 32, 48 and 64 px by default; 16, 24, 32, 48, 64, 128 and 256 px can be chosen.\n- For PNG, WebP, GIF and BMP, several sizes are delivered as a ZIP.\n- GIF only knows fully transparent or opaque pixels; soft edges become hard. BMP has no transparency; transparent areas are filled with white or the background colour.\n- SVG is scalable and always one file. An uploaded SVG stays a vector graphic if you apply no styling; otherwise the image is embedded.\nComplete favicon package (ZIP): favicon.ico (16, 32, 48 px), PNG 16 and 32 px, Apple touch icon 180 px, Android icons 192 and 512 px (also maskable), site.webmanifest, HTML code and, for an SVG source, favicon.svg.",
+      "content": "Source: an image (PNG, JPG, WebP, GIF, BMP or SVG, up to 10 MB) or text or an emoji.\nSingle file: ICO, PNG, WebP, GIF, BMP or SVG.\n- As a single file, favicon.ico always contains the sizes 16, 32, 48 and 64 px.\n- For PNG, WebP, GIF and BMP you choose the sizes yourself (16, 24, 32, 48, 64, 128 or 256 px); several sizes are delivered as a ZIP.\n- GIF only knows fully transparent or opaque pixels; soft edges become hard. BMP has no transparency; transparent areas are filled with white or the background colour.\n- SVG is scalable and always one file. An uploaded SVG stays a vector graphic if you apply no styling and no cropping; otherwise the image is embedded.\nComplete favicon package (ZIP): favicon.ico (16, 32, 48 px), PNG 16 and 32 px, Apple touch icon 180 px, Android icons 192 and 512 px (also maskable), site.webmanifest, HTML code and, for an SVG source, favicon.svg.",
       "facts": [],
       "provenance": [
         {
           "repo": "Favicon-Tool",
-          "commit": "f33378e28e",
+          "commit": "53034512a7",
           "path": "src/locales/de.ts",
-          "lines": "6-55"
+          "lines": "30-51"
         },
         {
           "repo": "Favicon-Tool",
-          "commit": "f33378e28e",
+          "commit": "53034512a7",
           "path": "src/locales/en.ts"
         },
         {
           "repo": "Favicon-Tool",
-          "commit": "f33378e28e",
+          "commit": "53034512a7",
+          "path": "src/stores/favicon.ts",
+          "lines": "86-91"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/components/SizeOptions.vue"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
           "path": "favicon_core.py",
-          "lines": "18-20"
+          "lines": "18-20,253-290"
         }
       ],
       "approved": {
-        "hash": "732c8cc572c888505a982444619ac690121f92742a4f8ea82501089c138e2500",
-        "date": "2026-11-28",
+        "hash": "3033b32220db868c293e3eb2c631ca135aa558be25ecb3fa3f999a5d3ed74f70",
+        "date": "2026-12-01",
         "by": "kodini"
       }
     },
@@ -236,6 +258,3746 @@
       "approved": {
         "hash": "2a9fedab9012a2a010ee6acae823549a1dd02c5ffb3f014118cfcad7689d03d2",
         "date": "2026-11-28",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "favicon-tool.ueberblick.funktionen.de",
+      "tool_id": "favicon-tool",
+      "lang": "de",
+      "topic": "ueberblick",
+      "status": "freigegeben",
+      "title": "Was kann der Favicon-Generator?",
+      "keywords": [
+        "was kann",
+        "funktionen",
+        "überblick",
+        "favicon-generator",
+        "favicon",
+        "wofür",
+        "app-icon",
+        "website-icon",
+        "formate",
+        "unterstützte formate"
+      ],
+      "public_url": "https://kodinitools.com/favicon-tool/",
+      "content": "Der Favicon-Generator erstellt das kleine Symbol, das Browser im Tab, in Lesezeichen und auf dem Startbildschirm zeigen.\n- Quelle: ein Bild (PNG, JPG, WebP, GIF, BMP oder SVG, höchstens 10 MB) oder ein kurzer Text bzw. ein Emoji mit wählbarer Schrift und Textfarbe.\n- Gestaltung: Hintergrundfarbe, Innenabstand und Eckenradius bis zum Kreis; nicht-quadratische Bilder werden aufgefüllt oder mittig zugeschnitten.\n- „Live-Vorschau“ in Originalgrößen, in hellen und dunklen Browser-Tabs und auf dem Startbildschirm (iOS, Android).\n- „Einzelne Datei“: ICO, PNG, WebP, GIF, BMP oder SVG.\n- „Komplettes Favicon-Paket (ZIP)“: favicon.ico, PNG-Icons, Apple-Touch-Icon, Android-Icons, site.webmanifest und HTML-Code zum Einbinden.\nDie Dateien werden auf dem KodiniTools-Server erzeugt; dafür wird Ihr Bild hochgeladen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "landing.py",
+          "lines": "11-47"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/de.ts",
+          "lines": "4-60"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "main.py",
+          "lines": "64-115"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/App.vue",
+          "lines": "36-78"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "d73a181ec355e4d8002e67f3ecf2e075858444310549b5954519429781e1878e",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "favicon-tool.ueberblick.funktionen.en",
+      "tool_id": "favicon-tool",
+      "lang": "en",
+      "topic": "ueberblick",
+      "status": "freigegeben",
+      "title": "What can the Favicon Generator do?",
+      "keywords": [
+        "what can",
+        "features",
+        "overview",
+        "favicon generator",
+        "favicon",
+        "what for",
+        "app icon",
+        "website icon",
+        "formats",
+        "supported formats"
+      ],
+      "public_url": "https://kodinitools.com/favicon-tool/?lang=en",
+      "content": "The Favicon Generator creates the small icon that browsers show in the tab, in bookmarks and on the home screen.\n- Source: an image (PNG, JPG, WebP, GIF, BMP or SVG, at most 10 MB) or short text or an emoji with a choice of font and text color.\n- Appearance: background color, padding and corner radius up to a circle; non-square images are padded or cropped to the center.\n- “Live preview” at actual sizes, in light and dark browser tabs and on the home screen (iOS, Android).\n- “Single file”: ICO, PNG, WebP, GIF, BMP or SVG.\n- “Complete favicon package (ZIP)”: favicon.ico, PNG icons, Apple touch icon, Android icons, site.webmanifest and HTML code to add to your site.\nThe files are created on the KodiniTools server; your image is uploaded for this.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "landing.py",
+          "lines": "11-47"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/de.ts",
+          "lines": "4-60"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "main.py",
+          "lines": "64-115"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/App.vue",
+          "lines": "36-78"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "2d0a9f1e6cf02bf5583667b8a11b0ad9cbeb6000fe8cea38eab33d4205c7d07b",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "favicon-tool.faq.kosten.de",
+      "tool_id": "favicon-tool",
+      "lang": "de",
+      "topic": "faq",
+      "status": "freigegeben",
+      "title": "Kostet der Favicon-Generator etwas? Brauche ich ein Konto?",
+      "keywords": [
+        "kosten",
+        "kostenlos",
+        "gratis",
+        "preis",
+        "anmeldung",
+        "registrierung",
+        "konto",
+        "wasserzeichen",
+        "favicon-generator"
+      ],
+      "public_url": "https://kodinitools.com/favicon-tool/",
+      "content": "Nein. Der Favicon-Generator ist kostenlos und ohne Anmeldung oder Konto nutzbar. Die erzeugten Icons enthalten kein Wasserzeichen.\nEine Begrenzung der Anzahl sieht der Generator nicht vor; es gilt die Größengrenze von 10 MB pro Bild.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "main.py",
+          "lines": "148-161,292-350"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "landing.py",
+          "lines": "11-47"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/de.ts"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "ea16d281c5b92724a8fb3957fd778b98826d8960f86a6d1d855b7dee94e3ae5f",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "favicon-tool.faq.kosten.en",
+      "tool_id": "favicon-tool",
+      "lang": "en",
+      "topic": "faq",
+      "status": "freigegeben",
+      "title": "Does the Favicon Generator cost anything? Do I need an account?",
+      "keywords": [
+        "cost",
+        "free",
+        "price",
+        "sign-up",
+        "register",
+        "account",
+        "watermark",
+        "favicon generator"
+      ],
+      "public_url": "https://kodinitools.com/favicon-tool/?lang=en",
+      "content": "No. The Favicon Generator is free and works without sign-up or an account. The generated icons have no watermark.\nThe generator sets no limit on how many you create; the size limit of 10 MB per image applies.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "main.py",
+          "lines": "148-161,292-350"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "landing.py",
+          "lines": "11-47"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/de.ts"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "cb97b06841be882d43ef1a87449291a3385fc5633b08925e798b45609689051d",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "favicon-tool.faq.was-nicht.de",
+      "tool_id": "favicon-tool",
+      "lang": "de",
+      "topic": "faq",
+      "status": "freigegeben",
+      "title": "Was kann der Favicon-Generator nicht?",
+      "keywords": [
+        "kann nicht",
+        "nicht möglich",
+        "grenzen",
+        "animiert",
+        "animiertes favicon",
+        "mehrere bilder",
+        "stapel",
+        "url",
+        "von website",
+        "einstellungen merken",
+        "ico bearbeiten"
+      ],
+      "public_url": "https://kodinitools.com/favicon-tool/",
+      "content": "- Kein animiertes Favicon: Bei animierten GIF- oder WebP-Dateien wird nur das erste Bild verwendet.\n- Immer nur ein Bild auf einmal, keine Stapelverarbeitung.\n- Kein Favicon von einer Internetadresse holen: Sie laden ein Bild von Ihrem Gerät oder geben Text bzw. ein Emoji ein.\n- Keine ICO-, HEIC-, TIFF- oder AVIF-Dateien als Quelle.\n- Text höchstens 4 Zeichen.\n- favicon.ico enthält immer 16, 32, 48 und 64 px; größere Stufen gibt es als PNG, WebP, GIF oder BMP bis 256 px.\n- Keine eigene Variante für den Dunkelmodus.\n- Einstellungen werden nicht gemerkt; nach dem Neuladen beginnen Sie von vorn.\n- Die Dateien laden Sie selbst auf Ihre Website hoch; der Generator veröffentlicht nichts.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/stores/favicon.ts",
+          "lines": "126-170"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "favicon_core.py",
+          "lines": "14-16,168-195"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/components/TextPanel.vue",
+          "lines": "25"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/components/SizeOptions.vue",
+          "lines": "1-20"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/components/ImageDropzone.vue",
+          "lines": "6"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/de.ts"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "c9089c02e0c6d6841220f5a957543735c07fd5e6707226d44325dcc3e7e96d2f",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "favicon-tool.faq.was-nicht.en",
+      "tool_id": "favicon-tool",
+      "lang": "en",
+      "topic": "faq",
+      "status": "freigegeben",
+      "title": "What can’t the Favicon Generator do?",
+      "keywords": [
+        "cannot",
+        "not possible",
+        "limits",
+        "animated",
+        "animated favicon",
+        "several images",
+        "batch",
+        "url",
+        "from website",
+        "remember settings",
+        "edit ico"
+      ],
+      "public_url": "https://kodinitools.com/favicon-tool/?lang=en",
+      "content": "- No animated favicon: with animated GIF or WebP files only the first frame is used.\n- One image at a time, no batch processing.\n- It cannot fetch a favicon from a web address: you load an image from your device or enter text or an emoji.\n- No ICO, HEIC, TIFF or AVIF files as a source.\n- Text at most 4 characters.\n- favicon.ico always contains 16, 32, 48 and 64 px; larger sizes are available as PNG, WebP, GIF or BMP up to 256 px.\n- No separate dark mode variant.\n- Settings are not remembered; after reloading you start from scratch.\n- You upload the files to your website yourself; the generator does not publish anything.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/stores/favicon.ts",
+          "lines": "126-170"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "favicon_core.py",
+          "lines": "14-16,168-195"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/components/TextPanel.vue",
+          "lines": "25"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/components/SizeOptions.vue",
+          "lines": "1-20"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/components/ImageDropzone.vue",
+          "lines": "6"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/de.ts"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "6f5c28e1d11ab8fa5042f826908eb7f8e3f735fc50d3783f4fa25baf514e7459",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "favicon-tool.faq.welches-format.de",
+      "tool_id": "favicon-tool",
+      "lang": "de",
+      "topic": "faq",
+      "status": "freigegeben",
+      "title": "Welches Format brauche ich: einzelne Datei oder Paket?",
+      "keywords": [
+        "welches format",
+        "empfehlung",
+        "paket oder einzeldatei",
+        "reicht ico",
+        "nur favicon.ico",
+        "welche dateien brauche ich",
+        "zip oder ico"
+      ],
+      "public_url": "https://kodinitools.com/favicon-tool/app",
+      "content": "Für eine Website empfiehlt sich das „Komplette Favicon-Paket (ZIP)“: Es enthält feste Formate für alle Plattformen (Browser, Apple-Geräte, Android) samt site.webmanifest und HTML-Code.\nEine „Einzelne Datei“ reicht, wenn Sie nur ein bestimmtes Format brauchen, zum Beispiel favicon.ico für ältere Systeme, ein PNG in einer bestimmten Größe oder ein SVG.\nDie Formatwahl unter „Ausgabeformat“ gilt nur für die einzelne Datei; das Paket ist immer gleich aufgebaut.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/de.ts",
+          "lines": "45-51"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "favicon_core.py",
+          "lines": "355-376,416-451"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/App.vue",
+          "lines": "49-73"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "e776033025c7f73de29c9449f736e4b9d7b6ae69db0e36b5036181bee52db56d",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "favicon-tool.faq.welches-format.en",
+      "tool_id": "favicon-tool",
+      "lang": "en",
+      "topic": "faq",
+      "status": "freigegeben",
+      "title": "Which format do I need: single file or package?",
+      "keywords": [
+        "which format",
+        "recommendation",
+        "package or single file",
+        "is ico enough",
+        "only favicon.ico",
+        "which files do i need",
+        "zip or ico"
+      ],
+      "public_url": "https://kodinitools.com/favicon-tool/app?lang=en",
+      "content": "For a website the “Complete favicon package (ZIP)” is recommended: it contains fixed formats for all platforms (browsers, Apple devices, Android) plus site.webmanifest and HTML code.\nA “Single file” is enough if you only need one specific format, for example favicon.ico for older systems, a PNG at a certain size or an SVG.\nThe choice under “Output format” only applies to the single file; the package is always built the same way.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/de.ts",
+          "lines": "45-51"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "favicon_core.py",
+          "lines": "355-376,416-451"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/App.vue",
+          "lines": "49-73"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "ba33b0ff323e9594ca29e8b7741309d90ccf08bf4b2c3981db5cb9f98e55cb79",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "favicon-tool.faq.dunkelmodus.de",
+      "tool_id": "favicon-tool",
+      "lang": "de",
+      "topic": "faq",
+      "status": "freigegeben",
+      "title": "Passt sich das Favicon dem Dunkelmodus an?",
+      "keywords": [
+        "dunkelmodus",
+        "dark mode",
+        "dunkler tab",
+        "schlecht sichtbar",
+        "kontrast",
+        "heller tab",
+        "unsichtbar im tab"
+      ],
+      "public_url": "https://kodinitools.com/favicon-tool/app",
+      "content": "Nein. Der Favicon-Generator erstellt ein Icon für hell und dunkel. Prüfen Sie es deshalb in der „Live-Vorschau“ unter „Browser-Tabs“: „Browser-Tab hell“ und „Browser-Tab dunkel“ zeigen das Icon auf beiden Hintergründen.\nIst es auf einer Seite schlecht zu sehen (z. B. schwarzes Logo mit transparentem Hintergrund im dunklen Tab), schalten Sie unter „Gestaltung“ die „Hintergrundfarbe“ ein und geben Sie mit „Innenabstand“ etwas Rand.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/components/IconPreview.vue",
+          "lines": "19-38"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/lib/draw.ts",
+          "lines": "196-239"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/de.ts",
+          "lines": "18-24,39-44"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "c564960e5d4625cedf397fbb6b95320de42c4fed246ad2db46b347c0494dc63f",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "favicon-tool.faq.dunkelmodus.en",
+      "tool_id": "favicon-tool",
+      "lang": "en",
+      "topic": "faq",
+      "status": "freigegeben",
+      "title": "Does the favicon adapt to dark mode?",
+      "keywords": [
+        "dark mode",
+        "dark tab",
+        "hard to see",
+        "contrast",
+        "light tab",
+        "invisible in tab"
+      ],
+      "public_url": "https://kodinitools.com/favicon-tool/app?lang=en",
+      "content": "No. The Favicon Generator creates one icon for light and dark. So check it in the “Live preview” under “Browser tabs”: “Browser tab light” and “Browser tab dark” show the icon on both backgrounds.\nIf it is hard to see on one of them (e.g. a black logo with a transparent background in the dark tab), switch on “Background color” under “Appearance” and add some space with “Padding”.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/components/IconPreview.vue",
+          "lines": "19-38"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/lib/draw.ts",
+          "lines": "196-239"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/de.ts",
+          "lines": "18-24,39-44"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "3b49624045a6a693d0e74540ad9742fc39072dc8ef0eb7c750e677af91c790e6",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "favicon-tool.bedienung.app-oeffnen.de",
+      "tool_id": "favicon-tool",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Wie öffne ich den Favicon-Generator?",
+      "keywords": [
+        "öffnen",
+        "starten",
+        "favicon erstellen",
+        "editor",
+        "favicon-editor",
+        "übersicht",
+        "wo finde ich"
+      ],
+      "public_url": "https://kodinitools.com/favicon-tool/",
+      "content": "Auf der Startseite des Favicon-Generators klicken Sie auf „Favicon erstellen“. Der Editor öffnet sich unter kodinitools.com/favicon-tool/app.\nOben auf der Seite wechseln Sie zwischen „Übersicht“ (Startseite mit Kurzanleitung und häufigen Fragen) und „Favicon-Editor“.\nEs ist keine Installation nötig; der Generator läuft im Browser, die Dateien erzeugt der KodiniTools-Server.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "landing.py",
+          "lines": "11-20,84-123"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "main.py",
+          "lines": "223-238"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/main.ts",
+          "lines": "74-99"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/de.ts"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "bf84ad766170fc1be58a1d885eea1df4eb14bf8cbf7e6c537be2ce00792b6d59",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "favicon-tool.bedienung.app-oeffnen.en",
+      "tool_id": "favicon-tool",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "How do I open the Favicon Generator?",
+      "keywords": [
+        "open",
+        "start",
+        "create a favicon",
+        "editor",
+        "favicon editor",
+        "overview",
+        "where do i find"
+      ],
+      "public_url": "https://kodinitools.com/favicon-tool/?lang=en",
+      "content": "On the Favicon Generator start page click “Create a favicon”. The editor opens at kodinitools.com/favicon-tool/app.\nAt the top of the page you switch between “Overview” (start page with a short guide and frequently asked questions) and “Favicon editor”.\nNo installation is needed; the generator runs in the browser and the KodiniTools server creates the files.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "landing.py",
+          "lines": "11-20,84-123"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "main.py",
+          "lines": "223-238"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/main.ts",
+          "lines": "74-99"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/de.ts"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "a7f22fcf713255d11634a594918a1b8e23668919c503efc4bfcad617ac55a8d6",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "favicon-tool.bedienung.bild-laden.de",
+      "tool_id": "favicon-tool",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Wie lade ich ein Bild in den Favicon-Generator?",
+      "keywords": [
+        "bild laden",
+        "bild hochladen",
+        "datei auswählen",
+        "drag and drop",
+        "hierher ziehen",
+        "logo hochladen",
+        "anderes bild",
+        "bild wechseln"
+      ],
+      "public_url": "https://kodinitools.com/favicon-tool/app",
+      "content": "1. Wählen Sie bei „Quelle“ die Option „Bild“ (Standard).\n2. Klicken Sie auf „Datei auswählen oder hierher ziehen“ oder ziehen Sie die Datei auf dieses Feld. Möglich sind PNG, JPG, WebP, GIF, BMP oder SVG bis 10 MB.\n3. Das Feld zeigt danach den Dateinamen, darunter erscheint die „Live-Vorschau“.\nFür ein anderes Bild wählen Sie einfach eine neue Datei; sie ersetzt die bisherige. Es wird immer nur ein Bild verwendet.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/components/ImageDropzone.vue",
+          "lines": "1-44"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/stores/favicon.ts",
+          "lines": "126-151"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/de.ts",
+          "lines": "8-10,25-26"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "1ee0e771e2f8efda8085202463fa84b0e973da032860ce42df766144ba48d0e1",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "favicon-tool.bedienung.bild-laden.en",
+      "tool_id": "favicon-tool",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "How do I load an image into the Favicon Generator?",
+      "keywords": [
+        "load image",
+        "upload image",
+        "choose file",
+        "drag and drop",
+        "drag it here",
+        "upload logo",
+        "other image",
+        "change image"
+      ],
+      "public_url": "https://kodinitools.com/favicon-tool/app?lang=en",
+      "content": "1. Under “Source” choose “Image” (default).\n2. Click “Choose a file or drag it here” or drag the file onto this area. PNG, JPG, WebP, GIF, BMP or SVG up to 10 MB are possible.\n3. The area then shows the file name, and the “Live preview” appears below.\nFor another image simply choose a new file; it replaces the previous one. Only one image is used at a time.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/components/ImageDropzone.vue",
+          "lines": "1-44"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/stores/favicon.ts",
+          "lines": "126-151"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/de.ts",
+          "lines": "8-10,25-26"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "fa2d27180902c63094e57fb41728c32c18fa345a6cfcc62353955d0193b05d48",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "favicon-tool.bedienung.text-details.de",
+      "tool_id": "favicon-tool",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Text-Favicon: Zeichenzahl, Größe und Emoji-Farben",
+      "keywords": [
+        "text favicon",
+        "buchstabe",
+        "initialen",
+        "zeichen",
+        "4 zeichen",
+        "emoji",
+        "emoji farbe",
+        "textgröße",
+        "monogramm"
+      ],
+      "public_url": "https://kodinitools.com/favicon-tool/app",
+      "content": "- Unter „Text oder Emoji“ sind höchstens 4 Zeichen möglich, zum Beispiel Initialen wie „KT“. Zusammengesetzte Emojis (etwa Familien-Emojis) passen eventuell nicht ganz hinein und werden abgeschnitten.\n- Die Größe stellt das Tool automatisch ein: Der Text wird so groß wie möglich und mittig gesetzt. Mehr Rand erhalten Sie über „Innenabstand“.\n- „Textfarbe“ färbt Buchstaben und Zeichen; Emojis behalten ihre eigenen Farben.\n- Ohne eigene Wahl gilt „Systemschrift (fett)“; Emojis erscheinen im Emoji-Stil Ihres Geräts.\nDer Hintergrund ist transparent, solange Sie unter „Gestaltung“ keine „Hintergrundfarbe“ einschalten.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/components/TextPanel.vue",
+          "lines": "19-31"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/lib/draw.ts",
+          "lines": "24-58"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/stores/favicon.ts",
+          "lines": "103-122,154-160"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/de.ts",
+          "lines": "8-17"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "b14f0234965d32b4104deca60d0c541ec261edc5d7a7aaa32fb6d9c2a88a7955",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "favicon-tool.bedienung.text-details.en",
+      "tool_id": "favicon-tool",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Text favicon: how many characters, which size, emoji colors?",
+      "keywords": [
+        "text favicon",
+        "letter",
+        "initials",
+        "characters",
+        "4 characters",
+        "emoji",
+        "emoji color",
+        "text size",
+        "monogram"
+      ],
+      "public_url": "https://kodinitools.com/favicon-tool/app?lang=en",
+      "content": "- “Text or emoji” takes at most 4 characters, for example initials like “KT”. Combined emojis (such as family emojis) may not fit and get cut off.\n- The tool sets the size automatically: the text is made as large as possible and centered. For more space use “Padding”.\n- “Text color” colors letters and characters; emojis keep their own colors.\n- Without your own choice “System font (bold)” is used; emojis appear in your device’s emoji style.\nThe background is transparent unless you switch on “Background color” under “Appearance”.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/components/TextPanel.vue",
+          "lines": "19-31"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/lib/draw.ts",
+          "lines": "24-58"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/stores/favicon.ts",
+          "lines": "103-122,154-160"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/de.ts",
+          "lines": "8-17"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "8e21edee2df33e9670ca4f2fb643d08154e121e8a78dfbc0aa78e3f91d0bad34",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "favicon-tool.bedienung.schrift.de",
+      "tool_id": "favicon-tool",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Schrift für ein Text-Favicon auswählen",
+      "keywords": [
+        "schrift",
+        "schriftart",
+        "font",
+        "schrift wählen",
+        "systemschrift",
+        "satoshi",
+        "general sans",
+        "schrift lädt nicht"
+      ],
+      "public_url": "https://kodinitools.com/favicon-tool/app",
+      "content": "1. Wählen Sie bei „Quelle“ „Text / Emoji“.\n2. Klicken Sie neben „Schrift“ auf die Auswahl. Die Liste zeigt jede Schrift in ihrem eigenen Aussehen, z. B. Satoshi, General Sans, Clash Display, Chillax oder Supreme in verschiedenen Stärken.\n3. Mit den Pfeiltasten blättern Sie, Eingabetaste übernimmt, Escape schließt; ein Anfangsbuchstabe springt zum passenden Eintrag.\nKann eine Schrift nicht geladen werden, erscheint „Schrift konnte nicht geladen werden – Systemschrift wird verwendet.“ und die Auswahl springt auf „Systemschrift (fett)“ zurück.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/components/FontPicker.vue",
+          "lines": "1-140"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/lib/fonts.ts",
+          "lines": "1-50"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/stores/favicon.ts",
+          "lines": "261-292"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "main.py",
+          "lines": "268-289"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/de.ts",
+          "lines": "14-16"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "b2ce6b4f095643485605469313ae16afd149f68f46a09bc735e8e06afbcbb0fd",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "favicon-tool.bedienung.schrift.en",
+      "tool_id": "favicon-tool",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Choose a font for a text favicon",
+      "keywords": [
+        "font",
+        "typeface",
+        "choose font",
+        "system font",
+        "satoshi",
+        "general sans",
+        "font not loading"
+      ],
+      "public_url": "https://kodinitools.com/favicon-tool/app?lang=en",
+      "content": "1. Under “Source” choose “Text / emoji”.\n2. Click the selector next to “Font”. The list shows each font in its own style, e.g. Satoshi, General Sans, Clash Display, Chillax or Supreme in various weights.\n3. Use the arrow keys to browse, Enter to apply and Escape to close; typing a first letter jumps to a matching entry.\nIf a font cannot be loaded, “Could not load the font – using the system font.” appears and the choice returns to “System font (bold)”.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/components/FontPicker.vue",
+          "lines": "1-140"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/lib/fonts.ts",
+          "lines": "1-50"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/stores/favicon.ts",
+          "lines": "261-292"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "main.py",
+          "lines": "268-289"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/de.ts",
+          "lines": "14-16"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "d6868bfcda9c2923292199683884e348fb6f37a99afe02997ca75425e841abf2",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "favicon-tool.bedienung.einpassen.de",
+      "tool_id": "favicon-tool",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Nicht-quadratisches Bild: auffüllen oder zuschneiden?",
+      "keywords": [
+        "nicht quadratisch",
+        "rechteckig",
+        "querformat",
+        "hochformat",
+        "zuschneiden",
+        "auffüllen",
+        "abgeschnitten",
+        "verzerrt",
+        "quadrat"
+      ],
+      "public_url": "https://kodinitools.com/favicon-tool/app",
+      "content": "Favicons sind quadratisch. Unter „Nicht-quadratische Bilder“ wählen Sie:\n- „Transparent auffüllen“ (Standard): Das ganze Bild bleibt sichtbar und wird mit transparentem Rand zum Quadrat ergänzt. Gut für breite Logos.\n- „Mittig zuschneiden“: Ein Quadrat aus der Bildmitte wird verwendet, die Ränder fallen weg. Gut für Fotos.\nVerzerrt wird das Bild in keinem Fall. Die Wahl gilt für die einzelne Datei und für das Paket; die „Live-Vorschau“ zeigt das Ergebnis sofort.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/components/FitOptions.vue",
+          "lines": "1-23"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "favicon_core.py",
+          "lines": "198-216"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/stores/favicon.ts",
+          "lines": "66"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/de.ts",
+          "lines": "27-29"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "43138361e14d2bb7771f9201fd4f77325d245964b2f275fcf4596b67aa4a37eb",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "favicon-tool.bedienung.einpassen.en",
+      "tool_id": "favicon-tool",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Non-square image: pad or crop?",
+      "keywords": [
+        "not square",
+        "rectangular",
+        "landscape",
+        "portrait",
+        "crop",
+        "pad",
+        "cut off",
+        "distorted",
+        "square"
+      ],
+      "public_url": "https://kodinitools.com/favicon-tool/app?lang=en",
+      "content": "Favicons are square. Under “Non-square images” you choose:\n- “Pad with transparency” (default): the whole image stays visible and is completed to a square with a transparent margin. Good for wide logos.\n- “Crop to center”: a square from the center of the image is used and the edges are dropped. Good for photos.\nThe image is never distorted. The choice applies to the single file and to the package; the “Live preview” shows the result immediately.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/components/FitOptions.vue",
+          "lines": "1-23"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "favicon_core.py",
+          "lines": "198-216"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/stores/favicon.ts",
+          "lines": "66"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/de.ts",
+          "lines": "27-29"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "14d949fe19f4b9985c92445b0a3ea090339d8cbd42b0b73417661bec12a8255b",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "favicon-tool.bedienung.gestaltung.de",
+      "tool_id": "favicon-tool",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Hintergrundfarbe, Innenabstand und Eckenradius einstellen",
+      "keywords": [
+        "gestaltung",
+        "hintergrundfarbe",
+        "innenabstand",
+        "abstand",
+        "rand",
+        "eckenradius",
+        "abgerundet",
+        "zurücksetzen",
+        "prozent"
+      ],
+      "public_url": "https://kodinitools.com/favicon-tool/app",
+      "content": "Unter „Gestaltung“:\n- „Hintergrundfarbe“: Häkchen setzen und Farbe wählen. Ohne Häkchen bleibt der Hintergrund transparent.\n- „Innenabstand“: 0 bis 40 % je Seite; das Motiv wird kleiner und erhält Rand.\n- „Eckenradius“: 0 bis 50 %; 50 % ergibt einen Kreis.\nWerte stellen Sie mit dem Schieberegler oder im Zahlenfeld ein; „Zurücksetzen“ setzt den Wert auf 0.\nDie Gestaltung gilt für die einzelne Datei und das Paket. Ausnahmen im Paket: Das Apple-Touch-Icon hat keinen Eckenradius, die maskierbaren Android-Icons haben eigenen Rand und volle Fläche.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/components/StyleOptions.vue",
+          "lines": "1-95"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "favicon_core.py",
+          "lines": "22-23,110-141"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/stores/favicon.ts",
+          "lines": "69-85"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/de.ts",
+          "lines": "39-44"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "36d8f0a5a41403529c2a07e2ad3ac744eda0249f7ef96b177be7e505602bb990",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "favicon-tool.bedienung.gestaltung.en",
+      "tool_id": "favicon-tool",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Set background color, padding and corner radius",
+      "keywords": [
+        "appearance",
+        "background color",
+        "padding",
+        "margin",
+        "corner radius",
+        "rounded",
+        "reset",
+        "percent"
+      ],
+      "public_url": "https://kodinitools.com/favicon-tool/app?lang=en",
+      "content": "Under “Appearance”:\n- “Background color”: tick the box and pick a color. Without the tick the background stays transparent.\n- “Padding”: 0 to 40 % per side; the motif gets smaller and gains a margin.\n- “Corner radius”: 0 to 50 %; 50 % gives a circle.\nSet values with the slider or in the number field; “Reset” sets the value to 0.\nThe appearance applies to the single file and the package. Exceptions in the package: the Apple touch icon has no corner radius, and the maskable Android icons have their own margin and a full background.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/components/StyleOptions.vue",
+          "lines": "1-95"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "favicon_core.py",
+          "lines": "22-23,110-141"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/stores/favicon.ts",
+          "lines": "69-85"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/de.ts",
+          "lines": "39-44"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "f8e4258a61bdd7c57cba9082f817200c64b1e00549e95af86883b47cc53da0e4",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "favicon-tool.bedienung.rund.de",
+      "tool_id": "favicon-tool",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Wie mache ich ein rundes Favicon?",
+      "keywords": [
+        "rund",
+        "kreis",
+        "rundes favicon",
+        "runde ecken",
+        "abgerundete ecken",
+        "kreisförmig",
+        "rundes logo"
+      ],
+      "public_url": "https://kodinitools.com/favicon-tool/app",
+      "content": "Stellen Sie unter „Gestaltung“ den „Eckenradius“ auf 50 %. Das Icon wird kreisrund, die Ecken außerhalb des Kreises sind transparent. Kleinere Werte ergeben abgerundete Ecken.\nTipp: Bei Fotos zusätzlich „Mittig zuschneiden“ wählen und mit „Hintergrundfarbe“ eine Fläche hinter transparente Motive legen.\nIm Paket bleibt das Apple-Touch-Icon eckig und deckend, weil iOS die Ecken selbst abrundet; die Vorschau unter „Startbildschirm“ zeigt das.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/components/StyleOptions.vue",
+          "lines": "11-18"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "favicon_core.py",
+          "lines": "23,122-141,434-437"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/lib/draw.ts",
+          "lines": "241-271"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/de.ts"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "832c0b8b28c8731e7697f11e87b4e00d8d9f337ff6eb83e6353b43ce05744dd9",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "favicon-tool.bedienung.rund.en",
+      "tool_id": "favicon-tool",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "How do I make a round favicon?",
+      "keywords": [
+        "round",
+        "circle",
+        "round favicon",
+        "rounded corners",
+        "circular",
+        "round logo"
+      ],
+      "public_url": "https://kodinitools.com/favicon-tool/app?lang=en",
+      "content": "Under “Appearance” set “Corner radius” to 50 %. The icon becomes a circle, and the corners outside it are transparent. Smaller values give rounded corners.\nTip: for photos also choose “Crop to center”, and use “Background color” to put a solid area behind transparent motifs.\nIn the package the Apple touch icon stays square and opaque because iOS rounds the corners itself; the preview under “Home screen” shows this.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/components/StyleOptions.vue",
+          "lines": "11-18"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "favicon_core.py",
+          "lines": "23,122-141,434-437"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/lib/draw.ts",
+          "lines": "241-271"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/de.ts"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "66c541f583a78b3d7120f03382c62cf5ea87ec03ffe6dea05a2c8cc61cb76aad",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "favicon-tool.bedienung.transparent.de",
+      "tool_id": "favicon-tool",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Favicon mit transparentem Hintergrund erstellen",
+      "keywords": [
+        "transparent",
+        "transparenz",
+        "durchsichtig",
+        "ohne hintergrund",
+        "weißer hintergrund",
+        "schwarzer hintergrund",
+        "hintergrund entfernen"
+      ],
+      "public_url": "https://kodinitools.com/favicon-tool/app",
+      "content": "Lassen Sie unter „Gestaltung“ das Häkchen bei „Hintergrundfarbe“ weg. Dann bleibt transparent, was im Bild transparent ist, z. B. bei PNG, WebP, GIF oder SVG.\n- Ein JPG hat keine Transparenz; sein Hintergrund bleibt sichtbar. Den Hintergrund eines Bildes entfernt der Favicon-Generator nicht.\n- Ausgabe GIF: nur ganz oder gar nicht transparente Pixel, weiche Kanten werden hart. Ausgabe BMP: keine Transparenz, transparente Flächen werden weiß bzw. in der Hintergrundfarbe gefüllt.\n- Im Paket sind das Apple-Touch-Icon und die maskierbaren Android-Icons immer deckend: weiß oder in Ihrer Hintergrundfarbe.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "favicon_core.py",
+          "lines": "122-141,226-241,293-301,343-352,428-441"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/stores/favicon.ts",
+          "lines": "69-85"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/de.ts",
+          "lines": "32-35"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "0c074aa4a675a2632a5a350a04f76687202cd347f54f566734c22e5ebb3d283b",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "favicon-tool.bedienung.transparent.en",
+      "tool_id": "favicon-tool",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Create a favicon with a transparent background",
+      "keywords": [
+        "transparent",
+        "transparency",
+        "see-through",
+        "no background",
+        "white background",
+        "black background",
+        "remove background"
+      ],
+      "public_url": "https://kodinitools.com/favicon-tool/app?lang=en",
+      "content": "Leave “Background color” unticked under “Appearance”. Then whatever is transparent in the image stays transparent, e.g. with PNG, WebP, GIF or SVG.\n- A JPG has no transparency; its background stays visible. The Favicon Generator does not remove the background of an image.\n- GIF output: pixels are either fully transparent or opaque, soft edges become hard. BMP output: no transparency, transparent areas are filled white or with the background color.\n- In the package the Apple touch icon and the maskable Android icons are always opaque: white or in your background color.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "favicon_core.py",
+          "lines": "122-141,226-241,293-301,343-352,428-441"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/stores/favicon.ts",
+          "lines": "69-85"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/de.ts",
+          "lines": "32-35"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "47263e44d24a41f8ef0a3a3636f6c1d7910ec028023c3403d8e3a15e1039d090",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "favicon-tool.bedienung.vorschau.de",
+      "tool_id": "favicon-tool",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Was zeigt die Live-Vorschau?",
+      "keywords": [
+        "vorschau",
+        "live-vorschau",
+        "originalgrößen",
+        "browser-tab",
+        "startbildschirm",
+        "ios",
+        "android",
+        "meine webseite",
+        "tab-titel"
+      ],
+      "public_url": "https://kodinitools.com/favicon-tool/app",
+      "content": "Die „Live-Vorschau“ erscheint, sobald ein Bild geladen oder Text eingegeben ist, und folgt jeder Änderung sofort:\n- „Originalgrößen“: das Icon in 64, 32 und 16 px.\n- „Browser-Tabs“: „Browser-Tab hell“ und „Browser-Tab dunkel“. Als Tab-Titel steht Ihr App-Name aus den „Paket-Optionen“, sonst „Meine Webseite“.\n- „Startbildschirm“: iOS (abgerundetes Quadrat) und Android (Kreis) wie die Icons aus dem Paket.\nDie Vorschau wird in Ihrem Browser gezeichnet und muss nicht hochgeladen werden. Erst die Download-Knöpfe senden die Quelle an den Server.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/components/IconPreview.vue",
+          "lines": "1-90"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/lib/draw.ts",
+          "lines": "170-271"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/de.ts",
+          "lines": "18-24"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "2d03cf9c2a62e5a5f0c9188beca1e8ffd1e29d270cfcbd3fb091761e2e86c857",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "favicon-tool.bedienung.vorschau.en",
+      "tool_id": "favicon-tool",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "What does the live preview show?",
+      "keywords": [
+        "preview",
+        "live preview",
+        "actual sizes",
+        "browser tab",
+        "home screen",
+        "ios",
+        "android",
+        "my website",
+        "tab title"
+      ],
+      "public_url": "https://kodinitools.com/favicon-tool/app?lang=en",
+      "content": "The “Live preview” appears as soon as an image is loaded or text is entered, and follows every change immediately:\n- “Actual sizes”: the icon at 64, 32 and 16 px.\n- “Browser tabs”: “Browser tab light” and “Browser tab dark”. The tab title is your app name from “Package options”, otherwise “My Website”.\n- “Home screen”: iOS (rounded square) and Android (circle), like the icons in the package.\nThe preview is drawn in your browser and needs no upload. Only the download buttons send the source to the server.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/components/IconPreview.vue",
+          "lines": "1-90"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/lib/draw.ts",
+          "lines": "170-271"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/de.ts",
+          "lines": "18-24"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "fb42c4c0bb84b7702bf275d9054382477fc2d1e0898942c8ce72d66b0c89bc61",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "favicon-tool.bedienung.einzeldatei.de",
+      "tool_id": "favicon-tool",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Eine einzelne Favicon-Datei herunterladen (ICO, PNG, WebP, GIF, BMP, SVG)",
+      "keywords": [
+        "einzelne datei",
+        "ausgabeformat",
+        "favicon.ico",
+        "png favicon",
+        "webp",
+        "gif",
+        "bmp",
+        "größen",
+        "px",
+        "herunterladen"
+      ],
+      "public_url": "https://kodinitools.com/favicon-tool/app",
+      "content": "1. Wählen Sie im Bereich „Einzelne Datei“ unter „Ausgabeformat“ ICO, PNG, WebP, GIF, BMP oder SVG.\n2. Bei PNG, WebP, GIF und BMP kreuzen Sie unter „Größen (px)“ die gewünschten Größen an: 16, 24, 32, 48, 64, 128 oder 256 (vorgewählt 16, 32, 48 und 64). Bei ICO sind die Größen fest, bei SVG nicht nötig.\n3. Klicken Sie auf den Knopf mit dem Dateinamen, z. B. „favicon.ico“ oder „favicon.png“.\nErgebnis: favicon.ico enthält 16, 32, 48 und 64 px in einer Datei. Bei einer Größe erhalten Sie z. B. favicon-32x32.png, bei mehreren Größen ein ZIP (z. B. favicon-png.zip) mit einer Datei je Größe. SVG ist immer eine Datei (favicon.svg).",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/components/FormatOptions.vue",
+          "lines": "1-40"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/components/SizeOptions.vue",
+          "lines": "1-40"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/stores/favicon.ts",
+          "lines": "86-91,224-245"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "favicon_core.py",
+          "lines": "253-290"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/lib/constants.ts",
+          "lines": "2-3"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/de.ts",
+          "lines": "30-38,46,50-51"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "f09aebd04f7b6323b17d8a4f05a2dd51f131de831ab2545832d6ff7a7d677f62",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "favicon-tool.bedienung.einzeldatei.en",
+      "tool_id": "favicon-tool",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Download a single favicon file (ICO, PNG, WebP, GIF, BMP, SVG)",
+      "keywords": [
+        "single file",
+        "output format",
+        "favicon.ico",
+        "png favicon",
+        "webp",
+        "gif",
+        "bmp",
+        "sizes",
+        "px",
+        "download"
+      ],
+      "public_url": "https://kodinitools.com/favicon-tool/app?lang=en",
+      "content": "1. In the “Single file” area choose ICO, PNG, WebP, GIF, BMP or SVG under “Output format”.\n2. For PNG, WebP, GIF and BMP tick the sizes you want under “Sizes (px)”: 16, 24, 32, 48, 64, 128 or 256 (16, 32, 48 and 64 are preselected). For ICO the sizes are fixed, for SVG none are needed.\n3. Click the button with the file name, e.g. “favicon.ico” or “favicon.png”.\nResult: favicon.ico contains 16, 32, 48 and 64 px in one file. With one size you get e.g. favicon-32x32.png, with several sizes a ZIP (e.g. favicon-png.zip) with one file per size. SVG is always one file (favicon.svg).",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/components/FormatOptions.vue",
+          "lines": "1-40"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/components/SizeOptions.vue",
+          "lines": "1-40"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/stores/favicon.ts",
+          "lines": "86-91,224-245"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "favicon_core.py",
+          "lines": "253-290"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/lib/constants.ts",
+          "lines": "2-3"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/de.ts",
+          "lines": "30-38,46,50-51"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "b08ceb4fdaefcb006da176a5a486c5a0c8cc4f06b017dce1a152935c82a80d36",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "favicon-tool.bedienung.ico-groessen.de",
+      "tool_id": "favicon-tool",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Kann ich die Größen in favicon.ico selbst wählen (z. B. 128 oder 256 px)?",
+      "keywords": [
+        "ico größen",
+        "ico 256",
+        "ico 128",
+        "größen gesperrt",
+        "größen ausgegraut",
+        "ico mehrere größen",
+        "große ico"
+      ],
+      "public_url": "https://kodinitools.com/favicon-tool/app",
+      "content": "Nein. Bei „ICO“ sind die „Größen (px)“ gesperrt; favicon.ico enthält immer 16, 32, 48 und 64 px. Im Paket enthält favicon.ico 16, 32 und 48 px.\nFür größere Stufen wählen Sie PNG, WebP, GIF oder BMP: Dort können Sie 16 bis 256 px frei ankreuzen. Große Icons für Apple und Android (180, 192 und 512 px) enthält das Paket.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/stores/favicon.ts",
+          "lines": "86-91"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/components/SizeOptions.vue",
+          "lines": "1-40"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/lib/constants.ts",
+          "lines": "3"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "favicon_core.py",
+          "lines": "18-20"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/de.ts",
+          "lines": "50"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "9ea2a88bb0cb66570a45aea80aef2035f2857847a316e78fad8457ae9f709cbe",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "favicon-tool.bedienung.ico-groessen.en",
+      "tool_id": "favicon-tool",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Can I choose the sizes in favicon.ico myself (e.g. 128 or 256 px)?",
+      "keywords": [
+        "ico sizes",
+        "ico 256",
+        "ico 128",
+        "sizes locked",
+        "sizes greyed out",
+        "ico several sizes",
+        "large ico"
+      ],
+      "public_url": "https://kodinitools.com/favicon-tool/app?lang=en",
+      "content": "No. With “ICO” the “Sizes (px)” are locked; favicon.ico always contains 16, 32, 48 and 64 px. In the package favicon.ico contains 16, 32 and 48 px.\nFor larger sizes choose PNG, WebP, GIF or BMP: there you can tick 16 to 256 px freely. Large icons for Apple and Android (180, 192 and 512 px) are in the package.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/stores/favicon.ts",
+          "lines": "86-91"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/components/SizeOptions.vue",
+          "lines": "1-40"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/lib/constants.ts",
+          "lines": "3"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "favicon_core.py",
+          "lines": "18-20"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/de.ts",
+          "lines": "50"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "4085e31670a1c1903fbc40d8bb766efffb74217fef5ab39297442d880a655d55",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "favicon-tool.bedienung.paket-inhalt.de",
+      "tool_id": "favicon-tool",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Welche Dateien enthält das Favicon-Paket?",
+      "keywords": [
+        "paket inhalt",
+        "zip inhalt",
+        "favicon-package.zip",
+        "apple-touch-icon",
+        "android-chrome",
+        "maskable",
+        "site.webmanifest",
+        "favicon-snippet",
+        "dateien im paket",
+        "komplettes favicon-paket",
+        "paket erstellen"
+      ],
+      "public_url": "https://kodinitools.com/favicon-tool/app",
+      "content": "„Paket herunterladen (ZIP)“ liefert favicon-package.zip mit:\n- favicon.ico (16, 32 und 48 px) sowie favicon-16x16.png und favicon-32x32.png für Browser-Tabs.\n- apple-touch-icon.png (180 px) für iPhone und iPad, deckend und ohne Eckenradius.\n- android-chrome-192x192.png und android-chrome-512x512.png sowie android-chrome-maskable-192x192.png und android-chrome-maskable-512x512.png für Android und Web-Apps.\n- site.webmanifest mit App-Name, Farben und Icon-Liste.\n- favicon-snippet.html mit dem HTML-Code für den Kopfbereich Ihrer Seite.\n- favicon.svg, wenn Ihre Quelle ein SVG war und es übernommen werden konnte.\nDie Auswahl unter „Ausgabeformat“ und „Größen (px)“ ändert das Paket nicht.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "favicon_core.py",
+          "lines": "355-451"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "main.py",
+          "lines": "323-350"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/de.ts",
+          "lines": "47-49"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "67c9f4ff26338153ef349caf88022c66b96231094e06c7554c9d0b2df02c983a",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "favicon-tool.bedienung.paket-inhalt.en",
+      "tool_id": "favicon-tool",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Which files are in the favicon package?",
+      "keywords": [
+        "package contents",
+        "zip contents",
+        "favicon-package.zip",
+        "apple-touch-icon",
+        "android-chrome",
+        "maskable",
+        "site.webmanifest",
+        "favicon-snippet",
+        "files in package",
+        "complete favicon package",
+        "create package"
+      ],
+      "public_url": "https://kodinitools.com/favicon-tool/app?lang=en",
+      "content": "“Download package (ZIP)” delivers favicon-package.zip with:\n- favicon.ico (16, 32 and 48 px) plus favicon-16x16.png and favicon-32x32.png for browser tabs.\n- apple-touch-icon.png (180 px) for iPhone and iPad, opaque and without corner radius.\n- android-chrome-192x192.png and android-chrome-512x512.png plus android-chrome-maskable-192x192.png and android-chrome-maskable-512x512.png for Android and web apps.\n- site.webmanifest with app name, colors and icon list.\n- favicon-snippet.html with the HTML code for the head section of your page.\n- favicon.svg if your source was an SVG and it could be included.\nThe choice under “Output format” and “Sizes (px)” does not change the package.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "favicon_core.py",
+          "lines": "355-451"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "main.py",
+          "lines": "323-350"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/de.ts",
+          "lines": "47-49"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "ef01ba28244a5b3d7e5e7f708636f365a51c5563ba9517b80ad3bc48e7e753e2",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "favicon-tool.bedienung.einbinden.de",
+      "tool_id": "favicon-tool",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Wie binde ich das Favicon in meine Website ein?",
+      "keywords": [
+        "einbinden",
+        "website einbauen",
+        "head",
+        "html code",
+        "hochladen website",
+        "wohin kopieren",
+        "stammverzeichnis",
+        "favicon einbauen",
+        "link rel icon"
+      ],
+      "public_url": "https://kodinitools.com/favicon-tool/app",
+      "content": "1. Entpacken Sie favicon-package.zip und laden Sie alle Dateien in das Hauptverzeichnis Ihrer Website hoch (dort, wo die Startseite liegt).\n2. Fügen Sie den HTML-Code in den Kopfbereich (head) jeder Seite ein. Sie finden ihn in favicon-snippet.html oder im Editor unter „HTML-Code für den <head>“ mit „Kopieren“.\nDer Code verweist auf /favicon.ico, /favicon-32x32.png, /favicon-16x16.png, /apple-touch-icon.png und /site.webmanifest, bei SVG-Quelle zusätzlich auf /favicon.svg.\nLiegen die Dateien in einem Unterordner, passen Sie die Pfade im HTML-Code und in site.webmanifest an.\nBei Baukästen oder CMS laden Sie meist nur favicon.ico oder ein PNG in den Einstellungen Ihrer Website hoch.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "favicon_core.py",
+          "lines": "355-403"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/components/SnippetBox.vue",
+          "lines": "1-85"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/de.ts",
+          "lines": "54-58"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "0fb8a39793d1c21061f3ef49a375de094fcff5e9c61f03b9998ed2a5ba232b5d",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "favicon-tool.bedienung.einbinden.en",
+      "tool_id": "favicon-tool",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "How do I add the favicon to my website?",
+      "keywords": [
+        "add to website",
+        "install favicon",
+        "head",
+        "html code",
+        "upload to website",
+        "where to copy",
+        "root folder",
+        "embed favicon",
+        "link rel icon"
+      ],
+      "public_url": "https://kodinitools.com/favicon-tool/app?lang=en",
+      "content": "1. Unzip favicon-package.zip and upload all files to the main folder of your website (where the home page is).\n2. Paste the HTML code into the head section of every page. You find it in favicon-snippet.html or in the editor under “HTML code for the <head>” with “Copy”.\nThe code points to /favicon.ico, /favicon-32x32.png, /favicon-16x16.png, /apple-touch-icon.png and /site.webmanifest, plus /favicon.svg for an SVG source.\nIf the files are in a subfolder, adjust the paths in the HTML code and in site.webmanifest.\nWith site builders or a CMS you usually just upload favicon.ico or a PNG in your website settings.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "favicon_core.py",
+          "lines": "355-403"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/components/SnippetBox.vue",
+          "lines": "1-85"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/de.ts",
+          "lines": "54-58"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "283a1743c27ef8401df3718f5bfab83ca8e33121097d883e277f0041380e52d1",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "favicon-tool.bedienung.html-code.de",
+      "tool_id": "favicon-tool",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "HTML-Code für das Favicon anzeigen und kopieren",
+      "keywords": [
+        "html-code",
+        "snippet",
+        "code kopieren",
+        "kopieren",
+        "head",
+        "meta theme-color",
+        "link tags",
+        "code anzeigen"
+      ],
+      "public_url": "https://kodinitools.com/favicon-tool/app",
+      "content": "Klicken Sie unten im Editor auf „HTML-Code für den <head>“, um den Code aufzuklappen, und dann auf „Kopieren“. Nach Erfolg steht daneben „Kopiert!“.\nDer Code ist derselbe wie in favicon-snippet.html im Paket und passt sich an: Mit eingeschalteter „Theme-Farbe“ kommt eine Zeile meta name=\"theme-color\" hinzu, bei einem SVG als Quelle ein Verweis auf favicon.svg.\nErscheint „Kopieren nicht möglich – bitte manuell markieren.“, markieren Sie den Code mit der Maus und kopieren Sie ihn selbst.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/components/SnippetBox.vue",
+          "lines": "1-85"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "favicon_core.py",
+          "lines": "355-376"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "main.py",
+          "lines": "353-359"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/de.ts",
+          "lines": "53-58"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "cf16f693e17068ef989a702070e546de42fb14b84589ffc3059ea6ad98dc881f",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "favicon-tool.bedienung.html-code.en",
+      "tool_id": "favicon-tool",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Show and copy the HTML code for the favicon",
+      "keywords": [
+        "html code",
+        "snippet",
+        "copy code",
+        "copy",
+        "head",
+        "meta theme-color",
+        "link tags",
+        "show code"
+      ],
+      "public_url": "https://kodinitools.com/favicon-tool/app?lang=en",
+      "content": "Click “HTML code for the <head>” at the bottom of the editor to expand the code, then click “Copy”. When it works, “Copied!” appears next to it.\nThe code is the same as favicon-snippet.html in the package and adapts: with “Theme color” switched on a meta name=\"theme-color\" line is added, and with an SVG source a link to favicon.svg.\nIf “Copying not possible – please select the text manually.” appears, select the code with the mouse and copy it yourself.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/components/SnippetBox.vue",
+          "lines": "1-85"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "favicon_core.py",
+          "lines": "355-376"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "main.py",
+          "lines": "353-359"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/de.ts",
+          "lines": "53-58"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "ea6efcb68573cab09bf076e06f27a748cc219d4460fefdc43f18a1d4144ad450",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "favicon-tool.bedienung.webmanifest.de",
+      "tool_id": "favicon-tool",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "App-Name, Theme-Farbe und site.webmanifest",
+      "keywords": [
+        "app-name",
+        "theme-farbe",
+        "webmanifest",
+        "site.webmanifest",
+        "manifest",
+        "pwa",
+        "web-app",
+        "startbildschirm name",
+        "paket-optionen"
+      ],
+      "public_url": "https://kodinitools.com/favicon-tool/app",
+      "content": "Unter „Paket-Optionen“ legen Sie Angaben für das Paket fest:\n- „App-Name für site.webmanifest (optional)“: höchstens 60 Zeichen. Er erscheint als Name, wenn jemand Ihre Seite auf dem Handy zum Startbildschirm hinzufügt, und in der Vorschau als Tab-Titel.\n- „Theme-Farbe“: Häkchen setzen und Farbe wählen. Sie steht in site.webmanifest und als meta theme-color im HTML-Code; manche Browser färben damit die Adressleiste.\nOhne Theme-Farbe trägt das Manifest Weiß ein. Als Hintergrundfarbe der App nimmt es Ihre „Hintergrundfarbe“, sonst Weiß. Die Anzeige ist auf „standalone“ (wie eine App) gesetzt.\nDiese Optionen betreffen nur das Paket, nicht die einzelne Datei.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/components/PackageOptions.vue",
+          "lines": "1-30"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "favicon_core.py",
+          "lines": "21,24,379-414"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/stores/favicon.ts",
+          "lines": "73-75,247-259"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/de.ts",
+          "lines": "45,52-53,59"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "9011a75bb13175736a8e88bf29b6b66a286f56f4e2daf8b1eb222458aefcce51",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "favicon-tool.bedienung.webmanifest.en",
+      "tool_id": "favicon-tool",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "App name, theme color and site.webmanifest",
+      "keywords": [
+        "app name",
+        "theme color",
+        "webmanifest",
+        "site.webmanifest",
+        "manifest",
+        "pwa",
+        "web app",
+        "home screen name",
+        "package options"
+      ],
+      "public_url": "https://kodinitools.com/favicon-tool/app?lang=en",
+      "content": "Under “Package options” you set details for the package:\n- “App name for site.webmanifest (optional)”: at most 60 characters. It appears as the name when someone adds your site to the home screen on a phone, and as the tab title in the preview.\n- “Theme color”: tick the box and pick a color. It goes into site.webmanifest and into the HTML code as meta theme-color; some browsers use it to tint the address bar.\nWithout a theme color the manifest uses white. As the app background color it uses your “Background color”, otherwise white. Display is set to “standalone” (like an app).\nThese options only affect the package, not the single file.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/components/PackageOptions.vue",
+          "lines": "1-30"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "favicon_core.py",
+          "lines": "21,24,379-414"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/stores/favicon.ts",
+          "lines": "73-75,247-259"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/de.ts",
+          "lines": "45,52-53,59"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "d811d53d69a9b39bfbe5ab06ae40fc599039482e57faf2dbcc893783ebc28fd6",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "favicon-tool.bedienung.apple-android.de",
+      "tool_id": "favicon-tool",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Apple-Touch-Icon und Android-Icons (maskable): Was ist der Unterschied?",
+      "keywords": [
+        "apple-touch-icon",
+        "apple touch icon",
+        "iphone icon",
+        "ipad",
+        "android icon",
+        "maskable",
+        "maskierbar",
+        "safe zone",
+        "homescreen icon"
+      ],
+      "public_url": "https://kodinitools.com/favicon-tool/app",
+      "content": "- Apple-Touch-Icon (180 px): wird auf iPhone und iPad beim Hinzufügen zum Home-Bildschirm verwendet. Es ist deckend (weiß oder Ihre Hintergrundfarbe) und ohne Eckenradius, weil iOS selbst abrundet; der Innenabstand wird übernommen.\n- Android-Icons (192 und 512 px): mit Ihrer Gestaltung, inklusive Transparenz und Eckenradius.\n- Maskierbare Android-Icons („maskable“): Android schneidet sie z. B. kreisförmig zu. Das Motiv sitzt deshalb verkleinert in der sicheren Mitte auf voller Fläche (weiß oder Ihre Hintergrundfarbe); Innenabstand und Eckenradius gelten hier nicht.\nDie „Live-Vorschau“ zeigt beide unter „Startbildschirm“.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "favicon_core.py",
+          "lines": "25-27,343-352,416-444"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/lib/draw.ts",
+          "lines": "241-271"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/de.ts"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "43455ea88d6808eb0d5576c0b1ba2cacbabc217da987387d92f15a4cae2bad8d",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "favicon-tool.bedienung.apple-android.en",
+      "tool_id": "favicon-tool",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Apple touch icon and Android icons (maskable): what is the difference?",
+      "keywords": [
+        "apple-touch-icon",
+        "apple touch icon",
+        "iphone icon",
+        "ipad",
+        "android icon",
+        "maskable",
+        "safe zone",
+        "home screen icon"
+      ],
+      "public_url": "https://kodinitools.com/favicon-tool/app?lang=en",
+      "content": "- Apple touch icon (180 px): used on iPhone and iPad when the site is added to the home screen. It is opaque (white or your background color) and has no corner radius because iOS rounds it itself; the padding is applied.\n- Android icons (192 and 512 px): with your appearance settings, including transparency and corner radius.\n- Maskable Android icons (“maskable”): Android crops them, e.g. to a circle. The motif therefore sits scaled down in the safe center on a full background (white or your background color); padding and corner radius do not apply here.\nThe “Live preview” shows both under “Home screen”.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "favicon_core.py",
+          "lines": "25-27,343-352,416-444"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/lib/draw.ts",
+          "lines": "241-271"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/de.ts"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "0d0b2af110bca1e2dac0e02381855315979395c803e81f44737006d65f95f226",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "favicon-tool.bedienung.svg.de",
+      "tool_id": "favicon-tool",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "SVG als Quelle oder als Favicon verwenden",
+      "keywords": [
+        "svg",
+        "favicon.svg",
+        "vektor",
+        "vektorgrafik",
+        "svg favicon",
+        "skalierbar",
+        "svg hochladen",
+        "svg einbetten"
+      ],
+      "public_url": "https://kodinitools.com/favicon-tool/app",
+      "content": "- SVG als Quelle: Laden Sie die SVG-Datei wie ein Bild. Für ICO, PNG und die anderen Formate zeichnet Ihr Browser das SVG in hoher Auflösung als PNG; dieses wird hochgeladen.\n- Ausgabe „SVG“ (einzelne Datei) und favicon.svg im Paket: Ohne Gestaltung (keine Hintergrundfarbe, kein Innenabstand, kein Eckenradius) und ohne Zuschnitt erhalten Sie das Original-SVG unverändert als Vektorgrafik. Mit Gestaltung, bei „Mittig zuschneiden“ eines nicht-quadratischen Bildes oder bei Text bzw. Rasterbildern wird das fertige Bild in die SVG-Datei eingebettet; sie sieht dann aus wie die übrigen Icons, skaliert aber nicht mehr verlustfrei.\n- Das Paket enthält favicon.svg nur bei einem SVG als Quelle.\nDas SVG darf höchstens 512 KB groß sein und keine Skripte, eingebetteten Bilder, externen Verweise oder DOCTYPE-Angaben enthalten. Sonst entsteht das Paket ohne favicon.svg und Sie erhalten einen Hinweis.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Favicon-Tool",
+          "commit": "8a64e6b573",
+          "path": "src/stores/favicon.ts",
+          "lines": "46-49,156-169,179-197,271-273,286"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "8a64e6b573",
+          "path": "favicon_core.py",
+          "lines": "29-32,253-284,312-348,453-457"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "8a64e6b573",
+          "path": "main.py",
+          "lines": "324-366"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "8a64e6b573",
+          "path": "src/locales/de.ts",
+          "lines": "36-37,49,67-68"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "76f5488c8523f3e9757143e37a39f4aa6d4a02767ad0a1b68e57c3875da3d65d",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "favicon-tool.bedienung.svg.en",
+      "tool_id": "favicon-tool",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Use an SVG as source or as favicon",
+      "keywords": [
+        "svg",
+        "favicon.svg",
+        "vector",
+        "vector graphic",
+        "svg favicon",
+        "scalable",
+        "upload svg",
+        "embed svg"
+      ],
+      "public_url": "https://kodinitools.com/favicon-tool/app?lang=en",
+      "content": "- SVG as source: load the SVG file like an image. For ICO, PNG and the other formats your browser renders the SVG as a high-resolution PNG; that PNG is uploaded.\n- “SVG” output (single file) and favicon.svg in the package: without appearance settings (no background color, padding or corner radius) and without cropping you get the original SVG unchanged as a vector graphic. With appearance settings, with “Crop to center” on a non-square image, or for text and raster images, the finished image is embedded in the SVG file; it then looks like the other icons but no longer scales losslessly.\n- The package only contains favicon.svg when the source is an SVG.\nThe SVG may be at most 512 KB and must not contain scripts, embedded images, external references or DOCTYPE declarations. Otherwise the package is created without favicon.svg and you get a note.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Favicon-Tool",
+          "commit": "8a64e6b573",
+          "path": "src/stores/favicon.ts",
+          "lines": "46-49,156-169,179-197,271-273,286"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "8a64e6b573",
+          "path": "favicon_core.py",
+          "lines": "29-32,253-284,312-348,453-457"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "8a64e6b573",
+          "path": "main.py",
+          "lines": "324-366"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "8a64e6b573",
+          "path": "src/locales/de.ts",
+          "lines": "36-37,49,67-68"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "c775f72afe8acffca3db1994516fd0125835aa10615115a1c32ee735bd09f648",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "favicon-tool.bedienung.sprache.de",
+      "tool_id": "favicon-tool",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Sprache des Favicon-Generators wechseln",
+      "keywords": [
+        "sprache",
+        "englisch",
+        "deutsch",
+        "english",
+        "sprache wechseln",
+        "de en",
+        "lang=en"
+      ],
+      "public_url": "https://kodinitools.com/favicon-tool/app",
+      "content": "Wechseln Sie die Sprache oben in der Navigation mit DE bzw. EN. Die englische Fassung erreichen Sie auch direkt unter kodinitools.com/favicon-tool/?lang=en.\nDie Wahl gilt auch für die anderen KodiniTools und bleibt für den nächsten Besuch erhalten.\nMeldungen des Servers (sie beginnen mit „Fehler:“ bzw. „Error:“) erscheinen in der Sprache, die beim Klick auf den Download-Knopf eingestellt war; eine bereits angezeigte Meldung wird beim Wechsel nicht übersetzt.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "index.html",
+          "lines": "24-34"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/composables/useGlobalChrome.ts",
+          "lines": "1-67"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/components/StatusMessage.vue",
+          "lines": "1-25"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "main.py",
+          "lines": "54-58,209-220"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/de.ts"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "911fd1566471e700e6477b59e3e1a152b1582116e356b9bc885cdc312520b6c9",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "favicon-tool.bedienung.sprache.en",
+      "tool_id": "favicon-tool",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Change the language of the Favicon Generator",
+      "keywords": [
+        "language",
+        "english",
+        "german",
+        "deutsch",
+        "change language",
+        "de en",
+        "lang=en"
+      ],
+      "public_url": "https://kodinitools.com/favicon-tool/app?lang=en",
+      "content": "Switch the language at the top in the navigation with DE or EN. You can also open the English version directly at kodinitools.com/favicon-tool/?lang=en.\nThe choice also applies to the other KodiniTools and is remembered for your next visit.\nServer messages (they start with “Fehler:” or “Error:”) appear in the language that was set when you clicked the download button; a message already shown is not translated when you switch.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "index.html",
+          "lines": "24-34"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/composables/useGlobalChrome.ts",
+          "lines": "1-67"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/components/StatusMessage.vue",
+          "lines": "1-25"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "main.py",
+          "lines": "54-58,209-220"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/de.ts"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "3148d3d0b42cc86735c1c48c676e5242c93436462a88fd7fac5905a696ddaad8",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "favicon-tool.bedienung.neu-anfangen.de",
+      "tool_id": "favicon-tool",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Werden meine Einstellungen gemerkt? Wie fange ich neu an?",
+      "keywords": [
+        "einstellungen merken",
+        "neu anfangen",
+        "zurücksetzen",
+        "neu laden",
+        "reload",
+        "weg nach neuladen",
+        "zweites favicon"
+      ],
+      "public_url": "https://kodinitools.com/favicon-tool/app",
+      "content": "Nein. Bild, Text und alle Einstellungen gelten nur, solange die Seite geöffnet ist. Nach dem Neuladen startet der Editor mit den Standardwerten (Quelle „Bild“, „Transparent auffüllen“, ICO, ohne Gestaltung).\nFür ein weiteres Favicon wählen Sie einfach eine neue Datei oder einen neuen Text; die Gestaltung bleibt dabei bestehen. Einzelne Regler setzen Sie mit „Zurücksetzen“ auf 0.\nGemerkt werden nur Sprache und Design der Seite.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/stores/favicon.ts",
+          "lines": "47-79,126-132"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "index.html",
+          "lines": "12-35"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/de.ts"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "989ad681ec0b86e590cb84e913fdc4a32661a01ceaa47fb58b949a65ba01398e",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "favicon-tool.bedienung.neu-anfangen.en",
+      "tool_id": "favicon-tool",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Are my settings remembered? How do I start over?",
+      "keywords": [
+        "remember settings",
+        "start over",
+        "reset",
+        "reload",
+        "refresh",
+        "gone after reload",
+        "second favicon"
+      ],
+      "public_url": "https://kodinitools.com/favicon-tool/app?lang=en",
+      "content": "No. Image, text and all settings only last while the page is open. After reloading, the editor starts with the defaults (source “Image”, “Pad with transparency”, ICO, no appearance settings).\nFor another favicon simply choose a new file or new text; the appearance settings stay. Reset individual sliders to 0 with “Reset”.\nOnly the page language and theme are remembered.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/stores/favicon.ts",
+          "lines": "47-79,126-132"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "index.html",
+          "lines": "12-35"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/de.ts"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "5938fec7214e6b3ec88f3099450b13e3c3fdc81d3e6fd9c79bdb2ea0147d9740",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "favicon-tool.technik.datenuebertragung.de",
+      "tool_id": "favicon-tool",
+      "lang": "de",
+      "topic": "technik",
+      "status": "freigegeben",
+      "title": "Favicon-Generator: Was wird an den Server übertragen?",
+      "keywords": [
+        "datenschutz",
+        "upload",
+        "server",
+        "übertragen",
+        "hochgeladen",
+        "privat",
+        "lokal",
+        "text hochgeladen",
+        "emoji hochgeladen",
+        "arbeitsspeicher"
+      ],
+      "public_url": "https://kodinitools.com/favicon-tool/",
+      "content": "- Beim Klick auf einen Download-Knopf wird die Quelle hochgeladen: ein Rasterbild (PNG, JPG, WebP, GIF, BMP) unverändert, ein SVG und Text bzw. Emoji vorher in Ihrem Browser in ein PNG umgewandelt. Bei SVG-Quelle wird für das Paket und die SVG-Ausgabe zusätzlich der SVG-Text übertragen.\n- Mit übertragen werden Ihre Einstellungen (Format, Größen, Gestaltung, App-Name, Theme-Farbe).\n- Der Server erzeugt die Dateien im Arbeitsspeicher und schickt sie sofort zurück; er legt weder Ihr Bild noch die Ergebnisse ab.\n- Ohne Upload: Auswahl der Datei, „Live-Vorschau“ und Gestaltung laufen im Browser. Der HTML-Code und die Schriften werden vom KodiniTools-Server geladen, ohne Ihr Bild.\nDie Verbindung ist verschlüsselt.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/stores/favicon.ts",
+          "lines": "153-222,261-271"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "main.py",
+          "lines": "268-359"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "favicon_core.py",
+          "lines": "168-195,416-451"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/components/SnippetBox.vue",
+          "lines": "20-36"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "landing.py",
+          "lines": "42-46"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/de.ts"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "c1ef8a6584b7cc0447263f093a50f89abd0806a418637fbd8dab1c409aa9b2ba",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "favicon-tool.technik.datenuebertragung.en",
+      "tool_id": "favicon-tool",
+      "lang": "en",
+      "topic": "technik",
+      "status": "freigegeben",
+      "title": "Favicon Generator: what is sent to the server?",
+      "keywords": [
+        "privacy",
+        "upload",
+        "server",
+        "sent",
+        "uploaded",
+        "private",
+        "local",
+        "text uploaded",
+        "emoji uploaded",
+        "memory"
+      ],
+      "public_url": "https://kodinitools.com/favicon-tool/?lang=en",
+      "content": "- When you click a download button the source is uploaded: a raster image (PNG, JPG, WebP, GIF, BMP) unchanged, an SVG and text or emoji first converted to a PNG in your browser. With an SVG source the SVG text is also sent for the package and the SVG output.\n- Your settings are sent along (format, sizes, appearance, app name, theme color).\n- The server creates the files in memory and sends them straight back; it does not write your image or the results to disk.\n- Without upload: choosing the file, the “Live preview” and the appearance settings run in the browser. The HTML code and the fonts are loaded from the KodiniTools server, without your image.\nThe connection is encrypted.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/stores/favicon.ts",
+          "lines": "153-222,261-271"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "main.py",
+          "lines": "268-359"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "favicon_core.py",
+          "lines": "168-195,416-451"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/components/SnippetBox.vue",
+          "lines": "20-36"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "landing.py",
+          "lines": "42-46"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/de.ts"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "02b70fe497e6146e014dff167c7554ab9fab2a7bc00ce45b86fdd85108b78726",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "favicon-tool.technik.aufloesung.de",
+      "tool_id": "favicon-tool",
+      "lang": "de",
+      "topic": "technik",
+      "status": "freigegeben",
+      "title": "Welche Bildgröße sollte meine Vorlage haben?",
+      "keywords": [
+        "auflösung",
+        "bildgröße",
+        "pixel",
+        "unscharf",
+        "verpixelt",
+        "mindestgröße",
+        "512",
+        "qualität",
+        "kleines bild",
+        "gedreht",
+        "ausrichtung"
+      ],
+      "public_url": "https://kodinitools.com/favicon-tool/app",
+      "content": "Am besten ein quadratisches Bild mit mindestens 512 × 512 px. Kleinere Bilder werden für die großen Icons (bis 512 px im Paket) hochgerechnet und können unscharf wirken.\n- Grenzen: höchstens 10 MB und 40 Megapixel (z. B. 8000 × 5000 px).\n- SVG und Text werden im Browser mit 1024 px erzeugt und sind daher immer scharf genug.\n- Fotos mit Drehinformation (z. B. vom Handy) werden automatisch richtig ausgerichtet.\n- Feine Details und lange Schriftzüge sind bei 16 und 32 px kaum lesbar; prüfen Sie das in der „Live-Vorschau“ unter „Originalgrößen“. Ein einfaches Motiv oder ein bis zwei Buchstaben wirken besser.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "favicon_core.py",
+          "lines": "14-15,168-216,416-427"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/lib/constants.ts",
+          "lines": "5-6"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/stores/favicon.ts",
+          "lines": "153-170"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/de.ts"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "ee257a3c437abeef450ef0bef23db7424326583c1a2a66e42d172808590026e2",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "favicon-tool.technik.aufloesung.en",
+      "tool_id": "favicon-tool",
+      "lang": "en",
+      "topic": "technik",
+      "status": "freigegeben",
+      "title": "What image size should my source have?",
+      "keywords": [
+        "resolution",
+        "image size",
+        "pixels",
+        "blurry",
+        "pixelated",
+        "minimum size",
+        "512",
+        "quality",
+        "small image",
+        "rotated",
+        "orientation"
+      ],
+      "public_url": "https://kodinitools.com/favicon-tool/app?lang=en",
+      "content": "Ideally a square image of at least 512 × 512 px. Smaller images are scaled up for the large icons (up to 512 px in the package) and may look blurry.\n- Limits: at most 10 MB and 40 megapixels (e.g. 8000 × 5000 px).\n- SVG and text are rendered in the browser at 1024 px and are therefore always sharp enough.\n- Photos with rotation information (e.g. from a phone) are oriented correctly automatically.\n- Fine details and lengthy lettering are hard to read at 16 and 32 px; check this in the “Live preview” under “Actual sizes”. A simple motif or one or two letters work better.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "favicon_core.py",
+          "lines": "14-15,168-216,416-427"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/lib/constants.ts",
+          "lines": "5-6"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/stores/favicon.ts",
+          "lines": "153-170"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/de.ts"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "23fa81b5371bf35ef4cb2ec3246488658d977ff19df89a4132e0b31059cfeda0",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "favicon-tool.technik.animiert.de",
+      "tool_id": "favicon-tool",
+      "lang": "de",
+      "topic": "technik",
+      "status": "freigegeben",
+      "title": "Kann ich ein animiertes GIF als Favicon verwenden?",
+      "keywords": [
+        "animiert",
+        "animation",
+        "animiertes gif",
+        "bewegtes favicon",
+        "gif animation",
+        "animiertes webp"
+      ],
+      "public_url": "https://kodinitools.com/favicon-tool/app",
+      "content": "Nein. Bei einem animierten GIF oder WebP verwendet der Favicon-Generator nur das erste Bild der Animation. Alle erzeugten Dateien sind unbewegt, auch bei der Ausgabe „GIF“.\nWählen Sie für ein bestimmtes Motiv aus der Animation vorher ein Einzelbild in einem Bildprogramm aus und laden Sie es als PNG hoch.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "favicon_core.py",
+          "lines": "168-195"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/de.ts",
+          "lines": "25-26"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "305745a1d4c06eca515e88a04b844e6f70e5d84721cdc4c14e74c13089708a7c",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "favicon-tool.technik.animiert.en",
+      "tool_id": "favicon-tool",
+      "lang": "en",
+      "topic": "technik",
+      "status": "freigegeben",
+      "title": "Can I use an animated GIF as a favicon?",
+      "keywords": [
+        "animated",
+        "animation",
+        "animated gif",
+        "moving favicon",
+        "gif animation",
+        "animated webp"
+      ],
+      "public_url": "https://kodinitools.com/favicon-tool/app?lang=en",
+      "content": "No. With an animated GIF or WebP the Favicon Generator only uses the first frame of the animation. All generated files are still images, even with “GIF” output.\nTo use a specific frame, save it as a single image in an image editor first and upload it as PNG.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "favicon_core.py",
+          "lines": "168-195"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/de.ts",
+          "lines": "25-26"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "628d4e5b09a5816048e18624bc0daf98dc68decfe88cc0da1449ae7db2d61a7d",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "favicon-tool.technik.voraussetzungen.de",
+      "tool_id": "favicon-tool",
+      "lang": "de",
+      "topic": "technik",
+      "status": "freigegeben",
+      "title": "Was brauche ich für den Favicon-Generator? Geht er auf dem Handy?",
+      "keywords": [
+        "voraussetzungen",
+        "browser",
+        "javascript",
+        "offline",
+        "internet",
+        "handy",
+        "smartphone",
+        "tablet",
+        "mobil"
+      ],
+      "public_url": "https://kodinitools.com/favicon-tool/app",
+      "content": "- Ein aktueller Browser mit eingeschaltetem JavaScript; sonst erscheint „Bitte JavaScript aktivieren, um den Favicon-Generator zu nutzen.“\n- Eine Internetverbindung: Die Dateien erzeugt der Server, offline ist kein Download möglich.\n- Am Handy oder Tablet funktioniert der Editor ebenfalls; die Bereiche stehen dann untereinander. Die Datei wählen Sie über „Datei auswählen oder hierher ziehen“ aus Ihren Fotos oder Dateien.\nEine Anfrage darf höchstens 60 Sekunden dauern, sonst erscheint „Zeitüberschreitung – bitte erneut versuchen.“",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Favicon-Tool",
+          "commit": "8a64e6b573",
+          "path": "main.py",
+          "lines": "88,113"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/lib/api.ts",
+          "lines": "1-25"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/lib/constants.ts",
+          "lines": "13-14"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/components/SnippetBox.vue",
+          "lines": "39-60"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/de.ts"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "9df684270c3f1da434bca753794e3272ea488c93c792a03dcaa7e9b9bbb3e390",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "favicon-tool.technik.voraussetzungen.en",
+      "tool_id": "favicon-tool",
+      "lang": "en",
+      "topic": "technik",
+      "status": "freigegeben",
+      "title": "What do I need for the Favicon Generator? Does it work on a phone?",
+      "keywords": [
+        "requirements",
+        "browser",
+        "javascript",
+        "offline",
+        "internet",
+        "phone",
+        "smartphone",
+        "tablet",
+        "mobile"
+      ],
+      "public_url": "https://kodinitools.com/favicon-tool/app?lang=en",
+      "content": "- A current browser with JavaScript enabled; otherwise “Please enable JavaScript to use the Favicon Generator.” appears.\n- An internet connection: the server creates the files, so no download is possible offline.\n- The editor also works on a phone or tablet; the sections are then stacked. Choose the file via “Choose a file or drag it here” from your photos or files.\nA request may take at most 60 seconds, otherwise “Request timed out – please try again.” appears.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Favicon-Tool",
+          "commit": "8a64e6b573",
+          "path": "main.py",
+          "lines": "88,113"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/lib/api.ts",
+          "lines": "1-25"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/lib/constants.ts",
+          "lines": "13-14"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/components/SnippetBox.vue",
+          "lines": "39-60"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/de.ts"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "d1fe04f97a38e9d9cd4c45c1c2eb5d62cf69ed8fa312ac5ed025650b36979c51",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "favicon-tool.fehler.server-meldungen.de",
+      "tool_id": "favicon-tool",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "Meldungen mit „Fehler:“ im Favicon-Generator",
+      "keywords": [
+        "fehler:",
+        "format nicht unterstützt",
+        "kein gültiges bild",
+        "beschädigt",
+        "bildabmessungen zu groß",
+        "leere datei",
+        "svg zu groß",
+        "nicht erlaubte inhalte"
+      ],
+      "public_url": "https://kodinitools.com/favicon-tool/app",
+      "content": "Diese Meldungen kommen vom Server und beginnen mit „Fehler:“:\n- „Format nicht unterstützt: … (erlaubt: PNG, JPG, WebP, GIF, BMP)“: Der Inhalt ist ein anderes Format, als die Endung sagt, z. B. ein TIFF mit der Endung .png. Wandeln Sie das Bild vorher in PNG oder JPG um.\n- „Datei ist kein gültiges Bild“ oder „Bild ist beschädigt oder konnte nicht gelesen werden“: Das Bild ist defekt oder kein echtes Bild.\n- „Bildabmessungen zu groß“: mehr als 40 Megapixel; verkleinern Sie das Bild.\n- „Leere Datei“: Die Auswahl ist 0 Byte groß.\n- „SVG zu groß (max. 512 KB)“, „SVG enthält nicht erlaubte Inhalte (Skripte, externe Verweise oder DTD)“, „SVG ist kein gültiges XML“: nur bei der Ausgabe „SVG“; siehe Hilfe zu SVG-Problemen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "favicon_core.py",
+          "lines": "83-195,304-340,406-413"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "main.py",
+          "lines": "209-220"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/stores/favicon.ts",
+          "lines": "207-212"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/de.ts"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "9297976960faa0e2453c7d59679d0c21e2e80cf6cf196bfcfac13fd3d53e4be2",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "favicon-tool.fehler.server-meldungen.en",
+      "tool_id": "favicon-tool",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "Messages starting with “Error:” in the Favicon Generator",
+      "keywords": [
+        "error:",
+        "unsupported format",
+        "not a valid image",
+        "corrupted",
+        "image dimensions too large",
+        "empty file",
+        "svg too large",
+        "disallowed content"
+      ],
+      "public_url": "https://kodinitools.com/favicon-tool/app?lang=en",
+      "content": "These messages come from the server and start with “Error:”:\n- “Unsupported format: … (allowed: PNG, JPG, WebP, GIF, BMP)”: the content is a different format than the extension says, e.g. a TIFF named .png. Convert the image to PNG or JPG first.\n- “File is not a valid image” or “Image is corrupted or could not be read”: the file is damaged or not a real image.\n- “Image dimensions too large”: more than 40 megapixels; make the image smaller.\n- “Empty file”: the file has 0 bytes.\n- “SVG too large (max. 512 KB)”, “SVG contains disallowed content (scripts, external references or DTD)”, “SVG is not valid XML”: only with “SVG” output; see the help on SVG problems.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "favicon_core.py",
+          "lines": "83-195,304-340,406-413"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "main.py",
+          "lines": "209-220"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/stores/favicon.ts",
+          "lines": "207-212"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/de.ts"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "dee809aa983a4a6e4ea940e27423cb7a2e6ed273a982e6c5061d02b7b880775b",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "favicon-tool.fehler.svg-probleme.de",
+      "tool_id": "favicon-tool",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "Mein SVG wird nicht als favicon.svg übernommen",
+      "keywords": [
+        "svg fehler",
+        "svg geht nicht",
+        "kein favicon.svg",
+        "favicon.svg fehlt",
+        "nicht erlaubte inhalte",
+        "dtd",
+        "doctype",
+        "illustrator svg",
+        "svg zu groß",
+        "svg kein gültiges xml"
+      ],
+      "public_url": "https://kodinitools.com/favicon-tool/app",
+      "content": "Der Server übernimmt ein SVG nur, wenn es höchstens 512 KB groß ist und keine DOCTYPE-Zeile (häufig bei Exporten aus Grafikprogrammen), keine eingebetteten Bilder, keine Verweise auf andere Adressen und keine Skripte enthält.\n- Paket: Es wird trotzdem erstellt, nur ohne favicon.svg. Sie sehen dann „Fertig! Download gestartet. Hinweis: Das Paket enthält kein favicon.svg, …“; alle anderen Icons und der HTML-Code sind vollständig und verweisen nicht auf favicon.svg.\n- Ausgabe „SVG“ (einzelne Datei): Hier erscheint eine Meldung wie „Fehler: SVG enthält nicht erlaubte Inhalte (Skripte, externe Verweise oder DTD)“, „Fehler: SVG zu groß (max. 512 KB)“ oder „Fehler: SVG ist kein gültiges XML“.\nAbhilfe, wenn Sie favicon.svg brauchen: Exportieren Sie das SVG ohne DOCTYPE und ohne eingebettete Bilder neu (z. B. als „optimiertes“ oder „einfaches“ SVG) und laden Sie es erneut. ICO, PNG, WebP, GIF und BMP funktionieren mit demselben SVG ohne Änderung.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Favicon-Tool",
+          "commit": "8a64e6b573",
+          "path": "favicon_core.py",
+          "lines": "29-32,312-348"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "8a64e6b573",
+          "path": "main.py",
+          "lines": "324-366"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "8a64e6b573",
+          "path": "src/stores/favicon.ts",
+          "lines": "236-248,257-291"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "8a64e6b573",
+          "path": "src/locales/de.ts",
+          "lines": "67-68"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "37e3011e8fac240fac6bb8937fb580af7999cc821d217496f93e252d7aeb7197",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "favicon-tool.fehler.svg-probleme.en",
+      "tool_id": "favicon-tool",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "My SVG is not included as favicon.svg",
+      "keywords": [
+        "svg error",
+        "svg not working",
+        "no favicon.svg",
+        "favicon.svg missing",
+        "disallowed content",
+        "dtd",
+        "doctype",
+        "illustrator svg",
+        "svg too large",
+        "svg not valid xml"
+      ],
+      "public_url": "https://kodinitools.com/favicon-tool/app?lang=en",
+      "content": "The server only accepts an SVG if it is at most 512 KB and contains no DOCTYPE line (common in exports from graphics programs), no embedded images, no references to other addresses and no scripts.\n- Package: it is still created, just without favicon.svg. You then see “Done! Download started. Note: the package contains no favicon.svg because …”; all other icons and the HTML code are complete and do not point to favicon.svg.\n- “SVG” output (single file): here a message appears such as “Error: SVG contains disallowed content (scripts, external references or DTD)”, “Error: SVG too large (max. 512 KB)” or “Error: SVG is not valid XML”.\nFix if you need favicon.svg: export the SVG again without DOCTYPE and without embedded images (e.g. as an “optimized” or “plain” SVG) and load it again. ICO, PNG, WebP, GIF and BMP work with the same SVG without changes.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Favicon-Tool",
+          "commit": "8a64e6b573",
+          "path": "favicon_core.py",
+          "lines": "29-32,312-348"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "8a64e6b573",
+          "path": "main.py",
+          "lines": "324-366"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "8a64e6b573",
+          "path": "src/stores/favicon.ts",
+          "lines": "236-248,257-291"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "8a64e6b573",
+          "path": "src/locales/de.ts",
+          "lines": "67-68"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "5dcc295428cb698f9c707a3a1f8d971b589a8d59546872ec0fa3f16dfe864359",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "favicon-tool.fehler.format-nicht-unterstuetzt.de",
+      "tool_id": "favicon-tool",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "HEIC, TIFF, AVIF oder ICO lassen sich nicht verwenden",
+      "keywords": [
+        "heic",
+        "heif",
+        "tiff",
+        "tif",
+        "avif",
+        "ico hochladen",
+        "iphone foto",
+        "datei nicht auswählbar",
+        "ausgegraut",
+        "bitte png jpg webp"
+      ],
+      "public_url": "https://kodinitools.com/favicon-tool/app",
+      "content": "Der Favicon-Generator nimmt nur PNG, JPG, WebP, GIF, BMP und SVG an. Andere Formate sind im Dateidialog meist ausgegraut; ziehen Sie eines auf das Feld, erscheint sofort „Format nicht unterstützt – bitte PNG, JPG, WebP, GIF, BMP oder SVG verwenden.“ Es wird dann nichts hochgeladen.\n- HEIC vom iPhone: Stellen Sie unter Einstellungen > Kamera > Formate „Maximale Kompatibilität“ ein, damit neue Fotos als JPG aufgenommen werden, oder verwenden Sie ein Bildschirmfoto des Motivs.\n- TIFF oder AVIF: Wandeln Sie das Bild vorher in PNG um, z. B. mit dem Bildkonverter von KodiniTools.\n- Vorhandenes favicon.ico: Verwenden Sie die Originalgrafik (z. B. Logo als PNG oder SVG).",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/components/ImageDropzone.vue",
+          "lines": "6"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "8a64e6b573",
+          "path": "src/stores/favicon.ts",
+          "lines": "40-44,145-161,189"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "8a64e6b573",
+          "path": "src/lib/constants.ts",
+          "lines": "13-25"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "8a64e6b573",
+          "path": "src/locales/de.ts",
+          "lines": "63"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "favicon_core.py",
+          "lines": "16,168-192"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "4dca78ec7fe0ae450ae4ddb1c29ba0656bbf81162a298f651962b167ab3bf215",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "favicon-tool.fehler.format-nicht-unterstuetzt.en",
+      "tool_id": "favicon-tool",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "HEIC, TIFF, AVIF or ICO cannot be used",
+      "keywords": [
+        "heic",
+        "heif",
+        "tiff",
+        "tif",
+        "avif",
+        "upload ico",
+        "iphone photo",
+        "file not selectable",
+        "greyed out",
+        "please use png jpg webp"
+      ],
+      "public_url": "https://kodinitools.com/favicon-tool/app?lang=en",
+      "content": "The Favicon Generator only accepts PNG, JPG, WebP, GIF, BMP and SVG. Other formats are usually greyed out in the file dialog; if you drag one onto the area, “Unsupported format – please use PNG, JPG, WebP, GIF, BMP or SVG.” appears immediately. Nothing is uploaded then.\n- HEIC from an iPhone: set Settings > Camera > Formats to “Most Compatible” so new photos are taken as JPG, or use a screenshot of the motif.\n- TIFF or AVIF: convert the image to PNG first, e.g. with the KodiniTools Image Converter.\n- Existing favicon.ico: use the original graphic (e.g. the logo as PNG or SVG).",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/components/ImageDropzone.vue",
+          "lines": "6"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "8a64e6b573",
+          "path": "src/stores/favicon.ts",
+          "lines": "40-44,145-161,189"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "8a64e6b573",
+          "path": "src/lib/constants.ts",
+          "lines": "13-25"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "8a64e6b573",
+          "path": "src/locales/de.ts",
+          "lines": "63"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "favicon_core.py",
+          "lines": "16,168-192"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "04317e5cfaeda43eed5d705cb2e011949c7986b67b2f26eec3083bb9da78cfe4",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "favicon-tool.fehler.nicht-sichtbar.de",
+      "tool_id": "favicon-tool",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "Mein neues Favicon erscheint auf meiner Website nicht",
+      "keywords": [
+        "favicon wird nicht angezeigt",
+        "altes favicon",
+        "favicon erscheint nicht",
+        "favicon fehlt",
+        "favicon aktualisiert nicht",
+        "falsches favicon"
+      ],
+      "public_url": "https://kodinitools.com/favicon-tool/app",
+      "content": "Prüfen Sie:\n1. Liegen alle Dateien aus dem Paket im Hauptverzeichnis Ihrer Website? Der HTML-Code sucht sie dort (z. B. /favicon.ico). In einem Unterordner müssen Sie die Pfade anpassen.\n2. Steht der HTML-Code im Kopfbereich (head) der Seite, und zwar nur einmal? Entfernen Sie ältere Favicon-Zeilen.\n3. Browser zeigen oft noch eine Weile das alte Favicon. Laden Sie die Seite neu oder öffnen Sie sie in einem privaten Fenster.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "favicon_core.py",
+          "lines": "355-376"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/components/SnippetBox.vue",
+          "lines": "1-85"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/de.ts"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "09e1f559fd6d144d25c2e9a9e31a80e8d735acf62db770a38ab20181a09761df",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "favicon-tool.fehler.nicht-sichtbar.en",
+      "tool_id": "favicon-tool",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "My new favicon does not appear on my website",
+      "keywords": [
+        "favicon not showing",
+        "old favicon",
+        "favicon does not appear",
+        "favicon missing",
+        "favicon not updating",
+        "wrong favicon"
+      ],
+      "public_url": "https://kodinitools.com/favicon-tool/app?lang=en",
+      "content": "Check:\n1. Are all files from the package in the main folder of your website? The HTML code looks for them there (e.g. /favicon.ico). In a subfolder you need to adjust the paths.\n2. Is the HTML code in the head section of the page, and only once? Remove older favicon lines.\n3. Browsers often show the old favicon for a while. Reload the page or open it in a private window.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "favicon_core.py",
+          "lines": "355-376"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/components/SnippetBox.vue",
+          "lines": "1-85"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/de.ts"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "dfeddeb1216cde7d0a4d988ecd6b3058ac0c1bd8161abcff31a8dfbedf8eee4b",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "favicon-tool.fehler.download-fehler.de",
+      "tool_id": "favicon-tool",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "Download oder HTML-Code funktioniert nicht",
+      "keywords": [
+        "download geht nicht",
+        "kein download",
+        "wird verarbeitet",
+        "knopf ausgegraut",
+        "html-code konnte nicht geladen werden",
+        "http",
+        "konvertierung fehlgeschlagen",
+        "bitte zuerst eine datei auswählen"
+      ],
+      "public_url": "https://kodinitools.com/favicon-tool/app",
+      "content": "- „Bitte zuerst eine Datei auswählen.“: Im Modus „Bild“ ist noch keine Datei gewählt.\n- „Wird verarbeitet...“: Der Server erstellt die Dateien; die Download-Knöpfe sind währenddessen gesperrt. Danach erscheint „Fertig! Download gestartet.“ und die Datei liegt im Download-Ordner.\n- „Zeitüberschreitung – bitte erneut versuchen.“: Keine Antwort innerhalb von 60 Sekunden. Prüfen Sie die Internetverbindung und versuchen Sie es erneut, eventuell mit einem kleineren Bild.\n- „Konvertierung fehlgeschlagen (HTTP …)“: Der Server war nicht erreichbar oder hat abgelehnt. Später erneut versuchen.\n- „HTML-Code konnte nicht geladen werden.“: Laden Sie die Seite neu. Der Code steht auch als favicon-snippet.html im Paket.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/stores/favicon.ts",
+          "lines": "180-222"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/lib/api.ts",
+          "lines": "1-59"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/components/SnippetBox.vue",
+          "lines": "20-36,75"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/de.ts",
+          "lines": "58,61-68"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "fce6b07d8319383b6ee01a1faa0e046e444a4d343806d1374f21b9a7d965d11c",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "favicon-tool.fehler.download-fehler.en",
+      "tool_id": "favicon-tool",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "Download or HTML code does not work",
+      "keywords": [
+        "download not working",
+        "no download",
+        "processing",
+        "button greyed out",
+        "could not load the html code",
+        "http",
+        "conversion failed",
+        "please choose a file first"
+      ],
+      "public_url": "https://kodinitools.com/favicon-tool/app?lang=en",
+      "content": "- “Please choose a file first.”: in “Image” mode no file is selected yet.\n- “Processing...”: the server is creating the files; the download buttons are locked meanwhile. Then “Done! Download started.” appears and the file is in your downloads folder.\n- “Request timed out – please try again.”: no answer within 60 seconds. Check your internet connection and try again, possibly with a smaller image.\n- “Conversion failed (HTTP …)”: the server could not be reached or refused the request. Try again later.\n- “Could not load the HTML code.”: reload the page. The code is also included as favicon-snippet.html in the package.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/stores/favicon.ts",
+          "lines": "180-222"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/lib/api.ts",
+          "lines": "1-59"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/components/SnippetBox.vue",
+          "lines": "20-36,75"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/de.ts",
+          "lines": "58,61-68"
+        },
+        {
+          "repo": "Favicon-Tool",
+          "commit": "53034512a7",
+          "path": "src/locales/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "fe8666e6aa1284cab93ff754bfd4f2cad94357bc82dd98c628491144c8cb27e4",
+        "date": "2026-12-01",
         "by": "kodini"
       }
     }
