@@ -213,14 +213,26 @@ export class KbIndex {
    * true, wenn die Anfrage außer dem Namen des genannten Tools keinen Suchbegriff enthält
    * („Was kann der Audio-Schneider?“). Die Namenswörter passen auf jeden Abschnitt, der das Tool
    * nennt, und sagen nichts über das Thema: Dann ist der Überblick die richtige Antwort.
+   * Als Namenswörter gelten die Wörter aus Name (DE/EN) und tool_id sowie getroffene Aliase aus
+   * einem Wort („audioschneider“). Mehrwortige Aliase mit eigenen Begriffen („audio kürzen“,
+   * „an normalisierer senden“) beschreiben ein Thema und gehen weiter in die Suche.
    */
   private onlyToolName(query: string, terms: string[][], lang: Lang, named: string[]): boolean {
-    const nameTerms = new Set(
-      this.aliasMatches(query)
-        .filter((m) => named.includes(m.tool_id))
-        .flatMap((m) => queryTerms(m.tokens.join(' '), lang).map((g) => g[0])),
-    );
-    return terms.every((g) => nameTerms.has(g[0]));
+    const nameTerms = new Set<string>();
+    const addTerms = (text: string): void => {
+      for (const l of [lang, 'de', 'en'] as const)
+        for (const [term] of queryTerms(normalizeAlias(text), l)) if (term) nameTerms.add(term);
+      for (const [term] of queryTerms(text, lang)) if (term) nameTerms.add(term);
+    };
+    for (const id of named) {
+      const t = this.tools.get(id);
+      if (t) [t.name_de, t.name_en, t.tool_id].forEach(addTerms);
+    }
+    for (const m of this.aliasMatches(query)) {
+      const [only, ...rest] = m.tokens;
+      if (named.includes(m.tool_id) && only && !rest.length) addTerms(only);
+    }
+    return terms.every(([term]) => term !== undefined && nameTerms.has(term));
   }
 
   search(query: string, opts: SearchOptions): SearchResult {

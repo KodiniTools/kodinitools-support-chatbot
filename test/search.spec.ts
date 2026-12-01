@@ -142,9 +142,25 @@ describe('KbIndex', () => {
 
   it('„Was kann der <Tool>?“ liefert den Überblick statt beliebiger Abschnitte mit dem Namen', async () => {
     const cutter = await indexOf(
-      [tool('schnitt', 'Audio-Schneider', ['audio-schneider', 'audio cutter'])],
+      [
+        {
+          ...tool('schnitt', 'Audio-Schneider', [
+            'audio-schneider',
+            'audio cutter',
+            'audioschneider',
+            'an equalizer senden',
+          ]),
+          name: { de: 'Audio-Schneider', en: 'Audio Cutter' },
+        },
+      ],
       [
         sec('schnitt', 'oeffnen', 'Wie öffne ich den Audio-Schneider?', 'Audio-Schneider öffnen.'),
+        sec(
+          'schnitt',
+          'weitergeben',
+          'An Equalizer senden',
+          'Übergibt den Ausschnitt an den Equalizer.',
+        ),
         sec(
           'schnitt',
           'kosten',
@@ -168,6 +184,7 @@ describe('KbIndex', () => {
       'Was kann der Audio-Schneider?',
       'Audio-Schneider',
       'Was ist der Audio Cutter?',
+      'Was kann der Audioschneider?',
     ]) {
       const r = cutter.search(q, { lang: 'de' });
       expect(r.kind === 'answer' && r.hits[0]?.id, q).toBe('schnitt.ueberblick.ueberblick.de');
@@ -175,6 +192,9 @@ describe('KbIndex', () => {
     // Sobald ein Suchbegriff über den Namen hinausgeht, entscheidet wie bisher die Suche.
     const open = cutter.search('Wie öffne ich den Audio-Schneider?', { lang: 'de' });
     expect(open.kind === 'answer' && open.hits[0]?.id).toBe('schnitt.technik.oeffnen.de');
+    // Mehrwortige Aliase mit eigenen Begriffen sind ein Thema, kein Name.
+    const send = cutter.search('Was macht An Equalizer senden?', { lang: 'de' });
+    expect(send.kind === 'answer' && send.hits[0]?.id).toBe('schnitt.technik.weitergeben.de');
     const cost = cutter.search('Kostet der Audio-Schneider etwas?', { lang: 'de' });
     expect(cost.kind === 'answer' && cost.hits[0]?.id).toBe('schnitt.technik.kosten.de');
   });
