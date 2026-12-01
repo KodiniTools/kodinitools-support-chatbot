@@ -10,7 +10,7 @@ export function manifest(over: Partial<Manifest> = {}): Manifest {
         en: 'https://kodinitools.com/kontaktformular/?lang=en',
       },
     },
-    excluded_tools: ['video-cutter'],
+    excluded_tools: ['geheim-tool'],
     forbidden_terms: ['pdf-editor-privat'],
     repos: [{ name: 'Demo-Repo', github: 'kodinitools/demo', branch: 'main' }],
     tools: [

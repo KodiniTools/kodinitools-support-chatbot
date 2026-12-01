@@ -44,7 +44,7 @@ describe('checkKnowledgeBase', () => {
 
   it('lehnt Abschnitte zu ausgeschlossenen Tools ab', () => {
     const m = manifest();
-    const s = section({ id: 'video-cutter.technik.x.de', tool_id: 'video-cutter' });
+    const s = section({ id: 'geheim-tool.technik.x.de', tool_id: 'geheim-tool' });
     expect(
       checkKnowledgeBase(m, [s])
         .map((f) => f.message)

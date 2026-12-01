@@ -1170,7 +1170,8 @@
         "alle farben kopieren",
         "export",
         "dateiname",
-        "txt"
+        "txt",
+        "als css herunterladen"
       ],
       "public_url": "https://kodinitools.com/kodini-color-extractor/app",
       "content": "Sobald Farben da sind, erscheint links der Bereich „Export“:\n- „Palette herunterladen“ speichert alle Farben als Datei im gewählten „Format“, z. B. color-palette-css.css oder color-palette-hex.txt. Meldung: „Download gestartet“.\n- „In Zwischenablage kopieren“ kopiert alle Farben als Text im gewählten Format. Bei „Adobe-Farbfelder (.ase)“ (eine Binärdatei) wird stattdessen die HEX-Liste kopiert. Meldung: „Palette in Zwischenablage kopiert“.\nBeides legt die Palette außerdem unter „Meine Paletten“ bei „Zuletzt verwendet“ ab.",

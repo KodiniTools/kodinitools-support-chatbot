@@ -10,13 +10,9 @@
       "en": "https://kodinitools.com/kontaktformular/?lang=en"
     }
   },
-  "excluded_tools": [
-    "video-cutter"
-  ],
+  "excluded_tools": [],
   "forbidden_terms": [
     "pdf-editor-privat",
-    "Video-Cutter",
-    "Video schneiden",
     "Basic Auth",
     "Gemini",
     "Lyria",
@@ -137,6 +133,11 @@
     {
       "name": "Visualizer",
       "github": "kodinitools/visualizer",
+      "branch": "main"
+    },
+    {
+      "name": "Video-Cutter",
+      "github": "kodinitools/video-cutter",
       "branch": "main"
     }
   ],
@@ -1158,6 +1159,36 @@
         "src/i18n/de.ts",
         "src/i18n/en.ts"
       ],
+      "facts": []
+    },
+    {
+      "tool_id": "video-cutter",
+      "published": true,
+      "name": {
+        "de": "Video-Cutter",
+        "en": "Video Cutter"
+      },
+      "repo": "Video-Cutter",
+      "processing": "server",
+      "public_url": {
+        "de": "https://kodinitools.com/video-cutter/",
+        "en": "https://kodinitools.com/video-cutter/?lang=en"
+      },
+      "aliases": [
+        "video cutter",
+        "video-cutter",
+        "videocutter",
+        "video schneiden",
+        "video kürzen",
+        "video editor",
+        "videoeditor",
+        "video-editor",
+        "cut video",
+        "trim video",
+        "edit video",
+        "videoschnitt"
+      ],
+      "allowed_files": [],
       "facts": []
     }
   ]

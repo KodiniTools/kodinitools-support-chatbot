@@ -13,13 +13,6 @@ describe('Wissensbasis im Repo', async () => {
     expect(errors).toEqual([]);
   });
 
-  it('erwähnt den Video-Cutter nirgends', () => {
-    const text = JSON.stringify(
-      kb.sections.map((s) => [s.title, s.content, s.keywords]),
-    ).toLowerCase();
-    expect(text).not.toMatch(/video-cutter|video cutter|video schneiden/);
-  });
-
   it('hat zu jedem von Hand gepflegten deutschen Abschnitt einen englischen', () => {
     // Importierte Texte (*.import.json) folgen den Quellen; dort fehlt manchmal eine Sprache.
     const manual = kb.files
