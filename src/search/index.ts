@@ -184,23 +184,55 @@ export class KbIndex {
    * Tools bleiben beide erhalten.
    */
   detectTools(query: string): string[] {
+    return [...new Set(this.aliasMatches(query).map((m) => m.tool_id))];
+  }
+
+  /** Alias-Treffer in der Anfrage (längster gewinnt), mit den getroffenen Wörtern. */
+  private aliasMatches(query: string): { tool_id: string; tokens: string[] }[] {
     const q = words(normalizeAlias(query));
-    const found: { start: number; end: number; tool_id: string }[] = [];
+    const found: { start: number; end: number; tool_id: string; tokens: string[] }[] = [];
     for (const a of this.aliases) {
       const n = a.tokens.length;
       for (let i = 0; i + n <= q.length; i++) {
         if (a.tokens.every((tok, j) => q[i + j] === tok)) {
-          found.push({ start: i, end: i + n, tool_id: a.tool_id });
+          found.push({ start: i, end: i + n, tool_id: a.tool_id, tokens: a.tokens });
         }
       }
     }
-    const kept = found.filter(
-      (m) =>
-        !found.some(
-          (o) => o.end - o.start > m.end - m.start && o.start <= m.start && o.end >= m.end,
-        ),
-    );
-    return [...new Set(kept.map((m) => m.tool_id))].filter((t) => this.tools.has(t));
+    return found
+      .filter(
+        (m) =>
+          !found.some(
+            (o) => o.end - o.start > m.end - m.start && o.start <= m.start && o.end >= m.end,
+          ),
+      )
+      .filter((m) => this.tools.has(m.tool_id));
+  }
+
+  /**
+   * true, wenn die Anfrage außer dem Namen des genannten Tools keinen Suchbegriff enthält
+   * („Was kann der Audio-Schneider?“). Die Namenswörter passen auf jeden Abschnitt, der das Tool
+   * nennt, und sagen nichts über das Thema: Dann ist der Überblick die richtige Antwort.
+   * Als Namenswörter gelten die Wörter aus Name (DE/EN) und tool_id sowie getroffene Aliase aus
+   * einem Wort („audioschneider“). Mehrwortige Aliase mit eigenen Begriffen („audio kürzen“,
+   * „an normalisierer senden“) beschreiben ein Thema und gehen weiter in die Suche.
+   */
+  private onlyToolName(query: string, terms: string[][], lang: Lang, named: string[]): boolean {
+    const nameTerms = new Set<string>();
+    const addTerms = (text: string): void => {
+      for (const l of [lang, 'de', 'en'] as const)
+        for (const [term] of queryTerms(normalizeAlias(text), l)) if (term) nameTerms.add(term);
+      for (const [term] of queryTerms(text, lang)) if (term) nameTerms.add(term);
+    };
+    for (const id of named) {
+      const t = this.tools.get(id);
+      if (t) [t.name_de, t.name_en, t.tool_id].forEach(addTerms);
+    }
+    for (const m of this.aliasMatches(query)) {
+      const [only, ...rest] = m.tokens;
+      if (named.includes(m.tool_id) && only && !rest.length) addTerms(only);
+    }
+    return terms.every(([term]) => term !== undefined && nameTerms.has(term));
   }
 
   search(query: string, opts: SearchOptions): SearchResult {
@@ -218,6 +250,8 @@ export class KbIndex {
     }
 
     if (named.length) {
+      if (this.onlyToolName(query, terms, lang, named))
+        return this.answer(lang, named, this.overview(named, lang, limit));
       const raw = this.match(terms, lang, named);
       if (!raw.length) return this.answer(lang, named, this.overview(named, lang, limit));
       return this.answer(lang, named, this.hits(this.perTool(raw, named, limit)));

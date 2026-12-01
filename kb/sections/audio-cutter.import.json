@@ -24,13 +24,13 @@
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "252ea346bf",
+          "commit": "8dbb63468b",
           "path": "src/content/blog/de/audio-schneiden-online.html"
         }
       ],
       "approved": {
         "hash": "646dc53b4f33527efbd6bbf4913391c5894e894d825e5d374e6418bcd493e5f4",
-        "date": "2026-11-28",
+        "date": "2026-12-01",
         "by": "kodini"
       }
     },
@@ -52,18 +52,18 @@
         "kürzen"
       ],
       "public_url": "https://kodinitools.com/blog/audio-schneiden-online/",
-      "content": "- Millisekunden-genau: Start und Ende lassen sich als Zeit oder direkt in Millisekunden eingeben. Tasten für ±1, ±10 und ±100 ms verschieben die Marker ohne Zittern mit der Maus.\n- Wellenform mit Zoom: Ziehen zum Markieren, Ränder ziehen zum Feinjustieren, Mausrad zum Zoomen, Shift+Mausrad zum Verschieben. Die Anzeige zeigt Gesamtdauer, Auswahl, Cursorposition und Restdauer.\n- Vorschau: Die Auswahl vor dem Schnitt anhören, mit „Marker folgen\" wandert der Abspielpunkt sichtbar mit.\n- Fade-In und Fade-Out: Ein- und Ausblenden in Millisekunden, damit der Schnitt nicht knackt.\n- Mehrfach schneiden: Jeder Schnitt wirkt auf den bearbeiteten Puffer. Rückgängig und Wiederholen sichern jeden Schritt ab.\n- Browser oder Server: Standard ist die Verarbeitung lokal im Browser. Für sehr grosse Dateien lässt sich auf serverseitige Verarbeitung umschalten.",
+      "content": "- Millisekunden-genau: Start und Ende lassen sich als Zeit oder direkt in Millisekunden eingeben. Tasten für ±1, ±10 und ±100 ms verschieben die Marker ohne Zittern mit der Maus.\n- Wellenform mit Zoom: Ziehen zum Markieren, Ränder ziehen zum Feinjustieren, Mausrad zum Zoomen, Shift+Mausrad zum Verschieben. Die Anzeige zeigt Gesamtdauer, Auswahl, Cursorposition und Restdauer.\n- Vorschau: Die Auswahl vor dem Schnitt anhören, mit „Marker folgen\" wandert die Ansicht mit dem Abspielpunkt mit.\n- Fade-In und Fade-Out: Ein- und Ausblenden in Millisekunden, damit der Schnitt nicht knackt.\n- Mehrfach schneiden: Jeder Schnitt wirkt auf den bearbeiteten Puffer. Rückgängig und Wiederholen sichern jeden Schritt ab.\n- Browser oder Server: Geschnitten wird immer lokal im Browser. Nur für OGG (und für AAC/Opus, wenn der Browser sie nicht selbst erzeugen kann) wandelt optional der Server den fertigen Ausschnitt um. Bei grossen Dateien hilft der Server-Modus nicht.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "252ea346bf",
+          "commit": "8dbb63468b",
           "path": "src/content/blog/de/audio-schneiden-online.html"
         }
       ],
       "approved": {
-        "hash": "2ff9871f4e4d2d4ef07ff43228f1cb752818c73ff3275e01f037c2ee72b1842f",
-        "date": "2026-11-28",
+        "hash": "2eb29a503af7d81d47906f4d5099ee0b1d662935621b5b095d195bb8706d18d6",
+        "date": "2026-12-01",
         "by": "kodini"
       }
     },
@@ -85,18 +85,18 @@
         "kürzen"
       ],
       "public_url": "https://kodinitools.com/blog/audio-schneiden-online/",
-      "content": "Audio-Schneider öffnen\nBesuchen Sie kodinitools.com/audio-cutter – kostenlos, keine Registrierung.\nDatei laden\nAudiodatei auswählen. Oben erscheinen Dateiname, Abtastrate, Kanäle und Länge, darunter die Wellenform.\nAuswahl setzen\nIn der Wellenform den gewünschten Bereich aufziehen. Für Präzision die Werte unter „Start\" und „Ende\" tippen oder mit den ms-Tasten nachjustieren. Die Statuszeile zeigt, ob die Auswahl gültig ist.\nVorschau und Fades\n„Vorschau\" spielt nur die Auswahl ab. Bei Bedarf Fade-In und Fade-Out in Millisekunden eintragen, etwa 20 ms gegen Knacken oder 500 ms für weiche Übergänge.\nSchneiden und exportieren\nAktion wählen, „Schneiden\" anklicken, bei Bedarf weitere Schnitte setzen. Dann Verarbeitung und Format wählen und „Exportieren\" drücken. Erst schneiden, dann exportieren.\nTipp für exakte Schnitte: Zoomen Sie mit dem Mausrad in die Wellenform, bis einzelne Wellen sichtbar sind, und setzen Sie den Marker auf einen Nulldurchgang. Zusammen mit einem kurzen Fade von 5 bis 10 ms ist der Schnitt garantiert unhörbar.",
+      "content": "Audio-Schneider öffnen\nBesuchen Sie kodinitools.com/audio-cutter – kostenlos, keine Registrierung.\nDatei laden\nAudiodatei auswählen. Oben erscheinen Dateiname, Abtastrate, Kanäle und Länge, darunter die Wellenform.\nAuswahl setzen\nIn der Wellenform den gewünschten Bereich aufziehen. Für Präzision die Werte unter „Start\" und „Ende\" tippen oder mit den ms-Tasten nachjustieren. Die Statuszeile zeigt, ob die Auswahl gültig ist.\nVorschau und Fades\n„Vorschau\" spielt nur die Auswahl ab. Bei Bedarf Fade-In und Fade-Out in Millisekunden eintragen, etwa 20 ms gegen Knacken oder 500 ms für weiche Übergänge.\nSchneiden und exportieren\nAktion wählen, „Schneiden\" anklicken, bei Bedarf weitere Schnitte setzen. Dann Verarbeitung und Format wählen und „Exportieren\" drücken. Erst schneiden, dann exportieren.\nTipp für exakte Schnitte: Zoomen Sie mit dem Mausrad in die Wellenform, bis einzelne Wellen sichtbar sind, und setzen Sie den Marker auf einen Nulldurchgang. Zusammen mit einem kurzen Fade von 5 bis 10 ms ist der Schnitt in der Regel unhörbar. Bei „Auswahl entfernen“ blendet das Fade-Out vor der Schnittstelle aus und das Fade-In danach wieder ein.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "252ea346bf",
+          "commit": "8dbb63468b",
           "path": "src/content/blog/de/audio-schneiden-online.html"
         }
       ],
       "approved": {
-        "hash": "4d87dd078222573c7b42546f6623fad77b532550e1278d904a7588323e581de1",
-        "date": "2026-11-28",
+        "hash": "b48b91a3d00af007868e9319cc30ea63f13781e429fcdff77d153b1cc4b1b853",
+        "date": "2026-12-01",
         "by": "kodini"
       }
     },
@@ -123,13 +123,13 @@
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "252ea346bf",
+          "commit": "8dbb63468b",
           "path": "src/content/blog/de/audio-schneiden-online.html"
         }
       ],
       "approved": {
         "hash": "5fea5dc1653c0bf31dcfab96c407d3f1e17fad4834e48e115d2baab9610fbcf6",
-        "date": "2026-11-28",
+        "date": "2026-12-01",
         "by": "kodini"
       }
     },
@@ -151,18 +151,18 @@
         "genau"
       ],
       "public_url": "https://kodinitools.com/blog/audio-schneiden-online/",
-      "content": "Im Browser-Modus wird die Datei vollständig lokal verarbeitet, es findet kein Upload statt. Nur wenn Sie bewusst auf serverseitige Verarbeitung umschalten, wird die Datei für den Schnitt übertragen. Für Sprachaufnahmen, Interviews und unveröffentlichte Musik ist der Browser-Modus die richtige Wahl.",
+      "content": "Im Browser-Modus wird die Datei vollständig lokal verarbeitet, es findet kein Upload statt. Nur wenn Sie bewusst auf den Server-Modus umschalten, wird beim Export der fertig geschnittene Ausschnitt zur Umwandlung übertragen. Für Sprachaufnahmen, Interviews und unveröffentlichte Musik ist der Browser-Modus die richtige Wahl.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "252ea346bf",
+          "commit": "8dbb63468b",
           "path": "src/content/blog/de/audio-schneiden-online.html"
         }
       ],
       "approved": {
-        "hash": "383c03313721e0c30a0126aac3031df3573a3d68f95309216e146d77c3e56c33",
-        "date": "2026-11-28",
+        "hash": "6f144e5b0bc5f8fd5dfe13d3952014d93eb3d7280648e9a49cd6a7e5d18b1b9a",
+        "date": "2026-12-01",
         "by": "kodini"
       }
     },
@@ -187,13 +187,13 @@
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "252ea346bf",
+          "commit": "8dbb63468b",
           "path": "src/content/blog/en/cut-audio-online.html"
         }
       ],
       "approved": {
         "hash": "4fff0485f3b8e4ad4dadef6cfefc72e654c646c15d1d8ff885e8dd929a07f924",
-        "date": "2026-11-28",
+        "date": "2026-12-01",
         "by": "kodini"
       }
     },
@@ -215,18 +215,18 @@
         "millisecond"
       ],
       "public_url": "https://kodinitools.com/en/blog/cut-audio-online/",
-      "content": "- Millisecond precision: start and end can be entered as time or directly in milliseconds. Buttons for ±1, ±10 and ±100 ms nudge the markers without mouse jitter.\n- Waveform with zoom: drag to select, drag the edges to fine-tune, wheel to zoom, Shift+wheel to pan. The display shows total duration, selection, cursor position and remaining time.\n- Preview: listen to the selection before cutting; with \"Follow marker\" the play position moves visibly along.\n- Fade-in and fade-out: fade in and out in milliseconds so the cut does not click.\n- Cut repeatedly: every cut applies to the edited buffer. Undo and redo protect every step.\n- Browser or server: processing runs locally in the browser by default. For very large files you can switch to server-side processing.",
+      "content": "- Millisecond precision: start and end can be entered as time or directly in milliseconds. Buttons for ±1, ±10 and ±100 ms nudge the markers without mouse jitter.\n- Waveform with zoom: drag to select, drag the edges to fine-tune, wheel to zoom, Shift+wheel to pan. The display shows total duration, selection, cursor position and remaining time.\n- Preview: listen to the selection before cutting; with \"Follow marker\" the view moves along with the play position.\n- Fade-in and fade-out: fade in and out in milliseconds so the cut does not click.\n- Cut repeatedly: every cut applies to the edited buffer. Undo and redo protect every step.\n- Browser or server: cutting always runs locally in the browser. Only for OGG (and for AAC/Opus if the browser cannot create them itself) the server optionally converts the finished clip. Server mode does not help with large files.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "252ea346bf",
+          "commit": "8dbb63468b",
           "path": "src/content/blog/en/cut-audio-online.html"
         }
       ],
       "approved": {
-        "hash": "35a26f6909761a6ce6e8611b0b56a70b504b93a4fa752e8d3399a91f70b55f53",
-        "date": "2026-11-28",
+        "hash": "daeae7394509ec64896b091efa901e9d6e0408e32e51fae3f05d231316e2d515",
+        "date": "2026-12-01",
         "by": "kodini"
       }
     },
@@ -248,18 +248,18 @@
         "millisecond"
       ],
       "public_url": "https://kodinitools.com/en/blog/cut-audio-online/",
-      "content": "Open the Audio Cutter\nGo to kodinitools.com/audio-cutter — free, no registration.\nLoad a file\nSelect an audio file. File name, sample rate, channels and length appear at the top, the waveform below.\nSet the selection\nDrag across the waveform to mark the range you want. For precision, type the values under \"Start\" and \"End\" or nudge them with the ms buttons. The status line shows whether the selection is valid.\nPreview and fades\n\"Preview\" plays only the selection. If needed, enter fade-in and fade-out in milliseconds, about 20 ms against clicks or 500 ms for soft transitions.\nCut and export\nChoose the action, click \"Cut\", add further cuts if needed. Then pick processing and format and press \"Export\". Cut first, then export.\nTip for exact cuts: zoom into the waveform with the mouse wheel until individual waves are visible and place the marker on a zero crossing. Together with a short fade of 5 to 10 ms the cut is guaranteed to be inaudible.",
+      "content": "Open the Audio Cutter\nGo to kodinitools.com/audio-cutter — free, no registration.\nLoad a file\nSelect an audio file. File name, sample rate, channels and length appear at the top, the waveform below.\nSet the selection\nDrag across the waveform to mark the range you want. For precision, type the values under \"Start\" and \"End\" or nudge them with the ms buttons. The status line shows whether the selection is valid.\nPreview and fades\n\"Preview\" plays only the selection. If needed, enter fade-in and fade-out in milliseconds, about 20 ms against clicks or 500 ms for soft transitions.\nCut and export\nChoose the action, click \"Cut\", add further cuts if needed. Then pick processing and format and press \"Export\". Cut first, then export.\nTip for exact cuts: zoom into the waveform with the mouse wheel until individual waves are visible and place the marker on a zero crossing. Together with a short fade of 5 to 10 ms the cut is usually inaudible. With “Remove selection” the fade-out fades out before the cut point and the fade-in fades back in after it.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "252ea346bf",
+          "commit": "8dbb63468b",
           "path": "src/content/blog/en/cut-audio-online.html"
         }
       ],
       "approved": {
-        "hash": "41b56e202b3e17104b0841eaec9a8151e2a007af38f8055c482d7090fc9a4e54",
-        "date": "2026-11-28",
+        "hash": "4523a65d35f66f93ff4d4ebe915c284e299e35c77c61ad81bc7e397694a5578f",
+        "date": "2026-12-01",
         "by": "kodini"
       }
     },
@@ -286,13 +286,13 @@
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "252ea346bf",
+          "commit": "8dbb63468b",
           "path": "src/content/blog/en/cut-audio-online.html"
         }
       ],
       "approved": {
         "hash": "3e886faa3771cd54839d6679673025c20bcc15151f32191a7f3aa421c4554737",
-        "date": "2026-11-28",
+        "date": "2026-12-01",
         "by": "kodini"
       }
     },
@@ -314,18 +314,18 @@
         "precision"
       ],
       "public_url": "https://kodinitools.com/en/blog/cut-audio-online/",
-      "content": "In browser mode the file is processed entirely locally; there is no upload. Only if you deliberately switch to server-side processing is the file transferred for the cut. For voice recordings, interviews and unreleased music, browser mode is the right choice.",
+      "content": "In browser mode the file is processed entirely locally; there is no upload. Only if you deliberately switch to server mode is the finished clip transferred for conversion when you export. For voice recordings, interviews and unreleased music, browser mode is the right choice.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "252ea346bf",
+          "commit": "8dbb63468b",
           "path": "src/content/blog/en/cut-audio-online.html"
         }
       ],
       "approved": {
-        "hash": "2723ac9f1a1229b67e61e624353789bcbf687c4edfa76b3fa0e87b0b6d58b04f",
-        "date": "2026-11-28",
+        "hash": "66e6f9e10f4500d299c20e9fc9d1e79ed3d2e434f5989b0139491b5414acccae",
+        "date": "2026-12-01",
         "by": "kodini"
       }
     }

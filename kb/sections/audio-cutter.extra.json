@@ -1,0 +1,4860 @@
+{
+  "tool_id": "audio-cutter",
+  "sections": [
+    {
+      "id": "audio-cutter.ueberblick.ueberblick.de",
+      "tool_id": "audio-cutter",
+      "lang": "de",
+      "topic": "ueberblick",
+      "status": "freigegeben",
+      "title": "Was kann der Audio-Schneider?",
+      "keywords": [
+        "überblick",
+        "was kann",
+        "funktionen",
+        "aufbau",
+        "aufgebaut",
+        "seite",
+        "audio-schneider",
+        "audio-cutter",
+        "schneider-cutter",
+        "audio schneiden",
+        "audio kürzen",
+        "zuschneiden",
+        "trimmen",
+        "wellenform"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/",
+      "content": "Mit dem Audio-Schneider schneiden Sie eine Audiodatei auf die Millisekunde genau: einen Teil behalten oder einen Teil entfernen, mit Fade-In/-Out und Lautstärke. Geschnitten wird direkt in Ihrem Browser, ohne Upload. Das Werkzeug ist kostenlos und ohne Anmeldung nutzbar.\nDie Startseite (kodinitools.com/audio-cutter/) erklärt die Funktionen; „Audio-Schneider öffnen“ startet den Editor.\nIm Editor finden Sie links die Seitenleiste mit „Datei“ (Laden), „Schnitt“ (Aktion, Fades, „Schneiden“) und „Export“ (Verarbeitung, Format, „Exportieren“). Rechts stehen Dateiname mit Abtastrate, Kanälen und Länge, darunter die Wellenform mit Zoom, Rückgängig und „Marker folgen“, der Player mit Lautstärke und „Vorschau“ sowie die Felder „Start“ und „Ende“.\nAblauf in Kürze: Datei laden, Bereich markieren, „Schneiden“, dann „Exportieren“ und herunterladen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/pages/LandingPage.vue",
+          "lines": "1-123"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/pages/AudioCutterPage.vue",
+          "lines": "597-838"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/router.ts",
+          "lines": "5-17"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "67a67c26b93f390cab346d4070f191c6bc5f0f552ce608ec5f3f7e54a034b8ca",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.ueberblick.ueberblick.en",
+      "tool_id": "audio-cutter",
+      "lang": "en",
+      "topic": "ueberblick",
+      "status": "freigegeben",
+      "title": "What can the Audio Cutter do?",
+      "keywords": [
+        "overview",
+        "what can it do",
+        "features",
+        "layout",
+        "laid out",
+        "structure",
+        "page",
+        "audio cutter",
+        "cut audio",
+        "trim audio",
+        "shorten audio",
+        "waveform"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/?lang=en",
+      "content": "The Audio Cutter cuts an audio file with millisecond precision: keep a part or remove a part, with fade-in/out and volume. Cutting happens right in your browser, without upload. The tool is free and needs no sign-up.\nThe start page (kodinitools.com/audio-cutter/?lang=en) explains the features; “Open Audio Cutter” starts the editor.\nIn the editor, the sidebar on the left holds “File” (loading), “Cut” (action, fades, “Cut”) and “Export” (processing, format, “Export”). On the right you see the file name with sample rate, channels and length, below it the waveform with zoom, undo and “Follow marker”, the player with volume and “Preview”, and the “Start” and “End” fields.\nWorkflow in short: load a file, mark a range, “Cut”, then “Export” and download.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/pages/LandingPage.vue",
+          "lines": "1-123"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/pages/AudioCutterPage.vue",
+          "lines": "597-838"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/router.ts",
+          "lines": "5-17"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "4968fd04bdc7bacbe08db206d97445d8895b957530bd24c5537a23d851bb5877",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.faq.kosten.de",
+      "tool_id": "audio-cutter",
+      "lang": "de",
+      "topic": "faq",
+      "status": "freigegeben",
+      "title": "Kostet der Audio-Schneider etwas? Brauche ich ein Konto?",
+      "keywords": [
+        "kosten",
+        "kostenlos",
+        "gratis",
+        "preis",
+        "anmeldung",
+        "registrierung",
+        "konto",
+        "login",
+        "wasserzeichen",
+        "limit"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/",
+      "content": "Nein. Der Audio-Schneider ist kostenlos und ohne Anmeldung oder Konto nutzbar. Es gibt keine Premium-Funktionen, keine Wasserzeichen und keine feste Begrenzung der Zahl der Schnitte oder Exporte.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/locales/de.ts",
+          "lines": "22"
+        }
+      ],
+      "approved": {
+        "hash": "6d32054e2cac3023cc34fb2a480bc7f8bdb36c41b0cfaa522fe474de70f0f035",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.faq.kosten.en",
+      "tool_id": "audio-cutter",
+      "lang": "en",
+      "topic": "faq",
+      "status": "freigegeben",
+      "title": "Does the Audio Cutter cost anything? Do I need an account?",
+      "keywords": [
+        "cost",
+        "free",
+        "price",
+        "sign up",
+        "registration",
+        "account",
+        "login",
+        "watermark",
+        "limit"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/?lang=en",
+      "content": "No. The Audio Cutter is free and can be used without signing up or an account. There are no premium features, no watermarks and no fixed limit on the number of cuts or exports.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/locales/de.ts",
+          "lines": "22"
+        }
+      ],
+      "approved": {
+        "hash": "e4c2d3a04cf5c629e2595011a04be759286c48ecbdbdef73391681d13eb01a49",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.faq.welches-werkzeug.de",
+      "tool_id": "audio-cutter",
+      "lang": "de",
+      "topic": "faq",
+      "status": "freigegeben",
+      "title": "Audio-Schneider oder ein anderes Audio-Werkzeug?",
+      "keywords": [
+        "welches werkzeug",
+        "welches tool",
+        "unterschied",
+        "nur umwandeln",
+        "format ändern",
+        "lauter machen",
+        "normalisieren",
+        "zusammenfügen",
+        "audio-konverter",
+        "mp3-konverter"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/",
+      "content": "Der Audio-Schneider ist für das Schneiden einer einzelnen Datei gedacht. Für andere Aufgaben passen andere Werkzeuge besser:\n- Nur das Format ändern, ohne zu schneiden, oder viele Dateien auf einmal: Audio-Konverter bzw. MP3-Konverter.\n- Lautstärke mehrerer Dateien angleichen: Audio-Normalizer.\n- Klang einstellen: Equalizer 19.\n- Mehrere Dateien zu einer verbinden: Wiedergabelisten-Konverter.\nNach dem Schneiden können Sie den Ausschnitt mit „An Audiokonverter senden“, „An Normalisierer senden“, „An Equalizer 19 senden“ oder „An Playlist-Generator senden“ direkt weitergeben.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/utils/formats.ts",
+          "lines": "30-76"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/services/sharedFiles.ts",
+          "lines": "65-84"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "957a6abcc555f08589b15c8f54ef7a28f4e1588f7eb69c01aced4ae965e38e84",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.faq.welches-werkzeug.en",
+      "tool_id": "audio-cutter",
+      "lang": "en",
+      "topic": "faq",
+      "status": "freigegeben",
+      "title": "Audio Cutter or another audio tool?",
+      "keywords": [
+        "which tool",
+        "difference",
+        "only convert",
+        "change format",
+        "make louder",
+        "normalize",
+        "join",
+        "audio converter",
+        "mp3 converter"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/?lang=en",
+      "content": "The Audio Cutter is meant for cutting a single file. Other tools fit other tasks better:\n- Only change the format without cutting, or many files at once: Audio Converter or MP3 Converter.\n- Even out the volume of several files: Audio Normalizer.\n- Adjust the sound: Equalizer 19.\n- Join several files into one: Playlist Converter.\nAfter cutting you can pass the clip on directly with “Send to Audio Converter”, “Send to Normalizer”, “Send to Equalizer 19” or “Send to Playlist Generator”.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/utils/formats.ts",
+          "lines": "30-76"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/services/sharedFiles.ts",
+          "lines": "65-84"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "0f09936d1b3aed4da291280693c4d4d5eceebd49c79a0dd5c527585ad0c23d60",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.bedienung.app-oeffnen.de",
+      "tool_id": "audio-cutter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Wie öffne ich den Audio-Schneider?",
+      "keywords": [
+        "öffnen",
+        "starten",
+        "wo finde ich",
+        "editor öffnen",
+        "audio-schneider öffnen",
+        "link",
+        "adresse",
+        "startseite"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app",
+      "content": "Klicken Sie auf der Startseite des Audio-Schneiders auf „Audio-Schneider öffnen“. Direkt erreichbar ist der Editor unter kodinitools.com/audio-cutter/app. In der Navigation finden Sie ihn unter den Audio-Werkzeugen als „Audio-Schneider“.\nOben links in der Seitenleiste führt „← Startseite“ zurück; Datei und Schnitte bleiben dabei erhalten, solange Sie die Seite nicht neu laden.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/pages/LandingPage.vue",
+          "lines": "35-46, 114-119"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/router.ts",
+          "lines": "5-17"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/pages/AudioCutterPage.vue",
+          "lines": "602-604"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "bceb58003d4ab60f7883f7f5029b2c637576d8b4cb57fd1e8598576a15e3ebfa",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.bedienung.app-oeffnen.en",
+      "tool_id": "audio-cutter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "How do I open the Audio Cutter?",
+      "keywords": [
+        "open",
+        "start",
+        "where do i find",
+        "open editor",
+        "open audio cutter",
+        "link",
+        "address",
+        "home page"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app?lang=en",
+      "content": "On the Audio Cutter start page, click “Open Audio Cutter”. The editor is directly available at kodinitools.com/audio-cutter/app?lang=en. In the navigation you find it among the audio tools as “Audio Cutter”.\nAt the top left of the sidebar, “← Home” takes you back; your file and cuts remain until you reload the page.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/pages/LandingPage.vue",
+          "lines": "35-46, 114-119"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/router.ts",
+          "lines": "5-17"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/pages/AudioCutterPage.vue",
+          "lines": "602-604"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "ba281b2ff2ca57d9484f71fce2d8bc6e5cae1fc6e879b28ed0591051dbe8aec7",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.bedienung.datei-laden.de",
+      "tool_id": "audio-cutter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Wie lade ich eine Audiodatei in den Audio-Schneider?",
+      "keywords": [
+        "laden",
+        "öffnen",
+        "hochladen",
+        "datei auswählen",
+        "auswählen",
+        "hineinziehen",
+        "drag and drop",
+        "ablegen",
+        "einfügen",
+        "strg+v",
+        "zwischenablage",
+        "andere datei",
+        "ersetzen"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app",
+      "content": "So laden Sie eine Datei:\n- Ziehen Sie sie in das Feld „Audiodatei hierher ziehen oder auswählen“, oder klicken Sie darauf und wählen Sie sie aus.\n- Oder kopieren Sie die Datei im Datei-Explorer/Finder und drücken Sie im Editor Strg+V (Mac: ⌘+V).\n- In der Seitenleiste unter „Datei“ öffnet der Knopf mit dem Pfeil nach oben ebenfalls die Auswahl.\n„Hochladen“ heißt hier nur Öffnen: Die Datei bleibt in Ihrem Browser.\nEs wird immer eine Datei bearbeitet. Eine neue Datei ersetzt die aktuelle: per Auswahl, Strg+V oder durch Ablegen auf dem Editor („Datei hier ablegen zum Ersetzen“). Mit „andere Datei“ (rechts neben dem Dateinamen) schließen Sie die aktuelle Datei. In beiden Fällen gehen die bisherigen Schnitte verloren; sind sie noch nicht gesichert, fragt das Werkzeug vorher nach.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/components/FileDropzone.vue",
+          "lines": "19-84"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "6126f45f0e",
+          "path": "src/pages/AudioCutterPage.vue",
+          "lines": "144-195"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "6126f45f0e",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "94c09a529603d27f3b8f5895fc9f3c75a0219e636e65c51dd3f6cb114c541151",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.bedienung.datei-laden.en",
+      "tool_id": "audio-cutter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "How do I load an audio file into the Audio Cutter?",
+      "keywords": [
+        "load",
+        "open",
+        "upload",
+        "select file",
+        "browse",
+        "drag and drop",
+        "drop",
+        "paste",
+        "ctrl+v",
+        "clipboard",
+        "change file",
+        "replace"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app?lang=en",
+      "content": "To load a file:\n- Drag it into the “Drag an audio file here or browse” area, or click it and choose the file.\n- Or copy the file in File Explorer/Finder and press Ctrl+V (Mac: ⌘+V) in the editor.\n- In the sidebar under “File”, the button with the upward arrow also opens the file dialog.\n“Upload” only means opening here: the file stays in your browser.\nOne file is edited at a time. A new file replaces the current one: via the dialog, Ctrl+V or by dropping it on the editor (“Drop a file here to replace”). “change file” (next to the file name) closes the current file. In both cases your previous cuts are lost; if they have not been saved yet, the tool asks first.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/components/FileDropzone.vue",
+          "lines": "19-84"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "6126f45f0e",
+          "path": "src/pages/AudioCutterPage.vue",
+          "lines": "144-195"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "6126f45f0e",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "7743aca9b473cdd4f3b432ea5791e785d2e2997d19b9a6ca0c70a90b138b947b",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.technik.eingabeformate.de",
+      "tool_id": "audio-cutter",
+      "lang": "de",
+      "topic": "technik",
+      "status": "freigegeben",
+      "title": "Welche Dateien kann ich im Audio-Schneider öffnen?",
+      "keywords": [
+        "eingabeformate",
+        "formate",
+        "welche dateien",
+        "unterstützt",
+        "wav",
+        "mp3",
+        "ogg",
+        "flac",
+        "m4a",
+        "aac",
+        "opus",
+        "aiff",
+        "webm",
+        "dateityp"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app",
+      "content": "Geöffnet werden Audiodateien, die Ihr Browser selbst lesen kann, zum Beispiel WAV, MP3, OGG, FLAC und M4A/AAC, je nach Browser auch Opus, WebM-Audio oder AIFF. Gelesen wird mit dem Audio-Decoder des Browsers; welche Formate klappen, hängt daher vom Browser ab.\nKann der Browser die Datei nicht lesen, erscheint „Datei konnte nicht dekodiert werden (nicht unterstütztes Format?).“ Wandeln Sie sie dann zuerst mit dem Audio-Konverter in WAV oder MP3 um.\nEs gibt keine feste Größengrenze; sie hängt vom Arbeitsspeicher Ihres Geräts ab. Es wird immer eine Datei auf einmal bearbeitet.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/composables/useAudioEngine.ts",
+          "lines": "48-73"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/components/FileDropzone.vue",
+          "lines": "84"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/pages/AudioCutterPage.vue",
+          "lines": "532-541"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/locales/de.ts",
+          "lines": "59, 189"
+        }
+      ],
+      "approved": {
+        "hash": "fbcf6b02cfce74e9bee71e9edabc311896a2ce345577f4d53f6d39db209e355f",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.technik.eingabeformate.en",
+      "tool_id": "audio-cutter",
+      "lang": "en",
+      "topic": "technik",
+      "status": "freigegeben",
+      "title": "Which files can I open in the Audio Cutter?",
+      "keywords": [
+        "input formats",
+        "formats",
+        "which files",
+        "supported",
+        "wav",
+        "mp3",
+        "ogg",
+        "flac",
+        "m4a",
+        "aac",
+        "opus",
+        "aiff",
+        "webm",
+        "file type"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app?lang=en",
+      "content": "It opens audio files that your browser can read itself, for example WAV, MP3, OGG, FLAC and M4A/AAC, depending on the browser also Opus, WebM audio or AIFF. Files are read with the browser’s audio decoder, so which formats work depends on the browser.\nIf the browser cannot read the file, “File could not be decoded (unsupported format?).” appears. Convert it to WAV or MP3 with the Audio Converter first.\nThere is no fixed size limit; it depends on your device’s memory. One file is edited at a time.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/composables/useAudioEngine.ts",
+          "lines": "48-73"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/components/FileDropzone.vue",
+          "lines": "84"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/pages/AudioCutterPage.vue",
+          "lines": "532-541"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/locales/de.ts",
+          "lines": "59, 189"
+        }
+      ],
+      "approved": {
+        "hash": "101f80578753128ddd48d7b5c4169125a72269f9ebe45a177b56df6a5461e019",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.bedienung.anzeige.de",
+      "tool_id": "audio-cutter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Was zeigen Dateizeile und Messwerte im Audio-Schneider?",
+      "keywords": [
+        "anzeige",
+        "hz",
+        "abtastrate",
+        "kanäle",
+        "länge",
+        "gesamtdauer",
+        "auswahl",
+        "cursor",
+        "restdauer",
+        "messwerte",
+        "dauer"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app",
+      "content": "Über der Wellenform steht der Dateiname mit Abtastrate (Hz), Anzahl der Kanäle und Länge (mm:ss.mmm). Nach jedem Schnitt zeigt die Länge den neuen Stand.\nUnter der Wellenform stehen vier Werte, jeweils als Zeit und in Millisekunden:\n- „Gesamtdauer“: Länge des aktuell bearbeiteten Audios.\n- „Auswahl“: Länge des markierten Bereichs.\n- „Cursor“: Position des Abspielpunkts.\n- „Restdauer“: Zeit vom Cursor bis zum Ende.\nHinweis: Angezeigt wird die Abtastrate der Datei (z. B. 44100 Hz); sie bleibt beim Schneiden und im Export erhalten. Nur wenn der Browser sie nicht ermitteln kann oder sie unter 32000 Hz liegt, gilt die Rate Ihres Ausgabegeräts.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/pages/AudioCutterPage.vue",
+          "lines": "687-715"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/components/WaveformEditor.vue",
+          "lines": "77-84, 479-497"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "6126f45f0e",
+          "path": "src/composables/useAudioEngine.ts",
+          "lines": "42-93"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "6126f45f0e",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "a3d89bc123864ca894cf15f5c3bef477f9862368813e56df08a1284b0bfc3d14",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.bedienung.anzeige.en",
+      "tool_id": "audio-cutter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "What do the file line and readouts in the Audio Cutter show?",
+      "keywords": [
+        "display",
+        "hz",
+        "sample rate",
+        "channels",
+        "length",
+        "total duration",
+        "selection",
+        "cursor",
+        "remaining",
+        "readouts",
+        "duration"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app?lang=en",
+      "content": "Above the waveform you see the file name with sample rate (Hz), number of channels and length (mm:ss.mmm). After each cut the length shows the new state.\nBelow the waveform there are four values, each as time and in milliseconds:\n- “Total duration”: length of the audio currently being edited.\n- “Selection”: length of the marked range.\n- “Cursor”: position of the play point.\n- “Remaining”: time from the cursor to the end.\nNote: the readout shows the sample rate of the file (e.g. 44100 Hz); it is preserved when cutting and exporting. Only if the browser cannot determine it, or it is below 32000 Hz, the rate of your output device is used.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/pages/AudioCutterPage.vue",
+          "lines": "687-715"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/components/WaveformEditor.vue",
+          "lines": "77-84, 479-497"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "6126f45f0e",
+          "path": "src/composables/useAudioEngine.ts",
+          "lines": "42-93"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "6126f45f0e",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "486e38e94bb1d0ee32d6741377d9e99cf28fac3c3ccb4c56f62cb5c50ca8f36f",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.bedienung.bereich-markieren.de",
+      "tool_id": "audio-cutter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Wie markiere ich einen Bereich in der Wellenform?",
+      "keywords": [
+        "markieren",
+        "auswahl",
+        "bereich",
+        "wellenform",
+        "ziehen",
+        "anfang",
+        "ende",
+        "ränder",
+        "marker",
+        "start setzen",
+        "ende setzen"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app",
+      "content": "Ziehen Sie mit gedrückter Maustaste (oder dem Finger) über die Wellenform: Der markierte Bereich wird hervorgehoben, Anfang und Ende sind gold begrenzt. Ziehen in beide Richtungen ist möglich.\nZum Feinjustieren fassen Sie einen goldenen Rand an und ziehen ihn. Ein einfacher Klick (ohne Ziehen) setzt nur den Abspielpunkt (Cursor) und lässt die Auswahl unverändert.\nNach dem Laden umfasst die Auswahl die ganze Datei. Genauer geht es mit den Feldern „Start“ und „Ende“ oder mit „Als Anfang“/„Als Ende“.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/components/WaveformEditor.vue",
+          "lines": "233-310, 442-451"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/stores/audioCutter.ts",
+          "lines": "238-260"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "4d6343abfba26ef7919b1533c87184a8287020087164cd18ee96a428dc1411e0",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.bedienung.bereich-markieren.en",
+      "tool_id": "audio-cutter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "How do I mark a range in the waveform?",
+      "keywords": [
+        "mark",
+        "select",
+        "selection",
+        "range",
+        "waveform",
+        "drag",
+        "start",
+        "end",
+        "edges",
+        "marker",
+        "set start",
+        "set end"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app?lang=en",
+      "content": "Drag across the waveform with the mouse button held down (or your finger): the marked range is highlighted, start and end are bordered in gold. You can drag in either direction.\nTo fine-tune, grab a gold edge and drag it. A single click (without dragging) only sets the play point (cursor) and leaves the selection unchanged.\nAfter loading, the selection covers the whole file. For more precision use the “Start” and “End” fields or “As start”/“As end”.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/components/WaveformEditor.vue",
+          "lines": "233-310, 442-451"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/stores/audioCutter.ts",
+          "lines": "238-260"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "a707dc44857c2bee7cdf354b9420ec06e61f8bf1910074c3900d19633aa411d3",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.bedienung.zeiten-eingeben.de",
+      "tool_id": "audio-cutter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Start und Ende millisekundengenau eingeben",
+      "keywords": [
+        "zeit eingeben",
+        "millisekunden",
+        "ms",
+        "genau",
+        "start",
+        "ende",
+        "zeitformat",
+        "mm:ss",
+        "sekunden",
+        "stunden",
+        "+10ms",
+        "feinjustieren"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app",
+      "content": "Unter dem Player stehen die Karten „Start“ und „Ende“:\n- Oberes Feld: Zeit im Format mm:ss.mmm, z. B. 01:05.250. Auch h:mm:ss.mmm geht. Eine reine Zahl gilt als Millisekunden (z. B. 65250).\n- Feld „ms“: dieselbe Position in ganzen Millisekunden, mit Pfeilen zum Hoch- und Runterzählen.\n- Knöpfe −100ms, −10ms, −1ms, +1ms, +10ms, +100ms verschieben die Grenze schrittweise.\nDarunter zeigt „Auswahl:“ die Länge des Bereichs und dahinter die Gesamtlänge; „✓ gültig“ heißt, dass geschnitten werden kann. Start wird nie hinter das Ende und Ende nie über das Dateiende hinaus gesetzt. „Auswahl zurücksetzen“ markiert wieder die ganze Datei.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/components/TimeControls.vue",
+          "lines": "15-171"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/utils/audioMath.ts",
+          "lines": "39-88"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "126e8bedcf3c60b4219b2f50b772c2062eac393737a515e7e8312a7aa3eae448",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.bedienung.zeiten-eingeben.en",
+      "tool_id": "audio-cutter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Enter start and end with millisecond precision",
+      "keywords": [
+        "enter time",
+        "milliseconds",
+        "ms",
+        "precise",
+        "start",
+        "end",
+        "time format",
+        "mm:ss",
+        "seconds",
+        "hours",
+        "+10ms",
+        "fine-tune"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app?lang=en",
+      "content": "Below the player you find the “Start” and “End” cards:\n- Top field: time in the format mm:ss.mmm, e.g. 01:05.250. h:mm:ss.mmm also works. A plain number counts as milliseconds (e.g. 65250).\n- “ms” field: the same position in whole milliseconds, with arrows to count up and down.\n- Buttons −100ms, −10ms, −1ms, +1ms, +10ms, +100ms move the boundary step by step.\nBelow, “Selection:” shows the length of the range followed by the total length; “✓ valid” means you can cut. Start is never set after the end, and the end never beyond the end of the file. “Reset selection” marks the whole file again.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/components/TimeControls.vue",
+          "lines": "15-171"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/utils/audioMath.ts",
+          "lines": "39-88"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "38880dba8ec34beacab7ad135ed4680e20f7f90d7d7c75ca373d5d119d087bb3",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.bedienung.cursor-uebernehmen.de",
+      "tool_id": "audio-cutter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Abspielposition als Anfang oder Ende übernehmen",
+      "keywords": [
+        "als anfang",
+        "als ende",
+        "cursor bei",
+        "cursor",
+        "abspielpunkt",
+        "position übernehmen",
+        "beim hören markieren",
+        "taste s",
+        "taste e"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app",
+      "content": "Hören Sie die Datei ab und drücken Sie an der gewünschten Stelle Pause, oder klicken Sie in die Wellenform. Unter dem Player erscheint dann „Cursor bei 00:12.345“ mit den Knöpfen „Als Anfang“ und „Als Ende“. Ein Klick übernimmt die Position als Auswahlanfang bzw. -ende.\nPer Tastatur geht das mit S (Anfang) und E (Ende). Die Pfeiltasten verschieben den Cursor vorher in 100-ms-Schritten (mit Umschalt 1 s, mit Alt 10 ms).\nDie Knöpfe erscheinen nicht, während die Wiedergabe läuft.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/pages/AudioCutterPage.vue",
+          "lines": "396-409, 806-823"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "3d9e9d54a4d2ca789f4209a2ef4ed36ca3e6a618beb6261355be6cf379678d9c",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.bedienung.cursor-uebernehmen.en",
+      "tool_id": "audio-cutter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Use the playback position as start or end",
+      "keywords": [
+        "as start",
+        "as end",
+        "cursor at",
+        "cursor",
+        "play point",
+        "take position",
+        "mark while listening",
+        "key s",
+        "key e"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app?lang=en",
+      "content": "Play the file and press pause at the desired spot, or click into the waveform. Below the player, “Cursor at 00:12.345” then appears with the buttons “As start” and “As end”. One click takes the position as the selection start or end.\nWith the keyboard use S (start) and E (end). The arrow keys move the cursor beforehand in 100 ms steps (with Shift 1 s, with Alt 10 ms).\nThe buttons do not appear while playback is running.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/pages/AudioCutterPage.vue",
+          "lines": "396-409, 806-823"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "4692fb2c405471e2963f8c6b957195ee660c983d3332c8b7f5f58a7c1be8c88d",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.bedienung.zoom.de",
+      "tool_id": "audio-cutter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Wellenform zoomen und verschieben, „Marker folgen“",
+      "keywords": [
+        "zoom",
+        "zoomen",
+        "vergrößern",
+        "reinzoomen",
+        "rauszoomen",
+        "mausrad",
+        "1:1",
+        "verschieben",
+        "scrollen",
+        "scrollleiste",
+        "marker folgen",
+        "nulldurchgang"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app",
+      "content": "Zoomen: Mausrad über der Wellenform (zoomt an der Mausposition), die Zoom-Knöpfe rechts über der Wellenform oder die Tasten + und −. Die Anzeige daneben zeigt die Stufe (z. B. 4.1×); möglich ist bis 500-fach. „1:1“ bzw. Taste 0 zeigt wieder die ganze Datei. Auf Touch-Geräten zoomen Sie mit zwei Fingern.\nVerschieben: Umschalt+Mausrad, seitliches Wischen auf dem Touchpad oder die Scrollleiste unter der Wellenform (erscheint nur im Zoom).\n„Marker folgen“ (über der Wellenform, Taste F): Ist es eingeschaltet, wandert die Ansicht beim Abspielen mit dem Abspielpunkt mit. Standardmäßig ist es aus, damit die Ansicht ruhig bleibt.\nTipp: Für exakte Schnitte so weit zoomen, bis einzelne Schwingungen sichtbar sind.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/components/WaveformEditor.vue",
+          "lines": "25-41, 117-201, 360-477"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/utils/zoom.ts",
+          "lines": "13-17"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "f05751b8c64a521ae14cef4ad58beb7f890059c4f36e9f817c59e1f39ec15456",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.bedienung.zoom.en",
+      "tool_id": "audio-cutter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Zoom and pan the waveform, “Follow marker”",
+      "keywords": [
+        "zoom",
+        "zoom in",
+        "zoom out",
+        "magnify",
+        "mouse wheel",
+        "1:1",
+        "pan",
+        "scroll",
+        "scrollbar",
+        "follow marker",
+        "zero crossing"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app?lang=en",
+      "content": "Zoom: mouse wheel over the waveform (zooms at the mouse position), the zoom buttons above the waveform on the right, or the + and − keys. The readout next to them shows the level (e.g. 4.1×); up to 500× is possible. “1:1” or the 0 key shows the whole file again. On touch devices zoom with two fingers.\nPan: Shift+mouse wheel, sideways swipe on the touchpad, or the scrollbar below the waveform (only shown when zoomed).\n“Follow marker” (above the waveform, key F): when switched on, the view moves along with the play point during playback. It is off by default so the view stays still.\nTip: for exact cuts, zoom in until individual waveforms are visible.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/components/WaveformEditor.vue",
+          "lines": "25-41, 117-201, 360-477"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/utils/zoom.ts",
+          "lines": "13-17"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "53a881efa93b09fcea6274f439fa072915a93ce78a1e83d992bd1b9d8a526a18",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.bedienung.abspielen.de",
+      "tool_id": "audio-cutter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Datei im Audio-Schneider abspielen, pausieren und springen",
+      "keywords": [
+        "abspielen",
+        "anhören",
+        "play",
+        "pause",
+        "fortsetzen",
+        "stopp",
+        "zum anfang",
+        "zum ende",
+        "player",
+        "hören",
+        "springen"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app",
+      "content": "Der Player unter der Wellenform hat diese Knöpfe:\n- „Zum Anfang“ und „Zum Ende“: setzen den Cursor an den Anfang bzw. das Ende.\n- „Abspielen“: spielt ab dem Cursor (ohne Cursor ab dem Auswahlanfang) bis zum Dateiende. Während der Wiedergabe wird daraus „Pause“, danach „Fortsetzen“.\n- „Stopp“: hält an und setzt den Cursor auf 00:00.000.\n- „Vorschau“: spielt nur den markierten Bereich.\nEin Klick in die Wellenform während der Wiedergabe springt sofort an diese Stelle. Tastatur: Leertaste oder K (Abspielen/Pause), Esc (Stopp), Pos1/Ende (Anfang/Ende).",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/pages/AudioCutterPage.vue",
+          "lines": "32-130, 360-394, 719-796"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "19ab9cc6847d0067c710a036c0bc23ad0d9f2a63eadc7ed0ea6403e1b908f02d",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.bedienung.abspielen.en",
+      "tool_id": "audio-cutter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Play the file, pause and jump in the Audio Cutter",
+      "keywords": [
+        "play",
+        "play file",
+        "play the file",
+        "listen",
+        "pause",
+        "resume",
+        "stop",
+        "to start",
+        "to end",
+        "player",
+        "hear",
+        "jump"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app?lang=en",
+      "content": "The player below the waveform has these buttons:\n- “To start” and “To end”: put the cursor at the start or the end.\n- “Play”: plays from the cursor (without a cursor from the selection start) to the end of the file. During playback it turns into “Pause”, then “Resume”.\n- “Stop”: stops and puts the cursor at 00:00.000.\n- “Preview”: plays only the marked range.\nClicking into the waveform during playback jumps there immediately. Keyboard: Space or K (play/pause), Esc (stop), Home/End (start/end).",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/pages/AudioCutterPage.vue",
+          "lines": "32-130, 360-394, 719-796"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "06677e57a2db6a7291521f7d4c2e82944d416b7ca045dc9a4efd8434f24b71c7",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.bedienung.vorschau.de",
+      "tool_id": "audio-cutter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Auswahl vor dem Schnitt anhören (Vorschau)",
+      "keywords": [
+        "vorschau",
+        "vorhören",
+        "auswahl anhören",
+        "probehören",
+        "vor dem schnitt",
+        "enter",
+        "fades hören",
+        "lautstärke hören"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app",
+      "content": "„Vorschau“ (rechts im Player, Taste Enter) spielt nur den markierten Bereich ab. Der Knopf ist aktiv, sobald die Auswahl länger als 0 ms ist.\nEingestellte Fades und die Lautstärke hören Sie dabei schon, bevor Sie schneiden. Bei „Auswahl entfernen“ spielt die Vorschau trotzdem den markierten Bereich, also den Teil, der wegfallen soll; das Ergebnis ohne diesen Teil hören Sie nach „Schneiden“ mit „Abspielen“.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/pages/AudioCutterPage.vue",
+          "lines": "373-377, 782-795"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/composables/useAudioEngine.ts",
+          "lines": "168-344"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "ba8882fddd0be37be0992b99b78e8e0a9fdb284b080c7e6de3c6ebbd193c57e2",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.bedienung.vorschau.en",
+      "tool_id": "audio-cutter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Listen to the selection before cutting (preview)",
+      "keywords": [
+        "preview",
+        "listen to selection",
+        "audition",
+        "before cutting",
+        "enter",
+        "hear fades",
+        "hear volume"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app?lang=en",
+      "content": "“Preview” (on the right of the player, Enter key) plays only the marked range. The button is active as soon as the selection is longer than 0 ms.\nYou already hear the set fades and the volume before you cut. With “Remove selection”, the preview still plays the marked range, i.e. the part that is to be removed; you hear the result without it after “Cut” with “Play”.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/pages/AudioCutterPage.vue",
+          "lines": "373-377, 782-795"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/composables/useAudioEngine.ts",
+          "lines": "168-344"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "895bfe58cea6dfd06aa31928c608947032e1e26d69f3a23c3854f788ac5859d7",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.bedienung.aktion.de",
+      "tool_id": "audio-cutter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "„Auswahl behalten“ oder „Auswahl entfernen“?",
+      "keywords": [
+        "aktion",
+        "auswahl behalten",
+        "auswahl entfernen",
+        "behalten",
+        "entfernen",
+        "löschen",
+        "herausschneiden",
+        "teil entfernen",
+        "nur bereich behalten",
+        "rest verbinden"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app",
+      "content": "In der Seitenleiste unter „Schnitt“ wählen Sie bei „Aktion“:\n- „Auswahl behalten“ (voreingestellt): Nur der markierte Bereich bleibt, alles davor und danach fällt weg. Typisch für Klingeltöne oder einen Ausschnitt.\n- „Auswahl entfernen“: Der markierte Bereich wird gelöscht, der Teil davor und der Teil danach werden direkt verbunden. Typisch für Versprecher, Pausen oder Werbung in der Mitte.\nDanach klicken Sie auf „Schneiden“. Die ganze Datei zu entfernen ist nicht möglich; „Schneiden“ bleibt dann gesperrt.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/components/ExportPanel.vue",
+          "lines": "77-90"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "e09f7f0964",
+          "path": "src/utils/sliceBuffer.ts",
+          "lines": "24-46"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/stores/audioCutter.ts",
+          "lines": "171-180"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "a010cc7397e641e39da53d1a525a42b6f1c011503dbcbcbb15b263fe0ba05cfe",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.bedienung.aktion.en",
+      "tool_id": "audio-cutter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "“Keep selection” or “Remove selection”?",
+      "keywords": [
+        "action",
+        "keep selection",
+        "remove selection",
+        "keep",
+        "remove",
+        "delete",
+        "cut out",
+        "remove part",
+        "keep only range",
+        "join the rest"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app?lang=en",
+      "content": "In the sidebar under “Cut”, choose an “Action”:\n- “Keep selection” (preset): only the marked range remains, everything before and after is dropped. Typical for ringtones or an excerpt.\n- “Remove selection”: the marked range is deleted and the parts before and after are joined directly. Typical for slips of the tongue, pauses or ads in the middle.\nThen click “Cut”. Removing the whole file is not possible; “Cut” then stays locked.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/components/ExportPanel.vue",
+          "lines": "77-90"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "e09f7f0964",
+          "path": "src/utils/sliceBuffer.ts",
+          "lines": "24-46"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/stores/audioCutter.ts",
+          "lines": "171-180"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "df1f66c64785107289c12ec9babd52d72662a8778c717ed9075b14fb02533de4",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.bedienung.schneiden-mehrfach.de",
+      "tool_id": "audio-cutter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Was passiert bei „Schneiden“? Mehrmals schneiden",
+      "keywords": [
+        "schneiden",
+        "schnitt",
+        "mehrmals schneiden",
+        "mehrere schnitte",
+        "nacheinander",
+        "schnitt anwenden",
+        "strg+enter",
+        "kumulativ",
+        "weiter schneiden"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app",
+      "content": "„Schneiden“ (Seitenleiste, Strg+Enter) wendet Aktion, Fades und Lautstärke auf das aktuell bearbeitete Audio an. Die Wellenform zeigt sofort das Ergebnis.\nDanach gilt:\n- Die Auswahl umfasst wieder das ganze (neue) Audio, der Cursor steht auf 00:00.000.\n- Fade-In und Fade-Out stehen wieder auf 0, die Lautstärke auf 100 %; beides steckt jetzt im Audio.\n- Sie können beliebig oft weiterschneiden, z. B. erst den Anfang, dann mehrere Stellen in der Mitte entfernen. Jeder Schnitt ist ein eigener Schritt für „Rückgängig“.\nDie Originaldatei auf Ihrem Gerät wird nie verändert. Erst „Exportieren“ erzeugt eine neue Datei.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/components/ExportPanel.vue",
+          "lines": "152-164"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/stores/audioCutter.ts",
+          "lines": "309-357"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/pages/AudioCutterPage.vue",
+          "lines": "173-193"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "95ea0e8cd9eb08f1290c8b8d579e3530237bff2f5145199c349cebdb2984edf5",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.bedienung.schneiden-mehrfach.en",
+      "tool_id": "audio-cutter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "What does “Cut” do? Cutting several times",
+      "keywords": [
+        "cut",
+        "cutting",
+        "cut several times",
+        "multiple cuts",
+        "one after another",
+        "apply cut",
+        "ctrl+enter",
+        "cumulative",
+        "keep cutting"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app?lang=en",
+      "content": "“Cut” (sidebar, Ctrl+Enter) applies the action, fades and volume to the audio currently being edited. The waveform shows the result immediately.\nAfterwards:\n- The selection covers the whole (new) audio again and the cursor is at 00:00.000.\n- Fade-in and fade-out are back at 0 and the volume at 100 %; both are now part of the audio.\n- You can keep cutting as often as you like, e.g. first trim the start, then remove several spots in the middle. Each cut is a separate step for “Undo”.\nThe original file on your device is never changed. Only “Export” creates a new file.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/components/ExportPanel.vue",
+          "lines": "152-164"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/stores/audioCutter.ts",
+          "lines": "309-357"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/pages/AudioCutterPage.vue",
+          "lines": "173-193"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "e2c52091f8557914d11456701a0ed6dfba0f9ecf58f21de7943e63fe4fbf1d6a",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.bedienung.rueckgaengig.de",
+      "tool_id": "audio-cutter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Rückgängig und Wiederherstellen im Audio-Schneider",
+      "keywords": [
+        "rückgängig",
+        "wiederherstellen",
+        "undo",
+        "redo",
+        "strg+z",
+        "strg+y",
+        "schritt zurück",
+        "fehler korrigieren",
+        "verlauf"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app",
+      "content": "Über der Wellenform links stehen „Rückgängig“ (Strg+Z) und „Wiederherstellen“ (Strg+Y oder Strg+Umschalt+Z; Mac: ⌘).\nZurückgenommen werden Schnitte, Änderungen der Auswahl, der Lautstärke und der Einstellungen (Aktion, Fades, Format, Bitrate, Verarbeitung). Bis zu 100 Schritte werden gemerkt; schnelle Änderungen gleicher Art (z. B. Ziehen) zählen als ein Schritt.\nNehmen Sie alle Schnitte zurück, ist „Exportieren“ wieder gesperrt. Beim Laden einer neuen Datei und beim Neuladen der Seite wird der Verlauf gelöscht.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/components/WaveformEditor.vue",
+          "lines": "363-389"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/stores/audioCutter.ts",
+          "lines": "83-147, 359-375"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/pages/AudioCutterPage.vue",
+          "lines": "439-451"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "377c44b06d6eeaf5024583dfd920adee5c5e82a9b5694e2d214c2b9b74d29ae4",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.bedienung.rueckgaengig.en",
+      "tool_id": "audio-cutter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Undo and redo in the Audio Cutter",
+      "keywords": [
+        "undo",
+        "redo",
+        "ctrl+z",
+        "ctrl+y",
+        "step back",
+        "fix a mistake",
+        "history"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app?lang=en",
+      "content": "Above the waveform on the left you find “Undo” (Ctrl+Z) and “Redo” (Ctrl+Y or Ctrl+Shift+Z; Mac: ⌘).\nCuts, changes to the selection, the volume and the settings (action, fades, format, bitrate, processing) can be undone. Up to 100 steps are remembered; quick changes of the same kind (e.g. dragging) count as one step.\nIf you undo all cuts, “Export” is locked again. Loading a new file or reloading the page clears the history.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/components/WaveformEditor.vue",
+          "lines": "363-389"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/stores/audioCutter.ts",
+          "lines": "83-147, 359-375"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/pages/AudioCutterPage.vue",
+          "lines": "439-451"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "c27c0bfda5e28ec50ae06b7a2b7dddd3a9a5c4b8f4e35cd536f90cb3a8c0715a",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.bedienung.fades.de",
+      "tool_id": "audio-cutter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Fade-In und Fade-Out (Ein- und Ausblenden)",
+      "keywords": [
+        "fade",
+        "fade-in",
+        "fade-out",
+        "einblenden",
+        "ausblenden",
+        "blende",
+        "weich",
+        "knacken",
+        "klicken",
+        "ms",
+        "übergang"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app",
+      "content": "Unter „Schnitt“ tragen Sie „Fade-In (ms)“ und „Fade-Out (ms)“ ein, z. B. 10–20 ms gegen Knacken oder 500–3000 ms für weiches Ein- und Ausblenden. Voreingestellt ist 0.\nWo die Fades wirken:\n- „Auswahl behalten“: Fade-In am Anfang, Fade-Out am Ende des behaltenen Bereichs.\n- „Auswahl entfernen“: Fade-Out direkt vor und Fade-In direkt nach der Schnittstelle, als kurze Überblendung gegen Knacken. Anfang und Ende der Datei bleiben unverändert.\nBei „Auswahl behalten“ ist ein Fade höchstens halb so lang wie das Ergebnis, bei „Auswahl entfernen“ höchstens so lang wie der Teil vor bzw. nach der Auswahl. Die Wellenform zeigt die Fades als goldene Kurve, die Vorschau macht sie hörbar.\nWichtig: Die Fades werden erst mit „Schneiden“ ins Audio übernommen und stehen danach wieder auf 0. Tragen Sie Fades nach dem letzten Schnitt ein, schneiden Sie noch einmal (Auswahl ganze Datei, „Auswahl behalten“), sonst fehlen sie im Export.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/components/ExportPanel.vue",
+          "lines": "92-150"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "e09f7f0964",
+          "path": "src/utils/sliceBuffer.ts",
+          "lines": "48-122, 169-204"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "e09f7f0964",
+          "path": "src/utils/fadeEnvelope.ts",
+          "lines": "1-129"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/stores/audioCutter.ts",
+          "lines": "189-203, 348-353"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "36b02b1bc401407fad50468a4b94e9929ce1890ef653de45e296c35ba9c3e104",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.bedienung.fades.en",
+      "tool_id": "audio-cutter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Fade-in and fade-out",
+      "keywords": [
+        "fade",
+        "fade-in",
+        "fade-out",
+        "fade in",
+        "fade out",
+        "smooth",
+        "click",
+        "pop",
+        "ms",
+        "transition"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app?lang=en",
+      "content": "Under “Cut”, enter “Fade-in (ms)” and “Fade-out (ms)”, e.g. 10–20 ms against clicks or 500–3000 ms for a soft fade. The preset is 0.\nWhere the fades apply:\n- “Keep selection”: fade-in at the start, fade-out at the end of the kept range.\n- “Remove selection”: fade-out right before and fade-in right after the cut point, as a short crossfade against clicks. The start and end of the file stay unchanged.\nWith “Keep selection” a fade is at most half the length of the result; with “Remove selection” it cannot exceed the part before or after the selection. The waveform shows the fades as a gold curve, and the preview lets you hear them.\nImportant: fades are only applied to the audio with “Cut” and are reset to 0 afterwards. If you set fades after the last cut, cut once more (selection covering the whole file, “Keep selection”), otherwise they are missing from the export.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/components/ExportPanel.vue",
+          "lines": "92-150"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "e09f7f0964",
+          "path": "src/utils/sliceBuffer.ts",
+          "lines": "48-122, 169-204"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "e09f7f0964",
+          "path": "src/utils/fadeEnvelope.ts",
+          "lines": "1-129"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/stores/audioCutter.ts",
+          "lines": "189-203, 348-353"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "36fde0fa5d74475efc2d6ef74b4783e528293fe63dadc4e2cdb6e78774b9bb97",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.bedienung.fade-kurven.de",
+      "tool_id": "audio-cutter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Welche Fade-Kurve soll ich wählen?",
+      "keywords": [
+        "fade-kurve",
+        "kurve",
+        "linear",
+        "exponentiell",
+        "logarithmisch",
+        "s-kurve",
+        "sinus",
+        "gleiche leistung",
+        "kurvenform",
+        "ausblendkurve"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app",
+      "content": "Bei „Fade-In Kurve“ und „Fade-Out Kurve“ stehen fünf Formen zur Wahl (voreingestellt „Linear“):\n- „Linear“: gleichmäßig, gut für sehr kurze Fades gegen Knacken.\n- „Exponentiell“: Beim Einblenden erst sehr leise, dann schnell lauter (Verlauf über 60 dB); klingt natürlich bei langen Ausblendungen am Songende.\n- „Logarithmisch“: Spiegelbild davon, erst schnell, dann langsam.\n- „S-Kurve“: sanfter Anfang und sanftes Ende.\n- „Sinus (gleiche Leistung)“: klingt in der Mitte lauter als linear, ohne Lautstärkeloch.\nDie gewählte Kurve sehen Sie sofort in der Wellenform und hören sie in der Vorschau. Die Kurvenwahl bleibt nach dem Schneiden erhalten.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/components/ExportPanel.vue",
+          "lines": "45-52, 109-150"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/utils/fadeCurves.ts",
+          "lines": "9-44"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "99267b69a2c6f4ce070eaf83d3e0ded8d95f191a36d55aa181a993eeb99eee50",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.bedienung.fade-kurven.en",
+      "tool_id": "audio-cutter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Which fade curve should I choose?",
+      "keywords": [
+        "fade curve",
+        "curve",
+        "linear",
+        "exponential",
+        "logarithmic",
+        "s-curve",
+        "sine",
+        "equal power",
+        "curve shape"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app?lang=en",
+      "content": "“Fade-in curve” and “Fade-out curve” offer five shapes (preset “Linear”):\n- “Linear”: even, good for very short fades against clicks.\n- “Exponential”: when fading in, very quiet at first, then quickly louder (range of 60 dB); sounds natural for long fade-outs at the end of a song.\n- “Logarithmic”: its mirror image, fast at first, then slow.\n- “S-curve”: gentle start and gentle end.\n- “Sine (equal power)”: sounds louder in the middle than linear, without a dip in volume.\nYou see the chosen curve immediately in the waveform and hear it in the preview. The curve choice stays after cutting.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/components/ExportPanel.vue",
+          "lines": "45-52, 109-150"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/utils/fadeCurves.ts",
+          "lines": "9-44"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "6e9ab5a55baa056163128f012bcbf4d9e7ef8d416497cce609c0b646f4105ef2",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.bedienung.lautstaerke.de",
+      "tool_id": "audio-cutter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Lautstärke im Audio-Schneider ändern",
+      "keywords": [
+        "lautstärke",
+        "lauter",
+        "leiser",
+        "volume",
+        "pegel",
+        "prozent",
+        "db",
+        "dezibel",
+        "verstärken",
+        "übersteuerung",
+        "regler"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app",
+      "content": "Links im Player sitzt der Lautstärkeregler: 0 bis 200 %, angezeigt mit dB-Wert (100 % = unverändert). Der Pfeil daneben setzt auf 100 % zurück.\nDie Änderung hören Sie sofort beim Abspielen. Ins Audio übernommen wird sie erst mit „Schneiden“ („Die Lautstärke wird beim Schneiden übernommen.“); danach steht der Regler wieder auf 100 %. Wollen Sie nur die Lautstärke ändern, markieren Sie die ganze Datei, wählen „Auswahl behalten“ und klicken auf „Schneiden“.\n„Übersteuerung: Spitzen über 0 dB werden beim Schneiden begrenzt.“ bedeutet: So laut würden die lautesten Stellen abgeschnitten und können verzerren. Senken Sie dann den Wert.\nZum Angleichen der Lautheit mehrerer Dateien eignet sich der Audio-Normalizer besser.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/components/VolumeControl.vue",
+          "lines": "1-100"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "e09f7f0964",
+          "path": "src/utils/sliceBuffer.ts",
+          "lines": "124-167"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/pages/AudioCutterPage.vue",
+          "lines": "798-804"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "181206e83951a7711c79321d4d7c860f7ba998ad88f727b5b7c73bee62a4df4d",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.bedienung.lautstaerke.en",
+      "tool_id": "audio-cutter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Change the volume in the Audio Cutter",
+      "keywords": [
+        "volume",
+        "louder",
+        "quieter",
+        "level",
+        "percent",
+        "db",
+        "decibel",
+        "amplify",
+        "boost",
+        "clipping",
+        "slider"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app?lang=en",
+      "content": "On the left of the player is the volume slider: 0 to 200 %, shown with its dB value (100 % = unchanged). The arrow next to it resets to 100 %.\nYou hear the change immediately during playback. It is only applied to the audio with “Cut” (“The volume is applied when you cut.”); afterwards the slider is back at 100 %. To change only the volume, mark the whole file, choose “Keep selection” and click “Cut”.\n“Clipping: peaks above 0 dB will be limited when you cut.” means the loudest parts would be cut off at this level and may distort. Lower the value then.\nTo even out the loudness of several files, the Audio Normalizer is better suited.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/components/VolumeControl.vue",
+          "lines": "1-100"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "e09f7f0964",
+          "path": "src/utils/sliceBuffer.ts",
+          "lines": "124-167"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/pages/AudioCutterPage.vue",
+          "lines": "798-804"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "ee3c0aa637947864dd79a3a47527592075eb9f7e14909a2a3e1bf696239e0710",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.bedienung.exportieren.de",
+      "tool_id": "audio-cutter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Wie exportiere ich den Schnitt?",
+      "keywords": [
+        "exportieren",
+        "export",
+        "speichern",
+        "fertig",
+        "ergebnis",
+        "datei erstellen",
+        "verarbeitung",
+        "format wählen",
+        "abbrechen",
+        "wird exportiert"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app",
+      "content": "Der Export steht in der Seitenleiste unter „Export“:\n1. „Verarbeitung“: „Browser“ (voreingestellt, ohne Upload) oder „Server“.\n2. „Format“ wählen, je nach Format auch „Bittiefe“ oder „Bitrate“.\n3. „Exportieren“ klicken. Bei längeren Dateien erscheint „Wird exportiert …“ mit Prozentanzeige und „Abbrechen“.\n4. Danach erscheint „{Dateiname} herunterladen“ zum Speichern.\n„Exportieren“ ist erst aktiv, wenn Sie mindestens einmal geschnitten haben („Erst schneiden, dann exportieren.“). Exportiert wird immer der aktuelle Stand nach allen Schnitten; Fades oder Lautstärke, die Sie nach dem letzten Schnitt eingestellt haben, sind nicht enthalten.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/components/ExportPanel.vue",
+          "lines": "168-292"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/pages/AudioCutterPage.vue",
+          "lines": "195-249"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/components/ProgressOverlay.vue",
+          "lines": "1-55"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/stores/audioCutter.ts",
+          "lines": "181-182"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "d3b449c0d29501d76610689a55bf0226eb143938c4bf1adc4fd28f2c178c0e3e",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.bedienung.exportieren.en",
+      "tool_id": "audio-cutter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "How do I export the cut?",
+      "keywords": [
+        "export",
+        "save",
+        "done",
+        "result",
+        "create file",
+        "processing",
+        "choose format",
+        "cancel",
+        "exporting"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app?lang=en",
+      "content": "Export is in the sidebar under “Export”:\n1. “Processing”: “Browser” (preset, no upload) or “Server”.\n2. Choose the “Format”, depending on the format also “Bit depth” or “Bitrate”.\n3. Click “Export”. For longer files, “Exporting …” appears with a percentage and “Cancel”.\n4. Then “Download {file name}” appears for saving.\n“Export” only becomes active after you have cut at least once (“Cut first, then export.”). The current state after all cuts is always exported; fades or volume set after the last cut are not included.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/components/ExportPanel.vue",
+          "lines": "168-292"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/pages/AudioCutterPage.vue",
+          "lines": "195-249"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/components/ProgressOverlay.vue",
+          "lines": "1-55"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/stores/audioCutter.ts",
+          "lines": "181-182"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "0ff0f06dcac2b3d47c061a4f2e5b000586cdf445fcf7005981fe5eb16cf10c7f",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.technik.ausgabeformate.de",
+      "tool_id": "audio-cutter",
+      "lang": "de",
+      "topic": "technik",
+      "status": "freigegeben",
+      "title": "In welche Formate exportiert der Audio-Schneider?",
+      "keywords": [
+        "ausgabeformat",
+        "zielformat",
+        "exportformat",
+        "wav",
+        "mp3",
+        "flac",
+        "aac",
+        "m4a",
+        "opus",
+        "webm",
+        "ogg",
+        "verlustfrei",
+        "welches format"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app",
+      "content": "Unter „Format“ stehen bis zu sechs Formate:\n- WAV: verlustfrei, „Bittiefe“ 16 bit PCM (voreingestellt), 24 bit PCM oder 32 bit Float. Immer im Browser.\n- MP3: überall abspielbar, mit „Bitrate“. Immer im Browser.\n- FLAC: verlustfrei und kleiner als WAV, immer 16 bit. Immer im Browser.\n- AAC (M4A) und WebM (Opus): im Browser nur, wenn Ihr Browser diese Formate selbst erzeugen kann; sonst erscheinen sie nur bei „Verarbeitung: Server“.\n- OGG: nur bei „Verarbeitung: Server“.\nVoreingestellt ist WAV. MP3, AAC, Opus und OGG speichern höchstens zwei Kanäle. Die Datei heißt wie das Original mit „_cut“, z. B. song_cut.mp3. Titel, Künstler und Cover der Quelldatei werden nicht übernommen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/utils/formats.ts",
+          "lines": "30-76"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/composables/useAudioEngine.ts",
+          "lines": "83-160"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/composables/useWebCodecsEncoder.ts",
+          "lines": "46-61, 91-108"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/utils/flacEncoder.ts",
+          "lines": "12-14"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "872248ce0c57fe8727c6bf11d7732c6092e8a63583ea8292d390ed51eaad3f34",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.technik.ausgabeformate.en",
+      "tool_id": "audio-cutter",
+      "lang": "en",
+      "topic": "technik",
+      "status": "freigegeben",
+      "title": "Which formats does the Audio Cutter export to?",
+      "keywords": [
+        "output format",
+        "target format",
+        "export format",
+        "wav",
+        "mp3",
+        "flac",
+        "aac",
+        "m4a",
+        "opus",
+        "webm",
+        "ogg",
+        "lossless",
+        "which format"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app?lang=en",
+      "content": "“Format” offers up to six formats:\n- WAV: lossless, “Bit depth” 16 bit PCM (preset), 24 bit PCM or 32 bit Float. Always in the browser.\n- MP3: plays everywhere, with “Bitrate”. Always in the browser.\n- FLAC: lossless and smaller than WAV, always 16 bit. Always in the browser.\n- AAC (M4A) and WebM (Opus): in the browser only if your browser can create these formats itself; otherwise they only appear with “Processing: Server”.\n- OGG: only with “Processing: Server”.\nThe preset is WAV. MP3, AAC, Opus and OGG store at most two channels. The file is named like the original with “_cut”, e.g. song_cut.mp3. Title, artist and cover of the source file are not carried over.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/utils/formats.ts",
+          "lines": "30-76"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/composables/useAudioEngine.ts",
+          "lines": "83-160"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/composables/useWebCodecsEncoder.ts",
+          "lines": "46-61, 91-108"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/utils/flacEncoder.ts",
+          "lines": "12-14"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "aa94b9b2f8f1ea71c83423273a3f186da1e1b50fd444d468f33e1b1ed79eecb3",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.bedienung.bitrate.de",
+      "tool_id": "audio-cutter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Bitrate und Bittiefe beim Export",
+      "keywords": [
+        "bitrate",
+        "kbps",
+        "qualität",
+        "bittiefe",
+        "16 bit",
+        "24 bit",
+        "32 bit",
+        "float",
+        "dateigröße",
+        "kleiner",
+        "192",
+        "320"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app",
+      "content": "„Bitrate: … kbps“ erscheint bei MP3, AAC, Opus und OGG. Der Regler reicht von 96 bis 320 kbps, voreingestellt sind 192 kbps. Bei MP3 gibt es die Stufen 96, 112, 128, 160, 192, 224, 256 und 320 kbps, bei AAC, Opus und OGG 32er-Schritte (96 bis 320, auch 288). Richtwerte: 128 kbps für Sprache und Podcasts, 192 kbps für Musik, 256–320 kbps für höchste Qualität.\n„Bittiefe“ erscheint nur bei WAV im Browser-Modus: 16 bit PCM (voreingestellt, CD-Qualität), 24 bit PCM (Studio) oder 32 bit Float (für die Weiterbearbeitung). Im Server-Modus wird WAV immer mit 16 bit erzeugt. FLAC ist immer 16 bit.\nDie Einstellungen merkt sich das Werkzeug nicht; nach dem Neuladen gelten wieder die Voreinstellungen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "6126f45f0e",
+          "path": "src/components/ExportPanel.vue",
+          "lines": "80-94, 232-258"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "6126f45f0e",
+          "path": "src/utils/formats.ts",
+          "lines": "71-96"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/stores/audioCutter.ts",
+          "lines": "59-68"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "6126f45f0e",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "f5373fc5d8dc587e7c0b32a53b4256312a92791bbbe7c023cfd254b7fed13399",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.bedienung.bitrate.en",
+      "tool_id": "audio-cutter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Bitrate and bit depth when exporting",
+      "keywords": [
+        "bitrate",
+        "kbps",
+        "quality",
+        "bit depth",
+        "16 bit",
+        "24 bit",
+        "32 bit",
+        "float",
+        "file size",
+        "smaller",
+        "192",
+        "320"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app?lang=en",
+      "content": "“Bitrate: … kbps” appears for MP3, AAC, Opus and OGG. The slider ranges from 96 to 320 kbps; the preset is 192 kbps. MP3 offers the steps 96, 112, 128, 160, 192, 224, 256 and 320 kbps; AAC, Opus and OGG use steps of 32 (96 to 320, including 288). Guide values: 128 kbps for speech and podcasts, 192 kbps for music, 256–320 kbps for highest quality.\n“Bit depth” only appears for WAV in browser mode: 16 bit PCM (preset, CD quality), 24 bit PCM (studio) or 32 bit Float (for further editing). In server mode WAV is always saved with 16 bit. FLAC is always 16 bit.\nSettings are not saved and return to the presets after reloading.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "6126f45f0e",
+          "path": "src/components/ExportPanel.vue",
+          "lines": "80-94, 232-258"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "6126f45f0e",
+          "path": "src/utils/formats.ts",
+          "lines": "71-96"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/stores/audioCutter.ts",
+          "lines": "59-68"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "6126f45f0e",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "2fa53be0688f83ee5c330b0dfc00d07c71137a80918a7329919c27de8860a749",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.bedienung.herunterladen.de",
+      "tool_id": "audio-cutter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Exportierte Datei herunterladen und speichern",
+      "keywords": [
+        "herunterladen",
+        "herunter",
+        "geschnittene datei",
+        "download",
+        "speichern",
+        "speichern unter",
+        "dateiname",
+        "wo liegt die datei",
+        "ordner",
+        "löschen",
+        "_cut"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app",
+      "content": "Nach dem Export klicken Sie auf „{Dateiname} herunterladen“ (z. B. „song_cut.mp3 herunterladen“):\n- In Chrome und Edge am Computer öffnet sich ein „Speichern unter“-Dialog, in dem Sie Ordner und Namen wählen.\n- In Firefox, Safari und auf Smartphones landet die Datei direkt im Download-Ordner.\nNach dem Speichern verschwindet der Knopf; zum erneuten Speichern klicken Sie wieder auf „Exportieren“. Brechen Sie den Dialog ab, bleibt das Ergebnis erhalten.\n„Löschen“ verwirft das Exportergebnis, Ihre Schnitte bleiben. Ändern Sie danach etwas (neuer Schnitt, Rückgängig), wird ein altes Ergebnis ebenfalls verworfen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/pages/AudioCutterPage.vue",
+          "lines": "251-299, 341-358"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/components/ExportPanel.vue",
+          "lines": "249-264"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "847070228ebd67211f5af296ae383001e68d7a302e56b4044c188a682d349d1a",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.bedienung.herunterladen.en",
+      "tool_id": "audio-cutter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Download and save the exported file",
+      "keywords": [
+        "download",
+        "save",
+        "save as",
+        "file name",
+        "where saved",
+        "folder",
+        "delete",
+        "_cut"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app?lang=en",
+      "content": "After exporting, click “Download {file name}” (e.g. “Download song_cut.mp3”):\n- In Chrome and Edge on a computer, a “Save as” dialog opens where you choose folder and name.\n- In Firefox, Safari and on smartphones, the file goes straight to the downloads folder.\nAfter saving, the button disappears; to save again, click “Export” again. If you cancel the dialog, the result stays.\n“Delete” discards the export result; your cuts remain. If you change something afterwards (new cut, undo), an old result is discarded as well.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/pages/AudioCutterPage.vue",
+          "lines": "251-299, 341-358"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/components/ExportPanel.vue",
+          "lines": "249-264"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "a43188a6bf0a5b038d81ef751ef7be2a7b6f16d33d430e0dbd73a42363ec73f6",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.bedienung.weitergeben.de",
+      "tool_id": "audio-cutter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Ausschnitt an andere Werkzeuge senden",
+      "keywords": [
+        "senden",
+        "weitergeben",
+        "übergeben",
+        "an audiokonverter senden",
+        "an normalisierer senden",
+        "an equalizer 19 senden",
+        "an playlist-generator senden",
+        "weiterbearbeiten",
+        "neuer tab"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app",
+      "content": "Nach dem ersten Schnitt erscheinen unter „Export“ die Knöpfe „An Audiokonverter senden“, „An Normalisierer senden“, „An Equalizer 19 senden“ und „An Playlist-Generator senden“.\nEin Klick öffnet das Werkzeug in einem neuen Tab und übergibt den Ausschnitt direkt, ohne Herunterladen:\n- Haben Sie schon exportiert, wird die exportierte Datei übergeben.\n- Sonst wird der aktuelle Stand verlustfrei als WAV übergeben (mit der gewählten Bittiefe).\nDie Übergabe läuft im Browser über den gemeinsamen Speicher von kodinitools.com, nicht über den Server. Ihr Ergebnis im Audio-Schneider bleibt erhalten. Blockiert der Browser den neuen Tab, erscheint „Neuer Tab wurde blockiert – bitte Pop-ups für diese Seite erlauben.“",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/pages/AudioCutterPage.vue",
+          "lines": "301-339"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/components/ExportPanel.vue",
+          "lines": "267-286"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/services/sharedFiles.ts",
+          "lines": "1-84"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "b7b773af4586d79c3221742fb2c126022b3ddc48a293bbea140ec1a61fe3f3ea",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.bedienung.weitergeben.en",
+      "tool_id": "audio-cutter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Send the clip to other tools",
+      "keywords": [
+        "send",
+        "pass on",
+        "hand over",
+        "send to audio converter",
+        "send to normalizer",
+        "send to equalizer 19",
+        "send to playlist generator",
+        "continue editing",
+        "new tab"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app?lang=en",
+      "content": "After the first cut, “Send to Audio Converter”, “Send to Normalizer”, “Send to Equalizer 19” and “Send to Playlist Generator” appear under “Export”.\nA click opens the tool in a new tab and hands over the clip directly, without downloading:\n- If you have already exported, the exported file is handed over.\n- Otherwise the current state is handed over losslessly as WAV (with the chosen bit depth).\nThe handover happens in the browser via the shared storage of kodinitools.com, not via the server. Your result in the Audio Cutter stays. If the browser blocks the new tab, “The new tab was blocked – please allow pop-ups for this site.” appears.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/pages/AudioCutterPage.vue",
+          "lines": "301-339"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/components/ExportPanel.vue",
+          "lines": "267-286"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/services/sharedFiles.ts",
+          "lines": "1-84"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "b1681ef2fb2e46416fcba1c7cca1eb674c9c24dfeaeb20d9b1a34273e34b62bf",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.bedienung.tastenkuerzel.de",
+      "tool_id": "audio-cutter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Welche Tastenkürzel hat der Audio-Schneider?",
+      "keywords": [
+        "tastenkürzel",
+        "shortcuts",
+        "tastatur",
+        "hotkeys",
+        "leertaste",
+        "strg+z",
+        "strg+enter",
+        "pfeiltasten",
+        "übersicht",
+        "fragezeichen"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app",
+      "content": "Die Taste ? oder der Knopf „?“ neben dem Titel zeigt alle Kürzel. Die wichtigsten:\n- Leertaste oder K: Abspielen/Pause · Enter: Auswahl vorhören · Esc: Stopp\n- Pos1/Ende: Cursor an den Anfang/an das Ende\n- Pfeil links/rechts: Cursor um 100 ms (Umschalt = 1 s, Alt = 10 ms)\n- S/E: Auswahlanfang/-ende = Cursor · R: Auswahl zurücksetzen\n- + / − / 0: Zoom rein, raus, 1:1 · F: „Marker folgen“\n- Strg+Z / Strg+Y: Rückgängig/Wiederherstellen · Strg+Enter: Schnitt anwenden · Strg+V: Datei einfügen (Mac: ⌘)\nSolange der Cursor in einem Eingabefeld steht, gehören alle Tasten dem Feld. Auf einem Knopf lösen Leertaste und Enter den Knopf aus, auf einem Regler verstellen Pfeiltasten und Leertaste den Regler; alle anderen Kürzel wirken auch dort. Reagiert ein Kürzel nicht, klicken Sie kurz in die Wellenform.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/components/ShortcutsHelp.vue",
+          "lines": "19-43"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "6126f45f0e",
+          "path": "src/pages/AudioCutterPage.vue",
+          "lines": "466-570, 626-633"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "6126f45f0e",
+          "path": "src/utils/shortcutTarget.ts",
+          "lines": "1-49"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "6126f45f0e",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "dda12cf20ae399ce4699f35655fc69a3cda2e6bbce20668c3e03a98d4f4a9fbc",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.bedienung.tastenkuerzel.en",
+      "tool_id": "audio-cutter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Which keyboard shortcuts does the Audio Cutter have?",
+      "keywords": [
+        "keyboard shortcuts",
+        "shortcuts",
+        "keyboard",
+        "hotkeys",
+        "space",
+        "ctrl+z",
+        "ctrl+enter",
+        "arrow keys",
+        "overview",
+        "question mark"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app?lang=en",
+      "content": "The ? key or the “?” button next to the title shows all shortcuts. The most important:\n- Space or K: play/pause · Enter: preview selection · Esc: stop\n- Home/End: cursor to start/end\n- Left/right arrow: move cursor by 100 ms (Shift = 1 s, Alt = 10 ms)\n- S/E: selection start/end = cursor · R: reset selection\n- + / − / 0: zoom in, out, 1:1 · F: “Follow marker”\n- Ctrl+Z / Ctrl+Y: undo/redo · Ctrl+Enter: apply cut · Ctrl+V: paste file (Mac: ⌘)\nWhile the cursor is in an input field, all keys belong to the field. On a button, Space and Enter trigger the button; on a slider, the arrow keys and Space adjust the slider; all other shortcuts work there too. If a shortcut does not respond, click briefly into the waveform.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/components/ShortcutsHelp.vue",
+          "lines": "19-43"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "6126f45f0e",
+          "path": "src/pages/AudioCutterPage.vue",
+          "lines": "466-570, 626-633"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "6126f45f0e",
+          "path": "src/utils/shortcutTarget.ts",
+          "lines": "1-49"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "6126f45f0e",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "1cbfb122133dd1330a5d8a923c025b560028b2f17c97b7e0ec5ef02e10cbc0ad",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.technik.server-modus.de",
+      "tool_id": "audio-cutter",
+      "lang": "de",
+      "topic": "technik",
+      "status": "freigegeben",
+      "title": "Wann brauche ich den Server-Modus? Was wird hochgeladen?",
+      "keywords": [
+        "server-modus",
+        "server",
+        "verarbeitung server",
+        "hochladen",
+        "upload",
+        "ffmpeg",
+        "ogg",
+        "große dateien",
+        "browser oder server",
+        "300 mb"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app",
+      "content": "Geschnitten wird immer im Browser. „Verarbeitung: Server“ betrifft nur den Export und ist nötig für:\n- OGG,\n- AAC (M4A) oder WebM (Opus), wenn Ihr Browser diese Formate nicht selbst erzeugen kann.\nBeim Export wird dann der fertig geschnittene Ausschnitt als WAV-Datei (16 bit) mit dem Dateinamen an den KodiniTools-Server übertragen, dort mit FFmpeg umgewandelt und als Datei zurückgeschickt. Die Originaldatei wird nicht hochgeladen.\nGrenzen: höchstens 300 MB für das WAV (bei Stereo etwa 27 bis 30 Minuten) und 3 Minuten für Upload und Umwandlung zusammen.\nDer Server-Modus hilft nicht bei großen Dateien, weil das Laden und Schneiden ohnehin im Browser passiert. Für WAV, MP3 und FLAC bleiben Sie beim Browser-Modus. Wechseln Sie zurück auf „Browser“, wird ein dort nicht verfügbares Format auf WAV zurückgesetzt.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/components/ExportPanel.vue",
+          "lines": "174-187"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/pages/AudioCutterPage.vue",
+          "lines": "207-229"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/services/api.ts",
+          "lines": "38-112"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "server/index.js",
+          "lines": "16-20, 44-47, 76-224"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/stores/audioCutter.ts",
+          "lines": "262-273"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "0f12449650f1d463a2a0a7fe9d7e4b1a1da3ff3750f581f3e62f53f022df7428",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.technik.server-modus.en",
+      "tool_id": "audio-cutter",
+      "lang": "en",
+      "topic": "technik",
+      "status": "freigegeben",
+      "title": "When do I need server mode? What is uploaded?",
+      "keywords": [
+        "server mode",
+        "server",
+        "processing server",
+        "upload",
+        "ffmpeg",
+        "ogg",
+        "large files",
+        "browser or server",
+        "300 mb"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app?lang=en",
+      "content": "Cutting always happens in the browser. “Processing: Server” only affects the export and is needed for:\n- OGG,\n- AAC (M4A) or WebM (Opus) if your browser cannot create these formats itself.\nOn export, the finished clip is then sent as a WAV file (16 bit) together with the file name to the KodiniTools server, converted there with FFmpeg and sent back as a file. The original file is not uploaded.\nLimits: at most 300 MB for the WAV (about 27 to 30 minutes in stereo) and 3 minutes for upload and conversion together.\nServer mode does not help with large files, because loading and cutting happen in the browser anyway. For WAV, MP3 and FLAC, stay in browser mode. If you switch back to “Browser”, a format not available there is reset to WAV.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/components/ExportPanel.vue",
+          "lines": "174-187"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/pages/AudioCutterPage.vue",
+          "lines": "207-229"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/services/api.ts",
+          "lines": "38-112"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "server/index.js",
+          "lines": "16-20, 44-47, 76-224"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/stores/audioCutter.ts",
+          "lines": "262-273"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "9bf216db4a1b44a2af71a1d8e87f0ee138d5b9854aa2d8411c2edb0e8cdf2cd4",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.technik.datenschutz.de",
+      "tool_id": "audio-cutter",
+      "lang": "de",
+      "topic": "technik",
+      "status": "freigegeben",
+      "title": "Datenschutz: Werden meine Audiodateien beim Audio-Schneider hochgeladen?",
+      "keywords": [
+        "datenschutz",
+        "privat",
+        "upload",
+        "hochgeladen",
+        "server",
+        "lokal",
+        "sicher",
+        "gelöscht",
+        "privacy first",
+        "vertraulich"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app",
+      "content": "Im Browser-Modus (voreingestellt) verlässt Ihre Datei das Gerät nicht: Laden, Abspielen, Schneiden und Export laufen vollständig in Ihrem Browser. Es gibt kein Konto und keine Speicherung auf dem Server.\nNur wenn Sie bei „Verarbeitung“ bewusst „Server“ wählen und exportieren, wird der fertig geschnittene Ausschnitt (als WAV, mit Dateiname) an den KodiniTools-Server übertragen. Dort wird er nur für die Umwandlung verwendet; Upload und Ergebnis werden direkt nach dem Zurücksenden gelöscht, bei Fehlern sofort.\nIm Browser merkt sich das Werkzeug nur Sprache und Hell/Dunkel-Darstellung. Bei „An … senden“ wird der Ausschnitt kurz im Browser-Speicher von kodinitools.com abgelegt, damit das Zielwerkzeug ihn öffnen kann; er wird bei der nächsten Übergabe ersetzt.\nFür vertrauliche Aufnahmen nutzen Sie WAV, MP3 oder FLAC im Browser-Modus.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/composables/useAudioEngine.ts",
+          "lines": "43-73"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "server/index.js",
+          "lines": "76-96, 214-224, 240-242"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/services/sharedFiles.ts",
+          "lines": "34-63"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/index.ts",
+          "lines": "1-60"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/stores/settings.ts",
+          "lines": "1-40"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "0308826fcf8bc0ea377e9577ef54a429dd4bc5a28f185f7d51634ae74082ca7c",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.technik.datenschutz.en",
+      "tool_id": "audio-cutter",
+      "lang": "en",
+      "topic": "technik",
+      "status": "freigegeben",
+      "title": "Privacy: are my audio files uploaded or stored?",
+      "keywords": [
+        "privacy",
+        "private",
+        "upload",
+        "uploaded",
+        "stored",
+        "server",
+        "local",
+        "secure",
+        "deleted",
+        "privacy first",
+        "confidential"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app?lang=en",
+      "content": "In browser mode (preset) your file does not leave your device: loading, playback, cutting and export run entirely in your browser. There is no account and no storage on the server.\nOnly if you deliberately choose “Server” under “Processing” and export, the finished clip (as WAV, with file name) is sent to the KodiniTools server. It is used there only for the conversion; upload and result are deleted right after they are sent back, immediately in case of errors.\nOnly the language and the light/dark display are stored in the browser. With “Send to …”, the clip is briefly placed in the browser storage of kodinitools.com so that the target tool can open it; it is replaced by the next handover.\nFor confidential recordings, use WAV, MP3 or FLAC in browser mode.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/composables/useAudioEngine.ts",
+          "lines": "43-73"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "server/index.js",
+          "lines": "76-96, 214-224, 240-242"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/services/sharedFiles.ts",
+          "lines": "34-63"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/index.ts",
+          "lines": "1-60"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/stores/settings.ts",
+          "lines": "1-40"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "6fd1c2c70c6f1ed2edd817b6f747eff994de71916b6a175c911fe53de97ba16b",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.technik.grenzen.de",
+      "tool_id": "audio-cutter",
+      "lang": "de",
+      "topic": "technik",
+      "status": "freigegeben",
+      "title": "Wie lang oder groß darf eine Datei im Audio-Schneider sein?",
+      "keywords": [
+        "größe",
+        "maximale größe",
+        "mb",
+        "gb",
+        "lange datei",
+        "stunden",
+        "grenze",
+        "limit",
+        "arbeitsspeicher",
+        "absturz",
+        "langsam"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app",
+      "content": "Im Browser-Modus gibt es keine feste Grenze. Ihr Browser entpackt die Datei vollständig in den Arbeitsspeicher; eine Stunde Stereo braucht dabei bei 48 kHz rund 1,4 GB, jeder Schnitt legt für „Rückgängig“ eine weitere Fassung ab. Sehr lange Aufnahmen können daher den Tab verlangsamen oder abstürzen lassen, besonders auf Smartphones.\nTipps: Lange Aufnahmen in Teilen bearbeiten, andere Tabs schließen, einen Computer statt eines Smartphones nutzen.\nIm Server-Modus darf der geschnittene Ausschnitt als WAV höchstens 300 MB groß sein (bei Stereo etwa 27 bis 30 Minuten); Upload und Umwandlung haben zusammen 3 Minuten Zeit.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/composables/useAudioEngine.ts",
+          "lines": "48-73"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/stores/audioCutter.ts",
+          "lines": "83-131"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "server/index.js",
+          "lines": "17, 44-47"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/pages/AudioCutterPage.vue",
+          "lines": "226"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "f6050f3703ffe7f422abd0de4ed0de8469ba1d8b7e8a6fe8a92f4af9831478a5",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.technik.grenzen.en",
+      "tool_id": "audio-cutter",
+      "lang": "en",
+      "topic": "technik",
+      "status": "freigegeben",
+      "title": "How long or large may a file be in the Audio Cutter?",
+      "keywords": [
+        "size",
+        "maximum size",
+        "mb",
+        "gb",
+        "long file",
+        "hours",
+        "limit",
+        "memory",
+        "crash",
+        "slow"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app?lang=en",
+      "content": "In browser mode there is no fixed limit. Your browser unpacks the file completely into memory; one hour of stereo at 48 kHz needs about 1.4 GB, and every cut keeps another version for “Undo”. Very long recordings can therefore slow down or crash the tab, especially on smartphones.\nTips: edit long recordings in parts, close other tabs, use a computer instead of a smartphone.\nIn server mode the cut clip may be at most 300 MB as WAV (about 27 to 30 minutes in stereo); upload and conversion together have 3 minutes.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/composables/useAudioEngine.ts",
+          "lines": "48-73"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/stores/audioCutter.ts",
+          "lines": "83-131"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "server/index.js",
+          "lines": "17, 44-47"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/pages/AudioCutterPage.vue",
+          "lines": "226"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "d6b75c357249178039345cfb33cd28e97292423ad412acc842d0f760209ce99c",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.technik.qualitaet.de",
+      "tool_id": "audio-cutter",
+      "lang": "de",
+      "topic": "technik",
+      "status": "freigegeben",
+      "title": "Wie genau schneidet der Audio-Schneider? Verliert die Datei an Qualität?",
+      "keywords": [
+        "genauigkeit",
+        "sample-genau",
+        "millisekunden",
+        "präzise",
+        "qualität",
+        "qualitätsverlust",
+        "verlustfrei",
+        "neu kodiert",
+        "abtastrate",
+        "tags",
+        "cover"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app",
+      "content": "Geschnitten wird sample-genau: bei 44,1 kHz auf etwa 0,023 ms. Die Zeitfelder arbeiten in ganzen Millisekunden.\nZur Qualität:\n- Die Datei wird zum Schneiden entpackt und beim Export neu erzeugt. WAV und FLAC sind verlustfrei. MP3, AAC, Opus und OGG werden neu kodiert; aus einer MP3 wird also eine neue MP3. Wählen Sie für Musik eine hohe Bitrate (256 oder 320 kbps) oder WAV/FLAC, wenn die Datei weiterbearbeitet wird.\n- Die Abtastrate der Datei bleibt erhalten (z. B. 44100 Hz). Nur wenn der Browser sie nicht ermitteln kann oder sie unter 32000 Hz liegt, gilt die Rate Ihres Ausgabegeräts. Opus wird immer mit 48 kHz ausgegeben.\n- Titel, Künstler und Cover werden nicht übernommen.\n- MP3, AAC, Opus und OGG speichern höchstens zwei Kanäle; WAV und FLAC (bis 8) behalten alle.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/utils/audioMath.ts",
+          "lines": "6-14"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "e09f7f0964",
+          "path": "src/utils/sliceBuffer.ts",
+          "lines": "7-46"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "6126f45f0e",
+          "path": "src/composables/useAudioEngine.ts",
+          "lines": "42-93, 150-205"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "6126f45f0e",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "f7004bb4a2594dfa2119e61c1a7afac319e0f7e9ad6ca9fd24988c6c5122d3db",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.technik.qualitaet.en",
+      "tool_id": "audio-cutter",
+      "lang": "en",
+      "topic": "technik",
+      "status": "freigegeben",
+      "title": "How precise is the Audio Cutter? Does the file lose quality?",
+      "keywords": [
+        "precision",
+        "sample-accurate",
+        "milliseconds",
+        "precise",
+        "quality",
+        "quality loss",
+        "lossless",
+        "re-encoded",
+        "sample rate",
+        "tags",
+        "cover"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app?lang=en",
+      "content": "Cuts are sample-accurate: at 44.1 kHz to about 0.023 ms. The time fields work in whole milliseconds.\nOn quality:\n- The file is unpacked for cutting and recreated on export. WAV and FLAC are lossless. MP3, AAC, Opus and OGG are re-encoded, so an MP3 becomes a new MP3. For music choose a high bitrate (256 or 320 kbps), or WAV/FLAC if the file will be edited further.\n- The sample rate of the file is preserved (e.g. 44100 Hz). Only if the browser cannot determine it, or it is below 32000 Hz, the rate of your output device is used. Opus is always saved at 48 kHz.\n- Title, artist and cover are not carried over.\n- MP3, AAC, Opus and OGG store at most two channels; WAV and FLAC (up to 8) keep all of them.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/utils/audioMath.ts",
+          "lines": "6-14"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "e09f7f0964",
+          "path": "src/utils/sliceBuffer.ts",
+          "lines": "7-46"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "6126f45f0e",
+          "path": "src/composables/useAudioEngine.ts",
+          "lines": "42-93, 150-205"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "6126f45f0e",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "e5475408790c394b4613194e1979758ecac3f855f13a25cf62719d25d0477375",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.technik.geraete-browser.de",
+      "tool_id": "audio-cutter",
+      "lang": "de",
+      "topic": "technik",
+      "status": "freigegeben",
+      "title": "Funktioniert der Audio-Schneider auf Handy, Tablet und in allen Browsern?",
+      "keywords": [
+        "handy",
+        "smartphone",
+        "tablet",
+        "iphone",
+        "android",
+        "touch",
+        "finger",
+        "browser",
+        "safari",
+        "firefox",
+        "chrome",
+        "mobil"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app",
+      "content": "Ja, der Audio-Schneider läuft in aktuellen Browsern am Computer, auf Tablets und Smartphones. Auf Touch-Geräten gilt:\n- Tippen setzt den Abspielpunkt.\n- Ziehen markiert einen Bereich, Ränder ziehen justiert ihn.\n- Zwei Finger zoomen und verschieben.\nUnterschiede je nach Browser:\n- Welche Dateien sich öffnen lassen, hängt vom Audio-Decoder des Browsers ab.\n- AAC (M4A) und WebM (Opus) erscheinen im Browser-Modus nur, wenn der Browser sie erzeugen kann.\n- Den „Speichern unter“-Dialog gibt es nur in Chrome und Edge am Computer; sonst wird in den Download-Ordner geladen.\nFür lange Dateien ist ein Computer besser geeignet, weil das Schneiden viel Arbeitsspeicher braucht.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/components/WaveformEditor.vue",
+          "lines": "203-305"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/components/ShortcutsHelp.vue",
+          "lines": "39-43"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/composables/useWebCodecsEncoder.ts",
+          "lines": "29-61"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/pages/AudioCutterPage.vue",
+          "lines": "266-298"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "46147f518fb40fe925785edd6c511df5305090760db0a995fb00db512653ebdf",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.technik.geraete-browser.en",
+      "tool_id": "audio-cutter",
+      "lang": "en",
+      "topic": "technik",
+      "status": "freigegeben",
+      "title": "Does the Audio Cutter work on phones, tablets and in all browsers?",
+      "keywords": [
+        "phone",
+        "smartphone",
+        "tablet",
+        "iphone",
+        "android",
+        "touch",
+        "finger",
+        "browser",
+        "safari",
+        "firefox",
+        "chrome",
+        "mobile"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app?lang=en",
+      "content": "Yes, the Audio Cutter runs in current browsers on computers, tablets and smartphones. On touch devices:\n- Tap sets the play point.\n- Drag marks a range, dragging the edges adjusts it.\n- Two fingers zoom and pan.\nDifferences between browsers:\n- Which files can be opened depends on the browser’s audio decoder.\n- AAC (M4A) and WebM (Opus) only appear in browser mode if the browser can create them.\n- The “Save as” dialog only exists in Chrome and Edge on a computer; otherwise files go to the downloads folder.\nA computer is better suited for long files, because cutting needs a lot of memory.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/components/WaveformEditor.vue",
+          "lines": "203-305"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/components/ShortcutsHelp.vue",
+          "lines": "39-43"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/composables/useWebCodecsEncoder.ts",
+          "lines": "29-61"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/pages/AudioCutterPage.vue",
+          "lines": "266-298"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "cf0e6328bf34686d7d101c5ab574ad50344e755362b56f7159d7555275658f78",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.technik.einstellungen-sprache.de",
+      "tool_id": "audio-cutter",
+      "lang": "de",
+      "topic": "technik",
+      "status": "freigegeben",
+      "title": "Sprache, Dunkelmodus und Einstellungen im Audio-Schneider",
+      "keywords": [
+        "sprache",
+        "englisch",
+        "deutsch",
+        "umstellen",
+        "dunkelmodus",
+        "dark mode",
+        "hell",
+        "dunkel",
+        "einstellungen merken",
+        "merkt sich",
+        "neu laden"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app",
+      "content": "Sprache (DE/EN) und Hell/Dunkel stellen Sie oben in der KodiniTools-Navigation um; beides wird im Browser gemerkt und gilt auch für die anderen Werkzeuge. Direkt auf Englisch öffnen Sie den Editor mit ?lang=en.\nAlle anderen Einstellungen (Aktion, Fades, Format, Bitrate, Verarbeitung) merkt sich das Werkzeug nicht. Beim Neuladen oder Schließen der Seite gehen außerdem die geladene Datei, alle Schnitte und der Verlauf verloren. Bei ungesicherten Schnitten warnt der Browser vorher. Exportieren und speichern Sie Ihr Ergebnis daher rechtzeitig.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/index.ts",
+          "lines": "1-60"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/stores/settings.ts",
+          "lines": "1-94"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/stores/audioCutter.ts",
+          "lines": "50-82"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "6126f45f0e",
+          "path": "src/pages/AudioCutterPage.vue",
+          "lines": "144-160, 635-641"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "6126f45f0e",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "1c004d41079dd1002ae86b3ccdd83c8b38c84346f26552f919129be00a7394c6",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.technik.einstellungen-sprache.en",
+      "tool_id": "audio-cutter",
+      "lang": "en",
+      "topic": "technik",
+      "status": "freigegeben",
+      "title": "Language, dark mode and saved settings",
+      "keywords": [
+        "language",
+        "english",
+        "german",
+        "switch",
+        "dark mode",
+        "light",
+        "dark",
+        "remember settings",
+        "saved",
+        "reload"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app?lang=en",
+      "content": "You switch the language (DE/EN) and light/dark at the top in the KodiniTools navigation; both are remembered in the browser and also apply to the other tools. To open the editor directly in English, use ?lang=en.\nAll other settings (action, fades, format, bitrate, processing) are not saved. Reloading or closing the page also loses the loaded file, all cuts and the history. With unsaved cuts the browser warns you first. So export and save your result in time.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/index.ts",
+          "lines": "1-60"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/stores/settings.ts",
+          "lines": "1-94"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/stores/audioCutter.ts",
+          "lines": "50-82"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "6126f45f0e",
+          "path": "src/pages/AudioCutterPage.vue",
+          "lines": "144-160, 635-641"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "6126f45f0e",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "f58b483db0d8eab5f624dd8b1b05b0cc301fd84425bb1940c2cc298e707bed55",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.anleitung.klingelton.de",
+      "tool_id": "audio-cutter",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "freigegeben",
+      "title": "Klingelton mit dem Audio-Schneider erstellen",
+      "keywords": [
+        "klingelton",
+        "ringtone",
+        "refrain",
+        "30 sekunden",
+        "handy klingelton",
+        "ausschnitt aus song",
+        "liedausschnitt"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app",
+      "content": "1. Laden Sie den Song und markieren Sie den gewünschten Teil (meist 20–30 Sekunden), z. B. den Refrain. Prüfen Sie ihn mit „Vorschau“.\n2. „Aktion“: „Auswahl behalten“. Tragen Sie z. B. „Fade-In (ms)“ 200 und „Fade-Out (ms)“ 1500 ein.\n3. Klicken Sie auf „Schneiden“.\n4. Unter „Export“ als Format MP3 (Android und die meisten Handys) oder AAC (M4A) wählen, falls angeboten, Bitrate 192 kbps.\n5. „Exportieren“ und „… herunterladen“.\nWie Sie die Datei auf dem Handy als Klingelton einstellen, hängt vom Gerät ab.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/components/ExportPanel.vue",
+          "lines": "77-233"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/stores/audioCutter.ts",
+          "lines": "316-357"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "fe81478f9e3627501fd2717cedd967a9dddf28ff0c7bd6eabb3b05b0a4d10997",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.anleitung.klingelton.en",
+      "tool_id": "audio-cutter",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "freigegeben",
+      "title": "Create a ringtone with the Audio Cutter",
+      "keywords": [
+        "ringtone",
+        "chorus",
+        "30 seconds",
+        "phone ringtone",
+        "song excerpt",
+        "clip from song"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app?lang=en",
+      "content": "1. Load the song and mark the desired part (usually 20–30 seconds), e.g. the chorus. Check it with “Preview”.\n2. “Action”: “Keep selection”. Enter e.g. “Fade-in (ms)” 200 and “Fade-out (ms)” 1500.\n3. Click “Cut”.\n4. Under “Export”, choose MP3 (Android and most phones) or AAC (M4A) if offered, bitrate 192 kbps.\n5. “Export” and “Download …”.\nHow you set the file as a ringtone on your phone depends on the device.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/components/ExportPanel.vue",
+          "lines": "77-233"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/stores/audioCutter.ts",
+          "lines": "316-357"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "5f8fa67c15ae01d2ed5f15cedff921fd6a2d21b1acb362390c9ea136b1b73248",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.anleitung.stille-kuerzen.de",
+      "tool_id": "audio-cutter",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "freigegeben",
+      "title": "Stille oder Vorlauf am Anfang und Ende entfernen",
+      "keywords": [
+        "stille",
+        "vorlauf",
+        "anfang kürzen",
+        "ende kürzen",
+        "pause am anfang",
+        "leerlauf",
+        "trimmen",
+        "kürzen",
+        "zu lang"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app",
+      "content": "1. Laden Sie die Datei. In der Wellenform erkennen Sie Stille als flache Linie.\n2. Ziehen Sie den Anfang der Auswahl an das Ende der Stille und das Ende an den Beginn der Stille am Schluss (zum Feinjustieren zoomen).\n3. „Aktion“: „Auswahl behalten“, bei Bedarf „Fade-In (ms)“ und „Fade-Out (ms)“ je 10–20 ms.\n4. „Schneiden“, dann „Exportieren“ und herunterladen.\nNur den Anfang kürzen: Auswahlende bleibt am Dateiende, nur den Anfang verschieben.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/components/WaveformEditor.vue",
+          "lines": "233-305"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/stores/audioCutter.ts",
+          "lines": "316-357"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "892e43c888d1b4a7139345639be10cecfc1e3486596719c194e922d6600747ce",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.anleitung.stille-kuerzen.en",
+      "tool_id": "audio-cutter",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "freigegeben",
+      "title": "Remove silence or lead-in at the start and end",
+      "keywords": [
+        "silence",
+        "lead-in",
+        "trim start",
+        "trim end",
+        "pause at start",
+        "dead air",
+        "trim",
+        "shorten",
+        "too long"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app?lang=en",
+      "content": "1. Load the file. In the waveform, silence shows as a flat line.\n2. Drag the start of the selection to the end of the silence and the end to where the silence begins at the end (zoom in to fine-tune).\n3. “Action”: “Keep selection”, if needed “Fade-in (ms)” and “Fade-out (ms)” of 10–20 ms each.\n4. “Cut”, then “Export” and download.\nTo trim only the start: leave the selection end at the end of the file and only move the start.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/components/WaveformEditor.vue",
+          "lines": "233-305"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/stores/audioCutter.ts",
+          "lines": "316-357"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "cdb1d1f4bbe2c4de5063351a6bfa6257ab4d3cfc094f5aa7db0ec98b91efc11a",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.anleitung.teil-entfernen.de",
+      "tool_id": "audio-cutter",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "freigegeben",
+      "title": "Einen Teil aus der Mitte herausschneiden",
+      "keywords": [
+        "mitte",
+        "herausschneiden",
+        "teil entfernen",
+        "versprecher",
+        "werbung entfernen",
+        "husten",
+        "stelle löschen",
+        "mehrere stellen"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app",
+      "content": "1. Markieren Sie den unerwünschten Teil und prüfen Sie ihn mit „Vorschau“.\n2. „Aktion“: „Auswahl entfernen“, dann „Schneiden“. Der Rest wird direkt zusammengefügt.\n3. Hören Sie die Stelle mit „Abspielen“ ab. Für weitere Stellen markieren und erneut „Schneiden“; jeder Schnitt lässt sich mit „Rückgängig“ zurücknehmen.\n4. Zum Schluss „Exportieren“.\nGegen ein Knacken an der Schnittstelle: Tragen Sie vor dem Schneiden „Fade-In (ms)“ und „Fade-Out (ms)“ von je 10–20 ms ein. Bei „Auswahl entfernen“ blendet das Fade-Out vor der Schnittstelle aus und das Fade-In danach wieder ein. Zusätzlich hilft es, stark hineinzuzoomen und Anfang und Ende auf einen Nulldurchgang (wo die Welle die Mittellinie kreuzt) oder in eine leise Stelle zu legen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/components/ExportPanel.vue",
+          "lines": "77-90"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "e09f7f0964",
+          "path": "src/utils/fadeEnvelope.ts",
+          "lines": "1-129"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "e09f7f0964",
+          "path": "src/utils/sliceBuffer.ts",
+          "lines": "86-122, 169-204"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/stores/audioCutter.ts",
+          "lines": "316-357"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "9e5d541a10a8a73ae96f9ba7eef80e4c65969abdc6e3f51cfee4167450d6a615",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.anleitung.teil-entfernen.en",
+      "tool_id": "audio-cutter",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "freigegeben",
+      "title": "Cut a part out of the middle",
+      "keywords": [
+        "middle",
+        "cut out",
+        "remove part",
+        "slip of the tongue",
+        "remove ad",
+        "cough",
+        "delete spot",
+        "several spots"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app?lang=en",
+      "content": "1. Mark the unwanted part and check it with “Preview”.\n2. “Action”: “Remove selection”, then “Cut”. The rest is joined directly.\n3. Listen to the spot with “Play”. For further spots, mark and “Cut” again; every cut can be undone with “Undo”.\n4. Finally “Export”.\nAgainst a click at the cut point: before cutting, enter 10–20 ms each in “Fade-in (ms)” and “Fade-out (ms)”. With “Remove selection”, the fade-out fades out before the cut point and the fade-in fades back in after it. It also helps to zoom in closely and place start and end on a zero crossing (where the wave crosses the centre line) or in a quiet spot.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/components/ExportPanel.vue",
+          "lines": "77-90"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "e09f7f0964",
+          "path": "src/utils/fadeEnvelope.ts",
+          "lines": "1-129"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "e09f7f0964",
+          "path": "src/utils/sliceBuffer.ts",
+          "lines": "86-122, 169-204"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/stores/audioCutter.ts",
+          "lines": "316-357"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "106bc7f517c3e49465405b167a8d52166b8ff096dc0548847a4e4e78f484f22b",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.anleitung.mehrere-ausschnitte.de",
+      "tool_id": "audio-cutter",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "freigegeben",
+      "title": "Mehrere Ausschnitte aus einer Datei als einzelne Dateien speichern",
+      "keywords": [
+        "mehrere ausschnitte",
+        "mehrere teile",
+        "aufteilen",
+        "teilen",
+        "splitten",
+        "in teile zerlegen",
+        "einzelne dateien",
+        "kapitel",
+        "mehrere clips"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app",
+      "content": "Der Audio-Schneider erzeugt pro Export eine Datei. Für mehrere Ausschnitte wiederholen Sie:\n1. Ersten Bereich markieren, „Auswahl behalten“, „Schneiden“.\n2. „Exportieren“ und „… herunterladen“.\n3. „Rückgängig“ (Strg+Z): Die ganze Datei ist wieder da.\n4. Nächsten Bereich markieren und ab Schritt 1 wiederholen.\nAlle Dateien heißen „<Name>_cut“; benennen Sie sie im „Speichern unter“-Dialog (Chrome, Edge) oder danach um, damit sie sich nicht überschreiben. Ein automatisches Aufteilen in mehrere Dateien gibt es nicht.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/stores/audioCutter.ts",
+          "lines": "316-375"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/pages/AudioCutterPage.vue",
+          "lines": "195-299"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "3c3d305897dfb925b6c4af6cb8e8f88ef6719cb8fa58f9bf3b7fc37ffdcafd26",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.anleitung.mehrere-ausschnitte.en",
+      "tool_id": "audio-cutter",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "freigegeben",
+      "title": "Save several clips from one file as separate files",
+      "keywords": [
+        "several clips",
+        "several parts",
+        "split",
+        "split into parts",
+        "separate files",
+        "chapters",
+        "multiple clips"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app?lang=en",
+      "content": "The Audio Cutter creates one file per export. For several clips, repeat:\n1. Mark the first range, “Keep selection”, “Cut”.\n2. “Export” and “Download …”.\n3. “Undo” (Ctrl+Z): the whole file is back.\n4. Mark the next range and repeat from step 1.\nAll files are named “<name>_cut”; rename them in the “Save as” dialog (Chrome, Edge) or afterwards so they do not overwrite each other. There is no automatic splitting into several files.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/stores/audioCutter.ts",
+          "lines": "316-375"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/pages/AudioCutterPage.vue",
+          "lines": "195-299"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "01208fa331132265837a6a74441c1e26263398c4df4ccd780c8fa9c2adce168d",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.anleitung.ganze-datei.de",
+      "tool_id": "audio-cutter",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "freigegeben",
+      "title": "Ganze Datei ohne Schnitt exportieren (nur Lautstärke, Fade oder Format ändern)",
+      "keywords": [
+        "ganze datei",
+        "ohne schnitt",
+        "nur exportieren",
+        "nur fade",
+        "nur lautstärke",
+        "nur format",
+        "komplett",
+        "ausblenden am ende",
+        "export gesperrt"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app",
+      "content": "„Exportieren“ wird erst nach einem Schnitt aktiv. Für die ganze Datei schneiden Sie einfach „nichts“ weg:\n1. Auswahl auf die ganze Datei (nach dem Laden voreingestellt, sonst „Auswahl zurücksetzen“ oder Taste R).\n2. „Aktion“: „Auswahl behalten“; bei Bedarf Lautstärke, Fade-In oder Fade-Out einstellen.\n3. „Schneiden“, dann Format wählen und „Exportieren“.\nWollen Sie nur das Format ändern, ist der Audio-Konverter bequemer, auch für viele Dateien.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/stores/audioCutter.ts",
+          "lines": "171-182, 316-357"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "a2288e93c19df0edd4869eb8e2031e95476924b1165bb045cfc4d1266646847b",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.anleitung.ganze-datei.en",
+      "tool_id": "audio-cutter",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "freigegeben",
+      "title": "Export the whole file without a cut (only change volume, fade or format)",
+      "keywords": [
+        "whole file",
+        "without cutting",
+        "only export",
+        "only fade",
+        "only volume",
+        "only format",
+        "complete",
+        "fade out at end",
+        "export locked"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app?lang=en",
+      "content": "“Export” only becomes active after a cut. For the whole file, simply cut “nothing” away:\n1. Selection covering the whole file (preset after loading, otherwise “Reset selection” or the R key).\n2. “Action”: “Keep selection”; set volume, fade-in or fade-out if needed.\n3. “Cut”, then choose the format and “Export”.\nIf you only want to change the format, the Audio Converter is more convenient, also for many files.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/stores/audioCutter.ts",
+          "lines": "171-182, 316-357"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "43cbbbd7f8d42bfbbfaf7cde11f3e66b98eff1529af6eef497f16307493dc7fb",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.anleitung.podcast.de",
+      "tool_id": "audio-cutter",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "freigegeben",
+      "title": "Podcast oder Sprachaufnahme mit dem Audio-Schneider bearbeiten",
+      "keywords": [
+        "podcast",
+        "interview",
+        "sprachaufnahme",
+        "sprachnachricht",
+        "aufnahme bearbeiten",
+        "versprecher",
+        "pausen",
+        "vorlauf"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app",
+      "content": "1. Aufnahme laden, Vorlauf und Nachlauf mit „Auswahl behalten“ wegschneiden.\n2. Versprecher, Husten oder lange Pausen nacheinander mit „Auswahl entfernen“ und „Schneiden“ entfernen; mit Zoom und Nulldurchgang knackt es nicht.\n3. Export als MP3 mit 128 kbps (Sprache) oder 192 kbps (mit Musik).\n4. Für eine gleichmäßige Lautstärke den Ausschnitt mit „An Normalisierer senden“ an den Audio-Normalizer übergeben.\nIm Browser-Modus verlässt die Aufnahme Ihr Gerät nicht.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/stores/audioCutter.ts",
+          "lines": "316-357"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/pages/AudioCutterPage.vue",
+          "lines": "309-339"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "4697dc4dbeec44c482613dd5ff3c25d8f77ef46189f90fa69d6fc9d782b5fb15",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.anleitung.podcast.en",
+      "tool_id": "audio-cutter",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "freigegeben",
+      "title": "Edit a podcast or voice recording with the Audio Cutter",
+      "keywords": [
+        "podcast",
+        "interview",
+        "voice recording",
+        "voice message",
+        "edit recording",
+        "slip of the tongue",
+        "pauses",
+        "lead-in"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app?lang=en",
+      "content": "1. Load the recording and trim the lead-in and tail with “Keep selection”.\n2. Remove slips, coughs or long pauses one after another with “Remove selection” and “Cut”; zooming in and cutting at zero crossings prevents clicks.\n3. Export as MP3 at 128 kbps (speech) or 192 kbps (with music).\n4. For an even volume, pass the clip to the Audio Normalizer with “Send to Normalizer”.\nIn browser mode the recording does not leave your device.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/stores/audioCutter.ts",
+          "lines": "316-357"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/pages/AudioCutterPage.vue",
+          "lines": "309-339"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "78df19bf93d6463ef33ad41d16692790d2679ec5b3dc5961029b784c6e904286",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.faq.zusammenfuegen.de",
+      "tool_id": "audio-cutter",
+      "lang": "de",
+      "topic": "faq",
+      "status": "freigegeben",
+      "title": "Kann der Audio-Schneider mehrere Dateien zusammenfügen?",
+      "keywords": [
+        "zusammenfügen",
+        "verbinden",
+        "mehrere dateien",
+        "zusammenschneiden",
+        "aneinanderhängen",
+        "mixen",
+        "zwei dateien",
+        "einfügen"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app",
+      "content": "Nein. Der Audio-Schneider bearbeitet immer eine Datei; Teile aus anderen Dateien einfügen oder Dateien aneinanderhängen geht nicht. Innerhalb einer Datei verbindet „Auswahl entfernen“ den Teil vor und nach der Auswahl.\nZum Zusammenfügen mehrerer Dateien zu einer nutzen Sie den Wiedergabelisten-Konverter. Schneiden Sie die Teile vorher hier zu und speichern Sie sie einzeln.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/pages/AudioCutterPage.vue",
+          "lines": "156-171"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "5a7a1c7b77db9e6d26e924d03eda0b02d5c73e2ea0cf60332ee8d5969b806e49",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.faq.zusammenfuegen.en",
+      "tool_id": "audio-cutter",
+      "lang": "en",
+      "topic": "faq",
+      "status": "freigegeben",
+      "title": "Can the Audio Cutter join several files?",
+      "keywords": [
+        "join",
+        "merge",
+        "combine",
+        "several files",
+        "stitch",
+        "append",
+        "mix",
+        "two files",
+        "insert"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app?lang=en",
+      "content": "No. The Audio Cutter always edits one file; inserting parts from other files or appending files is not possible. Within one file, “Remove selection” joins the parts before and after the selection.\nTo join several files into one, use the Playlist Converter. Trim the parts here first and save them individually.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/pages/AudioCutterPage.vue",
+          "lines": "156-171"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "ce6f63e64c5ee6600462bd5b6a76959cc89fe05439181a7eba3032a2b985c15f",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.faq.original-bleibt.de",
+      "tool_id": "audio-cutter",
+      "lang": "de",
+      "topic": "faq",
+      "status": "freigegeben",
+      "title": "Wird meine Originaldatei verändert?",
+      "keywords": [
+        "original",
+        "originaldatei",
+        "überschrieben",
+        "verändert",
+        "kopie",
+        "neue datei",
+        "dateiname",
+        "_cut",
+        "sicher"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app",
+      "content": "Nein. Der Audio-Schneider liest die Datei nur. Alle Schnitte passieren an einer Kopie im Browser, und „Exportieren“ erzeugt eine neue Datei mit „_cut“ im Namen (z. B. interview_cut.mp3). Das Original bleibt unverändert, auch wenn Sie im „Speichern unter“-Dialog denselben Ordner wählen, solange Sie nicht ausdrücklich den Originalnamen überschreiben.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/composables/useAudioEngine.ts",
+          "lines": "48-73, 96-104"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/stores/audioCutter.ts",
+          "lines": "50-57"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "12f5fa620d5e57a7e394ef5c241477b3664915fe060dd03d318c7479f38bd623",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.faq.original-bleibt.en",
+      "tool_id": "audio-cutter",
+      "lang": "en",
+      "topic": "faq",
+      "status": "freigegeben",
+      "title": "Is my original file changed?",
+      "keywords": [
+        "original",
+        "original file",
+        "overwritten",
+        "changed",
+        "copy",
+        "new file",
+        "file name",
+        "_cut",
+        "safe"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app?lang=en",
+      "content": "No. The Audio Cutter only reads the file. All cuts happen on a copy in the browser, and “Export” creates a new file with “_cut” in the name (e.g. interview_cut.mp3). The original stays unchanged, even if you choose the same folder in the “Save as” dialog, as long as you do not explicitly overwrite the original name.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/composables/useAudioEngine.ts",
+          "lines": "48-73, 96-104"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/stores/audioCutter.ts",
+          "lines": "50-57"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "d2dd4642346bdd2e73acf1b745034e8366662dc5e6beec340f757afb1bb620f2",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.fehler.meldungen.de",
+      "tool_id": "audio-cutter",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "Fehlermeldungen im Audio-Schneider und was sie bedeuten",
+      "keywords": [
+        "fehlermeldung",
+        "meldung",
+        "fehler",
+        "was bedeutet",
+        "nicht dekodiert",
+        "bereich ist leer",
+        "nur im server-modus",
+        "abgebrochen",
+        "verarbeitung fehlgeschlagen",
+        "server ausgelastet"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app",
+      "content": "- „Datei konnte nicht dekodiert werden (nicht unterstütztes Format?).“: Ihr Browser kann die Datei nicht lesen (Format, Beschädigung). Mit dem Audio-Konverter in WAV/MP3 umwandeln oder anderen Browser testen.\n- „Ausgewählter Bereich ist leer.“: Die Auswahl hat keine Länge. Bereich neu markieren.\n- „Dieses Format ist nur im Server-Modus verfügbar.“: „Verarbeitung“ auf „Server“ stellen oder ein anderes Format wählen.\n- „Abgebrochen.“: Sie haben den Export abgebrochen. Erneut „Exportieren“.\n- „Verarbeitung fehlgeschlagen.“ / „Unbekannter Fehler beim Laden.“: Seite neu laden und erneut versuchen.\n- Unter „Start“/„Ende“: „Ende muss nach dem Start liegen.“, „Ende liegt hinter dem Dateiende.“, „Start darf nicht negativ sein.“, „Start/Ende müssen gültige Zahlen sein.“: Zeiten korrigieren.\n- Nur Server-Modus: „Der Ausschnitt ist als WAV … MB groß, der Server nimmt höchstens 300 MB an.“, „Der Server ist gerade ausgelastet.“, „Zeitüberschreitung: Hochladen und Umwandeln haben zu lange gedauert.“, „Netzwerkfehler beim Hochladen.“, „Die Umwandlung auf dem Server ist fehlgeschlagen.“: Ausschnitt kürzen, kurz warten oder im Browser-Modus exportieren.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "6126f45f0e",
+          "path": "src/i18n/locales/de.ts",
+          "lines": "183-220"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/components/TimeControls.vue",
+          "lines": "146-155"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "6126f45f0e",
+          "path": "src/services/api.ts",
+          "lines": "17-56, 136-165"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "6126f45f0e",
+          "path": "server/index.js",
+          "lines": "41-70, 255-262"
+        }
+      ],
+      "approved": {
+        "hash": "e3724f2433c62f00fdfb5e23e6a1ea9efd656ffa97556b2baf77a67bb890d0ad",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.fehler.meldungen.en",
+      "tool_id": "audio-cutter",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "Error messages in the Audio Cutter and what they mean",
+      "keywords": [
+        "error message",
+        "message",
+        "error",
+        "what does it mean",
+        "could not be decoded",
+        "range is empty",
+        "only in server mode",
+        "cancelled",
+        "processing failed",
+        "server busy"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app?lang=en",
+      "content": "- “File could not be decoded (unsupported format?).”: your browser cannot read the file (format, damage). Convert it to WAV/MP3 with the Audio Converter or try another browser.\n- “The selected range is empty.”: the selection has no length. Mark the range again.\n- “This format is only available in server mode.”: set “Processing” to “Server” or choose another format.\n- “Cancelled.”: you cancelled the export. Click “Export” again.\n- “Processing failed.” / “Unknown error while loading.”: reload the page and try again.\n- Below “Start”/“End”: “End must be after the start.”, “End is past the end of the file.”, “Start must not be negative.”, “Start/end must be valid numbers.”: correct the times.\n- Server mode only: “As WAV the clip is … MB; the server accepts at most 300 MB.”, “The server is busy right now.”, “Timed out: uploading and converting took too long.”, “Network error while uploading.”, “Converting on the server failed.”: shorten the clip, wait briefly or export in browser mode.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "6126f45f0e",
+          "path": "src/i18n/locales/de.ts",
+          "lines": "183-220"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/components/TimeControls.vue",
+          "lines": "146-155"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "6126f45f0e",
+          "path": "src/services/api.ts",
+          "lines": "17-56, 136-165"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "6126f45f0e",
+          "path": "server/index.js",
+          "lines": "41-70, 255-262"
+        }
+      ],
+      "approved": {
+        "hash": "e0ec1535267246c2bb957c3c81c4b0339f4b581306c8468255c9ad00ac6fd559",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.fehler.datei-oeffnet-nicht.de",
+      "tool_id": "audio-cutter",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "Datei lässt sich im Audio-Schneider nicht öffnen",
+      "keywords": [
+        "öffnet nicht",
+        "lädt nicht",
+        "nicht dekodiert",
+        "wird nicht angezeigt",
+        "keine wellenform",
+        "nicht unterstützt",
+        "passiert nichts",
+        "einfügen geht nicht"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app",
+      "content": "- Meldung „Datei konnte nicht dekodiert werden (nicht unterstütztes Format?).“: Ihr Browser kann das Format nicht lesen oder die Datei ist beschädigt. Wandeln Sie sie mit dem Audio-Konverter in WAV oder MP3 um, oder versuchen Sie Chrome, Edge oder Firefox.\n- Nach dem Ablegen auf dem Editor passiert nichts: Abgelegt wurde keine Audiodatei (z. B. ein Bild oder Ordner).\n- Strg+V lädt nichts: In der Zwischenablage liegt keine Audiodatei, oder der Browser gibt kopierte Dateien nicht weiter. Nutzen Sie dann „auswählen“.\n- Lädt sehr lange oder der Tab stürzt ab: Die Datei ist für den Arbeitsspeicher zu lang. Bearbeiten Sie kürzere Teile oder nutzen Sie einen Computer.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/composables/useAudioEngine.ts",
+          "lines": "48-56"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/pages/AudioCutterPage.vue",
+          "lines": "156-171, 532-581"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/components/FileDropzone.vue",
+          "lines": "31-35, 84"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "d903f1935d3a8ce7d5b401a6e19fdc50772f039a78f9e74aa3f59c1e353fe674",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.fehler.datei-oeffnet-nicht.en",
+      "tool_id": "audio-cutter",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "A file will not open in the Audio Cutter",
+      "keywords": [
+        "will not open",
+        "does not load",
+        "could not be decoded",
+        "not shown",
+        "no waveform",
+        "not supported",
+        "nothing happens",
+        "paste not working"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app?lang=en",
+      "content": "- Message “File could not be decoded (unsupported format?).”: your browser cannot read the format or the file is damaged. Convert it to WAV or MP3 with the Audio Converter, or try Chrome, Edge or Firefox.\n- Nothing happens after dropping onto the editor: what you dropped was not an audio file (e.g. an image or folder).\n- Ctrl+V loads nothing: the clipboard holds no audio file, or the browser does not pass on copied files. Use “browse” instead.\n- Loading takes very long or the tab crashes: the file is too long for the available memory. Edit shorter parts or use a computer.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/composables/useAudioEngine.ts",
+          "lines": "48-56"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/pages/AudioCutterPage.vue",
+          "lines": "156-171, 532-581"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/components/FileDropzone.vue",
+          "lines": "31-35, 84"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "ce2726f5b0dc489881b1df1e91c6fb1bfa09941edac5b9c025ce32d30df4e2d5",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.fehler.knopf-gesperrt.de",
+      "tool_id": "audio-cutter",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "„Schneiden“, „Exportieren“ oder „Vorschau“ ist ausgegraut",
+      "keywords": [
+        "ausgegraut",
+        "grau",
+        "gesperrt",
+        "deaktiviert",
+        "nicht klickbar",
+        "reagiert nicht",
+        "exportieren geht nicht",
+        "schneiden geht nicht",
+        "erst schneiden"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app",
+      "content": "- „Exportieren“ gesperrt, Hinweis „Erst schneiden, dann exportieren.“: Es gibt noch keinen Schnitt (oder alle wurden rückgängig gemacht). Klicken Sie zuerst auf „Schneiden“; für die ganze Datei Auswahl über alles und „Auswahl behalten“.\n- „Schneiden“ gesperrt: Die Auswahl ist leer oder ungültig (siehe Hinweis unter „Start“/„Ende“), es läuft gerade ein Export, oder bei „Auswahl entfernen“ ist die ganze Datei markiert.\n- „Vorschau“ gesperrt: Die Auswahl hat keine Länge.\n- Während des Exports sind Lautstärke und die „An … senden“-Knöpfe gesperrt; warten Sie oder klicken Sie auf „Abbrechen“.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/stores/audioCutter.ts",
+          "lines": "171-182"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/components/ExportPanel.vue",
+          "lines": "152-163, 236-247, 288"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/pages/AudioCutterPage.vue",
+          "lines": "783-795"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "05faea0f1286eb697fb169edbf586814c21150c6ad456e61760b3290083e68d6",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.fehler.knopf-gesperrt.en",
+      "tool_id": "audio-cutter",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "“Cut”, “Export” or “Preview” is greyed out",
+      "keywords": [
+        "greyed out",
+        "grey",
+        "locked",
+        "disabled",
+        "not clickable",
+        "does not respond",
+        "export not working",
+        "cut not working",
+        "cut first"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app?lang=en",
+      "content": "- “Export” locked, note “Cut first, then export.”: there is no cut yet (or all were undone). Click “Cut” first; for the whole file, select everything and use “Keep selection”.\n- “Cut” locked: the selection is empty or invalid (see the note below “Start”/“End”), an export is running, or the whole file is marked with “Remove selection”.\n- “Preview” locked: the selection has no length.\n- During export, volume and the “Send to …” buttons are locked; wait or click “Cancel”.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/stores/audioCutter.ts",
+          "lines": "171-182"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/components/ExportPanel.vue",
+          "lines": "152-163, 236-247, 288"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/pages/AudioCutterPage.vue",
+          "lines": "783-795"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "29f3e9d65f47610e6d8021b1e4e06fcd82f0597e965025dd0b8c828908f8d0f2",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.fehler.format-fehlt.de",
+      "tool_id": "audio-cutter",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "AAC, Opus oder OGG fehlt in der Formatliste",
+      "keywords": [
+        "format fehlt",
+        "aac fehlt",
+        "m4a fehlt",
+        "opus fehlt",
+        "ogg fehlt",
+        "nicht in der liste",
+        "nur im server-modus",
+        "format nicht verfügbar"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app",
+      "content": "Im Browser-Modus zeigt „Format“ nur, was Ihr Browser selbst erzeugen kann: WAV, MP3 und FLAC immer, AAC (M4A) und WebM (Opus) nur bei passender Browser-Unterstützung. OGG gibt es nur auf dem Server.\nFehlt ein Format: Stellen Sie „Verarbeitung“ auf „Server“; dann stehen alle sechs Formate zur Wahl. Beim Export wird der fertige Ausschnitt als WAV an den KodiniTools-Server übertragen (höchstens 300 MB).\nAlternativ als WAV exportieren und mit „An Audiokonverter senden“ im Audio-Konverter umwandeln.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/utils/formats.ts",
+          "lines": "48-69"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/stores/audioCutter.ts",
+          "lines": "262-273"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/composables/useWebCodecsEncoder.ts",
+          "lines": "42-79"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "159ef163cc11adb94a0bbad66e11d22db6315add088469caa527d29d501541a6",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.fehler.format-fehlt.en",
+      "tool_id": "audio-cutter",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "AAC, Opus or OGG is missing from the format list",
+      "keywords": [
+        "format missing",
+        "aac missing",
+        "m4a missing",
+        "opus missing",
+        "ogg missing",
+        "not in the list",
+        "only in server mode",
+        "format not available"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app?lang=en",
+      "content": "In browser mode, “Format” only shows what your browser can create itself: WAV, MP3 and FLAC always, AAC (M4A) and WebM (Opus) only with matching browser support. OGG is only available on the server.\nIf a format is missing: set “Processing” to “Server”; all six formats are then available. On export, the finished clip is sent to the KodiniTools server as WAV (at most 300 MB).\nAlternatively export as WAV and convert it in the Audio Converter with “Send to Audio Converter”.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/utils/formats.ts",
+          "lines": "48-69"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/stores/audioCutter.ts",
+          "lines": "262-273"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/composables/useWebCodecsEncoder.ts",
+          "lines": "42-79"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "d3173cfb05b2203a7a9e3c48818f99672fae976bf445487bfaf0b936a4daa63a",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.fehler.knacken.de",
+      "tool_id": "audio-cutter",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "Am Schnitt knackt oder klickt es",
+      "keywords": [
+        "knacken",
+        "klicken",
+        "knackt",
+        "klickt",
+        "plopp",
+        "störgeräusch",
+        "harter schnitt",
+        "nulldurchgang",
+        "verzerrt",
+        "übersteuert"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app",
+      "content": "- Setzen Sie „Fade-In (ms)“ und „Fade-Out (ms)“ auf 10–20 ms und schneiden Sie erneut (Rückgängig, dann Fades eintragen, dann „Schneiden“). Bei „Auswahl behalten“ wirken die Fades am Anfang und Ende des Ausschnitts, bei „Auswahl entfernen“ vor und nach der Schnittstelle.\n- Knackt es danach noch, zoomen Sie stark hinein und legen Sie Anfang und Ende der Auswahl auf einen Nulldurchgang (wo die Welle die Mittellinie kreuzt) oder in eine leise Stelle.\n- Verzerrt statt geknackt: Die Lautstärke stand über 100 % und es erschien „Übersteuerung …“. Nehmen Sie den Schnitt zurück und wählen Sie eine niedrigere Lautstärke.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "e09f7f0964",
+          "path": "src/utils/fadeEnvelope.ts",
+          "lines": "1-129"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "e09f7f0964",
+          "path": "src/utils/sliceBuffer.ts",
+          "lines": "48-122, 153-204"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "70867d59db26f55d74d1927880032744856e7db3bc8b9b56957d791f71bf58c8",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.fehler.knacken.en",
+      "tool_id": "audio-cutter",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "There is a click or pop at the cut",
+      "keywords": [
+        "click",
+        "pop",
+        "clicks",
+        "crackle",
+        "noise",
+        "hard cut",
+        "zero crossing",
+        "distorted",
+        "clipping"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app?lang=en",
+      "content": "- Set “Fade-in (ms)” and “Fade-out (ms)” to 10–20 ms and cut again (Undo, enter fades, then “Cut”). With “Keep selection” the fades apply at the start and end of the clip, with “Remove selection” before and after the cut point.\n- If it still clicks, zoom in closely and place the start and end of the selection on a zero crossing (where the wave crosses the centre line) or in a quiet spot.\n- Distorted rather than clicking: the volume was above 100 % and “Clipping …” appeared. Undo the cut and choose a lower volume.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "e09f7f0964",
+          "path": "src/utils/fadeEnvelope.ts",
+          "lines": "1-129"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "e09f7f0964",
+          "path": "src/utils/sliceBuffer.ts",
+          "lines": "48-122, 153-204"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "75dd7c5b05a1ac8fe9d3fe5b8cf5d176a76a6f512d297c7ecb9ae4b1212ff826",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.fehler.fades-fehlen.de",
+      "tool_id": "audio-cutter",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "Fades oder Lautstärke fehlen in der exportierten Datei",
+      "keywords": [
+        "fade fehlt",
+        "fades fehlen",
+        "kein fade",
+        "lautstärke nicht übernommen",
+        "export ohne fade",
+        "nicht übernommen",
+        "wirkt nicht"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app",
+      "content": "„Exportieren“ speichert nur, was mit „Schneiden“ angewendet wurde. Fades und Lautstärke, die Sie nach dem letzten Schnitt eingestellt haben, sind nicht enthalten, obwohl Vorschau und Abspielen sie schon hören lassen. Über „Exportieren“ steht dann der Hinweis „Fades oder Lautstärke sind noch nicht angewendet. Klicken Sie zuerst auf „Schneiden“, sonst fehlen sie im Export.“\nSo holen Sie es nach: Auswahl auf die ganze Datei (Taste R), „Auswahl behalten“, Fades bzw. Lautstärke einstellen, „Schneiden“ und erneut „Exportieren“.\nBeachten Sie auch: Bei „Auswahl entfernen“ liegen die Fades vor und nach der Schnittstelle, nicht am Anfang und Ende der Datei.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/stores/audioCutter.ts",
+          "lines": "316-357"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "6126f45f0e",
+          "path": "src/components/ExportPanel.vue",
+          "lines": "72-79, 261-264"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "6126f45f0e",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "d123060212c668a0d281b4e2f7cad6126fa52c4e8d271b69490d2eb874d192df",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.fehler.fades-fehlen.en",
+      "tool_id": "audio-cutter",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "Fades or volume are missing from the exported file",
+      "keywords": [
+        "fade missing",
+        "fades missing",
+        "no fade",
+        "volume not applied",
+        "export without fade",
+        "not applied",
+        "has no effect"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app?lang=en",
+      "content": "“Export” only saves what was applied with “Cut”. Fades and volume set after the last cut are not included, even though preview and playback already let you hear them. Above “Export” you then see the note “Fades or volume have not been applied yet. Click “Cut” first, otherwise they are missing from the export.”\nTo catch up: selection covering the whole file (R key), “Keep selection”, set fades or volume, “Cut” and “Export” again.\nNote also: with “Remove selection”, fades are placed before and after the cut point, not at the start and end of the file.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/stores/audioCutter.ts",
+          "lines": "316-357"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "6126f45f0e",
+          "path": "src/components/ExportPanel.vue",
+          "lines": "72-79, 261-264"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "6126f45f0e",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "88d5a9a09042faae7446d7fd0b1625a5cb4f97685d6f2d0280dc8b260850e802",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.fehler.arbeit-weg.de",
+      "tool_id": "audio-cutter",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "Meine Schnitte sind weg",
+      "keywords": [
+        "weg",
+        "verloren",
+        "verschwunden",
+        "schnitte weg",
+        "alles weg",
+        "neu geladen",
+        "wiederherstellen",
+        "zurückholen",
+        "versehentlich"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app",
+      "content": "Schnitte gibt es nur im geöffneten Tab. Sie gehen verloren beim Neuladen oder Schließen der Seite, bei „andere Datei“ und beim Laden einer neuen Datei (Auswahl, Ablegen, Strg+V). Bei ungesicherten Schnitten fragt das Werkzeug vorher nach, ob Sie trotzdem eine andere Datei laden möchten, bzw. warnt der Browser vor dem Verlassen der Seite. Nach der Bestätigung lässt sich nichts zurückholen; laden Sie die Originaldatei neu und schneiden Sie erneut.\nEinen einzelnen Schnitt nehmen Sie dagegen jederzeit mit „Rückgängig“ (Strg+Z) zurück.\nTipp: Exportieren und speichern Sie Zwischenstände, wenn die Bearbeitung länger dauert.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "6126f45f0e",
+          "path": "src/pages/AudioCutterPage.vue",
+          "lines": "144-195, 635-641"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/stores/audioCutter.ts",
+          "lines": "208-236"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "6126f45f0e",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "180d4c2373d3ab94c9ddaa27fe493e4ee66d48b427cf3726ebc8513f8c9e67f5",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.fehler.arbeit-weg.en",
+      "tool_id": "audio-cutter",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "My cuts are gone",
+      "keywords": [
+        "gone",
+        "lost",
+        "disappeared",
+        "cuts gone",
+        "everything gone",
+        "reloaded",
+        "restore",
+        "get back",
+        "accidentally"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app?lang=en",
+      "content": "Cuts only exist in the open tab. They are lost when you reload or close the page, use “change file”, or load a new file (dialog, drop, Ctrl+V). With unsaved cuts the tool first asks whether you want to load another file anyway, or the browser warns before you leave the page. After you confirm, nothing can be recovered; reload the original file and cut again.\nA single cut, however, can always be taken back with “Undo” (Ctrl+Z).\nTip: export and save interim states if editing takes longer.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "6126f45f0e",
+          "path": "src/pages/AudioCutterPage.vue",
+          "lines": "144-195, 635-641"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/stores/audioCutter.ts",
+          "lines": "208-236"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "6126f45f0e",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "540c975d8766e6fceeb5f31aeeea95f9a6a0c9f19de9beac4b2fde99542453f0",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.fehler.speichern-probleme.de",
+      "tool_id": "audio-cutter",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "Download klappt nicht oder Datei nicht gefunden",
+      "keywords": [
+        "download geht nicht",
+        "kein dialog",
+        "datei nicht gefunden",
+        "wo ist die datei",
+        "pop-up",
+        "neuer tab blockiert",
+        "herunterladen geht nicht"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app",
+      "content": "- Kein „Speichern unter“-Dialog: Den gibt es nur in Chrome und Edge am Computer. Sonst landet die Datei direkt im Download-Ordner (Browser-Downloadliste: Strg+J; iPhone: App „Dateien“ → „Downloads“).\n- Knopf „… herunterladen“ verschwunden: Nach dem Speichern wird das Ergebnis aus dem Editor entfernt. Für eine weitere Kopie erneut „Exportieren“.\n- Dialog abgebrochen: Das Ergebnis bleibt, klicken Sie erneut auf „… herunterladen“.\n- Bei „An … senden“ erscheint „Neuer Tab wurde blockiert – bitte Pop-ups für diese Seite erlauben.“: Erlauben Sie Pop-ups für kodinitools.com (Symbol in der Adressleiste) und klicken Sie erneut. „Übergabe an das Tool fehlgeschlagen.“: Seite neu laden und erneut versuchen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/pages/AudioCutterPage.vue",
+          "lines": "261-299, 309-339"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "fe79400ed868fd87bab1129a2423db3f96f013993c85d7dd5666083a60efacc5",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.fehler.speichern-probleme.en",
+      "tool_id": "audio-cutter",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "Download does not work or file not found",
+      "keywords": [
+        "download not working",
+        "no dialog",
+        "file not found",
+        "where is the file",
+        "pop-up",
+        "new tab blocked",
+        "cannot download",
+        "not saved"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app?lang=en",
+      "content": "- No “Save as” dialog: it only exists in Chrome and Edge on a computer. Otherwise the file goes straight to the downloads folder (browser download list: Ctrl+J; iPhone: “Files” app → “Downloads”).\n- “Download …” button disappeared: after saving, the result is removed from the editor. For another copy, click “Export” again.\n- Dialog cancelled: the result stays; click “Download …” again.\n- With “Send to …”, “The new tab was blocked – please allow pop-ups for this site.” appears: allow pop-ups for kodinitools.com (icon in the address bar) and click again. “Handing over to the tool failed.”: reload the page and try again.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/pages/AudioCutterPage.vue",
+          "lines": "261-299, 309-339"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "d9d5c455ca",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "3b96025377c4d7b9659ceb3a7cfb0e21fc5596ca7abf7825b616c374845c0318",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.fehler.server-fehler.de",
+      "tool_id": "audio-cutter",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "Export im Server-Modus schlägt fehl",
+      "keywords": [
+        "server-modus fehler",
+        "server fehler",
+        "datei zu groß",
+        "server ausgelastet",
+        "zeitüberschreitung",
+        "netzwerkfehler",
+        "ffmpeg-fehler",
+        "upload fehlgeschlagen",
+        "300 mb"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app",
+      "content": "Mögliche Meldungen im Server-Modus:\n- „Der Ausschnitt ist als WAV … MB groß, der Server nimmt höchstens 300 MB an.“ bzw. „Der Ausschnitt ist für den Server zu groß …“: Der geschnittene Ausschnitt ist als WAV größer als 300 MB (Stereo etwa 27–30 Minuten). Das wird schon vor dem Hochladen geprüft. Kürzen Sie ihn oder exportieren Sie WAV, MP3 oder FLAC im Browser-Modus.\n- „Zeitüberschreitung: Hochladen und Umwandeln haben zu lange gedauert.“ oder „Die Umwandlung auf dem Server hat zu lange gedauert.“: Beides zusammen darf 3 Minuten dauern; meist liegt es an einer langsamen Verbindung. Kürzeren Ausschnitt oder Browser-Modus wählen.\n- „Der Server ist gerade ausgelastet.“: Es laufen gerade andere Umwandlungen. Nach kurzer Zeit erneut „Exportieren“.\n- „Netzwerkfehler beim Hochladen.“: Internetverbindung prüfen und erneut versuchen.\n- „Die Umwandlung auf dem Server ist fehlgeschlagen.“ oder „Der Server konnte die Datei nicht lesen.“: Erneut versuchen; bleibt es, anderes Format oder Browser-Modus wählen.\nIhre Schnitte bleiben bei allen diesen Fehlern erhalten.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "6126f45f0e",
+          "path": "src/services/api.ts",
+          "lines": "17-56, 136-165"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "6126f45f0e",
+          "path": "server/index.js",
+          "lines": "41-70, 255-262"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "6126f45f0e",
+          "path": "src/pages/AudioCutterPage.vue",
+          "lines": "226-246"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "6126f45f0e",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "9dbabbbbaa538fca46174016131654081bd41cd2af37bf23edab1c4a26895ccf",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "audio-cutter.fehler.server-fehler.en",
+      "tool_id": "audio-cutter",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "Export in server mode fails",
+      "keywords": [
+        "server mode error",
+        "server error",
+        "file too large",
+        "server busy",
+        "timeout",
+        "network error",
+        "ffmpeg error",
+        "upload failed",
+        "300 mb"
+      ],
+      "public_url": "https://kodinitools.com/audio-cutter/app?lang=en",
+      "content": "Possible messages in server mode:\n- “As WAV the clip is … MB; the server accepts at most 300 MB.” or “The clip is too large for the server …”: the cut clip is larger than 300 MB as WAV (stereo about 27–30 minutes). This is checked before uploading. Shorten it or export WAV, MP3 or FLAC in browser mode.\n- “Timed out: uploading and converting took too long.” or “Converting on the server took too long.”: both together may take 3 minutes; usually a slow connection is the cause. Choose a shorter clip or browser mode.\n- “The server is busy right now.”: other conversions are running. Click “Export” again after a moment.\n- “Network error while uploading.”: check your internet connection and try again.\n- “Converting on the server failed.” or “The server could not read the file.”: try again; if it persists, choose another format or browser mode.\nYour cuts remain in all these cases.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Audio-Cutter",
+          "commit": "6126f45f0e",
+          "path": "src/services/api.ts",
+          "lines": "17-56, 136-165"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "6126f45f0e",
+          "path": "server/index.js",
+          "lines": "41-70, 255-262"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "6126f45f0e",
+          "path": "src/pages/AudioCutterPage.vue",
+          "lines": "226-246"
+        },
+        {
+          "repo": "Audio-Cutter",
+          "commit": "6126f45f0e",
+          "path": "src/i18n/locales/de.ts"
+        }
+      ],
+      "approved": {
+        "hash": "d1a9726ff6964dcbf1c725e7ff36101da8554368f99154dbe4d67ca3955e34e7",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    }
+  ]
+}
