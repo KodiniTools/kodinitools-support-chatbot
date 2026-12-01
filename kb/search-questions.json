@@ -1958,6 +1958,12 @@
     { "q": "Die KI-Funktion im Video-Cutter meldet einen Fehler", "lang": "de", "page": "video-cutter", "expect": "answer", "tool": "video-cutter", "hit": "video-cutter.fehler.fehler-ki" },
     { "q": "The AI feature in the Video Cutter reports an error", "lang": "en", "page": "video-cutter", "expect": "answer", "tool": "video-cutter", "hit": "video-cutter.fehler.fehler-ki" },
     { "q": "Beim Öffnen eines Projekts im Video-Cutter kommt eine Meldung", "lang": "de", "page": "video-cutter", "expect": "answer", "tool": "video-cutter", "hit": "video-cutter.fehler.fehler-projekt" },
-    { "q": "A message appears when opening a project in the Video Cutter", "lang": "en", "page": "video-cutter", "expect": "answer", "tool": "video-cutter", "hit": "video-cutter.fehler.fehler-projekt" }
+    { "q": "A message appears when opening a project in the Video Cutter", "lang": "en", "page": "video-cutter", "expect": "answer", "tool": "video-cutter", "hit": "video-cutter.fehler.fehler-projekt" },
+    { "q": "Warum sind meine Projekte im Video-Cutter verschwunden?", "lang": "de", "page": "video-cutter", "expect": "answer", "tool": "video-cutter", "hit": "video-cutter.fehler.eigener-bereich" },
+    { "q": "Sehe ich meine Video-Cutter-Projekte auch auf einem anderen Gerät?", "lang": "de", "page": "video-cutter", "expect": "answer", "tool": "video-cutter", "hit": "video-cutter.fehler.eigener-bereich" },
+    { "q": "Why have my projects in the Video Cutter disappeared?", "lang": "en", "page": "video-cutter", "expect": "answer", "tool": "video-cutter", "hit": "video-cutter.fehler.eigener-bereich" },
+    { "q": "Can I see my Video Cutter projects on another device?", "lang": "en", "page": "video-cutter", "expect": "answer", "tool": "video-cutter", "hit": "video-cutter.fehler.eigener-bereich" },
+    { "q": "Was bedeutet das Tageslimit für KI-Funktionen im Video-Cutter?", "lang": "de", "page": "video-cutter", "expect": "answer", "tool": "video-cutter", "hit": "video-cutter.fehler.fehler-ki" },
+    { "q": "What does the daily limit for AI features in the Video Cutter mean?", "lang": "en", "page": "video-cutter", "expect": "answer", "tool": "video-cutter", "hit": "video-cutter.fehler.fehler-ki" }
   ]
 }

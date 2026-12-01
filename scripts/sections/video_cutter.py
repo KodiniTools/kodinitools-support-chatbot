@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Abschnitte zum Video-Cutter (Repo Video-Cutter), DE/EN – Entwürfe bis zur Veröffentlichung.
-Stand: Video-Cutter main e483bab346 (beschreibt das aktuelle Verhalten; Befunde siehe befunde.md).
+Stand: Video-Cutter main 0de47a6 (nach PR #200); Zeilenangaben älterer Abschnitte beziehen sich auf e483bab346 (beschreibt das aktuelle Verhalten; Befunde siehe befunde.md).
 
 Aufruf (im Chatbot-Repo): python3 -I vc.py kb/sections/video-cutter.json
 Schreibt bzw. ersetzt nur die hier definierten IDs (Status entwurf).
@@ -10,6 +10,7 @@ import json, os, sys
 TOOL = 'video-cutter'
 REPO = 'Video-Cutter'
 C = 'e483bab346'
+C2 = '0de47a6'  # main nach PR #200 (eigener Bereich je Browser)
 HOME = 'https://kodinitools.com/video-cutter/'
 CLASSIC = 'https://kodinitools.com/video-cutter/classic'
 I18N = 'src/i18n.ts'
@@ -35,7 +36,7 @@ def prov(paths):
     out = []
     for p in paths:
         p = p if isinstance(p, tuple) else (p, None)
-        e = {'repo': REPO, 'commit': C, 'path': p[0]}
+        e = {'repo': REPO, 'commit': p[2] if len(p) > 2 else C, 'path': p[0]}
         if p[1]:
             e['lines'] = p[1]
         out.append(e)
@@ -304,7 +305,7 @@ add('lautstaerke', 'bedienung', HOME, [(CI, '620-760'), (OPS, '1137-1230'), ('sr
      - Volume: 0 to 200 % (100 % = unchanged).
      - Audio fade: “Fade in” at the start and “Fade out” at the end of the clip, up to 10 seconds each. When splitting, the fade-in stays on the first part and the fade-out on the last.
      - Volume curve: “Point at playhead” sets a point with its own volume (up to 32 points). In between, the volume changes evenly. You can drag the points on the clip with the mouse, a double-click removes a point, “Remove curve” removes all. The curve works on top of the “Volume” slider.
-     You mute a whole track in its track header. “Normalise loudness” in the export dialog evens out the loudness of the finished film.''')))
+     You mute a whole track in its track header. “Normalize loudness” in the export dialog evens out the loudness of the finished film.''')))
 
 add('absenken', 'bedienung', HOME, [('src/components/timeline/TrackHeader.vue', None), (README, '455-465')],
     ('Wie wird die Musik automatisch leiser, wenn jemand spricht (Ducking)?',
@@ -503,14 +504,14 @@ add('ton-ordner', 'bedienung', HOME, [('src/components/timeline/AudioFolder.vue'
      1. Ton-Clip auf der Timeline markieren.
      2. Im Feld „Clip“ auf „💾 Als MP3 im Ton-Ordner speichern“ klicken. Gespeichert wird genau dieser Clip mit Bereich, Tempo, Lautstärke, Kurve und Blende.
      Im Bereich „Ton-Ordner (MP3)“ der Seitenleiste können Sie die MP3s abspielen, herunterladen, mit „+ Timeline“ wieder einfügen oder mit „Vom Server löschen“ (zweiter Klick bestätigt) entfernen. Die Anzeige „… von … belegt“ zeigt den Platz.
-     Die MP3s bleiben dauerhaft auf dem Server, auch nach Neuladen der Seite, bis sie gelöscht werden.''')),
+     Die MP3s bleiben dauerhaft auf dem Server, auch nach Neuladen der Seite, bis sie gelöscht werden. Der Ton-Ordner gehört zu diesem Browser; in einem anderen Browser oder auf einem anderen Gerät ist er leer.''')),
     ('What is the audio folder (MP3) and how do I save an audio clip as MP3?',
      ['audio folder', 'mp3', 'save as mp3', 'save audio', 'export audio', 'export mp3', 'audio only', 'download audio track'],
      tx('''The audio folder saves single audio clips as MP3:
      1. Select an audio clip on the timeline.
      2. In the “Clip” panel click “💾 Save as MP3 in the audio folder”. Exactly this clip is saved, with range, speed, volume, curve and fade.
      In the “Audio folder (MP3)” section of the sidebar you can play the MP3s, download them, insert them again with “+ Timeline” or remove them with “Delete from server” (a second click confirms). The “… of … used” display shows the space.
-     The MP3s stay on the server permanently, also after reloading the page, until they are deleted.''')))
+     The MP3s stay on the server permanently, also after reloading the page, until they are deleted. The audio folder belongs to this browser; in another browser or on another device it is empty.''')))
 
 add('takt', 'bedienung', HOME, [('src/components/timeline/BeatPanel.vue', '1-382'), (MEDIA, '280-305')],
     ('Wie schneide ich im Takt der Musik (Beat erkennen)?',
@@ -575,7 +576,7 @@ add('exportieren', 'bedienung', HOME, [(EX, '1-603'), ('server/src/routes/render
      tx('''Click “Export” at the top right. The “Export video” dialog shows size, frame rate, length and the format “MP4 (H.264 + AAC)”.
      1. Enter the “File name” (default “projekt”).
      2. Choose the “Quality”: “High” (best picture, largest file), “Standard” (default) or “Small”; if needed “Lossless (no re-encoding)”.
-     3. Optionally “Normalise loudness” (−16 LUFS).
+     3. Optionally “Normalize loudness” (−16 LUFS).
      4. “Start export”: the server renders the video (“… %”); “Cancel export” stops it.
      5. “Download”. In Chrome and Edge a “Save as” dialog opens, other browsers download directly.
      Important: after the download the server deletes the file. For a share link, choose “🔗 Share link” before downloading. The dialog also shows the quality check and how many markers go into the file as chapters.''')))
@@ -602,20 +603,20 @@ add('qualitaets-check', 'bedienung', HOME, [('src/components/timeline/QualityChe
      ['quality check', 'check', 'warning', 'notice', 'too quiet', 'too loud', 'clipping', 'lufs', 'silence', 'text cut off', 'safe area', 'gap', 'flash frame'],
      tx('''In the export dialog the quality check examines the timeline before rendering and lists warnings and notices. The server measures the sound for this.
      It checks, among other things: overall sound too quiet or too loud (usual is −16 to −14 LUFS), clipping peaks, no audible sound, silence, clearly quieter passages, sound starting or stopping abruptly, texts beyond the picture edge or outside the safe area (5 % margin), texts shown too briefly to read, spots without a picture, very short clips (flash frames) and jumps within the same video.
-     “Show” closes the dialog and jumps to the spot. “Normalise loudness” helps against sound that is too quiet or too loud. The check is only advice; you can still export.''')))
+     “Show” closes the dialog and jumps to the spot. “Normalize loudness” helps against sound that is too quiet or too loud. The check is only advice; you can still export.''')))
 
 add('teilen', 'bedienung', HOME, [(EX, '125-170'), ('src/components/timeline/SharedVideos.vue', '1-296'), ('server/src/routes/shares.ts', '40-114'), (CFG, '130-136')],
     ('Wie teile ich ein exportiertes Video per Link?',
      ['teilen', 'link', 'link zum teilen', 'freigeben', 'verschicken', 'senden', 'share', 'geteilte videos', 'link löschen', 'öffentlicher link'],
      tx('''Nach dem Export klicken Sie im Dialog auf „🔗 Link zum Teilen“, und zwar vor dem Herunterladen. Das Video bleibt dann dauerhaft auf dem Server, und Sie erhalten einen geheimen Link, der gleich in die Zwischenablage kopiert wird („Link kopieren“). Herunterladen geht danach weiterhin.
      Jeder mit diesem Link kann das Video ohne Anmeldung ansehen und herunterladen. Suchmaschinen sollen ihn nicht aufnehmen.
-     Unter „Geteilte Videos“ in der Seitenleiste sehen Sie die geteilten Videos. „Löschen“ entfernt ein Video vom Server, der Link wird sofort ungültig.
+     Unter „Geteilte Videos“ in der Seitenleiste sehen Sie die geteilten Videos. „Löschen“ entfernt ein Video vom Server, der Link wird sofort ungültig. Die Liste zeigt nur die Videos, die in diesem Browser geteilt wurden; die Links selbst funktionieren überall.
      Haben Sie schon heruntergeladen, liegt das Video nicht mehr auf dem Server: dann neu exportieren und zuerst „Link zum Teilen“ wählen.''')),
     ('How do I share an exported video via a link?',
      ['share', 'link', 'share link', 'send', 'publish link', 'shared videos', 'delete link', 'public link'],
      tx('''After exporting, click “🔗 Share link” in the dialog, before downloading. The video then stays on the server permanently and you get an unguessable link that is copied to the clipboard right away (“Copy link”). Downloading still works afterwards.
      Anyone with this link can watch and download the video without signing in. Search engines are asked not to index it.
-     Under “Shared videos” in the sidebar you see the shared videos. “Delete” removes a video from the server and the link stops working immediately.
+     Under “Shared videos” in the sidebar you see the shared videos. “Delete” removes a video from the server and the link stops working immediately. The list only shows the videos shared in this browser; the links themselves work everywhere.
      If you have already downloaded it, the video is no longer on the server: export again and choose “Share link” first.''')))
 
 # ================================================================ Projekte
@@ -624,12 +625,14 @@ add('projekte', 'bedienung', HOME, [(PD, '1-680'), ('src/stores/timelineProjects
      ['projekt', 'projekte', 'speichern', 'öffnen', 'weiterarbeiten', 'später weiter', 'automatisch speichern', 'autosave', 'umbenennen', 'neues projekt', 'projekt löschen', 'bearbeitung sichern'],
      tx('''Klicken Sie oben im Editor auf „Projekt“. Im Dialog geben Sie einen Namen ein und speichern; gespeichert werden Videos (als eigene Kopie), Spuren, Clips, Texte, Formen, eigene Bilder und das Projektformat. Unter „Gespeicherte Projekte“ können Sie ein Projekt öffnen, umbenennen oder löschen; „Neues Projekt“ beginnt leer.
      „Automatisch speichern“: Ein geöffnetes, schon einmal gespeichertes Projekt speichert sich wenige Sekunden nach jeder Änderung selbst. Ein ● am Knopf zeigt ungespeicherte Änderungen. Ein neues Projekt müssen Sie zuerst einmal unter einem Namen speichern.
-     Ohne Speichern geht die Bearbeitung beim Neuladen oder Schließen der Seite verloren; der Browser fragt vorher nach. Nach dem Öffnen beginnt der Rückgängig-Verlauf neu. Ein Projekt fasst höchstens 50 Videos und 200 Bilder.''')),
+     Ohne Speichern geht die Bearbeitung beim Neuladen oder Schließen der Seite verloren; der Browser fragt vorher nach. Nach dem Öffnen beginnt der Rückgängig-Verlauf neu. Ein Projekt fasst höchstens 50 Videos und 200 Bilder.
+     Projekte gehören zu dem Browser, in dem sie angelegt wurden: In einem anderen Browser, auf einem anderen Gerät oder nach dem Löschen der Website-Daten (Cookies) erscheinen sie nicht mehr in der Liste.''')),
     ('How do I save my project and open it again later?',
      ['project', 'projects', 'save', 'open', 'continue later', 'resume', 'save automatically', 'autosave', 'rename', 'new project', 'delete project', 'keep my work'],
      tx('''Click “Project” at the top of the editor. In the dialog you enter a name and save; videos (as their own copy), tracks, clips, texts, shapes, your own images and the project format are saved. Under “Saved projects” you can open, rename or delete a project; “New project” starts empty.
      “Save automatically”: an opened project that has been saved once saves itself a few seconds after each change. A ● on the button shows unsaved changes. A new project must first be saved once under a name.
-     Without saving, your work is lost when reloading or closing the page; the browser asks first. After opening, the undo history starts again. A project holds at most 50 videos and 200 images.''')))
+     Without saving, your work is lost when reloading or closing the page; the browser asks first. After opening, the undo history starts again. A project holds at most 50 videos and 200 images.
+     Projects belong to the browser in which they were created: in another browser, on another device or after deleting the website data (cookies) they no longer appear in the list.''')))
 
 add('vollbild', 'bedienung', HOME, [('src/App.vue', '14-55'), ('src/composables/useFullscreen.ts', None)],
     ('Kann ich den Editor im Vollbild nutzen?',
@@ -770,13 +773,13 @@ add('ki-bild-video', 'bedienung', HOME, [('src/components/StillAiImage.vue', '1-
      tx('''In der Medienliste „+ Bild-Clip / KI-Bild / KI-Video“ öffnen und „✨ Bild oder Video mit KI erzeugen …“ klicken.
      Bild: „Idee / Stichworte“ und „Stil“ angeben (z. B. Foto, Illustration, Minimal, Farbverlauf, Kino-Look, 3D), „Varianten“ (1 bis 4) wählen. „✍ Prompt von Claude schreiben lassen“ formuliert den Prompt, auf Wunsch mit Standbild und Transkript der Nachbarclips. „🎨 Bilder erzeugen“ erstellt die Varianten; eine davon wird zum Hintergrundbild des Bild-Clips, ⬇ speichert sie als Datei. Texte nicht ins Bild malen lassen, sondern danach mit „+ Text“ einblenden.
      Video: unter „Was soll erzeugt werden?“ „🎬 Video“ und die „Länge“ (4, 6, 8, 10 oder 15 Sekunden) wählen und „🎬 Video erzeugen und einfügen“. Das dauert meist 1 bis 3 Minuten; der Clip mit Ton kommt in die Medienliste.
-     Alle erzeugten Bilder und Videos landen in der „Galerie“, wo man sie wiederverwenden, herunterladen oder löschen kann.''')),
+     Alle erzeugten Bilder und Videos landen in der „Galerie“, wo man sie wiederverwenden, herunterladen oder löschen kann. Die Galerie zeigt nur, was in diesem Browser erzeugt wurde.''')),
     ('How do I generate an image or a short video with AI?',
      ['ai image', 'ai video', 'generate image', 'generate video', 'create image', 'create video', 'prompt', 'variants', 'gallery', 'style', 'generate background', 'how long can an ai video be', 'ai video length'],
      tx('''In the media list open “+ Image clip / AI image / AI video” and click “✨ Generate image or video with AI …”.
      Image: enter “Idea / keywords” and the “Style” (e.g. photo, illustration, minimal, gradient, cinematic, 3D) and choose “Variants” (1 to 4). “✍ Let Claude write the prompt” writes the prompt, optionally with still frame and transcript of the neighbouring clips. “🎨 Generate images” creates the variants; one becomes the background image of the image clip, ⬇ saves it as a file. Do not have text painted into the image; add it afterwards with “+ Text”.
      Video: under “What should be generated?” choose “🎬 Video” and the “Length” (4, 6, 8, 10 or 15 seconds), then “🎬 Generate video and insert”. This usually takes 1 to 3 minutes; the clip with sound goes into the media list.
-     All generated images and videos land in the “Gallery”, where they can be reused, downloaded or deleted.''')))
+     All generated images and videos land in the “Gallery”, where they can be reused, downloaded or deleted. The gallery only shows what was generated in this browser.''')))
 
 add('ki-sprecher', 'bedienung', HOME, [('src/components/timeline/VoiceOverForm.vue', '1-612'), ('src/lib/aiApi.ts', '600-615'), ('server/src/lib/elevenlabs.ts', None)],
     ('Wie lasse ich einen Text von einer KI-Stimme sprechen?',
@@ -817,14 +820,14 @@ add('loeschfristen', 'technik', HOME, [(CFG, '55-140'), ('server/src/routes/cut.
      tx('''Laut Programmcode gelten diese Fristen:
      - Hochgeladene Medien (Videos, Ton, Bilder, Bild-Clips, KI-Videos in der Medienliste): werden gelöscht, wenn sie etwa 2 Stunden nicht benutzt wurden, oder sofort mit „Entfernen“. Dabei verschwinden auch Vorschau-Kopie, Wellenform und Filmstreifen.
      - Exportierte Datei: wird beim Herunterladen gelöscht, sonst nach etwa 30 Minuten.
-     - Projekte (mit eigenen Videokopien), Galerie der KI-Bilder und -Videos, Ton-Ordner (MP3) und geteilte Videos: bleiben dauerhaft, bis sie gelöscht werden.
+     - Projekte (mit eigenen Videokopien), Galerie der KI-Bilder und -Videos, Ton-Ordner (MP3) und geteilte Videos: bleiben dauerhaft, bis sie gelöscht werden. Sie sind nur in dem Browser sichtbar, in dem sie angelegt wurden.
      Wer an einem Video länger arbeiten will, speichert es deshalb als Projekt. Die Fristen sind auf dem Server einstellbar; die Werte oben beschreiben den Stand des Programmcodes.''')),
     ('How long do my files stay on the server with the Video Cutter?',
      ['delete', 'deleted', 'retention', 'how long', 'storage period', 'automatically deleted', 'after download', '2 hours', 'permanently'],
      tx('''According to the program code, these periods apply:
      - Uploaded media (videos, audio, images, image clips, AI videos in the media list): deleted when not used for about 2 hours, or immediately with “Remove”. Preview copy, waveform and filmstrip go with them.
      - Exported file: deleted on download, otherwise after about 30 minutes.
-     - Projects (with their own video copies), the gallery of AI images and videos, the audio folder and shared videos: stay until they are deleted.
+     - Projects (with their own video copies), the gallery of AI images and videos, the audio folder and shared videos: stay until they are deleted. They are only visible in the browser in which they were created.
      So if you want to work on a video for longer, save it as a project. The periods can be configured on the server; the values above describe the state of the program code.''')))
 
 add('ki-datenschutz', 'technik', HOME, [('server/src/lib/claude.ts', '640-760'), ('server/src/lib/gemini.ts', '170-210'), ('server/src/lib/elevenlabs.ts', '200-240'), ('server/src/lib/whisper.ts', None), (README, None)],
@@ -883,12 +886,12 @@ add('geraete-browser', 'technik', HOME, [('src/preview/player.ts', '10-20'), (EX
     ('Funktioniert der Video-Cutter auf dem Handy oder Tablet? Welcher Browser?',
      ['handy', 'smartphone', 'iphone', 'ipad', 'android', 'tablet', 'mobil', 'browser', 'chrome', 'firefox', 'safari', 'edge', 'unterstützt', 'vorschau geht nicht'],
      tx('''Der Video-Cutter ist für den Computer mit Maus und großem Bildschirm gebaut; die Timeline braucht Platz und genaues Ziehen.
-     Technische Voraussetzung für die Vorschau ist ein Browser, der Videoabschnitte über Media Source Extensions (MSE) mit H.264 und AAC abspielen kann, etwa aktuelle Versionen von Chrome, Edge oder Firefox am Computer. Fehlt das, erscheint „Dieser Browser kann die Vorschau nicht abspielen“. Auf dem iPhone ist das laut Programmcode der Fall, weil Safari dort die nötige Schnittstelle nicht bereitstellt.
+     Technische Voraussetzung für die Vorschau ist ein Browser, der Videoabschnitte mit H.264 und AAC stückweise abspielen kann (Media Source Extensions), etwa aktuelle Versionen von Chrome, Edge oder Firefox am Computer. Auf dem iPhone nutzt der Video-Cutter laut Programmcode die dort vorhandene Variante dieser Schnittstelle (ab iOS 17.1). Fehlt beides, erscheint „Die Vorschau ist auf diesem Gerät nicht verfügbar. Schneiden und Exportieren funktionieren trotzdem.“
      Weitere Unterschiede: Der „Speichern unter“-Dialog beim Herunterladen erscheint nur in Chrome und Edge; andere Browser laden direkt herunter. Sprachaufnahmen brauchen Mikrofon-Zugriff im Browser.''')),
     ('Does the Video Cutter work on a phone or tablet? Which browser?',
      ['phone', 'smartphone', 'iphone', 'ipad', 'android', 'tablet', 'mobile', 'browser', 'chrome', 'firefox', 'safari', 'edge', 'supported', 'preview not working'],
      tx('''The Video Cutter is built for a computer with mouse and large screen; the timeline needs space and precise dragging.
-     The technical requirement for the preview is a browser that can play video segments via Media Source Extensions (MSE) with H.264 and AAC, such as current versions of Chrome, Edge or Firefox on a computer. Without it, “This browser cannot play the preview” appears. According to the program code this is the case on the iPhone, because Safari does not provide the required interface there.
+     The technical requirement for the preview is a browser that can play video segments with H.264 and AAC piece by piece (Media Source Extensions), such as current versions of Chrome, Edge or Firefox on a computer. On the iPhone the Video Cutter uses, according to the program code, the variant of this interface available there (from iOS 17.1). If both are missing, “The preview is not available on this device. Cutting and exporting still work.” appears.
      Other differences: the “Save as” dialog when downloading only appears in Chrome and Edge; other browsers download directly. Voice recordings need microphone access in the browser.''')))
 
 add('einstellungen-sprache', 'technik', HOME, [('src/stores/settings.ts', '110-230'), ('src/stores/textDefault.ts', None), ('src/stores/timelineProjects.ts', '55-70')],
@@ -934,7 +937,7 @@ add('anleitung-zusammenfuegen', 'anleitung', HOME, [(MP, None), (CI, None), (OPS
      2. Put the videos on the timeline one after another in the desired order with “+ Timeline”. Each lands at the playhead; move it to the end of the previous clip first, or drag the clips into place afterwards (“Snap” helps).
      3. Add transitions if needed: select a clip and choose “Transition at the start” in the “Clip” panel.
      4. “Export”.
-     Videos of a different size are fitted into the project format set by the first video. “Normalise loudness” in the export evens out videos of different loudness.''')))
+     Videos of a different size are fitted into the project format set by the first video. “Normalize loudness” in the export evens out videos of different loudness.''')))
 
 add('anleitung-hochformat', 'anleitung', HOME, [('src/components/timeline/ProjectSettings.vue', None), (CI, None)],
     ('Wie mache ich aus einem Querformat-Video ein Hochformat-Video (9:16)?',
@@ -1053,14 +1056,14 @@ add('fehler-vorschau', 'fehler', HOME, [('src/preview/player.ts', '10-20'), (PP,
      ['vorschau lädt nicht', 'vorschau schwarz', 'vorschau geht nicht', 'kann die vorschau nicht abspielen', 'mse', 'ruckelt', 'hängt', 'wird gerendert', 'vorschau langsam', 'vorschau wird vorbereitet'],
      tx('''- „Vorschau wird auf dem Server gerendert …“: Der Server rechnet die Abschnitte gerade. Bei langen oder aufwendigen Timelines (viele Spuren, Bild-in-Bild, „Volle Auflösung“) dauert das länger. Schalten Sie „Volle Auflösung“ aus, damit die Vorschau schneller wird.
      - „Vorschau wird vorbereitet …“ in der Medienliste: Für frisch hochgeladene Videos entstehen erst Vorschau-Kopie und Wellenform. Kurz warten; bei „Vorschau konnte nicht vorbereitet werden“ hilft „Erneut versuchen“.
-     - „Dieser Browser kann die Vorschau nicht abspielen“: Der Browser unterstützt die nötige Wiedergabe nicht (z. B. auf dem iPhone). Nutzen Sie Chrome, Edge oder Firefox am Computer.
-     - Leere Timeline: „Lege einen Clip auf die Timeline, dann erscheint hier die Vorschau.“
+     - „Die Vorschau ist auf diesem Gerät nicht verfügbar. Schneiden und Exportieren funktionieren trotzdem.“: Der Browser unterstützt die nötige Wiedergabe nicht (z. B. ein iPhone mit iOS vor 17.1). Für die Vorschau nutzen Sie Chrome, Edge oder Firefox am Computer.
+     - Leere Timeline: „Legen Sie einen Clip auf die Timeline, dann erscheint hier die Vorschau.“
      Den Export betrifft das nicht; er läuft unabhängig von der Vorschau auf dem Server.''')),
     ('The preview does not load or stays black. What can I do?',
      ['preview not loading', 'preview black', 'preview not working', 'cannot play the preview', 'mse', 'stutters', 'hangs', 'rendering', 'preview slow', 'preparing preview'],
      tx('''- “Rendering the preview on the server …”: the server is rendering the segments. Long or complex timelines (many tracks, picture-in-picture, “Full resolution”) take longer. Switch off “Full resolution” to make the preview faster.
      - “Preparing preview …” in the media list: for freshly uploaded videos the preview copy and waveform are created first. Wait a moment; if “The preview could not be prepared” appears, “Try again” helps.
-     - “This browser cannot play the preview”: the browser does not support the required playback (for example on the iPhone). Use Chrome, Edge or Firefox on a computer.
+     - “The preview is not available on this device. Cutting and exporting still work.”: the browser does not support the required playback (for example an iPhone with iOS before 17.1). For the preview use Chrome, Edge or Firefox on a computer.
      - Empty timeline: “Put a clip on the timeline and the preview appears here.”
      The export is not affected; it runs on the server independently of the preview.''')))
 
@@ -1104,20 +1107,22 @@ add('fehler-mikrofon', 'fehler', HOME, [('src/components/timeline/VoiceRecorder.
 
 add('fehler-ki', 'fehler', HOME, [(AIR, None), (AI, None), ('src/i18n.ts', '491-575')],
     ('Eine KI-Funktion meldet einen Fehler oder findet nichts. Was hilft?',
-     ['ki fehler', 'ki geht nicht', 'keine sprache gefunden', 'keine untertitel', 'ki-anfrage fehlgeschlagen', 'nicht eingerichtet', 'keine vorschläge', 'falsche sprache', 'dauert lange'],
+     ['ki fehler', 'ki geht nicht', 'keine sprache gefunden', 'keine untertitel', 'ki-anfrage fehlgeschlagen', 'nicht eingerichtet', 'keine vorschläge', 'falsche sprache', 'dauert lange', 'tageslimit', 'limit erreicht'],
      tx('''- „Dafür in der Timeline genau einen Clip mit Ton anklicken …“: Markieren Sie genau ein Video oder einen Ton-Clip, nicht zusammen mit Texten oder Bildern.
      - „Keine Sprache gefunden“: Im Ton dieses Clips ist keine Sprache. Liegt sie auf einer anderen Spur (Sprachaufnahme, KI-Sprecher), markieren Sie dort den Ton-Clip.
      - Falsche Sprache erkannt: unter „Sprache im Video“ die Sprache fest wählen und „Neu erkennen“.
      - „Keine Schnittvorschläge – das Video ist schon gut geschnitten.“ bzw. „Keine passenden Stellen gefunden.“: Es gibt nichts Passendes; ggf. „Pausen ab“ verkleinern oder „Stille finden“ nutzen.
      - Meldung, dass eine Funktion auf dem Server nicht eingerichtet ist, oder „Die KI-Anfrage ist fehlgeschlagen.“: Die Funktion steht gerade nicht zur Verfügung; später erneut versuchen. Bitte melden Sie das über das Kontaktformular.
+     - „Das Tageslimit für KI-Funktionen ist erreicht. Bitte morgen erneut versuchen.“: Für KI-Texte, -Bilder, -Videos und -Stimmen gilt eine Tagesgrenze je Browser und für alle Besucher zusammen. Die Spracherkennung zählt nicht dazu.
      Die Spracherkennung dauert je nach Länge einige Minuten, KI-Videos meist 1 bis 3 Minuten.''')),
     ('An AI feature shows an error or finds nothing. What helps?',
-     ['ai error', 'ai not working', 'no speech found', 'no subtitles', 'ai request failed', 'not set up', 'no suggestions', 'wrong language', 'takes long'],
+     ['ai error', 'ai not working', 'no speech found', 'no subtitles', 'ai request failed', 'not set up', 'no suggestions', 'wrong language', 'takes long', 'daily limit', 'limit reached'],
      tx('''- A message to click exactly one clip with sound: select exactly one video or audio clip, not together with texts or images.
      - “No speech found”: there is no speech in this clip’s sound. If it is on another track (voice recording, AI voice-over), select the audio clip there.
      - Wrong language detected: choose the language explicitly under “Language in the video” and recognise again.
      - A message that there are no cut suggestions or no suitable moments: there is nothing that fits; reduce “Pauses from” if needed or use “Find silence”.
      - A message that a feature is not set up on the server, or that the AI request failed: the feature is currently unavailable; try again later. Please report it via the contact form.
+     - “The daily limit for AI features is reached. Please try again tomorrow.”: AI texts, images, videos and voices have a daily limit per browser and for all visitors together. Speech recognition does not count towards it.
      Speech recognition takes a few minutes depending on the length, AI videos usually 1 to 3 minutes.''')))
 
 add('fehler-projekt', 'fehler', HOME, [(PD, None), ('src/stores/timelineProjects.ts', None), ('src/timeline/convertClassic.ts', None)],
@@ -1125,7 +1130,7 @@ add('fehler-projekt', 'fehler', HOME, [(PD, None), ('src/stores/timelineProjects
      ['projekt fehler', 'projekt öffnen fehler', 'dateien fehlten', 'automatisches speichern fehlgeschlagen', 'nicht übernommen', 'projekt lässt sich nicht öffnen', 'leeres projekt', 'zu viele dateien'],
      tx('''- „Projekt geöffnet, aber … Datei(en) fehlten“ bzw. fehlende Dateien beim Öffnen: Diese Teile wurden ausgelassen. Das automatische Speichern pausiert, bis Sie selbst „Speichern“ klicken, damit der Verlust nicht festgeschrieben wird.
      - „Automatisches Speichern fehlgeschlagen“ (rotes ●): Verbindung prüfen und im Projekt-Dialog von Hand speichern.
-     - „Lade zuerst ein Video hoch – ein leeres Projekt wird nicht gespeichert.“
+     - „Laden Sie zuerst ein Video hoch – ein leeres Projekt wird nicht gespeichert.“
      - „Zu viele Dateien: Ein Projekt fasst höchstens 50 Videos und 200 Bilder.“
      - „Nicht übernommen: …“ bei Projekten des bisherigen Editors: Diese Teile (z. B. Hintergrundmusik, Ton-Blende, Zuschnitt) ließen sich nicht umwandeln; setzen Sie sie im neuen Editor neu.
      - „Dieses Projekt lässt sich im neuen Editor nicht öffnen.“: Das Projekt ist beschädigt oder unvollständig.''')),
@@ -1137,6 +1142,29 @@ add('fehler-projekt', 'fehler', HOME, [(PD, None), ('src/stores/timelineProjects
      - “Too many files: a project holds at most 50 videos and 200 images.”
      - “Not carried over: …” for projects from the classic editor: these parts (e.g. background music, audio fade, crop) could not be converted; set them again in the new editor.
      - “This project cannot be opened in the new editor.”: the project is damaged or incomplete.''')))
+
+add('eigener-bereich', 'fehler', HOME, [('server/src/lib/owner.ts', None, C2), ('server/src/routes/projects.ts', None, C2), ('server/src/routes/shares.ts', None, C2), ('server/src/routes/audioLibrary.ts', None, C2), ('src/i18n.ts', '1510-1520', C2)],
+    ('Meine Projekte, geteilten Videos oder MP3s sind im Video-Cutter nicht mehr in der Liste. Warum?',
+     ['projekte weg', 'projekte verschwunden', 'projekt fehlt', 'liste leer', 'anderer browser', 'anderes gerät', 'anderer computer', 'cookies gelöscht', 'privates fenster', 'inkognito', 'projekte auf anderem gerät', 'sieht jemand meine projekte'],
+     tx('''Projekte, die Liste „Geteilte Videos“, der Ton-Ordner und die KI-Galerie gehören zu dem Browser, in dem sie angelegt wurden. Der Video-Cutter erkennt den Browser an einer zufälligen Kennung, die als Cookie abgelegt ist; ein Konto gibt es nicht.
+     Die Listen sind deshalb leer,
+     - wenn Sie einen anderen Browser oder ein anderes Gerät nutzen,
+     - wenn Sie die Website-Daten (Cookies) gelöscht haben,
+     - in einem privaten Fenster (Inkognito).
+     Öffnen Sie den Video-Cutter wieder in dem Browser, in dem Sie gearbeitet haben. Wurden die Cookies gelöscht, lassen sich die Einträge nicht mehr zuordnen.
+     Andere Besucher sehen Ihre Projekte, MP3s und die Liste Ihrer geteilten Videos nicht. Einen Link zum Teilen kann dagegen jeder öffnen, der ihn kennt.
+     Um ein fertiges Video auf ein anderes Gerät zu bringen, exportieren Sie es und laden es herunter oder nutzen „Link zum Teilen“.''')),
+    ('My projects, shared videos or MP3s are no longer in the list in the Video Cutter. Why?',
+     ['projects gone', 'projects disappeared', 'project missing', 'list empty', 'other browser', 'other device', 'another computer', 'cookies deleted', 'private window', 'incognito', 'projects on another device', 'can others see my projects'],
+     tx('''Projects, the “Shared videos” list, the audio folder and the AI gallery belong to the browser in which they were created. The Video Cutter recognises the browser by a random identifier stored as a cookie; there is no account.
+     The lists are therefore empty
+     - when you use another browser or another device,
+     - when you have deleted the website data (cookies),
+     - in a private (incognito) window.
+     Open the Video Cutter again in the browser you worked in. If the cookies were deleted, the entries can no longer be assigned.
+     Other visitors do not see your projects, MP3s or the list of your shared videos. A share link, however, can be opened by anyone who knows it.
+     To bring a finished video to another device, export and download it or use “Share link”.''')))
+
 
 
 def build(items):

@@ -1559,7 +1559,7 @@
         "mute"
       ],
       "public_url": "https://kodinitools.com/video-cutter/?lang=en",
-      "content": "Select a video or audio clip. The “Clip” panel offers:\n- Volume: 0 to 200 % (100 % = unchanged).\n- Audio fade: “Fade in” at the start and “Fade out” at the end of the clip, up to 10 seconds each. When splitting, the fade-in stays on the first part and the fade-out on the last.\n- Volume curve: “Point at playhead” sets a point with its own volume (up to 32 points). In between, the volume changes evenly. You can drag the points on the clip with the mouse, a double-click removes a point, “Remove curve” removes all. The curve works on top of the “Volume” slider.\nYou mute a whole track in its track header. “Normalise loudness” in the export dialog evens out the loudness of the finished film.",
+      "content": "Select a video or audio clip. The “Clip” panel offers:\n- Volume: 0 to 200 % (100 % = unchanged).\n- Audio fade: “Fade in” at the start and “Fade out” at the end of the clip, up to 10 seconds each. When splitting, the fade-in stays on the first part and the fade-out on the last.\n- Volume curve: “Point at playhead” sets a point with its own volume (up to 32 points). In between, the volume changes evenly. You can drag the points on the clip with the mouse, a double-click removes a point, “Remove curve” removes all. The curve works on top of the “Volume” slider.\nYou mute a whole track in its track header. “Normalize loudness” in the export dialog evens out the loudness of the finished film.",
       "facts": [],
       "provenance": [
         {
@@ -2898,7 +2898,7 @@
         "tonspur herunterladen"
       ],
       "public_url": "https://kodinitools.com/video-cutter/",
-      "content": "Mit dem Ton-Ordner speichern Sie einzelne Ton-Clips als MP3:\n1. Ton-Clip auf der Timeline markieren.\n2. Im Feld „Clip“ auf „💾 Als MP3 im Ton-Ordner speichern“ klicken. Gespeichert wird genau dieser Clip mit Bereich, Tempo, Lautstärke, Kurve und Blende.\nIm Bereich „Ton-Ordner (MP3)“ der Seitenleiste können Sie die MP3s abspielen, herunterladen, mit „+ Timeline“ wieder einfügen oder mit „Vom Server löschen“ (zweiter Klick bestätigt) entfernen. Die Anzeige „… von … belegt“ zeigt den Platz.\nDie MP3s bleiben dauerhaft auf dem Server, auch nach Neuladen der Seite, bis sie gelöscht werden.",
+      "content": "Mit dem Ton-Ordner speichern Sie einzelne Ton-Clips als MP3:\n1. Ton-Clip auf der Timeline markieren.\n2. Im Feld „Clip“ auf „💾 Als MP3 im Ton-Ordner speichern“ klicken. Gespeichert wird genau dieser Clip mit Bereich, Tempo, Lautstärke, Kurve und Blende.\nIm Bereich „Ton-Ordner (MP3)“ der Seitenleiste können Sie die MP3s abspielen, herunterladen, mit „+ Timeline“ wieder einfügen oder mit „Vom Server löschen“ (zweiter Klick bestätigt) entfernen. Die Anzeige „… von … belegt“ zeigt den Platz.\nDie MP3s bleiben dauerhaft auf dem Server, auch nach Neuladen der Seite, bis sie gelöscht werden. Der Ton-Ordner gehört zu diesem Browser; in einem anderen Browser oder auf einem anderen Gerät ist er leer.",
       "facts": [],
       "provenance": [
         {
@@ -2943,7 +2943,7 @@
         "download audio track"
       ],
       "public_url": "https://kodinitools.com/video-cutter/?lang=en",
-      "content": "The audio folder saves single audio clips as MP3:\n1. Select an audio clip on the timeline.\n2. In the “Clip” panel click “💾 Save as MP3 in the audio folder”. Exactly this clip is saved, with range, speed, volume, curve and fade.\nIn the “Audio folder (MP3)” section of the sidebar you can play the MP3s, download them, insert them again with “+ Timeline” or remove them with “Delete from server” (a second click confirms). The “… of … used” display shows the space.\nThe MP3s stay on the server permanently, also after reloading the page, until they are deleted.",
+      "content": "The audio folder saves single audio clips as MP3:\n1. Select an audio clip on the timeline.\n2. In the “Clip” panel click “💾 Save as MP3 in the audio folder”. Exactly this clip is saved, with range, speed, volume, curve and fade.\nIn the “Audio folder (MP3)” section of the sidebar you can play the MP3s, download them, insert them again with “+ Timeline” or remove them with “Delete from server” (a second click confirms). The “… of … used” display shows the space.\nThe MP3s stay on the server permanently, also after reloading the page, until they are deleted. The audio folder belongs to this browser; in another browser or on another device it is empty.",
       "facts": [],
       "provenance": [
         {
@@ -3306,7 +3306,7 @@
         "save mp4"
       ],
       "public_url": "https://kodinitools.com/video-cutter/?lang=en",
-      "content": "Click “Export” at the top right. The “Export video” dialog shows size, frame rate, length and the format “MP4 (H.264 + AAC)”.\n1. Enter the “File name” (default “projekt”).\n2. Choose the “Quality”: “High” (best picture, largest file), “Standard” (default) or “Small”; if needed “Lossless (no re-encoding)”.\n3. Optionally “Normalise loudness” (−16 LUFS).\n4. “Start export”: the server renders the video (“… %”); “Cancel export” stops it.\n5. “Download”. In Chrome and Edge a “Save as” dialog opens, other browsers download directly.\nImportant: after the download the server deletes the file. For a share link, choose “🔗 Share link” before downloading. The dialog also shows the quality check and how many markers go into the file as chapters.",
+      "content": "Click “Export” at the top right. The “Export video” dialog shows size, frame rate, length and the format “MP4 (H.264 + AAC)”.\n1. Enter the “File name” (default “projekt”).\n2. Choose the “Quality”: “High” (best picture, largest file), “Standard” (default) or “Small”; if needed “Lossless (no re-encoding)”.\n3. Optionally “Normalize loudness” (−16 LUFS).\n4. “Start export”: the server renders the video (“… %”); “Cancel export” stops it.\n5. “Download”. In Chrome and Edge a “Save as” dialog opens, other browsers download directly.\nImportant: after the download the server deletes the file. For a share link, choose “🔗 Share link” before downloading. The dialog also shows the quality check and how many markers go into the file as chapters.",
       "facts": [],
       "provenance": [
         {
@@ -3497,7 +3497,7 @@
         "flash frame"
       ],
       "public_url": "https://kodinitools.com/video-cutter/?lang=en",
-      "content": "In the export dialog the quality check examines the timeline before rendering and lists warnings and notices. The server measures the sound for this.\nIt checks, among other things: overall sound too quiet or too loud (usual is −16 to −14 LUFS), clipping peaks, no audible sound, silence, clearly quieter passages, sound starting or stopping abruptly, texts beyond the picture edge or outside the safe area (5 % margin), texts shown too briefly to read, spots without a picture, very short clips (flash frames) and jumps within the same video.\n“Show” closes the dialog and jumps to the spot. “Normalise loudness” helps against sound that is too quiet or too loud. The check is only advice; you can still export.",
+      "content": "In the export dialog the quality check examines the timeline before rendering and lists warnings and notices. The server measures the sound for this.\nIt checks, among other things: overall sound too quiet or too loud (usual is −16 to −14 LUFS), clipping peaks, no audible sound, silence, clearly quieter passages, sound starting or stopping abruptly, texts beyond the picture edge or outside the safe area (5 % margin), texts shown too briefly to read, spots without a picture, very short clips (flash frames) and jumps within the same video.\n“Show” closes the dialog and jumps to the spot. “Normalize loudness” helps against sound that is too quiet or too loud. The check is only advice; you can still export.",
       "facts": [],
       "provenance": [
         {
@@ -3543,7 +3543,7 @@
         "öffentlicher link"
       ],
       "public_url": "https://kodinitools.com/video-cutter/",
-      "content": "Nach dem Export klicken Sie im Dialog auf „🔗 Link zum Teilen“, und zwar vor dem Herunterladen. Das Video bleibt dann dauerhaft auf dem Server, und Sie erhalten einen geheimen Link, der gleich in die Zwischenablage kopiert wird („Link kopieren“). Herunterladen geht danach weiterhin.\nJeder mit diesem Link kann das Video ohne Anmeldung ansehen und herunterladen. Suchmaschinen sollen ihn nicht aufnehmen.\nUnter „Geteilte Videos“ in der Seitenleiste sehen Sie die geteilten Videos. „Löschen“ entfernt ein Video vom Server, der Link wird sofort ungültig.\nHaben Sie schon heruntergeladen, liegt das Video nicht mehr auf dem Server: dann neu exportieren und zuerst „Link zum Teilen“ wählen.",
+      "content": "Nach dem Export klicken Sie im Dialog auf „🔗 Link zum Teilen“, und zwar vor dem Herunterladen. Das Video bleibt dann dauerhaft auf dem Server, und Sie erhalten einen geheimen Link, der gleich in die Zwischenablage kopiert wird („Link kopieren“). Herunterladen geht danach weiterhin.\nJeder mit diesem Link kann das Video ohne Anmeldung ansehen und herunterladen. Suchmaschinen sollen ihn nicht aufnehmen.\nUnter „Geteilte Videos“ in der Seitenleiste sehen Sie die geteilten Videos. „Löschen“ entfernt ein Video vom Server, der Link wird sofort ungültig. Die Liste zeigt nur die Videos, die in diesem Browser geteilt wurden; die Links selbst funktionieren überall.\nHaben Sie schon heruntergeladen, liegt das Video nicht mehr auf dem Server: dann neu exportieren und zuerst „Link zum Teilen“ wählen.",
       "facts": [],
       "provenance": [
         {
@@ -3595,7 +3595,7 @@
         "public link"
       ],
       "public_url": "https://kodinitools.com/video-cutter/?lang=en",
-      "content": "After exporting, click “🔗 Share link” in the dialog, before downloading. The video then stays on the server permanently and you get an unguessable link that is copied to the clipboard right away (“Copy link”). Downloading still works afterwards.\nAnyone with this link can watch and download the video without signing in. Search engines are asked not to index it.\nUnder “Shared videos” in the sidebar you see the shared videos. “Delete” removes a video from the server and the link stops working immediately.\nIf you have already downloaded it, the video is no longer on the server: export again and choose “Share link” first.",
+      "content": "After exporting, click “🔗 Share link” in the dialog, before downloading. The video then stays on the server permanently and you get an unguessable link that is copied to the clipboard right away (“Copy link”). Downloading still works afterwards.\nAnyone with this link can watch and download the video without signing in. Search engines are asked not to index it.\nUnder “Shared videos” in the sidebar you see the shared videos. “Delete” removes a video from the server and the link stops working immediately. The list only shows the videos shared in this browser; the links themselves work everywhere.\nIf you have already downloaded it, the video is no longer on the server: export again and choose “Share link” first.",
       "facts": [],
       "provenance": [
         {
@@ -3651,7 +3651,7 @@
         "bearbeitung sichern"
       ],
       "public_url": "https://kodinitools.com/video-cutter/",
-      "content": "Klicken Sie oben im Editor auf „Projekt“. Im Dialog geben Sie einen Namen ein und speichern; gespeichert werden Videos (als eigene Kopie), Spuren, Clips, Texte, Formen, eigene Bilder und das Projektformat. Unter „Gespeicherte Projekte“ können Sie ein Projekt öffnen, umbenennen oder löschen; „Neues Projekt“ beginnt leer.\n„Automatisch speichern“: Ein geöffnetes, schon einmal gespeichertes Projekt speichert sich wenige Sekunden nach jeder Änderung selbst. Ein ● am Knopf zeigt ungespeicherte Änderungen. Ein neues Projekt müssen Sie zuerst einmal unter einem Namen speichern.\nOhne Speichern geht die Bearbeitung beim Neuladen oder Schließen der Seite verloren; der Browser fragt vorher nach. Nach dem Öffnen beginnt der Rückgängig-Verlauf neu. Ein Projekt fasst höchstens 50 Videos und 200 Bilder.",
+      "content": "Klicken Sie oben im Editor auf „Projekt“. Im Dialog geben Sie einen Namen ein und speichern; gespeichert werden Videos (als eigene Kopie), Spuren, Clips, Texte, Formen, eigene Bilder und das Projektformat. Unter „Gespeicherte Projekte“ können Sie ein Projekt öffnen, umbenennen oder löschen; „Neues Projekt“ beginnt leer.\n„Automatisch speichern“: Ein geöffnetes, schon einmal gespeichertes Projekt speichert sich wenige Sekunden nach jeder Änderung selbst. Ein ● am Knopf zeigt ungespeicherte Änderungen. Ein neues Projekt müssen Sie zuerst einmal unter einem Namen speichern.\nOhne Speichern geht die Bearbeitung beim Neuladen oder Schließen der Seite verloren; der Browser fragt vorher nach. Nach dem Öffnen beginnt der Rückgängig-Verlauf neu. Ein Projekt fasst höchstens 50 Videos und 200 Bilder.\nProjekte gehören zu dem Browser, in dem sie angelegt wurden: In einem anderen Browser, auf einem anderen Gerät oder nach dem Löschen der Website-Daten (Cookies) erscheinen sie nicht mehr in der Liste.",
       "facts": [],
       "provenance": [
         {
@@ -3706,7 +3706,7 @@
         "keep my work"
       ],
       "public_url": "https://kodinitools.com/video-cutter/?lang=en",
-      "content": "Click “Project” at the top of the editor. In the dialog you enter a name and save; videos (as their own copy), tracks, clips, texts, shapes, your own images and the project format are saved. Under “Saved projects” you can open, rename or delete a project; “New project” starts empty.\n“Save automatically”: an opened project that has been saved once saves itself a few seconds after each change. A ● on the button shows unsaved changes. A new project must first be saved once under a name.\nWithout saving, your work is lost when reloading or closing the page; the browser asks first. After opening, the undo history starts again. A project holds at most 50 videos and 200 images.",
+      "content": "Click “Project” at the top of the editor. In the dialog you enter a name and save; videos (as their own copy), tracks, clips, texts, shapes, your own images and the project format are saved. Under “Saved projects” you can open, rename or delete a project; “New project” starts empty.\n“Save automatically”: an opened project that has been saved once saves itself a few seconds after each change. A ● on the button shows unsaved changes. A new project must first be saved once under a name.\nWithout saving, your work is lost when reloading or closing the page; the browser asks first. After opening, the undo history starts again. A project holds at most 50 videos and 200 images.\nProjects belong to the browser in which they were created: in another browser, on another device or after deleting the website data (cookies) they no longer appear in the list.",
       "facts": [],
       "provenance": [
         {
@@ -4486,7 +4486,7 @@
         "hintergrund erzeugen"
       ],
       "public_url": "https://kodinitools.com/video-cutter/",
-      "content": "In der Medienliste „+ Bild-Clip / KI-Bild / KI-Video“ öffnen und „✨ Bild oder Video mit KI erzeugen …“ klicken.\nBild: „Idee / Stichworte“ und „Stil“ angeben (z. B. Foto, Illustration, Minimal, Farbverlauf, Kino-Look, 3D), „Varianten“ (1 bis 4) wählen. „✍ Prompt von Claude schreiben lassen“ formuliert den Prompt, auf Wunsch mit Standbild und Transkript der Nachbarclips. „🎨 Bilder erzeugen“ erstellt die Varianten; eine davon wird zum Hintergrundbild des Bild-Clips, ⬇ speichert sie als Datei. Texte nicht ins Bild malen lassen, sondern danach mit „+ Text“ einblenden.\nVideo: unter „Was soll erzeugt werden?“ „🎬 Video“ und die „Länge“ (4, 6, 8, 10 oder 15 Sekunden) wählen und „🎬 Video erzeugen und einfügen“. Das dauert meist 1 bis 3 Minuten; der Clip mit Ton kommt in die Medienliste.\nAlle erzeugten Bilder und Videos landen in der „Galerie“, wo man sie wiederverwenden, herunterladen oder löschen kann.",
+      "content": "In der Medienliste „+ Bild-Clip / KI-Bild / KI-Video“ öffnen und „✨ Bild oder Video mit KI erzeugen …“ klicken.\nBild: „Idee / Stichworte“ und „Stil“ angeben (z. B. Foto, Illustration, Minimal, Farbverlauf, Kino-Look, 3D), „Varianten“ (1 bis 4) wählen. „✍ Prompt von Claude schreiben lassen“ formuliert den Prompt, auf Wunsch mit Standbild und Transkript der Nachbarclips. „🎨 Bilder erzeugen“ erstellt die Varianten; eine davon wird zum Hintergrundbild des Bild-Clips, ⬇ speichert sie als Datei. Texte nicht ins Bild malen lassen, sondern danach mit „+ Text“ einblenden.\nVideo: unter „Was soll erzeugt werden?“ „🎬 Video“ und die „Länge“ (4, 6, 8, 10 oder 15 Sekunden) wählen und „🎬 Video erzeugen und einfügen“. Das dauert meist 1 bis 3 Minuten; der Clip mit Ton kommt in die Medienliste.\nAlle erzeugten Bilder und Videos landen in der „Galerie“, wo man sie wiederverwenden, herunterladen oder löschen kann. Die Galerie zeigt nur, was in diesem Browser erzeugt wurde.",
       "facts": [],
       "provenance": [
         {
@@ -4542,7 +4542,7 @@
         "ai video length"
       ],
       "public_url": "https://kodinitools.com/video-cutter/?lang=en",
-      "content": "In the media list open “+ Image clip / AI image / AI video” and click “✨ Generate image or video with AI …”.\nImage: enter “Idea / keywords” and the “Style” (e.g. photo, illustration, minimal, gradient, cinematic, 3D) and choose “Variants” (1 to 4). “✍ Let Claude write the prompt” writes the prompt, optionally with still frame and transcript of the neighbouring clips. “🎨 Generate images” creates the variants; one becomes the background image of the image clip, ⬇ saves it as a file. Do not have text painted into the image; add it afterwards with “+ Text”.\nVideo: under “What should be generated?” choose “🎬 Video” and the “Length” (4, 6, 8, 10 or 15 seconds), then “🎬 Generate video and insert”. This usually takes 1 to 3 minutes; the clip with sound goes into the media list.\nAll generated images and videos land in the “Gallery”, where they can be reused, downloaded or deleted.",
+      "content": "In the media list open “+ Image clip / AI image / AI video” and click “✨ Generate image or video with AI …”.\nImage: enter “Idea / keywords” and the “Style” (e.g. photo, illustration, minimal, gradient, cinematic, 3D) and choose “Variants” (1 to 4). “✍ Let Claude write the prompt” writes the prompt, optionally with still frame and transcript of the neighbouring clips. “🎨 Generate images” creates the variants; one becomes the background image of the image clip, ⬇ saves it as a file. Do not have text painted into the image; add it afterwards with “+ Text”.\nVideo: under “What should be generated?” choose “🎬 Video” and the “Length” (4, 6, 8, 10 or 15 seconds), then “🎬 Generate video and insert”. This usually takes 1 to 3 minutes; the clip with sound goes into the media list.\nAll generated images and videos land in the “Gallery”, where they can be reused, downloaded or deleted. The gallery only shows what was generated in this browser.",
       "facts": [],
       "provenance": [
         {
@@ -4798,7 +4798,7 @@
         "dauerhaft"
       ],
       "public_url": "https://kodinitools.com/video-cutter/",
-      "content": "Laut Programmcode gelten diese Fristen:\n- Hochgeladene Medien (Videos, Ton, Bilder, Bild-Clips, KI-Videos in der Medienliste): werden gelöscht, wenn sie etwa 2 Stunden nicht benutzt wurden, oder sofort mit „Entfernen“. Dabei verschwinden auch Vorschau-Kopie, Wellenform und Filmstreifen.\n- Exportierte Datei: wird beim Herunterladen gelöscht, sonst nach etwa 30 Minuten.\n- Projekte (mit eigenen Videokopien), Galerie der KI-Bilder und -Videos, Ton-Ordner (MP3) und geteilte Videos: bleiben dauerhaft, bis sie gelöscht werden.\nWer an einem Video länger arbeiten will, speichert es deshalb als Projekt. Die Fristen sind auf dem Server einstellbar; die Werte oben beschreiben den Stand des Programmcodes.",
+      "content": "Laut Programmcode gelten diese Fristen:\n- Hochgeladene Medien (Videos, Ton, Bilder, Bild-Clips, KI-Videos in der Medienliste): werden gelöscht, wenn sie etwa 2 Stunden nicht benutzt wurden, oder sofort mit „Entfernen“. Dabei verschwinden auch Vorschau-Kopie, Wellenform und Filmstreifen.\n- Exportierte Datei: wird beim Herunterladen gelöscht, sonst nach etwa 30 Minuten.\n- Projekte (mit eigenen Videokopien), Galerie der KI-Bilder und -Videos, Ton-Ordner (MP3) und geteilte Videos: bleiben dauerhaft, bis sie gelöscht werden. Sie sind nur in dem Browser sichtbar, in dem sie angelegt wurden.\nWer an einem Video länger arbeiten will, speichert es deshalb als Projekt. Die Fristen sind auf dem Server einstellbar; die Werte oben beschreiben den Stand des Programmcodes.",
       "facts": [],
       "provenance": [
         {
@@ -4846,7 +4846,7 @@
         "permanently"
       ],
       "public_url": "https://kodinitools.com/video-cutter/?lang=en",
-      "content": "According to the program code, these periods apply:\n- Uploaded media (videos, audio, images, image clips, AI videos in the media list): deleted when not used for about 2 hours, or immediately with “Remove”. Preview copy, waveform and filmstrip go with them.\n- Exported file: deleted on download, otherwise after about 30 minutes.\n- Projects (with their own video copies), the gallery of AI images and videos, the audio folder and shared videos: stay until they are deleted.\nSo if you want to work on a video for longer, save it as a project. The periods can be configured on the server; the values above describe the state of the program code.",
+      "content": "According to the program code, these periods apply:\n- Uploaded media (videos, audio, images, image clips, AI videos in the media list): deleted when not used for about 2 hours, or immediately with “Remove”. Preview copy, waveform and filmstrip go with them.\n- Exported file: deleted on download, otherwise after about 30 minutes.\n- Projects (with their own video copies), the gallery of AI images and videos, the audio folder and shared videos: stay until they are deleted. They are only visible in the browser in which they were created.\nSo if you want to work on a video for longer, save it as a project. The periods can be configured on the server; the values above describe the state of the program code.",
       "facts": [],
       "provenance": [
         {
@@ -5241,7 +5241,7 @@
         "vorschau geht nicht"
       ],
       "public_url": "https://kodinitools.com/video-cutter/",
-      "content": "Der Video-Cutter ist für den Computer mit Maus und großem Bildschirm gebaut; die Timeline braucht Platz und genaues Ziehen.\nTechnische Voraussetzung für die Vorschau ist ein Browser, der Videoabschnitte über Media Source Extensions (MSE) mit H.264 und AAC abspielen kann, etwa aktuelle Versionen von Chrome, Edge oder Firefox am Computer. Fehlt das, erscheint „Dieser Browser kann die Vorschau nicht abspielen“. Auf dem iPhone ist das laut Programmcode der Fall, weil Safari dort die nötige Schnittstelle nicht bereitstellt.\nWeitere Unterschiede: Der „Speichern unter“-Dialog beim Herunterladen erscheint nur in Chrome und Edge; andere Browser laden direkt herunter. Sprachaufnahmen brauchen Mikrofon-Zugriff im Browser.",
+      "content": "Der Video-Cutter ist für den Computer mit Maus und großem Bildschirm gebaut; die Timeline braucht Platz und genaues Ziehen.\nTechnische Voraussetzung für die Vorschau ist ein Browser, der Videoabschnitte mit H.264 und AAC stückweise abspielen kann (Media Source Extensions), etwa aktuelle Versionen von Chrome, Edge oder Firefox am Computer. Auf dem iPhone nutzt der Video-Cutter laut Programmcode die dort vorhandene Variante dieser Schnittstelle (ab iOS 17.1). Fehlt beides, erscheint „Die Vorschau ist auf diesem Gerät nicht verfügbar. Schneiden und Exportieren funktionieren trotzdem.“\nWeitere Unterschiede: Der „Speichern unter“-Dialog beim Herunterladen erscheint nur in Chrome und Edge; andere Browser laden direkt herunter. Sprachaufnahmen brauchen Mikrofon-Zugriff im Browser.",
       "facts": [],
       "provenance": [
         {
@@ -5297,7 +5297,7 @@
         "preview not working"
       ],
       "public_url": "https://kodinitools.com/video-cutter/?lang=en",
-      "content": "The Video Cutter is built for a computer with mouse and large screen; the timeline needs space and precise dragging.\nThe technical requirement for the preview is a browser that can play video segments via Media Source Extensions (MSE) with H.264 and AAC, such as current versions of Chrome, Edge or Firefox on a computer. Without it, “This browser cannot play the preview” appears. According to the program code this is the case on the iPhone, because Safari does not provide the required interface there.\nOther differences: the “Save as” dialog when downloading only appears in Chrome and Edge; other browsers download directly. Voice recordings need microphone access in the browser.",
+      "content": "The Video Cutter is built for a computer with mouse and large screen; the timeline needs space and precise dragging.\nThe technical requirement for the preview is a browser that can play video segments with H.264 and AAC piece by piece (Media Source Extensions), such as current versions of Chrome, Edge or Firefox on a computer. On the iPhone the Video Cutter uses, according to the program code, the variant of this interface available there (from iOS 17.1). If both are missing, “The preview is not available on this device. Cutting and exporting still work.” appears.\nOther differences: the “Save as” dialog when downloading only appears in Chrome and Edge; other browsers download directly. Voice recordings need microphone access in the browser.",
       "facts": [],
       "provenance": [
         {
@@ -5566,7 +5566,7 @@
         "order"
       ],
       "public_url": "https://kodinitools.com/video-cutter/?lang=en",
-      "content": "1. Upload all videos in the media list.\n2. Put the videos on the timeline one after another in the desired order with “+ Timeline”. Each lands at the playhead; move it to the end of the previous clip first, or drag the clips into place afterwards (“Snap” helps).\n3. Add transitions if needed: select a clip and choose “Transition at the start” in the “Clip” panel.\n4. “Export”.\nVideos of a different size are fitted into the project format set by the first video. “Normalise loudness” in the export evens out videos of different loudness.",
+      "content": "1. Upload all videos in the media list.\n2. Put the videos on the timeline one after another in the desired order with “+ Timeline”. Each lands at the playhead; move it to the end of the previous clip first, or drag the clips into place afterwards (“Snap” helps).\n3. Add transitions if needed: select a clip and choose “Transition at the start” in the “Clip” panel.\n4. “Export”.\nVideos of a different size are fitted into the project format set by the first video. “Normalize loudness” in the export evens out videos of different loudness.",
       "facts": [],
       "provenance": [
         {
@@ -6179,7 +6179,7 @@
         "vorschau wird vorbereitet"
       ],
       "public_url": "https://kodinitools.com/video-cutter/",
-      "content": "- „Vorschau wird auf dem Server gerendert …“: Der Server rechnet die Abschnitte gerade. Bei langen oder aufwendigen Timelines (viele Spuren, Bild-in-Bild, „Volle Auflösung“) dauert das länger. Schalten Sie „Volle Auflösung“ aus, damit die Vorschau schneller wird.\n- „Vorschau wird vorbereitet …“ in der Medienliste: Für frisch hochgeladene Videos entstehen erst Vorschau-Kopie und Wellenform. Kurz warten; bei „Vorschau konnte nicht vorbereitet werden“ hilft „Erneut versuchen“.\n- „Dieser Browser kann die Vorschau nicht abspielen“: Der Browser unterstützt die nötige Wiedergabe nicht (z. B. auf dem iPhone). Nutzen Sie Chrome, Edge oder Firefox am Computer.\n- Leere Timeline: „Lege einen Clip auf die Timeline, dann erscheint hier die Vorschau.“\nDen Export betrifft das nicht; er läuft unabhängig von der Vorschau auf dem Server.",
+      "content": "- „Vorschau wird auf dem Server gerendert …“: Der Server rechnet die Abschnitte gerade. Bei langen oder aufwendigen Timelines (viele Spuren, Bild-in-Bild, „Volle Auflösung“) dauert das länger. Schalten Sie „Volle Auflösung“ aus, damit die Vorschau schneller wird.\n- „Vorschau wird vorbereitet …“ in der Medienliste: Für frisch hochgeladene Videos entstehen erst Vorschau-Kopie und Wellenform. Kurz warten; bei „Vorschau konnte nicht vorbereitet werden“ hilft „Erneut versuchen“.\n- „Die Vorschau ist auf diesem Gerät nicht verfügbar. Schneiden und Exportieren funktionieren trotzdem.“: Der Browser unterstützt die nötige Wiedergabe nicht (z. B. ein iPhone mit iOS vor 17.1). Für die Vorschau nutzen Sie Chrome, Edge oder Firefox am Computer.\n- Leere Timeline: „Legen Sie einen Clip auf die Timeline, dann erscheint hier die Vorschau.“\nDen Export betrifft das nicht; er läuft unabhängig von der Vorschau auf dem Server.",
       "facts": [],
       "provenance": [
         {
@@ -6221,7 +6221,7 @@
         "preparing preview"
       ],
       "public_url": "https://kodinitools.com/video-cutter/?lang=en",
-      "content": "- “Rendering the preview on the server …”: the server is rendering the segments. Long or complex timelines (many tracks, picture-in-picture, “Full resolution”) take longer. Switch off “Full resolution” to make the preview faster.\n- “Preparing preview …” in the media list: for freshly uploaded videos the preview copy and waveform are created first. Wait a moment; if “The preview could not be prepared” appears, “Try again” helps.\n- “This browser cannot play the preview”: the browser does not support the required playback (for example on the iPhone). Use Chrome, Edge or Firefox on a computer.\n- Empty timeline: “Put a clip on the timeline and the preview appears here.”\nThe export is not affected; it runs on the server independently of the preview.",
+      "content": "- “Rendering the preview on the server …”: the server is rendering the segments. Long or complex timelines (many tracks, picture-in-picture, “Full resolution”) take longer. Switch off “Full resolution” to make the preview faster.\n- “Preparing preview …” in the media list: for freshly uploaded videos the preview copy and waveform are created first. Wait a moment; if “The preview could not be prepared” appears, “Try again” helps.\n- “The preview is not available on this device. Cutting and exporting still work.”: the browser does not support the required playback (for example an iPhone with iOS before 17.1). For the preview use Chrome, Edge or Firefox on a computer.\n- Empty timeline: “Put a clip on the timeline and the preview appears here.”\nThe export is not affected; it runs on the server independently of the preview.",
       "facts": [],
       "provenance": [
         {
@@ -6427,10 +6427,12 @@
         "nicht eingerichtet",
         "keine vorschläge",
         "falsche sprache",
-        "dauert lange"
+        "dauert lange",
+        "tageslimit",
+        "limit erreicht"
       ],
       "public_url": "https://kodinitools.com/video-cutter/",
-      "content": "- „Dafür in der Timeline genau einen Clip mit Ton anklicken …“: Markieren Sie genau ein Video oder einen Ton-Clip, nicht zusammen mit Texten oder Bildern.\n- „Keine Sprache gefunden“: Im Ton dieses Clips ist keine Sprache. Liegt sie auf einer anderen Spur (Sprachaufnahme, KI-Sprecher), markieren Sie dort den Ton-Clip.\n- Falsche Sprache erkannt: unter „Sprache im Video“ die Sprache fest wählen und „Neu erkennen“.\n- „Keine Schnittvorschläge – das Video ist schon gut geschnitten.“ bzw. „Keine passenden Stellen gefunden.“: Es gibt nichts Passendes; ggf. „Pausen ab“ verkleinern oder „Stille finden“ nutzen.\n- Meldung, dass eine Funktion auf dem Server nicht eingerichtet ist, oder „Die KI-Anfrage ist fehlgeschlagen.“: Die Funktion steht gerade nicht zur Verfügung; später erneut versuchen. Bitte melden Sie das über das Kontaktformular.\nDie Spracherkennung dauert je nach Länge einige Minuten, KI-Videos meist 1 bis 3 Minuten.",
+      "content": "- „Dafür in der Timeline genau einen Clip mit Ton anklicken …“: Markieren Sie genau ein Video oder einen Ton-Clip, nicht zusammen mit Texten oder Bildern.\n- „Keine Sprache gefunden“: Im Ton dieses Clips ist keine Sprache. Liegt sie auf einer anderen Spur (Sprachaufnahme, KI-Sprecher), markieren Sie dort den Ton-Clip.\n- Falsche Sprache erkannt: unter „Sprache im Video“ die Sprache fest wählen und „Neu erkennen“.\n- „Keine Schnittvorschläge – das Video ist schon gut geschnitten.“ bzw. „Keine passenden Stellen gefunden.“: Es gibt nichts Passendes; ggf. „Pausen ab“ verkleinern oder „Stille finden“ nutzen.\n- Meldung, dass eine Funktion auf dem Server nicht eingerichtet ist, oder „Die KI-Anfrage ist fehlgeschlagen.“: Die Funktion steht gerade nicht zur Verfügung; später erneut versuchen. Bitte melden Sie das über das Kontaktformular.\n- „Das Tageslimit für KI-Funktionen ist erreicht. Bitte morgen erneut versuchen.“: Für KI-Texte, -Bilder, -Videos und -Stimmen gilt eine Tagesgrenze je Browser und für alle Besucher zusammen. Die Spracherkennung zählt nicht dazu.\nDie Spracherkennung dauert je nach Länge einige Minuten, KI-Videos meist 1 bis 3 Minuten.",
       "facts": [],
       "provenance": [
         {
@@ -6467,10 +6469,12 @@
         "not set up",
         "no suggestions",
         "wrong language",
-        "takes long"
+        "takes long",
+        "daily limit",
+        "limit reached"
       ],
       "public_url": "https://kodinitools.com/video-cutter/?lang=en",
-      "content": "- A message to click exactly one clip with sound: select exactly one video or audio clip, not together with texts or images.\n- “No speech found”: there is no speech in this clip’s sound. If it is on another track (voice recording, AI voice-over), select the audio clip there.\n- Wrong language detected: choose the language explicitly under “Language in the video” and recognise again.\n- A message that there are no cut suggestions or no suitable moments: there is nothing that fits; reduce “Pauses from” if needed or use “Find silence”.\n- A message that a feature is not set up on the server, or that the AI request failed: the feature is currently unavailable; try again later. Please report it via the contact form.\nSpeech recognition takes a few minutes depending on the length, AI videos usually 1 to 3 minutes.",
+      "content": "- A message to click exactly one clip with sound: select exactly one video or audio clip, not together with texts or images.\n- “No speech found”: there is no speech in this clip’s sound. If it is on another track (voice recording, AI voice-over), select the audio clip there.\n- Wrong language detected: choose the language explicitly under “Language in the video” and recognise again.\n- A message that there are no cut suggestions or no suitable moments: there is nothing that fits; reduce “Pauses from” if needed or use “Find silence”.\n- A message that a feature is not set up on the server, or that the AI request failed: the feature is currently unavailable; try again later. Please report it via the contact form.\n- “The daily limit for AI features is reached. Please try again tomorrow.”: AI texts, images, videos and voices have a daily limit per browser and for all visitors together. Speech recognition does not count towards it.\nSpeech recognition takes a few minutes depending on the length, AI videos usually 1 to 3 minutes.",
       "facts": [],
       "provenance": [
         {
@@ -6509,7 +6513,7 @@
         "zu viele dateien"
       ],
       "public_url": "https://kodinitools.com/video-cutter/",
-      "content": "- „Projekt geöffnet, aber … Datei(en) fehlten“ bzw. fehlende Dateien beim Öffnen: Diese Teile wurden ausgelassen. Das automatische Speichern pausiert, bis Sie selbst „Speichern“ klicken, damit der Verlust nicht festgeschrieben wird.\n- „Automatisches Speichern fehlgeschlagen“ (rotes ●): Verbindung prüfen und im Projekt-Dialog von Hand speichern.\n- „Lade zuerst ein Video hoch – ein leeres Projekt wird nicht gespeichert.“\n- „Zu viele Dateien: Ein Projekt fasst höchstens 50 Videos und 200 Bilder.“\n- „Nicht übernommen: …“ bei Projekten des bisherigen Editors: Diese Teile (z. B. Hintergrundmusik, Ton-Blende, Zuschnitt) ließen sich nicht umwandeln; setzen Sie sie im neuen Editor neu.\n- „Dieses Projekt lässt sich im neuen Editor nicht öffnen.“: Das Projekt ist beschädigt oder unvollständig.",
+      "content": "- „Projekt geöffnet, aber … Datei(en) fehlten“ bzw. fehlende Dateien beim Öffnen: Diese Teile wurden ausgelassen. Das automatische Speichern pausiert, bis Sie selbst „Speichern“ klicken, damit der Verlust nicht festgeschrieben wird.\n- „Automatisches Speichern fehlgeschlagen“ (rotes ●): Verbindung prüfen und im Projekt-Dialog von Hand speichern.\n- „Laden Sie zuerst ein Video hoch – ein leeres Projekt wird nicht gespeichert.“\n- „Zu viele Dateien: Ein Projekt fasst höchstens 50 Videos und 200 Bilder.“\n- „Nicht übernommen: …“ bei Projekten des bisherigen Editors: Diese Teile (z. B. Hintergrundmusik, Ton-Blende, Zuschnitt) ließen sich nicht umwandeln; setzen Sie sie im neuen Editor neu.\n- „Dieses Projekt lässt sich im neuen Editor nicht öffnen.“: Das Projekt ist beschädigt oder unvollständig.",
       "facts": [],
       "provenance": [
         {
@@ -6574,6 +6578,112 @@
           "repo": "Video-Cutter",
           "commit": "e483bab346",
           "path": "src/i18n.ts"
+        }
+      ]
+    },
+    {
+      "id": "video-cutter.fehler.eigener-bereich.de",
+      "tool_id": "video-cutter",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "Meine Projekte, geteilten Videos oder MP3s sind im Video-Cutter nicht mehr in der Liste. Warum?",
+      "keywords": [
+        "projekte weg",
+        "projekte verschwunden",
+        "projekt fehlt",
+        "liste leer",
+        "anderer browser",
+        "anderes gerät",
+        "anderer computer",
+        "cookies gelöscht",
+        "privates fenster",
+        "inkognito",
+        "projekte auf anderem gerät",
+        "sieht jemand meine projekte"
+      ],
+      "public_url": "https://kodinitools.com/video-cutter/",
+      "content": "Projekte, die Liste „Geteilte Videos“, der Ton-Ordner und die KI-Galerie gehören zu dem Browser, in dem sie angelegt wurden. Der Video-Cutter erkennt den Browser an einer zufälligen Kennung, die als Cookie abgelegt ist; ein Konto gibt es nicht.\nDie Listen sind deshalb leer,\n- wenn Sie einen anderen Browser oder ein anderes Gerät nutzen,\n- wenn Sie die Website-Daten (Cookies) gelöscht haben,\n- in einem privaten Fenster (Inkognito).\nÖffnen Sie den Video-Cutter wieder in dem Browser, in dem Sie gearbeitet haben. Wurden die Cookies gelöscht, lassen sich die Einträge nicht mehr zuordnen.\nAndere Besucher sehen Ihre Projekte, MP3s und die Liste Ihrer geteilten Videos nicht. Einen Link zum Teilen kann dagegen jeder öffnen, der ihn kennt.\nUm ein fertiges Video auf ein anderes Gerät zu bringen, exportieren Sie es und laden es herunter oder nutzen „Link zum Teilen“.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Video-Cutter",
+          "commit": "0de47a6",
+          "path": "server/src/lib/owner.ts"
+        },
+        {
+          "repo": "Video-Cutter",
+          "commit": "0de47a6",
+          "path": "server/src/routes/projects.ts"
+        },
+        {
+          "repo": "Video-Cutter",
+          "commit": "0de47a6",
+          "path": "server/src/routes/shares.ts"
+        },
+        {
+          "repo": "Video-Cutter",
+          "commit": "0de47a6",
+          "path": "server/src/routes/audioLibrary.ts"
+        },
+        {
+          "repo": "Video-Cutter",
+          "commit": "0de47a6",
+          "path": "src/i18n.ts",
+          "lines": "1510-1520"
+        }
+      ]
+    },
+    {
+      "id": "video-cutter.fehler.eigener-bereich.en",
+      "tool_id": "video-cutter",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "My projects, shared videos or MP3s are no longer in the list in the Video Cutter. Why?",
+      "keywords": [
+        "projects gone",
+        "projects disappeared",
+        "project missing",
+        "list empty",
+        "other browser",
+        "other device",
+        "another computer",
+        "cookies deleted",
+        "private window",
+        "incognito",
+        "projects on another device",
+        "can others see my projects"
+      ],
+      "public_url": "https://kodinitools.com/video-cutter/?lang=en",
+      "content": "Projects, the “Shared videos” list, the audio folder and the AI gallery belong to the browser in which they were created. The Video Cutter recognises the browser by a random identifier stored as a cookie; there is no account.\nThe lists are therefore empty\n- when you use another browser or another device,\n- when you have deleted the website data (cookies),\n- in a private (incognito) window.\nOpen the Video Cutter again in the browser you worked in. If the cookies were deleted, the entries can no longer be assigned.\nOther visitors do not see your projects, MP3s or the list of your shared videos. A share link, however, can be opened by anyone who knows it.\nTo bring a finished video to another device, export and download it or use “Share link”.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Video-Cutter",
+          "commit": "0de47a6",
+          "path": "server/src/lib/owner.ts"
+        },
+        {
+          "repo": "Video-Cutter",
+          "commit": "0de47a6",
+          "path": "server/src/routes/projects.ts"
+        },
+        {
+          "repo": "Video-Cutter",
+          "commit": "0de47a6",
+          "path": "server/src/routes/shares.ts"
+        },
+        {
+          "repo": "Video-Cutter",
+          "commit": "0de47a6",
+          "path": "server/src/routes/audioLibrary.ts"
+        },
+        {
+          "repo": "Video-Cutter",
+          "commit": "0de47a6",
+          "path": "src/i18n.ts",
+          "lines": "1510-1520"
         }
       ]
     }
