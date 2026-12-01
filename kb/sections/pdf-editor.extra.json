@@ -439,7 +439,7 @@
         "kürzel"
       ],
       "public_url": "https://kodinitools.com/pdf-editor/app",
-      "content": "Die Übersicht öffnen Sie mit ? oder F1. Auf dem Mac gilt ⌘ statt Strg.\n- Datei: O oder Strg+O öffnen/hinzufügen, F Scan/Foto, N neues Dokument bzw. neue Seite, Strg+S exportieren, Strg+P oder P drucken.\n- Werkzeuge: V Verschieben, E Text bearbeiten, T Text, H Markieren, A Abdecken, S Signatur, Umschalt+S Signatur neu, B Bild.\n- Auswahl: Pfeiltasten verschieben, Strg+D duplizieren, Entf löschen, Esc Auswahl aufheben.\n- Seiten: Alt+↑/↓ verschieben, Umschalt+L/R drehen, Umschalt+Entf löschen, M markieren, Strg+A alle markieren.\n- Ansicht: Strg+Z rückgängig, Strg+Y wiederholen, + und − zoomen, 0 für 100 %.\nBuchstaben-Kürzel wirken nicht, solange ein Eingabefeld aktiv ist; Esc verlässt das Feld.",
+      "content": "Die Übersicht öffnen Sie mit ? oder F1. Auf dem Mac gilt ⌘ statt Strg.\n- Datei: O oder Strg+O öffnen/hinzufügen, F Scan/Foto, N neues Dokument bzw. neue Seite, Strg+S exportieren, Strg+P oder P drucken.\n- Werkzeuge: V Verschieben, E Text bearbeiten, T Text, H Markieren, A Abdecken, S Signatur, Umschalt+S Signatur neu, B Bild.\n- Auswahl: Pfeiltasten verschieben, Strg+D duplizieren, Strg+C kopieren, Strg+V auf der aktuellen Seite einfügen, Entf löschen, Esc Auswahl aufheben.\n- Seiten: Alt+↑/↓ verschieben, Umschalt+L/R drehen, Umschalt+Entf löschen, M markieren, Strg+A alle markieren.\n- Ansicht: Strg+Z rückgängig, Strg+Y wiederholen, + und − zoomen, 0 für 100 %.\nBuchstaben-Kürzel wirken nicht, solange ein Eingabefeld aktiv ist; Esc verlässt das Feld.",
       "facts": [],
       "provenance": [
         {
@@ -457,11 +457,17 @@
           "repo": "PDF-EDITOR",
           "commit": "2c6d4a9144",
           "path": "src/components/ShortcutHelp.vue"
+        },
+        {
+          "repo": "PDF-EDITOR",
+          "commit": "5b4634fd58",
+          "path": "src/lib/shortcuts.ts",
+          "lines": "70-80"
         }
       ],
       "approved": {
-        "hash": "5e7931ee9c9cbe3ede606532c1a5c58c3a6ae2e4df32910ed9e6a73023b6c481",
-        "date": "2026-11-28",
+        "hash": "abcad9d2b6190215601c67a6c29d8f9a43390e95fa979d4bc5cf2240ea13eb6c",
+        "date": "2026-12-01",
         "by": "kodini"
       }
     },
@@ -479,7 +485,7 @@
         "hotkeys"
       ],
       "public_url": "https://kodinitools.com/pdf-editor/app?lang=en",
-      "content": "Open the overview with ? or F1. On a Mac use ⌘ instead of Ctrl.\n- File: O or Ctrl+O open/add, F scan/photo, N new document or new page, Ctrl+S export, Ctrl+P or P print.\n- Tools: V move, E edit text, T text, H highlight, A cover, S signature, Shift+S new signature, B image.\n- Selection: arrow keys move, Ctrl+D duplicate, Delete remove, Esc deselect.\n- Pages: Alt+↑/↓ move, Shift+L/R rotate, Shift+Delete remove, M mark, Ctrl+A mark all.\n- View: Ctrl+Z undo, Ctrl+Y redo, + and − zoom, 0 for 100 %.\nLetter shortcuts do not work while an input field is active; Esc leaves the field.",
+      "content": "Open the overview with ? or F1. On a Mac use ⌘ instead of Ctrl.\n- File: O or Ctrl+O open/add, F scan/photo, N new document or new page, Ctrl+S export, Ctrl+P or P print.\n- Tools: V move, E edit text, T text, H highlight, A cover, S signature, Shift+S new signature, B image.\n- Selection: arrow keys move, Ctrl+D duplicate, Ctrl+C copy, Ctrl+V paste on the current page, Delete remove, Esc deselect.\n- Pages: Alt+↑/↓ move, Shift+L/R rotate, Shift+Delete remove, M mark, Ctrl+A mark all.\n- View: Ctrl+Z undo, Ctrl+Y redo, + and − zoom, 0 for 100 %.\nLetter shortcuts do not work while an input field is active; Esc leaves the field.",
       "facts": [],
       "provenance": [
         {
@@ -497,11 +503,17 @@
           "repo": "PDF-EDITOR",
           "commit": "2c6d4a9144",
           "path": "src/components/ShortcutHelp.vue"
+        },
+        {
+          "repo": "PDF-EDITOR",
+          "commit": "5b4634fd58",
+          "path": "src/lib/shortcuts.ts",
+          "lines": "70-80"
         }
       ],
       "approved": {
-        "hash": "a6416ecca72e5a9a80812a85db2ef18dfac8853396b6f5c4e1941606df0eebf4",
-        "date": "2026-11-28",
+        "hash": "8f3b9d8a7ed6e87be7a698b0331055b7e9c1c416cbffd0d007f6f6d34ace61fc",
+        "date": "2026-12-01",
         "by": "kodini"
       }
     },
@@ -2801,7 +2813,7 @@
         "strg+d"
       ],
       "public_url": "https://kodinitools.com/pdf-editor/app",
-      "content": "Eingefügte Texte, Bilder, Signaturen, Markierungen und Abdeckungen bearbeiten Sie mit dem Werkzeug „Verschieben“ (V):\n- Auswählen: Element anklicken; es bekommt einen gestrichelten Rahmen.\n- Verschieben: ziehen oder Pfeiltasten (mit Umschalt in größeren Schritten).\n- Größe: Bilder, Signaturen, Markierungen und Abdeckungen über den Griff unten rechts; Text über „Auswahl: Größe“.\n- Duplizieren: Strg+D legt eine Kopie leicht versetzt an.\n- Löschen: ✕ am Element, Entf oder der Knopf „Löschen“ (bei Bildern „Bild löschen“, bei Text „Text löschen“) in der Zeile unter der Werkzeugleiste.\n- Auswahl aufheben: Esc.\nDer Inhalt der Original-PDF selbst (vorhandener Text, Bilder, Linien) lässt sich so nicht verschieben oder löschen; ändern lassen sich nur Textzeilen über „Text bearbeiten“.",
+      "content": "Eingefügte Texte, Bilder, Signaturen, Markierungen und Abdeckungen bearbeiten Sie mit dem Werkzeug „Verschieben“ (V):\n- Auswählen: Element anklicken; es bekommt einen gestrichelten Rahmen.\n- Verschieben: ziehen oder Pfeiltasten (mit Umschalt in größeren Schritten).\n- Größe: Bilder, Signaturen, Markierungen und Abdeckungen über den Griff unten rechts; Text über „Auswahl: Größe“.\n- Duplizieren: Strg+D legt eine Kopie leicht versetzt an.\n- Auf eine andere Seite kopieren: „Kopieren“ (Strg+C), Zielseite wählen, „Einfügen“ (Strg+V).\n- Löschen: ✕ am Element, Entf oder der Knopf „Löschen“ (bei Bildern „Bild löschen“, bei Text „Text löschen“) in der Zeile unter der Werkzeugleiste.\n- Auswahl aufheben: Esc.\nDer Inhalt der Original-PDF selbst (vorhandener Text, Bilder, Linien) lässt sich so nicht verschieben oder löschen; ändern lassen sich nur Textzeilen über „Text bearbeiten“.",
       "facts": [],
       "provenance": [
         {
@@ -2837,10 +2849,16 @@
           "repo": "PDF-EDITOR",
           "commit": "2c6d4a9144",
           "path": "src/i18n/locales/en.ts"
+        },
+        {
+          "repo": "PDF-EDITOR",
+          "commit": "5b4634fd58",
+          "path": "src/lib/shortcuts.ts",
+          "lines": "70-80"
         }
       ],
       "approved": {
-        "hash": "603be28790ccbcd469e0ea91787aee882afa9012451349a513b27c21b1183f0a",
+        "hash": "b6c75208d360b2e1f6aa4fafccfcee7081a201c5243f87ea552050e84d730508",
         "date": "2026-12-01",
         "by": "kodini"
       }
@@ -2864,7 +2882,7 @@
         "ctrl+d"
       ],
       "public_url": "https://kodinitools.com/pdf-editor/app?lang=en",
-      "content": "Edit inserted text, images, signatures, highlights and covers with the “Move” tool (key V):\n- Select: click the element; it gets a dashed frame.\n- Move: drag it or use the arrow keys (with Shift in larger steps).\n- Size: images, signatures, highlights and covers via the handle at the bottom right; text via “Selection: size”.\n- Duplicate: Ctrl+D creates a slightly offset copy.\n- Delete: ✕ on the element, Del, or the “Delete” button (“Delete image” for images, “Delete text” for text) in the row below the toolbar.\n- Clear selection: Esc.\nThe content of the original PDF itself (existing text, images, lines) cannot be moved or deleted this way; only lines of text can be changed with “Edit text”.",
+      "content": "Edit inserted text, images, signatures, highlights and covers with the “Move” tool (key V):\n- Select: click the element; it gets a dashed frame.\n- Move: drag it or use the arrow keys (with Shift in larger steps).\n- Size: images, signatures, highlights and covers via the handle at the bottom right; text via “Selection: size”.\n- Duplicate: Ctrl+D creates a slightly offset copy.\n- Copy to another page: “Copy” (Ctrl+C), choose the target page, “Paste” (Ctrl+V).\n- Delete: ✕ on the element, Del, or the “Delete” button (“Delete image” for images, “Delete text” for text) in the row below the toolbar.\n- Clear selection: Esc.\nThe content of the original PDF itself (existing text, images, lines) cannot be moved or deleted this way; only lines of text can be changed with “Edit text”.",
       "facts": [],
       "provenance": [
         {
@@ -2900,10 +2918,16 @@
           "repo": "PDF-EDITOR",
           "commit": "2c6d4a9144",
           "path": "src/i18n/locales/en.ts"
+        },
+        {
+          "repo": "PDF-EDITOR",
+          "commit": "5b4634fd58",
+          "path": "src/lib/shortcuts.ts",
+          "lines": "70-80"
         }
       ],
       "approved": {
-        "hash": "c9875a7df9df1b37b1e03542f000cb4d2b1d5d9b116da20ff589959d676e0f5d",
+        "hash": "f8223d759834db3cb67a6ddb287f418afcf458cee7e8d6aef5eacdfc6af6d6a8",
         "date": "2026-12-01",
         "by": "kodini"
       }
@@ -5921,6 +5945,140 @@
       ],
       "approved": {
         "hash": "8be988865363a4ef90ea5cd4f5d5ba14bbf437dc545b8833d8813a75ab821262",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "pdf-editor.bedienung.kopieren-einfuegen.de",
+      "tool_id": "pdf-editor",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Wie kopiere ich Text oder ein Element auf eine andere Seite?",
+      "keywords": [
+        "kopieren",
+        "einfügen",
+        "kopieren und einfügen",
+        "zeilen markieren",
+        "abschnitt kopieren",
+        "textzeile kopieren",
+        "auf andere seite",
+        "strg+c",
+        "strg+v",
+        "zwischenablage",
+        "signatur auf jede seite"
+      ],
+      "public_url": "https://kodinitools.com/pdf-editor/app",
+      "content": "Mit „Kopieren“ und „Einfügen“ übernehmen Sie Textzeilen der PDF oder eingefügte Elemente auf jede beliebige Seite des Dokuments.\nTextzeilen der PDF kopieren:\n1. Wählen Sie „Text bearbeiten“ (E) und schalten Sie in der Zeile unter der Werkzeugleiste „Zeilen markieren“ ein.\n2. Klicken Sie die gewünschten Zeilen an; sie werden grün markiert. Ein zweiter Klick hebt die Markierung auf. Ohne „Zeilen markieren“ geht es auch mit Umschalt+Klick.\n3. Klicken Sie auf „… Zeilen kopieren“ oder drücken Sie Strg+C. Das Original bleibt unverändert.\nEin Element kopieren: Text, Bild, Signatur, Markierung oder Abdeckung mit „Verschieben“ (V) anklicken, dann „Kopieren“ oder Strg+C.\nEinfügen:\n1. Wählen Sie links in der Seitenliste die Zielseite.\n2. Klicken Sie auf „Einfügen (…)“ oder drücken Sie Strg+V. Die Zahl zeigt, wie viele Elemente kopiert sind.\nGut zu wissen:\n- Eingefügt wird an derselben Stelle wie auf der Herkunftsseite; auf der Herkunftsseite selbst leicht versetzt. Danach lässt sich alles verschieben.\n- Sie können beliebig oft und auf mehreren Seiten einfügen. Strg+Z nimmt ein Einfügen zurück.\n- Kopierte Zeilen werden mit Helvetica, Times oder Courier in Schwarz neu gesetzt; die Originalschrift wird nicht übernommen.\n- Kopiert wird nur innerhalb des geöffneten Dokuments, nicht in andere Programme. Nach „Schließen“ ist das Kopierte weg.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "PDF-EDITOR",
+          "commit": "5b4634fd58",
+          "path": "src/stores/document.ts",
+          "lines": "77-93,378-470"
+        },
+        {
+          "repo": "PDF-EDITOR",
+          "commit": "5b4634fd58",
+          "path": "src/components/PageEditor.vue",
+          "lines": "551-565,600-620"
+        },
+        {
+          "repo": "PDF-EDITOR",
+          "commit": "5b4634fd58",
+          "path": "src/components/AppToolbar.vue",
+          "lines": "298-313,664-714"
+        },
+        {
+          "repo": "PDF-EDITOR",
+          "commit": "5b4634fd58",
+          "path": "src/views/EditorView.vue",
+          "lines": "176-185"
+        },
+        {
+          "repo": "PDF-EDITOR",
+          "commit": "5b4634fd58",
+          "path": "src/i18n/locales/de.ts",
+          "lines": "124-136,307-309"
+        },
+        {
+          "repo": "PDF-EDITOR",
+          "commit": "5b4634fd58",
+          "path": "src/i18n/locales/en.ts",
+          "lines": "119-131,299-301"
+        }
+      ],
+      "approved": {
+        "hash": "4da4ef8370583e466a8718e64d8493872b832e957ea1a05397ba107a7bc6a60c",
+        "date": "2026-12-01",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "pdf-editor.bedienung.kopieren-einfuegen.en",
+      "tool_id": "pdf-editor",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "How do I copy text or an element to another page?",
+      "keywords": [
+        "copy",
+        "paste",
+        "copy and paste",
+        "mark lines",
+        "copy section",
+        "copy line of text",
+        "to another page",
+        "ctrl+c",
+        "ctrl+v",
+        "clipboard",
+        "signature on every page"
+      ],
+      "public_url": "https://kodinitools.com/pdf-editor/app?lang=en",
+      "content": "With “Copy” and “Paste” you carry lines of text from the PDF or inserted elements over to any page of the document.\nCopy lines of text from the PDF:\n1. Choose “Edit text” (key E) and switch on “Mark lines” in the row below the toolbar.\n2. Click the lines you want; they are marked in green. A second click removes the mark. Without “Mark lines”, Shift+click works too.\n3. Click “Copy … lines” or press Ctrl+C. The original stays unchanged.\nCopy an element: click a text, image, signature, highlight or cover with “Move” (key V), then “Copy” or Ctrl+C.\nPaste:\n1. Choose the target page in the page list on the left.\n2. Click “Paste (…)” or press Ctrl+V. The number shows how many elements are copied.\nGood to know:\n- Content is pasted in the same place as on the page it came from; on that page itself slightly offset. You can move everything afterwards.\n- You can paste as often as you like and on several pages. Ctrl+Z undoes a paste.\n- Copied lines are set again in Helvetica, Times or Courier in black; the original font is not carried over.\n- Copying only works within the open document, not into other programs. After “Close” the copied content is gone.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "PDF-EDITOR",
+          "commit": "5b4634fd58",
+          "path": "src/stores/document.ts",
+          "lines": "77-93,378-470"
+        },
+        {
+          "repo": "PDF-EDITOR",
+          "commit": "5b4634fd58",
+          "path": "src/components/PageEditor.vue",
+          "lines": "551-565,600-620"
+        },
+        {
+          "repo": "PDF-EDITOR",
+          "commit": "5b4634fd58",
+          "path": "src/components/AppToolbar.vue",
+          "lines": "298-313,664-714"
+        },
+        {
+          "repo": "PDF-EDITOR",
+          "commit": "5b4634fd58",
+          "path": "src/views/EditorView.vue",
+          "lines": "176-185"
+        },
+        {
+          "repo": "PDF-EDITOR",
+          "commit": "5b4634fd58",
+          "path": "src/i18n/locales/de.ts",
+          "lines": "124-136,307-309"
+        },
+        {
+          "repo": "PDF-EDITOR",
+          "commit": "5b4634fd58",
+          "path": "src/i18n/locales/en.ts",
+          "lines": "119-131,299-301"
+        }
+      ],
+      "approved": {
+        "hash": "06765043111ffb4259b3af06556d9165476d306d3d3f5c90790749974799b6de",
         "date": "2026-12-01",
         "by": "kodini"
       }
