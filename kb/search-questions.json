@@ -1912,6 +1912,12 @@
     { "q": "Wie lade ich ein Bild meiner Unterschrift hoch?", "lang": "de", "page": "pdf-editor", "expect": "answer", "tool": "pdf-editor", "hit": "pdf-editor.bedienung.unterschreiben" },
     { "q": "How do I upload an image of my signature?", "lang": "en", "page": "pdf-editor", "expect": "answer", "tool": "pdf-editor", "hit": "pdf-editor.bedienung.unterschreiben" },
     { "q": "Was bedeutet Teilen war nicht möglich?", "lang": "de", "page": "pdf-editor", "expect": "answer", "tool": "pdf-editor", "hit": "pdf-editor.fehler.meldungen" },
-    { "q": "What does Sharing wasn't possible mean?", "lang": "en", "page": "pdf-editor", "expect": "answer", "tool": "pdf-editor", "hit": "pdf-editor.fehler.meldungen" }
+    { "q": "What does Sharing wasn't possible mean?", "lang": "en", "page": "pdf-editor", "expect": "answer", "tool": "pdf-editor", "hit": "pdf-editor.fehler.meldungen" },
+    { "q": "Wie kopiere ich im PDF-Editor eine Textzeile auf eine andere Seite?", "lang": "de", "page": "pdf-editor", "expect": "answer", "tool": "pdf-editor", "hit": "pdf-editor.bedienung.kopieren-einfuegen" },
+    { "q": "Kann ich einen Abschnitt kopieren und auf jeder Seite einfügen?", "lang": "de", "page": "pdf-editor", "expect": "answer", "tool": "pdf-editor", "hit": "pdf-editor.bedienung.kopieren-einfuegen" },
+    { "q": "Wofür ist der Knopf Zeilen markieren?", "lang": "de", "page": "pdf-editor", "expect": "answer", "tool": "pdf-editor", "hit": "pdf-editor.bedienung.kopieren-einfuegen" },
+    { "q": "How do I copy a line of text to another page in the PDF Editor?", "lang": "en", "page": "pdf-editor", "expect": "answer", "tool": "pdf-editor", "hit": "pdf-editor.bedienung.kopieren-einfuegen" },
+    { "q": "Can I copy and paste a signature onto every page?", "lang": "en", "page": "pdf-editor", "expect": "answer", "tool": "pdf-editor", "hit": "pdf-editor.bedienung.kopieren-einfuegen" },
+    { "q": "What is the Mark lines button for?", "lang": "en", "page": "pdf-editor", "expect": "answer", "tool": "pdf-editor", "hit": "pdf-editor.bedienung.kopieren-einfuegen" }
   ]
 }
