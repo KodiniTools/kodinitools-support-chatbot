@@ -395,15 +395,15 @@
     {
       "id": "startseite.faq.faq-questions-q21-question.de",
       "verdict": "korrigiert",
-      "reason": "Text: Umwandlung läuft komplett im Browser. Code: Der Favicon-Generator erstellt die Icons auf dem Server; das Bild wird hochgeladen und nur im Arbeitsspeicher verarbeitet (main.py, favicon_core.py).",
-      "source_hash": "ab5bc01dd766",
+      "reason": "Text nach Kodinitools-Home #558 (74858ec4b8) inhaltlich korrekt (Verarbeitung auf dem Server). Abschnitt nennt zusätzlich Text/Emoji als Quelle, die Eingabeformate und die Grenze von 10 MB (main.py, favicon_core.py).",
+      "source_hash": "bf5f95d29738",
       "content": "Mit dem Favicon-Generator: Bild hochladen (PNG, JPG, WebP, GIF, BMP oder SVG, bis 10 MB) oder Text bzw. Emoji eingeben und das komplette Paket erhalten: favicon.ico (16, 32, 48 px), PNG in 16 und 32 px, Apple-Touch-Icon 180 px, Android-Icons 192 und 512 px (auch maskable), site.webmanifest und den passenden HTML-Code. Bei einer SVG-Quelle gibt es zusätzlich favicon.svg. Die Icons werden auf dem KodiniTools-Server erstellt; Ihr Bild wird dafür hochgeladen, nur im Arbeitsspeicher verarbeitet und nicht dauerhaft gespeichert."
     },
     {
       "id": "startseite.faq.faq-questions-q21-question.en",
       "verdict": "korrigiert",
-      "reason": "Text: Umwandlung läuft komplett im Browser. Code: Der Favicon-Generator erstellt die Icons auf dem Server; das Bild wird hochgeladen und nur im Arbeitsspeicher verarbeitet (main.py, favicon_core.py).",
-      "source_hash": "92b3b74d2147",
+      "reason": "Text nach Kodinitools-Home #558 (74858ec4b8) inhaltlich korrekt (Verarbeitung auf dem Server). Abschnitt nennt zusätzlich Text/Emoji als Quelle, die Eingabeformate und die Grenze von 10 MB (main.py, favicon_core.py).",
+      "source_hash": "b16819645d75",
       "content": "With the Favicon Generator: upload an image (PNG, JPG, WebP, GIF, BMP or SVG, up to 10 MB) or enter text or an emoji, and get the complete package: favicon.ico (16, 32, 48 px), PNG at 16 and 32 px, Apple touch icon 180 px, Android icons 192 and 512 px (also maskable), site.webmanifest and the matching HTML code. With an SVG source you also get favicon.svg. The icons are created on the KodiniTools server; your image is uploaded for this, processed in memory only and not stored permanently."
     },
     {
