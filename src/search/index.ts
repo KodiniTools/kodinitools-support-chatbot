@@ -184,23 +184,43 @@ export class KbIndex {
    * Tools bleiben beide erhalten.
    */
   detectTools(query: string): string[] {
+    return [...new Set(this.aliasMatches(query).map((m) => m.tool_id))];
+  }
+
+  /** Alias-Treffer in der Anfrage (längster gewinnt), mit den getroffenen Wörtern. */
+  private aliasMatches(query: string): { tool_id: string; tokens: string[] }[] {
     const q = words(normalizeAlias(query));
-    const found: { start: number; end: number; tool_id: string }[] = [];
+    const found: { start: number; end: number; tool_id: string; tokens: string[] }[] = [];
     for (const a of this.aliases) {
       const n = a.tokens.length;
       for (let i = 0; i + n <= q.length; i++) {
         if (a.tokens.every((tok, j) => q[i + j] === tok)) {
-          found.push({ start: i, end: i + n, tool_id: a.tool_id });
+          found.push({ start: i, end: i + n, tool_id: a.tool_id, tokens: a.tokens });
         }
       }
     }
-    const kept = found.filter(
-      (m) =>
-        !found.some(
-          (o) => o.end - o.start > m.end - m.start && o.start <= m.start && o.end >= m.end,
-        ),
+    return found
+      .filter(
+        (m) =>
+          !found.some(
+            (o) => o.end - o.start > m.end - m.start && o.start <= m.start && o.end >= m.end,
+          ),
+      )
+      .filter((m) => this.tools.has(m.tool_id));
+  }
+
+  /**
+   * true, wenn die Anfrage außer dem Namen des genannten Tools keinen Suchbegriff enthält
+   * („Was kann der Audio-Schneider?“). Die Namenswörter passen auf jeden Abschnitt, der das Tool
+   * nennt, und sagen nichts über das Thema: Dann ist der Überblick die richtige Antwort.
+   */
+  private onlyToolName(query: string, terms: string[][], lang: Lang, named: string[]): boolean {
+    const nameTerms = new Set(
+      this.aliasMatches(query)
+        .filter((m) => named.includes(m.tool_id))
+        .flatMap((m) => queryTerms(m.tokens.join(' '), lang).map((g) => g[0])),
     );
-    return [...new Set(kept.map((m) => m.tool_id))].filter((t) => this.tools.has(t));
+    return terms.every((g) => nameTerms.has(g[0]));
   }
 
   search(query: string, opts: SearchOptions): SearchResult {
@@ -218,6 +238,8 @@ export class KbIndex {
     }
 
     if (named.length) {
+      if (this.onlyToolName(query, terms, lang, named))
+        return this.answer(lang, named, this.overview(named, lang, limit));
       const raw = this.match(terms, lang, named);
       if (!raw.length) return this.answer(lang, named, this.overview(named, lang, limit));
       return this.answer(lang, named, this.hits(this.perTool(raw, named, limit)));

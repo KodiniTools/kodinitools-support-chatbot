@@ -1662,6 +1662,8 @@
     { "q": "Warum öffnet sich im MP3-Konverter kein Speichern-Dialog?", "lang": "de", "page": "mp3-konverter", "expect": "answer", "tool": "mp3-konverter", "hit": "mp3-konverter.fehler.speichern-probleme" },
     { "q": "Why does no save dialog open in the MP3 Converter?", "lang": "en", "page": "mp3-konverter", "expect": "answer", "tool": "mp3-konverter", "hit": "mp3-konverter.fehler.speichern-probleme" },
     { "q": "Warum ist Konvertieren im MP3-Konverter ausgegraut?", "lang": "de", "page": "mp3-konverter", "expect": "answer", "tool": "mp3-konverter", "hit": "mp3-konverter.fehler.knopf-ausgegraut" },
-    { "q": "Why is Convert greyed out in the MP3 Converter?", "lang": "en", "page": "mp3-konverter", "expect": "answer", "tool": "mp3-konverter", "hit": "mp3-konverter.fehler.knopf-ausgegraut" }
+    { "q": "Why is Convert greyed out in the MP3 Converter?", "lang": "en", "page": "mp3-konverter", "expect": "answer", "tool": "mp3-konverter", "hit": "mp3-konverter.fehler.knopf-ausgegraut" },
+    { "q": "Was kann der MP3-Konverter?", "lang": "de", "expect": "answer", "tool": "mp3-konverter", "hit": "mp3-konverter.ueberblick.ueberblick" },
+    { "q": "What can the MP3 Converter do?", "lang": "en", "expect": "answer", "tool": "mp3-konverter", "hit": "mp3-konverter.ueberblick.ueberblick" }
   ]
 }

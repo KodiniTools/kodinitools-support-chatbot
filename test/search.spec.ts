@@ -140,6 +140,45 @@ describe('KbIndex', () => {
     expect(r.kind === 'answer' && r.hits.map((h) => h.id)).toEqual(['video.technik.upload.de']);
   });
 
+  it('„Was kann der <Tool>?“ liefert den Überblick statt beliebiger Abschnitte mit dem Namen', async () => {
+    const cutter = await indexOf(
+      [tool('schnitt', 'Audio-Schneider', ['audio-schneider', 'audio cutter'])],
+      [
+        sec('schnitt', 'oeffnen', 'Wie öffne ich den Audio-Schneider?', 'Audio-Schneider öffnen.'),
+        sec(
+          'schnitt',
+          'kosten',
+          'Kostet der Audio-Schneider etwas?',
+          'Der Audio-Schneider ist kostenlos.',
+        ),
+        section({
+          id: 'schnitt.ueberblick.ueberblick.de',
+          tool_id: 'schnitt',
+          topic: 'ueberblick',
+          title: 'Überblick',
+          content:
+            'Schneidet Audiodateien millisekundengenau, mit Fades und Lautstärke, im Browser.',
+          keywords: [],
+          facts: [],
+          public_url: 'https://kodinitools.com/schnitt/',
+        }),
+      ],
+    );
+    for (const q of [
+      'Was kann der Audio-Schneider?',
+      'Audio-Schneider',
+      'Was ist der Audio Cutter?',
+    ]) {
+      const r = cutter.search(q, { lang: 'de' });
+      expect(r.kind === 'answer' && r.hits[0]?.id, q).toBe('schnitt.ueberblick.ueberblick.de');
+    }
+    // Sobald ein Suchbegriff über den Namen hinausgeht, entscheidet wie bisher die Suche.
+    const open = cutter.search('Wie öffne ich den Audio-Schneider?', { lang: 'de' });
+    expect(open.kind === 'answer' && open.hits[0]?.id).toBe('schnitt.technik.oeffnen.de');
+    const cost = cutter.search('Kostet der Audio-Schneider etwas?', { lang: 'de' });
+    expect(cost.kind === 'answer' && cost.hits[0]?.id).toBe('schnitt.technik.kosten.de');
+  });
+
   it('meldet keinen Treffer bei fremden Themen', () => {
     const r = index.search('Wie backe ich einen Apfelkuchen?', { lang: 'de' });
     expect(r).toEqual({
