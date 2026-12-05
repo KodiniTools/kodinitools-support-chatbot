@@ -2052,6 +2052,10 @@
     { "q": "Welche Formate unterstützt der Favicon-Generator?", "lang": "de", "page": "favicon-tool", "expect": "answer", "tool": "favicon-tool", "hit": ["favicon-tool.ueberblick.formate", "favicon-tool.ueberblick.funktionen", "favicon-tool.bedienung.einzeldatei"] },
     { "q": "Which formats does the Favicon Generator support?", "lang": "en", "page": "favicon-tool", "expect": "answer", "tool": "favicon-tool", "hit": ["favicon-tool.ueberblick.formate", "favicon-tool.ueberblick.funktionen", "favicon-tool.bedienung.einzeldatei"] },
     { "q": "Was bedeutet Mindestens eine Größe auswählen?", "lang": "de", "page": "favicon-tool", "expect": "answer", "tool": "favicon-tool", "hit": ["favicon-tool.fehler.meldungen", "favicon-tool.bedienung.einzeldatei"] },
-    { "q": "What does Select at least one size mean?", "lang": "en", "page": "favicon-tool", "expect": "answer", "tool": "favicon-tool", "hit": ["favicon-tool.fehler.meldungen", "favicon-tool.bedienung.einzeldatei"] }
+    { "q": "What does Select at least one size mean?", "lang": "en", "page": "favicon-tool", "expect": "answer", "tool": "favicon-tool", "hit": ["favicon-tool.fehler.meldungen", "favicon-tool.bedienung.einzeldatei"] },
+    { "q": "Kann der Favicon-Generator mein PNG-Logo in ein echtes SVG umwandeln?", "lang": "de", "page": "favicon-tool", "expect": "answer", "tool": "favicon-tool", "hit": "favicon-tool.bedienung.svg" },
+    { "q": "Can the favicon generator turn my PNG logo into a real SVG?", "lang": "en", "page": "favicon-tool", "expect": "answer", "tool": "favicon-tool", "hit": "favicon-tool.bedienung.svg" },
+    { "q": "Mein SVG hat eine DOCTYPE-Zeile, bekomme ich trotzdem favicon.svg?", "lang": "de", "page": "favicon-tool", "expect": "answer", "tool": "favicon-tool", "hit": "favicon-tool.fehler.svg-probleme" },
+    { "q": "My SVG has a DOCTYPE line, do I still get favicon.svg?", "lang": "en", "page": "favicon-tool", "expect": "answer", "tool": "favicon-tool", "hit": "favicon-tool.fehler.svg-probleme" }
   ]
 }
