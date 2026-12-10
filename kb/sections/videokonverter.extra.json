@@ -1134,8 +1134,8 @@
         "auflösung",
         "bildrate",
         "fps",
-        "30 fps",
         "60 fps",
+        "bildrate behalten",
         "bilder pro sekunde",
         "ton",
         "audio",
@@ -1147,7 +1147,7 @@
         "flüssig"
       ],
       "public_url": "https://kodinitools.com/videokonverter/app/",
-      "content": "Der Videokonverter arbeitet mit festen Einstellungen; außer Format und Qualität lässt sich nichts wählen.\n- Auflösung: bleibt wie im Original.\n- Bildrate: Das Ergebnis hat immer 30 Bilder pro Sekunde. Ein 60-fps-Video wirkt dadurch weniger flüssig, 24 oder 25 fps werden auf 30 aufgefüllt.\n- Video: H.264 bei MP4, MOV, MKV und TS, VP9 bei WebM, MPEG-4 bei AVI.\n- Ton: 128 kbit/s, als AAC (MP4, MOV, MKV, TS), Opus (WebM) oder MP3 (AVI). Videos ohne Ton bleiben ohne Ton.\nLänge, Bildausschnitt und Drehung bleiben unverändert.",
+      "content": "Der Videokonverter arbeitet mit festen Einstellungen; außer Format und Qualität lässt sich nichts wählen.\n- Auflösung: bleibt wie im Original.\n- Bildrate: bleibt wie im Original, z. B. 24, 30 oder 60 Bilder pro Sekunde. Nur WMV- und FLV-Dateien werden auf 30 Bilder pro Sekunde gebracht.\n- Video: H.264 bei MP4, MOV, MKV und TS, VP9 bei WebM, MPEG-4 bei AVI.\n- Ton: 128 kbit/s, als AAC (MP4, MOV, MKV, TS), Opus (WebM) oder MP3 (AVI). Videos ohne Ton bleiben ohne Ton.\nLänge, Bildausschnitt und Drehung bleiben unverändert.",
       "facts": [],
       "provenance": [
         {
@@ -1179,8 +1179,8 @@
         "resolution",
         "frame rate",
         "fps",
-        "30 fps",
         "60 fps",
+        "keep frame rate",
         "frames per second",
         "sound",
         "audio",
@@ -1192,7 +1192,7 @@
         "smooth"
       ],
       "public_url": "https://kodinitools.com/videokonverter/app/?lang=en",
-      "content": "The Video Converter uses fixed settings; apart from format and quality, nothing can be chosen.\n- Resolution: stays as in the original.\n- Frame rate: the result always has 30 frames per second. A 60 fps video therefore looks less smooth; 24 or 25 fps are filled up to 30.\n- Video: H.264 for MP4, MOV, MKV and TS, VP9 for WebM, MPEG-4 for AVI.\n- Sound: 128 kbit/s, as AAC (MP4, MOV, MKV, TS), Opus (WebM) or MP3 (AVI). Videos without sound stay without sound.\nLength, framing and rotation stay unchanged.",
+      "content": "The Video Converter uses fixed settings; apart from format and quality, nothing can be chosen.\n- Resolution: stays as in the original.\n- Frame rate: stays as in the original, e.g. 24, 30 or 60 frames per second. Only WMV and FLV files are brought to 30 frames per second.\n- Video: H.264 for MP4, MOV, MKV and TS, VP9 for WebM, MPEG-4 for AVI.\n- Sound: 128 kbit/s, as AAC (MP4, MOV, MKV, TS), Opus (WebM) or MP3 (AVI). Videos without sound stay without sound.\nLength, framing and rotation stay unchanged.",
       "facts": [],
       "provenance": [
         {
@@ -2006,7 +2006,7 @@
         "bearbeiten"
       ],
       "public_url": "https://kodinitools.com/videokonverter/app/",
-      "content": "Nein. Der Videokonverter ändert nur Format und Qualität. Nicht möglich sind unter anderem:\n- Kürzen, Teile entfernen oder mehrere Videos zusammenfügen\n- Drehen, Spiegeln oder den Bildausschnitt ändern\n- Auflösung oder Bildrate wählen (die Auflösung bleibt, die Bildrate ist immer 30 fps)\n- Ton entfernen, Untertitel oder Wasserzeichen einfügen\n- GIF, WMV oder FLV als Ziel\nFür kleinere Dateien wählen Sie eine niedrigere Qualitätsstufe oder WebM.",
+      "content": "Nein. Der Videokonverter ändert nur Format und Qualität. Nicht möglich sind unter anderem:\n- Kürzen, Teile entfernen oder mehrere Videos zusammenfügen\n- Drehen, Spiegeln oder den Bildausschnitt ändern\n- Auflösung oder Bildrate wählen (beide bleiben wie im Original)\n- Ton entfernen, Untertitel oder Wasserzeichen einfügen\n- GIF, WMV oder FLV als Ziel\nFür kleinere Dateien wählen Sie eine niedrigere Qualitätsstufe oder WebM.",
       "facts": [],
       "provenance": [
         {
@@ -2047,7 +2047,7 @@
         "edit"
       ],
       "public_url": "https://kodinitools.com/videokonverter/app/?lang=en",
-      "content": "No. The Video Converter changes only format and quality. Among other things, it cannot:\n- trim, remove parts or join several videos\n- rotate, flip or change the framing\n- choose the resolution or frame rate (the resolution stays, the frame rate is always 30 fps)\n- remove the sound, add subtitles or watermarks\n- output GIF, WMV or FLV\nFor smaller files, choose a lower quality level or WebM.",
+      "content": "No. The Video Converter changes only format and quality. Among other things, it cannot:\n- trim, remove parts or join several videos\n- rotate, flip or change the framing\n- choose the resolution or frame rate (both stay as in the original)\n- remove the sound, add subtitles or watermarks\n- output GIF, WMV or FLV\nFor smaller files, choose a lower quality level or WebM.",
       "facts": [],
       "provenance": [
         {
@@ -2892,7 +2892,7 @@
         "iphone spielt nicht"
       ],
       "public_url": "https://kodinitools.com/videokonverter/app/",
-      "content": "- Spielt nicht ab: MKV, TS und AVI kennen viele Geräte nicht; WebM spielen ältere Apple-Geräte teils nicht. Wandeln Sie das Original in MP4 um.\n- Kein Ton: Hatte schon das Original keinen Ton, bleibt das Ergebnis stumm. Sonst prüfen Sie die Lautstärke des Players oder versuchen MP4.\n- Ruckelt: Das Ergebnis hat immer 30 Bilder pro Sekunde; 60-fps-Aufnahmen wirken weniger flüssig.\n- Blasse Farben: HDR-Aufnahmen (z. B. vom iPhone) werden in ein normales Bild umgewandelt.\n- Unscharf oder klötzchenhaft: Wählen Sie eine höhere Qualitätsstufe.",
+      "content": "- Spielt nicht ab: MKV, TS und AVI kennen viele Geräte nicht; WebM spielen ältere Apple-Geräte teils nicht. Wandeln Sie das Original in MP4 um.\n- Kein Ton: Hatte schon das Original keinen Ton, bleibt das Ergebnis stumm. Sonst prüfen Sie die Lautstärke des Players oder versuchen MP4.\n- Ruckelt: Die Bildrate bleibt wie im Original. Ruckelt schon das Original oder der Player, hilft ein anderer Player oder das Format MP4.\n- Blasse Farben: HDR-Aufnahmen (z. B. vom iPhone) werden in ein normales Bild umgewandelt.\n- Unscharf oder klötzchenhaft: Wählen Sie eine höhere Qualitätsstufe.",
       "facts": [],
       "provenance": [
         {
@@ -2926,7 +2926,7 @@
         "iphone does not play"
       ],
       "public_url": "https://kodinitools.com/videokonverter/app/?lang=en",
-      "content": "- Does not play: many devices do not support MKV, TS and AVI; older Apple devices sometimes cannot play WebM. Convert the original to MP4.\n- No sound: if the original had no sound, the result stays silent. Otherwise check the player volume or try MP4.\n- Choppy: the result always has 30 frames per second; 60 fps recordings look less smooth.\n- Pale colours: HDR recordings (e.g. from an iPhone) are converted to a normal picture.\n- Blurry or blocky: choose a higher quality level.",
+      "content": "- Does not play: many devices do not support MKV, TS and AVI; older Apple devices sometimes cannot play WebM. Convert the original to MP4.\n- No sound: if the original had no sound, the result stays silent. Otherwise check the player volume or try MP4.\n- Choppy: the frame rate stays as in the original. If the original or the player already stutters, another player or the MP4 format helps.\n- Pale colours: HDR recordings (e.g. from an iPhone) are converted to a normal picture.\n- Blurry or blocky: choose a higher quality level.",
       "facts": [],
       "provenance": [
         {
