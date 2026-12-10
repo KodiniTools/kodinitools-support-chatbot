@@ -97,7 +97,7 @@
       "tool_id": "videokonverter",
       "lang": "de",
       "topic": "fehler",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Fehlermeldungen im Videokonverter",
       "keywords": [
         "fehler",
@@ -108,7 +108,7 @@
         "keine videodatei"
       ],
       "public_url": "https://kodinitools.com/videokonverter/app/",
-      "content": "- „Keine Videodatei“: Die Datei hat kein unterstütztes Videoformat (MP4, WebM, AVI, MOV, MKV, FLV, WMV oder TS).\n- „Datei zu groß. Max: 5 GB“: Das Video überschreitet 5 GB.\n- „Upload fehlgeschlagen“ oder „Upload abgebrochen“: Die Übertragung wurde unterbrochen. Prüfen Sie die Internetverbindung und laden Sie das Video erneut hoch.\n- „Konvertierung fehlgeschlagen“: Die Datei ist möglicherweise beschädigt oder enthält ein ungewöhnliches Format. Versuchen Sie ein anderes Zielformat oder eine andere Quelldatei.\n- „Download fehlgeschlagen“: Laden Sie das Ergebnis erneut herunter. Nicht heruntergeladene Ergebnisse werden nach 15 Minuten gelöscht.\n- „Getrennt“: Die Live-Verbindung für die Fortschrittsanzeige ist unterbrochen. Laden Sie die Seite neu.\n- Pro 15 Minuten sind höchstens 10 Uploads, 20 Umwandlungen und 30 Downloads möglich. Danach warten Sie kurz und versuchen es erneut.",
+      "content": "- „Keine Videodatei“: Die Datei ist kein Video (z. B. MP3 oder Bild). Angenommen werden MP4, WebM, AVI, MOV, MKV, FLV, WMV, TS und andere Dateien, die Ihr Browser als Video erkennt.\n- „Datei zu groß. Max: 5 GB“: Das Video überschreitet 5 GB.\n- „Upload-Fehler“ oder „Upload abgebrochen“: Die Übertragung wurde unterbrochen. Prüfen Sie die Internetverbindung und laden Sie das Video erneut hoch.\n- „Zu viele Anfragen in kurzer Zeit. Bitte versuchen Sie es in einigen Minuten erneut.“: Pro 15 Minuten sind höchstens 10 Uploads, 20 Umwandlungen und 30 Downloads möglich.\n- „Auf dem Server ist gerade zu wenig Speicherplatz frei …“: Versuchen Sie es später erneut.\n- „Die hochgeladene Datei ist nicht mehr auf dem Server …“: Seit dem Upload sind mehr als etwa 15 Minuten vergangen oder Cookies sind blockiert. Laden Sie das Video neu hoch.\n- „Konvertierung fehlgeschlagen. Die Datei ist beschädigt oder wird nicht unterstützt.“: Versuchen Sie ein anderes Zielformat oder eine andere Quelldatei.\n- „Die Konvertierung hat länger als 1 Stunde gedauert und wurde abgebrochen.“: Wählen Sie eine niedrigere Qualitätsstufe oder teilen Sie das Video.\n- „Download fehlgeschlagen“: Laden Sie die Seite neu und versuchen Sie es erneut. Nicht heruntergeladene Ergebnisse werden nach etwa 15 Minuten gelöscht.\n- „Getrennt“: Die Live-Verbindung für die Fortschrittsanzeige ist unterbrochen. Laden Sie die Seite neu.",
       "facts": [
         "videokonverter.max_gb",
         "videokonverter.cleanup_min"
@@ -116,34 +116,37 @@
       "provenance": [
         {
           "repo": "Videokonverter",
-          "commit": "ce1f3bf871",
-          "path": "frontend/js/i18n.js",
-          "lines": "31-62"
+          "commit": "7b2b705e52",
+          "path": "frontend/js/i18n.js"
         },
         {
           "repo": "Videokonverter",
-          "commit": "ce1f3bf871",
-          "path": "backend/src/config.ts",
-          "lines": "10-50"
+          "commit": "7b2b705e52",
+          "path": "frontend/js/converter.js"
         },
         {
           "repo": "Videokonverter",
-          "commit": "ce1f3bf871",
+          "commit": "7b2b705e52",
           "path": "backend/src/routes/convert.ts"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/services/ffmpeg.service.ts"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/config.ts"
         }
-      ],
-      "approved": {
-        "hash": "1a26df5a72af161cb5d784791ec7e5abc6123dd8592bf362c7d26149b245633e",
-        "date": "2026-11-28",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "videokonverter.fehler.meldungen.en",
       "tool_id": "videokonverter",
       "lang": "en",
       "topic": "fehler",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Error messages in the Video Converter",
       "keywords": [
         "error",
@@ -154,7 +157,7 @@
         "not a video"
       ],
       "public_url": "https://kodinitools.com/videokonverter/app/?lang=en",
-      "content": "- “Not a video file”: the file is not in a supported video format (MP4, WebM, AVI, MOV, MKV, FLV, WMV or TS).\n- “File too large. Max: 5 GB”: the video is larger than 5 GB.\n- “Upload failed” or “Upload aborted”: the transfer was interrupted. Check your internet connection and upload the video again.\n- “Conversion failed”: the file may be damaged or use an unusual format. Try another target format or another source file.\n- “Download failed”: download the result again. Results that are not downloaded are deleted after 15 minutes.\n- “Disconnected”: the live connection for the progress display was lost. Reload the page.\n- Within 15 minutes you can make at most 10 uploads, 20 conversions and 30 downloads. After that, wait a little and try again.",
+      "content": "- “Not a video file”: the file is not a video (e.g. MP3 or an image). Accepted are MP4, WebM, AVI, MOV, MKV, FLV, WMV, TS and other files your browser recognises as video.\n- “File too large. Max: 5 GB”: the video is larger than 5 GB.\n- “Upload error” or “Upload aborted”: the transfer was interrupted. Check your internet connection and upload the video again.\n- “Too many requests in a short time. Please try again in a few minutes.”: at most 10 uploads, 20 conversions and 30 downloads are possible per 15 minutes.\n- “The server is currently short of storage space …”: try again later.\n- “The uploaded file is no longer on the server …”: more than about 15 minutes have passed since the upload, or cookies are blocked. Upload the video again.\n- “Conversion failed. The file is damaged or not supported.”: try another target format or another source file.\n- “The conversion took longer than 1 hour and was cancelled.”: choose a lower quality level or split the video.\n- “Download failed”: reload the page and try again. Results that are not downloaded are deleted after about 15 minutes.\n- “Disconnected”: the live connection for the progress display is interrupted. Reload the page.",
       "facts": [
         "videokonverter.max_gb",
         "videokonverter.cleanup_min"
@@ -162,27 +165,2781 @@
       "provenance": [
         {
           "repo": "Videokonverter",
-          "commit": "ce1f3bf871",
-          "path": "frontend/js/i18n.js",
-          "lines": "31-62"
+          "commit": "7b2b705e52",
+          "path": "frontend/js/i18n.js"
         },
         {
           "repo": "Videokonverter",
-          "commit": "ce1f3bf871",
-          "path": "backend/src/config.ts",
-          "lines": "10-50"
+          "commit": "7b2b705e52",
+          "path": "frontend/js/converter.js"
         },
         {
           "repo": "Videokonverter",
-          "commit": "ce1f3bf871",
+          "commit": "7b2b705e52",
           "path": "backend/src/routes/convert.ts"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/services/ffmpeg.service.ts"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/config.ts"
         }
+      ]
+    },
+    {
+      "id": "videokonverter.ueberblick.ueberblick.de",
+      "tool_id": "videokonverter",
+      "lang": "de",
+      "topic": "ueberblick",
+      "status": "entwurf",
+      "title": "Was kann der Videokonverter? Aufbau der Seiten",
+      "keywords": [
+        "überblick",
+        "was kann",
+        "funktionen",
+        "welche funktionen",
+        "aufbau",
+        "aufgebaut",
+        "videokonverter",
+        "video-konverter",
+        "wo finde ich",
+        "startseite",
+        "konverter",
+        "faq"
       ],
-      "approved": {
-        "hash": "aaf21ea8b47bcd872e15f7f1da8639a6758be3255b54e43b106df649d9a931ae",
-        "date": "2026-11-28",
-        "by": "kodini"
-      }
+      "public_url": "https://kodinitools.com/videokonverter/",
+      "content": "Der Videokonverter wandelt Videodateien in ein anderes Format um: MP4, WebM, AVI, MOV, MKV oder TS, in vier Qualitätsstufen. Er ist kostenlos und ohne Anmeldung nutzbar. Ihr Video wird dafür auf den KodiniTools-Server hochgeladen und dort mit FFmpeg umgewandelt.\nOben führen die Reiter „Startseite“, „Konverter“ und „FAQ“ durch den Bereich. „Jetzt starten“ auf der Startseite öffnet den Konverter.\nIm Konverter sehen Sie oben rechts die Verbindungsanzeige („Verbunden“ oder „Getrennt“), darunter das Ablagefeld „Videodateien hier ablegen“ und nach dem ersten Video die „Konvertierungswarteschlange“. Jedes Video ist dort ein eigener Eintrag mit „Format:“, „Qualität:“, „Konvertieren“, „Herunterladen“ und „Entfernen“.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/index.html"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/app/index.html",
+          "lines": "64-115"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/converter.js"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "videokonverter.ueberblick.ueberblick.en",
+      "tool_id": "videokonverter",
+      "lang": "en",
+      "topic": "ueberblick",
+      "status": "entwurf",
+      "title": "What can the Video Converter do? Page layout",
+      "keywords": [
+        "overview",
+        "what can it do",
+        "features",
+        "what features",
+        "layout",
+        "laid out",
+        "video converter",
+        "where do i find",
+        "home",
+        "converter",
+        "faq"
+      ],
+      "public_url": "https://kodinitools.com/videokonverter/?lang=en",
+      "content": "The Video Converter converts video files to another format: MP4, WebM, AVI, MOV, MKV or TS, in four quality levels. It is free and needs no sign-up. Your video is uploaded to the KodiniTools server and converted there with FFmpeg.\nAt the top, the tabs “Home”, “Converter” and “FAQ” lead through the section. “Get Started” on the home page opens the converter.\nIn the converter you see the connection indicator at the top right (“Connected” or “Disconnected”), below it the drop area “Drop video files here” and, after the first video, the “Conversion Queue”. Each video is its own entry there with “Format:”, “Quality:”, “Convert”, “Download” and “Remove”.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/index.html"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/app/index.html",
+          "lines": "64-115"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/converter.js"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "videokonverter.bedienung.app-oeffnen.de",
+      "tool_id": "videokonverter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Wie öffne ich den Videokonverter?",
+      "keywords": [
+        "öffnen",
+        "starten",
+        "jetzt starten",
+        "wo ist",
+        "link",
+        "adresse",
+        "reiter",
+        "konverter öffnen"
+      ],
+      "public_url": "https://kodinitools.com/videokonverter/",
+      "content": "Öffnen Sie https://kodinitools.com/videokonverter/ und klicken Sie auf „Jetzt starten“ oder oben auf den Reiter „Konverter“. Direkt geht es über https://kodinitools.com/videokonverter/app/.\nDer Reiter „FAQ“ zeigt häufige Fragen zu Formaten, Größe, Qualität und Datenschutz. Mit „Startseite“ kommen Sie zurück. Die gewählte Sprache bleibt beim Wechsel zwischen den Reitern erhalten.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/index.html"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/app/index.html",
+          "lines": "64-80"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/kodini-header.js"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "videokonverter.bedienung.app-oeffnen.en",
+      "tool_id": "videokonverter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "How do I open the Video Converter?",
+      "keywords": [
+        "open",
+        "start",
+        "get started",
+        "where is",
+        "link",
+        "address",
+        "tab",
+        "open converter"
+      ],
+      "public_url": "https://kodinitools.com/videokonverter/?lang=en",
+      "content": "Open https://kodinitools.com/videokonverter/?lang=en and click “Get Started” or the “Converter” tab at the top. The direct address is https://kodinitools.com/videokonverter/app/?lang=en.\nThe “FAQ” tab shows common questions about formats, size, quality and privacy. “Home” takes you back. The chosen language is kept when you switch between the tabs.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/index.html"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/app/index.html",
+          "lines": "64-80"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/kodini-header.js"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "videokonverter.bedienung.video-hochladen.de",
+      "tool_id": "videokonverter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Wie lade ich ein Video in den Videokonverter?",
+      "keywords": [
+        "hochladen",
+        "upload",
+        "video laden",
+        "datei auswählen",
+        "ablegen",
+        "ziehen",
+        "drag and drop",
+        "durchsuchen",
+        "ablagefeld",
+        "datei hinzufügen"
+      ],
+      "public_url": "https://kodinitools.com/videokonverter/app/",
+      "content": "Ziehen Sie das Video auf das Feld „Videodateien hier ablegen“ oder klicken Sie in das Feld („oder klicken zum Durchsuchen“) und wählen Sie die Datei aus. Mit der Tastatur erreichen Sie den Knopf im Feld per Tab und öffnen die Auswahl mit Enter.\nDas Hochladen beginnt sofort. Das Feld zeigt „Wird hochgeladen...“, der Eintrag in der „Konvertierungswarteschlange“ „Hochladen...“ mit Prozentangabe. Danach steht dort „Bereit zur Konvertierung“ und Sie wählen Format und Qualität.\nWährend ein Upload läuft, öffnet ein Klick ins Feld keine neue Auswahl; weitere Videos können Sie aber hineinziehen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/converter.js"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/converter.js"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/app/index.html",
+          "lines": "89-107"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "videokonverter.bedienung.video-hochladen.en",
+      "tool_id": "videokonverter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "How do I load a video into the Video Converter?",
+      "keywords": [
+        "upload",
+        "load video",
+        "select file",
+        "drop",
+        "drag",
+        "drag and drop",
+        "browse",
+        "drop area",
+        "add file"
+      ],
+      "public_url": "https://kodinitools.com/videokonverter/app/?lang=en",
+      "content": "Drag the video onto the area “Drop video files here” or click the area (“or click to browse”) and choose the file. With the keyboard, Tab reaches the button in the area and Enter opens the file picker.\nThe upload starts at once. The area shows “Uploading...”, the entry in the “Conversion Queue” shows “Uploading...” with a percentage. Then it says “Ready to convert” and you choose format and quality.\nWhile an upload is running, clicking the area does not open a new picker; you can still drag more videos into it.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/converter.js"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/converter.js"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/app/index.html",
+          "lines": "89-107"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "videokonverter.bedienung.format-waehlen.de",
+      "tool_id": "videokonverter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Welches Zielformat soll ich im Videokonverter wählen?",
+      "keywords": [
+        "zielformat",
+        "format wählen",
+        "welches format",
+        "mp4",
+        "webm",
+        "avi",
+        "mov",
+        "mkv",
+        "ts",
+        "kompatibel",
+        "abspielen"
+      ],
+      "public_url": "https://kodinitools.com/videokonverter/app/",
+      "content": "Unter „Format:“ wählen Sie für jeden Eintrag eines von sechs Zielformaten; voreingestellt ist MP4.\n- MP4: spielt fast überall (Windows, Mac, iPhone, Android, Fernseher, Messenger, Webseiten). Im Zweifel die beste Wahl.\n- WebM: für Webseiten, ergibt meist die kleinste Datei; ältere Apple-Geräte spielen es teils nicht ab.\n- MOV: für Apple-Programme wie QuickTime oder iMovie.\n- MKV: für Mediaplayer wie VLC; Browser und iPhone spielen es oft nicht ab.\n- AVI: für ältere Geräte und Programme, die AVI verlangen.\n- TS: Transportstrom, z. B. für Receiver oder Streaming-Software.\nFLV und WMV können Sie hochladen, aber nicht als Ziel wählen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/converter.js"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/services/ffmpeg.service.ts"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/routes/convert.ts",
+          "lines": "19-20"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "videokonverter.bedienung.format-waehlen.en",
+      "tool_id": "videokonverter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Which target format should I choose in the Video Converter?",
+      "keywords": [
+        "target format",
+        "choose format",
+        "which format",
+        "mp4",
+        "webm",
+        "avi",
+        "mov",
+        "mkv",
+        "ts",
+        "compatible",
+        "play"
+      ],
+      "public_url": "https://kodinitools.com/videokonverter/app/?lang=en",
+      "content": "Under “Format:” you choose one of six target formats for each entry; MP4 is preselected.\n- MP4: plays almost everywhere (Windows, Mac, iPhone, Android, TVs, messengers, websites). The best choice if in doubt.\n- WebM: for websites, usually gives the smallest file; older Apple devices sometimes cannot play it.\n- MOV: for Apple programs such as QuickTime or iMovie.\n- MKV: for media players such as VLC; browsers and iPhones often cannot play it.\n- AVI: for older devices and programs that require AVI.\n- TS: transport stream, e.g. for receivers or streaming software.\nYou can upload FLV and WMV, but not choose them as a target.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/converter.js"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/services/ffmpeg.service.ts"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/routes/convert.ts",
+          "lines": "19-20"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "videokonverter.bedienung.qualitaet.de",
+      "tool_id": "videokonverter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Qualitätsstufen im Videokonverter: Niedrig, Mittel, Hoch, Ultra",
+      "keywords": [
+        "qualität",
+        "qualitätsstufe",
+        "niedrig",
+        "mittel",
+        "hoch",
+        "ultra",
+        "beste qualität",
+        "bildqualität",
+        "unterschied",
+        "welche stufe"
+      ],
+      "public_url": "https://kodinitools.com/videokonverter/app/",
+      "content": "Unter „Qualität:“ wählen Sie für jeden Eintrag „Niedrig“, „Mittel“, „Hoch“ oder „Ultra“; voreingestellt ist „Hoch“. Von Niedrig bis Ultra steigen Bildqualität und Dateigröße.\n- Niedrig: kleinste Datei, deutlich geringere Bildqualität; für Vorschauen oder den Versand.\n- Mittel: guter Kompromiss für E-Mail, Messenger und Webseiten.\n- Hoch: gute Bildqualität; für die meisten Zwecke passend.\n- Ultra: höchste Qualität und größte Datei; zum Archivieren oder Weiterbearbeiten.\nDie Auflösung bleibt in jeder Stufe gleich. Eine höhere Stufe macht ein unscharfes Original nicht schärfer.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/converter.js"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/services/ffmpeg.service.ts"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/types/conversion.ts",
+          "lines": "17-22"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "videokonverter.bedienung.qualitaet.en",
+      "tool_id": "videokonverter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Quality levels in the Video Converter: Low, Medium, High, Ultra",
+      "keywords": [
+        "quality",
+        "quality level",
+        "low",
+        "medium",
+        "high",
+        "ultra",
+        "best quality",
+        "picture quality",
+        "difference",
+        "which level"
+      ],
+      "public_url": "https://kodinitools.com/videokonverter/app/?lang=en",
+      "content": "Under “Quality:” you choose “Low”, “Medium”, “High” or “Ultra” for each entry; “High” is preselected. From Low to Ultra, picture quality and file size increase.\n- Low: smallest file, clearly lower picture quality; for previews or sending.\n- Medium: a good compromise for email, messengers and websites.\n- High: good picture quality; fits most purposes.\n- Ultra: highest quality and largest file; for archiving or further editing.\nThe resolution stays the same at every level. A higher level does not make a blurry original sharper.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/converter.js"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/services/ffmpeg.service.ts"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/types/conversion.ts",
+          "lines": "17-22"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "videokonverter.bedienung.konvertieren.de",
+      "tool_id": "videokonverter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Wie starte ich die Umwandlung im Videokonverter?",
+      "keywords": [
+        "konvertieren",
+        "umwandeln",
+        "umwandlung starten",
+        "start",
+        "fortschritt",
+        "prozent",
+        "wie lange",
+        "warten",
+        "status"
+      ],
+      "public_url": "https://kodinitools.com/videokonverter/app/",
+      "content": "Klicken Sie im Eintrag auf „Konvertieren“, sobald dort „Bereit zur Konvertierung“ steht. Es gelten Format und Qualität, die in diesem Eintrag markiert sind.\nDer Status wechselt kurz zu „Warten...“ und dann zu „Konvertierung...“ mit Prozentangabe und Balken. Kann der Server die Länge des Videos nicht lesen (z. B. bei Bildschirmaufnahmen aus dem Browser), läuft der Balken ohne Prozent und zeigt die schon umgewandelte Spielzeit, etwa „Konvertierung... 01:20“.\nAm Ende steht „Fertig“ mit Dateiname und Größe des Ergebnisses, und der Knopf „Herunterladen“ erscheint. Jedes Video starten Sie einzeln; einen Knopf für alle Einträge gibt es nicht.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/converter.js"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/converter.js"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/converter.js"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/services/media-probe.service.ts",
+          "lines": "1-60"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "videokonverter.bedienung.konvertieren.en",
+      "tool_id": "videokonverter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "How do I start the conversion in the Video Converter?",
+      "keywords": [
+        "convert",
+        "start conversion",
+        "start",
+        "progress",
+        "percent",
+        "how long",
+        "wait",
+        "status"
+      ],
+      "public_url": "https://kodinitools.com/videokonverter/app/?lang=en",
+      "content": "Click “Convert” in the entry as soon as it says “Ready to convert”. The format and quality highlighted in that entry are used.\nThe status briefly changes to “Waiting...” and then to “Converting...” with a percentage and a bar. If the server cannot read the length of the video (e.g. screen recordings made in the browser), the bar runs without a percentage and shows the playing time converted so far, such as “Converting... 01:20”.\nAt the end it says “Completed” with the file name and size of the result, and the “Download” button appears. You start each video separately; there is no button for all entries.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/converter.js"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/converter.js"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/converter.js"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/services/media-probe.service.ts",
+          "lines": "1-60"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "videokonverter.bedienung.herunterladen.de",
+      "tool_id": "videokonverter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Wie lade ich das umgewandelte Video herunter?",
+      "keywords": [
+        "herunterladen",
+        "download",
+        "ergebnis",
+        "datei sichern",
+        "speichern unter",
+        "dateiname",
+        "ordner",
+        "wo ist die datei",
+        "downloads"
+      ],
+      "public_url": "https://kodinitools.com/videokonverter/app/",
+      "content": "Klicken Sie im Eintrag mit „Fertig“ auf „Herunterladen“.\n- In Chrome und Edge am Computer öffnet sich „Speichern unter“: Sie wählen Ordner und Namen. Schließen Sie das Fenster ohne Speichern, bleibt der Eintrag stehen und Sie können es erneut versuchen.\n- In Firefox, Safari und auf dem Handy landet die Datei direkt im Download-Ordner (auf dem iPhone in „Dateien“ unter „Downloads“).\nDer vorgeschlagene Name ist der Name des Originals mit der neuen Endung, z. B. „urlaub.mp4“ aus „urlaub.mov“.\nNach dem Download verschwindet der Eintrag, und das Ergebnis wird auf dem Server gelöscht. Sie können es also nur einmal laden. Laden Sie es nicht, wird es nach etwa 15 Minuten gelöscht.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/converter.js"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/routes/convert.ts",
+          "lines": "211-246"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "videokonverter.bedienung.herunterladen.en",
+      "tool_id": "videokonverter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "How do I download the converted video?",
+      "keywords": [
+        "download",
+        "result",
+        "get file",
+        "save as",
+        "file name",
+        "folder",
+        "where is the file",
+        "downloads"
+      ],
+      "public_url": "https://kodinitools.com/videokonverter/app/?lang=en",
+      "content": "Click “Download” in the entry that shows “Completed”.\n- In Chrome and Edge on a computer, “Save as” opens: you choose the folder and name. If you close the window without saving, the entry stays and you can try again.\n- In Firefox, Safari and on phones, the file goes straight to the downloads folder (on iPhone in “Files” under “Downloads”).\nThe suggested name is the original name with the new extension, e.g. “holiday.mp4” from “holiday.mov”.\nAfter the download the entry disappears and the result is deleted on the server, so you can download it only once. If you do not download it, it is deleted after about 15 minutes.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/converter.js"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/routes/convert.ts",
+          "lines": "211-246"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "videokonverter.bedienung.entfernen-abbrechen.de",
+      "tool_id": "videokonverter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Video aus der Liste entfernen oder Umwandlung abbrechen",
+      "keywords": [
+        "entfernen",
+        "abbrechen",
+        "umwandlung abbrechen",
+        "breche",
+        "abbruch",
+        "stoppen",
+        "löschen",
+        "cancel",
+        "aus der liste",
+        "warteschlange",
+        "upload abbrechen",
+        "umwandlung stoppen"
+      ],
+      "public_url": "https://kodinitools.com/videokonverter/app/",
+      "content": "Jeder Eintrag hat den Knopf „Entfernen“. Er wirkt je nach Stand:\n- Beim Hochladen: Der Upload wird abgebrochen.\n- Bei „Bereit zur Konvertierung“: Das hochgeladene Video wird auf dem Server gelöscht.\n- Bei „Konvertierung...“: Die Umwandlung wird gestoppt, Quelle und Teilergebnis werden gelöscht.\n- Bei „Fertig“: Das Ergebnis wird gelöscht, ohne dass Sie es laden.\nEinen eigenen Knopf „Abbrechen“ gibt es nicht. Eine Rückfrage kommt nicht; ein entferntes Video laden Sie bei Bedarf neu hoch.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/converter.js"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/routes/convert.ts",
+          "lines": "249-288"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/services/process-manager.service.ts",
+          "lines": "67-99"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "videokonverter.bedienung.entfernen-abbrechen.en",
+      "tool_id": "videokonverter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Remove a video from the list or cancel the conversion",
+      "keywords": [
+        "remove",
+        "cancel",
+        "cancel conversion",
+        "stop",
+        "delete",
+        "abort",
+        "from the list",
+        "remove from queue",
+        "queue",
+        "cancel upload",
+        "stop conversion"
+      ],
+      "public_url": "https://kodinitools.com/videokonverter/app/?lang=en",
+      "content": "Every entry has a “Remove” button. What it does depends on the stage:\n- While uploading: the upload is cancelled.\n- At “Ready to convert”: the uploaded video is deleted on the server.\n- At “Converting...”: the conversion is stopped, and the source and partial result are deleted.\n- At “Completed”: the result is deleted without being downloaded.\nThere is no separate “Cancel” button. There is no confirmation; if needed, upload a removed video again.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/converter.js"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/routes/convert.ts",
+          "lines": "249-288"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/services/process-manager.service.ts",
+          "lines": "67-99"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "videokonverter.bedienung.sprache-design.de",
+      "tool_id": "videokonverter",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Videokonverter auf Englisch oder im Dunkelmodus nutzen",
+      "keywords": [
+        "sprache",
+        "englisch",
+        "deutsch",
+        "language",
+        "dunkelmodus",
+        "hellmodus",
+        "dark mode",
+        "design",
+        "thema",
+        "umstellen"
+      ],
+      "public_url": "https://kodinitools.com/videokonverter/app/",
+      "content": "Sprache und Hell/Dunkel stellen Sie in der KodiniTools-Navigation oben auf der Seite um. Die Einträge in der „Konvertierungswarteschlange“ wechseln sofort mit, auch während einer Umwandlung.\nDie englische Fassung erreichen Sie auch direkt mit „?lang=en“, z. B. https://kodinitools.com/videokonverter/app/?lang=en. Ihr Browser merkt sich Sprache und Design für den nächsten Besuch.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/i18n.js"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/theme.js"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/kodini-header.js"
+        }
+      ]
+    },
+    {
+      "id": "videokonverter.bedienung.sprache-design.en",
+      "tool_id": "videokonverter",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Use the Video Converter in German or in dark mode",
+      "keywords": [
+        "language",
+        "german",
+        "english",
+        "dark mode",
+        "light mode",
+        "theme",
+        "design",
+        "switch"
+      ],
+      "public_url": "https://kodinitools.com/videokonverter/app/?lang=en",
+      "content": "You switch the language and light/dark mode in the KodiniTools navigation at the top of the page. The entries in the “Conversion Queue” change at once, even during a conversion.\nThe English version is also available directly with “?lang=en”, e.g. https://kodinitools.com/videokonverter/app/?lang=en. Your browser remembers the language and design for your next visit.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/i18n.js"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/theme.js"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/kodini-header.js"
+        }
+      ]
+    },
+    {
+      "id": "videokonverter.technik.eingabeformate.de",
+      "tool_id": "videokonverter",
+      "lang": "de",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Welche Videos nimmt der Videokonverter an?",
+      "keywords": [
+        "eingabeformate",
+        "welche dateien",
+        "welche videos",
+        "unterstützte formate",
+        "flv",
+        "wmv",
+        "m4v",
+        "3gp",
+        "iphone",
+        "hevc",
+        "mts",
+        "bildschirmaufnahme"
+      ],
+      "public_url": "https://kodinitools.com/videokonverter/app/",
+      "content": "Angenommen werden MP4, WebM, AVI, MOV, MKV, FLV, WMV und TS bis 5 GB pro Datei. Im Auswahlfenster stehen nur diese Endungen.\nZiehen Sie eine andere Datei ins Feld, wird sie ebenfalls angenommen, wenn Ihr Browser sie als Video erkennt (z. B. M4V oder 3GP). Ob die Umwandlung klappt, hängt dann von der Datei ab.\niPhone-Videos (MOV, auch HEVC und HDR) und Bildschirmaufnahmen als WebM funktionieren. HDR-Videos werden in ein normales Bild umgewandelt; die Farben können dabei etwas blasser wirken.\nReine Audiodateien wie MP3 lehnt der Videokonverter ab („Keine Videodatei“); dafür gibt es den Audio-Konverter und den MP3-Konverter.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/converter.js"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/converter.js"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/middleware/upload.middleware.ts",
+          "lines": "19-28"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/config.ts",
+          "lines": "10-16"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/app/index.html",
+          "lines": "105"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "videokonverter.technik.eingabeformate.en",
+      "tool_id": "videokonverter",
+      "lang": "en",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Which videos does the Video Converter accept?",
+      "keywords": [
+        "input formats",
+        "which files",
+        "which videos",
+        "supported formats",
+        "flv",
+        "wmv",
+        "m4v",
+        "3gp",
+        "iphone",
+        "hevc",
+        "mts",
+        "screen recording"
+      ],
+      "public_url": "https://kodinitools.com/videokonverter/app/?lang=en",
+      "content": "MP4, WebM, AVI, MOV, MKV, FLV, WMV and TS up to 5 GB per file are accepted. The file picker shows only these extensions.\nIf you drag another file into the area, it is also accepted if your browser recognises it as a video (e.g. M4V or 3GP). Whether the conversion works then depends on the file.\niPhone videos (MOV, including HEVC and HDR) and screen recordings as WebM work. HDR videos are converted to a normal picture; colours may look a little paler.\nThe Video Converter rejects pure audio files such as MP3 (“Not a video file”); use the Audio Converter or the MP3 Converter for those.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/converter.js"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/converter.js"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/middleware/upload.middleware.ts",
+          "lines": "19-28"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/config.ts",
+          "lines": "10-16"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/app/index.html",
+          "lines": "105"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "videokonverter.technik.einstellungen-ergebnis.de",
+      "tool_id": "videokonverter",
+      "lang": "de",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Was ändert der Videokonverter am Video? Auflösung, Bildrate, Ton",
+      "keywords": [
+        "auflösung",
+        "bildrate",
+        "fps",
+        "30 fps",
+        "60 fps",
+        "bilder pro sekunde",
+        "ton",
+        "audio",
+        "codec",
+        "h.264",
+        "vp9",
+        "einstellungen",
+        "ruckelt",
+        "flüssig"
+      ],
+      "public_url": "https://kodinitools.com/videokonverter/app/",
+      "content": "Der Videokonverter arbeitet mit festen Einstellungen; außer Format und Qualität lässt sich nichts wählen.\n- Auflösung: bleibt wie im Original.\n- Bildrate: Das Ergebnis hat immer 30 Bilder pro Sekunde. Ein 60-fps-Video wirkt dadurch weniger flüssig, 24 oder 25 fps werden auf 30 aufgefüllt.\n- Video: H.264 bei MP4, MOV, MKV und TS, VP9 bei WebM, MPEG-4 bei AVI.\n- Ton: 128 kbit/s, als AAC (MP4, MOV, MKV, TS), Opus (WebM) oder MP3 (AVI). Videos ohne Ton bleiben ohne Ton.\nLänge, Bildausschnitt und Drehung bleiben unverändert.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/services/ffmpeg.service.ts"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/types/conversion.ts",
+          "lines": "1-22"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "videokonverter.technik.einstellungen-ergebnis.en",
+      "tool_id": "videokonverter",
+      "lang": "en",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "What does the Video Converter change? Resolution, frame rate, sound",
+      "keywords": [
+        "resolution",
+        "frame rate",
+        "fps",
+        "30 fps",
+        "60 fps",
+        "frames per second",
+        "sound",
+        "audio",
+        "codec",
+        "h.264",
+        "vp9",
+        "settings",
+        "choppy",
+        "smooth"
+      ],
+      "public_url": "https://kodinitools.com/videokonverter/app/?lang=en",
+      "content": "The Video Converter uses fixed settings; apart from format and quality, nothing can be chosen.\n- Resolution: stays as in the original.\n- Frame rate: the result always has 30 frames per second. A 60 fps video therefore looks less smooth; 24 or 25 fps are filled up to 30.\n- Video: H.264 for MP4, MOV, MKV and TS, VP9 for WebM, MPEG-4 for AVI.\n- Sound: 128 kbit/s, as AAC (MP4, MOV, MKV, TS), Opus (WebM) or MP3 (AVI). Videos without sound stay without sound.\nLength, framing and rotation stay unchanged.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/services/ffmpeg.service.ts"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/types/conversion.ts",
+          "lines": "1-22"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "videokonverter.technik.dateigroesse.de",
+      "tool_id": "videokonverter",
+      "lang": "de",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Warum ist das umgewandelte Video größer oder kleiner als das Original?",
+      "keywords": [
+        "dateigröße",
+        "größer",
+        "kleiner",
+        "größer als original",
+        "mb",
+        "speicherplatz",
+        "datei zu groß geworden",
+        "komprimieren"
+      ],
+      "public_url": "https://kodinitools.com/videokonverter/app/",
+      "content": "Die Größe des Ergebnisses hängt von Qualitätsstufe, Zielformat und Inhalt ab, nicht von der Größe des Originals.\n- Handyvideos (z. B. HEVC vom iPhone) sind sehr effizient gespeichert. In MP4 mit „Hoch“ oder „Ultra“ kann das Ergebnis deshalb größer werden als das Original.\n- Kleinere Dateien erhalten Sie mit „Mittel“ oder „Niedrig“ oder mit dem Format WebM.\n- Viel Bewegung und feine Details (Sport, Wasser, Laub) brauchen mehr Platz als ruhige Bilder.\nEine bestimmte Zielgröße in MB können Sie nicht vorgeben.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/services/ffmpeg.service.ts"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/types/conversion.ts",
+          "lines": "17-22"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "videokonverter.technik.dateigroesse.en",
+      "tool_id": "videokonverter",
+      "lang": "en",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Why is the converted video larger or smaller than the original?",
+      "keywords": [
+        "file size",
+        "larger",
+        "smaller",
+        "bigger than original",
+        "mb",
+        "storage",
+        "file got bigger",
+        "compress"
+      ],
+      "public_url": "https://kodinitools.com/videokonverter/app/?lang=en",
+      "content": "The size of the result depends on quality level, target format and content, not on the size of the original.\n- Phone videos (e.g. HEVC from an iPhone) are stored very efficiently. In MP4 with “High” or “Ultra” the result can therefore be larger than the original.\n- You get smaller files with “Medium” or “Low”, or with the WebM format.\n- Lots of motion and fine detail (sport, water, leaves) need more space than calm pictures.\nYou cannot set a target size in MB.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/services/ffmpeg.service.ts"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/types/conversion.ts",
+          "lines": "17-22"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "videokonverter.technik.datenschutz.de",
+      "tool_id": "videokonverter",
+      "lang": "de",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Videokonverter: Was passiert mit meinem Video, wann wird es gelöscht?",
+      "keywords": [
+        "datenschutz",
+        "gelöscht",
+        "löschen",
+        "wann gelöscht",
+        "privat",
+        "sicher",
+        "server",
+        "upload",
+        "wer sieht",
+        "ki-training",
+        "deutschland",
+        "speicherdauer"
+      ],
+      "public_url": "https://kodinitools.com/videokonverter/",
+      "content": "Ihr Video wird verschlüsselt auf den KodiniTools-Server (Standort Deutschland) hochgeladen und dort automatisch mit FFmpeg umgewandelt. Es wird nicht für KI-Training verwendet.\n- Das Original wird gelöscht, sobald die Umwandlung fertig ist.\n- Das Ergebnis wird direkt nach Ihrem Download gelöscht.\n- Laden Sie es nicht herunter oder starten Sie keine Umwandlung, wird die Datei nach etwa 15 Minuten gelöscht (die Prüfung läuft alle 5 Minuten).\n- Mit „Entfernen“ oder bei einem Fehler werden die Dateien sofort gelöscht.\nIhre Aufträge sieht nur Ihr Browser (siehe Frage zum Cookie). Die Datenschutzerklärung nennt als Höchstgrenze für alle Server-Werkzeuge 12 Stunden.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/routes/convert.ts",
+          "lines": "94-156"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/routes/convert.ts",
+          "lines": "211-288"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/services/ffmpeg.service.ts"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/services/cleanup.service.ts",
+          "lines": "19-53"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/config.ts",
+          "lines": "23-26"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/services/process-manager.service.ts",
+          "lines": "130-174"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "videokonverter.technik.datenschutz.en",
+      "tool_id": "videokonverter",
+      "lang": "en",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Video Converter: what happens to my video, when is it deleted?",
+      "keywords": [
+        "privacy",
+        "deleted",
+        "delete",
+        "when deleted",
+        "private",
+        "secure",
+        "server",
+        "upload",
+        "who can see",
+        "ai training",
+        "germany",
+        "retention"
+      ],
+      "public_url": "https://kodinitools.com/videokonverter/?lang=en",
+      "content": "Your video is uploaded encrypted to the KodiniTools server (located in Germany) and converted there automatically with FFmpeg. It is not used for AI training.\n- The original is deleted as soon as the conversion is finished.\n- The result is deleted right after your download.\n- If you do not download it or never start a conversion, the file is deleted after about 15 minutes (the check runs every 5 minutes).\n- With “Remove” or after an error, the files are deleted at once.\nOnly your browser can see your jobs (see the question about the cookie). The privacy policy states 12 hours as the upper limit for all server tools.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/routes/convert.ts",
+          "lines": "94-156"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/routes/convert.ts",
+          "lines": "211-288"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/services/ffmpeg.service.ts"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/services/cleanup.service.ts",
+          "lines": "19-53"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/config.ts",
+          "lines": "23-26"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/services/process-manager.service.ts",
+          "lines": "130-174"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "videokonverter.technik.cookie-eigene-auftraege.de",
+      "tool_id": "videokonverter",
+      "lang": "de",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Warum setzt der Videokonverter ein Cookie? Sieht jemand anderes meine Videos?",
+      "keywords": [
+        "cookie",
+        "vk_owner",
+        "andere nutzer",
+        "fremde videos",
+        "wer sieht",
+        "sitzung",
+        "anderes gerät",
+        "anderer browser",
+        "privat"
+      ],
+      "public_url": "https://kodinitools.com/videokonverter/app/",
+      "content": "Nein, andere sehen Ihre Videos nicht. Beim ersten Aufruf setzt der Videokonverter das Cookie „vk_owner“ mit einer zufälligen Kennung. Uploads, Fortschritt, Ergebnisse und Downloads gehören zu dieser Kennung; andere Browser bekommen sie nicht zu sehen, auch nicht mit dem Link.\nDas Cookie enthält keine persönlichen Daten, dient nicht der Werbung oder Statistik und läuft 24 Stunden nach Ihrem letzten Besuch ab.\nDeshalb sehen Sie Ihre Aufträge auch nur in demselben Browser. Auf einem anderen Gerät, in einem privaten Fenster oder nach dem Löschen der Cookies ist die Liste leer. Blockiert Ihr Browser Cookies für kodinitools.com, funktioniert der Videokonverter nicht.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/services/owner.service.ts",
+          "lines": "1-59"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/routes/convert.ts",
+          "lines": "23-91"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/websocket.ts",
+          "lines": "1-45"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "videokonverter.technik.cookie-eigene-auftraege.en",
+      "tool_id": "videokonverter",
+      "lang": "en",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Why does the Video Converter set a cookie? Can anyone else see my videos?",
+      "keywords": [
+        "cookie",
+        "vk_owner",
+        "other users",
+        "other people",
+        "who can see",
+        "session",
+        "other device",
+        "other browser",
+        "private"
+      ],
+      "public_url": "https://kodinitools.com/videokonverter/app/?lang=en",
+      "content": "No, others cannot see your videos. On the first visit the Video Converter sets the cookie “vk_owner” with a random ID. Uploads, progress, results and downloads belong to this ID; other browsers cannot see them, not even with the link.\nThe cookie contains no personal data, is not used for ads or statistics and expires 24 hours after your last visit.\nThat is why you see your jobs only in the same browser. On another device, in a private window or after deleting cookies, the list is empty. If your browser blocks cookies for kodinitools.com, the Video Converter does not work.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/services/owner.service.ts",
+          "lines": "1-59"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/routes/convert.ts",
+          "lines": "23-91"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/websocket.ts",
+          "lines": "1-45"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "videokonverter.technik.neu-laden.de",
+      "tool_id": "videokonverter",
+      "lang": "de",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Bleiben meine Videos im Videokonverter, wenn ich die Seite neu lade?",
+      "keywords": [
+        "neu laden",
+        "aktualisieren",
+        "seite geschlossen",
+        "tab geschlossen",
+        "später weitermachen",
+        "wiederherstellen",
+        "liste weg",
+        "f5"
+      ],
+      "public_url": "https://kodinitools.com/videokonverter/app/",
+      "content": "Meist ja. Beim Öffnen holt der Videokonverter Ihre Aufträge vom Server zurück: hochgeladene Videos („Bereit zur Konvertierung“), laufende Umwandlungen und fertige Ergebnisse zum Herunterladen.\nDas klappt nur im selben Browser und nur, solange die Dateien noch auf dem Server liegen, also etwa 15 Minuten nach Upload bzw. Ende der Umwandlung. Laufende Umwandlungen arbeiten auch bei geschlossener Seite weiter.\nEin Upload, der beim Neuladen noch lief, ist abgebrochen; laden Sie dieses Video erneut hoch. Nach einer Wartung des Servers kann die Liste ebenfalls leer sein.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/converter.js"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/routes/convert.ts",
+          "lines": "33-91"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/services/job-store.service.ts",
+          "lines": "1-104"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "videokonverter.technik.neu-laden.en",
+      "tool_id": "videokonverter",
+      "lang": "en",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Do my videos stay in the Video Converter when I reload the page?",
+      "keywords": [
+        "reload",
+        "refresh",
+        "page closed",
+        "tab closed",
+        "continue later",
+        "restore",
+        "list gone",
+        "f5"
+      ],
+      "public_url": "https://kodinitools.com/videokonverter/app/?lang=en",
+      "content": "Usually yes. When it opens, the Video Converter fetches your jobs back from the server: uploaded videos (“Ready to convert”), running conversions and finished results to download.\nThis only works in the same browser and only while the files are still on the server, i.e. about 15 minutes after the upload or the end of the conversion. Running conversions continue even when the page is closed.\nAn upload that was still running when you reloaded is cancelled; upload that video again. After server maintenance the list can also be empty.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/converter.js"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/routes/convert.ts",
+          "lines": "33-91"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/services/job-store.service.ts",
+          "lines": "1-104"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "videokonverter.technik.grenzen.de",
+      "tool_id": "videokonverter",
+      "lang": "de",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Wie viele Videos kann ich umwandeln? Größe, Anzahl und Dauer im Videokonverter",
+      "keywords": [
+        "grenzen",
+        "limit",
+        "maximal",
+        "wie viele",
+        "wie viele videos",
+        "videos umwandeln",
+        "anzahl",
+        "5 gb",
+        "wie lang",
+        "maximale länge",
+        "stunde",
+        "begrenzung",
+        "zu viele"
+      ],
+      "public_url": "https://kodinitools.com/videokonverter/app/",
+      "content": "- Größe: höchstens 5 GB pro Video. Eine Grenze für die Spieldauer gibt es nicht.\n- Dauer der Umwandlung: höchstens 1 Stunde pro Video, danach wird sie abgebrochen. Bei sehr langen oder großen Videos hilft „Niedrig“ oder „Mittel“.\n- Anzahl: Sie können mehrere Videos gleichzeitig hochladen. Pro Internetanschluss sind innerhalb von 15 Minuten höchstens 10 Uploads, 20 Umwandlungen und 30 Downloads möglich.\n- Wartezeit: Starten Sie die Umwandlung innerhalb von etwa 15 Minuten nach dem Upload, sonst ist das Video gelöscht.\n- Speicherplatz: Ist der Server gerade voll, wird der Upload abgelehnt.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/config.ts",
+          "lines": "10-48"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/middleware/rate-limit.middleware.ts",
+          "lines": "1-34"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/services/process-manager.service.ts",
+          "lines": "14-34"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/routes/convert.ts",
+          "lines": "120-135"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/services/cleanup.service.ts",
+          "lines": "35-40"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "videokonverter.technik.grenzen.en",
+      "tool_id": "videokonverter",
+      "lang": "en",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "How many videos can I convert? Size, number and duration in the Video Converter",
+      "keywords": [
+        "limits",
+        "limit",
+        "maximum",
+        "how many",
+        "how many videos",
+        "convert videos",
+        "number",
+        "5 gb",
+        "how long",
+        "maximum length",
+        "hour",
+        "restriction",
+        "too many"
+      ],
+      "public_url": "https://kodinitools.com/videokonverter/app/?lang=en",
+      "content": "- Size: at most 5 GB per video. There is no limit on playing time.\n- Conversion time: at most 1 hour per video; after that it is cancelled. For very long or large videos, “Low” or “Medium” helps.\n- Number: you can upload several videos at the same time. Per internet connection, at most 10 uploads, 20 conversions and 30 downloads are possible within 15 minutes.\n- Waiting time: start the conversion within about 15 minutes of the upload, otherwise the video has been deleted.\n- Storage: if the server is currently full, the upload is refused.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/config.ts",
+          "lines": "10-48"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/middleware/rate-limit.middleware.ts",
+          "lines": "1-34"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/services/process-manager.service.ts",
+          "lines": "14-34"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/routes/convert.ts",
+          "lines": "120-135"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/services/cleanup.service.ts",
+          "lines": "35-40"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "videokonverter.technik.dauer.de",
+      "tool_id": "videokonverter",
+      "lang": "de",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Wie lange dauert eine Umwandlung im Videokonverter?",
+      "keywords": [
+        "dauer",
+        "wie lange",
+        "langsam",
+        "schneller",
+        "geschwindigkeit",
+        "dauert ewig",
+        "zeit",
+        "warten"
+      ],
+      "public_url": "https://kodinitools.com/videokonverter/app/",
+      "content": "Die Zeit setzt sich aus Hochladen und Umwandeln zusammen.\n- Hochladen: hängt von Ihrer Internetverbindung ab und ist bei großen Videos meist der längste Teil. Der Fortschritt steht in Prozent beim Eintrag.\n- Umwandeln: hängt von Länge, Auflösung, Zielformat, Qualitätsstufe und Auslastung des Servers ab.\nNach spätestens 1 Stunde Umwandlung beendet der Server den Auftrag. Lassen Sie die Seite offen, bis „Fertig“ erscheint; sonst holen Sie das Ergebnis nach dem Neuladen innerhalb von etwa 15 Minuten ab.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/services/ffmpeg.service.ts"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/services/process-manager.service.ts",
+          "lines": "14-34"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/converter.js"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "videokonverter.technik.dauer.en",
+      "tool_id": "videokonverter",
+      "lang": "en",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "How long does a conversion take in the Video Converter?",
+      "keywords": [
+        "duration",
+        "how long",
+        "slow",
+        "faster",
+        "speed",
+        "takes forever",
+        "time",
+        "wait"
+      ],
+      "public_url": "https://kodinitools.com/videokonverter/app/?lang=en",
+      "content": "The time consists of uploading and converting.\n- Uploading: depends on your internet connection and is usually the longest part for large videos. The progress is shown as a percentage in the entry.\n- Converting: depends on length, resolution, target format, quality level and server load.\nThe server ends the job after at most 1 hour of converting. Keep the page open until “Completed” appears; otherwise, reload and collect the result within about 15 minutes.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/services/ffmpeg.service.ts"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/services/process-manager.service.ts",
+          "lines": "14-34"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/converter.js"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "videokonverter.technik.browser-geraete.de",
+      "tool_id": "videokonverter",
+      "lang": "de",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Funktioniert der Videokonverter auf dem Handy und in jedem Browser?",
+      "keywords": [
+        "handy",
+        "smartphone",
+        "iphone",
+        "android",
+        "tablet",
+        "ipad",
+        "browser",
+        "safari",
+        "firefox",
+        "chrome",
+        "mobil"
+      ],
+      "public_url": "https://kodinitools.com/videokonverter/app/",
+      "content": "Ja, er läuft in aktuellen Browsern am Computer, Tablet und Handy. Gerechnet wird auf dem Server, Ihr Gerät muss nur hochladen und herunterladen.\n- Auf dem Handy wählen Sie das Video über das Feld aus der Galerie oder den Dateien. Lassen Sie den Bildschirm beim Hochladen an; im Hintergrund kann der Browser den Upload anhalten.\n- Das Fenster „Speichern unter“ gibt es nur in Chrome und Edge am Computer. Sonst landet das Ergebnis im Download-Ordner.\n- Firmen-Netze oder VPNs, die Live-Verbindungen sperren, zeigen dauerhaft „Getrennt“. Dann fehlen Fortschritt und „Fertig“; laden Sie die Seite nach einigen Minuten neu.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/converter.js"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/converter.js"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "videokonverter.technik.browser-geraete.en",
+      "tool_id": "videokonverter",
+      "lang": "en",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Does the Video Converter work on phones and in every browser?",
+      "keywords": [
+        "phone",
+        "smartphone",
+        "iphone",
+        "android",
+        "tablet",
+        "ipad",
+        "browser",
+        "safari",
+        "firefox",
+        "chrome",
+        "mobile"
+      ],
+      "public_url": "https://kodinitools.com/videokonverter/app/?lang=en",
+      "content": "Yes, it runs in current browsers on computers, tablets and phones. The work is done on the server; your device only uploads and downloads.\n- On a phone, choose the video from the gallery or files via the area. Keep the screen on while uploading; in the background the browser may pause the upload.\n- The “Save as” window exists only in Chrome and Edge on a computer. Otherwise the result goes to the downloads folder.\n- Company networks or VPNs that block live connections show “Disconnected” permanently. Progress and “Completed” are then missing; reload the page after a few minutes.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/converter.js"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/converter.js"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "videokonverter.faq.nur-ton.de",
+      "tool_id": "videokonverter",
+      "lang": "de",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Kann ich mit dem Videokonverter nur den Ton als MP3 speichern?",
+      "keywords": [
+        "ton",
+        "audio",
+        "mp3",
+        "nur ton",
+        "tonspur",
+        "musik aus video",
+        "audio extrahieren",
+        "wav",
+        "m4a"
+      ],
+      "public_url": "https://kodinitools.com/videokonverter/app/",
+      "content": "Nein. Der Videokonverter erzeugt immer ein Video (MP4, WebM, AVI, MOV, MKV oder TS) mit Bild und Ton.\nFür eine reine Audiodatei nutzen Sie den Audio-Konverter: Er nimmt WebM-Dateien an und wandelt bei Videos nur den Ton um. Wandeln Sie ein anderes Video also zuerst hier in WebM um und laden Sie das Ergebnis dann in den Audio-Konverter. Der MP3-Konverter nimmt keine Videos an.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/routes/convert.ts",
+          "lines": "19-20"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/converter.js"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "videokonverter.faq.nur-ton.en",
+      "tool_id": "videokonverter",
+      "lang": "en",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Can I save only the sound as MP3 with the Video Converter?",
+      "keywords": [
+        "sound",
+        "audio",
+        "mp3",
+        "audio only",
+        "audio track",
+        "music from video",
+        "extract audio",
+        "wav",
+        "m4a"
+      ],
+      "public_url": "https://kodinitools.com/videokonverter/app/?lang=en",
+      "content": "No. The Video Converter always creates a video (MP4, WebM, AVI, MOV, MKV or TS) with picture and sound.\nFor a pure audio file, use the Audio Converter: it accepts WebM files and converts only the sound of videos. So first convert another video to WebM here, then load the result into the Audio Converter. The MP3 Converter does not accept videos.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/routes/convert.ts",
+          "lines": "19-20"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/converter.js"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "videokonverter.faq.nicht-moeglich.de",
+      "tool_id": "videokonverter",
+      "lang": "de",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Kann der Videokonverter kürzen, drehen, die Auflösung ändern oder GIFs erstellen?",
+      "keywords": [
+        "kürzen",
+        "drehen",
+        "auflösung ändern",
+        "verkleinern",
+        "gif",
+        "zusammenfügen",
+        "untertitel",
+        "zuschneiden",
+        "stumm",
+        "wasserzeichen",
+        "bearbeiten"
+      ],
+      "public_url": "https://kodinitools.com/videokonverter/app/",
+      "content": "Nein. Der Videokonverter ändert nur Format und Qualität. Nicht möglich sind unter anderem:\n- Kürzen, Teile entfernen oder mehrere Videos zusammenfügen\n- Drehen, Spiegeln oder den Bildausschnitt ändern\n- Auflösung oder Bildrate wählen (die Auflösung bleibt, die Bildrate ist immer 30 fps)\n- Ton entfernen, Untertitel oder Wasserzeichen einfügen\n- GIF, WMV oder FLV als Ziel\nFür kleinere Dateien wählen Sie eine niedrigere Qualitätsstufe oder WebM.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/services/ffmpeg.service.ts"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/converter.js"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "videokonverter.faq.nicht-moeglich.en",
+      "tool_id": "videokonverter",
+      "lang": "en",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Can the Video Converter trim, rotate, change the resolution or create GIFs?",
+      "keywords": [
+        "trim",
+        "rotate",
+        "change resolution",
+        "resize",
+        "gif",
+        "merge",
+        "subtitles",
+        "crop",
+        "mute",
+        "watermark",
+        "edit"
+      ],
+      "public_url": "https://kodinitools.com/videokonverter/app/?lang=en",
+      "content": "No. The Video Converter changes only format and quality. Among other things, it cannot:\n- trim, remove parts or join several videos\n- rotate, flip or change the framing\n- choose the resolution or frame rate (the resolution stays, the frame rate is always 30 fps)\n- remove the sound, add subtitles or watermarks\n- output GIF, WMV or FLV\nFor smaller files, choose a lower quality level or WebM.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/services/ffmpeg.service.ts"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/converter.js"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "videokonverter.faq.link-youtube.de",
+      "tool_id": "videokonverter",
+      "lang": "de",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Kann ich ein Video per Link (z. B. YouTube) umwandeln?",
+      "keywords": [
+        "link",
+        "url",
+        "youtube",
+        "instagram",
+        "tiktok",
+        "online video",
+        "herunterladen von",
+        "webseite",
+        "cloud",
+        "google drive"
+      ],
+      "public_url": "https://kodinitools.com/videokonverter/app/",
+      "content": "Nein. Der Videokonverter wandelt nur Dateien um, die Sie von Ihrem Gerät hochladen. Videos von Plattformen wie YouTube, Instagram oder TikTok zu laden, bietet KodiniTools nicht an. Ein Abruf aus Cloud-Speichern wie Google Drive oder Dropbox gibt es ebenfalls nicht; laden Sie die Datei zuerst auf Ihr Gerät.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/converter.js"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/routes/convert.ts",
+          "lines": "94-156"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "videokonverter.faq.link-youtube.en",
+      "tool_id": "videokonverter",
+      "lang": "en",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Can I convert a video from a link (e.g. YouTube)?",
+      "keywords": [
+        "link",
+        "url",
+        "youtube",
+        "instagram",
+        "tiktok",
+        "online video",
+        "download from",
+        "website",
+        "cloud",
+        "google drive"
+      ],
+      "public_url": "https://kodinitools.com/videokonverter/app/?lang=en",
+      "content": "No. The Video Converter only converts files you upload from your device. KodiniTools does not offer downloading videos from platforms such as YouTube, Instagram or TikTok. Fetching from cloud storage such as Google Drive or Dropbox is not available either; download the file to your device first.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/converter.js"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/routes/convert.ts",
+          "lines": "94-156"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "videokonverter.anleitung.mov-zu-mp4.de",
+      "tool_id": "videokonverter",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "iPhone-Video (MOV) in MP4 umwandeln",
+      "keywords": [
+        "mov in mp4",
+        "mov zu mp4",
+        "iphone video",
+        "iphone",
+        "quicktime",
+        "windows abspielen",
+        "hevc",
+        "mov umwandeln"
+      ],
+      "public_url": "https://kodinitools.com/videokonverter/app/",
+      "content": "1. Öffnen Sie https://kodinitools.com/videokonverter/app/.\n2. Ziehen Sie die MOV-Datei auf „Videodateien hier ablegen“ oder klicken Sie in das Feld. Auf dem iPhone wählen Sie das Video aus „Fotos“ oder „Dateien“.\n3. Warten Sie, bis „Bereit zur Konvertierung“ erscheint.\n4. Lassen Sie „Format:“ auf MP4 und „Qualität:“ auf „Hoch“ (für kleinere Dateien „Mittel“).\n5. Klicken Sie auf „Konvertieren“ und warten Sie auf „Fertig“.\n6. Klicken Sie auf „Herunterladen“.\nDas MP4 nutzt H.264 und spielt damit auch unter Windows, auf Android und auf älteren Geräten. HDR-Aufnahmen können danach etwas blasser wirken.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/converter.js"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/services/ffmpeg.service.ts"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "videokonverter.anleitung.mov-zu-mp4.en",
+      "tool_id": "videokonverter",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Convert an iPhone video (MOV) to MP4",
+      "keywords": [
+        "mov to mp4",
+        "iphone video",
+        "iphone",
+        "quicktime",
+        "play on windows",
+        "hevc",
+        "convert mov"
+      ],
+      "public_url": "https://kodinitools.com/videokonverter/app/?lang=en",
+      "content": "1. Open https://kodinitools.com/videokonverter/app/?lang=en.\n2. Drag the MOV file onto “Drop video files here” or click the area. On iPhone, choose the video from “Photos” or “Files”.\n3. Wait until “Ready to convert” appears.\n4. Leave “Format:” at MP4 and “Quality:” at “High” (“Medium” for smaller files).\n5. Click “Convert” and wait for “Completed”.\n6. Click “Download”.\nThe MP4 uses H.264 and therefore also plays on Windows, Android and older devices. HDR recordings may look a little paler afterwards.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/converter.js"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/services/ffmpeg.service.ts"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "videokonverter.anleitung.webm-zu-mp4.de",
+      "tool_id": "videokonverter",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "WebM (z. B. Bildschirmaufnahme) in MP4 umwandeln",
+      "keywords": [
+        "webm in mp4",
+        "webm zu mp4",
+        "bildschirmaufnahme",
+        "screen recording",
+        "aufnahme",
+        "powerpoint",
+        "whatsapp",
+        "webm abspielen"
+      ],
+      "public_url": "https://kodinitools.com/videokonverter/app/",
+      "content": "WebM-Dateien, etwa Bildschirm- oder Browseraufnahmen, spielen manche Programme (z. B. PowerPoint oder ältere Handys) nicht ab. So wird ein MP4 daraus:\n1. Laden Sie die WebM-Datei in den Videokonverter.\n2. Wählen Sie bei „Format:“ MP4 und bei „Qualität:“ „Hoch“.\n3. Klicken Sie auf „Konvertieren“. Fehlt in der Aufnahme die Längenangabe, zeigt der Eintrag statt Prozent die schon umgewandelte Zeit, z. B. „Konvertierung... 00:45“.\n4. Nach „Fertig“ klicken Sie auf „Herunterladen“.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/converter.js"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/services/media-probe.service.ts",
+          "lines": "1-60"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/services/ffmpeg.service.ts"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "videokonverter.anleitung.webm-zu-mp4.en",
+      "tool_id": "videokonverter",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Convert WebM (e.g. a screen recording) to MP4",
+      "keywords": [
+        "webm to mp4",
+        "screen recording",
+        "recording",
+        "powerpoint",
+        "whatsapp",
+        "play webm"
+      ],
+      "public_url": "https://kodinitools.com/videokonverter/app/?lang=en",
+      "content": "Some programs (e.g. PowerPoint or older phones) cannot play WebM files such as screen or browser recordings. To get an MP4:\n1. Load the WebM file into the Video Converter.\n2. Choose MP4 under “Format:” and “High” under “Quality:”.\n3. Click “Convert”. If the recording has no length information, the entry shows the time converted so far instead of a percentage, e.g. “Converting... 00:45”.\n4. After “Completed”, click “Download”.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/converter.js"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/services/media-probe.service.ts",
+          "lines": "1-60"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/services/ffmpeg.service.ts"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "videokonverter.anleitung.video-verkleinern.de",
+      "tool_id": "videokonverter",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Video verkleinern, z. B. für E-Mail oder Messenger",
+      "keywords": [
+        "verkleinern",
+        "kleiner machen",
+        "komprimieren",
+        "email",
+        "e-mail",
+        "messenger",
+        "whatsapp",
+        "versenden",
+        "speicher sparen",
+        "dateigröße reduzieren"
+      ],
+      "public_url": "https://kodinitools.com/videokonverter/app/",
+      "content": "Der Videokonverter verkleinert über die Qualitätsstufe, die Auflösung bleibt gleich.\n1. Laden Sie das Video hoch.\n2. Wählen Sie „Qualität:“ „Mittel“ oder „Niedrig“.\n3. Wählen Sie als Format MP4 (spielt überall) oder WebM (meist noch kleiner, aber nicht auf jedem Gerät abspielbar).\n4. Klicken Sie auf „Konvertieren“ und danach auf „Herunterladen“.\nIst die Datei noch zu groß, versuchen Sie die nächstniedrigere Stufe. Eine feste Zielgröße oder kleinere Auflösung lässt sich nicht einstellen. Ist das Ergebnis größer als das Original, war das Original schon sehr effizient gespeichert.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/services/ffmpeg.service.ts"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/types/conversion.ts",
+          "lines": "17-22"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "videokonverter.anleitung.video-verkleinern.en",
+      "tool_id": "videokonverter",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Make a video smaller, e.g. for email or messengers",
+      "keywords": [
+        "make smaller",
+        "reduce size",
+        "compress",
+        "email",
+        "e-mail",
+        "messenger",
+        "whatsapp",
+        "send",
+        "save space",
+        "reduce file size"
+      ],
+      "public_url": "https://kodinitools.com/videokonverter/app/?lang=en",
+      "content": "The Video Converter makes files smaller via the quality level; the resolution stays the same.\n1. Upload the video.\n2. Choose “Medium” or “Low” under “Quality:”.\n3. Choose MP4 as the format (plays everywhere) or WebM (usually even smaller, but not playable on every device).\n4. Click “Convert” and then “Download”.\nIf the file is still too large, try the next lower level. A fixed target size or a lower resolution cannot be set. If the result is larger than the original, the original was already stored very efficiently.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/services/ffmpeg.service.ts"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/types/conversion.ts",
+          "lines": "17-22"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "videokonverter.fehler.upload-fehlgeschlagen.de",
+      "tool_id": "videokonverter",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "Upload im Videokonverter klappt nicht",
+      "keywords": [
+        "upload fehlgeschlagen",
+        "upload-fehler",
+        "upload abgebrochen",
+        "hochladen geht nicht",
+        "bleibt hängen",
+        "zu viele",
+        "speicherplatz",
+        "lädt nicht hoch"
+      ],
+      "public_url": "https://kodinitools.com/videokonverter/app/",
+      "content": "- „Upload-Fehler“ oder „Upload abgebrochen“: Die Verbindung ist abgerissen. Prüfen Sie das Internet, lassen Sie auf dem Handy den Bildschirm an und laden Sie das Video erneut hoch.\n- „Datei zu groß. Max: 5 GB“: Das Video ist größer als 5 GB. Kürzen Sie es vorher mit einem anderen Programm oder teilen Sie es.\n- „Zu viele Anfragen in kurzer Zeit …“: Pro Internetanschluss sind 10 Uploads in 15 Minuten möglich. Warten Sie einige Minuten.\n- „Auf dem Server ist gerade zu wenig Speicherplatz frei …“: Versuchen Sie es später erneut.\n- „Upload fehlgeschlagen“ mit Zahl: ein anderer Serverfehler. Laden Sie die Seite neu und versuchen Sie es noch einmal.\nSteht der Prozentwert lange still, ist die Verbindung meist sehr langsam oder unterbrochen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/converter.js"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/routes/convert.ts",
+          "lines": "94-156"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/config.ts",
+          "lines": "10-48"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/middleware/rate-limit.middleware.ts",
+          "lines": "1-34"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "videokonverter.fehler.upload-fehlgeschlagen.en",
+      "tool_id": "videokonverter",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "Upload in the Video Converter does not work",
+      "keywords": [
+        "upload failed",
+        "upload error",
+        "upload aborted",
+        "cannot upload",
+        "stuck",
+        "too many",
+        "storage",
+        "not uploading"
+      ],
+      "public_url": "https://kodinitools.com/videokonverter/app/?lang=en",
+      "content": "- “Upload error” or “Upload aborted”: the connection dropped. Check your internet, keep the screen on on a phone and upload the video again.\n- “File too large. Max: 5 GB”: the video is larger than 5 GB. Shorten or split it with another program first.\n- “Too many requests in a short time …”: 10 uploads per 15 minutes are possible per internet connection. Wait a few minutes.\n- “The server is currently short of storage space …”: try again later.\n- “Upload failed” with a number: another server error. Reload the page and try again.\nIf the percentage stands still for a long time, the connection is usually very slow or interrupted.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/converter.js"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/routes/convert.ts",
+          "lines": "94-156"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/config.ts",
+          "lines": "10-48"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/middleware/rate-limit.middleware.ts",
+          "lines": "1-34"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "videokonverter.fehler.konvertierung-fehlgeschlagen.de",
+      "tool_id": "videokonverter",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "Konvertierung fehlgeschlagen: Was tun?",
+      "keywords": [
+        "konvertierung fehlgeschlagen",
+        "umwandlung fehlgeschlagen",
+        "fehler beim konvertieren",
+        "beschädigt",
+        "abgebrochen",
+        "nicht mehr auf dem server",
+        "klappt nicht"
+      ],
+      "public_url": "https://kodinitools.com/videokonverter/app/",
+      "content": "- „Konvertierung fehlgeschlagen. Die Datei ist beschädigt oder wird nicht unterstützt.“: Spielen Sie das Original zur Probe ab. Versuchen Sie ein anderes Zielformat oder exportieren Sie das Video im Aufnahmeprogramm neu.\n- „Die Konvertierung hat länger als 1 Stunde gedauert und wurde abgebrochen.“: Wählen Sie „Niedrig“ oder „Mittel“ oder teilen Sie das Video vorher.\n- „Die hochgeladene Datei ist nicht mehr auf dem Server …“: Zwischen Upload und „Konvertieren“ lagen mehr als etwa 15 Minuten, oder Ihr Browser blockiert Cookies. Laden Sie das Video neu hoch und starten Sie gleich.\n- „Zu viele Anfragen in kurzer Zeit …“: 20 Umwandlungen in 15 Minuten sind erreicht. Warten Sie einige Minuten.\nNach einem Fehler sind die Dateien gelöscht; laden Sie das Video erneut hoch.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/converter.js"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/services/ffmpeg.service.ts"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/services/process-manager.service.ts",
+          "lines": "14-34"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/routes/convert.ts",
+          "lines": "159-209"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "videokonverter.fehler.konvertierung-fehlgeschlagen.en",
+      "tool_id": "videokonverter",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "Conversion failed: what can I do?",
+      "keywords": [
+        "conversion failed",
+        "error converting",
+        "damaged",
+        "corrupt",
+        "cancelled",
+        "no longer on the server",
+        "not working"
+      ],
+      "public_url": "https://kodinitools.com/videokonverter/app/?lang=en",
+      "content": "- “Conversion failed. The file is damaged or not supported.”: play the original as a test. Try another target format or export the video again in the recording program.\n- “The conversion took longer than 1 hour and was cancelled.”: choose “Low” or “Medium” or split the video first.\n- “The uploaded file is no longer on the server …”: more than about 15 minutes passed between upload and “Convert”, or your browser blocks cookies. Upload the video again and start right away.\n- “Too many requests in a short time …”: 20 conversions in 15 minutes have been reached. Wait a few minutes.\nAfter an error the files are deleted; upload the video again.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/converter.js"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/services/ffmpeg.service.ts"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/services/process-manager.service.ts",
+          "lines": "14-34"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/routes/convert.ts",
+          "lines": "159-209"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "videokonverter.fehler.fortschritt-haengt.de",
+      "tool_id": "videokonverter",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "Fortschritt bleibt stehen oder „Getrennt“ wird angezeigt",
+      "keywords": [
+        "hängt",
+        "bleibt stehen",
+        "getrennt",
+        "disconnected",
+        "keine reaktion",
+        "0 %",
+        "fortschritt",
+        "nichts passiert",
+        "verbindung",
+        "friert ein"
+      ],
+      "public_url": "https://kodinitools.com/videokonverter/app/",
+      "content": "Fortschritt und „Fertig“ kommen über eine Live-Verbindung; oben rechts steht dann „Verbunden“.\n- „Getrennt“: Die Verbindung ist unterbrochen; der Videokonverter versucht alle 3 Sekunden, sie neu aufzubauen. Die Umwandlung läuft auf dem Server weiter.\n- Laden Sie die Seite neu: Ihre Aufträge erscheinen wieder, fertige Ergebnisse mit „Herunterladen“. Ein laufender Auftrag zeigt nach dem Neuladen bis zur nächsten Meldung keinen genauen Fortschritt.\n- Bleibt es bei „Getrennt“, sperrt oft ein Firmen-Netz oder VPN die Live-Verbindung. Versuchen Sie ein anderes Netz oder laden Sie die Seite alle paar Minuten neu.\n- Steht „Konvertierung...“ ohne Prozent mit laufender Zeit, fehlt der Datei nur die Längenangabe; das ist kein Fehler.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/converter.js"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/converter.js"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/websocket.ts"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "videokonverter.fehler.fortschritt-haengt.en",
+      "tool_id": "videokonverter",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "Progress stops or “Disconnected” is shown",
+      "keywords": [
+        "stuck",
+        "stops",
+        "disconnected",
+        "no response",
+        "0 %",
+        "progress",
+        "nothing happens",
+        "connection",
+        "frozen"
+      ],
+      "public_url": "https://kodinitools.com/videokonverter/app/?lang=en",
+      "content": "Progress and “Completed” arrive via a live connection; the top right then says “Connected”.\n- “Disconnected”: the connection is interrupted; the Video Converter tries to reconnect every 3 seconds. The conversion continues on the server.\n- Reload the page: your jobs reappear, finished results with “Download”. After a reload, a running job shows no exact progress until the next update.\n- If it stays “Disconnected”, a company network or VPN often blocks the live connection. Try another network or reload the page every few minutes.\n- If “Converting...” shows a running time instead of a percentage, the file just lacks length information; this is not an error.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/converter.js"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/converter.js"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/websocket.ts"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "videokonverter.fehler.download-probleme.de",
+      "tool_id": "videokonverter",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "Download im Videokonverter klappt nicht oder Datei nicht gefunden",
+      "keywords": [
+        "download fehlgeschlagen",
+        "datei nicht gefunden",
+        "kein dialog",
+        "download geht nicht",
+        "nochmal herunterladen",
+        "zweites mal",
+        "ergebnis weg",
+        "wo gespeichert"
+      ],
+      "public_url": "https://kodinitools.com/videokonverter/app/",
+      "content": "- „Download fehlgeschlagen“: Das Ergebnis ist nicht mehr auf dem Server (mehr als etwa 15 Minuten nach „Fertig“) oder die Verbindung brach ab. Laden Sie die Seite neu; steht der Eintrag noch da, versuchen Sie es erneut, sonst wandeln Sie das Video noch einmal um.\n- Ein zweites Mal herunterladen: nicht möglich, das Ergebnis wird nach dem ersten erfolgreichen Download gelöscht.\n- Kein „Speichern unter“: Das Fenster gibt es nur in Chrome und Edge am Computer; sonst landet die Datei im Download-Ordner (Strg+J zeigt die Download-Liste, auf dem iPhone „Dateien“ > „Downloads“).\n- In Firefox oder Safari verschwindet der Eintrag sofort nach dem Klick. Kam keine Datei an, laden Sie die Seite neu: Das Ergebnis erscheint wieder, solange es nicht gelöscht ist.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/converter.js"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/routes/convert.ts",
+          "lines": "211-246"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/services/cleanup.service.ts",
+          "lines": "19-53"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "videokonverter.fehler.download-probleme.en",
+      "tool_id": "videokonverter",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "Download in the Video Converter fails or file not found",
+      "keywords": [
+        "download failed",
+        "file not found",
+        "no dialog",
+        "download not working",
+        "download again",
+        "second time",
+        "result gone",
+        "where saved"
+      ],
+      "public_url": "https://kodinitools.com/videokonverter/app/?lang=en",
+      "content": "- “Download failed”: the result is no longer on the server (more than about 15 minutes after “Completed”) or the connection dropped. Reload the page; if the entry is still there, try again, otherwise convert the video again.\n- Downloading a second time: not possible, the result is deleted after the first successful download.\n- No “Save as”: the window exists only in Chrome and Edge on a computer; otherwise the file goes to the downloads folder (Ctrl+J shows the download list, on iPhone “Files” > “Downloads”).\n- In Firefox or Safari the entry disappears right after the click. If no file arrived, reload the page: the result reappears as long as it has not been deleted.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/converter.js"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/routes/convert.ts",
+          "lines": "211-246"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/services/cleanup.service.ts",
+          "lines": "19-53"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "videokonverter.fehler.eintraege-weg.de",
+      "tool_id": "videokonverter",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "Meine Videos sind aus der Liste des Videokonverters verschwunden",
+      "keywords": [
+        "verschwunden",
+        "weg",
+        "liste leer",
+        "nicht mehr da",
+        "verloren",
+        "aufträge weg",
+        "wo sind meine videos",
+        "eintrag fehlt"
+      ],
+      "public_url": "https://kodinitools.com/videokonverter/app/",
+      "content": "Ein Eintrag verschwindet, wenn:\n- Sie das Ergebnis heruntergeladen oder „Entfernen“ geklickt haben,\n- die Datei länger als etwa 15 Minuten unberührt auf dem Server lag und gelöscht wurde,\n- Sie einen anderen Browser, ein anderes Gerät oder ein privates Fenster nutzen oder die Cookies gelöscht haben (Ihre Aufträge gehören zum Cookie „vk_owner“),\n- der Server gewartet wurde.\nLaden Sie die Seite zuerst neu. Fehlt das Video dann noch, laden Sie es erneut hoch. Eine Kopie bewahrt KodiniTools nicht auf.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/converter.js"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/services/owner.service.ts",
+          "lines": "1-59"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/services/cleanup.service.ts",
+          "lines": "19-53"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/services/job-store.service.ts",
+          "lines": "1-104"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "videokonverter.fehler.eintraege-weg.en",
+      "tool_id": "videokonverter",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "My videos have disappeared from the Video Converter list",
+      "keywords": [
+        "disappeared",
+        "gone",
+        "list empty",
+        "no longer there",
+        "lost",
+        "jobs gone",
+        "where are my videos",
+        "entry missing"
+      ],
+      "public_url": "https://kodinitools.com/videokonverter/app/?lang=en",
+      "content": "An entry disappears when:\n- you downloaded the result or clicked “Remove”,\n- the file sat untouched on the server for more than about 15 minutes and was deleted,\n- you use another browser, another device or a private window, or deleted your cookies (your jobs belong to the cookie “vk_owner”),\n- the server was under maintenance.\nReload the page first. If the video is still missing, upload it again. KodiniTools does not keep a copy.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/converter.js"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/services/owner.service.ts",
+          "lines": "1-59"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/services/cleanup.service.ts",
+          "lines": "19-53"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/services/job-store.service.ts",
+          "lines": "1-104"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "videokonverter.fehler.wiedergabe-probleme.de",
+      "tool_id": "videokonverter",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "Umgewandeltes Video spielt nicht ab oder sieht anders aus",
+      "keywords": [
+        "spielt nicht ab",
+        "kein bild",
+        "schwarzes bild",
+        "kein ton",
+        "ruckelt",
+        "farben blass",
+        "abspielen geht nicht",
+        "fernseher",
+        "iphone spielt nicht"
+      ],
+      "public_url": "https://kodinitools.com/videokonverter/app/",
+      "content": "- Spielt nicht ab: MKV, TS und AVI kennen viele Geräte nicht; WebM spielen ältere Apple-Geräte teils nicht. Wandeln Sie das Original in MP4 um.\n- Kein Ton: Hatte schon das Original keinen Ton, bleibt das Ergebnis stumm. Sonst prüfen Sie die Lautstärke des Players oder versuchen MP4.\n- Ruckelt: Das Ergebnis hat immer 30 Bilder pro Sekunde; 60-fps-Aufnahmen wirken weniger flüssig.\n- Blasse Farben: HDR-Aufnahmen (z. B. vom iPhone) werden in ein normales Bild umgewandelt.\n- Unscharf oder klötzchenhaft: Wählen Sie eine höhere Qualitätsstufe.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/services/ffmpeg.service.ts"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "videokonverter.fehler.wiedergabe-probleme.en",
+      "tool_id": "videokonverter",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "Converted video does not play or looks different",
+      "keywords": [
+        "does not play",
+        "no picture",
+        "black screen",
+        "no sound",
+        "choppy",
+        "pale colours",
+        "cannot play",
+        "tv",
+        "iphone does not play"
+      ],
+      "public_url": "https://kodinitools.com/videokonverter/app/?lang=en",
+      "content": "- Does not play: many devices do not support MKV, TS and AVI; older Apple devices sometimes cannot play WebM. Convert the original to MP4.\n- No sound: if the original had no sound, the result stays silent. Otherwise check the player volume or try MP4.\n- Choppy: the result always has 30 frames per second; 60 fps recordings look less smooth.\n- Pale colours: HDR recordings (e.g. from an iPhone) are converted to a normal picture.\n- Blurry or blocky: choose a higher quality level.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "backend/src/services/ffmpeg.service.ts"
+        },
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/i18n.js"
+        }
+      ]
     }
   ]
 }

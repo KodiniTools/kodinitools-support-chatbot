@@ -2,6 +2,122 @@
   "tool_id": "videokonverter",
   "sections": [
     {
+      "id": "videokonverter.faq.faqformatsquestion.de",
+      "tool_id": "videokonverter",
+      "lang": "de",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Welche Videoformate kann ich konvertieren?",
+      "keywords": [
+        "videoformate",
+        "konvertieren",
+        "videokonverter"
+      ],
+      "public_url": "https://kodinitools.com/videokonverter/",
+      "content": "Sie können MP4, WebM, AVI, MOV, MKV, FLV, WMV und TS hochladen. Als Zielformat stehen MP4, WebM, AVI, MOV, MKV und TS zur Wahl.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "videokonverter.faq.faqsizequestion.de",
+      "tool_id": "videokonverter",
+      "lang": "de",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Wie groß darf ein Video sein?",
+      "keywords": [
+        "groß",
+        "darf",
+        "video",
+        "sein"
+      ],
+      "public_url": "https://kodinitools.com/videokonverter/",
+      "content": "Jede Datei darf bis zu 5 GB groß sein. Sie können auch mehrere Videos auf einmal ablegen; jedes erscheint als eigener Auftrag in der Warteschlange.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "videokonverter.faq.faqqualityquestion.de",
+      "tool_id": "videokonverter",
+      "lang": "de",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Welche Qualitätsstufe soll ich wählen?",
+      "keywords": [
+        "qualitätsstufe",
+        "soll",
+        "wählen"
+      ],
+      "public_url": "https://kodinitools.com/videokonverter/",
+      "content": "Es gibt die Stufen Niedrig, Mittel, Hoch und Ultra; voreingestellt ist Hoch. Niedrige Stufen ergeben kleinere Dateien, höhere Stufen eine bessere Bildqualität bei größeren Dateien.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "videokonverter.faq.faqcostquestion.de",
+      "tool_id": "videokonverter",
+      "lang": "de",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Ist der Video-Konverter kostenlos?",
+      "keywords": [
+        "video",
+        "konverter",
+        "kostenlos"
+      ],
+      "public_url": "https://kodinitools.com/videokonverter/",
+      "content": "Ja. Sie brauchen kein Konto, keine E-Mail-Adresse und keine Installation, und es gibt keine Werbung.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "videokonverter.faq.faqprivacyquestion.de",
+      "tool_id": "videokonverter",
+      "lang": "de",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Was passiert mit meinen Videos?",
+      "keywords": [
+        "passiert",
+        "meinen",
+        "videos"
+      ],
+      "public_url": "https://kodinitools.com/videokonverter/",
+      "content": "Die Videos werden verschlüsselt (TLS) auf unseren Server in Deutschland übertragen und dort automatisch mit FFmpeg, einem freien Videowerkzeug, konvertiert. Niemand sichtet die Dateien, und sie werden nicht für KI-Training verwendet. Quelldatei und Ergebnis werden spätestens nach 12 Stunden automatisch gelöscht.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/i18n.js"
+        }
+      ]
+    },
+    {
       "id": "videokonverter.faq.faquploadquestion.de",
       "tool_id": "videokonverter",
       "lang": "de",
@@ -19,7 +135,7 @@
       "provenance": [
         {
           "repo": "Videokonverter",
-          "commit": "ce1f3bf871",
+          "commit": "7b2b705e52",
           "path": "frontend/js/i18n.js"
         }
       ],
@@ -47,7 +163,7 @@
       "provenance": [
         {
           "repo": "Videokonverter",
-          "commit": "ce1f3bf871",
+          "commit": "7b2b705e52",
           "path": "frontend/js/i18n.js"
         }
       ],
@@ -56,6 +172,122 @@
         "date": "2026-11-28",
         "by": "kodini"
       }
+    },
+    {
+      "id": "videokonverter.faq.faqformatsquestion.en",
+      "tool_id": "videokonverter",
+      "lang": "en",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Which video formats can I convert?",
+      "keywords": [
+        "video",
+        "formats",
+        "convert"
+      ],
+      "public_url": "https://kodinitools.com/videokonverter/?lang=en",
+      "content": "You can upload MP4, WebM, AVI, MOV, MKV, FLV, WMV and TS. You can convert to MP4, WebM, AVI, MOV, MKV and TS.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "videokonverter.faq.faqsizequestion.en",
+      "tool_id": "videokonverter",
+      "lang": "en",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "How large can a video be?",
+      "keywords": [
+        "large",
+        "video",
+        "videokonverter"
+      ],
+      "public_url": "https://kodinitools.com/videokonverter/?lang=en",
+      "content": "Each file can be up to 5 GB. You can also drop several videos at once; each one appears as its own job in the queue.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "videokonverter.faq.faqqualityquestion.en",
+      "tool_id": "videokonverter",
+      "lang": "en",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Which quality level should I choose?",
+      "keywords": [
+        "quality",
+        "level",
+        "should",
+        "choose"
+      ],
+      "public_url": "https://kodinitools.com/videokonverter/?lang=en",
+      "content": "The levels are Low, Medium, High and Ultra; High is preselected. Lower levels give smaller files, higher levels give better picture quality and larger files.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "videokonverter.faq.faqcostquestion.en",
+      "tool_id": "videokonverter",
+      "lang": "en",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Is the Video Converter free?",
+      "keywords": [
+        "video",
+        "converter",
+        "free"
+      ],
+      "public_url": "https://kodinitools.com/videokonverter/?lang=en",
+      "content": "Yes. You need no account, no email address and no installation, and there are no ads.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "videokonverter.faq.faqprivacyquestion.en",
+      "tool_id": "videokonverter",
+      "lang": "en",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "What happens to my videos?",
+      "keywords": [
+        "happens",
+        "videos",
+        "videokonverter"
+      ],
+      "public_url": "https://kodinitools.com/videokonverter/?lang=en",
+      "content": "Your videos are sent encrypted (TLS) to our server in Germany and converted automatically with FFmpeg, a free video tool. Nobody looks at the files, and they are not used for AI training. The source file and the result are deleted automatically after 12 hours at the latest.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Videokonverter",
+          "commit": "7b2b705e52",
+          "path": "frontend/js/i18n.js"
+        }
+      ]
     },
     {
       "id": "videokonverter.faq.faquploadquestion.en",
@@ -75,7 +307,7 @@
       "provenance": [
         {
           "repo": "Videokonverter",
-          "commit": "ce1f3bf871",
+          "commit": "7b2b705e52",
           "path": "frontend/js/i18n.js"
         }
       ],
@@ -103,7 +335,7 @@
       "provenance": [
         {
           "repo": "Videokonverter",
-          "commit": "ce1f3bf871",
+          "commit": "7b2b705e52",
           "path": "frontend/js/i18n.js"
         }
       ],

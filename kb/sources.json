@@ -610,14 +610,36 @@
         "video converter",
         "video umwandeln",
         "mp4 umwandeln",
-        "convert video"
+        "convert video",
+        "video-konverter",
+        "video umwandeln online",
+        "video konvertieren",
+        "video convert",
+        "mov in mp4",
+        "mov to mp4",
+        "webm in mp4",
+        "webm to mp4"
       ],
       "allowed_files": [
         "frontend/js/i18n.js",
         "frontend/js/converter.js",
         "frontend/index.html",
         "backend/src/config.ts",
-        "backend/src/routes/convert.ts"
+        "backend/src/routes/convert.ts",
+        "frontend/app/index.html",
+        "frontend/faq/index.html",
+        "frontend/js/kodini-header.js",
+        "backend/src/services/ffmpeg.service.ts",
+        "backend/src/services/owner.service.ts",
+        "backend/src/services/cleanup.service.ts",
+        "backend/src/services/process-manager.service.ts",
+        "backend/src/middleware/upload.middleware.ts",
+        "backend/src/middleware/rate-limit.middleware.ts",
+        "backend/src/types/conversion.ts",
+        "backend/src/services/media-probe.service.ts",
+        "backend/src/websocket.ts",
+        "backend/src/services/job-store.service.ts",
+        "frontend/js/theme.js"
       ],
       "facts": [
         {
