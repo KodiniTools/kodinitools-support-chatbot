@@ -1,0 +1,671 @@
+{
+  "tool_id": "ultimativer-musikplayer",
+  "sections": [
+    {
+      "id": "ultimativer-musikplayer.bedienung.einbetten.de",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Musikplayer auf der eigenen Website einbetten",
+      "keywords": [
+        "einbetten",
+        "einbinden",
+        "einbauen",
+        "iframe",
+        "embed",
+        "website",
+        "webseite",
+        "homepage",
+        "blog",
+        "fremde seite",
+        "eigene seite",
+        "code",
+        "html",
+        "teilen",
+        "player einbetten"
+      ],
+      "public_url": "https://kodinitools.com/ultimativer-musikplayer/app/",
+      "content": "Ja. Sie können den Musikplayer kostenlos per iframe-Code in Ihre eigene Website einbauen, auf Deutsch oder Englisch und im hellen oder dunklen Design.\n     1. Öffnen Sie den Player (Seite „app“ des Musikplayers).\n     2. Klicken Sie oben rechts in der Kopfzeile auf „Einbetten“ (Symbol </>; auf schmalen Bildschirmen nur das Symbol).\n     3. Im Fenster „Player einbetten“ wählen Sie „Design“ (Hell oder Dunkel) und „Sprache“ (Deutsch oder Englisch). Vorausgewählt sind Design und Sprache, die Sie gerade im Player nutzen.\n     4. Klicken Sie auf „Code kopieren“. Mit „Vorschau öffnen“ sehen Sie den eingebetteten Player vorab in einem neuen Tab.\n     5. Fügen Sie den kopierten Code in Ihr HTML an der Stelle ein, an der der Player erscheinen soll (bei Baukästen in einen HTML-Block).\n     Der Code zeigt auf die Adresse https://kodinitools.com/ultimativer-musikplayer/embed/ und ist sofort nutzbar.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/AppHeader.vue",
+          "lines": "29-40"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/App.vue",
+          "lines": "3,58-64"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/EmbedDialog.vue",
+          "lines": "31-80,103-130"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/utils/embedCode.js",
+          "lines": "1-47"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/assets/styles/main.css",
+          "lines": "985-996"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js",
+          "lines": "46-47,127-147"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js",
+          "lines": "46-47,127-147"
+        }
+      ]
+    },
+    {
+      "id": "ultimativer-musikplayer.bedienung.einbetten.en",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Embed the Music Player on your own website",
+      "keywords": [
+        "embed",
+        "embedding",
+        "iframe",
+        "website",
+        "own site",
+        "homepage",
+        "blog",
+        "add to my site",
+        "put on my site",
+        "code",
+        "html",
+        "share",
+        "share the player",
+        "canisharetheplayer",
+        "embed code",
+        "widget"
+      ],
+      "public_url": "https://kodinitools.com/ultimativer-musikplayer/app/?lang=en",
+      "content": "Yes. You can add the Music Player to your own website for free with an iframe code, in German or English and in a light or dark theme.\n     1. Open the player (the “app” page of the Music Player).\n     2. Click “Embed” at the top right of the header (</> icon; on narrow screens only the icon).\n     3. In the “Embed the player” window choose “Theme” (Light or Dark) and “Language” (German or English). The theme and language you are currently using in the player are preselected.\n     4. Click “Copy code”. “Open preview” shows the embedded player in a new tab first.\n     5. Paste the copied code into your HTML where the player should appear (in site builders, into an HTML block).\n     The code points to https://kodinitools.com/ultimativer-musikplayer/embed/ and works right away.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/AppHeader.vue",
+          "lines": "29-40"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/App.vue",
+          "lines": "3,58-64"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/EmbedDialog.vue",
+          "lines": "31-80,103-130"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/utils/embedCode.js",
+          "lines": "1-47"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/assets/styles/main.css",
+          "lines": "985-996"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js",
+          "lines": "46-47,127-147"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js",
+          "lines": "46-47,127-147"
+        }
+      ]
+    },
+    {
+      "id": "ultimativer-musikplayer.technik.embed-code-anpassen.de",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "de",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Einbettungscode anpassen: Design, Sprache und Größe",
+      "keywords": [
+        "iframe",
+        "einbetten",
+        "theme",
+        "lang",
+        "dunkel",
+        "hell",
+        "sprache",
+        "englisch",
+        "höhe",
+        "breite",
+        "größe",
+        "code anpassen",
+        "embed"
+      ],
+      "public_url": "https://kodinitools.com/ultimativer-musikplayer/app/",
+      "content": "Design und Sprache stehen im Code als Teil der Adresse und lassen sich dort auch von Hand ändern:\n     - ?theme=light (hell) oder ?theme=dark (dunkel)\n     - ?lang=de (Deutsch) oder ?lang=en (Englisch)\n     Beispiel: https://kodinitools.com/ultimativer-musikplayer/embed/?theme=dark&lang=en. Fehlt ein Wert oder ist er ungültig, gilt hell bzw. Deutsch.\n     Der eingebettete Player hat keine eigenen Umschalter für Design und Sprache; Besucher Ihrer Seite sehen immer die Einstellung aus dem Code. Ihre Einstellungen auf kodinitools.com beeinflussen den eingebetteten Player nicht.\n     Größe im kopierten Code: Breite 100 % (höchstens 1280 Pixel), Höhe 820 Pixel, abgerundete Ecken ohne Rahmen. Sie können width und height im Code anpassen; auf schmalen Mobilbildschirmen reichen etwa 760 Pixel Höhe. Ist der Bereich kleiner als der Player, lässt sich darin scrollen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/utils/embedCode.js",
+          "lines": "1-47"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/pages/ultimativer-musikplayer/embed.astro",
+          "lines": "25-38"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/index.js",
+          "lines": "7-18"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/stores/settingsStore.js",
+          "lines": "13-27"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/utils/embedMode.js",
+          "lines": "1-10"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "DEPLOYMENT.md",
+          "lines": "63-82"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js",
+          "lines": "46-47,127-147"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js",
+          "lines": "46-47,127-147"
+        }
+      ]
+    },
+    {
+      "id": "ultimativer-musikplayer.technik.embed-code-anpassen.en",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "en",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Customise the embed code: theme, language and size",
+      "keywords": [
+        "iframe",
+        "embed",
+        "theme",
+        "lang",
+        "dark",
+        "light",
+        "language",
+        "english",
+        "german",
+        "height",
+        "width",
+        "size",
+        "customise",
+        "customize",
+        "embed code"
+      ],
+      "public_url": "https://kodinitools.com/ultimativer-musikplayer/app/?lang=en",
+      "content": "Theme and language are part of the address in the code, and you can also change them there by hand:\n     - ?theme=light or ?theme=dark\n     - ?lang=de (German) or ?lang=en (English)\n     Example: https://kodinitools.com/ultimativer-musikplayer/embed/?theme=dark&lang=en. If a value is missing or invalid, light or German applies.\n     The embedded player has no switches of its own for theme and language; visitors to your site always see the setting from the code. Your settings on kodinitools.com do not affect the embedded player.\n     Size in the copied code: width 100% (at most 1280 pixels), height 820 pixels, rounded corners without a border. You can change width and height in the code; on narrow mobile screens about 760 pixels of height is enough. If the area is smaller than the player, it can be scrolled.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/utils/embedCode.js",
+          "lines": "1-47"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/pages/ultimativer-musikplayer/embed.astro",
+          "lines": "25-38"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/index.js",
+          "lines": "7-18"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/stores/settingsStore.js",
+          "lines": "13-27"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/utils/embedMode.js",
+          "lines": "1-10"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "DEPLOYMENT.md",
+          "lines": "63-82"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js",
+          "lines": "46-47,127-147"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js",
+          "lines": "46-47,127-147"
+        }
+      ]
+    },
+    {
+      "id": "ultimativer-musikplayer.technik.eingebetteter-player.de",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "de",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Was Besucher im eingebetteten Musikplayer sehen und tun können",
+      "keywords": [
+        "eingebettet",
+        "einbetten",
+        "besucher",
+        "iframe",
+        "eigene musik",
+        "eigene titel",
+        "playlist vorgeben",
+        "datenschutz",
+        "auf kodinitools öffnen",
+        "embed"
+      ],
+      "public_url": "https://kodinitools.com/ultimativer-musikplayer/app/",
+      "content": "Der eingebettete Player ist derselbe Musikplayer wie auf kodinitools.com, nur ohne die Navigation, die Fußzeile und den Cookie-Hinweis der Website. Oben links führt „Auf KodiniTools öffnen“ in einem neuen Tab zur Seite des Musikplayers.\n     - Besucher wählen ihre eigenen Musikdateien von ihrem Gerät, genau wie im normalen Player. Wiedergabeliste, Equalizer und Visualisierung funktionieren gleich.\n     - Sie können über den Code keine eigenen Titel oder eine feste Wiedergabeliste vorgeben; der Code legt nur Design und Sprache fest.\n     - Die Musikdateien Ihrer Besucher werden wie im normalen Player im Browser abgespielt und nicht hochgeladen.\n     - Im eingebetteten Player gibt es keinen Knopf „Einbetten“; den Code erhalten Sie nur im Player auf kodinitools.com.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/pages/ultimativer-musikplayer/embed.astro",
+          "lines": "1-9,20,58"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/AppHeader.vue",
+          "lines": "1-14,54-57"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/App.vue",
+          "lines": "58-64,99-102"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/utils/embedCode.js",
+          "lines": "1-21"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/utils/embedMode.js",
+          "lines": "1-10"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js",
+          "lines": "46-47,127-147"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js",
+          "lines": "46-47,127-147"
+        }
+      ]
+    },
+    {
+      "id": "ultimativer-musikplayer.technik.eingebetteter-player.en",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "en",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "What visitors see and can do in the embedded Music Player",
+      "keywords": [
+        "embedded",
+        "embed",
+        "visitors",
+        "iframe",
+        "own music",
+        "own songs",
+        "preset playlist",
+        "my songs",
+        "privacy",
+        "open on kodinitools"
+      ],
+      "public_url": "https://kodinitools.com/ultimativer-musikplayer/app/?lang=en",
+      "content": "The embedded player is the same Music Player as on kodinitools.com, just without the website’s navigation, footer and cookie notice. At the top left, “Open on KodiniTools” opens the Music Player page in a new tab.\n     - Visitors choose their own music files from their device, just as in the normal player. Playlist, equalizer and visualization work the same.\n     - You cannot preset your own tracks or a fixed playlist through the code; the code only sets theme and language.\n     - Your visitors’ music files are played in the browser, as in the normal player, and are not uploaded.\n     - The embedded player has no “Embed” button; you get the code only in the player on kodinitools.com.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/pages/ultimativer-musikplayer/embed.astro",
+          "lines": "1-9,20,58"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/AppHeader.vue",
+          "lines": "1-14,54-57"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/App.vue",
+          "lines": "58-64,99-102"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/utils/embedCode.js",
+          "lines": "1-21"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/utils/embedMode.js",
+          "lines": "1-10"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js",
+          "lines": "46-47,127-147"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js",
+          "lines": "46-47,127-147"
+        }
+      ]
+    },
+    {
+      "id": "ultimativer-musikplayer.faq.teilen.de",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "de",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Kann ich den Musikplayer teilen?",
+      "keywords": [
+        "teilen",
+        "weitergeben",
+        "link",
+        "freunde",
+        "verschicken",
+        "senden",
+        "playlist teilen",
+        "musik teilen",
+        "einbetten",
+        "share",
+        "website"
+      ],
+      "public_url": "https://kodinitools.com/ultimativer-musikplayer/app/",
+      "content": "Ja, auf zwei Wegen:\n     - Link weitergeben: Senden Sie die Adresse https://kodinitools.com/ultimativer-musikplayer/. Jeder kann den Player dort kostenlos nutzen.\n     - Auf einer Website einbauen: Mit „Einbetten“ oben rechts im Player kopieren Sie einen iframe-Code für Ihre eigene Seite (Design Hell/Dunkel, Sprache Deutsch/Englisch).\n     Ihre Musik und Ihre Wiedergabeliste werden dabei nicht geteilt: Die Dateien bleiben auf Ihrem Gerät, und es gibt keinen Link zu einer Wiedergabeliste. Wer den Player öffnet, wählt eigene Musikdateien.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/EmbedDialog.vue",
+          "lines": "31-80"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/AppHeader.vue",
+          "lines": "29-40"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/utils/embedCode.js",
+          "lines": "1-21"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js",
+          "lines": "46-47,127-147"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js",
+          "lines": "46-47,127-147"
+        }
+      ]
+    },
+    {
+      "id": "ultimativer-musikplayer.faq.teilen.en",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "en",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Can I share the Music Player?",
+      "keywords": [
+        "share",
+        "sharing",
+        "canisharetheplayer",
+        "share the player",
+        "send",
+        "link",
+        "friends",
+        "share playlist",
+        "share music",
+        "embed",
+        "website"
+      ],
+      "public_url": "https://kodinitools.com/ultimativer-musikplayer/app/?lang=en",
+      "content": "Yes, in two ways:\n     - Share the link: send the address https://kodinitools.com/ultimativer-musikplayer/?lang=en. Anyone can use the player there for free.\n     - Add it to a website: with “Embed” at the top right of the player you copy an iframe code for your own site (theme Light/Dark, language German/English).\n     Your music and your playlist are not shared: the files stay on your device, and there is no link to a playlist. Anyone who opens the player chooses their own music files.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/EmbedDialog.vue",
+          "lines": "31-80"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/AppHeader.vue",
+          "lines": "29-40"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/utils/embedCode.js",
+          "lines": "1-21"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js",
+          "lines": "46-47,127-147"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js",
+          "lines": "46-47,127-147"
+        }
+      ]
+    },
+    {
+      "id": "ultimativer-musikplayer.fehler.einbetten-probleme.de",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "Einbetten klappt nicht: Code lässt sich nicht kopieren oder Player bleibt leer",
+      "keywords": [
+        "kopieren",
+        "kopieren nicht möglich",
+        "zwischenablage",
+        "iframe leer",
+        "wird nicht angezeigt",
+        "verweigert",
+        "einbetten",
+        "embed",
+        "fehler",
+        "leer"
+      ],
+      "public_url": "https://kodinitools.com/ultimativer-musikplayer/app/",
+      "content": "- Meldung „Kopieren nicht möglich. Bitte den markierten Code mit Strg+C kopieren.“: Der Browser hat den Zugriff auf die Zwischenablage verweigert. Der Code ist dann bereits markiert; kopieren Sie ihn mit Strg+C (Mac: Cmd+C) oder per Rechtsklick.\n     - Player bleibt leer oder meldet eine Verweigerung: Prüfen Sie, ob die Adresse im Code mit /ultimativer-musikplayer/embed/ beginnt. Nur diese Ansicht darf in fremde Seiten eingebettet werden; die normale Player-Seite (…/app/) und die Startseite des Musikplayers lassen sich nicht einbetten. Nutzen Sie am besten den Code aus „Code kopieren“ unverändert.\n     - Code erscheint als Text statt als Player: Fügen Sie ihn in die HTML-Ansicht bzw. einen HTML-Block Ihres Website-Baukastens ein, nicht in ein normales Textfeld.\n     - Zu wenig Platz: Erhöhen Sie height im Code (empfohlen 820 Pixel).",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/EmbedDialog.vue",
+          "lines": "134-144"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/utils/embedCode.js",
+          "lines": "1-21"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "nginx.conf",
+          "lines": "38-60,64-96"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "DEPLOYMENT.md",
+          "lines": "63-90"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js",
+          "lines": "46-47,127-147"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js",
+          "lines": "46-47,127-147"
+        }
+      ]
+    },
+    {
+      "id": "ultimativer-musikplayer.fehler.einbetten-probleme.en",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "Embedding does not work: code cannot be copied or the player stays empty",
+      "keywords": [
+        "copy",
+        "copying failed",
+        "clipboard",
+        "iframe empty",
+        "not showing",
+        "refused",
+        "blank",
+        "embed",
+        "error"
+      ],
+      "public_url": "https://kodinitools.com/ultimativer-musikplayer/app/?lang=en",
+      "content": "- Message “Copying failed. Please copy the selected code with Ctrl+C.”: the browser refused access to the clipboard. The code is then already selected; copy it with Ctrl+C (Mac: Cmd+C) or by right-clicking.\n     - The player stays empty or shows a refusal: check that the address in the code starts with /ultimativer-musikplayer/embed/. Only this view may be embedded in other websites; the normal player page (…/app/) and the Music Player’s start page cannot be embedded. It is best to use the code from “Copy code” unchanged.\n     - The code appears as text instead of a player: paste it into the HTML view or an HTML block of your site builder, not into a normal text field.\n     - Not enough space: increase height in the code (820 pixels recommended).",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/EmbedDialog.vue",
+          "lines": "134-144"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/utils/embedCode.js",
+          "lines": "1-21"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "nginx.conf",
+          "lines": "38-60,64-96"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "DEPLOYMENT.md",
+          "lines": "63-90"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js",
+          "lines": "46-47,127-147"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js",
+          "lines": "46-47,127-147"
+        }
+      ]
+    }
+  ]
+}
