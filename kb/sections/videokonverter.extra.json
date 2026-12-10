@@ -97,7 +97,7 @@
       "tool_id": "videokonverter",
       "lang": "de",
       "topic": "fehler",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Fehlermeldungen im Videokonverter",
       "keywords": [
         "fehler",
@@ -139,14 +139,19 @@
           "commit": "634b04a407",
           "path": "backend/src/config.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "7e1fea4226259c6d7b2f4ee2ec89c162b07358daf0df56c0473bbf0adf9af1e4",
+        "date": "2026-12-10",
+        "by": "kodini"
+      }
     },
     {
       "id": "videokonverter.fehler.meldungen.en",
       "tool_id": "videokonverter",
       "lang": "en",
       "topic": "fehler",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Error messages in the Video Converter",
       "keywords": [
         "error",
@@ -188,14 +193,19 @@
           "commit": "634b04a407",
           "path": "backend/src/config.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "f0f2014b09b81f12b175d6c1e7fd06847aee90dffb50e38168aabb2e2c6459f2",
+        "date": "2026-12-10",
+        "by": "kodini"
+      }
     },
     {
       "id": "videokonverter.ueberblick.ueberblick.de",
       "tool_id": "videokonverter",
       "lang": "de",
       "topic": "ueberblick",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Was kann der Videokonverter? Aufbau der Seiten",
       "keywords": [
         "überblick",
@@ -236,14 +246,19 @@
           "commit": "634b04a407",
           "path": "frontend/js/i18n.js"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "bd19c47a6efea7af43675b9813ac026d8b3afc25b0ba3af1016b31d1b3558845",
+        "date": "2026-12-10",
+        "by": "kodini"
+      }
     },
     {
       "id": "videokonverter.ueberblick.ueberblick.en",
       "tool_id": "videokonverter",
       "lang": "en",
       "topic": "ueberblick",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "What can the Video Converter do? Page layout",
       "keywords": [
         "overview",
@@ -283,14 +298,19 @@
           "commit": "634b04a407",
           "path": "frontend/js/i18n.js"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "b5b8d3f85ea2110c31690c71f8f5b153518697d04987ba9ffb56abae2cf3e407",
+        "date": "2026-12-10",
+        "by": "kodini"
+      }
     },
     {
       "id": "videokonverter.bedienung.app-oeffnen.de",
       "tool_id": "videokonverter",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Wie öffne ich den Videokonverter?",
       "keywords": [
         "öffnen",
@@ -328,14 +348,19 @@
           "commit": "634b04a407",
           "path": "frontend/js/i18n.js"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "81b466e97a80a5fd45f0a9e78decdaa25c0634d379976d8c9aab4cb82a181170",
+        "date": "2026-12-10",
+        "by": "kodini"
+      }
     },
     {
       "id": "videokonverter.bedienung.app-oeffnen.en",
       "tool_id": "videokonverter",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "How do I open the Video Converter?",
       "keywords": [
         "open",
@@ -373,14 +398,19 @@
           "commit": "634b04a407",
           "path": "frontend/js/i18n.js"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "1c2b51d2f3227f6447a0fa7acd9a35e03e67536c9a747244d63225c19193d722",
+        "date": "2026-12-10",
+        "by": "kodini"
+      }
     },
     {
       "id": "videokonverter.bedienung.video-hochladen.de",
       "tool_id": "videokonverter",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Wie lade ich ein Video in den Videokonverter?",
       "keywords": [
         "hochladen",
@@ -421,14 +451,19 @@
           "commit": "634b04a407",
           "path": "frontend/js/i18n.js"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "7d0288756c90493b3859000f88f4d0aa532d4418302550b17fcc7456d3ef8f26",
+        "date": "2026-12-10",
+        "by": "kodini"
+      }
     },
     {
       "id": "videokonverter.bedienung.video-hochladen.en",
       "tool_id": "videokonverter",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "How do I load a video into the Video Converter?",
       "keywords": [
         "upload",
@@ -468,14 +503,19 @@
           "commit": "634b04a407",
           "path": "frontend/js/i18n.js"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "0cfa549a800fc2128d80005f2fdffde877467d8fd176689a59fb7903c473f518",
+        "date": "2026-12-10",
+        "by": "kodini"
+      }
     },
     {
       "id": "videokonverter.bedienung.format-waehlen.de",
       "tool_id": "videokonverter",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Welches Zielformat soll ich im Videokonverter wählen?",
       "keywords": [
         "zielformat",
@@ -517,14 +557,19 @@
           "commit": "634b04a407",
           "path": "frontend/js/i18n.js"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "1071e9fb4e0304f75dc3e435c29691f26bd5d2b23eb4ab5483a7cc572d1b9402",
+        "date": "2026-12-10",
+        "by": "kodini"
+      }
     },
     {
       "id": "videokonverter.bedienung.format-waehlen.en",
       "tool_id": "videokonverter",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Which target format should I choose in the Video Converter?",
       "keywords": [
         "target format",
@@ -566,14 +611,19 @@
           "commit": "634b04a407",
           "path": "frontend/js/i18n.js"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "db8be02ecfaa8ab02daabc15ef28b14651cfd866721db236ef7698b9a2983bb1",
+        "date": "2026-12-10",
+        "by": "kodini"
+      }
     },
     {
       "id": "videokonverter.bedienung.qualitaet.de",
       "tool_id": "videokonverter",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Qualitätsstufen im Videokonverter: Niedrig, Mittel, Hoch, Ultra",
       "keywords": [
         "qualität",
@@ -613,14 +663,19 @@
           "commit": "634b04a407",
           "path": "frontend/js/i18n.js"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "92566b66de2a8ad08967c0b961f45eb4c90a93c538017284497ae8d4411f9dfa",
+        "date": "2026-12-10",
+        "by": "kodini"
+      }
     },
     {
       "id": "videokonverter.bedienung.qualitaet.en",
       "tool_id": "videokonverter",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Quality levels in the Video Converter: Low, Medium, High, Ultra",
       "keywords": [
         "quality",
@@ -660,14 +715,19 @@
           "commit": "634b04a407",
           "path": "frontend/js/i18n.js"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "01c559ec97aa9d4bbc7f248ff7677e587f8f5cd4c222aa6c77264207e55fd287",
+        "date": "2026-12-10",
+        "by": "kodini"
+      }
     },
     {
       "id": "videokonverter.bedienung.konvertieren.de",
       "tool_id": "videokonverter",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Wie starte ich die Umwandlung im Videokonverter?",
       "keywords": [
         "konvertieren",
@@ -713,14 +773,19 @@
           "commit": "634b04a407",
           "path": "frontend/js/i18n.js"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "ce845721511ed176e24ab941dbeff7245c96daeaaddc998245a73d324218fc3c",
+        "date": "2026-12-10",
+        "by": "kodini"
+      }
     },
     {
       "id": "videokonverter.bedienung.konvertieren.en",
       "tool_id": "videokonverter",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "How do I start the conversion in the Video Converter?",
       "keywords": [
         "convert",
@@ -765,14 +830,19 @@
           "commit": "634b04a407",
           "path": "frontend/js/i18n.js"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "dc1149537f8f1cc3252bbcafece80b3936b4996591127b7cbf3f8a4fcf452a1e",
+        "date": "2026-12-10",
+        "by": "kodini"
+      }
     },
     {
       "id": "videokonverter.bedienung.herunterladen.de",
       "tool_id": "videokonverter",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Wie lade ich das umgewandelte Video herunter?",
       "keywords": [
         "herunterladen",
@@ -806,14 +876,19 @@
           "commit": "634b04a407",
           "path": "frontend/js/i18n.js"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "6c593f5c5e77147c8738e059ffcce91e4ada899dd6903756645d27ab17fc1afe",
+        "date": "2026-12-10",
+        "by": "kodini"
+      }
     },
     {
       "id": "videokonverter.bedienung.herunterladen.en",
       "tool_id": "videokonverter",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "How do I download the converted video?",
       "keywords": [
         "download",
@@ -846,14 +921,19 @@
           "commit": "634b04a407",
           "path": "frontend/js/i18n.js"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "7ab917a1f2e103138c0de6143909bc93f0f292119f172275019594e4699e5161",
+        "date": "2026-12-10",
+        "by": "kodini"
+      }
     },
     {
       "id": "videokonverter.bedienung.entfernen-abbrechen.de",
       "tool_id": "videokonverter",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Video aus der Liste entfernen oder Umwandlung abbrechen",
       "keywords": [
         "entfernen",
@@ -896,14 +976,19 @@
           "commit": "634b04a407",
           "path": "frontend/js/i18n.js"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "7d5c1e5e8a917a521a0c759e9eb4da973c118958d96f4d4fbadcc764070f7e5c",
+        "date": "2026-12-10",
+        "by": "kodini"
+      }
     },
     {
       "id": "videokonverter.bedienung.entfernen-abbrechen.en",
       "tool_id": "videokonverter",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Remove a video from the list or cancel the conversion",
       "keywords": [
         "remove",
@@ -945,14 +1030,19 @@
           "commit": "634b04a407",
           "path": "frontend/js/i18n.js"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "daa6a9ea8f8ab12da97543022c4c2f6b2e5ffbb8d180b6c71125a3fc5b416236",
+        "date": "2026-12-10",
+        "by": "kodini"
+      }
     },
     {
       "id": "videokonverter.bedienung.sprache-design.de",
       "tool_id": "videokonverter",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Videokonverter auf Englisch oder im Dunkelmodus nutzen",
       "keywords": [
         "sprache",
@@ -986,14 +1076,19 @@
           "commit": "634b04a407",
           "path": "frontend/js/kodini-header.js"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "7ff4e3225f063e4eb97a9d38c8e2b0f97a9dee1b53f8f17b3cc16c4f7701542c",
+        "date": "2026-12-10",
+        "by": "kodini"
+      }
     },
     {
       "id": "videokonverter.bedienung.sprache-design.en",
       "tool_id": "videokonverter",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Use the Video Converter in German or in dark mode",
       "keywords": [
         "language",
@@ -1025,14 +1120,19 @@
           "commit": "634b04a407",
           "path": "frontend/js/kodini-header.js"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "18045f48623cb51f29b385f240159beaa52a6193cc4fb765e8feb9365dc27326",
+        "date": "2026-12-10",
+        "by": "kodini"
+      }
     },
     {
       "id": "videokonverter.technik.eingabeformate.de",
       "tool_id": "videokonverter",
       "lang": "de",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Welche Videos nimmt der Videokonverter an?",
       "keywords": [
         "eingabeformate",
@@ -1087,14 +1187,19 @@
           "commit": "634b04a407",
           "path": "frontend/js/i18n.js"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "59977873274e1f8aeaa46c337a1e232fb2f771467f4ee432bfedccc07a33be8c",
+        "date": "2026-12-10",
+        "by": "kodini"
+      }
     },
     {
       "id": "videokonverter.technik.eingabeformate.en",
       "tool_id": "videokonverter",
       "lang": "en",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Which videos does the Video Converter accept?",
       "keywords": [
         "input formats",
@@ -1149,14 +1254,19 @@
           "commit": "634b04a407",
           "path": "frontend/js/i18n.js"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "adc8df9f991973cada4819cca2c349fdfa6092e8162aa38023c8e0d6020aee9f",
+        "date": "2026-12-10",
+        "by": "kodini"
+      }
     },
     {
       "id": "videokonverter.technik.einstellungen-ergebnis.de",
       "tool_id": "videokonverter",
       "lang": "de",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Was ändert der Videokonverter am Video? Auflösung, Bildrate, Ton",
       "keywords": [
         "auflösung",
@@ -1194,14 +1304,19 @@
           "commit": "634b04a407",
           "path": "frontend/js/i18n.js"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "ed5668e202c015ec4ce4d49ebf0677a31dbc97de17bd0b02c7fd7294737e2438",
+        "date": "2026-12-10",
+        "by": "kodini"
+      }
     },
     {
       "id": "videokonverter.technik.einstellungen-ergebnis.en",
       "tool_id": "videokonverter",
       "lang": "en",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "What does the Video Converter change? Resolution, frame rate, sound",
       "keywords": [
         "resolution",
@@ -1239,14 +1354,19 @@
           "commit": "634b04a407",
           "path": "frontend/js/i18n.js"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "ea264f081f1893fae9ecf26b8177b3eae2be4180ea5b8729dbf825ec4d407399",
+        "date": "2026-12-10",
+        "by": "kodini"
+      }
     },
     {
       "id": "videokonverter.technik.dateigroesse.de",
       "tool_id": "videokonverter",
       "lang": "de",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Warum ist das umgewandelte Video größer oder kleiner als das Original?",
       "keywords": [
         "dateigröße",
@@ -1278,14 +1398,19 @@
           "commit": "634b04a407",
           "path": "frontend/js/i18n.js"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "a0a9d0abc8defd7db86fd30f551cc970a523fd7dba47fb9be30aaedecb6432d8",
+        "date": "2026-12-10",
+        "by": "kodini"
+      }
     },
     {
       "id": "videokonverter.technik.dateigroesse.en",
       "tool_id": "videokonverter",
       "lang": "en",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Why is the converted video larger or smaller than the original?",
       "keywords": [
         "file size",
@@ -1317,14 +1442,19 @@
           "commit": "634b04a407",
           "path": "frontend/js/i18n.js"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "558029694f0ecac14f6eddd91bc2468e0c1cd5ad566e65ea724ed331ed747840",
+        "date": "2026-12-10",
+        "by": "kodini"
+      }
     },
     {
       "id": "videokonverter.technik.datenschutz.de",
       "tool_id": "videokonverter",
       "lang": "de",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Videokonverter: Was passiert mit meinem Video, wann wird es gelöscht?",
       "keywords": [
         "datenschutz",
@@ -1385,14 +1515,19 @@
           "commit": "634b04a407",
           "path": "frontend/js/i18n.js"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "330ca4dda4711ab0d4a88dae843630600d5847544a4f3a95198af76e285b206f",
+        "date": "2026-12-10",
+        "by": "kodini"
+      }
     },
     {
       "id": "videokonverter.technik.datenschutz.en",
       "tool_id": "videokonverter",
       "lang": "en",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Video Converter: what happens to my video, when is it deleted?",
       "keywords": [
         "privacy",
@@ -1453,14 +1588,19 @@
           "commit": "634b04a407",
           "path": "frontend/js/i18n.js"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "cd72cc8802b65d16129807c728f35c9b5f014494e6e68148338a5ba0f7779e2f",
+        "date": "2026-12-10",
+        "by": "kodini"
+      }
     },
     {
       "id": "videokonverter.technik.cookie-eigene-auftraege.de",
       "tool_id": "videokonverter",
       "lang": "de",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Warum setzt der Videokonverter ein Cookie? Sieht jemand anderes meine Videos?",
       "keywords": [
         "cookie",
@@ -1500,14 +1640,19 @@
           "commit": "634b04a407",
           "path": "frontend/js/i18n.js"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "94002a72b46f205f7dccecb7c0b39620f59d0273b1aa41617d2b796166dccc97",
+        "date": "2026-12-10",
+        "by": "kodini"
+      }
     },
     {
       "id": "videokonverter.technik.cookie-eigene-auftraege.en",
       "tool_id": "videokonverter",
       "lang": "en",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Why does the Video Converter set a cookie? Can anyone else see my videos?",
       "keywords": [
         "cookie",
@@ -1547,14 +1692,19 @@
           "commit": "634b04a407",
           "path": "frontend/js/i18n.js"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "9dfa11a8cba38b74842333f40500b1f9360a4ee9ff28a5f45df7a8c82fc41368",
+        "date": "2026-12-10",
+        "by": "kodini"
+      }
     },
     {
       "id": "videokonverter.technik.neu-laden.de",
       "tool_id": "videokonverter",
       "lang": "de",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Bleiben meine Videos im Videokonverter, wenn ich die Seite neu lade?",
       "keywords": [
         "neu laden",
@@ -1593,14 +1743,19 @@
           "commit": "634b04a407",
           "path": "frontend/js/i18n.js"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "84f0e17e591a6935ef200bc6574e4121b33227152ed4e179636f046c696b3f85",
+        "date": "2026-12-10",
+        "by": "kodini"
+      }
     },
     {
       "id": "videokonverter.technik.neu-laden.en",
       "tool_id": "videokonverter",
       "lang": "en",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Do my videos stay in the Video Converter when I reload the page?",
       "keywords": [
         "reload",
@@ -1639,14 +1794,19 @@
           "commit": "634b04a407",
           "path": "frontend/js/i18n.js"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "2e3e0d4f48934d0fe93bd9e84512d706a4fe605fa2ab880a6aea8648789db6ea",
+        "date": "2026-12-10",
+        "by": "kodini"
+      }
     },
     {
       "id": "videokonverter.technik.grenzen.de",
       "tool_id": "videokonverter",
       "lang": "de",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Wie viele Videos kann ich umwandeln? Größe, Anzahl und Dauer im Videokonverter",
       "keywords": [
         "grenzen",
@@ -1702,14 +1862,19 @@
           "commit": "634b04a407",
           "path": "frontend/js/i18n.js"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "7032bf1f11f5c0a29fd6fcfd79f1a85363c7010deb699a06031770042d34dc95",
+        "date": "2026-12-10",
+        "by": "kodini"
+      }
     },
     {
       "id": "videokonverter.technik.grenzen.en",
       "tool_id": "videokonverter",
       "lang": "en",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "How many videos can I convert? Size, number and duration in the Video Converter",
       "keywords": [
         "limits",
@@ -1765,14 +1930,19 @@
           "commit": "634b04a407",
           "path": "frontend/js/i18n.js"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "e43332956a5b09642c01893e8e0f9d97cfe98cb32e6cc2d2c58fab3b047f03eb",
+        "date": "2026-12-10",
+        "by": "kodini"
+      }
     },
     {
       "id": "videokonverter.technik.dauer.de",
       "tool_id": "videokonverter",
       "lang": "de",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Wie lange dauert eine Umwandlung im Videokonverter?",
       "keywords": [
         "dauer",
@@ -1810,14 +1980,19 @@
           "commit": "634b04a407",
           "path": "frontend/js/i18n.js"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "73f880e6f2a3956056af10d59d5980e52cfb3f0b42a0ec66f60ece0d371db686",
+        "date": "2026-12-10",
+        "by": "kodini"
+      }
     },
     {
       "id": "videokonverter.technik.dauer.en",
       "tool_id": "videokonverter",
       "lang": "en",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "How long does a conversion take in the Video Converter?",
       "keywords": [
         "duration",
@@ -1855,14 +2030,19 @@
           "commit": "634b04a407",
           "path": "frontend/js/i18n.js"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "f3e0092cda6032a10086b820ab4db6fb6752d145f8033f85dffbbfbf7c5d9cbf",
+        "date": "2026-12-10",
+        "by": "kodini"
+      }
     },
     {
       "id": "videokonverter.technik.browser-geraete.de",
       "tool_id": "videokonverter",
       "lang": "de",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Funktioniert der Videokonverter auf dem Handy und in jedem Browser?",
       "keywords": [
         "handy",
@@ -1898,14 +2078,19 @@
           "commit": "634b04a407",
           "path": "frontend/js/i18n.js"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "c1227c293b5f5717bb1f0ca9eacebe3fc45a5c0e15b6cc766a4f342f32238b08",
+        "date": "2026-12-10",
+        "by": "kodini"
+      }
     },
     {
       "id": "videokonverter.technik.browser-geraete.en",
       "tool_id": "videokonverter",
       "lang": "en",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Does the Video Converter work on phones and in every browser?",
       "keywords": [
         "phone",
@@ -1941,14 +2126,19 @@
           "commit": "634b04a407",
           "path": "frontend/js/i18n.js"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "bc565a4f13c467d2ad0208f4a021b56f33716f378cfab7cdf5de0828197b76f6",
+        "date": "2026-12-10",
+        "by": "kodini"
+      }
     },
     {
       "id": "videokonverter.faq.nur-ton.de",
       "tool_id": "videokonverter",
       "lang": "de",
       "topic": "faq",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Kann ich mit dem Videokonverter nur den Ton als MP3 speichern?",
       "keywords": [
         "ton",
@@ -1982,14 +2172,19 @@
           "commit": "634b04a407",
           "path": "frontend/js/i18n.js"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "296bf7d34107fcafe1cb1f55e06aeaac7a222502d060ea823f871ac87fc5b1a2",
+        "date": "2026-12-10",
+        "by": "kodini"
+      }
     },
     {
       "id": "videokonverter.faq.nur-ton.en",
       "tool_id": "videokonverter",
       "lang": "en",
       "topic": "faq",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Can I save only the sound as MP3 with the Video Converter?",
       "keywords": [
         "sound",
@@ -2023,14 +2218,19 @@
           "commit": "634b04a407",
           "path": "frontend/js/i18n.js"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "bc86a39149ae0234765be727dc035a0b5090a42eb578bf78308d49b995ad385f",
+        "date": "2026-12-10",
+        "by": "kodini"
+      }
     },
     {
       "id": "videokonverter.faq.nicht-moeglich.de",
       "tool_id": "videokonverter",
       "lang": "de",
       "topic": "faq",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Kann der Videokonverter kürzen, drehen, die Auflösung ändern oder GIFs erstellen?",
       "keywords": [
         "kürzen",
@@ -2065,14 +2265,19 @@
           "commit": "634b04a407",
           "path": "frontend/js/i18n.js"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "70cc6652e6aed55475be400be3e5cbe59f064eef05b6df95bb8821523fe2585d",
+        "date": "2026-12-10",
+        "by": "kodini"
+      }
     },
     {
       "id": "videokonverter.faq.nicht-moeglich.en",
       "tool_id": "videokonverter",
       "lang": "en",
       "topic": "faq",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Can the Video Converter trim, rotate, change the resolution or create GIFs?",
       "keywords": [
         "trim",
@@ -2107,14 +2312,19 @@
           "commit": "634b04a407",
           "path": "frontend/js/i18n.js"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "1fa12da180cf5e0c056258b8446bf5e657827b0639e15eb1423ad0fb1eecddd0",
+        "date": "2026-12-10",
+        "by": "kodini"
+      }
     },
     {
       "id": "videokonverter.faq.link-youtube.de",
       "tool_id": "videokonverter",
       "lang": "de",
       "topic": "faq",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Kann ich ein Video per Link (z. B. YouTube) umwandeln?",
       "keywords": [
         "link",
@@ -2149,14 +2359,19 @@
           "commit": "634b04a407",
           "path": "frontend/js/i18n.js"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "f4a458bfd1539965fa4136d685ec4d7275cfdf6bd5975931c75094398c469ff9",
+        "date": "2026-12-10",
+        "by": "kodini"
+      }
     },
     {
       "id": "videokonverter.faq.link-youtube.en",
       "tool_id": "videokonverter",
       "lang": "en",
       "topic": "faq",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Can I convert a video from a link (e.g. YouTube)?",
       "keywords": [
         "link",
@@ -2191,14 +2406,19 @@
           "commit": "634b04a407",
           "path": "frontend/js/i18n.js"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "a937112697a17ca3e6258c7cacf8b764fa3ba2378444b7d05846474a23a3194f",
+        "date": "2026-12-10",
+        "by": "kodini"
+      }
     },
     {
       "id": "videokonverter.anleitung.mov-zu-mp4.de",
       "tool_id": "videokonverter",
       "lang": "de",
       "topic": "anleitung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "iPhone-Video (MOV) in MP4 umwandeln",
       "keywords": [
         "mov in mp4",
@@ -2230,14 +2450,19 @@
           "commit": "634b04a407",
           "path": "frontend/js/i18n.js"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "31e99c678a50d6fc2286ac1a670a76e21cdab51701296945286ce35b88b18228",
+        "date": "2026-12-10",
+        "by": "kodini"
+      }
     },
     {
       "id": "videokonverter.anleitung.mov-zu-mp4.en",
       "tool_id": "videokonverter",
       "lang": "en",
       "topic": "anleitung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Convert an iPhone video (MOV) to MP4",
       "keywords": [
         "mov to mp4",
@@ -2268,14 +2493,19 @@
           "commit": "634b04a407",
           "path": "frontend/js/i18n.js"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "bb7f5d2fd456aa4e2315150c9ed7181370239bbe6a0f6e6e0c42bb04eaa1bcb4",
+        "date": "2026-12-10",
+        "by": "kodini"
+      }
     },
     {
       "id": "videokonverter.anleitung.webm-zu-mp4.de",
       "tool_id": "videokonverter",
       "lang": "de",
       "topic": "anleitung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "WebM (z. B. Bildschirmaufnahme) in MP4 umwandeln",
       "keywords": [
         "webm in mp4",
@@ -2313,14 +2543,19 @@
           "commit": "634b04a407",
           "path": "frontend/js/i18n.js"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "d57996af5d8dcffed171e175590574c4b003318a7426e2a26033f7ae6ef8c947",
+        "date": "2026-12-10",
+        "by": "kodini"
+      }
     },
     {
       "id": "videokonverter.anleitung.webm-zu-mp4.en",
       "tool_id": "videokonverter",
       "lang": "en",
       "topic": "anleitung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Convert WebM (e.g. a screen recording) to MP4",
       "keywords": [
         "webm to mp4",
@@ -2356,14 +2591,19 @@
           "commit": "634b04a407",
           "path": "frontend/js/i18n.js"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "db0a4580b170efa3cb4a3422eee0fd9eec3135cb38bc4c9cab47d989d0661c05",
+        "date": "2026-12-10",
+        "by": "kodini"
+      }
     },
     {
       "id": "videokonverter.anleitung.video-verkleinern.de",
       "tool_id": "videokonverter",
       "lang": "de",
       "topic": "anleitung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Video verkleinern, z. B. für E-Mail oder Messenger",
       "keywords": [
         "verkleinern",
@@ -2397,14 +2637,19 @@
           "commit": "634b04a407",
           "path": "frontend/js/i18n.js"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "dfef739de25675a21f9449bf706b28035091afe9cb3389552066ab718c704ff7",
+        "date": "2026-12-10",
+        "by": "kodini"
+      }
     },
     {
       "id": "videokonverter.anleitung.video-verkleinern.en",
       "tool_id": "videokonverter",
       "lang": "en",
       "topic": "anleitung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Make a video smaller, e.g. for email or messengers",
       "keywords": [
         "make smaller",
@@ -2438,14 +2683,19 @@
           "commit": "634b04a407",
           "path": "frontend/js/i18n.js"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "92be83652dbd411428ae2ccfbd44f48fa3ed343855c1ceb5fba95694b1bee53e",
+        "date": "2026-12-10",
+        "by": "kodini"
+      }
     },
     {
       "id": "videokonverter.fehler.upload-fehlgeschlagen.de",
       "tool_id": "videokonverter",
       "lang": "de",
       "topic": "fehler",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Upload im Videokonverter klappt nicht",
       "keywords": [
         "upload fehlgeschlagen",
@@ -2489,14 +2739,19 @@
           "commit": "634b04a407",
           "path": "frontend/js/i18n.js"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "372de5ffce1065f416e91c63bae656289e25b08032206b070b2e9b03a8575512",
+        "date": "2026-12-10",
+        "by": "kodini"
+      }
     },
     {
       "id": "videokonverter.fehler.upload-fehlgeschlagen.en",
       "tool_id": "videokonverter",
       "lang": "en",
       "topic": "fehler",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Upload in the Video Converter does not work",
       "keywords": [
         "upload failed",
@@ -2540,14 +2795,19 @@
           "commit": "634b04a407",
           "path": "frontend/js/i18n.js"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "ee844eb6a76ffbc04c7c745811b5b8992fd17a733629821a085e6e0b5f9ba614",
+        "date": "2026-12-10",
+        "by": "kodini"
+      }
     },
     {
       "id": "videokonverter.fehler.konvertierung-fehlgeschlagen.de",
       "tool_id": "videokonverter",
       "lang": "de",
       "topic": "fehler",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Konvertierung fehlgeschlagen: Was tun?",
       "keywords": [
         "konvertierung fehlgeschlagen",
@@ -2589,14 +2849,19 @@
           "commit": "634b04a407",
           "path": "frontend/js/i18n.js"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "ced64b3005e8ef878936a6084eef0d3de3ef514544deca042370567d731bb644",
+        "date": "2026-12-10",
+        "by": "kodini"
+      }
     },
     {
       "id": "videokonverter.fehler.konvertierung-fehlgeschlagen.en",
       "tool_id": "videokonverter",
       "lang": "en",
       "topic": "fehler",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Conversion failed: what can I do?",
       "keywords": [
         "conversion failed",
@@ -2638,14 +2903,19 @@
           "commit": "634b04a407",
           "path": "frontend/js/i18n.js"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "a7fa75adaba3ecaa633fdbdc01cb3909ca96eae33e58441cc32d6c9cc48ea867",
+        "date": "2026-12-10",
+        "by": "kodini"
+      }
     },
     {
       "id": "videokonverter.fehler.fortschritt-haengt.de",
       "tool_id": "videokonverter",
       "lang": "de",
       "topic": "fehler",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Fortschritt bleibt stehen oder „Getrennt“ wird angezeigt",
       "keywords": [
         "hängt",
@@ -2685,14 +2955,19 @@
           "commit": "634b04a407",
           "path": "frontend/js/i18n.js"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "1dd3b1cfc319a279ff8d2a135b56715ed3de774cbadbe31bbde3d1d95986a77d",
+        "date": "2026-12-10",
+        "by": "kodini"
+      }
     },
     {
       "id": "videokonverter.fehler.fortschritt-haengt.en",
       "tool_id": "videokonverter",
       "lang": "en",
       "topic": "fehler",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Progress stops or “Disconnected” is shown",
       "keywords": [
         "stuck",
@@ -2731,14 +3006,19 @@
           "commit": "634b04a407",
           "path": "frontend/js/i18n.js"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "862c0fe81ad16c8dda1fdccffd144897556621bf4daae70b33da0a51902aacbf",
+        "date": "2026-12-10",
+        "by": "kodini"
+      }
     },
     {
       "id": "videokonverter.fehler.download-probleme.de",
       "tool_id": "videokonverter",
       "lang": "de",
       "topic": "fehler",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Download im Videokonverter klappt nicht oder Datei nicht gefunden",
       "keywords": [
         "download fehlgeschlagen",
@@ -2777,14 +3057,19 @@
           "commit": "634b04a407",
           "path": "frontend/js/i18n.js"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "c5f5efdfc10f0f027a1744e7f68d1612a3edf7a9500973664fef021deb27be64",
+        "date": "2026-12-10",
+        "by": "kodini"
+      }
     },
     {
       "id": "videokonverter.fehler.download-probleme.en",
       "tool_id": "videokonverter",
       "lang": "en",
       "topic": "fehler",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Download in the Video Converter fails or file not found",
       "keywords": [
         "download failed",
@@ -2823,14 +3108,19 @@
           "commit": "634b04a407",
           "path": "frontend/js/i18n.js"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "a8fa4e033bfb2b7ac74aff3bd0c0272a2909e57235a40ed54b6a53c7349d16d2",
+        "date": "2026-12-10",
+        "by": "kodini"
+      }
     },
     {
       "id": "videokonverter.fehler.eintraege-weg.de",
       "tool_id": "videokonverter",
       "lang": "de",
       "topic": "fehler",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Meine Videos sind aus der Liste des Videokonverters verschwunden",
       "keywords": [
         "verschwunden",
@@ -2875,14 +3165,19 @@
           "commit": "634b04a407",
           "path": "frontend/js/i18n.js"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "c36103e07cde9db419e0bc563406b774ac9fceee0928fce556b6132169d2e850",
+        "date": "2026-12-10",
+        "by": "kodini"
+      }
     },
     {
       "id": "videokonverter.fehler.eintraege-weg.en",
       "tool_id": "videokonverter",
       "lang": "en",
       "topic": "fehler",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "My videos have disappeared from the Video Converter list",
       "keywords": [
         "disappeared",
@@ -2927,14 +3222,19 @@
           "commit": "634b04a407",
           "path": "frontend/js/i18n.js"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "9d748f6e73bccd701da2f4dccbcab17d6a20bd045efb9a3ec763a21835bb42fa",
+        "date": "2026-12-10",
+        "by": "kodini"
+      }
     },
     {
       "id": "videokonverter.fehler.wiedergabe-probleme.de",
       "tool_id": "videokonverter",
       "lang": "de",
       "topic": "fehler",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Umgewandeltes Video spielt nicht ab oder sieht anders aus",
       "keywords": [
         "spielt nicht ab",
@@ -2961,14 +3261,19 @@
           "commit": "634b04a407",
           "path": "frontend/js/i18n.js"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "9a90b230c7b87516e948042cba5be4c916cc83f8f69ee6874992bd5b280b50e1",
+        "date": "2026-12-10",
+        "by": "kodini"
+      }
     },
     {
       "id": "videokonverter.fehler.wiedergabe-probleme.en",
       "tool_id": "videokonverter",
       "lang": "en",
       "topic": "fehler",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Converted video does not play or looks different",
       "keywords": [
         "does not play",
@@ -2995,7 +3300,12 @@
           "commit": "634b04a407",
           "path": "frontend/js/i18n.js"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "ad2da0b27b034b1af2537a7ca9f1f0e9aaf6b56b1ebd04fcd0a2c79135fffd03",
+        "date": "2026-12-10",
+        "by": "kodini"
+      }
     }
   ]
 }
