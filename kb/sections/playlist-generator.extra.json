@@ -35,7 +35,7 @@
         "datei fehlt"
       ],
       "public_url": "https://kodinitools.com/playlist_generator/app",
-      "content": "Audiodateien fügen Sie oben im Bereich „Dateien“ hinzu. Übernommen werden nur MP3-, WAV- und FLAC-Dateien.\nSo geht es:\n- „Dateien hinzufügen“ öffnet die Dateiauswahl (Tastatur: Strg+O, auf dem Mac ⌘+O). Sie können dort auch ZIP-Archive und eine vorhandene Wiedergabeliste (M3U, M3U8, PLS, XSPF) mit auswählen.\n- „Ordner hinzufügen“ übernimmt alle Audiodateien eines Ordners samt Unterordnern.\n- Ziehen Sie Dateien oder ganze Ordner auf die Fläche „Dateien oder Ordner hierher ziehen“. Bei Ordnern erscheint kurz „Ordner wird durchsucht…“.\n- Haben Sie Dateien kopiert, fügen Sie sie mit Strg+V (⌘+V) ein.\nNeue Dateien werden an die Liste angehängt und nach der gewählten Reihenfolge einsortiert. Eine Meldung nennt die Zahl, etwa „12 Dateien hinzugefügt“. Dateien mit einem Namen, der schon in der Liste steht, werden ausgelassen („3 Duplikate übersprungen“); Groß- und Kleinschreibung zählt dabei nicht.\nMöchten Sie neu anfangen, schalten Sie „Bestehende Liste ersetzen“ ein. Der Schalter erscheint, sobald die Liste Dateien enthält. Dann ersetzt der nächste Import die ganze Liste.\nHinweis: Andere Audioformate wie OGG, M4A, AAC, WMA oder OPUS lassen sich zwar auswählen, werden aber ohne Meldung nicht in die Liste übernommen. Wandeln Sie sie vorher mit dem Audio-Konverter um.",
+      "content": "Audiodateien fügen Sie oben im Bereich „Dateien“ hinzu. Übernommen werden nur MP3-, WAV- und FLAC-Dateien.\nSo geht es:\n- „Dateien hinzufügen“ öffnet die Dateiauswahl (Tastatur: Strg+O, auf dem Mac ⌘+O). Sie können dort auch ZIP-Archive und eine vorhandene Wiedergabeliste (M3U, M3U8, PLS, XSPF) mit auswählen.\n- „Ordner hinzufügen“ übernimmt alle Audiodateien eines Ordners samt Unterordnern.\n- Ziehen Sie Dateien oder ganze Ordner auf die Fläche „Dateien oder Ordner hierher ziehen“. Bei Ordnern erscheint kurz „Ordner wird durchsucht…“.\n- Haben Sie Dateien kopiert, fügen Sie sie mit Strg+V (⌘+V) ein.\nNeue Dateien kommen zur Liste dazu und werden nach der gewählten Reihenfolge einsortiert. Ist „Zufällig“ gewählt, landen sie an zufälligen Stellen, und die bisherige Reihenfolge bleibt. Eine Meldung nennt die Zahl, etwa „12 Dateien hinzugefügt“. Dateien mit einem Namen, der schon in der Liste steht, werden ausgelassen („3 Duplikate übersprungen“); Groß- und Kleinschreibung zählt dabei nicht.\nMöchten Sie neu anfangen, schalten Sie „Bestehende Liste ersetzen“ ein. Der Schalter erscheint, sobald die Liste Dateien enthält. Dann ersetzt der nächste Import die ganze Liste.\nHinweis: Andere Audioformate wie OGG, M4A, AAC, WMA oder OPUS lassen sich zwar auswählen, werden aber ohne Meldung nicht in die Liste übernommen. Wandeln Sie sie vorher mit dem Audio-Konverter um.",
       "facts": [],
       "provenance": [
         {
@@ -60,7 +60,7 @@
         },
         {
           "repo": "Playlist-Generator",
-          "commit": "ef596cb7d2",
+          "commit": "a28b52504e",
           "path": "src/stores/playlist.ts"
         },
         {
@@ -80,8 +80,8 @@
         }
       ],
       "approved": {
-        "hash": "8c3b652e99032363a622a7ecec63472ef08f5947cd57c1f442ec9b2d9ff26610",
-        "date": "2026-11-29",
+        "hash": "570cddfe1cb37c32f24892a5f0b080f1255d91a732ff8fa43f97a06b07670a63",
+        "date": "2026-12-11",
         "by": "kodini"
       }
     },
@@ -119,7 +119,7 @@
         "file missing"
       ],
       "public_url": "https://kodinitools.com/playlist_generator/app?lang=en",
-      "content": "You add audio files at the top of the “Files” panel. Only MP3, WAV and FLAC files are added.\nHow to do it:\n- “Add Files” opens the file picker (keyboard: Ctrl+O, on a Mac ⌘+O). There you can also select ZIP archives and an existing playlist (M3U, M3U8, PLS, XSPF).\n- “Add Folder” adds all audio files in a folder, including subfolders.\n- Drag files or whole folders onto the area “Drop files or folders here”. For folders, “Scanning folder…” appears briefly.\n- If you have copied files, paste them with Ctrl+V (⌘+V).\nNew files are appended to the list and placed according to the chosen order. A message shows the number, for example “12 files added”. Files whose name is already in the list are left out (“3 duplicates skipped”); upper and lower case do not matter.\nTo start over, switch on “Replace existing list”. The switch appears as soon as the list contains files. The next import then replaces the whole list.\nNote: other audio formats such as OGG, M4A, AAC, WMA or OPUS can be selected but are not added to the list, without a message. Convert them first with the Audio Converter.",
+      "content": "You add audio files at the top of the “Files” panel. Only MP3, WAV and FLAC files are added.\nHow to do it:\n- “Add Files” opens the file picker (keyboard: Ctrl+O, on a Mac ⌘+O). There you can also select ZIP archives and an existing playlist (M3U, M3U8, PLS, XSPF).\n- “Add Folder” adds all audio files in a folder, including subfolders.\n- Drag files or whole folders onto the area “Drop files or folders here”. For folders, “Scanning folder…” appears briefly.\n- If you have copied files, paste them with Ctrl+V (⌘+V).\nNew files are added to the list and placed according to the chosen order. If “Random” is selected, they land at random positions and the existing order stays. A message shows the number, for example “12 files added”. Files whose name is already in the list are left out (“3 duplicates skipped”); upper and lower case do not matter.\nTo start over, switch on “Replace existing list”. The switch appears as soon as the list contains files. The next import then replaces the whole list.\nNote: other audio formats such as OGG, M4A, AAC, WMA or OPUS can be selected but are not added to the list, without a message. Convert them first with the Audio Converter.",
       "facts": [],
       "provenance": [
         {
@@ -144,7 +144,7 @@
         },
         {
           "repo": "Playlist-Generator",
-          "commit": "ef596cb7d2",
+          "commit": "a28b52504e",
           "path": "src/stores/playlist.ts"
         },
         {
@@ -164,8 +164,8 @@
         }
       ],
       "approved": {
-        "hash": "1d380d72090eaaaec426499dd8cbb9c71d3906957dcd980833f19a68ea80785a",
-        "date": "2026-11-29",
+        "hash": "58082b53e09a992ff6b1d01e7aa27546ca375ace2da170ce1b7f59d85b906cb1",
+        "date": "2026-12-11",
         "by": "kodini"
       }
     },
@@ -476,41 +476,53 @@
         "shuffle",
         "manuell",
         "von hand",
-        "neu mischen"
+        "neu mischen",
+        "erneut mischen",
+        "interpreten verteilen"
       ],
       "public_url": "https://kodinitools.com/playlist_generator/app",
-      "content": "Die Reihenfolge wählen Sie über der Dateiliste unter „Abspielreihenfolge festlegen“:\n- „Alphabetisch“ (Standard): nach Dateiname.\n- „Nach Datum“: nach dem Änderungsdatum der Datei, älteste zuerst.\n- „Interpret“: nach Interpret, dann Album, CD- und Titelnummer und Titel aus den Metadaten der Dateien. Dateien ohne diese Angaben kommen ans Ende, sortiert nach Dateiname.\n- „Zufällig“: mischt die Liste. Zum erneuten Mischen wählen Sie kurz eine andere Reihenfolge und dann wieder „Zufällig“.\n- „Manuell“: behält Ihre Reihenfolge. Sobald Sie einen Titel verschieben, springt die Auswahl automatisch auf „Manuell“.\nNeu hinzugefügte Dateien werden nach der aktiven Reihenfolge einsortiert. Jede Änderung lässt sich mit „Rückgängig“ (Strg+Z) zurücknehmen.",
+      "content": "Die Reihenfolge wählen Sie über der Dateiliste unter „Abspielreihenfolge festlegen“:\n- „Alphabetisch“ (Standard): nach Dateiname.\n- „Nach Datum“: nach dem Änderungsdatum der Datei, älteste zuerst.\n- „Interpret“: nach Interpret, dann Album, CD- und Titelnummer und Titel aus den Metadaten der Dateien. Dateien ohne diese Angaben kommen ans Ende, sortiert nach Dateiname.\n- „Zufällig“: mischt die Liste. Titel desselben Interpreten werden dabei möglichst verteilt, sofern die Dateien Interpret-Angaben in den Metadaten haben; sonst wird rein zufällig gemischt. Ein erneuter Klick auf „Zufällig“ (auch Enter oder Leertaste) mischt neu, darauf weist auch der Tooltip „Erneut klicken, um neu zu mischen“ hin.\n- „Manuell“: behält Ihre Reihenfolge. Sobald Sie einen Titel verschieben, springt die Auswahl automatisch auf „Manuell“.\nNeu hinzugefügte Dateien werden nach der aktiven Reihenfolge einsortiert. Bei „Zufällig“ landen sie an zufälligen Stellen, die bisherige Reihenfolge bleibt erhalten. Möchten Sie nur beim Anhören mischen, ohne die Playliste zu ändern, nutzen Sie die Zufallswiedergabe im Vorschau-Player. Jede Änderung, auch jedes einzelne Mischen, lässt sich mit „Rückgängig“ (Strg+Z) zurücknehmen.",
       "facts": [],
       "provenance": [
         {
           "repo": "Playlist-Generator",
-          "commit": "ef596cb7d2",
+          "commit": "a28b52504e",
           "path": "src/components/PlaylistConfig.vue"
         },
         {
           "repo": "Playlist-Generator",
-          "commit": "ef596cb7d2",
+          "commit": "a28b52504e",
+          "path": "src/components/ui/UiSegmentedControl.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "a28b52504e",
           "path": "src/stores/playlist.ts"
         },
         {
           "repo": "Playlist-Generator",
-          "commit": "ef596cb7d2",
+          "commit": "a28b52504e",
+          "path": "src/utils/shuffle.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "a28b52504e",
           "path": "src/utils/audioTags.ts"
         },
         {
           "repo": "Playlist-Generator",
-          "commit": "ef596cb7d2",
+          "commit": "a28b52504e",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Playlist-Generator",
-          "commit": "ef596cb7d2",
+          "commit": "a28b52504e",
           "path": "src/i18n/en.ts"
         }
       ],
       "approved": {
-        "hash": "4a443f5247f21ab720d2f0bf5f7ee3398848c23b9afb99207c8173c49e8c46de",
-        "date": "2026-11-29",
+        "hash": "7956ead0e197ee14333d7eb890c81c56484b5153a3d9fa441031ce236a9ced26",
+        "date": "2026-12-11",
         "by": "kodini"
       }
     },
@@ -538,41 +550,213 @@
         "mix",
         "manual",
         "by hand",
-        "reshuffle"
+        "reshuffle",
+        "shuffle again",
+        "spread artists"
       ],
       "public_url": "https://kodinitools.com/playlist_generator/app?lang=en",
-      "content": "Choose the order above the file list under “Set playback order”:\n- “Alphabetical” (default): by file name.\n- “By Date”: by the file’s modification date, oldest first.\n- “Artist”: by artist, then album, disc and track number and title from the files’ metadata. Files without this information go to the end, sorted by file name.\n- “Random”: shuffles the list. To shuffle again, briefly choose another order and then “Random” again.\n- “Manual”: keeps your order. As soon as you move a track, the selection switches to “Manual” automatically.\nNewly added files are placed according to the active order. Every change can be taken back with “Undo” (Ctrl+Z).",
+      "content": "Choose the order above the file list under “Set playback order”:\n- “Alphabetical” (default): by file name.\n- “By Date”: by the file’s modification date, oldest first.\n- “Artist”: by artist, then album, disc and track number and title from the files’ metadata. Files without this information go to the end, sorted by file name.\n- “Random”: shuffles the list. Tracks by the same artist are spread out where possible, provided the files have artist information in their metadata; otherwise the shuffle is purely random. Clicking “Random” again (also Enter or Space) reshuffles; the tooltip “Click again to reshuffle” points this out.\n- “Manual”: keeps your order. As soon as you move a track, the selection switches to “Manual” automatically.\nNewly added files are placed according to the active order. With “Random” they land at random positions and the existing order is kept. To shuffle only while listening, without changing the playlist, use shuffle in the preview player. Every change, including each single shuffle, can be taken back with “Undo” (Ctrl+Z).",
       "facts": [],
       "provenance": [
         {
           "repo": "Playlist-Generator",
-          "commit": "ef596cb7d2",
+          "commit": "a28b52504e",
           "path": "src/components/PlaylistConfig.vue"
         },
         {
           "repo": "Playlist-Generator",
-          "commit": "ef596cb7d2",
+          "commit": "a28b52504e",
+          "path": "src/components/ui/UiSegmentedControl.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "a28b52504e",
           "path": "src/stores/playlist.ts"
         },
         {
           "repo": "Playlist-Generator",
-          "commit": "ef596cb7d2",
+          "commit": "a28b52504e",
+          "path": "src/utils/shuffle.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "a28b52504e",
           "path": "src/utils/audioTags.ts"
         },
         {
           "repo": "Playlist-Generator",
-          "commit": "ef596cb7d2",
+          "commit": "a28b52504e",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Playlist-Generator",
-          "commit": "ef596cb7d2",
+          "commit": "a28b52504e",
           "path": "src/i18n/en.ts"
         }
       ],
       "approved": {
-        "hash": "138bdde7bcc2169b488558579205d8aba137980eb4d5b18df664fb266fd8291e",
-        "date": "2026-11-29",
+        "hash": "5843bb14cabbef87ebd55135647e1ede30d72419e3c6914b8ca4470a3c0a69a0",
+        "date": "2026-12-11",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "playlist-generator.fehler.zufall-wiederholt.de",
+      "tool_id": "playlist-generator",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "„Zufällig“ wirkt nicht zufällig oder zu eintönig",
+      "keywords": [
+        "zufällig",
+        "zufall",
+        "mischen",
+        "neu mischen",
+        "shuffle",
+        "nicht zufällig",
+        "eintönig",
+        "immer gleich",
+        "gleicher interpret",
+        "interpret hintereinander",
+        "wiederholt sich",
+        "zufallsmodus",
+        "schlecht gemischt",
+        "zufallswiedergabe",
+        "player mischen"
+      ],
+      "public_url": "https://kodinitools.com/playlist_generator/app",
+      "content": "„Zufällig“ mischt bei jedem Klick neu und verteilt dabei Titel desselben Interpreten, damit sie möglichst nicht direkt hintereinander kommen.\nWirkt die Reihenfolge trotzdem eintönig:\n- Beim Anhören im Vorschau-Player: Schalten Sie die Zufallswiedergabe ein. Sie verteilt ebenfalls die Interpreten und mischt nach jeder Runde neu, etwa mit „Wiederholen: Ganze Wiedergabeliste“. Die Playliste selbst ändert sich dabei nicht.\n- Klicken Sie erneut auf „Zufällig“ (oder drücken Sie darauf Enter bzw. die Leertaste). Jedes Mischen ergibt eine neue Reihenfolge. Mit „Rückgängig“ (Strg+Z) holen Sie eine vorige Reihenfolge zurück.\n- Interpreten werden nur verteilt, wenn die Dateien Interpret-Angaben in den Metadaten (Tags) haben. Ohne diese Angaben wird rein zufällig gemischt, dann können Titel desselben Interpreten nebeneinander landen.\n- Direkt nach dem Hinzufügen sind die Angaben neuer Titel eventuell noch nicht gelesen. Klicken Sie dann noch einmal auf „Zufällig“, um die Interpreten zu verteilen.\n- Stammen die meisten Titel von einem Interpreten, lassen sich direkte Wiederholungen nicht ganz vermeiden.\n- Spielt der Vorschau-Player immer denselben Titel, steht „Wiederholen“ auf „Aktueller Track“. Klicken Sie auf die Wiederholen-Taste, bis „Wiederholen: Aus“ oder „Wiederholen: Ganze Wiedergabeliste“ erscheint.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playlist-Generator",
+          "commit": "a28b52504e",
+          "path": "src/components/PlaylistConfig.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "a28b52504e",
+          "path": "src/components/ui/UiSegmentedControl.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "a28b52504e",
+          "path": "src/stores/playlist.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "a28b52504e",
+          "path": "src/utils/shuffle.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "a28b52504e",
+          "path": "src/utils/audioTags.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "a28b52504e",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "a28b52504e",
+          "path": "src/i18n/en.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "f1236aae63",
+          "path": "src/composables/useAudioPlayer.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "f1236aae63",
+          "path": "src/components/player/PlayerTransport.vue"
+        }
+      ],
+      "approved": {
+        "hash": "77853189be506d9187f18d90b80901a34aaad22af5e27ac902c5338d738bcea5",
+        "date": "2026-12-11",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "playlist-generator.fehler.zufall-wiederholt.en",
+      "tool_id": "playlist-generator",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "“Random” doesn’t feel random or is too repetitive",
+      "keywords": [
+        "random",
+        "randomize",
+        "randomizer",
+        "shuffle",
+        "reshuffle",
+        "not random",
+        "repetitive",
+        "same order",
+        "same artist",
+        "artist in a row",
+        "repeats",
+        "shuffle mode",
+        "bad shuffle",
+        "shuffle play",
+        "player shuffle"
+      ],
+      "public_url": "https://kodinitools.com/playlist_generator/app",
+      "content": "“Random” reshuffles on every click and spreads out tracks by the same artist so they do not come right after each other where possible.\nIf the order still feels repetitive:\n- When listening in the preview player: switch on shuffle. It also spreads out artists and reshuffles after every round, for example with “Repeat: Entire playlist”. The playlist itself does not change.\n- Click “Random” again (or press Enter or Space on it). Every shuffle gives a new order. “Undo” (Ctrl+Z) brings back a previous order.\n- Artists are only spread out if the files have artist information in their metadata (tags). Without it the shuffle is purely random, so tracks by the same artist can end up next to each other.\n- Right after adding files, the information of new tracks may not have been read yet. Click “Random” once more to spread out the artists.\n- If most tracks are by one artist, back-to-back repeats cannot be avoided completely.\n- If the preview player keeps playing the same track, “Repeat” is set to “Current track”. Click the repeat button until “Repeat: Off” or “Repeat: Entire playlist” appears.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playlist-Generator",
+          "commit": "a28b52504e",
+          "path": "src/components/PlaylistConfig.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "a28b52504e",
+          "path": "src/components/ui/UiSegmentedControl.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "a28b52504e",
+          "path": "src/stores/playlist.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "a28b52504e",
+          "path": "src/utils/shuffle.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "a28b52504e",
+          "path": "src/utils/audioTags.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "a28b52504e",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "a28b52504e",
+          "path": "src/i18n/en.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "f1236aae63",
+          "path": "src/composables/useAudioPlayer.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "f1236aae63",
+          "path": "src/components/player/PlayerTransport.vue"
+        }
+      ],
+      "approved": {
+        "hash": "6758859479e9371186191cd3dac36204cbc5e594ae67ec7f6cf316d9a27dc532",
+        "date": "2026-12-11",
         "by": "kodini"
       }
     },
@@ -1950,56 +2134,69 @@
         "warteschlange",
         "spulen",
         "kein ton",
-        "spielt nicht ab"
+        "spielt nicht ab",
+        "zufallswiedergabe",
+        "shuffle",
+        "zufall"
       ],
       "public_url": "https://kodinitools.com/playlist_generator/app",
-      "content": "Sobald Dateien in der Liste sind, erscheint am unteren Rand der Vorschau-Player.\n- Abspielen: Doppelklicken Sie einen Titel in der Liste oder klicken Sie auf seinen Play-Knopf. „Abspielen“ in der Leiste startet den markierten Titel.\n- „Pause“, „Stopp“, „Vorheriger Track“ und „Nächster Track“.\n- Wiederholen: Jeder Klick schaltet weiter zwischen „Wiederholen: Aus“ (Wiedergabe endet nach dem letzten Titel), „Wiederholen: Ganze Wiedergabeliste“ und „Wiederholen: Aktueller Track“.\n- Fortschrittsbalken zum Springen, Lautstärkeregler (Start bei 70 %) und „Stummschalten“.\n- „Warteschlange“ zeigt alle Titel; ein Klick spielt einen davon.\nDer Player spielt die Dateien direkt aus Ihrem Browser ab. Er dient nur zum Prüfen; die Lautstärke wirkt sich nicht auf die gespeicherte Liste aus. Spielt eine Datei nicht ab, kann der Browser ihr Format oder ihren Codec nicht wiedergeben.",
+      "content": "Sobald Dateien in der Liste sind, erscheint am unteren Rand der Vorschau-Player.\n- Abspielen: Doppelklicken Sie einen Titel in der Liste oder klicken Sie auf seinen Play-Knopf. „Abspielen“ in der Leiste startet den markierten Titel.\n- „Pause“, „Stopp“, „Vorheriger Track“ und „Nächster Track“.\n- Wiederholen: Jeder Klick schaltet weiter zwischen „Wiederholen: Aus“ (Wiedergabe endet nach dem letzten Titel), „Wiederholen: Ganze Wiedergabeliste“ und „Wiederholen: Aktueller Track“.\n- Zufallswiedergabe: Der Knopf „Zufallswiedergabe: An/Aus“ mischt nur die Abspielreihenfolge des Players; Playliste und Export bleiben unverändert.\n- Fortschrittsbalken zum Springen, Lautstärkeregler (Start bei 70 %) und „Stummschalten“.\n- „Warteschlange“ zeigt alle Titel in der Abspielreihenfolge; ein Klick spielt einen davon. Bei eingeschalteter Zufallswiedergabe steht dort „In Playliste übernehmen“.\nDer Player spielt die Dateien direkt aus Ihrem Browser ab. Er dient nur zum Prüfen; die Lautstärke wirkt sich nicht auf die gespeicherte Liste aus. Spielt eine Datei nicht ab, kann der Browser ihr Format oder ihren Codec nicht wiedergeben.",
       "facts": [],
       "provenance": [
         {
           "repo": "Playlist-Generator",
-          "commit": "ef596cb7d2",
+          "commit": "f1236aae63",
           "path": "src/components/AudioPlayer.vue"
         },
         {
           "repo": "Playlist-Generator",
-          "commit": "ef596cb7d2",
+          "commit": "f1236aae63",
           "path": "src/composables/useAudioPlayer.ts"
         },
         {
           "repo": "Playlist-Generator",
-          "commit": "ef596cb7d2",
+          "commit": "f1236aae63",
           "path": "src/components/player/PlayerTransport.vue"
         },
         {
           "repo": "Playlist-Generator",
-          "commit": "ef596cb7d2",
+          "commit": "f1236aae63",
           "path": "src/components/player/PlayerQueue.vue"
         },
         {
           "repo": "Playlist-Generator",
-          "commit": "ef596cb7d2",
+          "commit": "f1236aae63",
           "path": "src/components/player/PlayerVolume.vue"
         },
         {
           "repo": "Playlist-Generator",
-          "commit": "ef596cb7d2",
+          "commit": "f1236aae63",
           "path": "src/components/player/PlayerSeekBar.vue"
         },
         {
           "repo": "Playlist-Generator",
-          "commit": "ef596cb7d2",
+          "commit": "f1236aae63",
+          "path": "src/stores/playlist.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "f1236aae63",
+          "path": "src/utils/shuffle.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "f1236aae63",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Playlist-Generator",
-          "commit": "ef596cb7d2",
+          "commit": "f1236aae63",
           "path": "src/i18n/en.ts"
         }
       ],
       "approved": {
-        "hash": "92c4eeeca9b6915971ffb7f97bb4092a7104295f8587ded2dbf65232b411d7ad",
-        "date": "2026-11-29",
+        "hash": "d8c21f3612ebd37a6a7a1c016f4bbb671935f7381571413fee71d251461d2a9c",
+        "date": "2026-12-11",
         "by": "kodini"
       }
     },
@@ -2026,56 +2223,229 @@
         "queue",
         "seek",
         "no sound",
-        "does not play"
+        "does not play",
+        "shuffle",
+        "shuffle play",
+        "random play"
       ],
       "public_url": "https://kodinitools.com/playlist_generator/app?lang=en",
-      "content": "As soon as there are files in the list, the preview player appears at the bottom.\n- Play: double-click a track in the list or click its play button. “Play” in the bar starts the marked track.\n- “Pause”, “Stop”, “Previous Track” and “Next Track”.\n- Repeat: each click switches between “Repeat: Off” (playback ends after the last track), “Repeat: Entire playlist” and “Repeat: Current track”.\n- Progress bar for seeking, volume slider (starting at 70 %) and “Mute”.\n- “Queue” shows all tracks; a click plays one of them.\nThe player plays the files directly from your browser. It is only for checking; the volume does not affect the saved list. If a file does not play, the browser cannot play its format or codec.",
+      "content": "As soon as there are files in the list, the preview player appears at the bottom.\n- Play: double-click a track in the list or click its play button. “Play” in the bar starts the marked track.\n- “Pause”, “Stop”, “Previous Track” and “Next Track”.\n- Repeat: each click switches between “Repeat: Off” (playback ends after the last track), “Repeat: Entire playlist” and “Repeat: Current track”.\n- Shuffle: the “Shuffle: On/Off” button only shuffles the player’s playback order; the playlist and the export stay unchanged.\n- Progress bar for seeking, volume slider (starting at 70 %) and “Mute”.\n- “Queue” shows all tracks in playback order; a click plays one of them. With shuffle on, it also shows “Apply to playlist”.\nThe player plays the files directly from your browser. It is only for checking; the volume does not affect the saved list. If a file does not play, the browser cannot play its format or codec.",
       "facts": [],
       "provenance": [
         {
           "repo": "Playlist-Generator",
-          "commit": "ef596cb7d2",
+          "commit": "f1236aae63",
           "path": "src/components/AudioPlayer.vue"
         },
         {
           "repo": "Playlist-Generator",
-          "commit": "ef596cb7d2",
+          "commit": "f1236aae63",
           "path": "src/composables/useAudioPlayer.ts"
         },
         {
           "repo": "Playlist-Generator",
-          "commit": "ef596cb7d2",
+          "commit": "f1236aae63",
           "path": "src/components/player/PlayerTransport.vue"
         },
         {
           "repo": "Playlist-Generator",
-          "commit": "ef596cb7d2",
+          "commit": "f1236aae63",
           "path": "src/components/player/PlayerQueue.vue"
         },
         {
           "repo": "Playlist-Generator",
-          "commit": "ef596cb7d2",
+          "commit": "f1236aae63",
           "path": "src/components/player/PlayerVolume.vue"
         },
         {
           "repo": "Playlist-Generator",
-          "commit": "ef596cb7d2",
+          "commit": "f1236aae63",
           "path": "src/components/player/PlayerSeekBar.vue"
         },
         {
           "repo": "Playlist-Generator",
-          "commit": "ef596cb7d2",
+          "commit": "f1236aae63",
+          "path": "src/stores/playlist.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "f1236aae63",
+          "path": "src/utils/shuffle.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "f1236aae63",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Playlist-Generator",
-          "commit": "ef596cb7d2",
+          "commit": "f1236aae63",
           "path": "src/i18n/en.ts"
         }
       ],
       "approved": {
-        "hash": "967248ecc2d3b765d14bd058188b485d13650254cba618587c82fb8fca51f570",
-        "date": "2026-11-29",
+        "hash": "8de4849d648b2b709273347f1f84ee64a258822eb579f92050b5208efc792925",
+        "date": "2026-12-11",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "playlist-generator.bedienung.player-zufallswiedergabe.de",
+      "tool_id": "playlist-generator",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Zufallswiedergabe im Vorschau-Player und Reihenfolge in die Playliste übernehmen",
+      "keywords": [
+        "zufallswiedergabe",
+        "shuffle",
+        "shuffle-knopf",
+        "zufällig abspielen",
+        "player mischen",
+        "gemischt anhören",
+        "in playliste übernehmen",
+        "reihenfolge übernehmen",
+        "warteschlange",
+        "zufallsreihenfolge"
+      ],
+      "public_url": "https://kodinitools.com/playlist_generator/app",
+      "content": "Mit der Zufallswiedergabe hören Sie die Liste gemischt an, ohne die Playliste zu ändern.\n1. Klicken Sie im Vorschau-Player auf den Shuffle-Knopf („Zufallswiedergabe: An“). Der laufende Titel bleibt dabei vorn.\n2. „Nächster Track“, „Vorheriger Track“ und das automatische Weiterspielen folgen nun der gemischten Reihenfolge. Titel desselben Interpreten werden verteilt, sofern die Dateien Interpret-Angaben haben. Nach jeder Runde mischt der Player neu, der zuletzt gespielte Titel kommt dabei nicht sofort wieder.\n3. Die „Warteschlange“ zeigt die gemischte Reihenfolge. Neu hinzugefügte Titel landen dort an zufälligen Stellen.\nDie Playliste, die Sortierung und der Export bleiben unverändert. Möchten Sie die gemischte Reihenfolge behalten, klicken Sie in der Warteschlange auf „In Playliste übernehmen“. Dann wird sie zur Reihenfolge der Playliste, die Sortierung springt auf „Manuell“, und die Zufallswiedergabe schaltet sich aus. Die Meldung lautet „Reihenfolge in die Playliste übernommen“. Mit „Rückgängig“ (Strg+Z) nehmen Sie das zurück.\nUnterschied zu „Zufällig“ unter „Abspielreihenfolge festlegen“: Dort wird die Playliste selbst gemischt und so gespeichert.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playlist-Generator",
+          "commit": "f1236aae63",
+          "path": "src/components/AudioPlayer.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "f1236aae63",
+          "path": "src/composables/useAudioPlayer.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "f1236aae63",
+          "path": "src/components/player/PlayerTransport.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "f1236aae63",
+          "path": "src/components/player/PlayerQueue.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "f1236aae63",
+          "path": "src/components/player/PlayerVolume.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "f1236aae63",
+          "path": "src/components/player/PlayerSeekBar.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "f1236aae63",
+          "path": "src/stores/playlist.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "f1236aae63",
+          "path": "src/utils/shuffle.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "f1236aae63",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "f1236aae63",
+          "path": "src/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "f70c36b3592c482326df96d116ec6bfb1263faec2101da663b816aec59b81f57",
+        "date": "2026-12-11",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "playlist-generator.bedienung.player-zufallswiedergabe.en",
+      "tool_id": "playlist-generator",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Shuffle in the preview player and apply the order to the playlist",
+      "keywords": [
+        "shuffle",
+        "shuffle button",
+        "shuffle play",
+        "play randomly",
+        "random play",
+        "player shuffle",
+        "apply to playlist",
+        "apply order",
+        "queue",
+        "shuffled order"
+      ],
+      "public_url": "https://kodinitools.com/playlist_generator/app?lang=en",
+      "content": "With shuffle you listen to the list in mixed order without changing the playlist.\n1. In the preview player, click the shuffle button (“Shuffle: On”). The current track stays first.\n2. “Next Track”, “Previous Track” and automatic playback now follow the shuffled order. Tracks by the same artist are spread out if the files have artist information. After every round the player reshuffles, and the last track played does not come again right away.\n3. The “Queue” shows the shuffled order. Newly added tracks land there at random positions.\nThe playlist, the sort order and the export stay unchanged. To keep the shuffled order, click “Apply to playlist” in the queue. It then becomes the playlist order, the sort order switches to “Manual” and shuffle turns off. The message reads “Order applied to the playlist”. “Undo” (Ctrl+Z) takes this back.\nDifference from “Random” under “Set playback order”: there the playlist itself is shuffled and saved that way.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Playlist-Generator",
+          "commit": "f1236aae63",
+          "path": "src/components/AudioPlayer.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "f1236aae63",
+          "path": "src/composables/useAudioPlayer.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "f1236aae63",
+          "path": "src/components/player/PlayerTransport.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "f1236aae63",
+          "path": "src/components/player/PlayerQueue.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "f1236aae63",
+          "path": "src/components/player/PlayerVolume.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "f1236aae63",
+          "path": "src/components/player/PlayerSeekBar.vue"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "f1236aae63",
+          "path": "src/stores/playlist.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "f1236aae63",
+          "path": "src/utils/shuffle.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "f1236aae63",
+          "path": "src/i18n/de.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "f1236aae63",
+          "path": "src/i18n/en.ts"
+        }
+      ],
+      "approved": {
+        "hash": "733c10711968447a6213e3e3b4d7384e73a458d3938256fb2dccbe565c21d9cc",
+        "date": "2026-12-11",
         "by": "kodini"
       }
     },
