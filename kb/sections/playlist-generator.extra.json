@@ -6,7 +6,7 @@
       "tool_id": "playlist-generator",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Audiodateien zum Wiedergabelisten-Generator hinzufügen: Dateien, Ordner, Drag & Drop, Einfügen",
       "keywords": [
         "dateien hinzufügen",
@@ -78,14 +78,19 @@
           "commit": "ef596cb7d2",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "570cddfe1cb37c32f24892a5f0b080f1255d91a732ff8fa43f97a06b07670a63",
+        "date": "2026-12-11",
+        "by": "kodini"
+      }
     },
     {
       "id": "playlist-generator.bedienung.dateien-hinzufuegen.en",
       "tool_id": "playlist-generator",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Add audio files to the Audio Playlist Generator: files, folders, drag and drop, paste",
       "keywords": [
         "add files",
@@ -157,7 +162,12 @@
           "commit": "ef596cb7d2",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "58082b53e09a992ff6b1d01e7aa27546ca375ace2da170ce1b7f59d85b906cb1",
+        "date": "2026-12-11",
+        "by": "kodini"
+      }
     },
     {
       "id": "playlist-generator.fehler.zip-archive.de",
@@ -447,7 +457,7 @@
       "tool_id": "playlist-generator",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Abspielreihenfolge festlegen: alphabetisch, nach Datum, Interpret, zufällig oder manuell",
       "keywords": [
         "sortieren",
@@ -509,14 +519,19 @@
           "commit": "a28b52504e",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "7956ead0e197ee14333d7eb890c81c56484b5153a3d9fa441031ce236a9ced26",
+        "date": "2026-12-11",
+        "by": "kodini"
+      }
     },
     {
       "id": "playlist-generator.bedienung.sortierung.en",
       "tool_id": "playlist-generator",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Set the playback order: alphabetical, by date, artist, random or manual",
       "keywords": [
         "sort",
@@ -578,14 +593,19 @@
           "commit": "a28b52504e",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "5843bb14cabbef87ebd55135647e1ede30d72419e3c6914b8ca4470a3c0a69a0",
+        "date": "2026-12-11",
+        "by": "kodini"
+      }
     },
     {
       "id": "playlist-generator.fehler.zufall-wiederholt.de",
       "tool_id": "playlist-generator",
       "lang": "de",
       "topic": "fehler",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "„Zufällig“ wirkt nicht zufällig oder zu eintönig",
       "keywords": [
         "zufällig",
@@ -605,6 +625,7 @@
         "player mischen"
       ],
       "public_url": "https://kodinitools.com/playlist_generator/app",
+      "content": "„Zufällig“ mischt bei jedem Klick neu und verteilt dabei Titel desselben Interpreten, damit sie möglichst nicht direkt hintereinander kommen.\nWirkt die Reihenfolge trotzdem eintönig:\n- Beim Anhören im Vorschau-Player: Schalten Sie die Zufallswiedergabe ein. Sie verteilt ebenfalls die Interpreten und mischt nach jeder Runde neu, etwa mit „Wiederholen: Ganze Wiedergabeliste“. Die Playliste selbst ändert sich dabei nicht.\n- Klicken Sie erneut auf „Zufällig“ (oder drücken Sie darauf Enter bzw. die Leertaste). Jedes Mischen ergibt eine neue Reihenfolge. Mit „Rückgängig“ (Strg+Z) holen Sie eine vorige Reihenfolge zurück.\n- Interpreten werden nur verteilt, wenn die Dateien Interpret-Angaben in den Metadaten (Tags) haben. Ohne diese Angaben wird rein zufällig gemischt, dann können Titel desselben Interpreten nebeneinander landen.\n- Direkt nach dem Hinzufügen sind die Angaben neuer Titel eventuell noch nicht gelesen. Klicken Sie dann noch einmal auf „Zufällig“, um die Interpreten zu verteilen.\n- Stammen die meisten Titel von einem Interpreten, lassen sich direkte Wiederholungen nicht ganz vermeiden.\n- Spielt der Vorschau-Player immer denselben Titel, steht „Wiederholen“ auf „Aktueller Track“. Klicken Sie auf die Wiederholen-Taste, bis „Wiederholen: Aus“ oder „Wiederholen: Ganze Wiedergabeliste“ erscheint.",
       "facts": [],
       "provenance": [
         {
@@ -653,14 +674,18 @@
           "path": "src/components/player/PlayerTransport.vue"
         }
       ],
-      "content": "„Zufällig“ mischt bei jedem Klick neu und verteilt dabei Titel desselben Interpreten, damit sie möglichst nicht direkt hintereinander kommen.\nWirkt die Reihenfolge trotzdem eintönig:\n- Beim Anhören im Vorschau-Player: Schalten Sie die Zufallswiedergabe ein. Sie verteilt ebenfalls die Interpreten und mischt nach jeder Runde neu, etwa mit „Wiederholen: Ganze Wiedergabeliste“. Die Playliste selbst ändert sich dabei nicht.\n- Klicken Sie erneut auf „Zufällig“ (oder drücken Sie darauf Enter bzw. die Leertaste). Jedes Mischen ergibt eine neue Reihenfolge. Mit „Rückgängig“ (Strg+Z) holen Sie eine vorige Reihenfolge zurück.\n- Interpreten werden nur verteilt, wenn die Dateien Interpret-Angaben in den Metadaten (Tags) haben. Ohne diese Angaben wird rein zufällig gemischt, dann können Titel desselben Interpreten nebeneinander landen.\n- Direkt nach dem Hinzufügen sind die Angaben neuer Titel eventuell noch nicht gelesen. Klicken Sie dann noch einmal auf „Zufällig“, um die Interpreten zu verteilen.\n- Stammen die meisten Titel von einem Interpreten, lassen sich direkte Wiederholungen nicht ganz vermeiden.\n- Spielt der Vorschau-Player immer denselben Titel, steht „Wiederholen“ auf „Aktueller Track“. Klicken Sie auf die Wiederholen-Taste, bis „Wiederholen: Aus“ oder „Wiederholen: Ganze Wiedergabeliste“ erscheint."
+      "approved": {
+        "hash": "77853189be506d9187f18d90b80901a34aaad22af5e27ac902c5338d738bcea5",
+        "date": "2026-12-11",
+        "by": "kodini"
+      }
     },
     {
       "id": "playlist-generator.fehler.zufall-wiederholt.en",
       "tool_id": "playlist-generator",
       "lang": "en",
       "topic": "fehler",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "“Random” doesn’t feel random or is too repetitive",
       "keywords": [
         "random",
@@ -680,6 +705,7 @@
         "player shuffle"
       ],
       "public_url": "https://kodinitools.com/playlist_generator/app",
+      "content": "“Random” reshuffles on every click and spreads out tracks by the same artist so they do not come right after each other where possible.\nIf the order still feels repetitive:\n- When listening in the preview player: switch on shuffle. It also spreads out artists and reshuffles after every round, for example with “Repeat: Entire playlist”. The playlist itself does not change.\n- Click “Random” again (or press Enter or Space on it). Every shuffle gives a new order. “Undo” (Ctrl+Z) brings back a previous order.\n- Artists are only spread out if the files have artist information in their metadata (tags). Without it the shuffle is purely random, so tracks by the same artist can end up next to each other.\n- Right after adding files, the information of new tracks may not have been read yet. Click “Random” once more to spread out the artists.\n- If most tracks are by one artist, back-to-back repeats cannot be avoided completely.\n- If the preview player keeps playing the same track, “Repeat” is set to “Current track”. Click the repeat button until “Repeat: Off” or “Repeat: Entire playlist” appears.",
       "facts": [],
       "provenance": [
         {
@@ -728,7 +754,11 @@
           "path": "src/components/player/PlayerTransport.vue"
         }
       ],
-      "content": "“Random” reshuffles on every click and spreads out tracks by the same artist so they do not come right after each other where possible.\nIf the order still feels repetitive:\n- When listening in the preview player: switch on shuffle. It also spreads out artists and reshuffles after every round, for example with “Repeat: Entire playlist”. The playlist itself does not change.\n- Click “Random” again (or press Enter or Space on it). Every shuffle gives a new order. “Undo” (Ctrl+Z) brings back a previous order.\n- Artists are only spread out if the files have artist information in their metadata (tags). Without it the shuffle is purely random, so tracks by the same artist can end up next to each other.\n- Right after adding files, the information of new tracks may not have been read yet. Click “Random” once more to spread out the artists.\n- If most tracks are by one artist, back-to-back repeats cannot be avoided completely.\n- If the preview player keeps playing the same track, “Repeat” is set to “Current track”. Click the repeat button until “Repeat: Off” or “Repeat: Entire playlist” appears."
+      "approved": {
+        "hash": "6758859479e9371186191cd3dac36204cbc5e594ae67ec7f6cf316d9a27dc532",
+        "date": "2026-12-11",
+        "by": "kodini"
+      }
     },
     {
       "id": "playlist-generator.bedienung.ziel-laenge.de",
@@ -2084,7 +2114,7 @@
       "tool_id": "playlist-generator",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Titel vor dem Speichern anhören: der Vorschau-Player",
       "keywords": [
         "player",
@@ -2163,14 +2193,19 @@
           "commit": "f1236aae63",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "d8c21f3612ebd37a6a7a1c016f4bbb671935f7381571413fee71d251461d2a9c",
+        "date": "2026-12-11",
+        "by": "kodini"
+      }
     },
     {
       "id": "playlist-generator.bedienung.vorschau-player.en",
       "tool_id": "playlist-generator",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Listen to tracks before saving: the preview player",
       "keywords": [
         "player",
@@ -2247,14 +2282,19 @@
           "commit": "f1236aae63",
           "path": "src/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "8de4849d648b2b709273347f1f84ee64a258822eb579f92050b5208efc792925",
+        "date": "2026-12-11",
+        "by": "kodini"
+      }
     },
     {
       "id": "playlist-generator.bedienung.player-zufallswiedergabe.de",
       "tool_id": "playlist-generator",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Zufallswiedergabe im Vorschau-Player und Reihenfolge in die Playliste übernehmen",
       "keywords": [
         "zufallswiedergabe",
@@ -2269,6 +2309,7 @@
         "zufallsreihenfolge"
       ],
       "public_url": "https://kodinitools.com/playlist_generator/app",
+      "content": "Mit der Zufallswiedergabe hören Sie die Liste gemischt an, ohne die Playliste zu ändern.\n1. Klicken Sie im Vorschau-Player auf den Shuffle-Knopf („Zufallswiedergabe: An“). Der laufende Titel bleibt dabei vorn.\n2. „Nächster Track“, „Vorheriger Track“ und das automatische Weiterspielen folgen nun der gemischten Reihenfolge. Titel desselben Interpreten werden verteilt, sofern die Dateien Interpret-Angaben haben. Nach jeder Runde mischt der Player neu, der zuletzt gespielte Titel kommt dabei nicht sofort wieder.\n3. Die „Warteschlange“ zeigt die gemischte Reihenfolge. Neu hinzugefügte Titel landen dort an zufälligen Stellen.\nDie Playliste, die Sortierung und der Export bleiben unverändert. Möchten Sie die gemischte Reihenfolge behalten, klicken Sie in der Warteschlange auf „In Playliste übernehmen“. Dann wird sie zur Reihenfolge der Playliste, die Sortierung springt auf „Manuell“, und die Zufallswiedergabe schaltet sich aus. Die Meldung lautet „Reihenfolge in die Playliste übernommen“. Mit „Rückgängig“ (Strg+Z) nehmen Sie das zurück.\nUnterschied zu „Zufällig“ unter „Abspielreihenfolge festlegen“: Dort wird die Playliste selbst gemischt und so gespeichert.",
       "facts": [],
       "provenance": [
         {
@@ -2322,14 +2363,18 @@
           "path": "src/i18n/en.ts"
         }
       ],
-      "content": "Mit der Zufallswiedergabe hören Sie die Liste gemischt an, ohne die Playliste zu ändern.\n1. Klicken Sie im Vorschau-Player auf den Shuffle-Knopf („Zufallswiedergabe: An“). Der laufende Titel bleibt dabei vorn.\n2. „Nächster Track“, „Vorheriger Track“ und das automatische Weiterspielen folgen nun der gemischten Reihenfolge. Titel desselben Interpreten werden verteilt, sofern die Dateien Interpret-Angaben haben. Nach jeder Runde mischt der Player neu, der zuletzt gespielte Titel kommt dabei nicht sofort wieder.\n3. Die „Warteschlange“ zeigt die gemischte Reihenfolge. Neu hinzugefügte Titel landen dort an zufälligen Stellen.\nDie Playliste, die Sortierung und der Export bleiben unverändert. Möchten Sie die gemischte Reihenfolge behalten, klicken Sie in der Warteschlange auf „In Playliste übernehmen“. Dann wird sie zur Reihenfolge der Playliste, die Sortierung springt auf „Manuell“, und die Zufallswiedergabe schaltet sich aus. Die Meldung lautet „Reihenfolge in die Playliste übernommen“. Mit „Rückgängig“ (Strg+Z) nehmen Sie das zurück.\nUnterschied zu „Zufällig“ unter „Abspielreihenfolge festlegen“: Dort wird die Playliste selbst gemischt und so gespeichert."
+      "approved": {
+        "hash": "f70c36b3592c482326df96d116ec6bfb1263faec2101da663b816aec59b81f57",
+        "date": "2026-12-11",
+        "by": "kodini"
+      }
     },
     {
       "id": "playlist-generator.bedienung.player-zufallswiedergabe.en",
       "tool_id": "playlist-generator",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Shuffle in the preview player and apply the order to the playlist",
       "keywords": [
         "shuffle",
@@ -2344,6 +2389,7 @@
         "shuffled order"
       ],
       "public_url": "https://kodinitools.com/playlist_generator/app?lang=en",
+      "content": "With shuffle you listen to the list in mixed order without changing the playlist.\n1. In the preview player, click the shuffle button (“Shuffle: On”). The current track stays first.\n2. “Next Track”, “Previous Track” and automatic playback now follow the shuffled order. Tracks by the same artist are spread out if the files have artist information. After every round the player reshuffles, and the last track played does not come again right away.\n3. The “Queue” shows the shuffled order. Newly added tracks land there at random positions.\nThe playlist, the sort order and the export stay unchanged. To keep the shuffled order, click “Apply to playlist” in the queue. It then becomes the playlist order, the sort order switches to “Manual” and shuffle turns off. The message reads “Order applied to the playlist”. “Undo” (Ctrl+Z) takes this back.\nDifference from “Random” under “Set playback order”: there the playlist itself is shuffled and saved that way.",
       "facts": [],
       "provenance": [
         {
@@ -2397,7 +2443,11 @@
           "path": "src/i18n/en.ts"
         }
       ],
-      "content": "With shuffle you listen to the list in mixed order without changing the playlist.\n1. In the preview player, click the shuffle button (“Shuffle: On”). The current track stays first.\n2. “Next Track”, “Previous Track” and automatic playback now follow the shuffled order. Tracks by the same artist are spread out if the files have artist information. After every round the player reshuffles, and the last track played does not come again right away.\n3. The “Queue” shows the shuffled order. Newly added tracks land there at random positions.\nThe playlist, the sort order and the export stay unchanged. To keep the shuffled order, click “Apply to playlist” in the queue. It then becomes the playlist order, the sort order switches to “Manual” and shuffle turns off. The message reads “Order applied to the playlist”. “Undo” (Ctrl+Z) takes this back.\nDifference from “Random” under “Set playback order”: there the playlist itself is shuffled and saved that way."
+      "approved": {
+        "hash": "733c10711968447a6213e3e3b4d7384e73a458d3938256fb2dccbe565c21d9cc",
+        "date": "2026-12-11",
+        "by": "kodini"
+      }
     },
     {
       "id": "playlist-generator.bedienung.rueckgaengig-tastaturkuerzel.de",
