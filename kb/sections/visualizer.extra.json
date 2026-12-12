@@ -1498,7 +1498,7 @@
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Audio-Reaktiv für Bilder: Effekte und Presets",
       "keywords": [
         "audio-reaktiv",
@@ -1602,14 +1602,19 @@
           "path": "src/lib/i18n/en.ts",
           "lines": "2296-2343"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "79c6eb0c86b587f2ba37de673b051d89e2676912636d686d8216e38e0ec9b0af",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.bild-audio-effekte.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Audio reactive for images: effects and presets",
       "keywords": [
         "audio reactive",
@@ -1711,7 +1716,12 @@
           "path": "src/lib/i18n/en.ts",
           "lines": "2296-2343"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "74c37fc0c3197585fbde91c20ce44535e0ec45fa56ec63fdc60448989c7f18ce",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.bild-audio-speichern.de",
@@ -2837,7 +2847,7 @@
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Audio-Reaktiv für den Hintergrund: Effekte, Gradient-Effekte und Presets",
       "keywords": [
         "audio-reaktiv",
@@ -2951,14 +2961,19 @@
           "path": "src/lib/i18n/en.ts",
           "lines": "2296-2343"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "25f8fb798e61d2a4611b0f4da6452a99121534f5394ee4cc28515ca004f8af0f",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.hintergrund-audio-effekte.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Audio reactive for the background: effects, gradient effects and presets",
       "keywords": [
         "audio reactive",
@@ -3072,7 +3087,12 @@
           "path": "src/lib/i18n/en.ts",
           "lines": "2296-2343"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "a0f127ab24e47c8e6baf4d50d2b06e750e843add4e61ccb9ac691e854ca6b1b3",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.hintergrund-bild-audio-reaktiv.de",
@@ -7712,7 +7732,7 @@
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Lautstärke, Stummschalten, Bass und Höhen einstellen (Lautstärke & EQ)",
       "keywords": [
         "lautstärke",
@@ -7760,14 +7780,19 @@
           "commit": "718419a",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "90daa481a4bf82e9131101a092db52fc8403c97c80f0840ebc1d2fd59483eb32",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.lautstaerke-eq.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Set volume, mute, bass and treble (Volume & EQ)",
       "keywords": [
         "volume",
@@ -7814,7 +7839,12 @@
           "commit": "718419a",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "790d06ae3a6f5f1efea78cd87ed51a346bfc408c8d4ea3266c05a854a81d7afe",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.rueckgaengig-wiederholen.de",
@@ -9498,7 +9528,7 @@
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Screenshot des Canvas erstellen und als PNG, JPG oder WebP herunterladen",
       "keywords": [
         "screenshot",
@@ -9550,14 +9580,19 @@
           "path": "src/lib/i18n/en.ts",
           "lines": "2596-2625"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "eeaa00eafb480b5de3532d71dd3e1879f77b320be5f950b33a8be24b57a77b52",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.screenshot.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Take a screenshot of the canvas and download it as PNG, JPG or WebP",
       "keywords": [
         "screenshot",
@@ -9608,7 +9643,12 @@
           "path": "src/lib/i18n/en.ts",
           "lines": "2596-2625"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "8dc1c591cc3acede5dce374bb9491cfe1e58973b9f1b1120a73775db1179b703",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.projekt-speichern.de",
@@ -9741,7 +9781,7 @@
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Aufnahme & Export: Video aufnehmen mit Vorbereiten, Start und Stop, Qualität und Bildrate",
       "keywords": [
         "aufnahme",
@@ -9844,14 +9884,19 @@
           "path": "src/lib/i18n/en.ts",
           "lines": "1185-1308"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "cc8d468004dc18b2532e756c3e191dd4448bee1b3670d35ff50fe304de925444",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.aufnahme-export.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Recording & export: record a video with Prepare, Start and Stop, quality and frame rate",
       "keywords": [
         "recording",
@@ -9953,7 +9998,12 @@
           "path": "src/lib/i18n/en.ts",
           "lines": "1185-1308"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "f38c10ea73076a69fade116af4ac00c53dffedd362444d917b0fcc6e56f091e8",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.fehler.player-leiste-probleme.de",
@@ -10107,7 +10157,7 @@
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "ueberblick",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Was kann der Audio-Visualizer alles, und wie ist er aufgebaut?",
       "keywords": [
         "überblick",
@@ -10174,14 +10224,19 @@
           "commit": "794ed32",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "ed68294f0b5b1df1a37c7b86bf019e81371aa6499532505abea60b4dcc389848",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.ueberblick.visualizer.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "ueberblick",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "What can the Audio Visualizer do and how is it laid out?",
       "keywords": [
         "overview",
@@ -10244,14 +10299,19 @@
           "commit": "794ed32",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "c6eb584df46e496c87bcee076144fe622fb9a071e19d5f3d3746301dbaaebedb",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.lauftext.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Lauftext (Ticker) einblenden und gestalten",
       "keywords": [
         "lauftext",
@@ -10307,14 +10367,19 @@
           "path": "src/lib/i18n/en.ts",
           "lines": "1591-1642"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "792e18c4c721df8ba688b2248465f1e114d0327784b55befa01873421df34ce3",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.lauftext.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Show and style the scrolling text (ticker)",
       "keywords": [
         "scrolling text",
@@ -10369,14 +10434,19 @@
           "path": "src/lib/i18n/en.ts",
           "lines": "1591-1642"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "a7cc7f216959b2c352c037de5706fbd3db2edcd087500d3d34c7264be50b92f6",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.lauftext-audio-reaktiv.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Lauftext audio-reaktiv machen",
       "keywords": [
         "lauftext",
@@ -10434,14 +10504,19 @@
           "path": "src/lib/i18n/en.ts",
           "lines": "1591-1642"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "4cc44540be5fb21f3b652046ba772781616e7b53296b8e17aa2d883aa2b383b0",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.lauftext-audio-reaktiv.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Audio-reactive scrolling text (ticker)",
       "keywords": [
         "scrolling text",
@@ -10496,14 +10571,19 @@
           "path": "src/lib/i18n/en.ts",
           "lines": "1591-1642"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "a143de4e3d3dbf882cae789a98760ef5f744eeb28d7bf48815016adbc10368e8",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.beat-drop-effekte.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Beat-Drop Effekte: Flash, Color Burst, Strobe und Vignette Puls",
       "keywords": [
         "beat-drop",
@@ -10571,14 +10651,19 @@
           "path": "src/lib/i18n/en.ts",
           "lines": "1566-1588"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "18fde1780b1a17bf4493e2155abe55cc187f6f6ccf84237cf758f95184718cb5",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.beat-drop-effekte.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Beat-drop effects: Flash, Color Burst, Strobe and Vignette Pulse",
       "keywords": [
         "beat-drop",
@@ -10643,14 +10728,19 @@
           "path": "src/lib/i18n/en.ts",
           "lines": "1566-1588"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "9db43a6e593332d679c83bc2bb527eab4c726126454f1ac52345878f21e89c7c",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.audio-effekte-canvas.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Audio-Reaktive Effekte für den ganzen Canvas",
       "keywords": [
         "audio-reaktive effekte",
@@ -10718,14 +10808,19 @@
           "path": "src/lib/i18n/en.ts",
           "lines": "2840-2865"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "1d177f168b4e02df420874467239da0de53b97575d0eb52b634af03e8c6941be",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.audio-effekte-canvas.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Audio-reactive effects for the whole canvas",
       "keywords": [
         "audio-reactive effects",
@@ -10793,14 +10888,19 @@
           "path": "src/lib/i18n/en.ts",
           "lines": "2840-2865"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "403b7a81da46dd27c33cc739c8ac2bd42382fd8f5523a626e68897bb181b47ae",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.eigene-bilder.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Eigene Bilder hochladen und auf den Canvas legen",
       "keywords": [
         "bild hochladen",
@@ -10868,14 +10968,19 @@
           "path": "src/lib/i18n/en.ts",
           "lines": "2141-2222, 2778-2798"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "acb657aeffd2907fef46c6503b7eecd5e89ee2dcc29e80a1cc8a72b0848a8cac",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.eigene-bilder.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Upload your own images and put them on the canvas",
       "keywords": [
         "upload image",
@@ -10944,14 +11049,19 @@
           "path": "src/lib/i18n/en.ts",
           "lines": "2141-2222, 2778-2798"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "a3202af0228666f81ae0ab3550cd747413695b49b09e3f80eaac00b59e557c51",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.bild-bearbeiten.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Bild auf dem Canvas bearbeiten: Position, Größe, Ebenen, Drehen und Spiegeln",
       "keywords": [
         "bild bearbeiten",
@@ -11027,14 +11137,19 @@
           "path": "src/lib/i18n/en.ts",
           "lines": "2147-2167, 2188-2232"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "640185b459a0edfd773bffae9a9a592da7d2083e817f6a088f4a5f46a51ca728",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.bild-bearbeiten.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Edit an image on the canvas: position, size, layers, rotate and flip",
       "keywords": [
         "edit image",
@@ -11111,14 +11226,19 @@
           "path": "src/lib/i18n/en.ts",
           "lines": "2147-2167, 2188-2232"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "fb1a5a65bebe3ff2334be087ae94847e0f954db0c6245d16408c3c8ef77a54a9",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.bild-filter.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Bildfilter, Filter-Presets, Schatten und Rahmen für Bilder",
       "keywords": [
         "filter",
@@ -11190,14 +11310,19 @@
           "path": "src/lib/i18n/en.ts",
           "lines": "2172-2187, 2230-2262"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "e6a9d02116d551e9f38868be37e098b58abdc1954ae8924ae74298b263569d76",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.bild-filter.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Image filters, filter presets, shadow and border for images",
       "keywords": [
         "filter",
@@ -11268,14 +11393,19 @@
           "path": "src/lib/i18n/en.ts",
           "lines": "2172-2187, 2230-2262"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "d3afe1520598356614c589b390c884bc4dcb561d942f716ca39a28ec6c7a74c1",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.bild-animation.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Bilder animiert einblenden: Animation beim Hinzufügen und für ein Bild",
       "keywords": [
         "bild animation",
@@ -11333,14 +11463,19 @@
           "path": "src/lib/i18n/en.ts",
           "lines": "2163-2175"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "9bfca1956f7dc241f2f6b8ef76ac8e3a418f5de8e5ae1447b9550d638bf44ffa",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.bild-animation.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Animate images: animation when adding and for one image",
       "keywords": [
         "image animation",
@@ -11397,14 +11532,19 @@
           "path": "src/lib/i18n/en.ts",
           "lines": "2163-2175"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "85ef79ce657f83d80204b1114a271117a2462a26d406f3944c1dc8cfb8aaaee1",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.bilder-leiste.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Leiste „Bilder auf Canvas“: Bilder auswählen, ordnen, ersetzen und löschen",
       "keywords": [
         "bilder auf canvas",
@@ -11461,14 +11601,19 @@
           "path": "src/lib/i18n/en.ts",
           "lines": "952-979"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "fb43126a8cbc71997c9feda5d181802e8d31c711b4e35232e19f52c660a04bc7",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.bilder-leiste.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "“Images on Canvas” bar: select, arrange, replace and delete images",
       "keywords": [
         "images on canvas",
@@ -11524,14 +11669,19 @@
           "path": "src/lib/i18n/en.ts",
           "lines": "952-979"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "24948986ba4f2c99672cb97f0ff473343141ede52cd410995c2d4c556d10176a",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.fehler.bild-probleme.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "fehler",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Bilder im Visualizer: häufige Probleme und Lösungen",
       "keywords": [
         "bild problem",
@@ -11589,14 +11739,19 @@
           "path": "src/lib/i18n/en.ts",
           "lines": "2141-2222, 2628-2691"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "a3869d6f3a82894c9466d25985e535c9736f0d2f9cf6949e66eded824958890b",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.fehler.bild-probleme.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "fehler",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Images in the visualizer: common problems and solutions",
       "keywords": [
         "image problem",
@@ -11654,14 +11809,19 @@
           "path": "src/lib/i18n/en.ts",
           "lines": "2141-2222, 2628-2691"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "d1e5cb5e65bd6f5bb5f422590675c22d9b8d3fe93ad18c87ab485803db0fccfc",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.mp4-konvertierung.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "MP4 aus der Aufnahme erstellen (MP4 Konvertierung)",
       "keywords": [
         "mp4",
@@ -11746,14 +11906,19 @@
           "path": "src/lib/i18n/en.ts",
           "lines": "1207-1229, 1303-1307"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "b6ad69f39b135f8dad7a9ac32a6d6c4d1be827d53a589925508f4cc5e7e9fad0",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.mp4-konvertierung.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Create an MP4 from the recording (MP4 conversion)",
       "keywords": [
         "mp4",
@@ -11838,14 +12003,19 @@
           "path": "src/lib/i18n/en.ts",
           "lines": "1207-1229, 1303-1307"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "cded076be1873000c3afec8d79088d816e44af793c32186c5b408949d779b545",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.gif-export.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Animiertes GIF aus der Aufnahme erstellen (GIF Export)",
       "keywords": [
         "gif",
@@ -11908,14 +12078,19 @@
           "path": "src/lib/i18n/en.ts",
           "lines": "1233-1242"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "4320318a724aea6bb983188c5abb2638ab329cf7d1bfd407569615e7cc7bebbd",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.gif-export.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Create an animated GIF from the recording (GIF export)",
       "keywords": [
         "gif",
@@ -11978,14 +12153,19 @@
           "path": "src/lib/i18n/en.ts",
           "lines": "1233-1242"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "cb9dad3539315e06cfa806df90c988d86035ced43bfb4e60c2b3de699d00ec78",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.hq-frame-export.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "HQ Frame Export: ruckelfreies MP4 Bild für Bild",
       "keywords": [
         "hq",
@@ -12049,14 +12229,19 @@
           "path": "src/lib/i18n/en.ts",
           "lines": "1284-1296"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "4215208c67209467694e976c7ef8c78b2cf7783aa5a2a371f4366b4b18374365",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.hq-frame-export.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "HQ frame export: stutter-free MP4 frame by frame",
       "keywords": [
         "hq",
@@ -12119,14 +12304,19 @@
           "path": "src/lib/i18n/en.ts",
           "lines": "1284-1296"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "1cf56acf149f53567b54a22478c9dda25e8d92602831bcb112df1c1a62ae75a4",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.offline-export.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Offline-Export: MP4 im Browser erstellen, ohne Live-Aufnahme und ohne Upload",
       "keywords": [
         "offline export",
@@ -12189,14 +12379,19 @@
           "path": "src/lib/i18n/en.ts",
           "lines": "1259-1283"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "7ddb0f13e3e593a340d720aaf1036e1ad9e7a866465b3b71fea77087facb055d",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.offline-export.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Offline export: create an MP4 in the browser, without live recording and without upload",
       "keywords": [
         "offline export",
@@ -12258,14 +12453,19 @@
           "path": "src/lib/i18n/en.ts",
           "lines": "1259-1283"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "338198ad9afdf9311d521ca946951ca6c1e57aaa0a79500f6f4df5d18c4b2bd7",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.faq.export-wahl.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "faq",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Welches Exportformat soll ich wählen: WebM, MP4, Offline, HQ oder GIF?",
       "keywords": [
         "welches format",
@@ -12317,14 +12517,19 @@
           "path": "src/lib/i18n/en.ts",
           "lines": "1185-1296"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "3bebd40cd763c5dd7b672d468a271b12a093c80b5b2d44578f4b5f5bdf5d663a",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.faq.export-wahl.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "faq",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Which export format should I choose: WebM, MP4, offline, HQ or GIF?",
       "keywords": [
         "which format",
@@ -12375,14 +12580,19 @@
           "path": "src/lib/i18n/en.ts",
           "lines": "1185-1296"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "eaa1251116c2480856c1845b0dedb6b9b7f3931d18262da648072d411a5ad70f",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.technik.export-datenschutz.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Werden meine Aufnahmen hochgeladen? Was der Visualizer an den Server sendet und wann es gelöscht wird",
       "keywords": [
         "datenschutz",
@@ -12464,14 +12674,19 @@
           "commit": "794ed32",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "6e784d75f76ede894109106807b41ea3c77da4b2998cc08e26be66808ac28e05",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.technik.export-datenschutz.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Are my recordings uploaded? What the visualizer sends to the server and when it is deleted",
       "keywords": [
         "privacy",
@@ -12556,14 +12771,19 @@
           "commit": "794ed32",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "ab45e70daf65e842316aa3d8b4fd748a41cc923db7b8a96d3d1a9243d7d6e540",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.fehler.export-probleme.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "fehler",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Aufnahme und Export: häufige Probleme und Lösungen",
       "keywords": [
         "export fehler",
@@ -12634,14 +12854,19 @@
           "path": "src/lib/i18n/en.ts",
           "lines": "1211-1297"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "2cce2e1a0367a6edd4c55b55c40a3340fd9f2aa5d9240d2dc537d82aa9c5b2de",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.fehler.export-probleme.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "fehler",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Recording and export: common problems and solutions",
       "keywords": [
         "export error",
@@ -12713,14 +12938,19 @@
           "path": "src/lib/i18n/en.ts",
           "lines": "1211-1297"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "9ae089dd127aa2748714ac3670400dce511fa5f5f06aa46f9bf67290c22f4b89",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.tastenkuerzel.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Tastenkürzel im Audio-Visualizer",
       "keywords": [
         "tastenkürzel",
@@ -12766,14 +12996,19 @@
           "commit": "794ed32",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "67f6243ccb6291e06b1f4ac4e4eda10d1610d9b41772d6c8ddce52324b83a0fa",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.tastenkuerzel.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Keyboard shortcuts in the Audio Visualizer",
       "keywords": [
         "keyboard shortcuts",
@@ -12818,14 +13053,19 @@
           "commit": "794ed32",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "837b4c286e3c4b4abb71bb5279d9956fd92162641d1c101d46d933fdda6dc81b",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.technik.uebernahme.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Musik aus dem Audiokonverter und Bilder aus dem Bildkonverter im Visualizer übernehmen",
       "keywords": [
         "übernehmen",
@@ -12919,14 +13159,19 @@
           "path": "src/lib/i18n/en.ts",
           "lines": "2648-2661, 2801-2808"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "08ef23827b3c9c0e49aae12f9bea9c28fbcd3e8abba9ca7330f3b3e0f1916197",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.technik.uebernahme.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Take over music from the Audio Converter and images from the Image Converter",
       "keywords": [
         "take over",
@@ -13020,14 +13265,19 @@
           "path": "src/lib/i18n/en.ts",
           "lines": "2648-2661, 2801-2808"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "53c1fdc09e4f4c55fbb1cdb3cb09b7a57ef036a499b633f116b577fba471dece",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.technik.speicherung-neuladen.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Was merkt sich der Visualizer nach dem Neuladen, und was geht verloren?",
       "keywords": [
         "neuladen",
@@ -13130,14 +13380,19 @@
           "commit": "794ed32",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "cd609212ba94ea10d6c61ec2084f837f63c5a352998f3eb2506b2f51bae141ae",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.technik.speicherung-neuladen.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "What does the visualizer remember after a reload, and what is lost?",
       "keywords": [
         "reload",
@@ -13239,14 +13494,19 @@
           "commit": "794ed32",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "eef7e05470d8ea0d6ff9355b8e45c9f5c004ae6b72307e97caa931bced30c1cb",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.technik.geraete-sprache.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Visualizer auf Smartphone und Tablet, Sprache und Hell/Dunkel",
       "keywords": [
         "handy",
@@ -13313,14 +13573,19 @@
           "path": "src/lib/i18n/en.ts",
           "lines": "952-961"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "73cada6c8523a416471bb609cbcdea057528eb2e1973ea05b0b31a7a51d559b8",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.technik.geraete-sprache.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Visualizer on smartphone and tablet, language and light/dark",
       "keywords": [
         "phone",
@@ -13387,7 +13652,12 @@
           "path": "src/lib/i18n/en.ts",
           "lines": "952-961"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "e31fb0ab5064c999898eba4201d62279c0676c0ea6392a3241dc65b3471988b5",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
     }
   ]
 }

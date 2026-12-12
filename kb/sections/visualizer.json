@@ -6,7 +6,7 @@
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Aus Musik ein Video mit Visualisierung erstellen",
       "keywords": [
         "musikvideo",
@@ -83,14 +83,19 @@
           "path": "src/lib/i18n/en.ts",
           "lines": "1185-1308"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "c056ab84637ae6d3c5c9e8dcb5b86d92a2539f1e1fa474132f4d3fec86078b96",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.video-erstellen.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Create a video with visualization from music",
       "keywords": [
         "music video",
@@ -167,14 +172,19 @@
           "path": "src/lib/i18n/en.ts",
           "lines": "1185-1308"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "97bc3db748c46d44ff9051566f474b01be3a4d2ad6e6e819616a67e0d4085b0f",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.technik.verarbeitung.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Audio-Visualizer: Was läuft im Browser, was auf dem Server?",
       "keywords": [
         "upload",
@@ -241,14 +251,19 @@
           "path": "src/components/recorder/RecorderOfflineExport.vue",
           "lines": "1-135"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "b31ef0370bd93acaab5da61cdc2cf71aa76fd7afebea3d28902224e5a6a7489e",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.technik.verarbeitung.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Audio Visualizer: what runs in the browser, what on the server?",
       "keywords": [
         "upload",
@@ -315,7 +330,12 @@
           "path": "src/components/recorder/RecorderOfflineExport.vue",
           "lines": "1-135"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "7b39458d40e1975f6850ee31f9ddded63730a05765f60460be5b827b8417edc7",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
     }
   ]
 }
