@@ -6,7 +6,7 @@
       "tool_id": "interaktiver-audioequalizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Musik mit dem Interaktiven Audio-Equalizer anhören",
       "keywords": [
         "equalizer",
@@ -16,39 +16,45 @@
         "15 band"
       ],
       "public_url": "https://kodinitools.com/audioequalizer/app",
-      "content": "1. Öffnen Sie den Interaktiven Audio-Equalizer und klicken Sie auf „Audiodateien wählen“.\n2. Stellen Sie die 15 Bänder (32 Hz bis 16 kHz) ein oder wählen Sie über „Preset wählen …“ eine Vorlage wie Rock, Pop, Jazz, Klassik oder Stimme. Eigene Presets können Sie speichern; „Zurücksetzen“ stellt alle Bänder auf neutral.\n3. Die Visualisierung zeigt das Frequenzspektrum live.\nWichtig: Dieses Tool ist zum Anhören gedacht und speichert keine bearbeitete Datei. Zum Speichern nutzen Sie den 19-Band EQ Pro.",
+      "content": "1. Öffnen Sie den Interaktiven Audio-Equalizer und klicken Sie unten rechts in der Player-Leiste auf das Ordnersymbol („Audiodateien wählen“). Starten Sie dann mit Play.\n2. Stellen Sie die 15 Bänder (32 Hz bis 16 kHz) ein oder wählen Sie über „Preset wählen …“ eine Vorlage wie Rock, Pop, Jazz, Klassik oder Stimme. Eigene Presets können Sie speichern; „Zurücksetzen“ stellt alle Bänder auf 0 dB.\n3. Der Audio-Visualisierer zeigt das Frequenzspektrum live.\nWichtig: Dieses Tool ist zum Anhören gedacht und speichert keine bearbeitete Datei. Zum Speichern nutzen Sie den 19-Band EQ Pro.",
       "facts": [],
       "provenance": [
         {
           "repo": "Interaktiver-Audioequalizer",
-          "commit": "51b33f1096",
-          "path": "src/stores/i18n.js",
-          "lines": "15-42"
+          "commit": "1e021832e2",
+          "path": "src/components/AudioPlayer.vue",
+          "lines": "91-107"
         },
         {
           "repo": "Interaktiver-Audioequalizer",
-          "commit": "51b33f1096",
+          "commit": "1e021832e2",
+          "path": "src/components/AudioEqualizer.vue",
+          "lines": "1-73"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
           "path": "src/composables/useAudioEqualizer.js",
           "lines": "15-31"
         },
         {
           "repo": "Interaktiver-Audioequalizer",
-          "commit": "51b33f1096",
+          "commit": "1e021832e2",
           "path": "src/stores/presets.js"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/i18n.js"
         }
-      ],
-      "approved": {
-        "hash": "4f9bdafc1e5f45d3f786ff28e1600da5fdf4e9a1a0153f736ed90da1e4382d99",
-        "date": "2026-11-28",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "interaktiver-audioequalizer.bedienung.anhoeren.en",
       "tool_id": "interaktiver-audioequalizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Listen to music with the Interactive Audio Equalizer",
       "keywords": [
         "equalizer",
@@ -58,39 +64,45 @@
         "15 band"
       ],
       "public_url": "https://kodinitools.com/audioequalizer/app?lang=en",
-      "content": "1. Open the Interactive Audio Equalizer and click “Choose Audio Files”.\n2. Adjust the 15 bands (32 Hz to 16 kHz) or pick a template via “Choose preset …” such as Rock, Pop, Jazz, Classical or Vocal. You can save your own presets; “Reset” sets all bands back to neutral.\n3. The visualization shows the frequency spectrum live.\nImportant: this tool is for listening and does not save a processed file. To save, use the 19-Band EQ Pro.",
+      "content": "1. Open the Interactive Audio Equalizer and click the folder icon (“Choose Audio Files”) at the bottom right of the player bar. Then start with Play.\n2. Adjust the 15 bands (32 Hz to 16 kHz) or pick a template via “Choose preset …” such as Rock, Pop, Jazz, Classical or Vocal. You can save your own presets; “Reset” sets all bands back to 0 dB.\n3. The Audio Visualizer shows the frequency spectrum live.\nImportant: this tool is for listening and does not save a processed file. To save, use the 19-Band EQ Pro.",
       "facts": [],
       "provenance": [
         {
           "repo": "Interaktiver-Audioequalizer",
-          "commit": "51b33f1096",
-          "path": "src/stores/i18n.js",
-          "lines": "15-42"
+          "commit": "1e021832e2",
+          "path": "src/components/AudioPlayer.vue",
+          "lines": "91-107"
         },
         {
           "repo": "Interaktiver-Audioequalizer",
-          "commit": "51b33f1096",
+          "commit": "1e021832e2",
+          "path": "src/components/AudioEqualizer.vue",
+          "lines": "1-73"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
           "path": "src/composables/useAudioEqualizer.js",
           "lines": "15-31"
         },
         {
           "repo": "Interaktiver-Audioequalizer",
-          "commit": "51b33f1096",
+          "commit": "1e021832e2",
           "path": "src/stores/presets.js"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/i18n.js"
         }
-      ],
-      "approved": {
-        "hash": "1eb86a70f3098caf3d480ab4012e0781824ee24555ad1d12e55f499df3444cff",
-        "date": "2026-11-28",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "interaktiver-audioequalizer.technik.verarbeitung.de",
       "tool_id": "interaktiver-audioequalizer",
       "lang": "de",
       "topic": "technik",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Interaktiver Audio-Equalizer: Upload, Export und Unterschied zum 19-Band EQ Pro",
       "keywords": [
         "upload",
@@ -101,34 +113,40 @@
         "19 band"
       ],
       "public_url": "https://kodinitools.com/audioequalizer/",
-      "content": "Der Interaktive Audio-Equalizer läuft vollständig in Ihrem Browser; es wird nichts hochgeladen.\nEr bietet 15 Bänder, mehrere Visualisierungen und eine Wiedergabeliste mit Zufallswiedergabe und Wiederholen, aber keinen Export.\nDer 19-Band EQ Pro hat 19 Bänder, einen Kompressor, einen Audio-Eingang (zum Beispiel Mikrofon) und kann das Ergebnis als WAV oder WebM speichern.",
+      "content": "Der Interaktive Audio-Equalizer läuft vollständig in Ihrem Browser; es wird nichts hochgeladen.\nEr bietet 15 Bänder, ein Live-Spektrum und eine Wiedergabeliste mit Zufallswiedergabe und Wiederholen, aber keinen Export.\nDer 19-Band EQ Pro hat 19 Bänder, einen Kompressor, einen Audio-Eingang (zum Beispiel Mikrofon) und kann das Ergebnis als WAV oder WebM speichern.",
       "facts": [],
       "provenance": [
         {
           "repo": "Interaktiver-Audioequalizer",
-          "commit": "51b33f1096",
+          "commit": "1e021832e2",
           "path": "src/components/AudioPlayer.vue",
-          "lines": "98"
+          "lines": "94-102, 303-333"
         },
         {
           "repo": "Interaktiver-Audioequalizer",
-          "commit": "51b33f1096",
+          "commit": "1e021832e2",
+          "path": "src/App.vue",
+          "lines": "25-36"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
           "path": "src/composables/useAudioEqualizer.js",
           "lines": "15-31"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/i18n.js"
         }
-      ],
-      "approved": {
-        "hash": "f0422d31929bece6d50df246190c8209e47b341c78106579f4b6c014a7105a69",
-        "date": "2026-11-28",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "interaktiver-audioequalizer.technik.verarbeitung.en",
       "tool_id": "interaktiver-audioequalizer",
       "lang": "en",
       "topic": "technik",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Interactive Audio Equalizer: upload, export and difference to the 19-Band EQ Pro",
       "keywords": [
         "upload",
@@ -139,27 +157,33 @@
         "19 band"
       ],
       "public_url": "https://kodinitools.com/audioequalizer/?lang=en",
-      "content": "The Interactive Audio Equalizer runs entirely in your browser; nothing is uploaded.\nIt offers 15 bands, several visualizations and a playlist with shuffle and loop, but no export.\nThe 19-Band EQ Pro has 19 bands, a compressor, an audio input (for example a microphone) and can save the result as WAV or WebM.",
+      "content": "The Interactive Audio Equalizer runs entirely in your browser; nothing is uploaded.\nIt offers 15 bands, a live spectrum and a playlist with shuffle and loop, but no export.\nThe 19-Band EQ Pro has 19 bands, a compressor, an audio input (for example a microphone) and can save the result as WAV or WebM.",
       "facts": [],
       "provenance": [
         {
           "repo": "Interaktiver-Audioequalizer",
-          "commit": "51b33f1096",
+          "commit": "1e021832e2",
           "path": "src/components/AudioPlayer.vue",
-          "lines": "98"
+          "lines": "94-102, 303-333"
         },
         {
           "repo": "Interaktiver-Audioequalizer",
-          "commit": "51b33f1096",
+          "commit": "1e021832e2",
+          "path": "src/App.vue",
+          "lines": "25-36"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
           "path": "src/composables/useAudioEqualizer.js",
           "lines": "15-31"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/i18n.js"
         }
-      ],
-      "approved": {
-        "hash": "09f976b9b357ff4e949d540d5eb69c7b4d0e4066622c78d47875ac85f36e8068",
-        "date": "2026-11-28",
-        "by": "kodini"
-      }
+      ]
     }
   ]
 }

@@ -1,0 +1,2390 @@
+{
+  "tool_id": "interaktiver-audioequalizer",
+  "sections": [
+    {
+      "id": "interaktiver-audioequalizer.ueberblick.ueberblick.de",
+      "tool_id": "interaktiver-audioequalizer",
+      "lang": "de",
+      "topic": "ueberblick",
+      "status": "entwurf",
+      "title": "Was kann der Interaktive Audio-Equalizer?",
+      "keywords": [
+        "überblick",
+        "was kann",
+        "funktionen",
+        "aufbau",
+        "aufgebaut",
+        "interaktiver audio-equalizer",
+        "interaktiver equalizer",
+        "audioequalizer",
+        "15-band-equalizer",
+        "klang anpassen",
+        "bass",
+        "höhen",
+        "musik anhören"
+      ],
+      "public_url": "https://kodinitools.com/audioequalizer/",
+      "content": "Mit dem Interaktiven Audio-Equalizer hören Sie Audiodateien von Ihrem Gerät an und passen den Klang dabei live mit 15 Frequenzbändern (32 Hz bis 16 kHz) an. Alles läuft in Ihrem Browser, ohne Upload, kostenlos und ohne Anmeldung.\nDie Startseite (kodinitools.com/audioequalizer/) erklärt die Funktionen; „Equalizer ausprobieren“ oder „Equalizer öffnen“ startet das Werkzeug.\nAuf der Werkzeugseite sehen Sie oben den „Audio-Visualisierer“ (Live-Spektrum), darunter den „15-Band-Equalizer“ mit „Preset wählen …“, „Speichern“ und „Zurücksetzen“. Rechts (auf schmalen Bildschirmen darunter) steht die „Wiedergabeliste“. Unten liegt die Player-Leiste mit Abspielknöpfen, Ordnersymbol zum Laden, Lautstärke und Papierkorb.\nWichtig: Das Werkzeug ist zum Anhören gedacht. Es speichert keine bearbeitete Audiodatei.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/App.vue",
+          "lines": "1-43"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/config/landingCopy.js",
+          "lines": "14-62"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/components/PageNavigation.vue",
+          "lines": "1-27"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "interaktiver-audioequalizer.ueberblick.ueberblick.en",
+      "tool_id": "interaktiver-audioequalizer",
+      "lang": "en",
+      "topic": "ueberblick",
+      "status": "entwurf",
+      "title": "What can the Interactive Audio Equalizer do?",
+      "keywords": [
+        "overview",
+        "what can it do",
+        "features",
+        "layout",
+        "laid out",
+        "interactive audio equalizer",
+        "interactive equalizer",
+        "audioequalizer",
+        "15-band equalizer",
+        "shape the sound",
+        "bass",
+        "treble",
+        "listen to music"
+      ],
+      "public_url": "https://kodinitools.com/audioequalizer/?lang=en",
+      "content": "With the Interactive Audio Equalizer you listen to audio files from your device and adjust the sound live with 15 frequency bands (32 Hz to 16 kHz). Everything runs in your browser, without upload, free and without sign-up.\nThe start page (kodinitools.com/audioequalizer/?lang=en) explains the features; “Try the equalizer” or “Open equalizer” starts the tool.\nOn the tool page you see the “Audio Visualizer” (live spectrum) at the top, below it the “15-Band Equalizer” with “Choose preset …”, “Save” and “Reset”. On the right (below on narrow screens) is the “Playlist”. At the bottom is the player bar with playback buttons, a folder icon for loading, volume and a trash can.\nImportant: the tool is meant for listening. It does not save a processed audio file.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/App.vue",
+          "lines": "1-43"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/config/landingCopy.js",
+          "lines": "14-62"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/components/PageNavigation.vue",
+          "lines": "1-27"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "interaktiver-audioequalizer.faq.kosten.de",
+      "tool_id": "interaktiver-audioequalizer",
+      "lang": "de",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Kostet der Interaktive Audio-Equalizer etwas? Brauche ich ein Konto?",
+      "keywords": [
+        "kosten",
+        "kostenlos",
+        "gratis",
+        "preis",
+        "anmeldung",
+        "registrierung",
+        "konto",
+        "installation",
+        "app installieren"
+      ],
+      "public_url": "https://kodinitools.com/audioequalizer/",
+      "content": "Nein. Der Interaktive Audio-Equalizer ist kostenlos und ohne Anmeldung, Konto oder Installation nutzbar. Er läuft direkt im Browser.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/config/pageMeta.js",
+          "lines": "14-25"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "interaktiver-audioequalizer.faq.kosten.en",
+      "tool_id": "interaktiver-audioequalizer",
+      "lang": "en",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Does the Interactive Audio Equalizer cost anything? Do I need an account?",
+      "keywords": [
+        "cost",
+        "free",
+        "price",
+        "sign up",
+        "registration",
+        "account",
+        "installation",
+        "install app"
+      ],
+      "public_url": "https://kodinitools.com/audioequalizer/?lang=en",
+      "content": "No. The Interactive Audio Equalizer is free and can be used without sign-up, account or installation. It runs right in your browser.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/config/pageMeta.js",
+          "lines": "14-25"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "interaktiver-audioequalizer.faq.welches-werkzeug.de",
+      "tool_id": "interaktiver-audioequalizer",
+      "lang": "de",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Interaktiver Audio-Equalizer oder ein anderes Werkzeug?",
+      "keywords": [
+        "welches werkzeug",
+        "welches tool",
+        "anderes werkzeug",
+        "unterschied",
+        "19-band eq pro",
+        "bearbeitete datei speichern",
+        "equalizer exportieren",
+        "stattdessen"
+      ],
+      "public_url": "https://kodinitools.com/audioequalizer/",
+      "content": "Der Interaktive Audio-Equalizer eignet sich zum Anhören mit angepasstem Klang. Für andere Ziele gibt es passendere Werkzeuge:\n- Klang anpassen und als Datei speichern (WAV oder WebM), mehr Bänder, Kompressor, Mikrofon: 19-Band EQ Pro.\n- Mehrere Dateien gleich laut machen: Audio-Normalizer.\n- Format umwandeln, zum Beispiel FLAC in MP3: Audiokonverter.\n- Teil einer Datei herausschneiden: Audio-Schneider.\n- Musikvideo mit Visualisierung erstellen: Visualizer.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/components/ToolsSection.vue",
+          "lines": "1-120"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/components/AudioPlayer.vue",
+          "lines": "91-107"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "interaktiver-audioequalizer.faq.welches-werkzeug.en",
+      "tool_id": "interaktiver-audioequalizer",
+      "lang": "en",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Interactive Audio Equalizer or another tool?",
+      "keywords": [
+        "which tool",
+        "other tool",
+        "difference",
+        "19-band eq pro",
+        "save processed file",
+        "export equalizer",
+        "instead"
+      ],
+      "public_url": "https://kodinitools.com/audioequalizer/?lang=en",
+      "content": "The Interactive Audio Equalizer is for listening with an adjusted sound. For other goals there are better-suited tools:\n- Adjust the sound and save it as a file (WAV or WebM), more bands, compressor, microphone: 19-Band EQ Pro.\n- Make several files equally loud: Audio Normalizer.\n- Convert a format, for example FLAC to MP3: Audio Converter.\n- Cut out part of a file: Audio Cutter.\n- Create a music video with visualization: Visualizer.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/components/ToolsSection.vue",
+          "lines": "1-120"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/components/AudioPlayer.vue",
+          "lines": "91-107"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "interaktiver-audioequalizer.bedienung.app-oeffnen.de",
+      "tool_id": "interaktiver-audioequalizer",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Wie öffne ich den Interaktiven Audio-Equalizer?",
+      "keywords": [
+        "öffnen",
+        "starten",
+        "equalizer öffnen",
+        "equalizer ausprobieren",
+        "werkzeugseite",
+        "link",
+        "adresse"
+      ],
+      "public_url": "https://kodinitools.com/audioequalizer/app",
+      "content": "Klicken Sie auf der Startseite kodinitools.com/audioequalizer/ auf „Equalizer ausprobieren“ oder oben in der Seitennavigation auf „Equalizer öffnen“. Direkt erreichen Sie das Werkzeug unter kodinitools.com/audioequalizer/app.\nHinweis: „Übersicht“ und „FAQ“ in der Seitennavigation sind eigene Seitenaufrufe. Wenn Sie die Werkzeugseite verlassen, endet die Wiedergabe und die geladenen Dateien müssen neu gewählt werden.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/utils/pageRoutes.js",
+          "lines": "1-22"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/components/LandingPage.vue",
+          "lines": "12"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/config/pageNavigation.js",
+          "lines": "12-27"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "interaktiver-audioequalizer.bedienung.app-oeffnen.en",
+      "tool_id": "interaktiver-audioequalizer",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "How do I open the Interactive Audio Equalizer?",
+      "keywords": [
+        "open",
+        "start",
+        "open equalizer",
+        "try the equalizer",
+        "tool page",
+        "link",
+        "address"
+      ],
+      "public_url": "https://kodinitools.com/audioequalizer/app?lang=en",
+      "content": "On the start page kodinitools.com/audioequalizer/?lang=en, click “Try the equalizer” or “Open equalizer” in the page navigation at the top. You reach the tool directly at kodinitools.com/audioequalizer/app?lang=en.\nNote: “Overview” and “FAQ” in the page navigation are separate page loads. If you leave the tool page, playback ends and the loaded files have to be chosen again.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/utils/pageRoutes.js",
+          "lines": "1-22"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/components/LandingPage.vue",
+          "lines": "12"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/config/pageNavigation.js",
+          "lines": "12-27"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "interaktiver-audioequalizer.bedienung.dateien-laden.de",
+      "tool_id": "interaktiver-audioequalizer",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Wie lade ich Audiodateien in den Interaktiven Audio-Equalizer?",
+      "keywords": [
+        "datei laden",
+        "dateien laden",
+        "audiodateien wählen",
+        "hochladen",
+        "öffnen",
+        "ordnersymbol",
+        "mehrere dateien",
+        "hinzufügen",
+        "song laden"
+      ],
+      "public_url": "https://kodinitools.com/audioequalizer/app",
+      "content": "Klicken Sie unten rechts in der Player-Leiste auf das Ordnersymbol („Audiodateien wählen“) und wählen Sie eine oder mehrere Audiodateien aus. Mehrfachauswahl geht mit Strg bzw. Cmd oder Umschalt.\nDie Dateien landen in der „Wiedergabeliste“. Der erste Titel wird geladen; zum Abspielen klicken Sie auf Play. Weitere Dateien können Sie jederzeit nachladen; sie werden ans Ende der Liste angehängt, ohne die laufende Wiedergabe zu unterbrechen.\nZiehen und Ablegen (Drag-and-drop) wird nicht unterstützt. Die Dateien werden nicht hochgeladen, sondern nur im Browser abgespielt.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/components/AudioPlayer.vue",
+          "lines": "91-107, 264-300"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/audio.js",
+          "lines": "23-25"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "interaktiver-audioequalizer.bedienung.dateien-laden.en",
+      "tool_id": "interaktiver-audioequalizer",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "How do I load audio files into the Interactive Audio Equalizer?",
+      "keywords": [
+        "load file",
+        "load files",
+        "choose audio files",
+        "upload",
+        "open",
+        "folder icon",
+        "multiple files",
+        "add",
+        "load song"
+      ],
+      "public_url": "https://kodinitools.com/audioequalizer/app?lang=en",
+      "content": "Click the folder icon (“Choose Audio Files”) at the bottom right of the player bar and select one or more audio files. Multiple selection works with Ctrl or Cmd or Shift.\nThe files go into the “Playlist”. The first track is loaded; click Play to start. You can add more files at any time; they are appended to the end of the list without interrupting playback.\nDrag and drop is not supported. The files are not uploaded, only played in the browser.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/components/AudioPlayer.vue",
+          "lines": "91-107, 264-300"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/audio.js",
+          "lines": "23-25"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "interaktiver-audioequalizer.technik.formate.de",
+      "tool_id": "interaktiver-audioequalizer",
+      "lang": "de",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Welche Audioformate kann der Interaktive Audio-Equalizer abspielen?",
+      "keywords": [
+        "formate",
+        "dateiformate",
+        "audioformate",
+        "mp3",
+        "wav",
+        "flac",
+        "ogg",
+        "m4a",
+        "aac",
+        "unterstützt",
+        "welche dateien"
+      ],
+      "public_url": "https://kodinitools.com/audioequalizer/app",
+      "content": "Der Equalizer spielt alle Audioformate ab, die Ihr Browser selbst abspielen kann; er prüft das Format nicht selbst. MP3, WAV und AAC/M4A funktionieren in aktuellen Browsern in der Regel. Ob FLAC, OGG oder Opus gehen, hängt vom Browser und Gerät ab.\nDas Auswahlfenster zeigt nur Audiodateien. Videodateien werden nicht angeboten.\nSpielt eine Datei nicht ab, wandeln Sie sie mit dem Audiokonverter zum Beispiel in MP3 um.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/components/AudioPlayer.vue",
+          "lines": "94-102, 303-383"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "interaktiver-audioequalizer.technik.formate.en",
+      "tool_id": "interaktiver-audioequalizer",
+      "lang": "en",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Which audio formats can the Interactive Audio Equalizer play?",
+      "keywords": [
+        "formats",
+        "file formats",
+        "audio formats",
+        "mp3",
+        "wav",
+        "flac",
+        "ogg",
+        "m4a",
+        "aac",
+        "supported",
+        "which files"
+      ],
+      "public_url": "https://kodinitools.com/audioequalizer/app?lang=en",
+      "content": "The equalizer plays every audio format your browser can play itself; it does not check the format itself. MP3, WAV and AAC/M4A usually work in current browsers. Whether FLAC, OGG or Opus work depends on the browser and device.\nThe file dialog only shows audio files. Video files are not offered.\nIf a file does not play, convert it with the Audio Converter, for example to MP3.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/components/AudioPlayer.vue",
+          "lines": "94-102, 303-383"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "interaktiver-audioequalizer.bedienung.abspielen.de",
+      "tool_id": "interaktiver-audioequalizer",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Wie spiele ich Musik im Interaktiven Audio-Equalizer ab?",
+      "keywords": [
+        "abspielen",
+        "play",
+        "pause",
+        "wiedergabe",
+        "weiter",
+        "zurück",
+        "nächster titel",
+        "vorspulen",
+        "springen",
+        "fortschrittsleiste",
+        "position"
+      ],
+      "public_url": "https://kodinitools.com/audioequalizer/app",
+      "content": "Die Abspielknöpfe liegen in der Mitte der Player-Leiste unten:\n- Play/Pause startet bzw. hält an.\n- „Zurück“ und „Weiter“ wechseln zum vorherigen bzw. nächsten Titel der Wiedergabeliste.\n- Zum Springen klicken Sie auf die Fortschrittslinie oben an der Player-Leiste.\nLinks sehen Sie den Titelnamen (ohne Dateiendung) sowie die aktuelle Zeit und die Gesamtdauer. Einen eigenen Stopp-Knopf und Tastenkürzel gibt es nicht.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/components/AudioPlayer.vue",
+          "lines": "16-89, 171-199, 386-442"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "interaktiver-audioequalizer.bedienung.abspielen.en",
+      "tool_id": "interaktiver-audioequalizer",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "How do I play music in the Interactive Audio Equalizer?",
+      "keywords": [
+        "play",
+        "pause",
+        "playback",
+        "next",
+        "previous",
+        "next track",
+        "skip",
+        "jump",
+        "progress bar",
+        "position",
+        "seek"
+      ],
+      "public_url": "https://kodinitools.com/audioequalizer/app?lang=en",
+      "content": "The playback buttons are in the middle of the player bar at the bottom:\n- Play/Pause starts or pauses.\n- “Previous” and “Next” switch to the previous or next track in the playlist.\n- To jump, click the progress line at the top of the player bar.\nOn the left you see the track name (without file extension) and the current time and total duration. There is no separate stop button and there are no keyboard shortcuts.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/components/AudioPlayer.vue",
+          "lines": "16-89, 171-199, 386-442"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "interaktiver-audioequalizer.bedienung.zufall-wiederholen.de",
+      "tool_id": "interaktiver-audioequalizer",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Wie funktionieren Zufallswiedergabe und Wiederholen?",
+      "keywords": [
+        "zufallswiedergabe",
+        "zufall",
+        "shuffle",
+        "wiederholen",
+        "loop",
+        "endlos",
+        "schleife",
+        "repeat",
+        "wiedergabeliste wiederholen",
+        "hört nicht auf"
+      ],
+      "public_url": "https://kodinitools.com/audioequalizer/app",
+      "content": "- „Zufallswiedergabe“ (gekreuzte Pfeile): Bei „Weiter“ und am Ende eines Titels folgt ein zufälliger anderer Titel. „Zurück“ geht weiterhin zum vorherigen Titel der Liste.\n- „Wiederholen“ (Pfeil im Kreis): Der aktuelle Titel wird endlos wiederholt.\nOhne „Wiederholen“ folgt nach jedem Titel der nächste. Nach dem letzten Titel beginnt die Liste wieder von vorn; die Wiedergabe läuft also weiter, bis Sie Pause drücken. Ein einzelner Titel stoppt am Ende.\nAktive Knöpfe sind farbig hervorgehoben.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/components/AudioPlayer.vue",
+          "lines": "68-88, 224-235"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/audio.js",
+          "lines": "70-96"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "interaktiver-audioequalizer.bedienung.zufall-wiederholen.en",
+      "tool_id": "interaktiver-audioequalizer",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "How do Shuffle and Loop work?",
+      "keywords": [
+        "shuffle",
+        "random",
+        "loop",
+        "repeat",
+        "endless",
+        "repeat playlist",
+        "does not stop"
+      ],
+      "public_url": "https://kodinitools.com/audioequalizer/app?lang=en",
+      "content": "- “Shuffle” (crossed arrows): on “Next” and at the end of a track, a random other track follows. “Previous” still goes to the previous track in the list.\n- “Loop” (circular arrow): the current track repeats endlessly.\nWithout “Loop”, each track is followed by the next one. After the last track the list starts again from the beginning, so playback continues until you press Pause. A single track stops at the end.\nActive buttons are highlighted in colour.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/components/AudioPlayer.vue",
+          "lines": "68-88, 224-235"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/audio.js",
+          "lines": "70-96"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "interaktiver-audioequalizer.bedienung.wiedergabeliste.de",
+      "tool_id": "interaktiver-audioequalizer",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Wie verwalte ich die Wiedergabeliste?",
+      "keywords": [
+        "wiedergabeliste",
+        "playlist",
+        "titel auswählen",
+        "titel entfernen",
+        "titel löschen",
+        "reihenfolge",
+        "einklappen",
+        "liste"
+      ],
+      "public_url": "https://kodinitools.com/audioequalizer/app",
+      "content": "Die „Wiedergabeliste“ zeigt alle geladenen Dateien und oben die Anzahl („… Titel“).\n- Titel wählen: Klicken Sie auf einen Eintrag. Läuft gerade Musik, spielt der gewählte Titel sofort; sonst wird er nur geladen.\n- Titel entfernen: Klicken Sie auf das × rechts am Eintrag und bestätigen Sie „Titel entfernen?“. Am Computer erscheint das × beim Überfahren mit der Maus, auf Touch-Geräten ist es immer sichtbar.\n- Ein- und ausklappen: Klicken Sie auf die Überschrift „Wiedergabeliste“.\nDie Reihenfolge entspricht der Ladereihenfolge; Umsortieren ist nicht möglich. Die Liste wird nicht gespeichert und ist nach dem Neuladen der Seite leer.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/components/AudioPlaylist.vue",
+          "lines": "1-67"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/audio.js",
+          "lines": "27-53"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/assets/kodini-controls-stage3.css",
+          "lines": "107-111"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "interaktiver-audioequalizer.bedienung.wiedergabeliste.en",
+      "tool_id": "interaktiver-audioequalizer",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "How do I manage the playlist?",
+      "keywords": [
+        "playlist",
+        "select track",
+        "remove track",
+        "delete track",
+        "order",
+        "collapse",
+        "list"
+      ],
+      "public_url": "https://kodinitools.com/audioequalizer/app?lang=en",
+      "content": "The “Playlist” shows all loaded files and, at the top, the count (“… Tracks”).\n- Select a track: click an entry. If music is playing, the chosen track plays right away; otherwise it is only loaded.\n- Remove a track: click the × on the right of the entry and confirm “Remove track?”. On a computer the × appears when you hover with the mouse; on touch devices it is always visible.\n- Collapse and expand: click the “Playlist” heading.\nThe order is the loading order; reordering is not possible. The list is not saved and is empty after reloading the page.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/components/AudioPlaylist.vue",
+          "lines": "1-67"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/audio.js",
+          "lines": "27-53"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/assets/kodini-controls-stage3.css",
+          "lines": "107-111"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "interaktiver-audioequalizer.bedienung.alle-loeschen.de",
+      "tool_id": "interaktiver-audioequalizer",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Wie leere ich die Wiedergabeliste? Was macht „Alle Dateien löschen“?",
+      "keywords": [
+        "alle dateien löschen",
+        "alles löschen",
+        "papierkorb",
+        "liste leeren",
+        "neu anfangen",
+        "dateien entfernen"
+      ],
+      "public_url": "https://kodinitools.com/audioequalizer/app",
+      "content": "Klicken Sie rechts in der Player-Leiste auf den Papierkorb („Alle Dateien löschen“) und bestätigen Sie die Rückfrage. Die Wiedergabe stoppt und die Wiedergabeliste wird geleert.\nGelöscht werden nur die Einträge im Werkzeug, nicht die Dateien auf Ihrem Gerät. Ihre Equalizer-Einstellungen und eigenen Presets bleiben erhalten. Danach können Sie dieselben Dateien wieder neu wählen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/components/AudioPlayer.vue",
+          "lines": "135-143, 444-470"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/audio.js",
+          "lines": "55-62"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "interaktiver-audioequalizer.bedienung.alle-loeschen.en",
+      "tool_id": "interaktiver-audioequalizer",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "How do I clear the playlist? What does “Delete All Files” do?",
+      "keywords": [
+        "delete all files",
+        "delete everything",
+        "trash",
+        "clear list",
+        "start over",
+        "remove files"
+      ],
+      "public_url": "https://kodinitools.com/audioequalizer/app?lang=en",
+      "content": "Click the trash can (“Delete All Files”) on the right of the player bar and confirm the question. Playback stops and the playlist is cleared.\nOnly the entries in the tool are removed, not the files on your device. Your equalizer settings and custom presets are kept. Afterwards you can choose the same files again.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/components/AudioPlayer.vue",
+          "lines": "135-143, 444-470"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/audio.js",
+          "lines": "55-62"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "interaktiver-audioequalizer.bedienung.lautstaerke.de",
+      "tool_id": "interaktiver-audioequalizer",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Wie stelle ich die Lautstärke ein oder schalte stumm?",
+      "keywords": [
+        "lautstärke",
+        "leiser",
+        "lauter",
+        "stumm",
+        "stummschalten",
+        "ton einschalten",
+        "lautsprecher",
+        "volume",
+        "50 %"
+      ],
+      "public_url": "https://kodinitools.com/audioequalizer/app",
+      "content": "Der Lautstärkeregler liegt rechts in der Player-Leiste (0 bis 100 %, Start bei 50 %). Ein Klick auf das Lautsprechersymbol schaltet stumm („Stummschalten“); ein zweiter Klick („Ton einschalten“) stellt den vorherigen Wert wieder her.\nDer Regler wirkt nur auf die Ausgabe nach dem Equalizer; das Spektrum ändert sich dadurch nicht. Mehr als 100 % sind nicht möglich; für mehr Lautheit nutzen Sie zusätzlich die Lautstärke Ihres Geräts. Der Wert wird nicht gespeichert und steht nach dem Neuladen wieder auf 50 %.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/components/AudioPlayer.vue",
+          "lines": "109-133, 472-500"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/composables/useAudioEqualizer.js",
+          "lines": "303-313, 149-173"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/audio.js",
+          "lines": "12"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "interaktiver-audioequalizer.bedienung.lautstaerke.en",
+      "tool_id": "interaktiver-audioequalizer",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "How do I set the volume or mute?",
+      "keywords": [
+        "volume",
+        "quieter",
+        "louder",
+        "mute",
+        "unmute",
+        "speaker",
+        "50 %"
+      ],
+      "public_url": "https://kodinitools.com/audioequalizer/app?lang=en",
+      "content": "The volume slider is on the right of the player bar (0 to 100 %, starting at 50 %). Clicking the speaker icon mutes (“Mute”); a second click (“Unmute”) restores the previous value.\nThe slider only affects the output after the equalizer; the spectrum does not change. More than 100 % is not possible; for more loudness, also use your device’s volume. The value is not saved and is back at 50 % after reloading.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/components/AudioPlayer.vue",
+          "lines": "109-133, 472-500"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/composables/useAudioEqualizer.js",
+          "lines": "303-313, 149-173"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/audio.js",
+          "lines": "12"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "interaktiver-audioequalizer.bedienung.equalizer-regler.de",
+      "tool_id": "interaktiver-audioequalizer",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Wie stelle ich die 15 Bänder des Equalizers ein?",
+      "keywords": [
+        "bänder",
+        "regler",
+        "frequenzen",
+        "frequenzbänder",
+        "dB",
+        "einstellen",
+        "bass anheben",
+        "höhen absenken",
+        "32 hz",
+        "16 khz",
+        "schieberegler",
+        "wie viele bänder"
+      ],
+      "public_url": "https://kodinitools.com/audioequalizer/app",
+      "content": "Der „15-Band-Equalizer“ hat je einen senkrechten Regler für 32, 64, 125, 250 und 500 Hz sowie 1, 2, 3, 4, 6, 8, 10, 12, 14 und 16 kHz. Jeder Regler reicht von −40 bis +40 dB in Schritten von 1 dB; über dem Regler steht der aktuelle Wert. Anhebungen und Absenkungen sind farblich unterschiedlich markiert.\nZiehen Sie einen Regler nach oben, um das Band lauter zu machen, nach unten für leiser. Per Tastatur: Regler mit Tab anwählen und mit den Pfeiltasten verstellen.\nDie Änderung ist sofort hörbar und wirkt auch, wenn Sie die Regler schon vor dem Laden einer Datei einstellen. Das tiefste und das höchste Band wirken als Kuhschwanz-Filter (alles darunter bzw. darüber), die übrigen als Glockenfilter um ihre Frequenz.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/components/AudioEqualizer.vue",
+          "lines": "47-73, 107-150"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/composables/useAudioEqualizer.js",
+          "lines": "15-31, 83-100, 321-339"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "interaktiver-audioequalizer.bedienung.equalizer-regler.en",
+      "tool_id": "interaktiver-audioequalizer",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "How do I adjust the 15 bands of the equalizer?",
+      "keywords": [
+        "bands",
+        "sliders",
+        "frequencies",
+        "frequency bands",
+        "dB",
+        "adjust",
+        "boost bass",
+        "cut treble",
+        "32 hz",
+        "16 khz",
+        "how many bands"
+      ],
+      "public_url": "https://kodinitools.com/audioequalizer/app?lang=en",
+      "content": "The “15-Band Equalizer” has one vertical slider each for 32, 64, 125, 250 and 500 Hz and 1, 2, 3, 4, 6, 8, 10, 12, 14 and 16 kHz. Each slider ranges from −40 to +40 dB in 1 dB steps; the current value is shown above it. Boosts and cuts are marked in different colours.\nDrag a slider up to make the band louder, down to make it quieter. With the keyboard: select a slider with Tab and adjust it with the arrow keys.\nThe change is audible immediately and also applies if you set the sliders before loading a file. The lowest and highest bands act as shelf filters (everything below or above), the others as peaking filters around their frequency.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/components/AudioEqualizer.vue",
+          "lines": "47-73, 107-150"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/composables/useAudioEqualizer.js",
+          "lines": "15-31, 83-100, 321-339"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "interaktiver-audioequalizer.bedienung.presets.de",
+      "tool_id": "interaktiver-audioequalizer",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Welche Presets gibt es und wie wähle ich eines?",
+      "keywords": [
+        "preset",
+        "presets",
+        "vorlage",
+        "vorlagen",
+        "preset wählen",
+        "rock",
+        "pop",
+        "jazz",
+        "klassik",
+        "bass-boost",
+        "höhen-boost",
+        "stimme",
+        "elektronisch",
+        "akustik",
+        "neutral"
+      ],
+      "public_url": "https://kodinitools.com/audioequalizer/app",
+      "content": "Öffnen Sie über dem Equalizer die Auswahl „Preset wählen …“. Unter „Vorlagen“ stehen: Neutral, Rock, Pop, Jazz, Klassik, Bass-Boost, Höhen-Boost, Stimme, Elektronisch und Akustik. Die Vorlage wird sofort auf alle 15 Regler angewendet. Die Vorlagen bewegen sich zwischen −3 und +8 dB.\nSobald Sie danach einen Regler verschieben, springt die Auswahl auf „Preset wählen …“ zurück; Ihre Einstellung bleibt aber erhalten. Eigene Presets erscheinen in derselben Auswahl unter „Eigene Presets“.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/components/AudioEqualizer.vue",
+          "lines": "7-24, 146-159"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/presets.js",
+          "lines": "9-60"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "interaktiver-audioequalizer.bedienung.presets.en",
+      "tool_id": "interaktiver-audioequalizer",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Which presets are there and how do I choose one?",
+      "keywords": [
+        "preset",
+        "presets",
+        "template",
+        "choose preset",
+        "rock",
+        "pop",
+        "jazz",
+        "classical",
+        "bass boost",
+        "treble boost",
+        "vocal",
+        "electronic",
+        "acoustic",
+        "flat"
+      ],
+      "public_url": "https://kodinitools.com/audioequalizer/app?lang=en",
+      "content": "Open “Choose preset …” above the equalizer. Under “Presets” you find: Flat, Rock, Pop, Jazz, Classical, Bass Boost, Treble Boost, Vocal, Electronic and Acoustic. The preset is applied immediately to all 15 sliders. The presets range between −3 and +8 dB.\nAs soon as you move a slider afterwards, the selection jumps back to “Choose preset …”; your setting is kept, though. Your own presets appear in the same list under “Custom presets”.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/components/AudioEqualizer.vue",
+          "lines": "7-24, 146-159"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/presets.js",
+          "lines": "9-60"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "interaktiver-audioequalizer.bedienung.preset-speichern.de",
+      "tool_id": "interaktiver-audioequalizer",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Wie speichere oder lösche ich ein eigenes Preset?",
+      "keywords": [
+        "eigenes preset",
+        "preset speichern",
+        "einstellung speichern",
+        "eigene presets",
+        "preset löschen",
+        "preset überschreiben",
+        "preset weg",
+        "merken"
+      ],
+      "public_url": "https://kodinitools.com/audioequalizer/app",
+      "content": "Speichern: Stellen Sie die Regler ein, klicken Sie auf „Speichern“ und geben Sie bei „Name für das Preset:“ einen Namen ein. Das Preset erscheint unter „Eigene Presets“ in der Auswahl. Gibt es den Namen schon (Groß-/Kleinschreibung egal), wird das alte Preset ohne Rückfrage überschrieben.\nLöschen: Wählen Sie das eigene Preset aus, klicken Sie auf den Papierkorb daneben und bestätigen Sie „Dieses Preset löschen?“. Vorlagen lassen sich nicht löschen.\nEigene Presets werden nur in diesem Browser auf diesem Gerät gespeichert. Im privaten Modus, nach dem Löschen der Browserdaten oder in einem anderen Browser sind sie nicht vorhanden.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/components/AudioEqualizer.vue",
+          "lines": "26-38, 164-180"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/presets.js",
+          "lines": "4, 62-113"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "interaktiver-audioequalizer.bedienung.preset-speichern.en",
+      "tool_id": "interaktiver-audioequalizer",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "How do I save or delete a custom preset?",
+      "keywords": [
+        "custom preset",
+        "save preset",
+        "save settings",
+        "own presets",
+        "delete preset",
+        "overwrite preset",
+        "preset gone",
+        "remember"
+      ],
+      "public_url": "https://kodinitools.com/audioequalizer/app?lang=en",
+      "content": "Save: adjust the sliders, click “Save” and enter a name at “Name for the preset:”. The preset appears under “Custom presets” in the list. If the name already exists (case does not matter), the old preset is overwritten without asking.\nDelete: select your preset, click the trash can next to it and confirm “Delete this preset?”. Built-in presets cannot be deleted.\nCustom presets are stored only in this browser on this device. In private mode, after clearing browser data or in another browser they are not available.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/components/AudioEqualizer.vue",
+          "lines": "26-38, 164-180"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/presets.js",
+          "lines": "4, 62-113"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "interaktiver-audioequalizer.bedienung.zuruecksetzen.de",
+      "tool_id": "interaktiver-audioequalizer",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Wie setze ich den Equalizer zurück?",
+      "keywords": [
+        "zurücksetzen",
+        "reset",
+        "neutral",
+        "alle regler auf null",
+        "0 db",
+        "flat",
+        "ausschalten",
+        "equalizer aus"
+      ],
+      "public_url": "https://kodinitools.com/audioequalizer/app",
+      "content": "Klicken Sie über dem Equalizer auf „Zurücksetzen“. Alle 15 Bänder stehen dann auf 0 dB, der Klang ist unverändert wie im Original. Dasselbe erreichen Sie mit der Vorlage „Neutral“.\nLautstärke, Wiedergabeliste und eigene Presets bleiben dabei unverändert. Einen eigenen Schalter zum Ausschalten des Equalizers gibt es nicht; „Zurücksetzen“ hat dieselbe Wirkung.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/components/AudioEqualizer.vue",
+          "lines": "40-43, 185-188"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/composables/useAudioEqualizer.js",
+          "lines": "357-369"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "interaktiver-audioequalizer.bedienung.zuruecksetzen.en",
+      "tool_id": "interaktiver-audioequalizer",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "How do I reset the equalizer?",
+      "keywords": [
+        "reset",
+        "flat",
+        "all sliders to zero",
+        "0 db",
+        "turn off",
+        "equalizer off",
+        "bypass"
+      ],
+      "public_url": "https://kodinitools.com/audioequalizer/app?lang=en",
+      "content": "Click “Reset” above the equalizer. All 15 bands are then at 0 dB and the sound is unchanged, as in the original. The “Flat” preset does the same.\nVolume, playlist and custom presets stay unchanged. There is no separate switch to turn the equalizer off; “Reset” has the same effect.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/components/AudioEqualizer.vue",
+          "lines": "40-43, 185-188"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/composables/useAudioEqualizer.js",
+          "lines": "357-369"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "interaktiver-audioequalizer.bedienung.spektrum.de",
+      "tool_id": "interaktiver-audioequalizer",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Was zeigt der Audio-Visualisierer?",
+      "keywords": [
+        "visualisierer",
+        "visualisierung",
+        "spektrum",
+        "frequenzspektrum",
+        "balken",
+        "anzeige",
+        "keine audiodatei geladen",
+        "analyzer"
+      ],
+      "public_url": "https://kodinitools.com/audioequalizer/app",
+      "content": "Der „Audio-Visualisierer“ oben zeigt das Frequenzspektrum der laufenden Musik live als Balken von 32 Hz (links) bis 16 kHz (rechts) auf einer logarithmischen Achse. Kleine Striche über den Balken markieren die jüngsten Spitzen.\nDas Spektrum zeigt den Klang nach dem Equalizer: Heben Sie den Bass an, werden die Balken links höher. Die Lautstärke der Player-Leiste beeinflusst die Anzeige nicht.\nVor dem ersten Laden steht dort „Keine Audiodatei geladen“; bei Pause sinken die Balken auf null. Es gibt nur diese eine Darstellung; die Farben folgen dem hellen oder dunklen Modus.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/App.vue",
+          "lines": "25-31"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/composables/useVisualizer.js",
+          "lines": "11-24, 116-184"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/composables/useAudioEqualizer.js",
+          "lines": "149-173"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/utils/spectrumBars.js",
+          "lines": "12-21"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "interaktiver-audioequalizer.bedienung.spektrum.en",
+      "tool_id": "interaktiver-audioequalizer",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "What does the Audio Visualizer show?",
+      "keywords": [
+        "visualizer",
+        "visualization",
+        "spectrum",
+        "frequency spectrum",
+        "bars",
+        "display",
+        "no audio file loaded",
+        "analyzer"
+      ],
+      "public_url": "https://kodinitools.com/audioequalizer/app?lang=en",
+      "content": "The “Audio Visualizer” at the top shows the frequency spectrum of the playing music live as bars from 32 Hz (left) to 16 kHz (right) on a logarithmic axis. Small marks above the bars show the most recent peaks.\nThe spectrum shows the sound after the equalizer: if you boost the bass, the bars on the left get higher. The player bar volume does not affect the display.\nBefore the first file is loaded it says “No audio file loaded”; when paused, the bars drop to zero. There is only this one view; the colours follow light or dark mode.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/App.vue",
+          "lines": "25-31"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/composables/useVisualizer.js",
+          "lines": "11-24, 116-184"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/composables/useAudioEqualizer.js",
+          "lines": "149-173"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/utils/spectrumBars.js",
+          "lines": "12-21"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "interaktiver-audioequalizer.anleitung.mehr-bass.de",
+      "tool_id": "interaktiver-audioequalizer",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Wie bekomme ich mehr Bass?",
+      "keywords": [
+        "mehr bass",
+        "bass verstärken",
+        "bass anheben",
+        "bass boost",
+        "tiefen",
+        "wummern",
+        "dröhnt",
+        "zu wenig bass"
+      ],
+      "public_url": "https://kodinitools.com/audioequalizer/app",
+      "content": "1. Wählen Sie unter „Preset wählen …“ die Vorlage „Bass-Boost“ (hebt 32 bis 500 Hz an, am stärksten bei 32 Hz mit +8 dB).\n2. Oder heben Sie die Regler 32, 64 und 125 Hz selbst an, zum Beispiel um 4 bis 8 dB.\n3. Klingt es verzerrt oder dröhnend, nehmen Sie die Anhebung zurück oder senken Sie 250 Hz etwas ab.\nKleine Lautsprecher und Handys geben sehr tiefe Frequenzen kaum wieder; dort bringen 64 und 125 Hz mehr als 32 Hz.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/presets.js",
+          "lines": "35-39"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/components/AudioEqualizer.vue",
+          "lines": "47-73"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "interaktiver-audioequalizer.anleitung.mehr-bass.en",
+      "tool_id": "interaktiver-audioequalizer",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "How do I get more bass?",
+      "keywords": [
+        "more bass",
+        "boost bass",
+        "bass boost",
+        "low end",
+        "boomy",
+        "not enough bass"
+      ],
+      "public_url": "https://kodinitools.com/audioequalizer/app?lang=en",
+      "content": "1. Choose the “Bass Boost” preset under “Choose preset …” (boosts 32 to 500 Hz, most at 32 Hz with +8 dB).\n2. Or raise the 32, 64 and 125 Hz sliders yourself, for example by 4 to 8 dB.\n3. If it sounds distorted or boomy, reduce the boost or lower 250 Hz a little.\nSmall speakers and phones barely reproduce very low frequencies; there 64 and 125 Hz help more than 32 Hz.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/presets.js",
+          "lines": "35-39"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/components/AudioEqualizer.vue",
+          "lines": "47-73"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "interaktiver-audioequalizer.anleitung.stimme-deutlicher.de",
+      "tool_id": "interaktiver-audioequalizer",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Wie mache ich Sprache oder Gesang deutlicher?",
+      "keywords": [
+        "stimme",
+        "sprache",
+        "gesang",
+        "verständlich",
+        "deutlicher",
+        "podcast",
+        "hörbuch",
+        "dumpf",
+        "nuschelig"
+      ],
+      "public_url": "https://kodinitools.com/audioequalizer/app",
+      "content": "1. Wählen Sie unter „Preset wählen …“ die Vorlage „Stimme“. Sie hebt 500 Hz bis 8 kHz an, am stärksten 1 bis 3 kHz (+4 dB), und senkt Bass (32 bis 125 Hz) und Höhen ab 12 kHz leicht ab.\n2. Wirkt es noch dumpf, heben Sie 2 bis 4 kHz weiter an. Klingt es scharf oder zischelnd, senken Sie 6 bis 10 kHz etwas.\n3. Brummt es, senken Sie 32 und 64 Hz ab.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/presets.js",
+          "lines": "45-49"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/components/AudioEqualizer.vue",
+          "lines": "47-73"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "interaktiver-audioequalizer.anleitung.stimme-deutlicher.en",
+      "tool_id": "interaktiver-audioequalizer",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "How do I make speech or vocals clearer?",
+      "keywords": [
+        "voice",
+        "speech",
+        "vocals",
+        "intelligible",
+        "clearer",
+        "podcast",
+        "audiobook",
+        "muffled",
+        "mumbling"
+      ],
+      "public_url": "https://kodinitools.com/audioequalizer/app?lang=en",
+      "content": "1. Choose the “Vocal” preset under “Choose preset …”. It boosts 500 Hz to 8 kHz, most at 1 to 3 kHz (+4 dB), and slightly lowers the bass (32 to 125 Hz) and the treble from 12 kHz.\n2. If it still sounds muffled, raise 2 to 4 kHz further. If it sounds sharp or sibilant, lower 6 to 10 kHz a little.\n3. If there is hum, lower 32 and 64 Hz.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/presets.js",
+          "lines": "45-49"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/components/AudioEqualizer.vue",
+          "lines": "47-73"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "interaktiver-audioequalizer.technik.speichern-export.de",
+      "tool_id": "interaktiver-audioequalizer",
+      "lang": "de",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Kann ich das Ergebnis speichern? Was bleibt nach dem Neuladen?",
+      "keywords": [
+        "speichern",
+        "exportieren",
+        "export",
+        "herunterladen",
+        "download",
+        "datei speichern",
+        "ergebnis speichern",
+        "neu laden",
+        "neuladen",
+        "einstellungen weg",
+        "was bleibt"
+      ],
+      "public_url": "https://kodinitools.com/audioequalizer/app",
+      "content": "Eine bearbeitete Audiodatei können Sie im Interaktiven Audio-Equalizer nicht speichern; es gibt keinen Export. Die Original-Datei auf Ihrem Gerät bleibt unverändert. Zum Speichern mit Equalizer nutzen Sie den 19-Band EQ Pro (WAV oder WebM).\nNach dem Neuladen der Seite oder dem Verlassen der Werkzeugseite:\n- bleiben erhalten: eigene Presets, heller/dunkler Modus und Sprache (im Browser gespeichert);\n- sind weg: Wiedergabeliste, aktuelle Reglerstellung und Lautstärke (wieder 50 %).\nTipp: Speichern Sie eine Einstellung als eigenes Preset, dann können Sie sie später mit einem Klick wieder wählen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/components/AudioPlayer.vue",
+          "lines": "149-170, 264-300"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/presets.js",
+          "lines": "62-83"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/composables/useAudioEqualizer.js",
+          "lines": "36"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/utils/pageRoutes.js",
+          "lines": "1-11"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "interaktiver-audioequalizer.technik.speichern-export.en",
+      "tool_id": "interaktiver-audioequalizer",
+      "lang": "en",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Can I save the result? What remains after reloading?",
+      "keywords": [
+        "save",
+        "export",
+        "download",
+        "save file",
+        "save result",
+        "reload",
+        "refresh",
+        "settings gone",
+        "what remains"
+      ],
+      "public_url": "https://kodinitools.com/audioequalizer/app?lang=en",
+      "content": "You cannot save a processed audio file in the Interactive Audio Equalizer; there is no export. The original file on your device stays unchanged. To save with equalizer, use the 19-Band EQ Pro (WAV or WebM).\nAfter reloading the page or leaving the tool page:\n- kept: custom presets, light/dark mode and language (stored in the browser);\n- gone: playlist, current slider positions and volume (back to 50 %).\nTip: save a setting as a custom preset so you can select it again later with one click.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/components/AudioPlayer.vue",
+          "lines": "149-170, 264-300"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/presets.js",
+          "lines": "62-83"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/composables/useAudioEqualizer.js",
+          "lines": "36"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/utils/pageRoutes.js",
+          "lines": "1-11"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "interaktiver-audioequalizer.technik.datenschutz.de",
+      "tool_id": "interaktiver-audioequalizer",
+      "lang": "de",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Werden meine Audiodateien beim Interaktiven Audio-Equalizer hochgeladen?",
+      "keywords": [
+        "hochgeladen",
+        "upload",
+        "datenschutz",
+        "privat",
+        "server",
+        "übertragen",
+        "gespeichert",
+        "sicher",
+        "lokal"
+      ],
+      "public_url": "https://kodinitools.com/audioequalizer/app",
+      "content": "Nein. Der Interaktive Audio-Equalizer spielt Ihre Dateien direkt im Browser ab und verarbeitet den Klang mit der Web-Audio-Schnittstelle Ihres Browsers. Es werden keine Audiodaten an den KodiniTools-Server oder an Dritte übertragen.\nIm Browser gespeichert werden nur Ihre eigenen Presets (Name und Reglerwerte), der helle/dunkle Modus und die Sprache. Die Audiodateien selbst werden nirgends gespeichert und sind nach dem Schließen oder Neuladen der Seite nicht mehr im Werkzeug.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/components/AudioPlayer.vue",
+          "lines": "303-333"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/presets.js",
+          "lines": "4, 62-83"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/theme.js",
+          "lines": "16-30"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/i18n.js",
+          "lines": "183-220"
+        }
+      ]
+    },
+    {
+      "id": "interaktiver-audioequalizer.technik.datenschutz.en",
+      "tool_id": "interaktiver-audioequalizer",
+      "lang": "en",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Are my audio files uploaded in the Interactive Audio Equalizer?",
+      "keywords": [
+        "uploaded",
+        "upload",
+        "privacy",
+        "private",
+        "server",
+        "transmitted",
+        "stored",
+        "safe",
+        "local"
+      ],
+      "public_url": "https://kodinitools.com/audioequalizer/app?lang=en",
+      "content": "No. The Interactive Audio Equalizer plays your files directly in the browser and processes the sound with your browser’s Web Audio interface. No audio data is sent to the KodiniTools server or to third parties.\nOnly your custom presets (name and slider values), light/dark mode and the language are stored in the browser. The audio files themselves are not stored anywhere and are no longer in the tool after closing or reloading the page.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/components/AudioPlayer.vue",
+          "lines": "303-333"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/presets.js",
+          "lines": "4, 62-83"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/theme.js",
+          "lines": "16-30"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/i18n.js",
+          "lines": "183-220"
+        }
+      ]
+    },
+    {
+      "id": "interaktiver-audioequalizer.technik.geraete-browser.de",
+      "tool_id": "interaktiver-audioequalizer",
+      "lang": "de",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Funktioniert der Interaktive Audio-Equalizer auf dem Handy und in jedem Browser?",
+      "keywords": [
+        "handy",
+        "smartphone",
+        "tablet",
+        "iphone",
+        "android",
+        "mobil",
+        "browser",
+        "safari",
+        "chrome",
+        "firefox",
+        "web audio"
+      ],
+      "public_url": "https://kodinitools.com/audioequalizer/app",
+      "content": "Ja, in aktuellen Browsern auf Computer, Tablet und Smartphone. Benötigt wird die Web-Audio-Schnittstelle, die alle aktuellen Browser haben. Auf schmalen Bildschirmen steht die Wiedergabeliste unter dem Equalizer, und das × zum Entfernen von Titeln ist auf Touch-Geräten immer sichtbar.\nDer Audioteil startet erst, wenn Sie das erste Mal Dateien wählen oder auf Play tippen. Fehlt die Unterstützung, erscheint „Fehler beim Initialisieren des Audio-Systems. Bitte versuchen Sie es erneut.“ Dann hilft ein aktueller Browser.\nWelche Dateiformate abspielbar sind, hängt vom Browser ab (siehe Audioformate).",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/composables/useAudioEqualizer.js",
+          "lines": "44-56"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/components/AudioPlayer.vue",
+          "lines": "264-300"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/assets/kodini-workspace-stage4.css",
+          "lines": "36-44, 113-118"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/assets/kodini-controls-stage3.css",
+          "lines": "107-111"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "interaktiver-audioequalizer.technik.geraete-browser.en",
+      "tool_id": "interaktiver-audioequalizer",
+      "lang": "en",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Does the Interactive Audio Equalizer work on a phone and in every browser?",
+      "keywords": [
+        "phone",
+        "smartphone",
+        "tablet",
+        "iphone",
+        "android",
+        "mobile",
+        "browser",
+        "safari",
+        "chrome",
+        "firefox",
+        "web audio"
+      ],
+      "public_url": "https://kodinitools.com/audioequalizer/app?lang=en",
+      "content": "Yes, in current browsers on computer, tablet and smartphone. It needs the Web Audio interface, which all current browsers have. On narrow screens the playlist is below the equalizer, and the × for removing tracks is always visible on touch devices.\nThe audio part only starts when you first choose files or tap Play. If support is missing, the German message “Fehler beim Initialisieren des Audio-Systems. Bitte versuchen Sie es erneut.” (error initialising the audio system, please try again) appears. A current browser helps.\nWhich file formats can be played depends on the browser (see audio formats).",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/composables/useAudioEqualizer.js",
+          "lines": "44-56"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/components/AudioPlayer.vue",
+          "lines": "264-300"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/assets/kodini-workspace-stage4.css",
+          "lines": "36-44, 113-118"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/assets/kodini-controls-stage3.css",
+          "lines": "107-111"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "interaktiver-audioequalizer.technik.einstellungen-sprache.de",
+      "tool_id": "interaktiver-audioequalizer",
+      "lang": "de",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Wie wechsle ich Sprache oder dunklen Modus im Interaktiven Audio-Equalizer?",
+      "keywords": [
+        "sprache",
+        "englisch",
+        "deutsch",
+        "dunkelmodus",
+        "dunkler modus",
+        "heller modus",
+        "design",
+        "theme",
+        "farben"
+      ],
+      "public_url": "https://kodinitools.com/audioequalizer/",
+      "content": "- Sprache: Über die Sprachauswahl (DE/EN) in der Hauptnavigation oben. Englisch erreichen Sie auch mit ?lang=en am Ende der Adresse.\n- Heller/dunkler Modus: Schaltfläche „Dunkelmodus“ rechts in der Seitennavigation oder der Umschalter in der Hauptnavigation. Ohne eigene Wahl folgt das Werkzeug der Einstellung Ihres Geräts.\nBeide Einstellungen werden im Browser gespeichert und gelten beim nächsten Besuch wieder.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/components/PageNavigation.vue",
+          "lines": "19-26"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/theme.js",
+          "lines": "16-50"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/i18n.js",
+          "lines": "183-232"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/utils/pageRoutes.js",
+          "lines": "18-22"
+        }
+      ]
+    },
+    {
+      "id": "interaktiver-audioequalizer.technik.einstellungen-sprache.en",
+      "tool_id": "interaktiver-audioequalizer",
+      "lang": "en",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "How do I switch language or dark mode in the Interactive Audio Equalizer?",
+      "keywords": [
+        "language",
+        "english",
+        "german",
+        "dark mode",
+        "light mode",
+        "design",
+        "theme",
+        "colours"
+      ],
+      "public_url": "https://kodinitools.com/audioequalizer/?lang=en",
+      "content": "- Language: use the language switch (DE/EN) in the main navigation at the top. You also get English with ?lang=en at the end of the address.\n- Light/dark mode: the “Dark mode” button on the right of the page navigation or the toggle in the main navigation. Without your own choice, the tool follows your device setting.\nBoth settings are stored in the browser and apply again on your next visit.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/components/PageNavigation.vue",
+          "lines": "19-26"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/theme.js",
+          "lines": "16-50"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/i18n.js",
+          "lines": "183-232"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/utils/pageRoutes.js",
+          "lines": "18-22"
+        }
+      ]
+    },
+    {
+      "id": "interaktiver-audioequalizer.technik.klangqualitaet.de",
+      "tool_id": "interaktiver-audioequalizer",
+      "lang": "de",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Verändert der Equalizer meine Datei oder die Klangqualität?",
+      "keywords": [
+        "qualität",
+        "klangqualität",
+        "datei verändert",
+        "original",
+        "verlustfrei",
+        "latenz",
+        "verzögerung",
+        "echtzeit"
+      ],
+      "public_url": "https://kodinitools.com/audioequalizer/app",
+      "content": "Ihre Datei wird nicht verändert. Der Equalizer filtert nur den Ton, der gerade abgespielt wird, in Echtzeit im Browser; eine spürbare Verzögerung entsteht dabei nicht.\nBei 0 dB auf allen Bändern hören Sie das Original. Starke Anhebungen können den Klang übersteuern, weil es keinen Begrenzer (Limiter) gibt: Dann klingt es verzerrt. Halten Sie Anhebungen eher moderat (die Vorlagen bleiben unter +8 dB) und senken Sie bei Bedarf andere Bänder statt anzuheben.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/composables/useAudioEqualizer.js",
+          "lines": "83-100, 149-173, 321-339"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/presets.js",
+          "lines": "6-8"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "interaktiver-audioequalizer.technik.klangqualitaet.en",
+      "tool_id": "interaktiver-audioequalizer",
+      "lang": "en",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Does the equalizer change my file or the sound quality?",
+      "keywords": [
+        "quality",
+        "sound quality",
+        "file changed",
+        "original",
+        "lossless",
+        "latency",
+        "delay",
+        "real time"
+      ],
+      "public_url": "https://kodinitools.com/audioequalizer/app?lang=en",
+      "content": "Your file is not changed. The equalizer only filters the sound being played, in real time in the browser; there is no noticeable delay.\nWith 0 dB on all bands you hear the original. Strong boosts can overload the sound because there is no limiter: then it sounds distorted. Keep boosts moderate (the presets stay below +8 dB) and, if needed, lower other bands instead of boosting.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/composables/useAudioEqualizer.js",
+          "lines": "83-100, 149-173, 321-339"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/presets.js",
+          "lines": "6-8"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "interaktiver-audioequalizer.fehler.verzerrt.de",
+      "tool_id": "interaktiver-audioequalizer",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "Der Klang ist verzerrt, kratzt oder übersteuert",
+      "keywords": [
+        "verzerrt",
+        "kratzt",
+        "knistert",
+        "übersteuert",
+        "clipping",
+        "scheppert",
+        "klirrt",
+        "zu laut",
+        "rauscht"
+      ],
+      "public_url": "https://kodinitools.com/audioequalizer/app",
+      "content": "Meist sind einzelne Bänder zu stark angehoben. Die Regler erlauben bis +40 dB, und es gibt keinen Begrenzer.\n1. Klicken Sie auf „Zurücksetzen“ und prüfen Sie, ob es ohne Equalizer sauber klingt.\n2. Heben Sie Bänder nur moderat an (etwa bis +6 dB) oder wählen Sie eine Vorlage.\n3. Statt zum Beispiel den Bass stark anzuheben, senken Sie lieber Mitten und Höhen etwas und drehen die Lautstärke des Geräts auf.\nIst die Verzerrung auch bei „Zurücksetzen“ da, liegt sie in der Datei oder am Lautsprecher.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/composables/useAudioEqualizer.js",
+          "lines": "149-173, 321-339"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/components/AudioPlayer.vue",
+          "lines": "472-500"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "interaktiver-audioequalizer.fehler.verzerrt.en",
+      "tool_id": "interaktiver-audioequalizer",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "The sound is distorted, crackling or clipping",
+      "keywords": [
+        "distorted",
+        "crackling",
+        "clipping",
+        "overdriven",
+        "harsh",
+        "too loud",
+        "noise"
+      ],
+      "public_url": "https://kodinitools.com/audioequalizer/app?lang=en",
+      "content": "Usually individual bands are boosted too much. The sliders allow up to +40 dB and there is no limiter.\n1. Click “Reset” and check whether it sounds clean without equalizer.\n2. Boost bands only moderately (about up to +6 dB) or choose a preset.\n3. Instead of, for example, strongly boosting the bass, lower the mids and treble a little and turn up the device volume.\nIf the distortion remains after “Reset”, it is in the file or the speaker.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/composables/useAudioEqualizer.js",
+          "lines": "149-173, 321-339"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/components/AudioPlayer.vue",
+          "lines": "472-500"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "interaktiver-audioequalizer.fehler.kein-ton.de",
+      "tool_id": "interaktiver-audioequalizer",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "Ich höre nichts, obwohl der Titel läuft",
+      "keywords": [
+        "kein ton",
+        "nichts zu hören",
+        "stumm",
+        "keine wiedergabe",
+        "kein sound",
+        "still",
+        "hört man nichts",
+        "zeit läuft aber kein ton"
+      ],
+      "public_url": "https://kodinitools.com/audioequalizer/app",
+      "content": "Prüfen Sie der Reihe nach:\n1. Lautstärke in der Player-Leiste: Steht sie auf 0 % oder zeigt das Lautsprechersymbol einen durchgestrichenen Lautsprecher, klicken Sie darauf.\n2. Equalizer: Stehen viele Regler weit unten, ist der Ton sehr leise. Klicken Sie auf „Zurücksetzen“.\n3. Geräte- und Systemlautstärke sowie das gewählte Ausgabegerät (Kopfhörer, Bluetooth).\n4. Ist der Browser-Tab stummgeschaltet? Das erkennen Sie am Lautsprechersymbol im Tab.\nLäuft die Zeit gar nicht, lässt sich die Datei nicht abspielen (siehe „Datei wird nicht abgespielt“).",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/components/AudioPlayer.vue",
+          "lines": "109-133, 386-426, 472-500"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/composables/useAudioEqualizer.js",
+          "lines": "238-269"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "interaktiver-audioequalizer.fehler.kein-ton.en",
+      "tool_id": "interaktiver-audioequalizer",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "I hear nothing although the track is playing",
+      "keywords": [
+        "no sound",
+        "nothing audible",
+        "muted",
+        "no playback",
+        "silent",
+        "cannot hear",
+        "time runs but no sound"
+      ],
+      "public_url": "https://kodinitools.com/audioequalizer/app?lang=en",
+      "content": "Check in this order:\n1. Volume in the player bar: if it is at 0 % or the speaker icon is crossed out, click it.\n2. Equalizer: if many sliders are far down, the sound is very quiet. Click “Reset”.\n3. Device and system volume and the selected output device (headphones, Bluetooth).\n4. Is the browser tab muted? You can tell by the speaker icon on the tab.\nIf the time does not run at all, the file cannot be played (see “File does not play”).",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/components/AudioPlayer.vue",
+          "lines": "109-133, 386-426, 472-500"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/composables/useAudioEqualizer.js",
+          "lines": "238-269"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "interaktiver-audioequalizer.fehler.datei-spielt-nicht.de",
+      "tool_id": "interaktiver-audioequalizer",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "Eine Datei wird nicht abgespielt",
+      "keywords": [
+        "datei spielt nicht",
+        "wird nicht abgespielt",
+        "play geht nicht",
+        "nichts passiert",
+        "zeit bleibt bei 0:00",
+        "datei geht nicht",
+        "nicht unterstützt",
+        "fehlermeldung fehlt"
+      ],
+      "public_url": "https://kodinitools.com/audioequalizer/app",
+      "content": "Kann Ihr Browser eine Datei nicht abspielen, erscheint keine Fehlermeldung: Der Titel steht in der Wiedergabeliste, aber nach Play passiert nichts, und die Zeit bleibt bei 0:00.\nUrsachen und Abhilfe:\n- Format wird vom Browser nicht unterstützt (zum Beispiel OGG oder FLAC in manchen Browsern): Wandeln Sie die Datei mit dem Audiokonverter in MP3 um oder nutzen Sie einen anderen Browser.\n- Datei ist beschädigt oder unvollständig: Prüfen Sie sie in einem anderen Player.\nEntfernen Sie den Titel mit dem × und wählen Sie die umgewandelte Datei neu. Wählen Sie dieselbe Datei direkt hintereinander erneut, reagiert die Auswahl manchmal nicht; wählen Sie dann zuerst eine andere Datei oder laden Sie die Seite neu.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/components/AudioPlayer.vue",
+          "lines": "237-242, 303-383, 386-426"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/components/AudioPlaylist.vue",
+          "lines": "1-44"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "interaktiver-audioequalizer.fehler.datei-spielt-nicht.en",
+      "tool_id": "interaktiver-audioequalizer",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "A file does not play",
+      "keywords": [
+        "file does not play",
+        "will not play",
+        "play does not work",
+        "nothing happens",
+        "time stays at 0:00",
+        "file not working",
+        "not supported",
+        "no error message"
+      ],
+      "public_url": "https://kodinitools.com/audioequalizer/app?lang=en",
+      "content": "If your browser cannot play a file, no error message appears: the track is in the playlist, but nothing happens after Play and the time stays at 0:00.\nCauses and remedies:\n- Format not supported by the browser (for example OGG or FLAC in some browsers): convert the file to MP3 with the Audio Converter or use another browser.\n- File is damaged or incomplete: check it in another player.\nRemove the track with the × and choose the converted file again. If you choose the same file again right after, the selection sometimes does not react; then choose another file first or reload the page.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/components/AudioPlayer.vue",
+          "lines": "237-242, 303-383, 386-426"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/components/AudioPlaylist.vue",
+          "lines": "1-44"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "interaktiver-audioequalizer.fehler.fehlermeldungen.de",
+      "tool_id": "interaktiver-audioequalizer",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "Fehlermeldung „Fehler beim Initialisieren des Audio-Systems“ oder „Fehler beim Verbinden des Audio-Elements“",
+      "keywords": [
+        "fehler beim initialisieren",
+        "audio-system",
+        "fehler beim verbinden",
+        "audio-element",
+        "fehlermeldung",
+        "meldung",
+        "geht nicht"
+      ],
+      "public_url": "https://kodinitools.com/audioequalizer/app",
+      "content": "Diese Meldungen erscheinen beim ersten Wählen von Dateien oder beim ersten Play, wenn der Browser den Audioteil nicht starten kann. Sie werden immer auf Deutsch angezeigt.\n- „Fehler beim Initialisieren des Audio-Systems …“: Der Browser unterstützt die Web-Audio-Schnittstelle nicht oder blockiert sie. Nutzen Sie einen aktuellen Browser (Chrome, Edge, Firefox, Safari) und deaktivieren Sie testweise Erweiterungen, die Audio blockieren.\n- „Fehler beim Verbinden des Audio-Elements“: Laden Sie die Seite neu und wählen Sie die Dateien erneut.\nHilft beides nicht, versuchen Sie es in einem anderen Browser.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/components/AudioPlayer.vue",
+          "lines": "273-290, 389-403"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/composables/useAudioEqualizer.js",
+          "lines": "44-115, 121-194"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "interaktiver-audioequalizer.fehler.fehlermeldungen.en",
+      "tool_id": "interaktiver-audioequalizer",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "Error message “Fehler beim Initialisieren des Audio-Systems” or “Fehler beim Verbinden des Audio-Elements”",
+      "keywords": [
+        "error initialising",
+        "audio system error",
+        "error connecting",
+        "audio element",
+        "error message",
+        "message",
+        "not working"
+      ],
+      "public_url": "https://kodinitools.com/audioequalizer/app?lang=en",
+      "content": "These messages appear when you first choose files or first press Play and the browser cannot start the audio part. They are always shown in German.\n- “Fehler beim Initialisieren des Audio-Systems …” (error initialising the audio system): the browser does not support the Web Audio interface or blocks it. Use a current browser (Chrome, Edge, Firefox, Safari) and, as a test, disable extensions that block audio.\n- “Fehler beim Verbinden des Audio-Elements” (error connecting the audio element): reload the page and choose the files again.\nIf neither helps, try another browser.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/components/AudioPlayer.vue",
+          "lines": "273-290, 389-403"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/composables/useAudioEqualizer.js",
+          "lines": "44-115, 121-194"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "interaktiver-audioequalizer.fehler.preset-weg.de",
+      "tool_id": "interaktiver-audioequalizer",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "Mein eigenes Preset ist verschwunden",
+      "keywords": [
+        "preset weg",
+        "preset verschwunden",
+        "preset fehlt",
+        "eigene presets weg",
+        "preset nicht gespeichert",
+        "anderer browser",
+        "privater modus"
+      ],
+      "public_url": "https://kodinitools.com/audioequalizer/app",
+      "content": "Eigene Presets liegen nur im Speicher dieses Browsers auf diesem Gerät. Sie fehlen, wenn Sie\n- einen anderen Browser oder ein anderes Gerät nutzen,\n- im privaten bzw. Inkognito-Modus arbeiten (nach dem Schließen gelöscht),\n- Browserdaten bzw. Websitedaten von kodinitools.com gelöscht haben.\nAußerdem überschreibt „Speichern“ ohne Rückfrage ein Preset mit gleichem Namen. Eine Sicherung oder Übertragung von Presets ist nicht möglich; notieren Sie sich wichtige Reglerwerte.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/presets.js",
+          "lines": "4, 62-108"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/i18n.js"
+        }
+      ]
+    },
+    {
+      "id": "interaktiver-audioequalizer.fehler.preset-weg.en",
+      "tool_id": "interaktiver-audioequalizer",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "My custom preset has disappeared",
+      "keywords": [
+        "preset gone",
+        "preset disappeared",
+        "preset missing",
+        "custom presets gone",
+        "preset not saved",
+        "other browser",
+        "private mode"
+      ],
+      "public_url": "https://kodinitools.com/audioequalizer/app?lang=en",
+      "content": "Custom presets are only stored in this browser on this device. They are missing if you\n- use another browser or device,\n- work in private or incognito mode (deleted on closing),\n- deleted browser data or site data for kodinitools.com.\nIn addition, “Save” overwrites a preset with the same name without asking. Backing up or transferring presets is not possible; note down important slider values.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/presets.js",
+          "lines": "4, 62-108"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "1e021832e2",
+          "path": "src/stores/i18n.js"
+        }
+      ]
+    }
+  ]
+}
