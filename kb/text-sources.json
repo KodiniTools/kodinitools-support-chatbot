@@ -311,6 +311,18 @@
       "source_hash": "d6b42e3b5e79"
     },
     {
+      "id": "visualizer.anleitung.blog-visualizer-effekte-9.de",
+      "verdict": "ok",
+      "reason": "Stimmt: Analyse, Effekte und WebM-Aufnahme im Browser; MP4-, GIF- und HQ-Export über den Server, Löschung nach 1 Stunde (server/routes/api.js).",
+      "source_hash": "ad06598dfc90"
+    },
+    {
+      "id": "visualizer.anleitung.blog-visualizer-effekte-9.en",
+      "verdict": "ok",
+      "reason": "Stimmt: Analyse, Effekte und WebM-Aufnahme im Browser; MP4-, GIF- und HQ-Export über den Server, Löschung nach 1 Stunde (server/routes/api.js).",
+      "source_hash": "7f43b7943c38"
+    },
+    {
       "id": "bildkonverter.faq.faq-items-privacy-question.de",
       "verdict": "korrigiert",
       "reason": "Text nennt Löschung „spätestens innerhalb von 15 Minuten“. Code (Stand 23edabb): Upload nur im Arbeitsspeicher bzw. temporäre Datei, die direkt nach der Umwandlung gelöscht wird (backend-deploy/routes/convert.js:12,150-162,219); Browser/Server-Aufteilung nach src/utils/formatInfo.ts und src/utils/fileUtils.ts (AVIF-Speichern über Server, HEIC nicht lesbar, HEIF und BMP keine Ausgabeformate).",
@@ -323,6 +335,34 @@
       "reason": "Text nennt Löschung „spätestens innerhalb von 15 Minuten“. Code (Stand 23edabb): Upload nur im Arbeitsspeicher bzw. temporäre Datei, die direkt nach der Umwandlung gelöscht wird (backend-deploy/routes/convert.js:12,150-162,219); Browser/Server-Aufteilung nach src/utils/formatInfo.ts und src/utils/fileUtils.ts (AVIF-Speichern über Server, HEIC nicht lesbar, HEIF und BMP keine Ausgabeformate).",
       "source_hash": "eb6a20be840f",
       "content": "It depends on the format:\n- In your browser, without upload: opening JPEG, PNG, WebP, AVIF, GIF, BMP and SVG, and saving as PNG, JPG, WebP or PDF. “PDF to image” also runs entirely in the browser. Your files do not leave your device.\n- On the KodiniTools server: opening TIFF and camera RAW (for example CR2, CR3, NEF, ARW, DNG, RAF, ORF, RW2, PEF), and saving as AVIF, TIFF, GIF or SVG, because the browser cannot process these formats itself.\nFor the server steps the image is uploaded over an encrypted connection (up to 300 MB), processed only during conversion and deleted right afterwards. It is not stored.\nThe image converter cannot read iPhone photos in HEIC format."
+    },
+    {
+      "id": "visualizer.faq.faq-items-3-question.de",
+      "verdict": "korrigiert",
+      "reason": "Text: Audiodateien werden niemals hochgeladen. Code: „Zu MP4 konvertieren“ und der GIF-Export laden die Aufnahme mit Ton hoch, der HQ-Export lädt Einzelbilder und die Tonspur hoch; Löschung nach 1 Stunde (server/routes/api.js:201,707,1098; src/lib/frameExportApi.ts:57).",
+      "source_hash": "f8f024e3e82f",
+      "content": "Für die Visualisierung nicht: Audio-Analyse, Effekte und die Aufnahme als WebM laufen in Ihrem Browser. Wenn Sie „Zu MP4 konvertieren“, den GIF-Export oder den HQ-Export nutzen, wird die Aufnahme (beim HQ-Export die Einzelbilder und die Tonspur) an den KodiniTools-Server übertragen und dort nach 1 Stunde automatisch gelöscht. Mit dem direkten WebM-Download bleibt alles im Browser."
+    },
+    {
+      "id": "visualizer.faq.faq-items-3-question.en",
+      "verdict": "korrigiert",
+      "reason": "Text: Audiodateien werden niemals hochgeladen. Code: „Zu MP4 konvertieren“ und der GIF-Export laden die Aufnahme mit Ton hoch, der HQ-Export lädt Einzelbilder und die Tonspur hoch; Löschung nach 1 Stunde (server/routes/api.js:201,707,1098; src/lib/frameExportApi.ts:57).",
+      "source_hash": "eae333defcad",
+      "content": "Not for the visualization: audio analysis, effects and the WebM recording run in your browser. If you use MP4 conversion, the GIF export or the HQ export, the recording (for the HQ export, the rendered frames and the audio track) is sent to the KodiniTools server and deleted there automatically after 1 hour. With the direct WebM download everything stays in the browser."
+    },
+    {
+      "id": "visualizer.anleitung.blog-musik-video-tiktok-3.de",
+      "verdict": "korrigiert",
+      "reason": "Text: Export als MP4 wird direkt heruntergeladen, Datei bleibt lokal. Code: Aufnahme entsteht im Browser als WebM; für MP4 wird sie an den Server übertragen und umgewandelt (server/routes/api.js:201).",
+      "source_hash": "411228fc54f3",
+      "content": "1. Öffnen Sie den Audio-Visualizer, ohne Download und ohne Konto.\n2. Laden Sie Ihre Audiodatei. Die Visualisierung läuft in Ihrem Browser.\n3. Wählen Sie einen Visualizer-Stil, zum Beispiel Balken, Wellenform oder Kreis.\n4. Stellen Sie das Format 9:16 (1080×1920 px) für TikTok und Instagram Reels ein.\n5. Passen Sie Farben, Hintergrund und Animation an.\n6. Nehmen Sie das Video auf. Die Aufnahme entsteht im Browser als WebM und lässt sich direkt herunterladen. Für eine MP4-Datei klicken Sie auf „Zu MP4 konvertieren“: Dafür wird die Aufnahme an den KodiniTools-Server übertragen, umgewandelt und nach 1 Stunde automatisch gelöscht."
+    },
+    {
+      "id": "visualizer.anleitung.blog-musik-video-tiktok-3.en",
+      "verdict": "korrigiert",
+      "reason": "Text: Export als MP4 wird direkt heruntergeladen, Datei bleibt lokal. Code: Aufnahme entsteht im Browser als WebM; für MP4 wird sie an den Server übertragen und umgewandelt (server/routes/api.js:201).",
+      "source_hash": "ce8631d73505",
+      "content": "1. Open the Audio Visualizer, no download and no account.\n2. Load your audio file. The visualization runs in your browser.\n3. Choose a visualizer style, for example bars, waveform or circle.\n4. Set the 9:16 format (1080×1920 px) for TikTok and Instagram Reels.\n5. Adjust colours, background and animation.\n6. Record the video. The recording is created in the browser as WebM and can be downloaded directly. For an MP4 file, use MP4 conversion: the recording is sent to the KodiniTools server, converted and deleted automatically after 1 hour."
     },
     {
       "id": "startseite.faq.faq-questions-q1-question.de",
@@ -1177,58 +1217,16 @@
     {
       "id": "visualizer.faq.faq-items-5-question.de",
       "verdict": "korrigiert",
-      "reason": "Text: „Aufnehmen“-Button, Video wird nach dem Stoppen als MP4 heruntergeladen. Code: Ablauf Vorbereiten/Start/Stop im Fenster „Aufnahme & Export“, Aufnahme im Browser als WebM (RecorderPanel.vue:290-300), MP4 entsteht auf dem Server, Auto-Konvertierung ist voreingestellt an (src/composables/recorder/useRecorderSettings.ts:72, useRecorderActions.ts:93-105); kein automatischer Download.",
+      "reason": "Text: „Aufnehmen“-Button, Video wird nach dem Stoppen als MP4 heruntergeladen. Code: Ablauf Vorbereiten/Start/Stop im Fenster „Aufnahme & Export“, Aufnahme im Browser als WebM (RecorderPanel.vue:290-300), MP4 entsteht auf dem Server, Server-MP4 nur nach Wahl: „Zu MP4 konvertieren“ oder Auto-Konvertierung, voreingestellt aus (Visualizer-PR Zweig claude/project-thread-ebjptj, useRecorderSettings.ts:73; useRecorderActions.ts:93-105); kein automatischer Download.",
       "source_hash": "7f1eba6cc0bb",
-      "content": "Öffnen Sie „Aufnahme & Export“ (roter Punkt rechts in der Player-Leiste), klicken Sie auf „Vorbereiten“ und „Start“ und spielen Sie Ihre Musik ab. Nach „Stop“ steht die Aufnahme als „WebM Download“ bereit. Eine MP4 erstellt der KodiniTools-Server: Voreingestellt geschieht das nach „Stop“ automatisch, dann klicken Sie auf „MP4 Download“; ist „Auto-Konvertierung nach Aufnahme“ aus, nutzen Sie „Zu MP4 konvertieren“. Ganz ohne Upload erstellt „Offline exportieren“ eine MP4 direkt im Browser."
+      "content": "Öffnen Sie „Aufnahme & Export“ (roter Punkt rechts in der Player-Leiste), klicken Sie auf „Vorbereiten“ und „Start“ und spielen Sie Ihre Musik ab. Nach „Stop“ steht die Aufnahme als „WebM Download“ bereit. Für eine MP4 klicken Sie auf „Zu MP4 konvertieren“; die Aufnahme wird dafür zum KodiniTools-Server hochgeladen, danach folgt „MP4 Download“. Ganz ohne Upload erstellt „Offline exportieren“ eine MP4 direkt im Browser."
     },
     {
       "id": "visualizer.faq.faq-items-5-question.en",
       "verdict": "korrigiert",
-      "reason": "Text: „Aufnehmen“-Button, Video wird nach dem Stoppen als MP4 heruntergeladen. Code: Ablauf Vorbereiten/Start/Stop im Fenster „Aufnahme & Export“, Aufnahme im Browser als WebM (RecorderPanel.vue:290-300), MP4 entsteht auf dem Server, Auto-Konvertierung ist voreingestellt an (src/composables/recorder/useRecorderSettings.ts:72, useRecorderActions.ts:93-105); kein automatischer Download.",
+      "reason": "Text: „Aufnehmen“-Button, Video wird nach dem Stoppen als MP4 heruntergeladen. Code: Ablauf Vorbereiten/Start/Stop im Fenster „Aufnahme & Export“, Aufnahme im Browser als WebM (RecorderPanel.vue:290-300), MP4 entsteht auf dem Server, Server-MP4 nur nach Wahl: „Zu MP4 konvertieren“ oder Auto-Konvertierung, voreingestellt aus (Visualizer-PR Zweig claude/project-thread-ebjptj, useRecorderSettings.ts:73; useRecorderActions.ts:93-105); kein automatischer Download.",
       "source_hash": "69ff19f9a0a7",
-      "content": "Open “Recording & export” (red dot on the right of the player bar), click “Prepare” and “Start” and play your music. After “Stop” the recording is available as “WebM Download”. The KodiniTools server creates an MP4: by default this happens automatically after “Stop”, then click “MP4 Download”; if “Auto-convert after recording” is off, use “Convert to MP4”. Without any upload, “Export offline” creates an MP4 directly in the browser."
-    },
-    {
-      "id": "visualizer.faq.faq-items-3-question.de",
-      "verdict": "korrigiert",
-      "reason": "Text: Audiodateien werden niemals hochgeladen. Code: MP4-Konvertierung und GIF-Export laden die Aufnahme mit Ton hoch, der HQ-Export Einzelbilder und Tonspur; Auto-Konvertierung ist voreingestellt an (src/composables/recorder/useRecorderSettings.ts:72, useRecorderActions.ts:93-105). Löschung nach Umwandlung/Download, sonst nach 1 Stunde (server/routes/api.js:113-135, 201-225).",
-      "source_hash": "f8f024e3e82f",
-      "content": "Für die Visualisierung nicht: Audio-Analyse, Effekte und die Aufnahme als WebM laufen in Ihrem Browser. An den KodiniTools-Server gehen nur die Exporte: die MP4-Konvertierung, der GIF-Export und der HQ-Export (Einzelbilder und Tonspur). Achtung: „Auto-Konvertierung nach Aufnahme“ ist voreingestellt eingeschaltet; dann wird die Aufnahme nach jedem „Stop“ hochgeladen. Der Server löscht die Dateien nach der Umwandlung bzw. kurz nach dem Download, nicht abgeholte nach 1 Stunde. Ganz ohne Upload: Schalter vor der Aufnahme ausschalten und „WebM Download“ oder „Offline exportieren“ nutzen."
-    },
-    {
-      "id": "visualizer.faq.faq-items-3-question.en",
-      "verdict": "korrigiert",
-      "reason": "Text: Audiodateien werden niemals hochgeladen. Code: MP4-Konvertierung und GIF-Export laden die Aufnahme mit Ton hoch, der HQ-Export Einzelbilder und Tonspur; Auto-Konvertierung ist voreingestellt an (src/composables/recorder/useRecorderSettings.ts:72, useRecorderActions.ts:93-105). Löschung nach Umwandlung/Download, sonst nach 1 Stunde (server/routes/api.js:113-135, 201-225).",
-      "source_hash": "eae333defcad",
-      "content": "Not for the visualization: audio analysis, effects and the WebM recording run in your browser. Only the exports go to the KodiniTools server: MP4 conversion, the GIF export and the HQ export (frames and audio track). Note: “Auto-convert after recording” is switched on by default; the recording is then uploaded after every “Stop”. The server deletes the files after conversion or shortly after the download, files not collected after 1 hour. Without any upload: switch the options off before recording and use “WebM Download” or “Export offline”."
-    },
-    {
-      "id": "visualizer.anleitung.blog-musik-video-tiktok-3.de",
-      "verdict": "korrigiert",
-      "reason": "Text: Export als MP4 wird direkt heruntergeladen, Datei bleibt lokal. Code: Aufnahme im Browser als WebM, MP4 über den Server; Auto-Konvertierung ist voreingestellt an (src/composables/recorder/useRecorderSettings.ts:72, useRecorderActions.ts:93-105); „Offline exportieren“ erstellt MP4 ohne Upload (RecorderOfflineExport.vue).",
-      "source_hash": "411228fc54f3",
-      "content": "1. Öffnen Sie den Audio-Visualizer, ohne Download und ohne Konto.\n2. Laden Sie Ihre Audiodatei. Die Visualisierung läuft in Ihrem Browser.\n3. Wählen Sie einen Visualizer-Stil, zum Beispiel Balken, Wellenform oder Kreis.\n4. Stellen Sie das Format 9:16 (1080×1920 px) für TikTok und Instagram Reels ein.\n5. Passen Sie Farben, Hintergrund und Animation an.\n6. Nehmen Sie das Video im Fenster „Aufnahme & Export“ auf („Vorbereiten“, „Start“, „Stop“). Die Aufnahme entsteht im Browser als WebM und lässt sich mit „WebM Download“ speichern. Eine MP4 erstellt der KodiniTools-Server: voreingestellt automatisch nach „Stop“, sonst mit „Zu MP4 konvertieren“; die Datei wird nach dem Download, spätestens nach 1 Stunde gelöscht. Ohne Upload erstellt „Offline exportieren“ die MP4 im Browser."
-    },
-    {
-      "id": "visualizer.anleitung.blog-musik-video-tiktok-3.en",
-      "verdict": "korrigiert",
-      "reason": "Text: Export als MP4 wird direkt heruntergeladen, Datei bleibt lokal. Code: Aufnahme im Browser als WebM, MP4 über den Server; Auto-Konvertierung ist voreingestellt an (src/composables/recorder/useRecorderSettings.ts:72, useRecorderActions.ts:93-105); „Offline exportieren“ erstellt MP4 ohne Upload (RecorderOfflineExport.vue).",
-      "source_hash": "ce8631d73505",
-      "content": "1. Open the Audio Visualizer, no download and no account.\n2. Load your audio file. The visualization runs in your browser.\n3. Choose a visualizer style, for example bars, waveform or circle.\n4. Set the 9:16 format (1080×1920 px) for TikTok and Instagram Reels.\n5. Adjust colours, background and animation.\n6. Record the video in the “Recording & export” window (“Prepare”, “Start”, “Stop”). The recording is created in the browser as WebM and can be saved with “WebM Download”. The KodiniTools server creates an MP4: by default automatically after “Stop”, otherwise with “Convert to MP4”; the file is deleted after the download, at the latest after 1 hour. Without upload, “Export offline” creates the MP4 in the browser."
-    },
-    {
-      "id": "visualizer.anleitung.blog-visualizer-effekte-9.de",
-      "verdict": "korrigiert",
-      "reason": "Text: „optionale“ Server-Exporte. Code: Auto-Konvertierung ist voreingestellt an (src/composables/recorder/useRecorderSettings.ts:72, useRecorderActions.ts:93-105), also standardmäßig Upload nach jeder Aufnahme; ohne Upload auch „Offline exportieren“ (MP4 im Browser).",
-      "source_hash": "ad06598dfc90",
-      "content": "Audio-Analyse, Effekt-Berechnung und Aufnahme laufen lokal in Ihrem Browser über Web Audio API, Canvas und WebGL. Ihre Audiodatei wird für die Visualisierung nicht hochgeladen. Nur die Server-Exporte, also die MP4-Konvertierung, der GIF-Export und der HQ-Frame-Export, senden das fertige Video beziehungsweise die gerenderten Einzelbilder an den KodiniTools-Server, wo die Dateien nach der Umwandlung bzw. dem Download, spätestens nach einer Stunde gelöscht werden. Die MP4-Konvertierung ist voreingestellt eingeschaltet und läuft nach jeder Aufnahme automatisch. Wer das nicht möchte, schaltet „Auto-Konvertierung nach Aufnahme“ aus und nutzt den „WebM Download“ oder „Offline exportieren“; dann bleibt alles im Browser."
-    },
-    {
-      "id": "visualizer.anleitung.blog-visualizer-effekte-9.en",
-      "verdict": "korrigiert",
-      "reason": "Text: „optionale“ Server-Exporte. Code: Auto-Konvertierung ist voreingestellt an (src/composables/recorder/useRecorderSettings.ts:72, useRecorderActions.ts:93-105), also standardmäßig Upload nach jeder Aufnahme; ohne Upload auch „Offline exportieren“ (MP4 im Browser).",
-      "source_hash": "7f43b7943c38",
-      "content": "Audio analysis, effect rendering and recording run locally in your browser via the Web Audio API, Canvas and WebGL. Your audio file is not uploaded for the visualization. Only the server-side exports, namely MP4 conversion, GIF export and HQ frame export, send the finished video or the rendered frames to the KodiniTools server, where the files are deleted after conversion or download, at the latest after one hour. MP4 conversion is switched on by default and runs automatically after every recording. If you prefer not to, switch off “Auto-convert after recording” and use “WebM Download” or “Export offline”; then everything stays in the browser."
+      "content": "Open “Recording & export” (red dot on the right of the player bar), click “Prepare” and “Start” and play your music. After “Stop” the recording is available as “WebM Download”. For an MP4 click “Convert to MP4”; the recording is uploaded to the KodiniTools server for this, then “MP4 Download” follows. Without any upload, “Export offline” creates an MP4 directly in the browser."
     },
     {
       "id": "visualizer.anleitung.blog-visualizer-effekte-6.de",

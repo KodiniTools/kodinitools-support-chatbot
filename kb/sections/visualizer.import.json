@@ -70,7 +70,7 @@
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "anleitung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Musik-Video für TikTok erstellen: Kostenlos & ohne App: Schritt-für-Schritt: TikTok Musik-Video mit dem Audio Visualizer",
       "keywords": [
         "schritt",
@@ -83,7 +83,7 @@
         "kostenlos"
       ],
       "public_url": "https://kodinitools.com/blog/musik-video-tiktok/",
-      "content": "1. Öffnen Sie den Audio-Visualizer, ohne Download und ohne Konto.\n2. Laden Sie Ihre Audiodatei. Die Visualisierung läuft in Ihrem Browser.\n3. Wählen Sie einen Visualizer-Stil, zum Beispiel Balken, Wellenform oder Kreis.\n4. Stellen Sie das Format 9:16 (1080×1920 px) für TikTok und Instagram Reels ein.\n5. Passen Sie Farben, Hintergrund und Animation an.\n6. Nehmen Sie das Video im Fenster „Aufnahme & Export“ auf („Vorbereiten“, „Start“, „Stop“). Die Aufnahme entsteht im Browser als WebM und lässt sich mit „WebM Download“ speichern. Eine MP4 erstellt der KodiniTools-Server: voreingestellt automatisch nach „Stop“, sonst mit „Zu MP4 konvertieren“; die Datei wird nach dem Download, spätestens nach 1 Stunde gelöscht. Ohne Upload erstellt „Offline exportieren“ die MP4 im Browser.",
+      "content": "1. Öffnen Sie den Audio-Visualizer, ohne Download und ohne Konto.\n2. Laden Sie Ihre Audiodatei. Die Visualisierung läuft in Ihrem Browser.\n3. Wählen Sie einen Visualizer-Stil, zum Beispiel Balken, Wellenform oder Kreis.\n4. Stellen Sie das Format 9:16 (1080×1920 px) für TikTok und Instagram Reels ein.\n5. Passen Sie Farben, Hintergrund und Animation an.\n6. Nehmen Sie das Video auf. Die Aufnahme entsteht im Browser als WebM und lässt sich direkt herunterladen. Für eine MP4-Datei klicken Sie auf „Zu MP4 konvertieren“: Dafür wird die Aufnahme an den KodiniTools-Server übertragen, umgewandelt und nach 1 Stunde automatisch gelöscht.",
       "facts": [],
       "provenance": [
         {
@@ -91,7 +91,12 @@
           "commit": "32c2445a80",
           "path": "src/content/blog/de/musik-video-tiktok.html"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "4a851435b1acaed95da27ea6f0fccaf9e4caed3ce2ce02f2841fb55a0730d53e",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.anleitung.blog-musik-video-tiktok-4.de",
@@ -650,7 +655,7 @@
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "anleitung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Visualizer-Effekte: 169 Audio-Visualisierungen, Multi-Layer & Beat-Reaktionen im Browser: Datenschutz: Privacy First",
       "keywords": [
         "datenschutz",
@@ -663,7 +668,7 @@
         "multi"
       ],
       "public_url": "https://kodinitools.com/blog/visualizer-effekte/",
-      "content": "Audio-Analyse, Effekt-Berechnung und Aufnahme laufen lokal in Ihrem Browser über Web Audio API, Canvas und WebGL. Ihre Audiodatei wird für die Visualisierung nicht hochgeladen. Nur die Server-Exporte, also die MP4-Konvertierung, der GIF-Export und der HQ-Frame-Export, senden das fertige Video beziehungsweise die gerenderten Einzelbilder an den KodiniTools-Server, wo die Dateien nach der Umwandlung bzw. dem Download, spätestens nach einer Stunde gelöscht werden. Die MP4-Konvertierung ist voreingestellt eingeschaltet und läuft nach jeder Aufnahme automatisch. Wer das nicht möchte, schaltet „Auto-Konvertierung nach Aufnahme“ aus und nutzt den „WebM Download“ oder „Offline exportieren“; dann bleibt alles im Browser.",
+      "content": "Audio-Analyse, Effekt-Berechnung und Aufnahme laufen vollständig lokal in Ihrem Browser über Web Audio API, Canvas und WebGL. Ihre Audiodatei wird nicht hochgeladen. Nur die optionalen Server-Exporte, also die MP4-Konvertierung, der GIF-Export und der HQ-Frame-Export, senden das fertige Video beziehungsweise die gerenderten Einzelbilder an den KodiniTools-Server, wo die Dateien nach einer Stunde automatisch gelöscht werden. Wer das nicht möchte, nutzt den direkten WebM-Download und bleibt komplett im Browser.",
       "facts": [],
       "provenance": [
         {
@@ -671,7 +676,12 @@
           "commit": "32c2445a80",
           "path": "src/content/blog/de/visualizer-effekte.html"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "5d31259b57623c4d3a2e889006801b42d8cd07b41e9b845fdf2d0f3ecc73ba2a",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.anleitung.blog-musik-video-tiktok-1.en",
@@ -740,7 +750,7 @@
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "anleitung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "How to Create a Music Video for TikTok Free (No App): Step-by-Step: Create a TikTok Music Video with the Audio Visualizer",
       "keywords": [
         "step",
@@ -753,7 +763,7 @@
         "free"
       ],
       "public_url": "https://kodinitools.com/en/blog/music-video-tiktok-free/",
-      "content": "1. Open the Audio Visualizer, no download and no account.\n2. Load your audio file. The visualization runs in your browser.\n3. Choose a visualizer style, for example bars, waveform or circle.\n4. Set the 9:16 format (1080×1920 px) for TikTok and Instagram Reels.\n5. Adjust colours, background and animation.\n6. Record the video in the “Recording & export” window (“Prepare”, “Start”, “Stop”). The recording is created in the browser as WebM and can be saved with “WebM Download”. The KodiniTools server creates an MP4: by default automatically after “Stop”, otherwise with “Convert to MP4”; the file is deleted after the download, at the latest after 1 hour. Without upload, “Export offline” creates the MP4 in the browser.",
+      "content": "1. Open the Audio Visualizer, no download and no account.\n2. Load your audio file. The visualization runs in your browser.\n3. Choose a visualizer style, for example bars, waveform or circle.\n4. Set the 9:16 format (1080×1920 px) for TikTok and Instagram Reels.\n5. Adjust colours, background and animation.\n6. Record the video. The recording is created in the browser as WebM and can be downloaded directly. For an MP4 file, use MP4 conversion: the recording is sent to the KodiniTools server, converted and deleted automatically after 1 hour.",
       "facts": [],
       "provenance": [
         {
@@ -761,7 +771,12 @@
           "commit": "32c2445a80",
           "path": "src/content/blog/en/music-video-tiktok-free.html"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "e20e75a3218323592b1d9b37b819f38255cdd045ff40f7b6fb8fb6bf1c9ac8d3",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.anleitung.blog-musik-video-tiktok-4.en",
@@ -1320,7 +1335,7 @@
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "anleitung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Visualizer Effects: 169 Audio Visualizations, Multi-Layer & Beat Reactions in Your Browser: Privacy: Privacy First",
       "keywords": [
         "privacy",
@@ -1333,7 +1348,7 @@
         "layer"
       ],
       "public_url": "https://kodinitools.com/en/blog/visualizer-effects/",
-      "content": "Audio analysis, effect rendering and recording run locally in your browser via the Web Audio API, Canvas and WebGL. Your audio file is not uploaded for the visualization. Only the server-side exports, namely MP4 conversion, GIF export and HQ frame export, send the finished video or the rendered frames to the KodiniTools server, where the files are deleted after conversion or download, at the latest after one hour. MP4 conversion is switched on by default and runs automatically after every recording. If you prefer not to, switch off “Auto-convert after recording” and use “WebM Download” or “Export offline”; then everything stays in the browser.",
+      "content": "Audio analysis, effect rendering and recording run entirely locally in your browser via the Web Audio API, Canvas and WebGL. Your audio file is not uploaded. Only the optional server-side exports, namely MP4 conversion, GIF export and HQ frame export, send the finished video or the rendered frames to the KodiniTools server, where the files are deleted automatically after one hour. If you prefer not to, use the direct WebM download and stay completely in the browser.",
       "facts": [],
       "provenance": [
         {
@@ -1341,7 +1356,12 @@
           "commit": "32c2445a80",
           "path": "src/content/blog/en/visualizer-effects.html"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "edada1249b005edeabcc94b6693c133bdd06f143fbfbb0b2251ca1470a147dbb",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.faq.faq-items-0-question.de",
@@ -1361,7 +1381,7 @@
       "provenance": [
         {
           "repo": "Visualizer",
-          "commit": "794ed323d5",
+          "commit": "766c437173",
           "path": "src/lib/i18n/de.ts"
         }
       ],
@@ -1389,7 +1409,7 @@
       "provenance": [
         {
           "repo": "Visualizer",
-          "commit": "794ed323d5",
+          "commit": "766c437173",
           "path": "src/lib/i18n/de.ts"
         }
       ],
@@ -1418,7 +1438,7 @@
       "provenance": [
         {
           "repo": "Visualizer",
-          "commit": "794ed323d5",
+          "commit": "766c437173",
           "path": "src/lib/i18n/de.ts"
         }
       ],
@@ -1433,7 +1453,7 @@
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "faq",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Werden meine Audiodateien auf einen Server hochgeladen?",
       "keywords": [
         "werden",
@@ -1443,15 +1463,20 @@
         "hochgeladen"
       ],
       "public_url": "https://kodinitools.com/visualizer/",
-      "content": "Für die Visualisierung nicht: Audio-Analyse, Effekte und die Aufnahme als WebM laufen in Ihrem Browser. An den KodiniTools-Server gehen nur die Exporte: die MP4-Konvertierung, der GIF-Export und der HQ-Export (Einzelbilder und Tonspur). Achtung: „Auto-Konvertierung nach Aufnahme“ ist voreingestellt eingeschaltet; dann wird die Aufnahme nach jedem „Stop“ hochgeladen. Der Server löscht die Dateien nach der Umwandlung bzw. kurz nach dem Download, nicht abgeholte nach 1 Stunde. Ganz ohne Upload: Schalter vor der Aufnahme ausschalten und „WebM Download“ oder „Offline exportieren“ nutzen.",
+      "content": "Für die Visualisierung nicht: Audio-Analyse, Effekte und die Aufnahme als WebM laufen in Ihrem Browser. Wenn Sie „Zu MP4 konvertieren“, den GIF-Export oder den HQ-Export nutzen, wird die Aufnahme (beim HQ-Export die Einzelbilder und die Tonspur) an den KodiniTools-Server übertragen und dort nach 1 Stunde automatisch gelöscht. Mit dem direkten WebM-Download bleibt alles im Browser.",
       "facts": [],
       "provenance": [
         {
           "repo": "Visualizer",
-          "commit": "794ed323d5",
+          "commit": "766c437173",
           "path": "src/lib/i18n/de.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "5b6b0bd99c1bebae506a95c14f4437b414d44e74173d3c16a45a638c71e86ad7",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.faq.faq-items-4-question.de",
@@ -1471,7 +1496,7 @@
       "provenance": [
         {
           "repo": "Visualizer",
-          "commit": "794ed323d5",
+          "commit": "766c437173",
           "path": "src/lib/i18n/de.ts"
         }
       ],
@@ -1494,12 +1519,12 @@
         "video"
       ],
       "public_url": "https://kodinitools.com/visualizer/",
-      "content": "Öffnen Sie „Aufnahme & Export“ (roter Punkt rechts in der Player-Leiste), klicken Sie auf „Vorbereiten“ und „Start“ und spielen Sie Ihre Musik ab. Nach „Stop“ steht die Aufnahme als „WebM Download“ bereit. Eine MP4 erstellt der KodiniTools-Server: Voreingestellt geschieht das nach „Stop“ automatisch, dann klicken Sie auf „MP4 Download“; ist „Auto-Konvertierung nach Aufnahme“ aus, nutzen Sie „Zu MP4 konvertieren“. Ganz ohne Upload erstellt „Offline exportieren“ eine MP4 direkt im Browser.",
+      "content": "Öffnen Sie „Aufnahme & Export“ (roter Punkt rechts in der Player-Leiste), klicken Sie auf „Vorbereiten“ und „Start“ und spielen Sie Ihre Musik ab. Nach „Stop“ steht die Aufnahme als „WebM Download“ bereit. Für eine MP4 klicken Sie auf „Zu MP4 konvertieren“; die Aufnahme wird dafür zum KodiniTools-Server hochgeladen, danach folgt „MP4 Download“. Ganz ohne Upload erstellt „Offline exportieren“ eine MP4 direkt im Browser.",
       "facts": [],
       "provenance": [
         {
           "repo": "Visualizer",
-          "commit": "794ed323d5",
+          "commit": "766c437173",
           "path": "src/lib/i18n/de.ts"
         }
       ]
@@ -1523,7 +1548,7 @@
       "provenance": [
         {
           "repo": "Visualizer",
-          "commit": "794ed323d5",
+          "commit": "766c437173",
           "path": "src/lib/i18n/de.ts"
         }
       ],
@@ -1551,7 +1576,7 @@
       "provenance": [
         {
           "repo": "Visualizer",
-          "commit": "794ed323d5",
+          "commit": "766c437173",
           "path": "src/lib/i18n/en.ts"
         }
       ],
@@ -1579,7 +1604,7 @@
       "provenance": [
         {
           "repo": "Visualizer",
-          "commit": "794ed323d5",
+          "commit": "766c437173",
           "path": "src/lib/i18n/en.ts"
         }
       ],
@@ -1607,7 +1632,7 @@
       "provenance": [
         {
           "repo": "Visualizer",
-          "commit": "794ed323d5",
+          "commit": "766c437173",
           "path": "src/lib/i18n/en.ts"
         }
       ],
@@ -1622,7 +1647,7 @@
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "faq",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Are my audio files uploaded to a server?",
       "keywords": [
         "audio",
@@ -1631,15 +1656,20 @@
         "server"
       ],
       "public_url": "https://kodinitools.com/visualizer/?lang=en",
-      "content": "Not for the visualization: audio analysis, effects and the WebM recording run in your browser. Only the exports go to the KodiniTools server: MP4 conversion, the GIF export and the HQ export (frames and audio track). Note: “Auto-convert after recording” is switched on by default; the recording is then uploaded after every “Stop”. The server deletes the files after conversion or shortly after the download, files not collected after 1 hour. Without any upload: switch the options off before recording and use “WebM Download” or “Export offline”.",
+      "content": "Not for the visualization: audio analysis, effects and the WebM recording run in your browser. If you use MP4 conversion, the GIF export or the HQ export, the recording (for the HQ export, the rendered frames and the audio track) is sent to the KodiniTools server and deleted there automatically after 1 hour. With the direct WebM download everything stays in the browser.",
       "facts": [],
       "provenance": [
         {
           "repo": "Visualizer",
-          "commit": "794ed323d5",
+          "commit": "766c437173",
           "path": "src/lib/i18n/en.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "40501847396a07ef39d11add99fc55b7005849046b641ebaa61063aa63f8a2e4",
+        "date": "2026-11-29",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.faq.faq-items-4-question.en",
@@ -1659,7 +1689,7 @@
       "provenance": [
         {
           "repo": "Visualizer",
-          "commit": "794ed323d5",
+          "commit": "766c437173",
           "path": "src/lib/i18n/en.ts"
         }
       ],
@@ -1682,12 +1712,12 @@
         "visualizer"
       ],
       "public_url": "https://kodinitools.com/visualizer/?lang=en",
-      "content": "Open “Recording & export” (red dot on the right of the player bar), click “Prepare” and “Start” and play your music. After “Stop” the recording is available as “WebM Download”. The KodiniTools server creates an MP4: by default this happens automatically after “Stop”, then click “MP4 Download”; if “Auto-convert after recording” is off, use “Convert to MP4”. Without any upload, “Export offline” creates an MP4 directly in the browser.",
+      "content": "Open “Recording & export” (red dot on the right of the player bar), click “Prepare” and “Start” and play your music. After “Stop” the recording is available as “WebM Download”. For an MP4 click “Convert to MP4”; the recording is uploaded to the KodiniTools server for this, then “MP4 Download” follows. Without any upload, “Export offline” creates an MP4 directly in the browser.",
       "facts": [],
       "provenance": [
         {
           "repo": "Visualizer",
-          "commit": "794ed323d5",
+          "commit": "766c437173",
           "path": "src/lib/i18n/en.ts"
         }
       ]
@@ -1711,7 +1741,7 @@
       "provenance": [
         {
           "repo": "Visualizer",
-          "commit": "794ed323d5",
+          "commit": "766c437173",
           "path": "src/lib/i18n/en.ts"
         }
       ],
