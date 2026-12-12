@@ -1001,6 +1001,78 @@
       "verdict": "ok",
       "reason": "Stimmt mit dem Code überein (Audio-Cutter 6126f45f0e): Der Browser-Modus ist voreingestellt und lädt nichts hoch; im Server-Modus wird beim Export nur der fertig geschnittene Ausschnitt als WAV übertragen (src/stores/audioCutter.ts:57, src/pages/AudioCutterPage.vue:220-262).",
       "source_hash": "eb7a7dc71af5"
+    },
+    {
+      "id": "interaktiver-audioequalizer.faq.0-question.de",
+      "verdict": "ok",
+      "source_hash": "b3fff73ee89a",
+      "reason": "Stimmt mit dem Code überein; Werkzeug-FAQ in PR #55 (0beea71dfb) korrigiert. Vorher: Der Equalizer prüft das Format nicht selbst, sondern nutzt die Wiedergabe des Browsers (src/components/AudioPlayer.vue:94-102, 303-383); ob FLAC, OGG oder AAC gehen, hängt vom Browser ab. „Alle … einschließlich“ ist zu stark."
+    },
+    {
+      "id": "interaktiver-audioequalizer.faq.0-question.en",
+      "verdict": "ok",
+      "source_hash": "f2169c81f6dc",
+      "reason": "Stimmt mit dem Code überein; Werkzeug-FAQ in PR #55 (0beea71dfb) korrigiert. Vorher: Der Equalizer prüft das Format nicht selbst, sondern nutzt die Wiedergabe des Browsers (src/components/AudioPlayer.vue:94-102, 303-383); ob FLAC, OGG oder AAC gehen, hängt vom Browser ab. „Alle … einschließlich“ ist zu stark."
+    },
+    {
+      "id": "interaktiver-audioequalizer.faq.1-question.de",
+      "verdict": "ok",
+      "source_hash": "e20bf4b7cd38",
+      "reason": "Stimmt mit dem Code überein; Werkzeug-FAQ in PR #55 (0beea71dfb) korrigiert. Vorher: Bänder sind 32 Hz bis 16 kHz (src/composables/useAudioEqualizer.js:15-31), nicht 25 Hz bis 16,7 kHz. Ohne Begrenzer können starke Anhebungen übersteuern (Zeilen 149-173, 321-339); „ohne Qualitätsverlust“ ist zu stark."
+    },
+    {
+      "id": "interaktiver-audioequalizer.faq.1-question.en",
+      "verdict": "ok",
+      "source_hash": "38f1b82a31be",
+      "reason": "Stimmt mit dem Code überein; Werkzeug-FAQ in PR #55 (0beea71dfb) korrigiert. Vorher: Bänder sind 32 Hz bis 16 kHz (src/composables/useAudioEqualizer.js:15-31), nicht 25 Hz bis 16,7 kHz. Ohne Begrenzer können starke Anhebungen übersteuern (Zeilen 149-173, 321-339); „ohne Qualitätsverlust“ ist zu stark."
+    },
+    {
+      "id": "interaktiver-audioequalizer.faq.2-question.de",
+      "verdict": "ok",
+      "source_hash": "ab984a4ee69f",
+      "reason": "Stimmt mit dem Code überein; Werkzeug-FAQ in PR #55 (0beea71dfb) korrigiert. Vorher: Der Visualisierer zeigt nur ein Balkenspektrum 32 Hz–16 kHz mit Spitzenmarken, nicht gespiegelt, ohne RMS-Balken und rote Peak-Linie (src/composables/useVisualizer.js:11-24, 116-184; src/App.vue:25-31)."
+    },
+    {
+      "id": "interaktiver-audioequalizer.faq.2-question.en",
+      "verdict": "ok",
+      "source_hash": "8be01d6bd01a",
+      "reason": "Stimmt mit dem Code überein; Werkzeug-FAQ in PR #55 (0beea71dfb) korrigiert. Vorher: Der Visualisierer zeigt nur ein Balkenspektrum 32 Hz–16 kHz mit Spitzenmarken, nicht gespiegelt, ohne RMS-Balken und rote Peak-Linie (src/composables/useVisualizer.js:11-24, 116-184; src/App.vue:25-31)."
+    },
+    {
+      "id": "interaktiver-audioequalizer.faq.3-question.de",
+      "verdict": "ok",
+      "source_hash": "832dff2757e9",
+      "reason": "Stimmt mit dem Code überein; Werkzeug-FAQ in PR #55 (0beea71dfb) korrigiert. Vorher: Die Titel stehen in der „Wiedergabeliste“ (rechts bzw. unter dem Equalizer), nicht in einer Seitenleiste (src/components/AudioPlaylist.vue:1-44, src/App.vue:23-37). Nach dem letzten Titel beginnt die Liste von vorn (src/stores/audio.js:70-80)."
+    },
+    {
+      "id": "interaktiver-audioequalizer.faq.3-question.en",
+      "verdict": "ok",
+      "source_hash": "f9361075828d",
+      "reason": "Stimmt mit dem Code überein; Werkzeug-FAQ in PR #55 (0beea71dfb) korrigiert. Vorher: Die Titel stehen in der „Wiedergabeliste“ (rechts bzw. unter dem Equalizer), nicht in einer Seitenleiste (src/components/AudioPlaylist.vue:1-44, src/App.vue:23-37). Nach dem letzten Titel beginnt die Liste von vorn (src/stores/audio.js:70-80)."
+    },
+    {
+      "id": "interaktiver-audioequalizer.faq.4-question.de",
+      "verdict": "ok",
+      "reason": "Stimmt: Layout passt sich an (src/assets/kodini-workspace-stage4.css:36-44, 113-118), alle Funktionen bleiben.",
+      "source_hash": "aec50d7363ae"
+    },
+    {
+      "id": "interaktiver-audioequalizer.faq.4-question.en",
+      "verdict": "ok",
+      "reason": "Stimmt: Layout passt sich an (src/assets/kodini-workspace-stage4.css:36-44, 113-118), alle Funktionen bleiben.",
+      "source_hash": "74963eb85ec4"
+    },
+    {
+      "id": "interaktiver-audioequalizer.faq.5-question.de",
+      "verdict": "ok",
+      "reason": "Stimmt: Wiedergabe per Objekt-URL im Browser, kein Netzwerkaufruf im Code (src/components/AudioPlayer.vue:303-333); im Browser gespeichert werden nur eigene Presets, Modus und Sprache.",
+      "source_hash": "9b2991588e3d"
+    },
+    {
+      "id": "interaktiver-audioequalizer.faq.5-question.en",
+      "verdict": "ok",
+      "reason": "Stimmt: Wiedergabe per Objekt-URL im Browser, kein Netzwerkaufruf im Code (src/components/AudioPlayer.vue:303-333); im Browser gespeichert werden nur eigene Presets, Modus und Sprache.",
+      "source_hash": "ab843c0da1da"
     }
   ]
 }

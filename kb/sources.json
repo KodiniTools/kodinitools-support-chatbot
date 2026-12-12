@@ -460,12 +460,21 @@
         "audioequalizer",
         "15-band equalizer",
         "15 band",
-        "interactive equalizer"
+        "interactive equalizer",
+        "interactive audio equalizer",
+        "15-band-equalizer",
+        "15 band equalizer"
       ],
       "allowed_files": [
         "src/stores/i18n.js",
         "src/composables/useAudioEqualizer.js",
-        "src/stores/presets.js"
+        "src/stores/presets.js",
+        "src/components/AudioPlayer.vue",
+        "src/components/AudioEqualizer.vue",
+        "src/components/AudioPlaylist.vue",
+        "src/composables/useVisualizer.js",
+        "src/stores/audio.js",
+        "src/App.vue"
       ],
       "facts": []
     },

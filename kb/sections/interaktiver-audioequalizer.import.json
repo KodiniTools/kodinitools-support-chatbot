@@ -14,18 +14,18 @@
         "unterstützt"
       ],
       "public_url": "https://kodinitools.com/audioequalizer/",
-      "content": "Der Audio-Equalizer unterstützt alle gängigen Audioformate, die von modernen Webbrowsern unterstützt werden, einschließlich MP3, WAV, FLAC, OGG, M4A und AAC. Die Anwendung nutzt die HTML5-Audio-API für optimale Kompatibilität.",
+      "content": "Der Audio-Equalizer spielt alle Audioformate ab, die Ihr Browser selbst abspielen kann. MP3, WAV und AAC/M4A funktionieren in aktuellen Browsern in der Regel; ob FLAC, OGG oder Opus gehen, hängt vom Browser und Gerät ab. Spielt eine Datei nicht ab, wandeln Sie sie zum Beispiel mit dem Audiokonverter in MP3 um.",
       "facts": [],
       "provenance": [
         {
           "repo": "Interaktiver-Audioequalizer",
-          "commit": "51b33f1096",
+          "commit": "0beea71dfb",
           "path": "src/components/FAQSection.vue"
         }
       ],
       "approved": {
-        "hash": "bbad788cf26ca70f1a5766d1c8344183ee45798597c4d2292a8a489754d6866b",
-        "date": "2026-11-28",
+        "hash": "691730683251a0ee9725d0f9f0e5b4a72d47d83fca1c0d269834db030def2214",
+        "date": "2026-12-12",
         "by": "kodini"
       }
     },
@@ -42,18 +42,18 @@
         "equalizer"
       ],
       "public_url": "https://kodinitools.com/audioequalizer/",
-      "content": "Der Equalizer arbeitet mit 15 präzisen Frequenzbändern von 25 Hz bis 16,7 kHz. Jeder Regler kann um ±40 dB angepasst werden. Die Einstellungen werden in Echtzeit auf das Audio angewendet, ohne Latenz oder Qualitätsverlust.",
+      "content": "Der Equalizer arbeitet mit 15 Frequenzbändern von 32 Hz bis 16 kHz (32, 64, 125, 250 und 500 Hz sowie 1, 2, 3, 4, 6, 8, 10, 12, 14 und 16 kHz). Jeder Regler kann um ±40 dB in Schritten von 1 dB angepasst werden. Die Einstellungen wirken in Echtzeit ohne spürbare Verzögerung. Starke Anhebungen können übersteuern; halten Sie sie eher moderat.",
       "facts": [],
       "provenance": [
         {
           "repo": "Interaktiver-Audioequalizer",
-          "commit": "51b33f1096",
+          "commit": "0beea71dfb",
           "path": "src/components/FAQSection.vue"
         }
       ],
       "approved": {
-        "hash": "191a2653eb4c1b7370e84a706e7d6acf61524bb43c4efccdf97155b409ad6cdf",
-        "date": "2026-11-28",
+        "hash": "371ef1ea826a24334accb8298b7cbc068da2c191f6b56242eca6d0286ffab33c",
+        "date": "2026-12-12",
         "by": "kodini"
       }
     },
@@ -70,18 +70,18 @@
         "visualisierer"
       ],
       "public_url": "https://kodinitools.com/audioequalizer/",
-      "content": "Der Visualisierer zeigt Frequenzspektrum-Balken in Echtzeit an, gespiegelt für einen symmetrischen Effekt. Zusätzlich werden RMS-Pegel (grün-blauer Balken) und Peak-Werte (rote Linie) angezeigt, um die Audiodynamik zu visualisieren.",
+      "content": "Der Visualisierer zeigt das Frequenzspektrum der laufenden Musik in Echtzeit als Balken von 32 Hz bis 16 kHz. Kleine Striche über den Balken markieren die jüngsten Spitzen. Angezeigt wird der Klang nach dem Equalizer, die Lautstärke der Player-Leiste beeinflusst die Anzeige nicht.",
       "facts": [],
       "provenance": [
         {
           "repo": "Interaktiver-Audioequalizer",
-          "commit": "51b33f1096",
+          "commit": "0beea71dfb",
           "path": "src/components/FAQSection.vue"
         }
       ],
       "approved": {
-        "hash": "2760ae03acbdb36faf0267c90813014a7592449ebed9a11d6d475b40f81d7673",
-        "date": "2026-11-28",
+        "hash": "6f68c60086ac6c7c247e28a94165315678b1f74cd2e79d34116793c657778c61",
+        "date": "2026-12-12",
         "by": "kodini"
       }
     },
@@ -99,18 +99,18 @@
         "laden"
       ],
       "public_url": "https://kodinitools.com/audioequalizer/",
-      "content": "Ja, Sie können mehrere Audiodateien gleichzeitig auswählen. Diese werden automatisch zur Wiedergabeliste hinzugefügt und können in der Seitenleiste verwaltet werden. Die Wiedergabe erfolgt nacheinander oder im Zufallsmodus.",
+      "content": "Ja, Sie können mehrere Audiodateien gleichzeitig auswählen. Sie werden zur Wiedergabeliste hinzugefügt und dort verwaltet. Die Wiedergabe erfolgt nacheinander oder im Zufallsmodus.",
       "facts": [],
       "provenance": [
         {
           "repo": "Interaktiver-Audioequalizer",
-          "commit": "51b33f1096",
+          "commit": "0beea71dfb",
           "path": "src/components/FAQSection.vue"
         }
       ],
       "approved": {
-        "hash": "0009f4525dbe836b460239c2f6131d0e2b595528c445412ec96f79db1a500cd9",
-        "date": "2026-11-28",
+        "hash": "962bc38d7eebd31395e523ce6c01ee95ab2df51ce01a454a97f0b57a8c98bb82",
+        "date": "2026-12-12",
         "by": "kodini"
       }
     },
@@ -133,7 +133,7 @@
       "provenance": [
         {
           "repo": "Interaktiver-Audioequalizer",
-          "commit": "51b33f1096",
+          "commit": "0beea71dfb",
           "path": "src/components/FAQSection.vue"
         }
       ],
@@ -163,7 +163,7 @@
       "provenance": [
         {
           "repo": "Interaktiver-Audioequalizer",
-          "commit": "51b33f1096",
+          "commit": "0beea71dfb",
           "path": "src/components/FAQSection.vue"
         }
       ],
@@ -186,18 +186,18 @@
         "supported"
       ],
       "public_url": "https://kodinitools.com/audioequalizer/?lang=en",
-      "content": "The Audio Equalizer supports all common audio formats supported by modern web browsers, including MP3, WAV, FLAC, OGG, M4A, and AAC. The application uses the HTML5 Audio API for optimal compatibility.",
+      "content": "The Audio Equalizer plays every audio format your browser can play itself. MP3, WAV and AAC/M4A usually work in current browsers; whether FLAC, OGG or Opus work depends on the browser and device. If a file does not play, convert it to MP3, for example with the Audio Converter.",
       "facts": [],
       "provenance": [
         {
           "repo": "Interaktiver-Audioequalizer",
-          "commit": "51b33f1096",
+          "commit": "0beea71dfb",
           "path": "src/components/FAQSection.vue"
         }
       ],
       "approved": {
-        "hash": "439d3417058982ea07132d93f65d95680659aab13fc3c0ad5d826f4232898207",
-        "date": "2026-11-28",
+        "hash": "5fbbcf0910d0cbcfec378b5a896f8589644b402ad9e010ddac9bc650edc027fd",
+        "date": "2026-12-12",
         "by": "kodini"
       }
     },
@@ -214,18 +214,18 @@
         "work"
       ],
       "public_url": "https://kodinitools.com/audioequalizer/?lang=en",
-      "content": "The equalizer works with 15 precise frequency bands from 25 Hz to 16.7 kHz. Each control can be adjusted by ±40 dB. Settings are applied to audio in real-time without latency or quality loss.",
+      "content": "The equalizer works with 15 frequency bands from 32 Hz to 16 kHz (32, 64, 125, 250 and 500 Hz and 1, 2, 3, 4, 6, 8, 10, 12, 14 and 16 kHz). Each slider can be adjusted by ±40 dB in 1 dB steps. Settings apply in real time without noticeable delay. Strong boosts can overload the sound; keep them moderate.",
       "facts": [],
       "provenance": [
         {
           "repo": "Interaktiver-Audioequalizer",
-          "commit": "51b33f1096",
+          "commit": "0beea71dfb",
           "path": "src/components/FAQSection.vue"
         }
       ],
       "approved": {
-        "hash": "448e47bb7c7ffe5677d3e8f1cec8f72503df28e907ceb905f6c108b992ee69be",
-        "date": "2026-11-28",
+        "hash": "92e62063141a214490df48d37705a6691cf5100c0144efa44baa7ac6ebca0cc0",
+        "date": "2026-12-12",
         "by": "kodini"
       }
     },
@@ -242,18 +242,18 @@
         "display"
       ],
       "public_url": "https://kodinitools.com/audioequalizer/?lang=en",
-      "content": "The visualizer displays frequency spectrum bars in real-time, mirrored for a symmetrical effect. Additionally, RMS levels (green-blue bar) and peak values (red line) are shown to visualize audio dynamics.",
+      "content": "The visualizer shows the frequency spectrum of the playing music in real time as bars from 32 Hz to 16 kHz. Small marks above the bars show the most recent peaks. It shows the sound after the equalizer; the player bar volume does not affect the display.",
       "facts": [],
       "provenance": [
         {
           "repo": "Interaktiver-Audioequalizer",
-          "commit": "51b33f1096",
+          "commit": "0beea71dfb",
           "path": "src/components/FAQSection.vue"
         }
       ],
       "approved": {
-        "hash": "7a8135c2e0c1a647f746574e7931c102e2055d5977b98b8315a53e2ba5a71db9",
-        "date": "2026-11-28",
+        "hash": "23fc030329f64c86b0e96e16dabfc2957f221d72db7cd0d4e6e2130d82e993ba",
+        "date": "2026-12-12",
         "by": "kodini"
       }
     },
@@ -271,18 +271,18 @@
         "simultaneously"
       ],
       "public_url": "https://kodinitools.com/audioequalizer/?lang=en",
-      "content": "Yes, you can select multiple audio files at once. They are automatically added to the playlist and can be managed in the sidebar. Playback occurs sequentially or in shuffle mode.",
+      "content": "Yes, you can select multiple audio files at once. They are added to the playlist and managed there. Playback occurs sequentially or in shuffle mode.",
       "facts": [],
       "provenance": [
         {
           "repo": "Interaktiver-Audioequalizer",
-          "commit": "51b33f1096",
+          "commit": "0beea71dfb",
           "path": "src/components/FAQSection.vue"
         }
       ],
       "approved": {
-        "hash": "2b9090b3438878b82b4b53737d6557c54303b914314cdd9f8220a77f05c2a595",
-        "date": "2026-11-28",
+        "hash": "83f60901cdae65abbde3d6ca48d888ba001d58b8132b1bad2e4fef7599c2317d",
+        "date": "2026-12-12",
         "by": "kodini"
       }
     },
@@ -305,7 +305,7 @@
       "provenance": [
         {
           "repo": "Interaktiver-Audioequalizer",
-          "commit": "51b33f1096",
+          "commit": "0beea71dfb",
           "path": "src/components/FAQSection.vue"
         }
       ],
@@ -334,7 +334,7 @@
       "provenance": [
         {
           "repo": "Interaktiver-Audioequalizer",
-          "commit": "51b33f1096",
+          "commit": "0beea71dfb",
           "path": "src/components/FAQSection.vue"
         }
       ],
