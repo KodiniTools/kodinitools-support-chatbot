@@ -1004,59 +1004,51 @@
     },
     {
       "id": "interaktiver-audioequalizer.faq.0-question.de",
-      "verdict": "korrigiert",
-      "reason": "Der Equalizer prüft das Format nicht selbst, sondern nutzt die Wiedergabe des Browsers (src/components/AudioPlayer.vue:94-102, 303-383); ob FLAC, OGG oder AAC gehen, hängt vom Browser ab. „Alle … einschließlich“ ist zu stark.",
-      "source_hash": "49aca270be6f",
-      "content": "Der Audio-Equalizer spielt alle Audioformate ab, die Ihr Browser selbst abspielen kann. MP3, WAV und AAC/M4A funktionieren in aktuellen Browsern in der Regel; ob FLAC, OGG oder Opus gehen, hängt vom Browser und Gerät ab. Spielt eine Datei nicht ab, wandeln Sie sie zum Beispiel mit dem Audiokonverter in MP3 um."
+      "verdict": "ok",
+      "source_hash": "b3fff73ee89a",
+      "reason": "Stimmt mit dem Code überein; Werkzeug-FAQ in PR #55 (0beea71dfb) korrigiert. Vorher: Der Equalizer prüft das Format nicht selbst, sondern nutzt die Wiedergabe des Browsers (src/components/AudioPlayer.vue:94-102, 303-383); ob FLAC, OGG oder AAC gehen, hängt vom Browser ab. „Alle … einschließlich“ ist zu stark."
     },
     {
       "id": "interaktiver-audioequalizer.faq.0-question.en",
-      "verdict": "korrigiert",
-      "reason": "Der Equalizer prüft das Format nicht selbst, sondern nutzt die Wiedergabe des Browsers (src/components/AudioPlayer.vue:94-102, 303-383); ob FLAC, OGG oder AAC gehen, hängt vom Browser ab. „Alle … einschließlich“ ist zu stark.",
-      "source_hash": "412a3b01a07d",
-      "content": "The Audio Equalizer plays every audio format your browser can play itself. MP3, WAV and AAC/M4A usually work in current browsers; whether FLAC, OGG or Opus work depends on the browser and device. If a file does not play, convert it to MP3, for example with the Audio Converter."
+      "verdict": "ok",
+      "source_hash": "f2169c81f6dc",
+      "reason": "Stimmt mit dem Code überein; Werkzeug-FAQ in PR #55 (0beea71dfb) korrigiert. Vorher: Der Equalizer prüft das Format nicht selbst, sondern nutzt die Wiedergabe des Browsers (src/components/AudioPlayer.vue:94-102, 303-383); ob FLAC, OGG oder AAC gehen, hängt vom Browser ab. „Alle … einschließlich“ ist zu stark."
     },
     {
       "id": "interaktiver-audioequalizer.faq.1-question.de",
-      "verdict": "korrigiert",
-      "reason": "Bänder sind 32 Hz bis 16 kHz (src/composables/useAudioEqualizer.js:15-31), nicht 25 Hz bis 16,7 kHz. Ohne Begrenzer können starke Anhebungen übersteuern (Zeilen 149-173, 321-339); „ohne Qualitätsverlust“ ist zu stark.",
-      "source_hash": "549072a4f7a1",
-      "content": "Der Equalizer arbeitet mit 15 Frequenzbändern von 32 Hz bis 16 kHz (32, 64, 125, 250 und 500 Hz sowie 1, 2, 3, 4, 6, 8, 10, 12, 14 und 16 kHz). Jeder Regler kann um ±40 dB in Schritten von 1 dB angepasst werden. Die Einstellungen wirken in Echtzeit ohne spürbare Verzögerung. Starke Anhebungen können übersteuern; halten Sie sie eher moderat."
+      "verdict": "ok",
+      "source_hash": "e20bf4b7cd38",
+      "reason": "Stimmt mit dem Code überein; Werkzeug-FAQ in PR #55 (0beea71dfb) korrigiert. Vorher: Bänder sind 32 Hz bis 16 kHz (src/composables/useAudioEqualizer.js:15-31), nicht 25 Hz bis 16,7 kHz. Ohne Begrenzer können starke Anhebungen übersteuern (Zeilen 149-173, 321-339); „ohne Qualitätsverlust“ ist zu stark."
     },
     {
       "id": "interaktiver-audioequalizer.faq.1-question.en",
-      "verdict": "korrigiert",
-      "reason": "Bänder sind 32 Hz bis 16 kHz (src/composables/useAudioEqualizer.js:15-31), nicht 25 Hz bis 16,7 kHz. Ohne Begrenzer können starke Anhebungen übersteuern (Zeilen 149-173, 321-339); „ohne Qualitätsverlust“ ist zu stark.",
-      "source_hash": "991c44fdf0d9",
-      "content": "The equalizer works with 15 frequency bands from 32 Hz to 16 kHz (32, 64, 125, 250 and 500 Hz and 1, 2, 3, 4, 6, 8, 10, 12, 14 and 16 kHz). Each slider can be adjusted by ±40 dB in 1 dB steps. Settings apply in real time without noticeable delay. Strong boosts can overload the sound; keep them moderate."
+      "verdict": "ok",
+      "source_hash": "38f1b82a31be",
+      "reason": "Stimmt mit dem Code überein; Werkzeug-FAQ in PR #55 (0beea71dfb) korrigiert. Vorher: Bänder sind 32 Hz bis 16 kHz (src/composables/useAudioEqualizer.js:15-31), nicht 25 Hz bis 16,7 kHz. Ohne Begrenzer können starke Anhebungen übersteuern (Zeilen 149-173, 321-339); „ohne Qualitätsverlust“ ist zu stark."
     },
     {
       "id": "interaktiver-audioequalizer.faq.2-question.de",
-      "verdict": "korrigiert",
-      "reason": "Der Visualisierer zeigt nur ein Balkenspektrum 32 Hz–16 kHz mit Spitzenmarken, nicht gespiegelt, ohne RMS-Balken und rote Peak-Linie (src/composables/useVisualizer.js:11-24, 116-184; src/App.vue:25-31).",
-      "source_hash": "0cbef987adc1",
-      "content": "Der Visualisierer zeigt das Frequenzspektrum der laufenden Musik in Echtzeit als Balken von 32 Hz bis 16 kHz. Kleine Striche über den Balken markieren die jüngsten Spitzen. Angezeigt wird der Klang nach dem Equalizer, die Lautstärke der Player-Leiste beeinflusst die Anzeige nicht."
+      "verdict": "ok",
+      "source_hash": "ab984a4ee69f",
+      "reason": "Stimmt mit dem Code überein; Werkzeug-FAQ in PR #55 (0beea71dfb) korrigiert. Vorher: Der Visualisierer zeigt nur ein Balkenspektrum 32 Hz–16 kHz mit Spitzenmarken, nicht gespiegelt, ohne RMS-Balken und rote Peak-Linie (src/composables/useVisualizer.js:11-24, 116-184; src/App.vue:25-31)."
     },
     {
       "id": "interaktiver-audioequalizer.faq.2-question.en",
-      "verdict": "korrigiert",
-      "reason": "Der Visualisierer zeigt nur ein Balkenspektrum 32 Hz–16 kHz mit Spitzenmarken, nicht gespiegelt, ohne RMS-Balken und rote Peak-Linie (src/composables/useVisualizer.js:11-24, 116-184; src/App.vue:25-31).",
-      "source_hash": "cff2ad2b70a2",
-      "content": "The visualizer shows the frequency spectrum of the playing music in real time as bars from 32 Hz to 16 kHz. Small marks above the bars show the most recent peaks. It shows the sound after the equalizer; the player bar volume does not affect the display."
+      "verdict": "ok",
+      "source_hash": "8be01d6bd01a",
+      "reason": "Stimmt mit dem Code überein; Werkzeug-FAQ in PR #55 (0beea71dfb) korrigiert. Vorher: Der Visualisierer zeigt nur ein Balkenspektrum 32 Hz–16 kHz mit Spitzenmarken, nicht gespiegelt, ohne RMS-Balken und rote Peak-Linie (src/composables/useVisualizer.js:11-24, 116-184; src/App.vue:25-31)."
     },
     {
       "id": "interaktiver-audioequalizer.faq.3-question.de",
-      "verdict": "korrigiert",
-      "reason": "Die Titel stehen in der „Wiedergabeliste“ (rechts bzw. unter dem Equalizer), nicht in einer Seitenleiste (src/components/AudioPlaylist.vue:1-44, src/App.vue:23-37). Nach dem letzten Titel beginnt die Liste von vorn (src/stores/audio.js:70-80).",
-      "source_hash": "64ffb9577115",
-      "content": "Ja, Sie können mehrere Audiodateien gleichzeitig auswählen. Sie werden zur Wiedergabeliste hinzugefügt und dort verwaltet. Die Wiedergabe erfolgt nacheinander oder im Zufallsmodus."
+      "verdict": "ok",
+      "source_hash": "832dff2757e9",
+      "reason": "Stimmt mit dem Code überein; Werkzeug-FAQ in PR #55 (0beea71dfb) korrigiert. Vorher: Die Titel stehen in der „Wiedergabeliste“ (rechts bzw. unter dem Equalizer), nicht in einer Seitenleiste (src/components/AudioPlaylist.vue:1-44, src/App.vue:23-37). Nach dem letzten Titel beginnt die Liste von vorn (src/stores/audio.js:70-80)."
     },
     {
       "id": "interaktiver-audioequalizer.faq.3-question.en",
-      "verdict": "korrigiert",
-      "reason": "Die Titel stehen in der „Wiedergabeliste“ (rechts bzw. unter dem Equalizer), nicht in einer Seitenleiste (src/components/AudioPlaylist.vue:1-44, src/App.vue:23-37). Nach dem letzten Titel beginnt die Liste von vorn (src/stores/audio.js:70-80).",
-      "source_hash": "7501eead5cd2",
-      "content": "Yes, you can select multiple audio files at once. They are added to the playlist and managed there. Playback occurs sequentially or in shuffle mode."
+      "verdict": "ok",
+      "source_hash": "f9361075828d",
+      "reason": "Stimmt mit dem Code überein; Werkzeug-FAQ in PR #55 (0beea71dfb) korrigiert. Vorher: Die Titel stehen in der „Wiedergabeliste“ (rechts bzw. unter dem Equalizer), nicht in einer Seitenleiste (src/components/AudioPlaylist.vue:1-44, src/App.vue:23-37). Nach dem letzten Titel beginnt die Liste von vorn (src/stores/audio.js:70-80)."
     },
     {
       "id": "interaktiver-audioequalizer.faq.4-question.de",
