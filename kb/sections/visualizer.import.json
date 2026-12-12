@@ -22,7 +22,7 @@
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "252ea346bf",
+          "commit": "32c2445a80",
           "path": "src/content/blog/de/musik-video-tiktok.html"
         }
       ],
@@ -55,7 +55,7 @@
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "252ea346bf",
+          "commit": "32c2445a80",
           "path": "src/content/blog/de/musik-video-tiktok.html"
         }
       ],
@@ -70,7 +70,7 @@
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "anleitung",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Musik-Video für TikTok erstellen: Kostenlos & ohne App: Schritt-für-Schritt: TikTok Musik-Video mit dem Audio Visualizer",
       "keywords": [
         "schritt",
@@ -83,20 +83,15 @@
         "kostenlos"
       ],
       "public_url": "https://kodinitools.com/blog/musik-video-tiktok/",
-      "content": "1. Öffnen Sie den Audio-Visualizer, ohne Download und ohne Konto.\n2. Laden Sie Ihre Audiodatei. Die Visualisierung läuft in Ihrem Browser.\n3. Wählen Sie einen Visualizer-Stil, zum Beispiel Balken, Wellenform oder Kreis.\n4. Stellen Sie das Format 9:16 (1080×1920 px) für TikTok und Instagram Reels ein.\n5. Passen Sie Farben, Hintergrund und Animation an.\n6. Nehmen Sie das Video auf. Die Aufnahme entsteht im Browser als WebM und lässt sich direkt herunterladen. Für eine MP4-Datei klicken Sie auf „Zu MP4 konvertieren“: Dafür wird die Aufnahme an den KodiniTools-Server übertragen, umgewandelt und nach 1 Stunde automatisch gelöscht.",
+      "content": "1. Öffnen Sie den Audio-Visualizer, ohne Download und ohne Konto.\n2. Laden Sie Ihre Audiodatei. Die Visualisierung läuft in Ihrem Browser.\n3. Wählen Sie einen Visualizer-Stil, zum Beispiel Balken, Wellenform oder Kreis.\n4. Stellen Sie das Format 9:16 (1080×1920 px) für TikTok und Instagram Reels ein.\n5. Passen Sie Farben, Hintergrund und Animation an.\n6. Nehmen Sie das Video im Fenster „Aufnahme & Export“ auf („Vorbereiten“, „Start“, „Stop“). Die Aufnahme entsteht im Browser als WebM und lässt sich mit „WebM Download“ speichern. Eine MP4 erstellt der KodiniTools-Server: voreingestellt automatisch nach „Stop“, sonst mit „Zu MP4 konvertieren“; die Datei wird nach dem Download, spätestens nach 1 Stunde gelöscht. Ohne Upload erstellt „Offline exportieren“ die MP4 im Browser.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "252ea346bf",
+          "commit": "32c2445a80",
           "path": "src/content/blog/de/musik-video-tiktok.html"
         }
-      ],
-      "approved": {
-        "hash": "4a851435b1acaed95da27ea6f0fccaf9e4caed3ce2ce02f2841fb55a0730d53e",
-        "date": "2026-11-29",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "visualizer.anleitung.blog-musik-video-tiktok-4.de",
@@ -121,7 +116,7 @@
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "252ea346bf",
+          "commit": "32c2445a80",
           "path": "src/content/blog/de/musik-video-tiktok.html"
         }
       ],
@@ -154,7 +149,7 @@
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "252ea346bf",
+          "commit": "32c2445a80",
           "path": "src/content/blog/de/musik-video-tiktok.html"
         }
       ],
@@ -187,7 +182,7 @@
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "252ea346bf",
+          "commit": "32c2445a80",
           "path": "src/content/blog/de/musik-video-tiktok.html"
         }
       ],
@@ -196,6 +191,200 @@
         "date": "2026-11-29",
         "by": "kodini"
       }
+    },
+    {
+      "id": "visualizer.anleitung.blog-visualizer-beat-drop-marker-1.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Audio Visualizer: So funktionieren Beat-Drop Marker",
+      "keywords": [
+        "audio",
+        "visualizer",
+        "funktionieren",
+        "beat",
+        "drop",
+        "marker"
+      ],
+      "public_url": "https://kodinitools.com/blog/visualizer-beat-drop-marker/",
+      "content": "Ein Beat-Drop Marker ist ein Zeitpunkt im Song, an dem der Visualizer Ihr Video automatisch umbaut. Sie setzen den Marker auf den Drop, legen fest, was dort passieren soll, und während der Wiedergabe und in der Aufnahme schaltet das Tool genau an dieser Stelle um. Kein Schnittprogramm, kein Nachbearbeiten von Hand.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "32c2445a80",
+          "path": "src/content/blog/de/visualizer-beat-drop-marker.html"
+        }
+      ]
+    },
+    {
+      "id": "visualizer.anleitung.blog-visualizer-beat-drop-marker-2.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Audio Visualizer: So funktionieren Beat-Drop Marker: Einen Marker in zwei Sekunden setzen",
+      "keywords": [
+        "marker",
+        "zwei",
+        "sekunden",
+        "setzen",
+        "audio",
+        "visualizer",
+        "funktionieren",
+        "beat"
+      ],
+      "public_url": "https://kodinitools.com/blog/visualizer-beat-drop-marker/",
+      "content": "Spielen Sie den Song ab und drücken Sie beim Drop die Taste M . Der Player hält die aktuelle Position fest und öffnet das Formular „Neuer Marker“. Alternativ öffnen Sie in der Player-Leiste das Fenster Beat-Marker und fügen den Marker dort hinzu.\nJeder Marker bekommt automatisch einen Namen wie „Drop 1“, „Drop 2“ und so weiter. Sie können ihn umbenennen, etwa in „Refrain“ oder „Bass Drop“. Im Fortschrittsbalken erscheint der Marker als Punkt. Ein Klick darauf springt direkt an diese Stelle.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "32c2445a80",
+          "path": "src/content/blog/de/visualizer-beat-drop-marker.html"
+        }
+      ]
+    },
+    {
+      "id": "visualizer.anleitung.blog-visualizer-beat-drop-marker-3.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Audio Visualizer: So funktionieren Beat-Drop Marker: Den Zeitpunkt auf die Hundertstelsekunde treffen",
+      "keywords": [
+        "zeitpunkt",
+        "hundertstelsekunde",
+        "treffen",
+        "audio",
+        "visualizer",
+        "funktionieren",
+        "beat",
+        "drop"
+      ],
+      "public_url": "https://kodinitools.com/blog/visualizer-beat-drop-marker/",
+      "content": "Beim Tippen auf M liegen Sie selten exakt auf dem Schlag. Deshalb lässt sich die Zeit nachträglich korrigieren. Sie geben sie als 1:30.25 oder einfach in Sekunden ein, oder Sie schieben sie mit den Pfeilknöpfen in drei Schrittweiten:\n- langsam: 0,01 s, für den exakten Schlag\n- mittel: 0,1 s\n- schnell: 1 s, um grob zu springen\nDas Tool prüft dabei, ob an derselben Stelle schon ein Marker liegt, und weist Sie darauf hin. Stehen Sie mit dem Abspielkopf auf einem vorhandenen Marker und drücken M, öffnet sich dieser Marker zum Bearbeiten, statt dass ein doppelter entsteht.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "32c2445a80",
+          "path": "src/content/blog/de/visualizer-beat-drop-marker.html"
+        }
+      ]
+    },
+    {
+      "id": "visualizer.anleitung.blog-visualizer-beat-drop-marker-4.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Audio Visualizer: So funktionieren Beat-Drop Marker: Was ein Marker im Video umschalten kann",
+      "keywords": [
+        "marker",
+        "video",
+        "umschalten",
+        "audio",
+        "visualizer",
+        "funktionieren",
+        "beat",
+        "drop"
+      ],
+      "public_url": "https://kodinitools.com/blog/visualizer-beat-drop-marker/",
+      "content": "Ein Marker kann einiges auf einmal auslösen. Sie wählen pro Marker nur das aus, was sich ändern soll. Der Rest bleibt, wie er ist.\nVisualizer, Farbe und Sichtbarkeit\nWechseln Sie beim Drop auf einen anderen Visualizer oder eine andere Farbe. Der Schalter „Visualizer anzeigen“ legt fest, ob der Visualizer ab diesem Marker sichtbar ist oder nur der Hintergrund bleibt. So bauen Sie ein ruhiges Intro ohne Effekt und lassen den Visualizer erst mit dem Drop einsetzen.\nHintergrund, Hintergrund-Bild und Hintergrund-Video\nDer Marker kann den Hintergrund auf ein eigenes Preset oder eine Vorlage umstellen, ein Bild aus Ihrer Galerie zum Hintergrund machen oder ein hochgeladenes Video als Hintergrund starten. Das Video beginnt am Marker von vorn, wahlweise in Schleife oder einmal. Läuft es nur einmal, kehrt danach der vorherige Hintergrund zurück.\nTexte, Formen, Bilder und Videos auf dem Canvas\nEin Songtitel, ein Logo, ein Pfeil oder ein kurzer Clip: Alles, was Sie auf dem Canvas angelegt haben, kann ein Marker einblenden. Das Element erscheint zum Marker-Zeitpunkt, und seine Animation startet dort von vorn. Im Formular zeigt das Feld Dauer , wie lange die Elemente des Markers sichtbar bleiben, und ob eines davon dauerhaft stehen bleibt, bis ein anderer Marker es ablöst.\nEin zweiter Track mit automatischem Ducking\nEin Marker kann einen Track aus Ihrer Playlist zusätzlich zum laufenden Song starten, mit eigener Lautstärke und Startposition im Track. Mit „Musik absenken (Ducking)“ wird der Song leiser, solange der zweite Track läuft, und danach wieder angehoben. Das passt für einen Sprach-Einspieler im Tutorial oder einen Soundeffekt auf dem Drop. Der Track ist in der Aufnahme zu hören und steuert den Visualizer mit.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "32c2445a80",
+          "path": "src/content/blog/de/visualizer-beat-drop-marker.html"
+        }
+      ]
+    },
+    {
+      "id": "visualizer.anleitung.blog-visualizer-beat-drop-marker-5.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Audio Visualizer: So funktionieren Beat-Drop Marker: Weiche Übergänge statt harter Schnitte",
+      "keywords": [
+        "weiche",
+        "übergänge",
+        "statt",
+        "harter",
+        "schnitte",
+        "audio",
+        "visualizer",
+        "funktionieren"
+      ],
+      "public_url": "https://kodinitools.com/blog/visualizer-beat-drop-marker/",
+      "content": "Standardmäßig schaltet ein Marker sofort um. Das passt zu einem harten Drop. Für ruhigere Songs schalten Sie im Marker-Fenster den Crossfade ein: Das Tool friert das letzte Bild der alten Szene ein und blendet es über die neue Szene aus, wählbar zwischen 1 und 5 Sekunden in halben Schritten. Der Crossfade gilt für die Vorschau und für die Aufnahme.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "32c2445a80",
+          "path": "src/content/blog/de/visualizer-beat-drop-marker.html"
+        }
+      ]
+    },
+    {
+      "id": "visualizer.anleitung.blog-visualizer-beat-drop-marker-6.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Audio Visualizer: So funktionieren Beat-Drop Marker: Ein Beispiel: 30-Sekunden-Clip für Reels oder Shorts",
+      "keywords": [
+        "beispiel",
+        "sekunden",
+        "clip",
+        "reels",
+        "shorts",
+        "audio",
+        "visualizer",
+        "funktionieren"
+      ],
+      "public_url": "https://kodinitools.com/blog/visualizer-beat-drop-marker/",
+      "content": "Angenommen, Ihr Song hat den Drop bei 0:14.50 und einen zweiten Höhepunkt bei 0:24.00. So könnte der Ablauf aussehen:\n- Marker „Intro“ bei 0:00.00: Visualizer ausgeblendet, Hintergrund-Bild mit Ihrem Cover, Songtitel als Text.\n- Marker „Drop“ bei 0:14.50: Visualizer an, neue Farbe, Hintergrund-Video in Schleife.\n- Marker „Outro“ bei 0:24.00: anderer Visualizer, Logo als Bild auf dem Canvas, Crossfade 2 Sekunden.\nDanach starten Sie die Aufnahme. Die Marker lösen in der Aufnahme an denselben Stellen aus wie in der Vorschau.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "32c2445a80",
+          "path": "src/content/blog/de/visualizer-beat-drop-marker.html"
+        }
+      ]
+    },
+    {
+      "id": "visualizer.anleitung.blog-visualizer-beat-drop-marker-7.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Audio Visualizer: So funktionieren Beat-Drop Marker: Marker verwalten, ohne Arbeit zu verlieren",
+      "keywords": [
+        "marker",
+        "verwalten",
+        "ohne",
+        "arbeit",
+        "verlieren",
+        "audio",
+        "visualizer",
+        "funktionieren"
+      ],
+      "public_url": "https://kodinitools.com/blog/visualizer-beat-drop-marker/",
+      "content": "- Alle Marker pausieren: Der Schalter „Marker aktiv“ schaltet alle Marker auf einmal aus, ohne sie zu löschen. Praktisch, um eine Szene ohne Wechsel zu prüfen.\n- Pause zum Bearbeiten: Marker greifen nur während der Wiedergabe. In der Pause sind alle Elemente sichtbar und frei bearbeitbar.\n- Zurückspulen: Springen Sie zurück, lösen die Marker beim nächsten Durchlauf wieder aus.\n- Rückgängig: Änderungen an Markern lassen sich wie andere Bearbeitungen rückgängig machen.\n- Speichern: Die Projekt-Datei enthält Ihre Marker zusammen mit Bildern, Videos, Audio, Texten und Formen.\nNicht verwechseln: Der Bereich „Beat-Drop Effekte“ im Visualizer ist eine eigene Funktion. Es reagiert automatisch auf den Ton, etwa auf den Bass, mit Blitz, Farbstoß, Stroboskop oder Vignette. Beat-Drop Marker dagegen setzen Sie selbst an festen Zeitpunkten. Beides lässt sich kombinieren.\nEin guter Einstieg: Laden Sie Ihren nächsten Song, setzen Sie mit M einen einzigen Marker auf den Drop und lassen Sie dort nur den Visualizer einsetzen. Wenn das sitzt, ergänzen Sie Hintergrund und Text.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "32c2445a80",
+          "path": "src/content/blog/de/visualizer-beat-drop-marker.html"
+        }
+      ]
     },
     {
       "id": "visualizer.anleitung.blog-visualizer-effekte-1.de",
@@ -220,7 +409,7 @@
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "252ea346bf",
+          "commit": "32c2445a80",
           "path": "src/content/blog/de/visualizer-effekte.html"
         }
       ],
@@ -253,7 +442,7 @@
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "252ea346bf",
+          "commit": "32c2445a80",
           "path": "src/content/blog/de/visualizer-effekte.html"
         }
       ],
@@ -286,7 +475,7 @@
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "252ea346bf",
+          "commit": "32c2445a80",
           "path": "src/content/blog/de/visualizer-effekte.html"
         }
       ],
@@ -319,7 +508,7 @@
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "252ea346bf",
+          "commit": "32c2445a80",
           "path": "src/content/blog/de/visualizer-effekte.html"
         }
       ],
@@ -352,7 +541,7 @@
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "252ea346bf",
+          "commit": "32c2445a80",
           "path": "src/content/blog/de/visualizer-effekte.html"
         }
       ],
@@ -367,7 +556,7 @@
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "anleitung",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Visualizer-Effekte: 169 Audio-Visualisierungen, Multi-Layer & Beat-Reaktionen im Browser: Beat-Reaktionen: Was die Effekte zum Tanzen bringt",
       "keywords": [
         "beat",
@@ -380,20 +569,15 @@
         "visualisierungen"
       ],
       "public_url": "https://kodinitools.com/blog/visualizer-effekte/",
-      "content": "- Reaktionsquelle: Pro Effekt oder Ebene wählen Sie, worauf er reagiert: Spektrum, Bass, Mitten, Höhen, Lautstärke oder ein Onset. Onset-Quellen springen nur bei Beats an und fallen dazwischen zurück, statt bei durchgehend lauter Musik dauerhaft auszuschlagen. Die Reaktionsstärke ist von 0 bis 100 regelbar.\n- Beat-Punch: Ein Onset-Zoom der ganzen Ebene, der auf Beats statt auf Dauerlautstärke reagiert. Mit dem Regler „Variation\" reagieren einzelne Bereiche der Ebene mit eigener Stärke und leichtem Versatz auf jeden Beat, so dass das Bild lebendiger wirkt als ein gleichmässiges Pumpen.\n- Onset-Flourishes: Beat-getriggerte Zusatzeffekte in ausgewählten Visualizern, etwa Partikel-Burst, Blüten-Pop, Grid-Punch oder Orb-Pop. Sie werden automatisch normalisiert und feuern bei leisen wie bei lauten Titeln gleichermassen.\n- Beat-Drop-Effekte: Bildfüllende Reaktionen wie Flash, Color Burst, Strobe und Vignette-Puls, jeweils mit Quelle, Intensität und Abklingzeit.\n- Post-Processing: „Bloom / Glühen\" mit Stärke, Schwelle und Radius, „Bewegungsspuren\" mit einstellbarer Länge und eine „Adaptive Qualität\", die die Bildrate stabil hält.",
+      "content": "- Reaktionsquelle: Pro Effekt oder Ebene wählen Sie, worauf er reagiert: Spektrum, Bass, Mitten, Höhen, Lautstärke oder ein Onset. Onset-Quellen springen nur bei Beats an und fallen dazwischen zurück, statt bei durchgehend lauter Musik dauerhaft auszuschlagen. Die Reaktionsstärke ist von 0 bis 100 regelbar.\n- Beat-Punch: Ein Onset-Zoom der ganzen Ebene, der auf Beats statt auf Dauerlautstärke reagiert. Mit dem Regler „Variation\" reagieren einzelne Bereiche der Ebene mit eigener Stärke und leichtem Versatz auf jeden Beat, so dass das Bild lebendiger wirkt als ein gleichmässiges Pumpen.\n- Onset-Flourishes: Beat-getriggerte Zusatzeffekte in ausgewählten Visualizern, etwa Partikel-Burst, Blüten-Pop, Grid-Punch oder Orb-Pop. Sie werden automatisch normalisiert und feuern bei leisen wie bei lauten Titeln gleichermassen.\n- Beat-Drop-Effekte: Bildfüllende Reaktionen wie Flash, Color Burst, Strobe und Vignette-Puls, jeweils mit eigener Intensität. Alle vier folgen einer gemeinsamen Quelle; der Flash hat zusätzlich „Abklingen“, der Strobe eine Frequenz.\n- Post-Processing: „Bloom / Glühen\" mit Stärke, Schwelle und Radius, „Bewegungsspuren\" mit einstellbarer Länge und eine „Adaptive Qualität\", die die Bildrate stabil hält.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "252ea346bf",
+          "commit": "32c2445a80",
           "path": "src/content/blog/de/visualizer-effekte.html"
         }
-      ],
-      "approved": {
-        "hash": "2a3dffa61ef2efb01da947dbf0efbd5d2b7199ee732f246b0f633f1f5ab432d7",
-        "date": "2026-11-29",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "visualizer.anleitung.blog-visualizer-effekte-7.de",
@@ -418,7 +602,7 @@
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "252ea346bf",
+          "commit": "32c2445a80",
           "path": "src/content/blog/de/visualizer-effekte.html"
         }
       ],
@@ -451,7 +635,7 @@
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "252ea346bf",
+          "commit": "32c2445a80",
           "path": "src/content/blog/de/visualizer-effekte.html"
         }
       ],
@@ -466,7 +650,7 @@
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "anleitung",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Visualizer-Effekte: 169 Audio-Visualisierungen, Multi-Layer & Beat-Reaktionen im Browser: Datenschutz: Privacy First",
       "keywords": [
         "datenschutz",
@@ -479,20 +663,15 @@
         "multi"
       ],
       "public_url": "https://kodinitools.com/blog/visualizer-effekte/",
-      "content": "Audio-Analyse, Effekt-Berechnung und Aufnahme laufen vollständig lokal in Ihrem Browser über Web Audio API, Canvas und WebGL. Ihre Audiodatei wird nicht hochgeladen. Nur die optionalen Server-Exporte, also die MP4-Konvertierung, der GIF-Export und der HQ-Frame-Export, senden das fertige Video beziehungsweise die gerenderten Einzelbilder an den KodiniTools-Server, wo die Dateien nach einer Stunde automatisch gelöscht werden. Wer das nicht möchte, nutzt den direkten WebM-Download und bleibt komplett im Browser.",
+      "content": "Audio-Analyse, Effekt-Berechnung und Aufnahme laufen lokal in Ihrem Browser über Web Audio API, Canvas und WebGL. Ihre Audiodatei wird für die Visualisierung nicht hochgeladen. Nur die Server-Exporte, also die MP4-Konvertierung, der GIF-Export und der HQ-Frame-Export, senden das fertige Video beziehungsweise die gerenderten Einzelbilder an den KodiniTools-Server, wo die Dateien nach der Umwandlung bzw. dem Download, spätestens nach einer Stunde gelöscht werden. Die MP4-Konvertierung ist voreingestellt eingeschaltet und läuft nach jeder Aufnahme automatisch. Wer das nicht möchte, schaltet „Auto-Konvertierung nach Aufnahme“ aus und nutzt den „WebM Download“ oder „Offline exportieren“; dann bleibt alles im Browser.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "252ea346bf",
+          "commit": "32c2445a80",
           "path": "src/content/blog/de/visualizer-effekte.html"
         }
-      ],
-      "approved": {
-        "hash": "5d31259b57623c4d3a2e889006801b42d8cd07b41e9b845fdf2d0f3ecc73ba2a",
-        "date": "2026-11-29",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "visualizer.anleitung.blog-musik-video-tiktok-1.en",
@@ -514,7 +693,7 @@
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "252ea346bf",
+          "commit": "32c2445a80",
           "path": "src/content/blog/en/music-video-tiktok-free.html"
         }
       ],
@@ -546,7 +725,7 @@
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "252ea346bf",
+          "commit": "32c2445a80",
           "path": "src/content/blog/en/music-video-tiktok-free.html"
         }
       ],
@@ -561,7 +740,7 @@
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "anleitung",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "How to Create a Music Video for TikTok Free (No App): Step-by-Step: Create a TikTok Music Video with the Audio Visualizer",
       "keywords": [
         "step",
@@ -574,20 +753,15 @@
         "free"
       ],
       "public_url": "https://kodinitools.com/en/blog/music-video-tiktok-free/",
-      "content": "1. Open the Audio Visualizer, no download and no account.\n2. Load your audio file. The visualization runs in your browser.\n3. Choose a visualizer style, for example bars, waveform or circle.\n4. Set the 9:16 format (1080×1920 px) for TikTok and Instagram Reels.\n5. Adjust colours, background and animation.\n6. Record the video. The recording is created in the browser as WebM and can be downloaded directly. For an MP4 file, use MP4 conversion: the recording is sent to the KodiniTools server, converted and deleted automatically after 1 hour.",
+      "content": "1. Open the Audio Visualizer, no download and no account.\n2. Load your audio file. The visualization runs in your browser.\n3. Choose a visualizer style, for example bars, waveform or circle.\n4. Set the 9:16 format (1080×1920 px) for TikTok and Instagram Reels.\n5. Adjust colours, background and animation.\n6. Record the video in the “Recording & export” window (“Prepare”, “Start”, “Stop”). The recording is created in the browser as WebM and can be saved with “WebM Download”. The KodiniTools server creates an MP4: by default automatically after “Stop”, otherwise with “Convert to MP4”; the file is deleted after the download, at the latest after 1 hour. Without upload, “Export offline” creates the MP4 in the browser.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "252ea346bf",
+          "commit": "32c2445a80",
           "path": "src/content/blog/en/music-video-tiktok-free.html"
         }
-      ],
-      "approved": {
-        "hash": "e20e75a3218323592b1d9b37b819f38255cdd045ff40f7b6fb8fb6bf1c9ac8d3",
-        "date": "2026-11-29",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "visualizer.anleitung.blog-musik-video-tiktok-4.en",
@@ -612,7 +786,7 @@
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "252ea346bf",
+          "commit": "32c2445a80",
           "path": "src/content/blog/en/music-video-tiktok-free.html"
         }
       ],
@@ -645,7 +819,7 @@
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "252ea346bf",
+          "commit": "32c2445a80",
           "path": "src/content/blog/en/music-video-tiktok-free.html"
         }
       ],
@@ -678,7 +852,7 @@
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "252ea346bf",
+          "commit": "32c2445a80",
           "path": "src/content/blog/en/music-video-tiktok-free.html"
         }
       ],
@@ -687,6 +861,200 @@
         "date": "2026-11-29",
         "by": "kodini"
       }
+    },
+    {
+      "id": "visualizer.anleitung.blog-visualizer-beat-drop-marker-1.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Audio Visualizer: How Beat-Drop Markers Work",
+      "keywords": [
+        "audio",
+        "visualizer",
+        "beat",
+        "drop",
+        "markers",
+        "work"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/visualizer-beat-drop-markers/",
+      "content": "A beat-drop marker is a point in your song where the visualizer rebuilds your video automatically. You place the marker on the drop, decide what should happen there, and during playback and recording the tool switches at exactly that moment. No editing software, no manual cuts afterwards.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "32c2445a80",
+          "path": "src/content/blog/en/visualizer-beat-drop-markers.html"
+        }
+      ]
+    },
+    {
+      "id": "visualizer.anleitung.blog-visualizer-beat-drop-marker-2.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Audio Visualizer: How Beat-Drop Markers Work: Set a marker in two seconds",
+      "keywords": [
+        "marker",
+        "seconds",
+        "audio",
+        "visualizer",
+        "beat",
+        "drop",
+        "markers",
+        "work"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/visualizer-beat-drop-markers/",
+      "content": "Play the song and press M on the drop. The player captures the current position and opens the “New Marker” form. You can also open the Beat markers window in the player bar and add the marker there.\nEach marker gets a name like “Drop 1”, “Drop 2” and so on. Rename it to something like “Chorus” or “Bass Drop”. The marker shows up as a dot in the progress bar. Click it to jump straight to that spot.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "32c2445a80",
+          "path": "src/content/blog/en/visualizer-beat-drop-markers.html"
+        }
+      ]
+    },
+    {
+      "id": "visualizer.anleitung.blog-visualizer-beat-drop-marker-3.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Audio Visualizer: How Beat-Drop Markers Work: Hit the beat to the hundredth of a second",
+      "keywords": [
+        "beat",
+        "hundredth",
+        "second",
+        "audio",
+        "visualizer",
+        "drop",
+        "markers",
+        "work"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/visualizer-beat-drop-markers/",
+      "content": "When you tap M, you rarely land exactly on the beat. That is why you can adjust the time afterwards. Type it as 1:30.25 or simply in seconds, or nudge it with the arrow buttons in three step sizes:\n- slow: 0.01 s, for the exact beat\n- medium: 0.1 s\n- fast: 1 s, for rough jumps\nThe tool also checks whether another marker already sits at the same spot and warns you. If the playhead is on an existing marker and you press M, that marker opens for editing instead of creating a duplicate.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "32c2445a80",
+          "path": "src/content/blog/en/visualizer-beat-drop-markers.html"
+        }
+      ]
+    },
+    {
+      "id": "visualizer.anleitung.blog-visualizer-beat-drop-marker-4.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Audio Visualizer: How Beat-Drop Markers Work: What a marker can switch in your video",
+      "keywords": [
+        "marker",
+        "switch",
+        "video",
+        "audio",
+        "visualizer",
+        "beat",
+        "drop",
+        "markers"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/visualizer-beat-drop-markers/",
+      "content": "One marker can trigger several changes at once. For each marker, you pick only what should change. Everything else stays as it is.\nVisualizer, color and visibility\nSwitch to a different visualizer or color on the drop. The “Show visualizer” switch decides whether the visualizer is visible from this marker on, or only the background remains. That way you build a calm intro without effects and let the visualizer kick in with the drop.\nBackground, background image and background video\nA marker can switch the background to one of your own presets or a template, turn an image from your gallery into the background, or start an uploaded video as the background. The video restarts at the marker, either looped or played once. If it plays once, the previous background comes back afterwards.\nText, shapes, images and videos on the canvas\nA song title, a logo, an arrow or a short clip: anything you placed on the canvas can be revealed by a marker. The element appears at the marker time and its animation restarts there. In the form, the Duration field shows how long the marker’s elements stay visible, and whether one of them stays on screen until another marker replaces it.\nA second track with automatic ducking\nA marker can start a track from your playlist on top of the current song, with its own volume and start position within the track. With “Lower music (ducking)”, the song gets quieter while the second track plays and comes back up afterwards. That works for a voice-over in a tutorial or a sound effect on the drop. The track is audible in the recording and also drives the visualizer.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "32c2445a80",
+          "path": "src/content/blog/en/visualizer-beat-drop-markers.html"
+        }
+      ]
+    },
+    {
+      "id": "visualizer.anleitung.blog-visualizer-beat-drop-marker-5.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Audio Visualizer: How Beat-Drop Markers Work: Smooth transitions instead of hard cuts",
+      "keywords": [
+        "smooth",
+        "transitions",
+        "instead",
+        "hard",
+        "cuts",
+        "audio",
+        "visualizer",
+        "beat"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/visualizer-beat-drop-markers/",
+      "content": "By default, a marker switches instantly. That suits a hard drop. For calmer songs, turn on Crossfade in the marker window: the tool freezes the last frame of the old scene and fades it out over the new scene, adjustable from 1 to 5 seconds in half-second steps. The crossfade applies to the preview and to the recording.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "32c2445a80",
+          "path": "src/content/blog/en/visualizer-beat-drop-markers.html"
+        }
+      ]
+    },
+    {
+      "id": "visualizer.anleitung.blog-visualizer-beat-drop-marker-6.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Audio Visualizer: How Beat-Drop Markers Work: Example: a 30-second clip for Reels or Shorts",
+      "keywords": [
+        "example",
+        "second",
+        "clip",
+        "reels",
+        "shorts",
+        "audio",
+        "visualizer",
+        "beat"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/visualizer-beat-drop-markers/",
+      "content": "Say your song drops at 0:14.50 and peaks again at 0:24.00. Your setup could look like this:\n- Marker “Intro” at 0:00.00: visualizer hidden, your cover art as the background image, song title as text.\n- Marker “Drop” at 0:14.50: visualizer on, new color, looping background video.\n- Marker “Outro” at 0:24.00: different visualizer, logo as an image on the canvas, 2-second crossfade.\nThen start the recording. The markers trigger at the same moments in the recording as in the preview.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "32c2445a80",
+          "path": "src/content/blog/en/visualizer-beat-drop-markers.html"
+        }
+      ]
+    },
+    {
+      "id": "visualizer.anleitung.blog-visualizer-beat-drop-marker-7.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Audio Visualizer: How Beat-Drop Markers Work: Manage markers without losing work",
+      "keywords": [
+        "manage",
+        "markers",
+        "without",
+        "losing",
+        "work",
+        "audio",
+        "visualizer",
+        "beat"
+      ],
+      "public_url": "https://kodinitools.com/en/blog/visualizer-beat-drop-markers/",
+      "content": "- Pause all markers: the “Markers active” switch turns all markers off at once without deleting them. Handy for checking a scene without changes.\n- Pause to edit: markers only take effect during playback. While paused, all elements are visible and free to edit.\n- Rewind: when you jump back, the markers trigger again on the next pass.\n- Undo: marker changes can be undone like any other edit.\n- Save: the project file stores your markers together with images, videos, audio, text and shapes.\nNot to be confused with: the “Beat-Drop Effects” section in the visualizer is a separate feature. It reacts automatically to the audio, for example to the bass, with flash, color burst, strobe or vignette. Beat-drop markers, on the other hand, are points in time you set yourself. You can combine both.\nA good first step: load your next song, press M once on the drop and let only the visualizer kick in there. Once that works, add a background and text.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "32c2445a80",
+          "path": "src/content/blog/en/visualizer-beat-drop-markers.html"
+        }
+      ]
     },
     {
       "id": "visualizer.anleitung.blog-visualizer-effekte-1.en",
@@ -711,7 +1079,7 @@
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "252ea346bf",
+          "commit": "32c2445a80",
           "path": "src/content/blog/en/visualizer-effects.html"
         }
       ],
@@ -744,7 +1112,7 @@
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "252ea346bf",
+          "commit": "32c2445a80",
           "path": "src/content/blog/en/visualizer-effects.html"
         }
       ],
@@ -777,7 +1145,7 @@
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "252ea346bf",
+          "commit": "32c2445a80",
           "path": "src/content/blog/en/visualizer-effects.html"
         }
       ],
@@ -810,7 +1178,7 @@
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "252ea346bf",
+          "commit": "32c2445a80",
           "path": "src/content/blog/en/visualizer-effects.html"
         }
       ],
@@ -843,7 +1211,7 @@
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "252ea346bf",
+          "commit": "32c2445a80",
           "path": "src/content/blog/en/visualizer-effects.html"
         }
       ],
@@ -858,7 +1226,7 @@
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "anleitung",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Visualizer Effects: 169 Audio Visualizations, Multi-Layer & Beat Reactions in Your Browser: Beat Reactions: What Makes the Effects Dance",
       "keywords": [
         "beat",
@@ -871,20 +1239,15 @@
         "visualizations"
       ],
       "public_url": "https://kodinitools.com/en/blog/visualizer-effects/",
-      "content": "- Reaction source: For each effect or layer you choose what it reacts to: spectrum, bass, mids, treble, volume or an onset. Onset sources only jump on beats and settle in between, instead of staying maxed out on continuously loud music. Reaction strength is adjustable from 0 to 100.\n- Beat punch: An onset zoom of the whole layer that reacts to beats rather than sustained loudness. With the \"Variation\" slider, regions of the layer react to each beat with their own strength and a slight offset, so the image feels more alive than uniform pumping.\n- Onset flourishes: Beat-triggered extras in selected visualizers, such as particle burst, bloom pop, grid punch or orb pop. They are auto-normalised and fire equally on quiet and loud tracks.\n- Beat-drop effects: Full-frame reactions like Flash, Color Burst, Strobe and Vignette Pulse, each with source, intensity and decay.\n- Post-processing: \"Bloom / Glow\" with strength, threshold and radius, \"Motion trails\" with adjustable length, and \"Adaptive quality\" that keeps the frame rate stable.",
+      "content": "- Reaction source: For each effect or layer you choose what it reacts to: spectrum, bass, mids, treble, volume or an onset. Onset sources only jump on beats and settle in between, instead of staying maxed out on continuously loud music. Reaction strength is adjustable from 0 to 100.\n- Beat punch: An onset zoom of the whole layer that reacts to beats rather than sustained loudness. With the \"Variation\" slider, regions of the layer react to each beat with their own strength and a slight offset, so the image feels more alive than uniform pumping.\n- Onset flourishes: Beat-triggered extras in selected visualizers, such as particle burst, bloom pop, grid punch or orb pop. They are auto-normalised and fire equally on quiet and loud tracks.\n- Beat-drop effects: Full-frame reactions like Flash, Color Burst, Strobe and Vignette Pulse, each with its own intensity. All four follow one shared source; Flash also has a decay, Strobe a frequency.\n- Post-processing: \"Bloom / Glow\" with strength, threshold and radius, \"Motion trails\" with adjustable length, and \"Adaptive quality\" that keeps the frame rate stable.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "252ea346bf",
+          "commit": "32c2445a80",
           "path": "src/content/blog/en/visualizer-effects.html"
         }
-      ],
-      "approved": {
-        "hash": "4b10dfa484a29c71c04446f78273ba8702080e55bc9e7a5e3d17bbb21a2751fa",
-        "date": "2026-11-29",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "visualizer.anleitung.blog-visualizer-effekte-7.en",
@@ -909,7 +1272,7 @@
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "252ea346bf",
+          "commit": "32c2445a80",
           "path": "src/content/blog/en/visualizer-effects.html"
         }
       ],
@@ -942,7 +1305,7 @@
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "252ea346bf",
+          "commit": "32c2445a80",
           "path": "src/content/blog/en/visualizer-effects.html"
         }
       ],
@@ -957,7 +1320,7 @@
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "anleitung",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Visualizer Effects: 169 Audio Visualizations, Multi-Layer & Beat Reactions in Your Browser: Privacy: Privacy First",
       "keywords": [
         "privacy",
@@ -970,20 +1333,15 @@
         "layer"
       ],
       "public_url": "https://kodinitools.com/en/blog/visualizer-effects/",
-      "content": "Audio analysis, effect rendering and recording run entirely locally in your browser via the Web Audio API, Canvas and WebGL. Your audio file is not uploaded. Only the optional server-side exports, namely MP4 conversion, GIF export and HQ frame export, send the finished video or the rendered frames to the KodiniTools server, where the files are deleted automatically after one hour. If you prefer not to, use the direct WebM download and stay completely in the browser.",
+      "content": "Audio analysis, effect rendering and recording run locally in your browser via the Web Audio API, Canvas and WebGL. Your audio file is not uploaded for the visualization. Only the server-side exports, namely MP4 conversion, GIF export and HQ frame export, send the finished video or the rendered frames to the KodiniTools server, where the files are deleted after conversion or download, at the latest after one hour. MP4 conversion is switched on by default and runs automatically after every recording. If you prefer not to, switch off “Auto-convert after recording” and use “WebM Download” or “Export offline”; then everything stays in the browser.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "252ea346bf",
+          "commit": "32c2445a80",
           "path": "src/content/blog/en/visualizer-effects.html"
         }
-      ],
-      "approved": {
-        "hash": "edada1249b005edeabcc94b6693c133bdd06f143fbfbb0b2251ca1470a147dbb",
-        "date": "2026-11-29",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "visualizer.faq.faq-items-0-question.de",
@@ -1003,7 +1361,7 @@
       "provenance": [
         {
           "repo": "Visualizer",
-          "commit": "3b48bf1da9",
+          "commit": "794ed323d5",
           "path": "src/lib/i18n/de.ts"
         }
       ],
@@ -1031,7 +1389,7 @@
       "provenance": [
         {
           "repo": "Visualizer",
-          "commit": "3b48bf1da9",
+          "commit": "794ed323d5",
           "path": "src/lib/i18n/de.ts"
         }
       ],
@@ -1060,7 +1418,7 @@
       "provenance": [
         {
           "repo": "Visualizer",
-          "commit": "3b48bf1da9",
+          "commit": "794ed323d5",
           "path": "src/lib/i18n/de.ts"
         }
       ],
@@ -1075,7 +1433,7 @@
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "faq",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Werden meine Audiodateien auf einen Server hochgeladen?",
       "keywords": [
         "werden",
@@ -1085,20 +1443,15 @@
         "hochgeladen"
       ],
       "public_url": "https://kodinitools.com/visualizer/",
-      "content": "Für die Visualisierung nicht: Audio-Analyse, Effekte und die Aufnahme als WebM laufen in Ihrem Browser. Wenn Sie „Zu MP4 konvertieren“, den GIF-Export oder den HQ-Export nutzen, wird die Aufnahme (beim HQ-Export die Einzelbilder und die Tonspur) an den KodiniTools-Server übertragen und dort nach 1 Stunde automatisch gelöscht. Mit dem direkten WebM-Download bleibt alles im Browser.",
+      "content": "Für die Visualisierung nicht: Audio-Analyse, Effekte und die Aufnahme als WebM laufen in Ihrem Browser. An den KodiniTools-Server gehen nur die Exporte: die MP4-Konvertierung, der GIF-Export und der HQ-Export (Einzelbilder und Tonspur). Achtung: „Auto-Konvertierung nach Aufnahme“ ist voreingestellt eingeschaltet; dann wird die Aufnahme nach jedem „Stop“ hochgeladen. Der Server löscht die Dateien nach der Umwandlung bzw. kurz nach dem Download, nicht abgeholte nach 1 Stunde. Ganz ohne Upload: Schalter vor der Aufnahme ausschalten und „WebM Download“ oder „Offline exportieren“ nutzen.",
       "facts": [],
       "provenance": [
         {
           "repo": "Visualizer",
-          "commit": "3b48bf1da9",
+          "commit": "794ed323d5",
           "path": "src/lib/i18n/de.ts"
         }
-      ],
-      "approved": {
-        "hash": "5b6b0bd99c1bebae506a95c14f4437b414d44e74173d3c16a45a638c71e86ad7",
-        "date": "2026-11-29",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "visualizer.faq.faq-items-4-question.de",
@@ -1118,7 +1471,7 @@
       "provenance": [
         {
           "repo": "Visualizer",
-          "commit": "3b48bf1da9",
+          "commit": "794ed323d5",
           "path": "src/lib/i18n/de.ts"
         }
       ],
@@ -1133,7 +1486,7 @@
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "faq",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Wie exportiere ich mein Video?",
       "keywords": [
         "exportiere",
@@ -1141,20 +1494,15 @@
         "video"
       ],
       "public_url": "https://kodinitools.com/visualizer/",
-      "content": "Klicke einfach auf den \"Aufnehmen\"-Button, spiele deine Musik ab, und der Visualizer nimmt automatisch alles auf. Nach dem Stoppen wird das Video als MP4-Datei heruntergeladen.",
+      "content": "Öffnen Sie „Aufnahme & Export“ (roter Punkt rechts in der Player-Leiste), klicken Sie auf „Vorbereiten“ und „Start“ und spielen Sie Ihre Musik ab. Nach „Stop“ steht die Aufnahme als „WebM Download“ bereit. Eine MP4 erstellt der KodiniTools-Server: Voreingestellt geschieht das nach „Stop“ automatisch, dann klicken Sie auf „MP4 Download“; ist „Auto-Konvertierung nach Aufnahme“ aus, nutzen Sie „Zu MP4 konvertieren“. Ganz ohne Upload erstellt „Offline exportieren“ eine MP4 direkt im Browser.",
       "facts": [],
       "provenance": [
         {
           "repo": "Visualizer",
-          "commit": "3b48bf1da9",
+          "commit": "794ed323d5",
           "path": "src/lib/i18n/de.ts"
         }
-      ],
-      "approved": {
-        "hash": "5f1b537f47d0a51cf80f0aee19c84739a4a9af86f5b9e9849d919f5511b1abf7",
-        "date": "2026-11-29",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "visualizer.faq.faq-items-6-question.de",
@@ -1175,7 +1523,7 @@
       "provenance": [
         {
           "repo": "Visualizer",
-          "commit": "3b48bf1da9",
+          "commit": "794ed323d5",
           "path": "src/lib/i18n/de.ts"
         }
       ],
@@ -1203,7 +1551,7 @@
       "provenance": [
         {
           "repo": "Visualizer",
-          "commit": "3b48bf1da9",
+          "commit": "794ed323d5",
           "path": "src/lib/i18n/en.ts"
         }
       ],
@@ -1231,7 +1579,7 @@
       "provenance": [
         {
           "repo": "Visualizer",
-          "commit": "3b48bf1da9",
+          "commit": "794ed323d5",
           "path": "src/lib/i18n/en.ts"
         }
       ],
@@ -1259,7 +1607,7 @@
       "provenance": [
         {
           "repo": "Visualizer",
-          "commit": "3b48bf1da9",
+          "commit": "794ed323d5",
           "path": "src/lib/i18n/en.ts"
         }
       ],
@@ -1274,7 +1622,7 @@
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "faq",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Are my audio files uploaded to a server?",
       "keywords": [
         "audio",
@@ -1283,20 +1631,15 @@
         "server"
       ],
       "public_url": "https://kodinitools.com/visualizer/?lang=en",
-      "content": "Not for the visualization: audio analysis, effects and the WebM recording run in your browser. If you use MP4 conversion, the GIF export or the HQ export, the recording (for the HQ export, the rendered frames and the audio track) is sent to the KodiniTools server and deleted there automatically after 1 hour. With the direct WebM download everything stays in the browser.",
+      "content": "Not for the visualization: audio analysis, effects and the WebM recording run in your browser. Only the exports go to the KodiniTools server: MP4 conversion, the GIF export and the HQ export (frames and audio track). Note: “Auto-convert after recording” is switched on by default; the recording is then uploaded after every “Stop”. The server deletes the files after conversion or shortly after the download, files not collected after 1 hour. Without any upload: switch the options off before recording and use “WebM Download” or “Export offline”.",
       "facts": [],
       "provenance": [
         {
           "repo": "Visualizer",
-          "commit": "3b48bf1da9",
+          "commit": "794ed323d5",
           "path": "src/lib/i18n/en.ts"
         }
-      ],
-      "approved": {
-        "hash": "40501847396a07ef39d11add99fc55b7005849046b641ebaa61063aa63f8a2e4",
-        "date": "2026-11-29",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "visualizer.faq.faq-items-4-question.en",
@@ -1316,7 +1659,7 @@
       "provenance": [
         {
           "repo": "Visualizer",
-          "commit": "3b48bf1da9",
+          "commit": "794ed323d5",
           "path": "src/lib/i18n/en.ts"
         }
       ],
@@ -1331,7 +1674,7 @@
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "faq",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "How do I export my video?",
       "keywords": [
         "export",
@@ -1339,20 +1682,15 @@
         "visualizer"
       ],
       "public_url": "https://kodinitools.com/visualizer/?lang=en",
-      "content": "Simply click the \"Record\" button, play your music, and the Visualizer will automatically record everything. After stopping, the video will be downloaded as an MP4 file.",
+      "content": "Open “Recording & export” (red dot on the right of the player bar), click “Prepare” and “Start” and play your music. After “Stop” the recording is available as “WebM Download”. The KodiniTools server creates an MP4: by default this happens automatically after “Stop”, then click “MP4 Download”; if “Auto-convert after recording” is off, use “Convert to MP4”. Without any upload, “Export offline” creates an MP4 directly in the browser.",
       "facts": [],
       "provenance": [
         {
           "repo": "Visualizer",
-          "commit": "3b48bf1da9",
+          "commit": "794ed323d5",
           "path": "src/lib/i18n/en.ts"
         }
-      ],
-      "approved": {
-        "hash": "1aa75525ee65dc89507cf9beeed1b755c33f336239670c3a9be46fd99aeec788",
-        "date": "2026-11-29",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "visualizer.faq.faq-items-6-question.en",
@@ -1373,7 +1711,7 @@
       "provenance": [
         {
           "repo": "Visualizer",
-          "commit": "3b48bf1da9",
+          "commit": "794ed323d5",
           "path": "src/lib/i18n/en.ts"
         }
       ],

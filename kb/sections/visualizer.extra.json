@@ -1498,7 +1498,7 @@
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Audio-Reaktiv für Bilder: Effekte und Presets",
       "keywords": [
         "audio-reaktiv",
@@ -1519,10 +1519,15 @@
         "farbton",
         "intensität",
         "beat-puls",
-        "zoom"
+        "zoom",
+        "analogfilm",
+        "vintage",
+        "filmkorn",
+        "kratzer",
+        "alter film"
       ],
       "public_url": "https://kodinitools.com/visualizer/app",
-      "content": "Im Fenster „Audio-Reaktiv (Bild)“ stehen 32 Effekte in fünf Gruppen bereit:\n- „Farb-Effekte“: Farbton, Helligkeit, Sättigung, Kontrast, Graustufen, Sepia, Invertieren.\n- „Transform-Effekte“: Skalierung, Rotation, Verzerrung, Perspektive, Frequenz-Split.\n- „Bewegungs-Effekte“: Schütteln, Hüpfen, Schwingen, Orbit, Acht, Welle, Spirale, Schweben.\n- „Spezial-Effekte“: Leuchten, Rahmen, Unschärfe, Strobe, Chromatisch, Vignette-Puls.\n- „Rhythmus-Effekte“: Beat-Puls, Zoom-Punch, BPM-Puls, Beat-Flip, Farb-Strobe, Impuls-Shake.\nMehrere Effekte lassen sich gleichzeitig einschalten. Jeder Effekt hat eine eigene „Intensität“ von 0 bis 100 und eine eigene „Quelle“. Steht die Quelle auf „Global“, folgt der Effekt der oben gewählten „Audio-Quelle“; so kann zum Beispiel die Skalierung dem Bass und der Farbton den Höhen folgen.\nDie „Bild-Presets“ schalten passende Effekte auf einmal ein:\n- Pulse: Skalierung und Leuchten zum Bass.\n- Dance: Hüpfen, Schwingen und Rotation zu den Mitten.\n- Shake: Schütteln und Skalierung zum Bass.\n- Glow: Leuchten, Helligkeit und Farbton zur Lautstärke.\n- Strobe: Strobe und Invertieren zum Bass.\n- Glitch: Chromatisch, Verzerrung und Schütteln zum Bass.\n- Rhythm: Beat-Puls und Leuchten zum Bass.\nEin zweiter Klick auf das aktive Preset oder „Kein Preset“ wählt das Preset ab und stellt Ihre eigenen Effekte von vorher wieder her. Der Schalter „Audio-Reaktiv“ bleibt dabei eingeschaltet.",
+      "content": "Im Fenster „Audio-Reaktiv (Bild)“ stehen 39 Effekte in sechs Gruppen bereit:\n- „Farb-Effekte“: Farbton, Helligkeit, Sättigung, Kontrast, Graustufen, Sepia, Invertieren.\n- „Transform-Effekte“: Skalierung, Rotation, Verzerrung, Perspektive, Frequenz-Split.\n- „Bewegungs-Effekte“: Schütteln, Hüpfen, Schwingen, Orbit, Acht, Welle, Spirale, Schweben.\n- „Spezial-Effekte“: Leuchten, Rahmen, Unschärfe, Strobe, Chromatisch, Vignette-Puls.\n- „Rhythmus-Effekte“: Beat-Puls, Zoom-Punch, BPM-Puls, Beat-Flip, Farb-Strobe, Impuls-Shake.\n- „Analogfilm (Vintage)“: Ausgeblichene Farben, Filmkorn, Kratzer, Staub & Fussel, Flackern, Dunkle Ränder, Bildwackeln.\nMehrere Effekte lassen sich gleichzeitig einschalten. Jeder Effekt hat eine eigene „Intensität“ von 0 bis 100 und eine eigene „Quelle“. Steht die Quelle auf „Global“, folgt der Effekt der oben gewählten „Audio-Quelle“; so kann zum Beispiel die Skalierung dem Bass und der Farbton den Höhen folgen.\nDie „Bild-Presets“ schalten passende Effekte auf einmal ein:\n- Pulse: Skalierung und Leuchten zum Bass.\n- Dance: Hüpfen, Schwingen und Rotation zu den Mitten.\n- Shake: Schütteln und Skalierung zum Bass.\n- Glow: Leuchten, Helligkeit und Farbton zur Lautstärke.\n- Strobe: Strobe und Invertieren zum Bass.\n- Glitch: Chromatisch, Verzerrung und Schütteln zum Bass.\n- Rhythm: Beat-Puls und Leuchten zum Bass.\n- Vintage: alle sieben Analogfilm-Effekte zur Lautstärke.\nEin zweiter Klick auf das aktive Preset oder „Kein Preset“ wählt das Preset ab und stellt Ihre eigenen Effekte von vorher wieder her. Der Schalter „Audio-Reaktiv“ bleibt dabei eingeschaltet.",
       "facts": [],
       "provenance": [
         {
@@ -1560,20 +1565,51 @@
           "commit": "23b28a5366",
           "path": "src/lib/audio/audioReactiveConfig.ts",
           "lines": "330-455"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/audio/vintageFilm.ts",
+          "lines": "1-40"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/audio/audioReactiveConfig.ts",
+          "lines": "452-479"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/foto-panel/AudioReactivePanel.vue",
+          "lines": "196-198"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/foto-panel/audio-reactive/AudioReactiveEffects.vue",
+          "lines": "36-42"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "2305-2353"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/en.ts",
+          "lines": "2296-2343"
         }
-      ],
-      "approved": {
-        "hash": "1c335748684fd9a46eb7d5f0421afadab9855b21d4a39faff2ab6531a4245cf0",
-        "date": "2026-11-29",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "visualizer.bedienung.bild-audio-effekte.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Audio reactive for images: effects and presets",
       "keywords": [
         "audio reactive",
@@ -1592,10 +1628,15 @@
         "hue",
         "intensity",
         "beat pulse",
-        "zoom"
+        "zoom",
+        "vintage film",
+        "vintage",
+        "film grain",
+        "scratches",
+        "old film"
       ],
       "public_url": "https://kodinitools.com/visualizer/app?lang=en",
-      "content": "The “Audio reactive (image)” window offers 32 effects in five groups:\n- “Color Effects”: Hue, Brightness, Saturation, Contrast, Grayscale, Sepia, Invert.\n- “Transform Effects”: Scale, Rotation, Skew, Perspective, Frequency Split.\n- “Movement Effects”: Shake, Bounce, Swing, Orbit, Figure 8, Wave, Spiral, Float.\n- “Special Effects”: Glow, Border, Blur, Strobe, Chromatic, Vignette Pulse.\n- “Rhythm Effects”: Beat Pulse, Zoom Punch, BPM Pulse, Beat Flip, Color Strobe, Impulse Shake.\nSeveral effects can be switched on at the same time. Each effect has its own “Intensity” from 0 to 100 and its own “Source”. If the source is “Global”, the effect follows the “Audio Source” chosen above; this way the scale can follow the bass and the hue the treble, for example.\nThe “Image Presets” switch on matching effects at once:\n- Pulse: Scale and Glow to the bass.\n- Dance: Bounce, Swing and Rotation to the mids.\n- Shake: Shake and Scale to the bass.\n- Glow: Glow, Brightness and Hue to the volume.\n- Strobe: Strobe and Invert to the bass.\n- Glitch: Chromatic, Skew and Shake to the bass.\n- Rhythm: Beat Pulse and Glow to the bass.\nA second click on the active preset, or “No preset”, deselects the preset and restores your own previous effects. The “Audio-Reactive” switch stays on.",
+      "content": "The “Audio reactive (image)” window offers 39 effects in six groups:\n- “Color Effects”: Hue, Brightness, Saturation, Contrast, Grayscale, Sepia, Invert.\n- “Transform Effects”: Scale, Rotation, Skew, Perspective, Frequency Split.\n- “Movement Effects”: Shake, Bounce, Swing, Orbit, Figure 8, Wave, Spiral, Float.\n- “Special Effects”: Glow, Border, Blur, Strobe, Chromatic, Vignette Pulse.\n- “Rhythm Effects”: Beat Pulse, Zoom Punch, BPM Pulse, Beat Flip, Color Strobe, Impulse Shake.\n- “Vintage Film (Analog)”: Faded colors, Film grain, Scratches, Dust & lint, Flicker, Dark edges, Frame jitter.\nSeveral effects can be switched on at the same time. Each effect has its own “Intensity” from 0 to 100 and its own “Source”. If the source is “Global”, the effect follows the “Audio Source” chosen above; this way the scale can follow the bass and the hue the treble, for example.\nThe “Image Presets” switch on matching effects at once:\n- Pulse: Scale and Glow to the bass.\n- Dance: Bounce, Swing and Rotation to the mids.\n- Shake: Shake and Scale to the bass.\n- Glow: Glow, Brightness and Hue to the volume.\n- Strobe: Strobe and Invert to the bass.\n- Glitch: Chromatic, Skew and Shake to the bass.\n- Rhythm: Beat Pulse and Glow to the bass.\n- Vintage: all seven vintage film effects to the volume.\nA second click on the active preset, or “No preset”, deselects the preset and restores your own previous effects. The “Audio-Reactive” switch stays on.",
       "facts": [],
       "provenance": [
         {
@@ -1633,13 +1674,44 @@
           "commit": "23b28a5366",
           "path": "src/lib/audio/audioReactiveConfig.ts",
           "lines": "330-455"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/audio/vintageFilm.ts",
+          "lines": "1-40"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/audio/audioReactiveConfig.ts",
+          "lines": "452-479"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/foto-panel/AudioReactivePanel.vue",
+          "lines": "196-198"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/foto-panel/audio-reactive/AudioReactiveEffects.vue",
+          "lines": "36-42"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "2305-2353"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/en.ts",
+          "lines": "2296-2343"
         }
-      ],
-      "approved": {
-        "hash": "147e6f8922135f2446c8c672f1b69e386fa3f347037020144554cf67864577ff",
-        "date": "2026-11-29",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "visualizer.bedienung.bild-audio-speichern.de",
@@ -2765,7 +2837,7 @@
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Audio-Reaktiv für den Hintergrund: Effekte, Gradient-Effekte und Presets",
       "keywords": [
         "audio-reaktiv",
@@ -2782,10 +2854,15 @@
         "pulse",
         "glow",
         "intensität",
-        "hintergrund-presets"
+        "hintergrund-presets",
+        "analogfilm",
+        "vintage",
+        "filmkorn",
+        "kratzer",
+        "alter film"
       ],
       "public_url": "https://kodinitools.com/visualizer/app",
-      "content": "Im Bereich „Audio-Reaktiv“ der „Canvas-Steuerung“ stehen für die Hintergrundfarbe dieselben 32 Effekte bereit wie für Bilder:\n- „Farb-Effekte“: Farbton, Helligkeit, Sättigung, Kontrast, Graustufen, Sepia, Invertieren.\n- „Transform-Effekte“: Skalierung, Rotation, Verzerrung, Perspektive, Frequenz-Split.\n- „Bewegungs-Effekte“: Schütteln, Hüpfen, Schwingen, Orbit, Acht, Welle, Spirale, Schweben.\n- „Spezial-Effekte“: Leuchten, Rahmen, Unschärfe, Strobe, Chromatisch, Vignette-Puls.\n- „Rhythmus-Effekte“: Beat-Puls, Zoom-Punch, BPM-Puls, Beat-Flip, Farb-Strobe, Impuls-Shake.\nIst „Gradient aktivieren“ eingeschaltet, kommt die Gruppe „Gradient-Effekte“ dazu. Sie zeigt den Effekt, der zum gewählten Typ passt:\n- Beim Typ „Radial (vom Zentrum)“ „Gradient-Puls“: Die Ausdehnung des Verlaufs wächst mit dem Pegel.\n- Beim Typ „Linear (mit Winkel)“ „Gradient-Rotation“: Der Winkel des Verlaufs schwingt mit dem Pegel um bis zu 180 Grad hin und her.\nMehrere Effekte lassen sich gleichzeitig einschalten. Jeder Effekt hat eine eigene „Intensität“ von 0 bis 100 und eine eigene „Quelle“. Steht die Quelle auf „Global“, folgt der Effekt der oben gewählten „Audio-Quelle“.\nDie Presets schalten passende Effekte auf einmal ein. Sie stehen unter der Überschrift „Hintergrund-Presets“: Pulse, Dance, Shake, Glow, Strobe, Glitch und Rhythm. Ein zweiter Klick auf das aktive Preset oder „Kein Preset“ wählt es ab und stellt Ihre eigenen Effekte von vorher wieder her.\nTipp: Auf einer einfarbigen Fläche sieht man vor allem Farb- und Spezial-Effekte. Bewegung, Drehung und Skalierung werden erst mit einem Gradient sichtbar.",
+      "content": "Im Bereich „Audio-Reaktiv“ der „Canvas-Steuerung“ stehen für die Hintergrundfarbe dieselben 39 Effekte bereit wie für Bilder:\n- „Farb-Effekte“: Farbton, Helligkeit, Sättigung, Kontrast, Graustufen, Sepia, Invertieren.\n- „Transform-Effekte“: Skalierung, Rotation, Verzerrung, Perspektive, Frequenz-Split.\n- „Bewegungs-Effekte“: Schütteln, Hüpfen, Schwingen, Orbit, Acht, Welle, Spirale, Schweben.\n- „Spezial-Effekte“: Leuchten, Rahmen, Unschärfe, Strobe, Chromatisch, Vignette-Puls.\n- „Rhythmus-Effekte“: Beat-Puls, Zoom-Punch, BPM-Puls, Beat-Flip, Farb-Strobe, Impuls-Shake.\n- „Analogfilm (Vintage)“: Ausgeblichene Farben, Filmkorn, Kratzer, Staub & Fussel, Flackern, Dunkle Ränder, Bildwackeln.\nIst „Gradient aktivieren“ eingeschaltet, kommt die Gruppe „Gradient-Effekte“ dazu. Sie zeigt den Effekt, der zum gewählten Typ passt:\n- Beim Typ „Radial (vom Zentrum)“ „Gradient-Puls“: Die Ausdehnung des Verlaufs wächst mit dem Pegel.\n- Beim Typ „Linear (mit Winkel)“ „Gradient-Rotation“: Der Winkel des Verlaufs schwingt mit dem Pegel um bis zu 180 Grad hin und her.\nMehrere Effekte lassen sich gleichzeitig einschalten. Jeder Effekt hat eine eigene „Intensität“ von 0 bis 100 und eine eigene „Quelle“. Steht die Quelle auf „Global“, folgt der Effekt der oben gewählten „Audio-Quelle“.\nDie Presets schalten passende Effekte auf einmal ein. Sie stehen unter der Überschrift „Hintergrund-Presets“: Pulse, Dance, Shake, Glow, Strobe, Glitch, Rhythm und Vintage (alle sieben Analogfilm-Effekte). Ein zweiter Klick auf das aktive Preset oder „Kein Preset“ wählt es ab und stellt Ihre eigenen Effekte von vorher wieder her.\nTipp: Auf einer einfarbigen Fläche sieht man vor allem Farb- und Spezial-Effekte. Bewegung, Drehung und Skalierung werden erst mit einem Gradient sichtbar.",
       "facts": [],
       "provenance": [
         {
@@ -2837,20 +2914,51 @@
           "repo": "Visualizer",
           "commit": "ee19491",
           "path": "src/lib/audioReactiveSlots.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/audio/vintageFilm.ts",
+          "lines": "1-40"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/audio/audioReactiveConfig.ts",
+          "lines": "452-479"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/foto-panel/AudioReactivePanel.vue",
+          "lines": "196-198"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/foto-panel/audio-reactive/AudioReactiveEffects.vue",
+          "lines": "36-42"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "2305-2353"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/en.ts",
+          "lines": "2296-2343"
         }
-      ],
-      "approved": {
-        "hash": "197bdb0d3859bb9834882de7f714efc1a39e333eb4a33ae36a1767978c1417ce",
-        "date": "2026-11-29",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "visualizer.bedienung.hintergrund-audio-effekte.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Audio reactive for the background: effects, gradient effects and presets",
       "keywords": [
         "audio reactive",
@@ -2867,10 +2975,15 @@
         "pulse",
         "glow",
         "intensity",
-        "background presets"
+        "background presets",
+        "vintage film",
+        "vintage",
+        "film grain",
+        "scratches",
+        "old film"
       ],
       "public_url": "https://kodinitools.com/visualizer/app?lang=en",
-      "content": "In the “Audio-Reactive” area of “Canvas control” the background color offers the same 32 effects as images:\n- “Color Effects”: Hue, Brightness, Saturation, Contrast, Grayscale, Sepia, Invert.\n- “Transform Effects”: Scale, Rotation, Skew, Perspective, Frequency Split.\n- “Movement Effects”: Shake, Bounce, Swing, Orbit, Figure 8, Wave, Spiral, Float.\n- “Special Effects”: Glow, Border, Blur, Strobe, Chromatic, Vignette Pulse.\n- “Rhythm Effects”: Beat Pulse, Zoom Punch, BPM Pulse, Beat Flip, Color Strobe, Impulse Shake.\nIf “Enable gradient” is switched on, the group “Gradient Effects” is added. It shows the effect that fits the chosen type:\n- With the type “Radial (from center)” “Gradient Pulse”: the extent of the gradient grows with the level.\n- With the type “Linear (with angle)” “Gradient Rotation”: the angle of the gradient swings back and forth with the level by up to 180 degrees.\nSeveral effects can be switched on at the same time. Each effect has its own “Intensity” from 0 to 100 and its own “Source”. If the source is “Global”, the effect follows the “Audio Source” chosen above.\nThe presets switch on matching effects at once. They are listed under the heading “Background Presets”: Pulse, Dance, Shake, Glow, Strobe, Glitch and Rhythm. A second click on the active preset, or “No preset”, deselects it and restores your own previous effects.\nTip: on a single-color area you mainly see color and special effects. Movement, rotation and scaling only become visible with a gradient.",
+      "content": "In the “Audio-Reactive” area of “Canvas control” the background color offers the same 39 effects as images:\n- “Color Effects”: Hue, Brightness, Saturation, Contrast, Grayscale, Sepia, Invert.\n- “Transform Effects”: Scale, Rotation, Skew, Perspective, Frequency Split.\n- “Movement Effects”: Shake, Bounce, Swing, Orbit, Figure 8, Wave, Spiral, Float.\n- “Special Effects”: Glow, Border, Blur, Strobe, Chromatic, Vignette Pulse.\n- “Rhythm Effects”: Beat Pulse, Zoom Punch, BPM Pulse, Beat Flip, Color Strobe, Impulse Shake.\n- “Vintage Film (Analog)”: Faded colors, Film grain, Scratches, Dust & lint, Flicker, Dark edges, Frame jitter.\nIf “Enable gradient” is switched on, the group “Gradient Effects” is added. It shows the effect that fits the chosen type:\n- With the type “Radial (from center)” “Gradient Pulse”: the extent of the gradient grows with the level.\n- With the type “Linear (with angle)” “Gradient Rotation”: the angle of the gradient swings back and forth with the level by up to 180 degrees.\nSeveral effects can be switched on at the same time. Each effect has its own “Intensity” from 0 to 100 and its own “Source”. If the source is “Global”, the effect follows the “Audio Source” chosen above.\nThe presets switch on matching effects at once. They are listed under the heading “Background Presets”: Pulse, Dance, Shake, Glow, Strobe, Glitch, Rhythm and Vintage (all seven vintage film effects). A second click on the active preset, or “No preset”, deselects it and restores your own previous effects.\nTip: on a single-color area you mainly see color and special effects. Movement, rotation and scaling only become visible with a gradient.",
       "facts": [],
       "provenance": [
         {
@@ -2922,13 +3035,44 @@
           "repo": "Visualizer",
           "commit": "ee19491",
           "path": "src/lib/audioReactiveSlots.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/audio/vintageFilm.ts",
+          "lines": "1-40"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/audio/audioReactiveConfig.ts",
+          "lines": "452-479"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/foto-panel/AudioReactivePanel.vue",
+          "lines": "196-198"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/foto-panel/audio-reactive/AudioReactiveEffects.vue",
+          "lines": "36-42"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "2305-2353"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/en.ts",
+          "lines": "2296-2343"
         }
-      ],
-      "approved": {
-        "hash": "b64cfd4085177e697f3f1c0c3a28e474c1ff8f50859af06d398f0f1d55f6e7ce",
-        "date": "2026-11-29",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "visualizer.bedienung.hintergrund-bild-audio-reaktiv.de",
@@ -7568,7 +7712,7 @@
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Lautstärke, Stummschalten, Bass und Höhen einstellen (Lautstärke & EQ)",
       "keywords": [
         "lautstärke",
@@ -7584,7 +7728,8 @@
         "bass",
         "höhen",
         "klang",
-        "lautsprecher-symbol"
+        "lautsprecher-symbol",
+        "lautstärke ändern"
       ],
       "public_url": "https://kodinitools.com/visualizer/app",
       "content": "Lautstärke und Klang stellen Sie im Fenster „Lautstärke & EQ“ ein. Der Knopf mit dem Lautsprecher sitzt rechts neben dem Fortschrittsbalken.\n- „Lautstärke“: Regler von 0 bis 100 %.\n- Stummschalten: Lautsprecher-Knopf im Fenster oder Umschalt+M auf der Tastatur. Bei „stumm“ zeigt der Knopf in der Leiste einen durchgestrichenen Lautsprecher.\n- „Bass“ und „Höhen“: jeweils von −12 bis +12 dB, Standard 0 dB.\nDer Browser merkt sich Lautstärke, Bass und Höhen und stellt sie beim nächsten Besuch wieder ein.\nHören Sie nichts, prüfen Sie zuerst, ob der Lautsprecher in der Leiste durchgestrichen ist, und heben Sie die Stummschaltung mit Umschalt+M auf.",
@@ -7615,19 +7760,14 @@
           "commit": "718419a",
           "path": "src/lib/i18n/en.ts"
         }
-      ],
-      "approved": {
-        "hash": "05932060cb115606e98d8d23e0ccb848a0869813f8a0ba35f113505488ab4d0e",
-        "date": "2026-11-29",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "visualizer.bedienung.lautstaerke-eq.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Set volume, mute, bass and treble (Volume & EQ)",
       "keywords": [
         "volume",
@@ -7642,7 +7782,8 @@
         "bass",
         "treble",
         "tone",
-        "speaker icon"
+        "speaker icon",
+        "change volume"
       ],
       "public_url": "https://kodinitools.com/visualizer/app?lang=en",
       "content": "You set volume and tone in the “Volume & EQ” window. The button with the speaker sits to the right of the progress bar.\n- “Volume”: slider from 0 to 100 %.\n- Mute: speaker button in the window or Shift+M on the keyboard. When “muted”, the button in the bar shows a crossed-out speaker.\n- “Bass” and “Treble”: each from −12 to +12 dB, default 0 dB.\nThe browser remembers volume, bass and treble and restores them on your next visit.\nIf you hear nothing, first check whether the speaker in the bar is crossed out and unmute with Shift+M.",
@@ -7673,12 +7814,7 @@
           "commit": "718419a",
           "path": "src/lib/i18n/en.ts"
         }
-      ],
-      "approved": {
-        "hash": "1680e76d47580d156fc1f4775fc89e2f1b7afb4427799d371d738a2ea4d041b3",
-        "date": "2026-11-29",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "visualizer.bedienung.rueckgaengig-wiederholen.de",
@@ -9362,7 +9498,7 @@
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Screenshot des Canvas erstellen und als PNG, JPG oder WebP herunterladen",
       "keywords": [
         "screenshot",
@@ -9378,50 +9514,50 @@
         "webp",
         "qualität",
         "herunterladen",
-        "canvas als bild"
+        "canvas als bild",
+        "screenshot als bild verwenden"
       ],
       "public_url": "https://kodinitools.com/visualizer/app",
-      "content": "Ein Standbild des Canvas speichern Sie im Fenster „Screenshot“ der Player-Leiste.\n1. Klicken Sie auf „Screenshot“.\n2. Wählen Sie unter „Format“ PNG, JPG oder WebP.\n3. Bei JPG und WebP stellen Sie die „Qualität“ ein (10 bis 100 %, voreingestellt 90 %; „Klein“ bis „Beste“). PNG ist verlustfrei und unterstützt Transparenz.\n4. Klicken Sie auf „Screenshot aufnehmen“.\n5. Unter „Vorschau“ sehen Sie das Bild mit Dateiname, Größe und Abmessungen. Ein Doppelklick zeigt es groß. „Herunterladen“ speichert die Datei.\nDer Dateiname hat die Form „screenshot_BREITExHÖHE_Zeitstempel“ mit der Endung des Formats.\nDer Screenshot zeigt den aktuellen Inhalt des Canvas. Pausieren Sie die Musik an der gewünschten Stelle, wenn Sie einen bestimmten Moment festhalten möchten.\nTipp: PNG für verlustfreie Qualität, JPG oder WebP für kleinere Dateien.",
+      "content": "Ein Standbild des Canvas speichern Sie im Fenster „Screenshot“ der Player-Leiste.\n1. Klicken Sie auf „Screenshot“.\n2. Wählen Sie unter „Format“ PNG, JPG oder WebP.\n3. Bei JPG und WebP stellen Sie die „Qualität“ ein (10 bis 100 %, voreingestellt 90 %; „Klein“ bis „Beste“). PNG ist verlustfrei und unterstützt Transparenz.\n4. Klicken Sie auf „Screenshot aufnehmen“.\n5. Unter „Vorschau“ sehen Sie das Bild mit Dateiname, Größe und Abmessungen. Ein Doppelklick zeigt es groß. „Herunterladen“ speichert die Datei.\n6. Optional: „In Galerie übernehmen“ legt den Screenshot unter „Eigene Bilder“ ab. Dort verwenden Sie ihn wie ein hochgeladenes Bild, etwa auf dem Canvas oder als Hintergrund. Danach zeigt der Knopf „In Galerie übernommen“.\nDer Dateiname hat die Form „screenshot_BREITExHÖHE_Zeitstempel“ mit der Endung des Formats.\nDer Screenshot zeigt den aktuellen Inhalt des Canvas. Pausieren Sie die Musik an der gewünschten Stelle, wenn Sie einen bestimmten Moment festhalten möchten.\nTipp: PNG für verlustfreie Qualität, JPG oder WebP für kleinere Dateien.",
       "facts": [],
       "provenance": [
         {
           "repo": "Visualizer",
-          "commit": "718419a",
+          "commit": "794ed32",
           "path": "src/components/sticky-player-bar/ScreenshotPopover.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "718419a",
-          "path": "src/components/ScreenshotPanel.vue"
+          "commit": "794ed32",
+          "path": "src/components/ScreenshotPanel.vue",
+          "lines": "105-135"
         },
         {
           "repo": "Visualizer",
-          "commit": "718419a",
-          "path": "src/composables/screenshot/useCanvasScreenshot.ts"
+          "commit": "794ed32",
+          "path": "src/composables/screenshot/useCanvasScreenshot.ts",
+          "lines": "148-165"
         },
         {
           "repo": "Visualizer",
-          "commit": "718419a",
-          "path": "src/lib/i18n/de.ts"
+          "commit": "794ed32",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "2607-2636"
         },
         {
           "repo": "Visualizer",
-          "commit": "718419a",
-          "path": "src/lib/i18n/en.ts"
+          "commit": "794ed32",
+          "path": "src/lib/i18n/en.ts",
+          "lines": "2596-2625"
         }
-      ],
-      "approved": {
-        "hash": "a4fb09f0206342eaf44dab6eb39b0d8e5450cd8d23d2b2a820f6dde9a92c42e0",
-        "date": "2026-11-29",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "visualizer.bedienung.screenshot.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Take a screenshot of the canvas and download it as PNG, JPG or WebP",
       "keywords": [
         "screenshot",
@@ -9436,43 +9572,43 @@
         "webp",
         "quality",
         "download",
-        "canvas as image"
+        "canvas as image",
+        "use screenshot as image"
       ],
       "public_url": "https://kodinitools.com/visualizer/app?lang=en",
-      "content": "You save a still image of the canvas in the “Screenshot” window of the player bar.\n1. Click “Screenshot”.\n2. Under “Format” choose PNG, JPG or WebP.\n3. For JPG and WebP set the “Quality” (10 to 100 %, default 90 %; “Small” to “Best”). PNG is lossless and supports transparency.\n4. Click “Take Screenshot”.\n5. Under “Preview” you see the image with file name, size and dimensions. A double-click shows it large. “Download” saves the file.\nThe file name has the form “screenshot_WIDTHxHEIGHT_timestamp” with the extension of the format.\nThe screenshot shows the current content of the canvas. Pause the music at the position you want if you would like to capture a particular moment.\nTip: PNG for lossless quality, JPG or WebP for smaller files.",
+      "content": "You save a still image of the canvas in the “Screenshot” window of the player bar.\n1. Click “Screenshot”.\n2. Under “Format” choose PNG, JPG or WebP.\n3. For JPG and WebP set the “Quality” (10 to 100 %, default 90 %; “Small” to “Best”). PNG is lossless and supports transparency.\n4. Click “Take Screenshot”.\n5. Under “Preview” you see the image with file name, size and dimensions. A double-click shows it large. “Download” saves the file.\n6. Optional: “Add to gallery” puts the screenshot under “My Images”. There you use it like an uploaded image, for example on the canvas or as background. The button then shows “Added to gallery”.\nThe file name has the form “screenshot_WIDTHxHEIGHT_timestamp” with the extension of the format.\nThe screenshot shows the current content of the canvas. Pause the music at the position you want if you would like to capture a particular moment.\nTip: PNG for lossless quality, JPG or WebP for smaller files.",
       "facts": [],
       "provenance": [
         {
           "repo": "Visualizer",
-          "commit": "718419a",
+          "commit": "794ed32",
           "path": "src/components/sticky-player-bar/ScreenshotPopover.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "718419a",
-          "path": "src/components/ScreenshotPanel.vue"
+          "commit": "794ed32",
+          "path": "src/components/ScreenshotPanel.vue",
+          "lines": "105-135"
         },
         {
           "repo": "Visualizer",
-          "commit": "718419a",
-          "path": "src/composables/screenshot/useCanvasScreenshot.ts"
+          "commit": "794ed32",
+          "path": "src/composables/screenshot/useCanvasScreenshot.ts",
+          "lines": "148-165"
         },
         {
           "repo": "Visualizer",
-          "commit": "718419a",
-          "path": "src/lib/i18n/de.ts"
+          "commit": "794ed32",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "2607-2636"
         },
         {
           "repo": "Visualizer",
-          "commit": "718419a",
-          "path": "src/lib/i18n/en.ts"
+          "commit": "794ed32",
+          "path": "src/lib/i18n/en.ts",
+          "lines": "2596-2625"
         }
-      ],
-      "approved": {
-        "hash": "8f4bfce1b162f9029d59cfb76f5fa901f0723b4ebddba490782712adb98271a6",
-        "date": "2026-11-29",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "visualizer.bedienung.projekt-speichern.de",
@@ -9605,7 +9741,7 @@
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Aufnahme & Export: Video aufnehmen mit Vorbereiten, Start und Stop, Qualität und Bildrate",
       "keywords": [
         "aufnahme",
@@ -9631,75 +9767,91 @@
         "offline exportieren",
         "hq",
         "mikrofon zuschalten",
-        "dateiname"
+        "dateiname",
+        "video aufnehmen",
+        "nehmen sie auf"
       ],
       "public_url": "https://kodinitools.com/visualizer/app",
-      "content": "Ihr Video nehmen Sie im Fenster „Aufnahme & Export“ auf. Der Knopf ist der rote Punkt ganz rechts in der Player-Leiste; während der Aufnahme pulsiert der Knopf und zeigt einen kleinen zusätzlichen Punkt.\nAblauf:\n1. Wählen Sie „Video-Qualität“ (Low, Med, High, V.High, Ultra, 4K, 4K+ oder Max; voreingestellt High) und „Aufnahme-Bildrate“ (30 fps als empfohlener Standard oder 60 fps für flüssigere Bewegung auf moderner Hardware).\n2. Klicken Sie auf „Vorbereiten“. Der Status wechselt von „BEREIT“ auf „VORBEREITET“.\n3. Klicken Sie auf „Start“ und spielen Sie die Musik ab. Mit „Pause“ und „Fortsetzen“ unterbrechen Sie.\n4. Klicken Sie auf „Stop“.\nDanach steht die Aufnahme als „WebM Download“ bereit. Ist „Auto-Konvertierung nach Aufnahme“ an und der Server erreichbar, wird zusätzlich eine MP4 erstellt („MP4 Download“); sonst klicken Sie auf „Zu MP4 konvertieren“. Für die MP4 wählen Sie unter „MP4 Konvertierung“ Preview, Medium, Social, High oder Highest. Optional: „GIF Export“ und „HQ Frame Export“.\nBeim Speichern legen Sie den Dateinamen fest; die Endung wird ergänzt.\n„Offline exportieren“ rendert den aktuellen Track Bild für Bild als MP4, ohne Live-Aufnahme. Lassen Sie die Seite dabei offen; der Ton bleibt währenddessen stumm. Das funktioniert in Chrome und Edge.\nWährend der Aufnahme können Sie mit „Mikrofon zuschalten“ Ihre Stimme dazunehmen.\n„Zurücksetzen“ verwirft die Vorbereitung.",
+      "content": "Ihr Video nehmen Sie im Fenster „Aufnahme & Export“ auf. Der Knopf ist der rote Punkt ganz rechts in der Player-Leiste; während der Aufnahme pulsiert der Knopf und zeigt einen kleinen zusätzlichen Punkt.\nAblauf:\n1. Wählen Sie „Video-Qualität“ (Low, Med, High, V.High, Ultra, 4K, 4K+ oder Max; voreingestellt High) und „Aufnahme-Bildrate“ (30 fps als empfohlener Standard oder 60 fps für flüssigere Bewegung auf moderner Hardware).\n2. Klicken Sie auf „Vorbereiten“. Der Status wechselt von „BEREIT“ auf „VORBEREITET“.\n3. Klicken Sie auf „Start“ und spielen Sie die Musik ab. Mit „Pause“ und „Fortsetzen“ unterbrechen Sie.\n4. Klicken Sie auf „Stop“. Beenden Sie die Aufnahme mit diesem Knopf: Mit der Taste R beendet, erscheinen keine Download-Knöpfe.\nDanach steht die Aufnahme als „WebM Download“ bereit. „Auto-Konvertierung nach Aufnahme“ ist voreingestellt an: Ist der Server erreichbar, wird die Aufnahme hochgeladen und eine MP4 erstellt („MP4 Download“). Ist der Schalter aus, klicken Sie auf „Zu MP4 konvertieren“. Optional: „GIF Export“ und „HQ Frame Export“, ebenfalls über den Server.\nBeim Speichern legen Sie den Dateinamen fest; die Endung wird ergänzt.\n„Offline exportieren“ rendert den aktuellen Track Bild für Bild als MP4 im Browser, ohne Live-Aufnahme und ohne Upload. Lassen Sie die Seite offen; der Ton bleibt währenddessen stumm. Danach prüfen Sie das Video mit „Vorschau ansehen“ und speichern es mit „MP4 speichern“. Voraussetzung ist ein Browser mit WebCodecs; der Track darf höchstens 10 Minuten lang sein.\nWährend der Aufnahme können Sie mit „Mikrofon zuschalten“ Ihre Stimme dazunehmen.\n„Zurücksetzen“ verwirft die Vorbereitung.",
       "facts": [],
       "provenance": [
         {
           "repo": "Visualizer",
-          "commit": "718419a",
+          "commit": "794ed32",
           "path": "src/components/sticky-player-bar/RecorderPopover.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "718419a",
-          "path": "src/components/RecorderPanel.vue"
-        },
-        {
-          "repo": "Visualizer",
-          "commit": "718419a",
+          "commit": "794ed32",
           "path": "src/components/recorder/RecorderTransportControls.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "718419a",
-          "path": "src/components/recorder/RecorderSettingsPanel.vue"
-        },
-        {
-          "repo": "Visualizer",
-          "commit": "718419a",
-          "path": "src/components/recorder/RecorderOfflineExport.vue"
-        },
-        {
-          "repo": "Visualizer",
-          "commit": "718419a",
+          "commit": "794ed32",
           "path": "src/components/recorder/RecorderMicSource.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "718419a",
-          "path": "src/composables/recorder/useRecorderSettings.ts"
+          "commit": "794ed32",
+          "path": "src/components/RecorderPanel.vue",
+          "lines": "80-140, 290-300"
         },
         {
           "repo": "Visualizer",
-          "commit": "718419a",
-          "path": "src/composables/recorder/useRecorderActions.ts"
+          "commit": "794ed32",
+          "path": "src/components/recorder/RecorderSettingsPanel.vue",
+          "lines": "30-60"
         },
         {
           "repo": "Visualizer",
-          "commit": "718419a",
-          "path": "src/lib/i18n/de.ts"
+          "commit": "794ed32",
+          "path": "src/composables/recorder/useRecorderSettings.ts",
+          "lines": "60-90"
         },
         {
           "repo": "Visualizer",
-          "commit": "718419a",
-          "path": "src/lib/i18n/en.ts"
+          "commit": "794ed32",
+          "path": "src/composables/recorder/useRecorderActions.ts",
+          "lines": "60-116"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/recorder/RecorderOfflineExport.vue",
+          "lines": "1-135"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/offlineExport/frameTiming.ts",
+          "lines": "9"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/keyboardShortcuts.ts",
+          "lines": "279-290"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "1188-1311"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/en.ts",
+          "lines": "1185-1308"
         }
-      ],
-      "approved": {
-        "hash": "1822d433e36f356e619a662baee308185dfb1c117f11f8a0c470048997a29e92",
-        "date": "2026-11-29",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "visualizer.bedienung.aufnahme-export.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Recording & export: record a video with Prepare, Start and Stop, quality and frame rate",
       "keywords": [
         "recording",
@@ -9725,68 +9877,83 @@
         "export offline",
         "hq",
         "add microphone",
-        "file name"
+        "file name",
+        "record video"
       ],
       "public_url": "https://kodinitools.com/visualizer/app?lang=en",
-      "content": "You record your video in the “Recording & export” window. The button is the red dot on the far right of the player bar; while recording the button pulses and shows a small extra dot.\nSteps:\n1. Choose “Video Quality” (Low, Med, High, V.High, Ultra, 4K, 4K+ or Max; default High) and “Recording Frame Rate” (30 fps as the recommended default or 60 fps for smoother motion on modern hardware).\n2. Click “Prepare”. The status changes from “IDLE” to “READY”.\n3. Click “Start” and play the music. Use “Pause” and “Resume” to interrupt.\n4. Click “Stop”.\nThe recording is then available as “WebM Download”. If “Auto-convert after recording” is on and the server is reachable, an MP4 is created as well (“MP4 Download”); otherwise click “Convert to MP4”. For the MP4, choose Preview, Medium, Social, High or Highest under “MP4 Conversion”. Optional: “GIF Export” and “HQ Frame Export”.\nWhen saving you set the file name; the extension is added.\n“Export offline” renders the current track frame by frame as MP4, without live recording. Keep the page open; the sound stays muted meanwhile. This works in Chrome and Edge.\nWhile recording you can add your voice with “Add microphone”.\n“Reset” discards the preparation.",
+      "content": "You record your video in the “Recording & export” window. The button is the red dot on the far right of the player bar; while recording the button pulses and shows a small extra dot.\nSteps:\n1. Choose “Video Quality” (Low, Med, High, V.High, Ultra, 4K, 4K+ or Max; default High) and “Recording Frame Rate” (30 fps as the recommended default or 60 fps for smoother motion on modern hardware).\n2. Click “Prepare”. The status changes from “IDLE” to “READY”.\n3. Click “Start” and play the music. Use “Pause” and “Resume” to interrupt.\n4. Click “Stop”. End the recording with this button: if you end it with the R key, no download buttons appear.\nThe recording is then available as “WebM Download”. “Auto-convert after recording” is on by default: if the server is reachable, the recording is uploaded and an MP4 is created (“MP4 Download”). If the switch is off, click “Convert to MP4”. Optional: “GIF Export” and “HQ Frame Export”, also via the server.\nWhen saving you set the file name; the extension is added.\n“Export offline” renders the current track frame by frame as MP4 in the browser, without live recording and without upload. Keep the page open; the sound stays muted meanwhile. Afterwards check the video with “Watch preview” and save it with “Save MP4”. It requires a browser with WebCodecs; the track may be at most 10 minutes long.\nWhile recording you can add your voice with “Add microphone”.\n“Reset” discards the preparation.",
       "facts": [],
       "provenance": [
         {
           "repo": "Visualizer",
-          "commit": "718419a",
+          "commit": "794ed32",
           "path": "src/components/sticky-player-bar/RecorderPopover.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "718419a",
-          "path": "src/components/RecorderPanel.vue"
-        },
-        {
-          "repo": "Visualizer",
-          "commit": "718419a",
+          "commit": "794ed32",
           "path": "src/components/recorder/RecorderTransportControls.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "718419a",
-          "path": "src/components/recorder/RecorderSettingsPanel.vue"
-        },
-        {
-          "repo": "Visualizer",
-          "commit": "718419a",
-          "path": "src/components/recorder/RecorderOfflineExport.vue"
-        },
-        {
-          "repo": "Visualizer",
-          "commit": "718419a",
+          "commit": "794ed32",
           "path": "src/components/recorder/RecorderMicSource.vue"
         },
         {
           "repo": "Visualizer",
-          "commit": "718419a",
-          "path": "src/composables/recorder/useRecorderSettings.ts"
+          "commit": "794ed32",
+          "path": "src/components/RecorderPanel.vue",
+          "lines": "80-140, 290-300"
         },
         {
           "repo": "Visualizer",
-          "commit": "718419a",
-          "path": "src/composables/recorder/useRecorderActions.ts"
+          "commit": "794ed32",
+          "path": "src/components/recorder/RecorderSettingsPanel.vue",
+          "lines": "30-60"
         },
         {
           "repo": "Visualizer",
-          "commit": "718419a",
-          "path": "src/lib/i18n/de.ts"
+          "commit": "794ed32",
+          "path": "src/composables/recorder/useRecorderSettings.ts",
+          "lines": "60-90"
         },
         {
           "repo": "Visualizer",
-          "commit": "718419a",
-          "path": "src/lib/i18n/en.ts"
+          "commit": "794ed32",
+          "path": "src/composables/recorder/useRecorderActions.ts",
+          "lines": "60-116"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/recorder/RecorderOfflineExport.vue",
+          "lines": "1-135"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/offlineExport/frameTiming.ts",
+          "lines": "9"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/keyboardShortcuts.ts",
+          "lines": "279-290"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "1188-1311"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/en.ts",
+          "lines": "1185-1308"
         }
-      ],
-      "approved": {
-        "hash": "32f89cb19e2bd0496caf201704ade372a2d3a8c2ba64d4ddf35715fdd436a7ae",
-        "date": "2026-11-29",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "visualizer.fehler.player-leiste-probleme.de",
@@ -9934,6 +10101,3290 @@
         "date": "2026-11-29",
         "by": "kodini"
       }
+    },
+    {
+      "id": "visualizer.ueberblick.visualizer.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "ueberblick",
+      "status": "entwurf",
+      "title": "Was kann der Audio-Visualizer alles, und wie ist er aufgebaut?",
+      "keywords": [
+        "überblick",
+        "was kann",
+        "funktionen",
+        "aufbau",
+        "aufgebaut",
+        "audio-visualizer",
+        "audio visualizer",
+        "musikvisualisierung",
+        "musikvideo",
+        "wo finde ich",
+        "öffnen",
+        "starten",
+        "visualizer starten",
+        "oberfläche",
+        "bereiche",
+        "was kann er alles",
+        "alle funktionen",
+        "alles"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/",
+      "content": "Der Audio-Visualizer macht aus Musik ein Video: Er zeigt animierte Visualisierungen, die auf Ihren Track reagieren, dazu Hintergründe, Bilder, Videos, Texte und einen Lauftext. Das Ergebnis zeichnen Sie als Video auf oder speichern es als Screenshot.\nÖffnen: Auf kodinitools.com/visualizer/ klicken Sie auf „Visualizer starten“. Die Arbeitsfläche liegt unter kodinitools.com/visualizer/app; „Zur Startseite“ oben führt zurück.\nAufbau der Arbeitsfläche:\n- Mitte: der Canvas mit der Vorschau. Liegen Bilder darauf, erscheint darüber die Leiste „Bilder auf Canvas“.\n- Links: „Lauftext (Ticker)“ und der Bereich für Bilder mit „Eigene Bilder“ und den Einstellungen des ausgewählten Bildes.\n- Rechts: „Audiodateien“ zum Laden Ihrer Musik.\n- Unten: die Player-Leiste mit Wiedergabe und den Fenstern, etwa „Visualizer“, „Presets“, „Canvas-Format“, „Canvas-Steuerung“, „Galerie“, „Video“, „Screenshot“, „Projekt speichern & öffnen“ und dem roten Aufnahme-Knopf.\nTypischer Ablauf: Musik laden, Visualizer wählen, Format festlegen (etwa für TikTok oder YouTube), gestalten, dann im Fenster „Aufnahme & Export“ aufnehmen.\nDie Gestaltung läuft im Browser. Nur einige Exporte (MP4-Umwandlung, GIF, HQ-Export) laufen über den KodiniTools-Server.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/VisualizerApp.vue",
+          "lines": "1-90"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/router/index.ts",
+          "lines": "14-19, 45-52"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/AppHeader.vue",
+          "lines": "1-27"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/FileUploadPanel.vue",
+          "lines": "1-80"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/MobilePanelBar.vue",
+          "lines": "1-75"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "3-12, 953-1007"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "visualizer.ueberblick.visualizer.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "ueberblick",
+      "status": "entwurf",
+      "title": "What can the Audio Visualizer do and how is it laid out?",
+      "keywords": [
+        "overview",
+        "what can it do",
+        "features",
+        "layout",
+        "laid out",
+        "audio visualizer",
+        "music visualization",
+        "music video",
+        "where do i find",
+        "open",
+        "start",
+        "start visualizer",
+        "interface",
+        "areas"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/?lang=en",
+      "content": "The Audio Visualizer turns music into a video: it shows animated visualizations that react to your track, plus backgrounds, images, videos, texts and a scrolling text. You record the result as a video or save it as a screenshot.\nOpen it: on kodinitools.com/visualizer/?lang=en click “Start Visualizer”. The workspace is at kodinitools.com/visualizer/app; “Back to Home” at the top takes you back.\nLayout of the workspace:\n- Center: the canvas with the preview. When images are on it, the bar “Images on Canvas” appears above it.\n- Left: “Scrolling Text (Ticker)” and the image area with “My Images” and the settings of the selected image.\n- Right: “Audio Files” for loading your music.\n- Bottom: the player bar with playback and the windows, such as “Visualizer”, “Presets”, “Canvas format”, “Canvas Control”, “Gallery”, “Video”, “Screenshot”, “Save & open project” and the red record button.\nTypical workflow: load music, choose a visualizer, set the format (for example for TikTok or YouTube), design, then record in the “Recording & export” window.\nThe design work runs in the browser. Only some exports (MP4 conversion, GIF, HQ export) use the KodiniTools server.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/VisualizerApp.vue",
+          "lines": "1-90"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/router/index.ts",
+          "lines": "14-19, 45-52"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/AppHeader.vue",
+          "lines": "1-27"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/FileUploadPanel.vue",
+          "lines": "1-80"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/MobilePanelBar.vue",
+          "lines": "1-75"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "3-12, 953-1007"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "visualizer.bedienung.lauftext.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Lauftext (Ticker) einblenden und gestalten",
+      "keywords": [
+        "lauftext",
+        "ticker",
+        "laufschrift",
+        "laufband",
+        "scrolling text",
+        "news ticker",
+        "text läuft durch",
+        "durchlaufender text",
+        "banner",
+        "laufrichtung",
+        "laufgeschwindigkeit",
+        "textband"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app",
+      "content": "Ein Lauftext ist ein Textband, das über den Canvas läuft.\n1. Klappen Sie links „Lauftext (Ticker)“ auf und schalten Sie „Aktiviert“ ein.\n2. Geben Sie unter „Text & Schrift“ Ihren „Text“ ein. Voreingestellt ist „Willkommen beim KodiniTools Visualizer •“.\nDie Einstellungen in den Abschnitten:\n- „Text & Schrift“: „Schriftart“ (Systemschriften und „Mitgelieferte Schriften“), „Fett“, „Buchstabenabstand“ (−5 bis 40), „Buchstabengröße“ (12 bis 200, voreingestellt 48) und „Textfarbe“.\n- „Umrandung & Schatten“: „Umrandung“ mit „Umrandungsfarbe“ und „Umrandungsdicke“, „Schatten“ mit „Schattenfarbe“ und „Schattendicke“.\n- „Hintergrund“: „Hintergrundfarbe“ des Bandes und „Hintergrund-Transparenz“ (0 bis 100 %, voreingestellt 70 %). Bei 0 % ist kein Band zu sehen, bei 100 % ist es deckend.\n- „Position & Bewegung“: „Vertikale Position“ (0 % oben, 100 % unten; voreingestellt unten), „Zentrieren“ setzt 50 %. „Laufrichtung“: „Nach links“ (Standard), „Nach rechts“, „Nach oben“ oder „Nach unten“; bei „Nach oben“ und „Nach unten“ heißt der Regler „Horizontale Position“. „Laufgeschwindigkeit“ von 10 bis 600 (voreingestellt 120).\n- „Audio-Reaktivität“: lässt den Lauftext auf die Musik reagieren.\nDas Symbol am Abschnitt („Diese Sektion zurücksetzen“) stellt nur diesen Abschnitt zurück.\nDer Lauftext liegt über allen anderen Ebenen und erscheint in Aufnahme und Screenshot. Er ist in Canvas-Presets und in der Projekt-Datei enthalten; seine Einstellungen merkt sich der Browser. Ist das Textfeld leer, wird kein Lauftext gezeigt.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/TickerPanel.vue",
+          "lines": "1-200, 240-290"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/stores/tickerStore.ts",
+          "lines": "18-90, 120-190"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/canvasManager/rendering/TickerRenderer.ts",
+          "lines": "60-140"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/composables/renderLoop/sceneRenderer.ts",
+          "lines": "198-212"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "1595-1646"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/en.ts",
+          "lines": "1591-1642"
+        }
+      ]
+    },
+    {
+      "id": "visualizer.bedienung.lauftext.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Show and style the scrolling text (ticker)",
+      "keywords": [
+        "scrolling text",
+        "ticker",
+        "news ticker",
+        "marquee",
+        "crawl",
+        "running text",
+        "text band",
+        "banner",
+        "direction",
+        "scroll speed",
+        "lauftext"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app?lang=en",
+      "content": "The scrolling text is a band of text that runs across the canvas.\n1. On the left, expand “Scrolling Text (Ticker)” and switch on “Enabled”.\n2. Enter your “Text” under “Text & Font”. The default is “Willkommen beim KodiniTools Visualizer •”.\nThe settings in the sections:\n- “Text & Font”: “Font” (system fonts and “Included fonts”), “Bold”, “Letter Spacing” (−5 to 40), “Font Size” (12 to 200, default 48) and “Text Color”.\n- “Outline & Shadow”: “Outline” with “Outline Color” and “Outline Thickness”, “Shadow” with “Shadow Color” and “Shadow Thickness”.\n- “Background”: “Background Color” of the band and “Background Transparency” (0 to 100 %, default 70 %). At 0 % no band is visible, at 100 % it is opaque.\n- “Position & Motion”: “Vertical Position” (0 % top, 100 % bottom; default bottom), “Center” sets 50 %. “Direction”: “To the left” (default), “To the right”, “Upwards” or “Downwards”; with “Upwards” and “Downwards” the slider is called “Horizontal Position”. “Scroll Speed” from 10 to 600 (default 120).\n- “Audio Reactivity”: makes the scrolling text react to the music.\nThe icon on a section (“Reset this section”) resets only that section.\nThe scrolling text sits above all other layers and appears in recordings and screenshots. It is included in canvas presets and in the project file; the browser remembers its settings. If the text field is empty, no scrolling text is shown.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/TickerPanel.vue",
+          "lines": "1-200, 240-290"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/stores/tickerStore.ts",
+          "lines": "18-90, 120-190"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/canvasManager/rendering/TickerRenderer.ts",
+          "lines": "60-140"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/composables/renderLoop/sceneRenderer.ts",
+          "lines": "198-212"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "1595-1646"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/en.ts",
+          "lines": "1591-1642"
+        }
+      ]
+    },
+    {
+      "id": "visualizer.bedienung.lauftext-audio-reaktiv.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Lauftext audio-reaktiv machen",
+      "keywords": [
+        "lauftext",
+        "ticker",
+        "zum beat",
+        "beat",
+        "pulsieren",
+        "tempo",
+        "geschwindigkeit",
+        "blitzen",
+        "deckkraft",
+        "lauftext-effekte",
+        "auf musik reagieren",
+        "im takt",
+        "blinken",
+        "im takt blinken"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app",
+      "content": "1. Klappen Sie im „Lauftext (Ticker)“ den Abschnitt „Audio-Reaktivität“ auf.\n2. Schalten Sie „Audio-Reaktiv“ ein und wählen Sie die „Audio-Quelle“, zum Beispiel Bass, Mitten, Höhen, Lautstärke oder eine Onset-Variante (springt nur auf Beats an).\n3. Wählen Sie ein Preset oder schalten Sie einzelne Effekte ein. Jeder Effekt hat eine eigene „Intensität“ und „Quelle“.\nDer Bereich funktioniert wie „Audio-Reaktiv“ für Bilder und Texte, mit Farb-, Transform-, Bewegungs-, Spezial- und Rhythmus-Effekten. Dazu kommen zwei „Lauftext-Effekte“:\n- „Tempo (Geschwindigkeit)“: Das Band läuft bei hohem Pegel schneller, bis zum Vierfachen der eingestellten Laufgeschwindigkeit.\n- „Deckkraft (Blitzen)“: Zwischen den Beats ist der Lauftext gedimmt, auf dem Beat voll sichtbar.\nFeineinstellungen wie „Glättung“, „Verstärken“, „Übergang“ und „Beat-Verstärkung“ wirken wie bei Bildern. Mit „Speichern“ und „Anwenden“ sichern Sie die Einstellungen im Browser und holen sie später zurück.\nDie Effekte wirken nur, während Audio läuft. Das Symbol „Diese Sektion zurücksetzen“ schaltet die Audio-Reaktivität aus und setzt sie zurück.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/TickerPanel.vue",
+          "lines": "195-212"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/ticker/TickerAudioReactive.vue",
+          "lines": "1-75"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/audio/audioReactiveConfig.ts",
+          "lines": "255-290"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/canvasManager/rendering/TickerRenderer.ts",
+          "lines": "25-40"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "1595-1646, 2149-2365"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/en.ts",
+          "lines": "1591-1642"
+        }
+      ]
+    },
+    {
+      "id": "visualizer.bedienung.lauftext-audio-reaktiv.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Audio-reactive scrolling text (ticker)",
+      "keywords": [
+        "scrolling text",
+        "ticker",
+        "to the beat",
+        "beat",
+        "pulse",
+        "tempo",
+        "speed",
+        "flash",
+        "opacity",
+        "ticker effects",
+        "ticker on the beat"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app?lang=en",
+      "content": "1. In “Scrolling Text (Ticker)”, expand the “Audio Reactivity” section.\n2. Switch on “Audio-Reactive” and choose the “Audio Source”, for example bass, mid, treble, volume or an onset variant (beats only).\n3. Pick a preset or switch on single effects. Each effect has its own “Intensity” and “Source”.\nThe area works like “Audio-Reactive” for images and texts, with color, transform, movement, special and rhythm effects. In addition there are two “Ticker effects”:\n- “Tempo (speed)”: the band runs faster at high levels, up to four times the set scroll speed.\n- “Opacity (flash)”: between beats the scrolling text is dimmed, on the beat it is fully visible.\nFine-tuning such as smoothing, gain, easing and beat boost works as for images. With “Save” and “Apply” you store the settings in the browser and bring them back later.\nThe effects are only visible while audio is playing. The “Reset this section” icon switches audio reactivity off and resets it.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/TickerPanel.vue",
+          "lines": "195-212"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/ticker/TickerAudioReactive.vue",
+          "lines": "1-75"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/audio/audioReactiveConfig.ts",
+          "lines": "255-290"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/canvasManager/rendering/TickerRenderer.ts",
+          "lines": "25-40"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "1595-1646, 2149-2365"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/en.ts",
+          "lines": "1591-1642"
+        }
+      ]
+    },
+    {
+      "id": "visualizer.bedienung.beat-drop-effekte.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Beat-Drop Effekte: Flash, Color Burst, Strobe und Vignette Puls",
+      "keywords": [
+        "beat-drop",
+        "beat drop",
+        "beat-drop effekte",
+        "flash",
+        "blitz",
+        "aufblitzen",
+        "color burst",
+        "farbblitz",
+        "strobe",
+        "stroboskop",
+        "vignette puls",
+        "vignette",
+        "beat",
+        "drop",
+        "ganzer canvas",
+        "bildfüllend",
+        "strobe-frequenz",
+        "frequenz"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app",
+      "content": "Beat-Drop Effekte lassen den ganzen Canvas auf Beats reagieren, etwa mit einem Lichtblitz.\n1. Öffnen Sie in der Player-Leiste „Canvas-Steuerung“.\n2. Schalten Sie bei „Beat-Drop Effekte“ den Schalter ein.\n3. Wählen Sie die „Quelle“: „Bass“ (Standard), „Mitten“, „Höhen“, „Lautstärke“, „Dynamisch“ oder eine Onset-Variante.\n4. Schalten Sie die gewünschten Effekte ein:\n- „Flash“: heller Blitz in einer wählbaren Farbe (voreingestellt Weiß). Regler „Intensität“ (70 %) und „Abklingen“ (60 %, wie schnell der Blitz verblasst).\n- „Color Burst“: farbige Überlagerung (voreingestellt Orange), „Intensität“ 60 %.\n- „Strobe“: schnelles An und Aus, „Frequenz“ 1 bis 30 Hz (voreingestellt 8 Hz) und „Intensität“ 80 %.\n- „Vignette Puls“: farbiger Rand, der auf dem Beat aufleuchtet (voreingestellt Rot), „Intensität“ 70 %.\nBeim Einschalten ist nur „Flash“ aktiv. Die Regler erscheinen, sobald ein Effekt eingeschaltet ist.\nDie Effekte liegen über Visualizer, Hintergrund, Bildern und Texten, aber unter dem Lauftext. Sie erscheinen in der Aufnahme. Ihre Einstellungen merkt sich der Browser; sie sind auch in der Projekt-Datei enthalten.\nStarkes Flackern (Strobe, Flash) kann für manche Menschen unangenehm sein; setzen Sie die Intensität bei Bedarf niedriger.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/CanvasControlPanel.vue",
+          "lines": "1-30"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/canvas-control/BeatDropSection.vue",
+          "lines": "1-140"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/stores/beatDropStore.ts",
+          "lines": "1-50"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/canvasManager/rendering/BeatDropRenderer.ts",
+          "lines": "1-60"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/composables/renderLoop/sceneRenderer.ts",
+          "lines": "198-212"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "1570-1592"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/en.ts",
+          "lines": "1566-1588"
+        }
+      ]
+    },
+    {
+      "id": "visualizer.bedienung.beat-drop-effekte.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Beat-drop effects: Flash, Color Burst, Strobe and Vignette Pulse",
+      "keywords": [
+        "beat-drop",
+        "beat drop",
+        "beat-drop effects",
+        "flash",
+        "color burst",
+        "strobe",
+        "stroboscope",
+        "vignette pulse",
+        "vignette",
+        "beat",
+        "drop",
+        "whole canvas",
+        "full frame",
+        "strobe frequency",
+        "frequency"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app?lang=en",
+      "content": "Beat-drop effects make the whole canvas react to beats, for example with a flash of light.\n1. Open “Canvas Control” in the player bar.\n2. Switch on the switch at “Beat-Drop Effects”.\n3. Choose the “Source”: “Bass” (default), “Mid”, “Treble”, “Volume”, “Dynamic” or an onset variant.\n4. Switch on the effects you want:\n- “Flash”: a bright flash in a color of your choice (default white). Sliders “Intensity” (70 %) and “Decay” (60 %, how quickly the flash fades).\n- “Color Burst”: a colored overlay (default orange), “Intensity” 60 %.\n- “Strobe”: fast on and off, “Rate” 1 to 30 Hz (default 8 Hz) and “Intensity” 80 %.\n- “Vignette Pulse”: a colored edge that lights up on the beat (default red), “Intensity” 70 %.\nWhen you switch it on, only “Flash” is active. The sliders appear once an effect is switched on.\nThe effects sit above the visualizer, background, images and texts, but below the scrolling text. They appear in the recording. The browser remembers the settings; they are also included in the project file.\nStrong flicker (Strobe, Flash) can be unpleasant for some people; lower the intensity if needed.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/CanvasControlPanel.vue",
+          "lines": "1-30"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/canvas-control/BeatDropSection.vue",
+          "lines": "1-140"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/stores/beatDropStore.ts",
+          "lines": "1-50"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/canvasManager/rendering/BeatDropRenderer.ts",
+          "lines": "1-60"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/composables/renderLoop/sceneRenderer.ts",
+          "lines": "198-212"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "1570-1592"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/en.ts",
+          "lines": "1566-1588"
+        }
+      ]
+    },
+    {
+      "id": "visualizer.bedienung.audio-effekte-canvas.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Audio-Reaktive Effekte für den ganzen Canvas",
+      "keywords": [
+        "audio-reaktive effekte",
+        "audio effekte",
+        "canvas effekte",
+        "helligkeit",
+        "sättigung",
+        "kontrast",
+        "farbton-rotation",
+        "pulsierung",
+        "glow",
+        "farb-tint",
+        "tint",
+        "vignette",
+        "zoom-punch",
+        "bpm-puls",
+        "frequenz-split",
+        "rhythmus & kamera",
+        "kamera wackeln",
+        "ganzes bild"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app",
+      "content": "Diese Effekte verändern das gesamte Bild des Canvas passend zur Musik.\n1. Öffnen Sie in der Player-Leiste „Canvas-Steuerung“ und klappen Sie unten „Audio-Reaktive Effekte“ auf.\n2. Schalten Sie „Effekte aktiv“ ein. Voreingestellt ist dann „Helligkeit“ eingeschaltet.\n3. Schalten Sie weitere Effekte ein und stellen Sie sie ein:\n- „Helligkeit“, „Sättigung“ und „Kontrast“: Regler „Min“ (bei Stille) und „Max“ (bei Spitzenpegel) in Prozent.\n- „Farbton-Rotation“: „Bereich“ bis 360°.\n- „Pulsierung“ (Stärke), „Glow“ und „Farb-Tint“ (je mit „Farbe“ und „Intensität“) sowie „Vignette“.\nDiese Effekte haben je eine eigene „Quelle“: Bass, Mitten, Höhen, Lautstärke oder eine Onset-Variante.\n- Gruppe „Rhythmus & Kamera“: „Zoom-Punch (Beat)“, „Vignette-Puls (Beat)“, „BPM-Puls“ und „Frequenz-Split“, jeweils mit „Stärke“ oder „Intensität“. Sie folgen dem Beat.\nDie Effekte wirken auf Visualizer, Hintergrund, Bilder und Texte, nicht auf den Lauftext. Sie erscheinen in der Aufnahme; die Einstellungen merkt sich der Browser.\nUnterschied zu anderen Effekten: „Effekte (Post-Processing)“ gilt nur für den Visualizer, „Audio-Reaktiv“ beim Bild, Text oder Hintergrund nur für dieses Element.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/CanvasControlPanel.vue",
+          "lines": "1-30"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/AudioFxPanel.vue",
+          "lines": "1-60"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/data/audioFxEffects.ts",
+          "lines": "30-95"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/stores/audioFxStore.ts",
+          "lines": "1-80"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/composables/renderLoop/sceneRenderer.ts",
+          "lines": "198-212"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "2855-2880"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/en.ts",
+          "lines": "2840-2865"
+        }
+      ]
+    },
+    {
+      "id": "visualizer.bedienung.audio-effekte-canvas.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Audio-reactive effects for the whole canvas",
+      "keywords": [
+        "audio-reactive effects",
+        "audio effects",
+        "canvas effects",
+        "brightness",
+        "saturation",
+        "contrast",
+        "hue rotation",
+        "pulse",
+        "glow",
+        "color tint",
+        "tint",
+        "vignette",
+        "zoom punch",
+        "bpm pulse",
+        "frequency split",
+        "rhythm & camera",
+        "camera shake",
+        "whole picture"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app?lang=en",
+      "content": "These effects alter the entire picture of the canvas in time with the music.\n1. Open “Canvas Control” in the player bar and expand “Audio-Reactive Effects” at the bottom.\n2. Switch on “Effects active”. “Brightness” is then switched on by default.\n3. Switch on and adjust further effects:\n- “Brightness”, “Saturation” and “Contrast”: sliders “Min” (in silence) and “Max” (at peak level) in percent.\n- “Hue Rotation”: “Range” up to 360°.\n- “Pulse” (strength), “Glow” and “Color Tint” (each with “Color” and “Intensity”) and “Vignette”.\nThese effects each have their own “Source”: bass, mid, treble, volume or an onset variant.\n- Group “Rhythm & Camera”: “Zoom Punch (Beat)”, “Vignette Pulse (Beat)”, “BPM Pulse” and “Frequency Split”, each with “Strength” or “Intensity”. They follow the beat.\nThe effects act on the visualizer, background, images and texts, not on the scrolling text. They appear in the recording; the browser remembers the settings.\nDifference to other effects: “Effects (post-processing)” only applies to the visualizer, “Audio-Reactive” on an image, text or background only to that element.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/CanvasControlPanel.vue",
+          "lines": "1-30"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/AudioFxPanel.vue",
+          "lines": "1-60"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/data/audioFxEffects.ts",
+          "lines": "30-95"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/stores/audioFxStore.ts",
+          "lines": "1-80"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/composables/renderLoop/sceneRenderer.ts",
+          "lines": "198-212"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "2855-2880"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/en.ts",
+          "lines": "2840-2865"
+        }
+      ]
+    },
+    {
+      "id": "visualizer.bedienung.eigene-bilder.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Eigene Bilder hochladen und auf den Canvas legen",
+      "keywords": [
+        "bild hochladen",
+        "bilder hochladen",
+        "eigene bilder",
+        "foto",
+        "fotos",
+        "logo",
+        "bild einfügen",
+        "bild hinzufügen",
+        "auf canvas",
+        "platzieren",
+        "platzierung",
+        "zeichnen",
+        "bereich ziehen",
+        "mehrere bilder",
+        "jpg",
+        "png",
+        "webp",
+        "gif"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app",
+      "content": "Eigene Bilder laden Sie links im Bereich „Eigene Bilder“.\n1. Klicken Sie auf die Fläche „Klicken zum Hochladen“ oder fügen Sie ein kopiertes Bild mit Strg+V ein. Mehrere Bilder auf einmal sind möglich (JPG, PNG, GIF, WebP).\n2. Klicken Sie ein Bild an. Weitere wählen Sie mit dem Kontrollkästchen oder Strg+Klick dazu, einen Bereich mit Shift+Klick. „Alle auswählen“ und „Auswahl aufheben“ helfen dabei.\n3. Bringen Sie die Auswahl auf den Canvas:\n- Ein Bild: Stellen Sie unter „Platzierung“ „Effekt“ (z. B. „Einblenden“, „Schieben“, „Zoom“, „Hüpfen“, „Drehen“, „Elastisch“; voreingestellt „Keiner“), „Dauer“ (0,1 bis 5 s, voreingestellt 1 s), „Größe“ (1x bis 8x) und den Versatz X/Y ein. Dann „Platzieren“ (Mitte des Canvas) oder „Zeichnen“ und mit der Maus den Bereich auf dem Canvas ziehen.\n- Mehrere Bilder: „N Bilder auf Canvas“ legt alle auf einmal ab.\n- Oder ein Bild direkt auf den Canvas ziehen.\nIst genau ein Bild ausgewählt, stehen auch „Als Hintergrund“ und „Als Workspace-Hintergrund“ bereit. Ein Doppelklick öffnet eine Vorschau.\nMit dem Papierkorb am Bild entfernen Sie es aus „Eigene Bilder“, mit „Alle löschen“ alle.\nDie Bilder werden im Browser verarbeitet und dafür nicht hochgeladen. Nach dem Neuladen der Seite sind sie nicht mehr da; dauerhaft sichern Sie sie mit „Projekt-Datei speichern“.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/FotoPanel.vue",
+          "lines": "1-90"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/foto-panel/ImageUploadSection.vue",
+          "lines": "1-200, 280-290"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/foto-panel/PlacementSettings.vue",
+          "lines": "1-70"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/imagePlacementSettings.ts",
+          "lines": "30-70"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/composables/useImageGallery.ts",
+          "lines": "1-80"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "2149-2230, 2793-2813"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/en.ts",
+          "lines": "2141-2222, 2778-2798"
+        }
+      ]
+    },
+    {
+      "id": "visualizer.bedienung.eigene-bilder.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Upload your own images and put them on the canvas",
+      "keywords": [
+        "upload image",
+        "upload images",
+        "my images",
+        "own images",
+        "photo",
+        "photos",
+        "logo",
+        "insert image",
+        "add image",
+        "on canvas",
+        "place",
+        "placement",
+        "draw",
+        "drag area",
+        "several images",
+        "jpg",
+        "png",
+        "webp",
+        "gif"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app?lang=en",
+      "content": "You load your own images on the left in the “My Images” area.\n1. Click the “Click to upload” area or paste a copied image with Ctrl+V. Several images at once are possible (JPG, PNG, GIF, WebP).\n2. Click an image. Add more with the checkbox or Ctrl+click, a range with Shift+click. “Select all” and “Deselect all” help with this.\n3. Put the selection on the canvas:\n- One image: under “Placement” set “Effect” (e.g. “Fade”, “Slide”, “Zoom”, “Bounce”, “Spin”, “Elastic”; default “None”), “Duration” (0.1 to 5 s, default 1 s), “Size” (1x to 8x) and the X/Y offset. Then click “Place” (center of the canvas) or “Draw” and drag the area on the canvas with the mouse.\n- Several images: “N images on Canvas” places all of them at once.\n- Or drag an image straight onto the canvas.\nWhen exactly one image is selected, “As Background” and “As Workspace Background” are available too. A double-click opens a preview.\nThe trash icon on an image removes it from “My Images”, “Delete all” removes all of them.\nThe images are processed in the browser and are not uploaded for this. After reloading the page they are gone; save them permanently with “Save project file”.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/FotoPanel.vue",
+          "lines": "1-90"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/foto-panel/ImageUploadSection.vue",
+          "lines": "1-200, 280-290"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/foto-panel/PlacementSettings.vue",
+          "lines": "1-70"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/imagePlacementSettings.ts",
+          "lines": "30-70"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/composables/useImageGallery.ts",
+          "lines": "1-80"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "2149-2230, 2793-2813"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/en.ts",
+          "lines": "2141-2222, 2778-2798"
+        }
+      ]
+    },
+    {
+      "id": "visualizer.bedienung.bild-bearbeiten.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Bild auf dem Canvas bearbeiten: Position, Größe, Ebenen, Drehen und Spiegeln",
+      "keywords": [
+        "bild bearbeiten",
+        "bild verschieben",
+        "bild vergrößern",
+        "bild verkleinern",
+        "größe ändern",
+        "position",
+        "an canvas anpassen",
+        "füllen",
+        "einpassen",
+        "strecken",
+        "seitenverhältnis",
+        "ebenen",
+        "nach vorne",
+        "nach hinten",
+        "hinter visualizer",
+        "drehen",
+        "rotation",
+        "spiegeln",
+        "bild hinter den visualizer",
+        "hinter visualizer rendern"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app",
+      "content": "Klicken Sie ein Bild auf dem Canvas an. Links unter „Eigene Bilder“ erscheinen dann seine Einstellungen. Auf dem Canvas können Sie es auch direkt mit der Maus ziehen.\n- „Ebenen“: Mit den Pfeilen bringen Sie das Bild ganz nach vorne, eine Ebene hoch, eine Ebene runter oder ganz nach hinten. „Hinter Visualizer rendern“ legt es hinter den Visualizer.\n- „Position & Größe“: Regler für die Mitte (X und Y in Prozent) sowie „Breite“ und „Höhe“. Mit „Seitenverhältnis beibehalten“ ändern sich beide gemeinsam.\n- „An Canvas anpassen“: „Füllen“ (füllt Canvas bzw. Workspace, Überstand wird abgeschnitten), „Einpassen“ (ganzes Bild sichtbar und zentriert) oder „Strecken“ (exakt auf Canvas-Größe, ggf. verzerrt).\n- „Rotation“: „Drehwinkel“ von −180° bis 180°.\n- „Spiegeln“: „Horizontal spiegeln“ und „Vertikal“.\nDarunter folgen „Animation“, Filter, „Schatten“ und „Rahmen“.\nTastatur: Pfeiltasten verschieben das ausgewählte Bild (mit Umschalt in größeren Schritten), Strg+Pfeiltasten ändern die Größe, Entf löscht es, Strg+D dupliziert es. Esc hebt die Auswahl auf.\n„Position & Größe“ gibt es nur für normale Bilder auf dem Canvas, nicht für Hintergrundbilder und Slideshow-Bilder.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/foto-panel/ImageFiltersPanel.vue",
+          "lines": "1-130"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/foto-panel/image-filters/PositionSizeControls.vue",
+          "lines": "1-120"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/foto-panel/image-filters/LayerControls.vue",
+          "lines": "1-60"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/foto-panel/image-filters/layerActions.ts",
+          "lines": "1-15"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/foto-panel/image-filters/RotationControls.vue",
+          "lines": "1-36"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/foto-panel/image-filters/FlipControls.vue",
+          "lines": "1-33"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "2155-2175, 2196-2240"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/en.ts",
+          "lines": "2147-2167, 2188-2232"
+        }
+      ]
+    },
+    {
+      "id": "visualizer.bedienung.bild-bearbeiten.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Edit an image on the canvas: position, size, layers, rotate and flip",
+      "keywords": [
+        "edit image",
+        "move image",
+        "enlarge image",
+        "shrink image",
+        "resize",
+        "position",
+        "fit to canvas",
+        "fill",
+        "fit",
+        "stretch",
+        "aspect ratio",
+        "layers",
+        "bring to front",
+        "send to back",
+        "behind visualizer",
+        "rotate",
+        "rotation",
+        "flip",
+        "mirror",
+        "image behind the visualizer",
+        "render behind visualizer"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app?lang=en",
+      "content": "Click an image on the canvas. Its settings then appear on the left below “My Images”. On the canvas you can also drag it directly with the mouse.\n- “Layers”: with the arrows you bring the image to the front, one layer up, one layer down or to the back. “Render behind visualizer” puts it behind the visualizer.\n- “Position & size”: sliders for the center (X and Y in percent) as well as “Width” and “Height”. With “Keep aspect ratio” both change together.\n- “Fit to canvas”: “Fill” (fills the canvas or workspace, overflow is cropped), “Fit” (whole image visible and centered) or “Stretch” (exactly the canvas size, may be distorted).\n- “Rotation”: “Rotation angle” from −180° to 180°.\n- “Flip”: “Flip horizontal” and “Vertical”.\nBelow follow “Animation”, filters, “Shadow” and “Border”.\nKeyboard: arrow keys move the selected image (with Shift in larger steps), Ctrl+arrow keys change the size, Delete removes it, Ctrl+D duplicates it. Esc clears the selection.\n“Position & size” is only available for normal images on the canvas, not for background images and slideshow images.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/foto-panel/ImageFiltersPanel.vue",
+          "lines": "1-130"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/foto-panel/image-filters/PositionSizeControls.vue",
+          "lines": "1-120"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/foto-panel/image-filters/LayerControls.vue",
+          "lines": "1-60"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/foto-panel/image-filters/layerActions.ts",
+          "lines": "1-15"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/foto-panel/image-filters/RotationControls.vue",
+          "lines": "1-36"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/foto-panel/image-filters/FlipControls.vue",
+          "lines": "1-33"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "2155-2175, 2196-2240"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/en.ts",
+          "lines": "2147-2167, 2188-2232"
+        }
+      ]
+    },
+    {
+      "id": "visualizer.bedienung.bild-filter.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Bildfilter, Filter-Presets, Schatten und Rahmen für Bilder",
+      "keywords": [
+        "filter",
+        "bildfilter",
+        "filter-preset",
+        "vintage",
+        "schwarz/weiß",
+        "schwarzweiß",
+        "warm",
+        "kühl",
+        "dramatisch",
+        "weich",
+        "lebendig",
+        "helligkeit",
+        "kontrast",
+        "sättigung",
+        "deckkraft",
+        "transparenz",
+        "weichzeichner",
+        "unscharf",
+        "farbton",
+        "schatten",
+        "rahmen",
+        "bildkontur"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app",
+      "content": "Filter gelten für das ausgewählte Bild. Klicken Sie es auf dem Canvas an; die Regler stehen links unter „Eigene Bilder“.\n- „Filter-Preset“: „Kein Filter“, „Vintage“, „Schwarz/Weiß“, „Warm“, „Kühl“, „Dramatisch“, „Weich“ oder „Lebendig“.\n- Einzelne Regler: „Helligkeit“, „Kontrast“ und „Sättigung“ (0 bis 200 %), „Deckkraft“ (0 bis 100 %), „Weichzeichner“ (0 bis 20) und „Farbton“ (−180° bis 180°).\n- „Schatten“: „Farbe“, „Unschärfe“ (0 bis 50) sowie Versatz „Horizontal“ und „Vertikal“ (−50 bis 50).\n- „Rahmen“: „Rahmenfarbe“, „Stärke“ (0 bis 50) und „Deckkraft“.\nNeben dem Filter-Preset nehmen „Rückgängig“ und „Wiederholen“ einzelne Filteränderungen zurück; „Zurücksetzen“ stellt alle Filter des Bildes zurück.\nFilter verändern nur die Darstellung im Visualizer, nicht Ihre Originaldatei. Sie erscheinen in Aufnahme und Screenshot. Auf die Musik reagierende Effekte stellen Sie im Fenster „Audio-Reaktiv (Bild)“ ein.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/foto-panel/image-filters/PresetAndHistory.vue",
+          "lines": "1-90"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/foto-panel/image-filters/BasicFilters.vue",
+          "lines": "1-100"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/foto-panel/image-filters/ShadowControls.vue",
+          "lines": "1-90"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/foto-panel/image-filters/BorderControls.vue",
+          "lines": "1-76"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/fotoManager.ts",
+          "lines": "315-395"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "2180-2195, 2238-2270"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/en.ts",
+          "lines": "2172-2187, 2230-2262"
+        }
+      ]
+    },
+    {
+      "id": "visualizer.bedienung.bild-filter.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Image filters, filter presets, shadow and border for images",
+      "keywords": [
+        "filter",
+        "image filter",
+        "filter preset",
+        "vintage",
+        "black/white",
+        "black and white",
+        "warm",
+        "cool",
+        "dramatic",
+        "soft",
+        "vivid",
+        "brightness",
+        "contrast",
+        "saturation",
+        "opacity",
+        "transparency",
+        "blur",
+        "hue",
+        "shadow",
+        "border",
+        "frame"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app?lang=en",
+      "content": "Filters apply to the selected image. Click it on the canvas; the sliders are on the left below “My Images”.\n- “Filter Preset”: “No Filter”, “Vintage”, “Black/White”, “Warm”, “Cool”, “Dramatic”, “Soft” or “Vivid”.\n- Single sliders: “Brightness”, “Contrast” and “Saturation” (0 to 200 %), “Opacity” (0 to 100 %), “Blur” (0 to 20) and “Hue” (−180° to 180°).\n- “Shadow”: “Color”, “Blur” (0 to 50) and the “Horizontal” and “Vertical” offset (−50 to 50).\n- “Border”: “Border Color”, “Width” (0 to 50) and “Opacity”.\nNext to the filter preset, “Undo” and “Redo” take back single filter changes; “Reset” resets all filters of the image.\nFilters only change how the image looks in the visualizer, not your original file. They appear in recordings and screenshots. Effects that react to the music are set in the “Audio reactive (image)” window.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/foto-panel/image-filters/PresetAndHistory.vue",
+          "lines": "1-90"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/foto-panel/image-filters/BasicFilters.vue",
+          "lines": "1-100"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/foto-panel/image-filters/ShadowControls.vue",
+          "lines": "1-90"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/foto-panel/image-filters/BorderControls.vue",
+          "lines": "1-76"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/fotoManager.ts",
+          "lines": "315-395"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "2180-2195, 2238-2270"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/en.ts",
+          "lines": "2172-2187, 2230-2262"
+        }
+      ]
+    },
+    {
+      "id": "visualizer.bedienung.bild-animation.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Bilder animiert einblenden: Animation beim Hinzufügen und für ein Bild",
+      "keywords": [
+        "bild animation",
+        "bild animieren",
+        "einblenden",
+        "ausblenden",
+        "fade",
+        "skalieren",
+        "scale",
+        "hereingleiten",
+        "slide",
+        "animation beim hinzufügen",
+        "animation neu starten",
+        "bild erscheint",
+        "auf ausgewähltes bild übertragen",
+        "bild einblenden lassen"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app",
+      "content": "Bilder können wie Texte animiert erscheinen. Es gibt zwei Bereiche dafür:\n- „Animation beim Hinzufügen“ (links, sobald Sie unter „Eigene Bilder“ ein Bild markiert haben): gilt für Bilder, die Sie ab jetzt hinzufügen, auf den Canvas (Platzieren, Zeichnen, Ziehen, mehrere auf einmal), als Hintergrund oder als Workspace-Hintergrund.\n- „Animation“ eines Bildes (links in den Einstellungen, wenn ein Bild auf dem Canvas ausgewählt ist): gilt nur für dieses Bild und startet, sobald es erscheint.\nIn beiden stehen dieselben drei Effekte wie bei Texten: „Einblend-Effekt (Fade)“, „Skalierungs-Effekt (Scale)“ und „Hereingleit-Effekt (Slide)“, jeder mit eigenem Schalter, Richtung, Dauer und Wiederholung. Beim ausgewählten Bild startet „Neustart“ die Animation zur Kontrolle erneut.\nIst ein Canvas-Bild ausgewählt, während Sie „Animation beim Hinzufügen“ ändern, weist ein Hinweis darauf hin, dass diese Einstellungen nicht für das ausgewählte Bild gelten. Mit „Auf ausgewähltes Bild übertragen“ übernehmen Sie sie trotzdem dafür.\nUnabhängig davon legt „Platzierung“ mit „Effekt“ und „Dauer“ fest, wie ein einzelnes Bild beim „Platzieren“ auftaucht.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/foto-panel/ImageUploadSection.vue",
+          "lines": "174-195, 265-280"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/foto-panel/ImageFiltersPanel.vue",
+          "lines": "10-20, 120-130"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/foto-panel/image-animation/ImageAnimationSections.vue",
+          "lines": "1-75"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/FotoPanel.vue",
+          "lines": "195-225"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "2171-2183"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/en.ts",
+          "lines": "2163-2175"
+        }
+      ]
+    },
+    {
+      "id": "visualizer.bedienung.bild-animation.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Animate images: animation when adding and for one image",
+      "keywords": [
+        "image animation",
+        "animate image",
+        "fade in",
+        "fade out",
+        "fade",
+        "scale",
+        "slide in",
+        "slide",
+        "animation when adding",
+        "restart animation",
+        "image appears",
+        "apply to selected image",
+        "make image fade in"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app?lang=en",
+      "content": "Images can appear animated just like texts. There are two areas for this:\n- “Animation when adding” (on the left, as soon as you have marked an image under “My Images”): applies to images you add from now on, to the canvas (place, draw, drag, several at once), as background or as workspace background.\n- An image's “Animation” (on the left in the settings when an image on the canvas is selected): applies only to this image and starts as soon as it appears.\nBoth offer the same three effects as texts: “Fade Effect”, “Scale Effect” and “Slide Effect”, each with its own switch, direction, duration and repetition. For the selected image, “Restart” plays the animation again so you can check it.\nIf a canvas image is selected while you change “Animation when adding”, a note points out that these settings do not apply to the selected image. “Apply to selected image” transfers them anyway.\nSeparately, “Placement” with “Effect” and “Duration” decides how a single image shows up when you click “Place”.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/foto-panel/ImageUploadSection.vue",
+          "lines": "174-195, 265-280"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/foto-panel/ImageFiltersPanel.vue",
+          "lines": "10-20, 120-130"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/foto-panel/image-animation/ImageAnimationSections.vue",
+          "lines": "1-75"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/FotoPanel.vue",
+          "lines": "195-225"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "2171-2183"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/en.ts",
+          "lines": "2163-2175"
+        }
+      ]
+    },
+    {
+      "id": "visualizer.bedienung.bilder-leiste.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Leiste „Bilder auf Canvas“: Bilder auswählen, ordnen, ersetzen und löschen",
+      "keywords": [
+        "bilder auf canvas",
+        "bildleiste",
+        "vorschaubilder",
+        "miniaturen",
+        "bild ersetzen",
+        "bild austauschen",
+        "reihenfolge",
+        "ebenenreihenfolge",
+        "bildinformationen",
+        "bildvorschau",
+        "alle löschen",
+        "bild löschen",
+        "aus galerie"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app",
+      "content": "Sobald Bilder auf dem Canvas liegen, erscheint darüber die Leiste „Bilder auf Canvas“ mit einer Miniatur je Bild.\n- Klick auf eine Miniatur wählt das Bild aus; links erscheinen seine Einstellungen.\n- Ziehen einer Miniatur an eine andere Stelle ändert die Ebenenreihenfolge.\n- Das X an der Miniatur löscht das Bild vom Canvas, „Alle löschen“ entfernt alle Bilder vom Canvas. Beides lässt sich mit „Rückgängig“ (Strg+Z) zurücknehmen.\n- Doppelklick öffnet „Bildvorschau“ mit „Bildinformationen“: Dateiname, Ebene, Abmessungen, Position und Größe.\nBild ersetzen: In der „Bildvorschau“ wählen Sie unter „Ersetzen mit“ „Bild hochladen“ oder „Aus Galerie“. Es erscheint „Neues Bild Vorschau“; mit „Ersetzen bestätigen“ tauschen Sie das Bild aus, „Abbrechen“ behält das alte.\nDie Leiste zeigt nur Bilder auf dem Canvas. Ihre hochgeladenen Bilder finden Sie links unter „Eigene Bilder“, Texte im Text-Verzeichnis und Videos im Fenster „Video“.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/VisualizerApp.vue",
+          "lines": "19-65"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/canvas-bar/ImageThumbnailBar.vue",
+          "lines": "1-70"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/canvas-bar/ImagePreviewModal.vue",
+          "lines": "1-95"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/composables/useCanvasImages.ts",
+          "lines": "55-135, 265-282"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "953-980"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/en.ts",
+          "lines": "952-979"
+        }
+      ]
+    },
+    {
+      "id": "visualizer.bedienung.bilder-leiste.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "“Images on Canvas” bar: select, arrange, replace and delete images",
+      "keywords": [
+        "images on canvas",
+        "image bar",
+        "thumbnails",
+        "replace image",
+        "swap image",
+        "order",
+        "layer order",
+        "image information",
+        "image preview",
+        "delete all",
+        "delete image",
+        "from gallery"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app?lang=en",
+      "content": "As soon as images are on the canvas, the bar “Images on Canvas” appears above it with one thumbnail per image.\n- Clicking a thumbnail selects the image; its settings appear on the left.\n- Dragging a thumbnail to another position changes the layer order.\n- The X on the thumbnail deletes the image from the canvas, “Delete all” removes all images from the canvas. Both can be taken back with “Undo” (Ctrl+Z).\n- A double-click opens “Image Preview” with “Image Information”: file name, layer, dimensions, position and size.\nReplace an image: in the “Image Preview”, choose “Upload Image” or “From Gallery” under “Replace with”. “New Image Preview” appears; “Confirm Replace” swaps the image, “Cancel” keeps the old one.\nThe bar only shows images on the canvas. Your uploaded images are on the left under “My Images”, texts in the text directory and videos in the “Video” window.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/VisualizerApp.vue",
+          "lines": "19-65"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/canvas-bar/ImageThumbnailBar.vue",
+          "lines": "1-70"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/canvas-bar/ImagePreviewModal.vue",
+          "lines": "1-95"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/composables/useCanvasImages.ts",
+          "lines": "55-135, 265-282"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "953-980"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/en.ts",
+          "lines": "952-979"
+        }
+      ]
+    },
+    {
+      "id": "visualizer.fehler.bild-probleme.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "Bilder im Visualizer: häufige Probleme und Lösungen",
+      "keywords": [
+        "bild problem",
+        "bild wird nicht angezeigt",
+        "bild lädt nicht",
+        "fehler beim laden des bildes",
+        "bild weg",
+        "bilder weg",
+        "bilder nach neuladen",
+        "filter wirkt nicht",
+        "workspace",
+        "social media workspace",
+        "heic",
+        "bild fehlt",
+        "bild erscheint nicht",
+        "nicht auf dem canvas"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app",
+      "content": "- „Fehler beim Laden des Bildes“ oder „Ein oder mehrere Bilder konnten nicht geladen werden“: Die Datei ist kein Bild, das Ihr Browser lesen kann. Nutzen Sie JPG, PNG, GIF oder WebP. iPhone-Fotos im HEIC-Format wandeln Sie vorher um, zum Beispiel mit dem Bildkonverter.\n- „Bitte wählen Sie zuerst einen Social Media Workspace aus“: „Als Workspace-Hintergrund“ braucht ein Format. Wählen Sie es in der Player-Leiste unter „Canvas-Format“.\n- Die Regler links ändern nichts: Es ist kein Bild auf dem Canvas ausgewählt. Klicken Sie das Bild auf dem Canvas oder in der Leiste „Bilder auf Canvas“ an.\n- „Position & Größe“ fehlt: Diese Regler gibt es nicht für Hintergrund- und Slideshow-Bilder.\n- Die Animation wirkt beim ausgewählten Bild nicht: „Animation beim Hinzufügen“ gilt nur für neu hinzugefügte Bilder. Nutzen Sie „Auf ausgewähltes Bild übertragen“ oder die „Animation“ des Bildes.\n- Das Bild liegt hinter dem Visualizer oder ist verdeckt: Schalten Sie „Hinter Visualizer rendern“ aus oder bringen Sie es unter „Ebenen“ nach vorne.\n- Versehentlich gelöscht: „Rückgängig“ (Strg+Z) holt Bilder auf dem Canvas zurück.\n- Nach dem Neuladen sind die Bilder weg: Hochgeladene Bilder werden nicht im Browser gespeichert. Sichern Sie Ihre Arbeit mit „Projekt-Datei speichern“.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/foto-panel/ImageUploadSection.vue",
+          "lines": "1-200"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/FotoPanel.vue",
+          "lines": "225-250"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/foto-panel/ImageFiltersPanel.vue",
+          "lines": "110-130"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/composables/useImageGallery.ts",
+          "lines": "1-80"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "2149-2230, 2639-2702"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/en.ts",
+          "lines": "2141-2222, 2628-2691"
+        }
+      ]
+    },
+    {
+      "id": "visualizer.fehler.bild-probleme.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "Images in the visualizer: common problems and solutions",
+      "keywords": [
+        "image problem",
+        "image not shown",
+        "image does not load",
+        "error loading image",
+        "image gone",
+        "images gone",
+        "images after reload",
+        "filter does nothing",
+        "workspace",
+        "social media workspace",
+        "heic",
+        "image missing",
+        "image does not appear",
+        "not on the canvas"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app?lang=en",
+      "content": "- “Error loading image” or “One or more images could not be loaded”: the file is not an image your browser can read. Use JPG, PNG, GIF or WebP. Convert iPhone photos in HEIC format first, for example with the Image Converter.\n- “Please select a Social Media Workspace first”: “As Workspace Background” needs a format. Choose it in the player bar under “Canvas format”.\n- The sliders on the left change nothing: no image on the canvas is selected. Click the image on the canvas or in the “Images on Canvas” bar.\n- “Position & size” is missing: these sliders are not available for background and slideshow images.\n- The animation has no effect on the selected image: “Animation when adding” only applies to newly added images. Use “Apply to selected image” or the image's own “Animation”.\n- The image is behind the visualizer or hidden: switch off “Render behind visualizer” or bring it to the front under “Layers”.\n- Deleted by mistake: “Undo” (Ctrl+Z) brings back images on the canvas.\n- The images are gone after reloading: uploaded images are not stored in the browser. Save your work with “Save project file”.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/foto-panel/ImageUploadSection.vue",
+          "lines": "1-200"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/FotoPanel.vue",
+          "lines": "225-250"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/foto-panel/ImageFiltersPanel.vue",
+          "lines": "110-130"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/composables/useImageGallery.ts",
+          "lines": "1-80"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "2149-2230, 2639-2702"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/en.ts",
+          "lines": "2141-2222, 2628-2691"
+        }
+      ]
+    },
+    {
+      "id": "visualizer.bedienung.mp4-konvertierung.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "MP4 aus der Aufnahme erstellen (MP4 Konvertierung)",
+      "keywords": [
+        "mp4",
+        "mp4 konvertierung",
+        "zu mp4 konvertieren",
+        "mp4 download",
+        "auto-konvertierung",
+        "umwandeln",
+        "konvertieren",
+        "preview",
+        "medium",
+        "social",
+        "high",
+        "highest",
+        "h.264",
+        "video als mp4",
+        "webm in mp4",
+        "mp4-qualität wählen",
+        "welche qualität"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app",
+      "content": "Die Aufnahme entsteht im Browser als WebM. Eine MP4-Datei erstellt der KodiniTools-Server daraus.\nEinstellungen im Fenster „Aufnahme & Export“ unter „MP4 Konvertierung“:\n- Die Anzeige daneben meldet „FFmpeg Server verfügbar“ oder „FFmpeg Server nicht erreichbar“.\n- „Auto-Konvertierung nach Aufnahme“ ist voreingestellt eingeschaltet. Dann wird die Aufnahme nach „Stop“ automatisch zum Server übertragen und umgewandelt.\n- Qualität: „Preview“ (schnell, niedrige Qualität), „Medium“ (gute Balance), „Social“ (optimiert für Social Media, voreingestellt), „High“ oder „Highest“ (maximale Qualität). Die Auswahl erscheint bei eingeschalteter Auto-Konvertierung und gilt auch für die manuelle Umwandlung.\nAblauf: Während der Umwandlung zeigt ein Fenster „Dein Video wird konvertiert“; lassen Sie die Seite offen. „Abbrechen“ stoppt die Umwandlung. Bei „MP4 bereit!“ klicken Sie auf „MP4 Download“ und legen den Dateinamen fest.\nIst die Auto-Konvertierung aus, klicken Sie nach der Aufnahme auf „Zu MP4 konvertieren“.\nDie MP4 nutzt H.264 mit AAC-Ton. Kurz nach dem Download fordert die Seite das Löschen der Datei auf dem Server an; das X („Schließen und Server-Datei löschen“) löscht sie sofort. Nicht abgeholte Dateien löscht der Server automatisch nach 1 Stunde. Hochgeladen werden höchstens 5 GB.\nOhne Server: „Offline exportieren“ erstellt eine MP4 direkt im Browser.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/recorder/RecorderSettingsPanel.vue",
+          "lines": "40-60"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/composables/recorder/useRecorderSettings.ts",
+          "lines": "60-90"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/composables/recorder/useRecorderActions.ts",
+          "lines": "93-116"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/composables/useServerConversion.ts",
+          "lines": "1-114"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/RecorderPanel.vue",
+          "lines": "108-150"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/recorder/RecorderConversionOverlay.vue",
+          "lines": "1-30"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "server/routes/api.js",
+          "lines": "57-60, 201-225, 395-420, 613-675"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "server/services/ffmpegService.js",
+          "lines": "120-175"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "1210-1232, 1306-1310"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/en.ts",
+          "lines": "1207-1229, 1303-1307"
+        }
+      ]
+    },
+    {
+      "id": "visualizer.bedienung.mp4-konvertierung.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Create an MP4 from the recording (MP4 conversion)",
+      "keywords": [
+        "mp4",
+        "mp4 conversion",
+        "convert to mp4",
+        "mp4 download",
+        "auto-convert",
+        "convert",
+        "conversion",
+        "preview",
+        "medium",
+        "social",
+        "high",
+        "highest",
+        "h.264",
+        "video as mp4",
+        "webm to mp4",
+        "choose mp4 quality",
+        "which quality"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app?lang=en",
+      "content": "The recording is created in the browser as WebM. The KodiniTools server makes an MP4 file from it.\nSettings in the “Recording & export” window under “MP4 Conversion”:\n- The indicator next to it shows “FFmpeg Server available” or “FFmpeg Server unavailable”.\n- “Auto-convert after recording” is switched on by default. The recording is then sent to the server automatically after “Stop” and converted.\n- Quality: “Preview” (fast, lower quality), “Medium” (good balance), “Social” (optimized for social media, default), “High” or “Highest” (maximum quality). The choice appears while auto-convert is on and also applies to manual conversion.\nProcess: during the conversion a window shows “Your video is being converted”; keep the page open. “Cancel” stops the conversion. When “MP4 ready!” appears, click “MP4 Download” and set the file name.\nIf auto-convert is off, click “Convert to MP4” after the recording.\nThe MP4 uses H.264 with AAC audio. Shortly after the download the page asks the server to delete the file; the X (“Close and delete server file”) deletes it right away. Files that are not collected are deleted by the server automatically after 1 hour. Uploads are limited to 5 GB.\nWithout the server: “Export offline” creates an MP4 directly in the browser.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/recorder/RecorderSettingsPanel.vue",
+          "lines": "40-60"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/composables/recorder/useRecorderSettings.ts",
+          "lines": "60-90"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/composables/recorder/useRecorderActions.ts",
+          "lines": "93-116"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/composables/useServerConversion.ts",
+          "lines": "1-114"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/RecorderPanel.vue",
+          "lines": "108-150"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/recorder/RecorderConversionOverlay.vue",
+          "lines": "1-30"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "server/routes/api.js",
+          "lines": "57-60, 201-225, 395-420, 613-675"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "server/services/ffmpegService.js",
+          "lines": "120-175"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "1210-1232, 1306-1310"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/en.ts",
+          "lines": "1207-1229, 1303-1307"
+        }
+      ]
+    },
+    {
+      "id": "visualizer.bedienung.gif-export.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Animiertes GIF aus der Aufnahme erstellen (GIF Export)",
+      "keywords": [
+        "gif",
+        "gif export",
+        "animiertes gif",
+        "als gif exportieren",
+        "gif download",
+        "gif erstellen",
+        "fps",
+        "breite",
+        "loop",
+        "gif nach aufnahme erstellen",
+        "gif größe",
+        "wie groß wird das gif",
+        "dateigröße"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app",
+      "content": "Ein GIF erstellt der KodiniTools-Server aus Ihrer Aufnahme. Der Server muss erreichbar sein.\n1. Schalten Sie im Fenster „Aufnahme & Export“ unter „GIF Export“ „GIF nach Aufnahme erstellen“ ein (voreingestellt aus).\n2. Wählen Sie „FPS“ (10, 15 oder 20; voreingestellt 15) und „Breite“ (320, 480 oder 640 Pixel; voreingestellt 480). Die Höhe ergibt sich aus dem Seitenverhältnis.\n3. Nehmen Sie wie gewohnt mit „Vorbereiten“, „Start“ und „Stop“ auf. Danach wird die Aufnahme hochgeladen und umgewandelt („Erstelle GIF...“).\n4. Bei „GIF bereit!“ klicken Sie auf „GIF Download“.\nHaben Sie den Schalter erst nach der Aufnahme eingeschaltet und ist die Auto-Konvertierung zu MP4 aus, erscheint der Knopf „Als GIF exportieren“ für die letzte Aufnahme.\nEin GIF hat keinen Ton und höchstens 256 Farben; Farbverläufe können daher stufig wirken. Für lange Videos ist MP4 besser geeignet.\nLöschen: Kurz nach dem Download fordert die Seite das Löschen auf dem Server an; das X löscht sofort, sonst löscht der Server die Datei nach 1 Stunde.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/recorder/RecorderSettingsPanel.vue",
+          "lines": "62-94, 150-160"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/composables/useGifConversion.ts",
+          "lines": "1-86"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/composables/recorder/useRecorderActions.ts",
+          "lines": "93-105"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/RecorderPanel.vue",
+          "lines": "60-100"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "server/routes/api.js",
+          "lines": "707-730, 790-830"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "1236-1245"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/en.ts",
+          "lines": "1233-1242"
+        }
+      ]
+    },
+    {
+      "id": "visualizer.bedienung.gif-export.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Create an animated GIF from the recording (GIF export)",
+      "keywords": [
+        "gif",
+        "gif export",
+        "animated gif",
+        "export as gif",
+        "gif download",
+        "create gif",
+        "fps",
+        "width",
+        "loop",
+        "create gif after recording",
+        "gif size",
+        "how big",
+        "file size"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app?lang=en",
+      "content": "The KodiniTools server creates a GIF from your recording. The server must be reachable.\n1. In the “Recording & export” window, switch on “Create GIF after recording” under “GIF Export” (off by default).\n2. Choose “FPS” (10, 15 or 20; default 15) and “Width” (320, 480 or 640 pixels; default 480). The height follows the aspect ratio.\n3. Record as usual with “Prepare”, “Start” and “Stop”. The recording is then uploaded and converted (“Creating GIF...”).\n4. When “GIF ready!” appears, click “GIF Download”.\nIf you switched it on only after the recording and auto-convert to MP4 is off, the button “Export as GIF” appears for the last recording.\nA GIF has no sound and at most 256 colors, so gradients can look banded. MP4 is better suited for long videos.\nDeletion: shortly after the download the page asks the server to delete the file; the X deletes it right away, otherwise the server deletes it after 1 hour.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/recorder/RecorderSettingsPanel.vue",
+          "lines": "62-94, 150-160"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/composables/useGifConversion.ts",
+          "lines": "1-86"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/composables/recorder/useRecorderActions.ts",
+          "lines": "93-105"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/RecorderPanel.vue",
+          "lines": "60-100"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "server/routes/api.js",
+          "lines": "707-730, 790-830"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "1236-1245"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/en.ts",
+          "lines": "1233-1242"
+        }
+      ]
+    },
+    {
+      "id": "visualizer.bedienung.hq-frame-export.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "HQ Frame Export: ruckelfreies MP4 Bild für Bild",
+      "keywords": [
+        "hq",
+        "hq export",
+        "hq frame export",
+        "frame export",
+        "high quality",
+        "hohe qualität",
+        "ruckelt",
+        "ruckeln",
+        "ruckelfrei",
+        "flüssig",
+        "hq mp4 download",
+        "einzelbilder",
+        "24 fps",
+        "60 fps"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app",
+      "content": "Der HQ Frame Export hilft, wenn die normale Aufnahme bei aufwendigen Visualizern ruckelt. Dabei werden Einzelbilder erfasst und auf dem KodiniTools-Server zu einer MP4 zusammengesetzt.\n1. Schalten Sie im Fenster „Aufnahme & Export“ unter „HQ Frame Export“ „HQ Export nach Aufnahme“ ein (voreingestellt aus, nur bei erreichbarem Server).\n2. Wählen Sie „FPS“: 24, 30 (voreingestellt) oder 60.\n3. Klicken Sie auf „Vorbereiten“ und „Start“. Während der Aufnahme zeigt das Fenster „Frames werden erfasst“ mit der Anzahl; die Bilder werden schon dabei an den Server übertragen.\n4. Nach „Stop“ folgen „Frames werden hochgeladen...“ (mit der Tonspur) und „FFmpeg assembliert...“.\n5. Bei „HQ Export bereit!“ klicken Sie auf „HQ MP4 Download“.\nStarten Sie die Aufnahme mit dem Knopf „Start“; über die Taste R gestartet, läuft der HQ-Export nicht mit.\nLöschen: Die Einzelbilder und die Tonspur entfernt der Server nach dem Zusammensetzen. Das fertige Video löscht er kurz nach dem Download, mit dem X sofort oder sonst nach 1 Stunde.\nOhne Server-Upload gibt es eine ähnliche Bild-für-Bild-Ausgabe mit „Offline exportieren“.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/recorder/RecorderSettingsPanel.vue",
+          "lines": "96-120, 150-160"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/composables/useHqExport.ts",
+          "lines": "1-157"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/composables/recorder/useRecorderActions.ts",
+          "lines": "60-105"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/RecorderPanel.vue",
+          "lines": "36-60"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "server/routes/api.js",
+          "lines": "1017-1178"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "1287-1299"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/en.ts",
+          "lines": "1284-1296"
+        }
+      ]
+    },
+    {
+      "id": "visualizer.bedienung.hq-frame-export.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "HQ frame export: stutter-free MP4 frame by frame",
+      "keywords": [
+        "hq",
+        "hq export",
+        "hq frame export",
+        "frame export",
+        "high quality",
+        "stutters",
+        "stuttering",
+        "choppy",
+        "smooth",
+        "hq mp4 download",
+        "single frames",
+        "24 fps",
+        "60 fps"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app?lang=en",
+      "content": "The HQ frame export helps when the normal recording stutters with complex visualizers. Single frames are captured and assembled into an MP4 on the KodiniTools server.\n1. In the “Recording & export” window, switch on “HQ Export after recording” under “HQ Frame Export” (off by default, only when the server is reachable).\n2. Choose “FPS”: 24, 30 (default) or 60.\n3. Click “Prepare” and “Start”. During the recording the window shows “Capturing frames” with the count; the frames are already sent to the server meanwhile.\n4. After “Stop” you see “Uploading frames...” (with the audio track) and “FFmpeg assembling...”.\n5. When “HQ Export ready!” appears, click “HQ MP4 Download”.\nStart the recording with the “Start” button; when started with the R key, the HQ export does not run.\nDeletion: the server removes the frames and the audio track after assembling. It deletes the finished video shortly after the download, right away with the X, or otherwise after 1 hour.\nWithout a server upload, “Export offline” gives a similar frame-by-frame output.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/recorder/RecorderSettingsPanel.vue",
+          "lines": "96-120, 150-160"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/composables/useHqExport.ts",
+          "lines": "1-157"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/composables/recorder/useRecorderActions.ts",
+          "lines": "60-105"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/RecorderPanel.vue",
+          "lines": "36-60"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "server/routes/api.js",
+          "lines": "1017-1178"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "1287-1299"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/en.ts",
+          "lines": "1284-1296"
+        }
+      ]
+    },
+    {
+      "id": "visualizer.bedienung.offline-export.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Offline-Export: MP4 im Browser erstellen, ohne Live-Aufnahme und ohne Upload",
+      "keywords": [
+        "offline export",
+        "offline exportieren",
+        "offline-export",
+        "mp4 speichern",
+        "ohne upload",
+        "ohne server",
+        "im browser",
+        "bild für bild",
+        "schneller als echtzeit",
+        "vorschau ansehen",
+        "verwerfen",
+        "webcodecs",
+        "10 minuten"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app",
+      "content": "„Offline exportieren“ rendert den aktuellen Track Bild für Bild als MP4, ohne dass Sie ihn live abspielen und aufnehmen. Alles geschieht in Ihrem Browser; es wird nichts hochgeladen.\n1. Laden Sie einen Track (oder nutzen Sie „Ohne Track abspielen“) und stellen Sie die Audio-Quelle auf „Player“.\n2. Stellen Sie im Fenster „Aufnahme & Export“ „Video-Qualität“ und „Aufnahme-Bildrate“ ein; sie gelten auch hier.\n3. Klicken Sie unter „Offline-Export“ auf „Offline exportieren“. Ein Fenster zeigt den Fortschritt („Bild … von …“) und das Tempo („… × Echtzeit“). Lassen Sie die Seite offen; der Ton bleibt währenddessen stumm. „Abbrechen“ beendet den Export.\n4. Bei „Offline-Export fertig“ prüfen Sie das Video mit „Vorschau ansehen“ und klicken dann auf „MP4 speichern“, oder Sie verwerfen es mit „Verwerfen“.\nVoraussetzungen und Grenzen:\n- Ihr Browser muss Videos selbst kodieren können (WebCodecs). Die Meldung im Werkzeug nennt Chrome und Edge.\n- Der Track darf höchstens 10 Minuten lang sein.\n- Das Mikrofon lässt sich nicht offline exportieren.\n- Während einer laufenden Aufnahme ist der Offline-Export nicht möglich.\nOb der Export schneller oder langsamer als Echtzeit läuft, hängt von Szene und Gerät ab.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/recorder/RecorderOfflineExport.vue",
+          "lines": "1-135, 215-255"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/composables/recorder/useOfflineExport.ts",
+          "lines": "95-170"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/offlineExport/frameTiming.ts",
+          "lines": "1-12"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/offlineExport/mp4Writer.ts",
+          "lines": "35-45"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/RecorderPanel.vue",
+          "lines": "150-172"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "1262-1286"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/en.ts",
+          "lines": "1259-1283"
+        }
+      ]
+    },
+    {
+      "id": "visualizer.bedienung.offline-export.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Offline export: create an MP4 in the browser, without live recording and without upload",
+      "keywords": [
+        "offline export",
+        "export offline",
+        "save mp4",
+        "without upload",
+        "without server",
+        "in the browser",
+        "frame by frame",
+        "faster than real time",
+        "watch preview",
+        "discard",
+        "webcodecs",
+        "10 minutes"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app?lang=en",
+      "content": "“Export offline” renders the current track frame by frame as MP4, without you having to play and record it live. Everything happens in your browser; nothing is uploaded.\n1. Load a track (or use “Play without a track”) and set the audio source to “Player”.\n2. In the “Recording & export” window, set “Video Quality” and “Recording Frame Rate”; they apply here as well.\n3. Under “Offline export” click “Export offline”. A window shows the progress (“Frame … of …”) and the speed (“… × real time”). Keep the page open; the sound stays muted meanwhile. “Cancel” stops the export.\n4. When “Offline export ready” appears, check the video with “Watch preview” and then click “Save MP4”, or throw it away with “Discard”.\nRequirements and limits:\n- Your browser must be able to encode video itself (WebCodecs). The message in the tool names Chrome and Edge.\n- The track may be at most 10 minutes long.\n- The microphone cannot be exported offline.\n- Offline export is not possible during a running recording.\nWhether the export runs faster or slower than real time depends on the scene and the device.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/recorder/RecorderOfflineExport.vue",
+          "lines": "1-135, 215-255"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/composables/recorder/useOfflineExport.ts",
+          "lines": "95-170"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/offlineExport/frameTiming.ts",
+          "lines": "1-12"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/offlineExport/mp4Writer.ts",
+          "lines": "35-45"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/RecorderPanel.vue",
+          "lines": "150-172"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "1262-1286"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/en.ts",
+          "lines": "1259-1283"
+        }
+      ]
+    },
+    {
+      "id": "visualizer.faq.export-wahl.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Welches Exportformat soll ich wählen: WebM, MP4, Offline, HQ oder GIF?",
+      "keywords": [
+        "welches format",
+        "exportformat",
+        "export format",
+        "welcher export",
+        "webm oder mp4",
+        "mp4 oder webm",
+        "unterschied",
+        "tiktok",
+        "instagram",
+        "youtube",
+        "whatsapp",
+        "beste qualität",
+        "kleinste datei",
+        "export vergleich"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app",
+      "content": "Kurz gesagt: Für Social Media eignet sich meist MP4. Ohne Upload erhalten Sie MP4 mit „Offline exportieren“.\n- „WebM Download“: die Aufnahme direkt aus dem Browser, ohne Server. Kleinste Datei, gut für Web und Landingpages. Manche Plattformen und Programme nehmen WebM nicht an.\n- MP4 (Konvertierung): die Aufnahme, auf dem KodiniTools-Server umgewandelt. Gut für TikTok, Instagram, YouTube und Messenger. Voreingestellt geschieht das nach jeder Aufnahme automatisch.\n- „Offline exportieren“: MP4 Bild für Bild im Browser, ohne Live-Aufnahme und ohne Upload. Für Tracks bis 10 Minuten in Browsern mit WebCodecs.\n- „HQ Frame Export“: MP4 aus Einzelbildern über den Server, wenn die normale Aufnahme bei aufwendigen Szenen ruckelt.\n- „GIF Export“: kurze, tonlose Schleifen, etwa für Webseiten oder Chats.\nFormat und Auflösung (zum Beispiel 1080×1920 für TikTok und Reels) legen Sie vorher unter „Canvas-Format“ fest; die Qualität bestimmen „Video-Qualität“ und „Aufnahme-Bildrate“.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/RecorderPanel.vue",
+          "lines": "36-172"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/recorder/RecorderSettingsPanel.vue",
+          "lines": "1-120"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/recorder/RecorderOfflineExport.vue",
+          "lines": "1-10"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "1188-1299"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/en.ts",
+          "lines": "1185-1296"
+        }
+      ]
+    },
+    {
+      "id": "visualizer.faq.export-wahl.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "faq",
+      "status": "entwurf",
+      "title": "Which export format should I choose: WebM, MP4, offline, HQ or GIF?",
+      "keywords": [
+        "which format",
+        "export format",
+        "which export",
+        "webm or mp4",
+        "mp4 or webm",
+        "difference",
+        "tiktok",
+        "instagram",
+        "youtube",
+        "whatsapp",
+        "best quality",
+        "smallest file",
+        "export comparison"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app?lang=en",
+      "content": "In short: MP4 is usually best for social media. Without uploading you get MP4 with “Export offline”.\n- “WebM Download”: the recording straight from the browser, without the server. Smallest file, good for the web and landing pages. Some platforms and programs do not accept WebM.\n- MP4 (conversion): the recording, converted on the KodiniTools server. Good for TikTok, Instagram, YouTube and messengers. By default this happens automatically after every recording.\n- “Export offline”: MP4 frame by frame in the browser, without live recording and without upload. For tracks up to 10 minutes in browsers with WebCodecs.\n- “HQ Frame Export”: MP4 from single frames via the server, when the normal recording stutters with complex scenes.\n- “GIF Export”: short loops without sound, for example for websites or chats.\nSet the format and resolution (for example 1080×1920 for TikTok and Reels) beforehand under “Canvas format”; the quality is set by “Video Quality” and “Recording Frame Rate”.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/RecorderPanel.vue",
+          "lines": "36-172"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/recorder/RecorderSettingsPanel.vue",
+          "lines": "1-120"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/recorder/RecorderOfflineExport.vue",
+          "lines": "1-10"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "1188-1299"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/en.ts",
+          "lines": "1185-1296"
+        }
+      ]
+    },
+    {
+      "id": "visualizer.technik.export-datenschutz.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Werden meine Aufnahmen hochgeladen? Was der Visualizer an den Server sendet und wann es gelöscht wird",
+      "keywords": [
+        "datenschutz",
+        "hochgeladen",
+        "upload",
+        "server",
+        "gelöscht",
+        "löschen",
+        "privat",
+        "aufnahme hochladen",
+        "ohne upload",
+        "lokal",
+        "upload-modus",
+        "direkt",
+        "auto-konvertierung ausschalten",
+        "upload verhindern",
+        "nicht hochladen"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app",
+      "content": "Im Browser bleiben: Ihre Musik, eigene Bilder und Videos, die Gestaltung, die Aufnahme als WebM und „Offline exportieren“.\nAn den KodiniTools-Server gehen nur diese Exporte, jeweils wenn der Server erreichbar ist:\n- MP4-Konvertierung: die fertige Aufnahme mit Bild und Ton. Achtung: „Auto-Konvertierung nach Aufnahme“ ist voreingestellt eingeschaltet, die Übertragung geschieht dann nach jedem „Stop“ automatisch.\n- „GIF nach Aufnahme erstellen“: die Aufnahme (voreingestellt aus).\n- „HQ Export nach Aufnahme“: Einzelbilder schon während der Aufnahme, danach die Tonspur (voreingestellt aus).\nGanz ohne Upload: Schalten Sie diese drei Schalter vor der Aufnahme aus und speichern Sie mit „WebM Download“, oder verwenden Sie „Offline exportieren“ für MP4. Die Einstellung „Upload-Modus“ („Automatisch“, „Server“, „Direkt“) hat derzeit keine Wirkung; maßgeblich sind die drei Schalter.\nLöschen: Die hochgeladene Ausgangsdatei löscht der Server nach der Umwandlung. Das Ergebnis löscht er auf Anforderung der Seite kurz nach dem Download, mit dem X („Schließen und Server-Datei löschen“) sofort, sonst automatisch nach 1 Stunde.\nGalerie-Bilder und mitgelieferte Schriften lädt der Browser von kodinitools.com.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/composables/recorder/useRecorderSettings.ts",
+          "lines": "60-75"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/composables/recorder/useRecorderActions.ts",
+          "lines": "60-105"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/recorder.ts",
+          "lines": "745-758"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/stores/recorderStore.ts",
+          "lines": "395-420"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/composables/useServerConversion.ts",
+          "lines": "80-100"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/composables/useGifConversion.ts",
+          "lines": "50-70"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/composables/useHqExport.ts",
+          "lines": "30-60, 140-150"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "server/routes/api.js",
+          "lines": "57-60, 112-135, 395-420, 613-675, 1017-1178"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "1210-1225"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "visualizer.technik.export-datenschutz.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Are my recordings uploaded? What the visualizer sends to the server and when it is deleted",
+      "keywords": [
+        "privacy",
+        "uploaded",
+        "upload",
+        "server",
+        "deleted",
+        "delete",
+        "stored",
+        "private",
+        "upload recording",
+        "without upload",
+        "local",
+        "upload mode",
+        "direct",
+        "turn off auto-convert",
+        "how long",
+        "prevent upload",
+        "avoid upload",
+        "do not upload"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app?lang=en",
+      "content": "Staying in the browser: your music, your own images and videos, the design, the recording as WebM and “Export offline”.\nOnly these exports go to the KodiniTools server, each when the server is reachable:\n- MP4 conversion: the finished recording with picture and sound. Note: “Auto-convert after recording” is switched on by default, so the transfer then happens automatically after every “Stop”.\n- “Create GIF after recording”: the recording (off by default).\n- “HQ Export after recording”: single frames already during the recording, then the audio track (off by default).\nNo upload at all: switch these three switches off before recording and save with “WebM Download”, or use “Export offline” for MP4. The “Upload Mode” setting (“Auto”, “Server”, “Direct”) currently has no effect; the three switches are what counts.\nDeletion: the server deletes the uploaded source file after the conversion. It deletes the result when the page asks for it shortly after the download, right away with the X (“Close and delete server file”), otherwise automatically after 1 hour.\nGallery images and included fonts are loaded by the browser from kodinitools.com.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/composables/recorder/useRecorderSettings.ts",
+          "lines": "60-75"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/composables/recorder/useRecorderActions.ts",
+          "lines": "60-105"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/recorder.ts",
+          "lines": "745-758"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/stores/recorderStore.ts",
+          "lines": "395-420"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/composables/useServerConversion.ts",
+          "lines": "80-100"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/composables/useGifConversion.ts",
+          "lines": "50-70"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/composables/useHqExport.ts",
+          "lines": "30-60, 140-150"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "server/routes/api.js",
+          "lines": "57-60, 112-135, 395-420, 613-675, 1017-1178"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "1210-1225"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "visualizer.fehler.export-probleme.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "Aufnahme und Export: häufige Probleme und Lösungen",
+      "keywords": [
+        "export fehler",
+        "export problem",
+        "konvertierung fehlgeschlagen",
+        "ffmpeg server nicht erreichbar",
+        "gif-erstellung fehlgeschlagen",
+        "hq export fehlgeschlagen",
+        "offline-export fehlgeschlagen",
+        "webcodecs",
+        "kein download",
+        "download fehlt",
+        "video speichern klappt nicht",
+        "speicherort",
+        "download-ordner",
+        "mikrofon offline"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app",
+      "content": "- „FFmpeg Server nicht erreichbar“: MP4-, GIF- und HQ-Export sind dann nicht bedienbar. Laden Sie die Seite später neu. Bis dahin speichern Sie mit „WebM Download“ oder „Offline exportieren“.\n- „Konvertierung fehlgeschlagen!“ oder „GIF-Erstellung fehlgeschlagen!“: Klicken Sie auf „Erneut versuchen“. Prüfen Sie die Internetverbindung und lassen Sie die Seite während der Umwandlung offen.\n- „HQ Export fehlgeschlagen“: Nehmen Sie erneut auf und starten Sie dabei mit dem Knopf „Start“.\n- Nach dem Beenden erscheinen keine Download-Knöpfe: Die Aufnahme wurde mit der Taste R beendet. Klicken Sie zum Beenden auf „Stop“; nur dann stehen „WebM Download“ und die Umwandlungen bereit.\n- „Offline-Export fehlgeschlagen“ mit\n• „Dein Browser kann Videos nicht selbst kodieren (WebCodecs)“: anderen Browser verwenden, die Meldung nennt Chrome oder Edge.\n• „Laden Sie zuerst einen Track …“: Track laden oder Stille hinzufügen.\n• „Der Track ist länger als 10 Minuten“: kürzeren Track nutzen oder live aufnehmen.\n• „Das Mikrofon lässt sich nicht offline exportieren“: Audio-Quelle auf „Player“ stellen.\n• „Eine Audiodatei konnte nicht gelesen werden“: Datei z. B. als MP3 neu speichern.\n- Speicherort: Erlaubt Ihr Browser keine Ordnerwahl, landet die Datei im Download-Ordner, oder der Browser fragt nach dem Ort, wenn das in seinen Einstellungen aktiviert ist.\n- Die Aufnahme ruckelt: niedrigere „Video-Qualität“ oder 30 fps wählen, „HQ Frame Export“ oder „Offline exportieren“ nutzen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/recorder/RecorderSettingsPanel.vue",
+          "lines": "40-120"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/RecorderPanel.vue",
+          "lines": "36-172"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/recorder/RecorderOfflineExport.vue",
+          "lines": "215-235"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/composables/recorder/useOfflineExport.ts",
+          "lines": "150-170"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/keyboardShortcuts.ts",
+          "lines": "270-300"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/composables/recorder/useRecorderActions.ts",
+          "lines": "93-105"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "1214-1300"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/en.ts",
+          "lines": "1211-1297"
+        }
+      ]
+    },
+    {
+      "id": "visualizer.fehler.export-probleme.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "entwurf",
+      "title": "Recording and export: common problems and solutions",
+      "keywords": [
+        "export error",
+        "export problem",
+        "conversion failed",
+        "ffmpeg server unavailable",
+        "gif creation failed",
+        "hq export failed",
+        "offline export failed",
+        "webcodecs",
+        "no download",
+        "download missing",
+        "video not saved",
+        "save location",
+        "downloads folder",
+        "microphone offline"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app?lang=en",
+      "content": "- “FFmpeg Server unavailable”: MP4, GIF and HQ export cannot be used then. Reload the page later. Until then, save with “WebM Download” or “Export offline”.\n- “Conversion failed!” or “GIF creation failed!”: click “Retry”. Check the internet connection and keep the page open during the conversion.\n- “HQ Export failed”: record again and start with the “Start” button.\n- No download buttons appear after finishing: the recording was ended with the R key. Click “Stop” to finish; only then are “WebM Download” and the conversions available.\n- “Offline export failed” with\n• “Your browser cannot encode video itself (WebCodecs)”: use another browser, the message names Chrome or Edge.\n• “Load a track first …”: load a track or add silence.\n• “The track is longer than 10 minutes”: use a shorter track or record live.\n• “The microphone cannot be exported offline”: set the audio source to “Player”.\n• “An audio file could not be read”: save the file again, e.g. as MP3.\n- Save location: if your browser does not allow choosing a folder, the file goes to the downloads folder, or the browser asks for the location if that is enabled in its settings.\n- The recording stutters: choose a lower “Video Quality” or 30 fps, or use “HQ Frame Export” or “Export offline”.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/recorder/RecorderSettingsPanel.vue",
+          "lines": "40-120"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/RecorderPanel.vue",
+          "lines": "36-172"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/recorder/RecorderOfflineExport.vue",
+          "lines": "215-235"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/composables/recorder/useOfflineExport.ts",
+          "lines": "150-170"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/keyboardShortcuts.ts",
+          "lines": "270-300"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/composables/recorder/useRecorderActions.ts",
+          "lines": "93-105"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "1214-1300"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/en.ts",
+          "lines": "1211-1297"
+        }
+      ]
+    },
+    {
+      "id": "visualizer.bedienung.tastenkuerzel.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Tastenkürzel im Audio-Visualizer",
+      "keywords": [
+        "tastenkürzel",
+        "tastaturkürzel",
+        "shortcuts",
+        "tastatur",
+        "leertaste",
+        "hotkeys",
+        "kürzel",
+        "strg+z",
+        "strg+d",
+        "pfeiltasten",
+        "taste r",
+        "taste p",
+        "taste g",
+        "taste m",
+        "esc"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app",
+      "content": "Wiedergabe:\n- Leertaste: Play/Pause.\n- M: Beat-Marker an der aktuellen Stelle setzen. Umschalt+M: Ton stumm/an.\n- Pfeil links/rechts: vorheriger/nächster Track (nur, wenn kein Objekt ausgewählt ist).\nAusgewähltes Objekt (Bild, Text, Form, Video):\n- Pfeiltasten: verschieben (5 Pixel, mit Umschalt 20 Pixel).\n- Strg+Pfeiltasten: Größe ändern (5 bzw. mit Umschalt 20 Pixel).\n- Entf oder Rücktaste: löschen. Strg+D: duplizieren. Strg+C / Strg+V: kopieren und einfügen.\n- Esc: Auswahl aufheben.\nAufnahme:\n- P: Aufnahme vorbereiten. R: vorbereitete Aufnahme starten bzw. beenden. Beenden Sie besser mit dem Knopf „Stop“: Mit R beendet erscheinen keine Download-Knöpfe, und der HQ-Export läuft nur beim Start über den Knopf.\nSonstiges:\n- G: Raster ein/aus.\n- Strg+Z: Rückgängig. Strg+Umschalt+Z oder Strg+Y: Wiederholen.\n- Ein einzelner Buchstabe ohne Auswahl öffnet den Texteditor mit diesem Zeichen.\nAuf dem Mac gilt Cmd statt Strg. In Eingabefeldern wirken die Kürzel nicht.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/keyboard/shortcutRules.ts",
+          "lines": "40-175"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/keyboardShortcuts.ts",
+          "lines": "115-135, 265-300"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "2826-2834"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "visualizer.bedienung.tastenkuerzel.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Keyboard shortcuts in the Audio Visualizer",
+      "keywords": [
+        "keyboard shortcuts",
+        "shortcuts",
+        "keyboard",
+        "space bar",
+        "hotkeys",
+        "keys",
+        "ctrl+z",
+        "ctrl+d",
+        "arrow keys",
+        "r key",
+        "p key",
+        "g key",
+        "m key",
+        "esc"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app?lang=en",
+      "content": "Playback:\n- Space: play/pause.\n- M: set a beat marker at the current position. Shift+M: mute/unmute.\n- Left/right arrow: previous/next track (only when no object is selected).\nSelected object (image, text, shape, video):\n- Arrow keys: move (5 pixels, with Shift 20 pixels).\n- Ctrl+arrow keys: resize (5, or with Shift 20 pixels).\n- Delete or Backspace: delete. Ctrl+D: duplicate. Ctrl+C / Ctrl+V: copy and paste.\n- Esc: clear the selection.\nRecording:\n- P: prepare the recording. R: start or stop the prepared recording. It is better to finish with the “Stop” button: when ended with R, no download buttons appear, and the HQ export only runs when started with the button.\nOther:\n- G: grid on/off.\n- Ctrl+Z: undo. Ctrl+Shift+Z or Ctrl+Y: redo.\n- A single letter without a selection opens the text editor with that character.\nOn a Mac use Cmd instead of Ctrl. Shortcuts do not work inside input fields.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/keyboard/shortcutRules.ts",
+          "lines": "40-175"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/keyboardShortcuts.ts",
+          "lines": "115-135, 265-300"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "2826-2834"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "visualizer.technik.uebernahme.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Musik aus dem Audiokonverter und Bilder aus dem Bildkonverter im Visualizer übernehmen",
+      "keywords": [
+        "übernehmen",
+        "übernahme",
+        "weiterleiten",
+        "aus audiokonverter",
+        "audio konverter",
+        "im visualizer ansehen",
+        "aus bildkonverter",
+        "im visualizer nutzen",
+        "bild übernehmen",
+        "verwerfen",
+        "keine dateien vom audio konverter gefunden",
+        "andere werkzeuge",
+        "übergebene dateien",
+        "aus einem anderen werkzeug"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app",
+      "content": "Aus dem Audiokonverter: Klicken Sie dort nach der Umwandlung auf „Im Visualizer ansehen“. Der Visualizer öffnet sich in einem neuen Tab und meldet „N Datei(en) vom Audio Konverter werden importiert…“, danach „… erfolgreich importiert“. Die Titel stehen in der Playlist.\nAus dem Bildkonverter: Nach dem Download fragt der Bildkonverter „Möchtest du mit deinem Bild direkt in einem anderen Kodini-Tool weiterarbeiten?“. Wählen Sie „Im Visualizer nutzen“. Im Visualizer erscheint rechts die Frage, ob Sie das Bild übernehmen möchten. „Zur Galerie hinzufügen“ legt es unter „Eigene Bilder“ ab; dort entscheiden Sie, ob es auf den Canvas oder in den Hintergrund kommt. „Verwerfen“ lehnt ab. Das Angebot gilt 5 Minuten.\nDie Übergabe läuft über den Speicher Ihres Browsers auf kodinitools.com; dafür wird nichts hochgeladen.\nMeldungen: „Keine Dateien vom Audio Konverter gefunden“ (Übergabe abgelaufen oder schon übernommen: im Audiokonverter erneut auf „Im Visualizer ansehen“ klicken), „Fehler beim Importieren“ und „Bild konnte nicht übernommen werden“ (Datei direkt im Visualizer laden).",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/VisualizerApp.vue",
+          "lines": "400-425"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/composables/useSharedFiles.ts",
+          "lines": "1-54"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/utils/sharedFileRepository.ts",
+          "lines": "1-20"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/composables/useHandoff.ts",
+          "lines": "1-60"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/core/handoff.ts",
+          "lines": "1-60"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/HandoffBanner.vue",
+          "lines": "1-20"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/router/index.ts",
+          "lines": "45-52"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "f151f41",
+          "path": "src/components/StatusDisplay.vue",
+          "lines": "40-50, 125-135"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "f151f41",
+          "path": "src/locales/de.ts",
+          "lines": "197-198"
+        },
+        {
+          "repo": "Bildkonverter",
+          "commit": "0f02b34",
+          "path": "src/i18n/de.ts",
+          "lines": "1739-1744"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "2659-2672, 2816-2823"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/en.ts",
+          "lines": "2648-2661, 2801-2808"
+        }
+      ]
+    },
+    {
+      "id": "visualizer.technik.uebernahme.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Take over music from the Audio Converter and images from the Image Converter",
+      "keywords": [
+        "take over",
+        "transfer",
+        "forward",
+        "from audio converter",
+        "audio converter",
+        "view in visualizer",
+        "from image converter",
+        "use in visualizer",
+        "import image",
+        "dismiss",
+        "no files found from audio converter",
+        "other tools",
+        "handed over files",
+        "from another tool"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app?lang=en",
+      "content": "From the Audio Converter: after the conversion, click “View in Visualizer” there. The visualizer opens in a new tab and reports “Importing N file(s) from Audio Converter…”, then “… successfully imported”. The tracks are in the playlist.\nFrom the Image Converter: after the download, the Image Converter asks “Want to keep working with your image in another Kodini tool?”. Choose “Use in Visualizer”. In the visualizer, a question appears on the right whether you want to import the image. “Add to gallery” puts it under “My Images”; there you decide whether it goes on the canvas or into the background. “Dismiss” declines. The offer is valid for 5 minutes.\nThe handover runs through your browser's storage on kodinitools.com; nothing is uploaded for it.\nMessages: “No files found from Audio Converter” (handover expired or already taken over: click “View in Visualizer” again in the Audio Converter), “Error importing files” and “Could not import the image” (load the file directly in the visualizer).",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/VisualizerApp.vue",
+          "lines": "400-425"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/composables/useSharedFiles.ts",
+          "lines": "1-54"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/utils/sharedFileRepository.ts",
+          "lines": "1-20"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/composables/useHandoff.ts",
+          "lines": "1-60"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/core/handoff.ts",
+          "lines": "1-60"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/HandoffBanner.vue",
+          "lines": "1-20"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/router/index.ts",
+          "lines": "45-52"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "f151f41",
+          "path": "src/components/StatusDisplay.vue",
+          "lines": "40-50, 125-135"
+        },
+        {
+          "repo": "Audiokonverter",
+          "commit": "f151f41",
+          "path": "src/locales/de.ts",
+          "lines": "197-198"
+        },
+        {
+          "repo": "Bildkonverter",
+          "commit": "0f02b34",
+          "path": "src/i18n/de.ts",
+          "lines": "1739-1744"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "2659-2672, 2816-2823"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/en.ts",
+          "lines": "2648-2661, 2801-2808"
+        }
+      ]
+    },
+    {
+      "id": "visualizer.technik.speicherung-neuladen.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Was merkt sich der Visualizer nach dem Neuladen, und was geht verloren?",
+      "keywords": [
+        "neuladen",
+        "neu laden",
+        "reload",
+        "aktualisieren",
+        "f5",
+        "automatisch gespeichert",
+        "verloren",
+        "weg",
+        "arbeit weg",
+        "browser schließen",
+        "einstellungen gespeichert",
+        "zwischenspeichern",
+        "wiederherstellen"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app",
+      "content": "Der Visualizer speichert keine Projekte automatisch. Er merkt sich im Speicher Ihres Browsers aber viele Einstellungen.\nBleibt nach dem Neuladen erhalten:\n- Visualizer-Einstellungen und die Multi-Layer-Ebenen, Favoriten, Raster.\n- Lautstärke, Bass und Höhen, Wiedergabemodus und das gewählte Mikrofon (das Mikrofon startet nicht von selbst).\n- „Audio-Reaktive Effekte“, „Beat-Drop Effekte“, der Lauftext und der Kachel-Hintergrund.\n- Ihre Presets (Presets, Layer-, Canvas-, Kachel- und Slideshow-Presets), Fenstergrößen und Hell/Dunkel.\nGeht verloren:\n- Playlist und geladene Musik, eigene Bilder und Videos.\n- Bilder, Texte, Formen und Videos auf dem Canvas, Beat-Marker und der normale Hintergrund.\n- Aufnahmen und Exporte, die Sie noch nicht gespeichert haben.\nIhre ganze Arbeit samt Dateien sichern Sie mit „Projekt-Datei speichern“ im Fenster „Projekt speichern & öffnen“ (.vzproj) und öffnen sie später wieder.\nLöschen Sie die Websitedaten von kodinitools.com, gehen auch die gemerkten Einstellungen und Presets verloren.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/audioSettingsPersistence.ts",
+          "lines": "1-60"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/visualizerPersistence.ts",
+          "lines": "20-30, 120-145"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/stores/tickerStore.ts",
+          "lines": "15-20, 170-180"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/stores/backgroundTilesStore.ts",
+          "lines": "10, 100-120"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/stores/presetStore.ts",
+          "lines": "70-90"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/stores/layerPresetStore.ts",
+          "lines": "85-106"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/stores/visualizerFavoritesStore.ts",
+          "lines": "1-45"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/stores/gridStore.ts",
+          "lines": "1-75"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/composables/usePlayerVolumeEq.ts",
+          "lines": "15-70"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/theme.ts",
+          "lines": "1-60"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/project/projectParts.ts",
+          "lines": "1-10"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/composables/useImageGallery.ts",
+          "lines": "1-35"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/de.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "visualizer.technik.speicherung-neuladen.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "What does the visualizer remember after a reload, and what is lost?",
+      "keywords": [
+        "reload",
+        "refresh",
+        "f5",
+        "saved",
+        "saved automatically",
+        "lost",
+        "gone",
+        "work gone",
+        "close browser",
+        "settings saved",
+        "autosave",
+        "restore"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app?lang=en",
+      "content": "The visualizer does not save projects automatically. It does, however, remember many settings in your browser's storage.\nKept after a reload:\n- Visualizer settings and the multi-layer layers, favorites, grid.\n- Volume, bass and treble, play mode and the selected microphone (the microphone does not start by itself).\n- “Audio-Reactive Effects”, “Beat-Drop Effects”, the scrolling text and the tile background.\n- Your presets (presets, layer, canvas, tile and slideshow presets), window sizes and light/dark.\nLost:\n- Playlist and loaded music, your own images and videos.\n- Images, texts, shapes and videos on the canvas, beat markers and the normal background.\n- Recordings and exports you have not saved yet.\nSave your entire work including files with “Save project file” in the “Save & open project” window (.vzproj) and open it again later.\nIf you delete the site data of kodinitools.com, the remembered settings and presets are lost as well.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/audioSettingsPersistence.ts",
+          "lines": "1-60"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/visualizerPersistence.ts",
+          "lines": "20-30, 120-145"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/stores/tickerStore.ts",
+          "lines": "15-20, 170-180"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/stores/backgroundTilesStore.ts",
+          "lines": "10, 100-120"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/stores/presetStore.ts",
+          "lines": "70-90"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/stores/layerPresetStore.ts",
+          "lines": "85-106"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/stores/visualizerFavoritesStore.ts",
+          "lines": "1-45"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/stores/gridStore.ts",
+          "lines": "1-75"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/composables/usePlayerVolumeEq.ts",
+          "lines": "15-70"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/theme.ts",
+          "lines": "1-60"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/project/projectParts.ts",
+          "lines": "1-10"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/composables/useImageGallery.ts",
+          "lines": "1-35"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/de.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/en.ts"
+        }
+      ]
+    },
+    {
+      "id": "visualizer.technik.geraete-sprache.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Visualizer auf Smartphone und Tablet, Sprache und Hell/Dunkel",
+      "keywords": [
+        "handy",
+        "smartphone",
+        "tablet",
+        "mobil",
+        "iphone",
+        "android",
+        "touch",
+        "kleiner bildschirm",
+        "fotos tab",
+        "einstellungen tab",
+        "sprache",
+        "englisch",
+        "english",
+        "dunkel",
+        "hell",
+        "dark mode",
+        "design"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app",
+      "content": "Smartphone und Tablet: Bis 768 Pixel Breite zeigt der Visualizer oben drei Reiter statt der Seitenleisten:\n- „Fotos“: die linke Leiste mit Lauftext und Bildern.\n- „Canvas“: die Vorschau (beim Öffnen gewählt).\n- „Einstellungen“: die rechte Leiste mit „Audiodateien“.\nDie Player-Leiste mit allen Fenstern bleibt unten. Aufwendige Visualizer, Effekte und hohe Aufnahmequalität brauchen viel Rechenleistung; wählen Sie auf schwächeren Geräten 30 fps und eine niedrigere „Video-Qualität“.\nSprache: Deutsch oder Englisch stellen Sie über die Sprachauswahl der Hauptnavigation von kodinitools.com ein, oder mit ?lang=en am Ende der Adresse. Der Browser merkt sich die Wahl.\nHell/Dunkel: Der Umschalter sitzt in der Hauptnavigation; voreingestellt ist Dunkel. Die Wahl gilt auch beim nächsten Besuch.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/MobilePanelBar.vue",
+          "lines": "1-100"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/VisualizerApp.vue",
+          "lines": "1-20, 221, 605-660"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/AppHeader.vue",
+          "lines": "1-27"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/theme.ts",
+          "lines": "1-60"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n.ts",
+          "lines": "20-75"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "953-962"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/en.ts",
+          "lines": "952-961"
+        }
+      ]
+    },
+    {
+      "id": "visualizer.technik.geraete-sprache.en",
+      "tool_id": "visualizer",
+      "lang": "en",
+      "topic": "technik",
+      "status": "entwurf",
+      "title": "Visualizer on smartphone and tablet, language and light/dark",
+      "keywords": [
+        "phone",
+        "smartphone",
+        "tablet",
+        "mobile",
+        "iphone",
+        "android",
+        "touch",
+        "small screen",
+        "photos tab",
+        "settings tab",
+        "language",
+        "german",
+        "english",
+        "dark",
+        "light",
+        "dark mode",
+        "theme"
+      ],
+      "public_url": "https://kodinitools.com/visualizer/app?lang=en",
+      "content": "Smartphone and tablet: up to 768 pixels wide, the visualizer shows three tabs at the top instead of the side panels:\n- “Photos”: the left panel with scrolling text and images.\n- “Canvas”: the preview (selected when opening).\n- “Settings”: the right panel with “Audio Files”.\nThe player bar with all windows stays at the bottom. Complex visualizers, effects and high recording quality need a lot of computing power; on weaker devices choose 30 fps and a lower “Video Quality”.\nLanguage: set German or English with the language switch in the kodinitools.com main navigation, or with ?lang=en at the end of the address. The browser remembers your choice.\nLight/dark: the switch is in the main navigation; dark is the default. The choice also applies to your next visit.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/MobilePanelBar.vue",
+          "lines": "1-100"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/VisualizerApp.vue",
+          "lines": "1-20, 221, 605-660"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/AppHeader.vue",
+          "lines": "1-27"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/theme.ts",
+          "lines": "1-60"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n.ts",
+          "lines": "20-75"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "953-962"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/en.ts",
+          "lines": "952-961"
+        }
+      ]
     }
   ]
 }

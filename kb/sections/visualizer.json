@@ -6,7 +6,7 @@
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Aus Musik ein Video mit Visualisierung erstellen",
       "keywords": [
         "musikvideo",
@@ -20,43 +20,77 @@
         "webm"
       ],
       "public_url": "https://kodinitools.com/visualizer/app",
-      "content": "1. Öffnen Sie den Audio-Visualizer und laden Sie eine Audiodatei; optional ein Bild oder Video als Hintergrund. Auch das Mikrofon ist als Quelle möglich.\n2. Wählen Sie eine Visualisierung und das Format, etwa TikTok/Reel/Story (1080×1920), Post (1080×1080) oder YouTube (1920×1080).\n3. Speichern Sie das Ergebnis auf einem dieser Wege:\n   - Aufnahme in Echtzeit, danach „Video herunterladen“ (WebM).\n   - „MP4 speichern“ für eine MP4-Datei.\n   - „Offline exportieren“ erstellt MP4 schneller als in Echtzeit (nur in Chrome und Edge).\n   - „Als GIF exportieren“ für ein animiertes GIF.",
+      "content": "1. Öffnen Sie den Audio-Visualizer und laden Sie eine Audiodatei; optional ein Bild oder Video als Hintergrund. Auch das Mikrofon ist als Quelle möglich.\n2. Wählen Sie eine Visualisierung und das Format, etwa TikTok/Reel/Story (1080×1920), Post (1080×1080) oder YouTube (1920×1080).\n3. Öffnen Sie „Aufnahme & Export“ (roter Punkt rechts in der Player-Leiste), klicken Sie auf „Vorbereiten“ und „Start“, spielen Sie den Track ab und klicken Sie auf „Stop“.\n4. Speichern Sie das Ergebnis:\n- „WebM Download“: die Aufnahme direkt aus dem Browser.\n- „MP4 Download“: Die MP4 erstellt der KodiniTools-Server. Voreingestellt geschieht das nach „Stop“ automatisch („Auto-Konvertierung nach Aufnahme“), sonst mit „Zu MP4 konvertieren“.\n- „Offline exportieren“: erstellt eine MP4 Bild für Bild im Browser, ohne Live-Aufnahme und ohne Upload (Browser mit WebCodecs, Track höchstens 10 Minuten).\n- GIF: Schalter „GIF nach Aufnahme erstellen“ (über den Server).",
       "facts": [],
       "provenance": [
         {
           "repo": "Visualizer",
-          "commit": "3b48bf1da9",
-          "path": "src/lib/i18n/de.ts"
-        },
-        {
-          "repo": "Visualizer",
-          "commit": "3b48bf1da9",
-          "path": "src/lib/i18n/en.ts"
-        },
-        {
-          "repo": "Visualizer",
-          "commit": "3b48bf1da9",
+          "commit": "794ed32",
           "path": "src/components/FileUploadPanel.vue",
           "lines": "67"
         },
         {
           "repo": "Visualizer",
-          "commit": "3b48bf1da9",
-          "path": "README.md"
+          "commit": "794ed32",
+          "path": "src/components/RecorderPanel.vue",
+          "lines": "80-140, 290-300"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/recorder/RecorderSettingsPanel.vue",
+          "lines": "30-60"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/composables/recorder/useRecorderSettings.ts",
+          "lines": "60-90"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/composables/recorder/useRecorderActions.ts",
+          "lines": "60-116"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/recorder/RecorderOfflineExport.vue",
+          "lines": "1-135"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/offlineExport/frameTiming.ts",
+          "lines": "9"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/keyboardShortcuts.ts",
+          "lines": "279-290"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "1188-1311"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/en.ts",
+          "lines": "1185-1308"
         }
-      ],
-      "approved": {
-        "hash": "8085b4c71a155431316a6f93c3d0cd5b210476a5a5dd4432204e87ffadd182a9",
-        "date": "2026-11-29",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "visualizer.bedienung.video-erstellen.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Create a video with visualization from music",
       "keywords": [
         "music video",
@@ -70,43 +104,77 @@
         "webm"
       ],
       "public_url": "https://kodinitools.com/visualizer/app?lang=en",
-      "content": "1. Open the Audio Visualizer and load an audio file; optionally an image or video as background. The microphone also works as a source.\n2. Pick a visualization and a format, such as TikTok/Reel/Story (1080×1920), Post (1080×1080) or YouTube (1920×1080).\n3. Save the result in one of these ways:\n   - Record in real time, then “Download Video” (WebM).\n   - “Save MP4” for an MP4 file.\n   - “Export offline” creates MP4 faster than real time (Chrome and Edge only).\n   - “Export as GIF” for an animated GIF.",
+      "content": "1. Open the Audio Visualizer and load an audio file; optionally an image or video as background. The microphone also works as a source.\n2. Pick a visualization and a format, such as TikTok/Reel/Story (1080×1920), Post (1080×1080) or YouTube (1920×1080).\n3. Open “Recording & export” (red dot on the right of the player bar), click “Prepare” and “Start”, play the track and click “Stop”.\n4. Save the result:\n- “WebM Download”: the recording straight from the browser.\n- “MP4 Download”: the KodiniTools server creates the MP4. By default this happens automatically after “Stop” (“Auto-convert after recording”), otherwise with “Convert to MP4”.\n- “Export offline”: creates an MP4 frame by frame in the browser, without live recording and without upload (browser with WebCodecs, track at most 10 minutes).\n- GIF: switch “Create GIF after recording” (via the server).",
       "facts": [],
       "provenance": [
         {
           "repo": "Visualizer",
-          "commit": "3b48bf1da9",
-          "path": "src/lib/i18n/de.ts"
-        },
-        {
-          "repo": "Visualizer",
-          "commit": "3b48bf1da9",
-          "path": "src/lib/i18n/en.ts"
-        },
-        {
-          "repo": "Visualizer",
-          "commit": "3b48bf1da9",
+          "commit": "794ed32",
           "path": "src/components/FileUploadPanel.vue",
           "lines": "67"
         },
         {
           "repo": "Visualizer",
-          "commit": "3b48bf1da9",
-          "path": "README.md"
+          "commit": "794ed32",
+          "path": "src/components/RecorderPanel.vue",
+          "lines": "80-140, 290-300"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/recorder/RecorderSettingsPanel.vue",
+          "lines": "30-60"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/composables/recorder/useRecorderSettings.ts",
+          "lines": "60-90"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/composables/recorder/useRecorderActions.ts",
+          "lines": "60-116"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/recorder/RecorderOfflineExport.vue",
+          "lines": "1-135"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/offlineExport/frameTiming.ts",
+          "lines": "9"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/keyboardShortcuts.ts",
+          "lines": "279-290"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "1188-1311"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/en.ts",
+          "lines": "1185-1308"
         }
-      ],
-      "approved": {
-        "hash": "12b11b128a9ef76ae5d82539a7e435e6eef859ab3f4680f22b3e72ac31de1cc9",
-        "date": "2026-11-29",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "visualizer.technik.verarbeitung.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "technik",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Audio-Visualizer: Was läuft im Browser, was auf dem Server?",
       "keywords": [
         "upload",
@@ -119,7 +187,7 @@
         "limit"
       ],
       "public_url": "https://kodinitools.com/visualizer/",
-      "content": "Der Audio-Visualizer arbeitet gemischt:\n- Im Browser: die Visualisierung, die Echtzeit-Aufnahme als WebM und der „Offline exportieren“-Export als MP4 (Chrome und Edge).\n- Auf dem KodiniTools-Server: „MP4 speichern“ (Umwandlung der Aufnahme), „Als GIF exportieren“ und der Export in hoher Qualität. Dafür wird die Datei hochgeladen, höchstens 5 GB.\nDateien auf dem Server werden nach 1 Stunde automatisch gelöscht.",
+      "content": "Der Audio-Visualizer arbeitet gemischt:\n- Im Browser: die Visualisierung, die Echtzeit-Aufnahme als WebM und „Offline exportieren“ (MP4).\n- Auf dem KodiniTools-Server: die MP4-Konvertierung der Aufnahme, der GIF-Export und der HQ-Frame-Export. Dafür wird die Aufnahme hochgeladen, höchstens 5 GB; beim HQ-Export gehen die Einzelbilder schon während der Aufnahme an den Server, danach die Tonspur.\nAchtung: „Auto-Konvertierung nach Aufnahme“ ist voreingestellt eingeschaltet. Ist der Server erreichbar, wird die Aufnahme deshalb nach jedem „Stop“ zur MP4-Umwandlung hochgeladen. Schalten Sie den Schalter vor der Aufnahme aus, wenn nichts hochgeladen werden soll.\nDie hochgeladene Ausgangsdatei löscht der Server nach der Umwandlung, das Ergebnis kurz nach dem Download. Nicht abgeholte Dateien löscht er automatisch nach 1 Stunde.",
       "facts": [
         "visualizer.upload_max_gb",
         "visualizer.cleanup_min"
@@ -127,29 +195,60 @@
       "provenance": [
         {
           "repo": "Visualizer",
-          "commit": "3b48bf1da9",
+          "commit": "794ed32",
           "path": "server/routes/api.js",
-          "lines": "58,114,201,707,1042"
+          "lines": "57-60, 113-135, 201-225, 707, 1042-1100"
         },
         {
           "repo": "Visualizer",
-          "commit": "3b48bf1da9",
+          "commit": "794ed32",
+          "path": "src/composables/useServerConversion.ts",
+          "lines": "1-114"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/composables/useGifConversion.ts",
+          "lines": "1-80"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/composables/useHqExport.ts",
+          "lines": "1-120"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/composables/recorder/useRecorderSettings.ts",
+          "lines": "72"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
           "path": "src/lib/i18n/de.ts",
-          "lines": "1264-1290"
+          "lines": "1206-1290"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/en.ts",
+          "lines": "1203-1287"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/recorder/RecorderOfflineExport.vue",
+          "lines": "1-135"
         }
-      ],
-      "approved": {
-        "hash": "efb2ab479e50a75d8b5d1eee3effa7e9b63c10814d4cb97840547a91e9df603c",
-        "date": "2026-11-29",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "visualizer.technik.verarbeitung.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "technik",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Audio Visualizer: what runs in the browser, what on the server?",
       "keywords": [
         "upload",
@@ -162,7 +261,7 @@
         "limit"
       ],
       "public_url": "https://kodinitools.com/visualizer/?lang=en",
-      "content": "The Audio Visualizer works in two ways:\n- In the browser: the visualization, real-time recording as WebM and “Export offline” as MP4 (Chrome and Edge).\n- On the KodiniTools server: “Save MP4” (converting the recording), “Export as GIF” and the high-quality export. For these the file is uploaded, up to 5 GB.\nFiles on the server are deleted automatically after 1 hour.",
+      "content": "The Audio Visualizer works in two ways:\n- In the browser: the visualization, real-time recording as WebM and “Export offline” (MP4).\n- On the KodiniTools server: MP4 conversion of the recording, the GIF export and the HQ frame export. For these the recording is uploaded, up to 5 GB; for the HQ export the frames are sent to the server during recording, the audio track afterwards.\nNote: “Auto-convert after recording” is switched on by default. If the server is reachable, the recording is therefore uploaded for MP4 conversion after every “Stop”. Switch it off before recording if nothing should be uploaded.\nThe server deletes the uploaded source file after conversion and the result shortly after the download. Files not collected are deleted automatically after 1 hour.",
       "facts": [
         "visualizer.upload_max_gb",
         "visualizer.cleanup_min"
@@ -170,22 +269,53 @@
       "provenance": [
         {
           "repo": "Visualizer",
-          "commit": "3b48bf1da9",
+          "commit": "794ed32",
           "path": "server/routes/api.js",
-          "lines": "58,114,201,707,1042"
+          "lines": "57-60, 113-135, 201-225, 707, 1042-1100"
         },
         {
           "repo": "Visualizer",
-          "commit": "3b48bf1da9",
+          "commit": "794ed32",
+          "path": "src/composables/useServerConversion.ts",
+          "lines": "1-114"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/composables/useGifConversion.ts",
+          "lines": "1-80"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/composables/useHqExport.ts",
+          "lines": "1-120"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/composables/recorder/useRecorderSettings.ts",
+          "lines": "72"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
           "path": "src/lib/i18n/de.ts",
-          "lines": "1264-1290"
+          "lines": "1206-1290"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/lib/i18n/en.ts",
+          "lines": "1203-1287"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "794ed32",
+          "path": "src/components/recorder/RecorderOfflineExport.vue",
+          "lines": "1-135"
         }
-      ],
-      "approved": {
-        "hash": "d02e35eb0641cc2d6b9d25e651bcafc6fb58554e9eed797452fd90db25351bd7",
-        "date": "2026-11-29",
-        "by": "kodini"
-      }
+      ]
     }
   ]
 }

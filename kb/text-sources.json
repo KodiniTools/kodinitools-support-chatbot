@@ -311,18 +311,6 @@
       "source_hash": "d6b42e3b5e79"
     },
     {
-      "id": "visualizer.anleitung.blog-visualizer-effekte-9.de",
-      "verdict": "ok",
-      "reason": "Stimmt: Analyse, Effekte und WebM-Aufnahme im Browser; MP4-, GIF- und HQ-Export über den Server, Löschung nach 1 Stunde (server/routes/api.js).",
-      "source_hash": "ad06598dfc90"
-    },
-    {
-      "id": "visualizer.anleitung.blog-visualizer-effekte-9.en",
-      "verdict": "ok",
-      "reason": "Stimmt: Analyse, Effekte und WebM-Aufnahme im Browser; MP4-, GIF- und HQ-Export über den Server, Löschung nach 1 Stunde (server/routes/api.js).",
-      "source_hash": "7f43b7943c38"
-    },
-    {
       "id": "bildkonverter.faq.faq-items-privacy-question.de",
       "verdict": "korrigiert",
       "reason": "Text nennt Löschung „spätestens innerhalb von 15 Minuten“. Code (Stand 23edabb): Upload nur im Arbeitsspeicher bzw. temporäre Datei, die direkt nach der Umwandlung gelöscht wird (backend-deploy/routes/convert.js:12,150-162,219); Browser/Server-Aufteilung nach src/utils/formatInfo.ts und src/utils/fileUtils.ts (AVIF-Speichern über Server, HEIC nicht lesbar, HEIF und BMP keine Ausgabeformate).",
@@ -335,34 +323,6 @@
       "reason": "Text nennt Löschung „spätestens innerhalb von 15 Minuten“. Code (Stand 23edabb): Upload nur im Arbeitsspeicher bzw. temporäre Datei, die direkt nach der Umwandlung gelöscht wird (backend-deploy/routes/convert.js:12,150-162,219); Browser/Server-Aufteilung nach src/utils/formatInfo.ts und src/utils/fileUtils.ts (AVIF-Speichern über Server, HEIC nicht lesbar, HEIF und BMP keine Ausgabeformate).",
       "source_hash": "eb6a20be840f",
       "content": "It depends on the format:\n- In your browser, without upload: opening JPEG, PNG, WebP, AVIF, GIF, BMP and SVG, and saving as PNG, JPG, WebP or PDF. “PDF to image” also runs entirely in the browser. Your files do not leave your device.\n- On the KodiniTools server: opening TIFF and camera RAW (for example CR2, CR3, NEF, ARW, DNG, RAF, ORF, RW2, PEF), and saving as AVIF, TIFF, GIF or SVG, because the browser cannot process these formats itself.\nFor the server steps the image is uploaded over an encrypted connection (up to 300 MB), processed only during conversion and deleted right afterwards. It is not stored.\nThe image converter cannot read iPhone photos in HEIC format."
-    },
-    {
-      "id": "visualizer.faq.faq-items-3-question.de",
-      "verdict": "korrigiert",
-      "reason": "Text: Audiodateien werden niemals hochgeladen. Code: „Zu MP4 konvertieren“ und der GIF-Export laden die Aufnahme mit Ton hoch, der HQ-Export lädt Einzelbilder und die Tonspur hoch; Löschung nach 1 Stunde (server/routes/api.js:201,707,1098; src/lib/frameExportApi.ts:57).",
-      "source_hash": "f8f024e3e82f",
-      "content": "Für die Visualisierung nicht: Audio-Analyse, Effekte und die Aufnahme als WebM laufen in Ihrem Browser. Wenn Sie „Zu MP4 konvertieren“, den GIF-Export oder den HQ-Export nutzen, wird die Aufnahme (beim HQ-Export die Einzelbilder und die Tonspur) an den KodiniTools-Server übertragen und dort nach 1 Stunde automatisch gelöscht. Mit dem direkten WebM-Download bleibt alles im Browser."
-    },
-    {
-      "id": "visualizer.faq.faq-items-3-question.en",
-      "verdict": "korrigiert",
-      "reason": "Text: Audiodateien werden niemals hochgeladen. Code: „Zu MP4 konvertieren“ und der GIF-Export laden die Aufnahme mit Ton hoch, der HQ-Export lädt Einzelbilder und die Tonspur hoch; Löschung nach 1 Stunde (server/routes/api.js:201,707,1098; src/lib/frameExportApi.ts:57).",
-      "source_hash": "eae333defcad",
-      "content": "Not for the visualization: audio analysis, effects and the WebM recording run in your browser. If you use MP4 conversion, the GIF export or the HQ export, the recording (for the HQ export, the rendered frames and the audio track) is sent to the KodiniTools server and deleted there automatically after 1 hour. With the direct WebM download everything stays in the browser."
-    },
-    {
-      "id": "visualizer.anleitung.blog-musik-video-tiktok-3.de",
-      "verdict": "korrigiert",
-      "reason": "Text: Export als MP4 wird direkt heruntergeladen, Datei bleibt lokal. Code: Aufnahme entsteht im Browser als WebM; für MP4 wird sie an den Server übertragen und umgewandelt (server/routes/api.js:201).",
-      "source_hash": "411228fc54f3",
-      "content": "1. Öffnen Sie den Audio-Visualizer, ohne Download und ohne Konto.\n2. Laden Sie Ihre Audiodatei. Die Visualisierung läuft in Ihrem Browser.\n3. Wählen Sie einen Visualizer-Stil, zum Beispiel Balken, Wellenform oder Kreis.\n4. Stellen Sie das Format 9:16 (1080×1920 px) für TikTok und Instagram Reels ein.\n5. Passen Sie Farben, Hintergrund und Animation an.\n6. Nehmen Sie das Video auf. Die Aufnahme entsteht im Browser als WebM und lässt sich direkt herunterladen. Für eine MP4-Datei klicken Sie auf „Zu MP4 konvertieren“: Dafür wird die Aufnahme an den KodiniTools-Server übertragen, umgewandelt und nach 1 Stunde automatisch gelöscht."
-    },
-    {
-      "id": "visualizer.anleitung.blog-musik-video-tiktok-3.en",
-      "verdict": "korrigiert",
-      "reason": "Text: Export als MP4 wird direkt heruntergeladen, Datei bleibt lokal. Code: Aufnahme entsteht im Browser als WebM; für MP4 wird sie an den Server übertragen und umgewandelt (server/routes/api.js:201).",
-      "source_hash": "ce8631d73505",
-      "content": "1. Open the Audio Visualizer, no download and no account.\n2. Load your audio file. The visualization runs in your browser.\n3. Choose a visualizer style, for example bars, waveform or circle.\n4. Set the 9:16 format (1080×1920 px) for TikTok and Instagram Reels.\n5. Adjust colours, background and animation.\n6. Record the video. The recording is created in the browser as WebM and can be downloaded directly. For an MP4 file, use MP4 conversion: the recording is sent to the KodiniTools server, converted and deleted automatically after 1 hour."
     },
     {
       "id": "startseite.faq.faq-questions-q1-question.de",
@@ -1213,6 +1173,90 @@
       "verdict": "ok",
       "reason": "Stimmt: kein Upload, Analyse per Web Audio im Browser (useAudioPlayer.js:47-96). Die lokale Playlist-Kopie im Browser beschreibt technik.datenschutz.",
       "source_hash": "c3b70868120a"
+    },
+    {
+      "id": "visualizer.faq.faq-items-5-question.de",
+      "verdict": "korrigiert",
+      "reason": "Text: „Aufnehmen“-Button, Video wird nach dem Stoppen als MP4 heruntergeladen. Code: Ablauf Vorbereiten/Start/Stop im Fenster „Aufnahme & Export“, Aufnahme im Browser als WebM (RecorderPanel.vue:290-300), MP4 entsteht auf dem Server, Auto-Konvertierung ist voreingestellt an (src/composables/recorder/useRecorderSettings.ts:72, useRecorderActions.ts:93-105); kein automatischer Download.",
+      "source_hash": "7f1eba6cc0bb",
+      "content": "Öffnen Sie „Aufnahme & Export“ (roter Punkt rechts in der Player-Leiste), klicken Sie auf „Vorbereiten“ und „Start“ und spielen Sie Ihre Musik ab. Nach „Stop“ steht die Aufnahme als „WebM Download“ bereit. Eine MP4 erstellt der KodiniTools-Server: Voreingestellt geschieht das nach „Stop“ automatisch, dann klicken Sie auf „MP4 Download“; ist „Auto-Konvertierung nach Aufnahme“ aus, nutzen Sie „Zu MP4 konvertieren“. Ganz ohne Upload erstellt „Offline exportieren“ eine MP4 direkt im Browser."
+    },
+    {
+      "id": "visualizer.faq.faq-items-5-question.en",
+      "verdict": "korrigiert",
+      "reason": "Text: „Aufnehmen“-Button, Video wird nach dem Stoppen als MP4 heruntergeladen. Code: Ablauf Vorbereiten/Start/Stop im Fenster „Aufnahme & Export“, Aufnahme im Browser als WebM (RecorderPanel.vue:290-300), MP4 entsteht auf dem Server, Auto-Konvertierung ist voreingestellt an (src/composables/recorder/useRecorderSettings.ts:72, useRecorderActions.ts:93-105); kein automatischer Download.",
+      "source_hash": "69ff19f9a0a7",
+      "content": "Open “Recording & export” (red dot on the right of the player bar), click “Prepare” and “Start” and play your music. After “Stop” the recording is available as “WebM Download”. The KodiniTools server creates an MP4: by default this happens automatically after “Stop”, then click “MP4 Download”; if “Auto-convert after recording” is off, use “Convert to MP4”. Without any upload, “Export offline” creates an MP4 directly in the browser."
+    },
+    {
+      "id": "visualizer.faq.faq-items-3-question.de",
+      "verdict": "korrigiert",
+      "reason": "Text: Audiodateien werden niemals hochgeladen. Code: MP4-Konvertierung und GIF-Export laden die Aufnahme mit Ton hoch, der HQ-Export Einzelbilder und Tonspur; Auto-Konvertierung ist voreingestellt an (src/composables/recorder/useRecorderSettings.ts:72, useRecorderActions.ts:93-105). Löschung nach Umwandlung/Download, sonst nach 1 Stunde (server/routes/api.js:113-135, 201-225).",
+      "source_hash": "f8f024e3e82f",
+      "content": "Für die Visualisierung nicht: Audio-Analyse, Effekte und die Aufnahme als WebM laufen in Ihrem Browser. An den KodiniTools-Server gehen nur die Exporte: die MP4-Konvertierung, der GIF-Export und der HQ-Export (Einzelbilder und Tonspur). Achtung: „Auto-Konvertierung nach Aufnahme“ ist voreingestellt eingeschaltet; dann wird die Aufnahme nach jedem „Stop“ hochgeladen. Der Server löscht die Dateien nach der Umwandlung bzw. kurz nach dem Download, nicht abgeholte nach 1 Stunde. Ganz ohne Upload: Schalter vor der Aufnahme ausschalten und „WebM Download“ oder „Offline exportieren“ nutzen."
+    },
+    {
+      "id": "visualizer.faq.faq-items-3-question.en",
+      "verdict": "korrigiert",
+      "reason": "Text: Audiodateien werden niemals hochgeladen. Code: MP4-Konvertierung und GIF-Export laden die Aufnahme mit Ton hoch, der HQ-Export Einzelbilder und Tonspur; Auto-Konvertierung ist voreingestellt an (src/composables/recorder/useRecorderSettings.ts:72, useRecorderActions.ts:93-105). Löschung nach Umwandlung/Download, sonst nach 1 Stunde (server/routes/api.js:113-135, 201-225).",
+      "source_hash": "eae333defcad",
+      "content": "Not for the visualization: audio analysis, effects and the WebM recording run in your browser. Only the exports go to the KodiniTools server: MP4 conversion, the GIF export and the HQ export (frames and audio track). Note: “Auto-convert after recording” is switched on by default; the recording is then uploaded after every “Stop”. The server deletes the files after conversion or shortly after the download, files not collected after 1 hour. Without any upload: switch the options off before recording and use “WebM Download” or “Export offline”."
+    },
+    {
+      "id": "visualizer.anleitung.blog-musik-video-tiktok-3.de",
+      "verdict": "korrigiert",
+      "reason": "Text: Export als MP4 wird direkt heruntergeladen, Datei bleibt lokal. Code: Aufnahme im Browser als WebM, MP4 über den Server; Auto-Konvertierung ist voreingestellt an (src/composables/recorder/useRecorderSettings.ts:72, useRecorderActions.ts:93-105); „Offline exportieren“ erstellt MP4 ohne Upload (RecorderOfflineExport.vue).",
+      "source_hash": "411228fc54f3",
+      "content": "1. Öffnen Sie den Audio-Visualizer, ohne Download und ohne Konto.\n2. Laden Sie Ihre Audiodatei. Die Visualisierung läuft in Ihrem Browser.\n3. Wählen Sie einen Visualizer-Stil, zum Beispiel Balken, Wellenform oder Kreis.\n4. Stellen Sie das Format 9:16 (1080×1920 px) für TikTok und Instagram Reels ein.\n5. Passen Sie Farben, Hintergrund und Animation an.\n6. Nehmen Sie das Video im Fenster „Aufnahme & Export“ auf („Vorbereiten“, „Start“, „Stop“). Die Aufnahme entsteht im Browser als WebM und lässt sich mit „WebM Download“ speichern. Eine MP4 erstellt der KodiniTools-Server: voreingestellt automatisch nach „Stop“, sonst mit „Zu MP4 konvertieren“; die Datei wird nach dem Download, spätestens nach 1 Stunde gelöscht. Ohne Upload erstellt „Offline exportieren“ die MP4 im Browser."
+    },
+    {
+      "id": "visualizer.anleitung.blog-musik-video-tiktok-3.en",
+      "verdict": "korrigiert",
+      "reason": "Text: Export als MP4 wird direkt heruntergeladen, Datei bleibt lokal. Code: Aufnahme im Browser als WebM, MP4 über den Server; Auto-Konvertierung ist voreingestellt an (src/composables/recorder/useRecorderSettings.ts:72, useRecorderActions.ts:93-105); „Offline exportieren“ erstellt MP4 ohne Upload (RecorderOfflineExport.vue).",
+      "source_hash": "ce8631d73505",
+      "content": "1. Open the Audio Visualizer, no download and no account.\n2. Load your audio file. The visualization runs in your browser.\n3. Choose a visualizer style, for example bars, waveform or circle.\n4. Set the 9:16 format (1080×1920 px) for TikTok and Instagram Reels.\n5. Adjust colours, background and animation.\n6. Record the video in the “Recording & export” window (“Prepare”, “Start”, “Stop”). The recording is created in the browser as WebM and can be saved with “WebM Download”. The KodiniTools server creates an MP4: by default automatically after “Stop”, otherwise with “Convert to MP4”; the file is deleted after the download, at the latest after 1 hour. Without upload, “Export offline” creates the MP4 in the browser."
+    },
+    {
+      "id": "visualizer.anleitung.blog-visualizer-effekte-9.de",
+      "verdict": "korrigiert",
+      "reason": "Text: „optionale“ Server-Exporte. Code: Auto-Konvertierung ist voreingestellt an (src/composables/recorder/useRecorderSettings.ts:72, useRecorderActions.ts:93-105), also standardmäßig Upload nach jeder Aufnahme; ohne Upload auch „Offline exportieren“ (MP4 im Browser).",
+      "source_hash": "ad06598dfc90",
+      "content": "Audio-Analyse, Effekt-Berechnung und Aufnahme laufen lokal in Ihrem Browser über Web Audio API, Canvas und WebGL. Ihre Audiodatei wird für die Visualisierung nicht hochgeladen. Nur die Server-Exporte, also die MP4-Konvertierung, der GIF-Export und der HQ-Frame-Export, senden das fertige Video beziehungsweise die gerenderten Einzelbilder an den KodiniTools-Server, wo die Dateien nach der Umwandlung bzw. dem Download, spätestens nach einer Stunde gelöscht werden. Die MP4-Konvertierung ist voreingestellt eingeschaltet und läuft nach jeder Aufnahme automatisch. Wer das nicht möchte, schaltet „Auto-Konvertierung nach Aufnahme“ aus und nutzt den „WebM Download“ oder „Offline exportieren“; dann bleibt alles im Browser."
+    },
+    {
+      "id": "visualizer.anleitung.blog-visualizer-effekte-9.en",
+      "verdict": "korrigiert",
+      "reason": "Text: „optionale“ Server-Exporte. Code: Auto-Konvertierung ist voreingestellt an (src/composables/recorder/useRecorderSettings.ts:72, useRecorderActions.ts:93-105), also standardmäßig Upload nach jeder Aufnahme; ohne Upload auch „Offline exportieren“ (MP4 im Browser).",
+      "source_hash": "7f43b7943c38",
+      "content": "Audio analysis, effect rendering and recording run locally in your browser via the Web Audio API, Canvas and WebGL. Your audio file is not uploaded for the visualization. Only the server-side exports, namely MP4 conversion, GIF export and HQ frame export, send the finished video or the rendered frames to the KodiniTools server, where the files are deleted after conversion or download, at the latest after one hour. MP4 conversion is switched on by default and runs automatically after every recording. If you prefer not to, switch off “Auto-convert after recording” and use “WebM Download” or “Export offline”; then everything stays in the browser."
+    },
+    {
+      "id": "visualizer.anleitung.blog-visualizer-effekte-6.de",
+      "verdict": "korrigiert",
+      "reason": "Beat-Drop-Effekte haben eine gemeinsame Quelle für alle vier Effekte, „Abklingen“ nur beim Flash, Strobe hat stattdessen eine Frequenz (src/components/canvas-control/BeatDropSection.vue:8-16, 100-130; src/stores/beatDropStore.ts).",
+      "source_hash": "738253d33f88",
+      "content": "- Reaktionsquelle: Pro Effekt oder Ebene wählen Sie, worauf er reagiert: Spektrum, Bass, Mitten, Höhen, Lautstärke oder ein Onset. Onset-Quellen springen nur bei Beats an und fallen dazwischen zurück, statt bei durchgehend lauter Musik dauerhaft auszuschlagen. Die Reaktionsstärke ist von 0 bis 100 regelbar.\n- Beat-Punch: Ein Onset-Zoom der ganzen Ebene, der auf Beats statt auf Dauerlautstärke reagiert. Mit dem Regler „Variation\" reagieren einzelne Bereiche der Ebene mit eigener Stärke und leichtem Versatz auf jeden Beat, so dass das Bild lebendiger wirkt als ein gleichmässiges Pumpen.\n- Onset-Flourishes: Beat-getriggerte Zusatzeffekte in ausgewählten Visualizern, etwa Partikel-Burst, Blüten-Pop, Grid-Punch oder Orb-Pop. Sie werden automatisch normalisiert und feuern bei leisen wie bei lauten Titeln gleichermassen.\n- Beat-Drop-Effekte: Bildfüllende Reaktionen wie Flash, Color Burst, Strobe und Vignette-Puls, jeweils mit eigener Intensität. Alle vier folgen einer gemeinsamen Quelle; der Flash hat zusätzlich „Abklingen“, der Strobe eine Frequenz.\n- Post-Processing: „Bloom / Glühen\" mit Stärke, Schwelle und Radius, „Bewegungsspuren\" mit einstellbarer Länge und eine „Adaptive Qualität\", die die Bildrate stabil hält."
+    },
+    {
+      "id": "visualizer.anleitung.blog-visualizer-effekte-6.en",
+      "verdict": "korrigiert",
+      "reason": "Beat-Drop-Effekte haben eine gemeinsame Quelle für alle vier Effekte, „Abklingen“ nur beim Flash, Strobe hat stattdessen eine Frequenz (src/components/canvas-control/BeatDropSection.vue:8-16, 100-130; src/stores/beatDropStore.ts).",
+      "source_hash": "cae6a4932b05",
+      "content": "- Reaction source: For each effect or layer you choose what it reacts to: spectrum, bass, mids, treble, volume or an onset. Onset sources only jump on beats and settle in between, instead of staying maxed out on continuously loud music. Reaction strength is adjustable from 0 to 100.\n- Beat punch: An onset zoom of the whole layer that reacts to beats rather than sustained loudness. With the \"Variation\" slider, regions of the layer react to each beat with their own strength and a slight offset, so the image feels more alive than uniform pumping.\n- Onset flourishes: Beat-triggered extras in selected visualizers, such as particle burst, bloom pop, grid punch or orb pop. They are auto-normalised and fire equally on quiet and loud tracks.\n- Beat-drop effects: Full-frame reactions like Flash, Color Burst, Strobe and Vignette Pulse, each with its own intensity. All four follow one shared source; Flash also has a decay, Strobe a frequency.\n- Post-processing: \"Bloom / Glow\" with strength, threshold and radius, \"Motion trails\" with adjustable length, and \"Adaptive quality\" that keeps the frame rate stable."
+    },
+    {
+      "id": "visualizer.anleitung.blog-visualizer-beat-drop-marker-4.de",
+      "verdict": "korrigiert",
+      "reason": "Inhalt stimmt mit dem Code überein (BeatMarkerPopover.vue, beatMarkerStore.ts, de.ts 1040-1160). Nur Formulierung: „mehrere Dinge gleichzeitig“ lenkte allgemeine Fragen zur Lautstärke mehrerer Songs (Audio-Normalizer) auf diesen Blogabschnitt.",
+      "source_hash": "61666a32b328",
+      "content": "Ein Marker kann einiges auf einmal auslösen. Sie wählen pro Marker nur das aus, was sich ändern soll. Der Rest bleibt, wie er ist.\nVisualizer, Farbe und Sichtbarkeit\nWechseln Sie beim Drop auf einen anderen Visualizer oder eine andere Farbe. Der Schalter „Visualizer anzeigen“ legt fest, ob der Visualizer ab diesem Marker sichtbar ist oder nur der Hintergrund bleibt. So bauen Sie ein ruhiges Intro ohne Effekt und lassen den Visualizer erst mit dem Drop einsetzen.\nHintergrund, Hintergrund-Bild und Hintergrund-Video\nDer Marker kann den Hintergrund auf ein eigenes Preset oder eine Vorlage umstellen, ein Bild aus Ihrer Galerie zum Hintergrund machen oder ein hochgeladenes Video als Hintergrund starten. Das Video beginnt am Marker von vorn, wahlweise in Schleife oder einmal. Läuft es nur einmal, kehrt danach der vorherige Hintergrund zurück.\nTexte, Formen, Bilder und Videos auf dem Canvas\nEin Songtitel, ein Logo, ein Pfeil oder ein kurzer Clip: Alles, was Sie auf dem Canvas angelegt haben, kann ein Marker einblenden. Das Element erscheint zum Marker-Zeitpunkt, und seine Animation startet dort von vorn. Im Formular zeigt das Feld Dauer , wie lange die Elemente des Markers sichtbar bleiben, und ob eines davon dauerhaft stehen bleibt, bis ein anderer Marker es ablöst.\nEin zweiter Track mit automatischem Ducking\nEin Marker kann einen Track aus Ihrer Playlist zusätzlich zum laufenden Song starten, mit eigener Lautstärke und Startposition im Track. Mit „Musik absenken (Ducking)“ wird der Song leiser, solange der zweite Track läuft, und danach wieder angehoben. Das passt für einen Sprach-Einspieler im Tutorial oder einen Soundeffekt auf dem Drop. Der Track ist in der Aufnahme zu hören und steuert den Visualizer mit."
+    },
+    {
+      "id": "visualizer.anleitung.blog-visualizer-beat-drop-marker-4.en",
+      "verdict": "korrigiert",
+      "reason": "Inhalt stimmt mit dem Code überein (BeatMarkerPopover.vue, beatMarkerStore.ts, de.ts 1040-1160). Nur Formulierung: „mehrere Dinge gleichzeitig“ lenkte allgemeine Fragen zur Lautstärke mehrerer Songs (Audio-Normalizer) auf diesen Blogabschnitt.",
+      "source_hash": "16d9c4eff6bd",
+      "content": "One marker can trigger several changes at once. For each marker, you pick only what should change. Everything else stays as it is.\nVisualizer, color and visibility\nSwitch to a different visualizer or color on the drop. The “Show visualizer” switch decides whether the visualizer is visible from this marker on, or only the background remains. That way you build a calm intro without effects and let the visualizer kick in with the drop.\nBackground, background image and background video\nA marker can switch the background to one of your own presets or a template, turn an image from your gallery into the background, or start an uploaded video as the background. The video restarts at the marker, either looped or played once. If it plays once, the previous background comes back afterwards.\nText, shapes, images and videos on the canvas\nA song title, a logo, an arrow or a short clip: anything you placed on the canvas can be revealed by a marker. The element appears at the marker time and its animation restarts there. In the form, the Duration field shows how long the marker’s elements stay visible, and whether one of them stays on screen until another marker replaces it.\nA second track with automatic ducking\nA marker can start a track from your playlist on top of the current song, with its own volume and start position within the track. With “Lower music (ducking)”, the song gets quieter while the second track plays and comes back up afterwards. That works for a voice-over in a tutorial or a sound effect on the drop. The track is audible in the recording and also drives the visualizer."
     }
   ]
 }
