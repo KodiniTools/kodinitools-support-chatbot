@@ -716,6 +716,3243 @@
         "date": "2026-12-11",
         "by": "kodini"
       }
+    },
+    {
+      "id": "ultimativer-musikplayer.ueberblick.ueberblick.de",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "de",
+      "topic": "ueberblick",
+      "status": "freigegeben",
+      "title": "Was kann der Musikplayer (Ultimativer Musikplayer)?",
+      "keywords": [
+        "überblick",
+        "was kann",
+        "funktionen",
+        "aufbau",
+        "aufgebaut",
+        "ultimativer musikplayer",
+        "musikplayer",
+        "mp3 player",
+        "mp3-player",
+        "online player",
+        "eigene musik",
+        "lokale musik",
+        "abspielen"
+      ],
+      "public_url": "https://kodinitools.com/ultimativer-musikplayer/",
+      "content": "Der Ultimative Musikplayer spielt Musikdateien von Ihrem Gerät direkt im Browser ab, kostenlos und ohne Anmeldung. Die Dateien werden nicht hochgeladen.\nDie Startseite (kodinitools.com/ultimativer-musikplayer/) erklärt die Funktionen; „Musikplayer jetzt starten“ oder „Jetzt ausprobieren“ öffnet den Player.\nIm Player sehen Sie oben die Visualisierung mit Auswahl des Modus und Intensitätsregler, darunter das Ablagefeld mit „Dateien auswählen“ und „Ordner auswählen“ und den aufklappbaren „Equalizer“ (10 Bänder). Rechts (auf schmaleren Bildschirmen darunter) steht die „Playlist“ mit Suche. Unten liegt die Player-Leiste mit Zufallswiedergabe, Zurück, Stopp, Play/Pause, Weiter, Wiederholen, Lautstärke und Fortschrittsbalken.\nWiedergabeliste und Einstellungen bleiben im Browser gespeichert und sind nach dem Neuladen wieder da. Der Player ist zum Anhören gedacht; er speichert keine bearbeitete Audiodatei.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/App.vue",
+          "lines": "1-66"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/pages/ultimativer-musikplayer/index.astro",
+          "lines": "90, 235"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/PlayerBar.vue",
+          "lines": "1-74"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/EqualizerControls.vue",
+          "lines": "1-66"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/VisualizerControls.vue",
+          "lines": "1-30"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js",
+          "lines": "1-36, 49-81"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js"
+        }
+      ],
+      "approved": {
+        "hash": "58c3beb4a008092ede263c21d87d811d199624dd854f611a119f8ca5b7a379aa",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "ultimativer-musikplayer.ueberblick.ueberblick.en",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "en",
+      "topic": "ueberblick",
+      "status": "freigegeben",
+      "title": "What can the Music Player (Ultimate Music Player) do?",
+      "keywords": [
+        "overview",
+        "what can it do",
+        "features",
+        "layout",
+        "laid out",
+        "ultimate music player",
+        "music player",
+        "mp3 player",
+        "online player",
+        "own music",
+        "local music",
+        "play"
+      ],
+      "public_url": "https://kodinitools.com/ultimativer-musikplayer/?lang=en",
+      "content": "The Ultimate Music Player plays music files from your device right in your browser, free and without sign-up. The files are not uploaded.\nThe start page (kodinitools.com/ultimativer-musikplayer/?lang=en) explains the features; “Start Music Player” or “Try it now” opens the player.\nIn the player you see the visualization at the top with a mode selection and an intensity slider, below it the drop area with “Select Files” and “Select Folder” and the collapsible “Equalizer” (10 bands). On the right (below on narrower screens) is the “Playlist” with search. At the bottom is the player bar with shuffle, previous, stop, play/pause, next, loop, volume and the progress bar.\nThe playlist and settings stay stored in the browser and are back after a reload. The player is meant for listening; it does not save a processed audio file.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/App.vue",
+          "lines": "1-66"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/pages/ultimativer-musikplayer/index.astro",
+          "lines": "90, 235"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/PlayerBar.vue",
+          "lines": "1-74"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/EqualizerControls.vue",
+          "lines": "1-66"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/VisualizerControls.vue",
+          "lines": "1-30"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js",
+          "lines": "1-36, 49-81"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js"
+        }
+      ],
+      "approved": {
+        "hash": "21e8caaa5aa242e6b25f641a3b33de304f40d05c6c0849db84a4376f281ba841",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "ultimativer-musikplayer.bedienung.app-oeffnen.de",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Wie öffne ich den Musikplayer?",
+      "keywords": [
+        "öffnen",
+        "starten",
+        "player öffnen",
+        "musikplayer starten",
+        "jetzt ausprobieren",
+        "adresse",
+        "link",
+        "app",
+        "wo finde ich"
+      ],
+      "public_url": "https://kodinitools.com/ultimativer-musikplayer/",
+      "content": "Öffnen Sie kodinitools.com/ultimativer-musikplayer/ und klicken Sie auf „Musikplayer jetzt starten“ (oben) oder „Jetzt ausprobieren“ (unten). Der Player selbst liegt unter kodinitools.com/ultimativer-musikplayer/app/; diese Adresse können Sie auch direkt als Lesezeichen speichern.\nOben links im Player führt „Startseite“ zurück zur Übersicht mit Funktionen und FAQ.\nEnglisch erhalten Sie mit ?lang=en am Ende der Adresse oder über die Sprachauswahl in der Hauptnavigation.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/pages/ultimativer-musikplayer/index.astro",
+          "lines": "90, 235"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/pages/ultimativer-musikplayer/app.astro",
+          "lines": "17, 41-43, 65-72"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/AppHeader.vue",
+          "lines": "15-24"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js",
+          "lines": "8, 39, 44"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js"
+        }
+      ],
+      "approved": {
+        "hash": "18b51fbd77cf5ec14e063371545c34fd1ed5ab605e77aed7e71997290aad1871",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "ultimativer-musikplayer.bedienung.app-oeffnen.en",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "How do I open the Music Player?",
+      "keywords": [
+        "open",
+        "start",
+        "open player",
+        "start music player",
+        "try it now",
+        "address",
+        "link",
+        "app",
+        "where do i find"
+      ],
+      "public_url": "https://kodinitools.com/ultimativer-musikplayer/?lang=en",
+      "content": "Open kodinitools.com/ultimativer-musikplayer/?lang=en and click “Start Music Player” (top) or “Try it now” (bottom). The player itself is at kodinitools.com/ultimativer-musikplayer/app/; you can also bookmark this address directly.\nAt the top left of the player, “Home” takes you back to the overview with features and FAQ.\nYou get English with ?lang=en at the end of the address or via the language switch in the main navigation.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/pages/ultimativer-musikplayer/index.astro",
+          "lines": "90, 235"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/pages/ultimativer-musikplayer/app.astro",
+          "lines": "17, 41-43, 65-72"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/AppHeader.vue",
+          "lines": "15-24"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js",
+          "lines": "8, 39, 44"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js"
+        }
+      ],
+      "approved": {
+        "hash": "f6a95c07e5b4ce55f103f011e31ab59c53d98e56f41a968637238f375c3f7d96",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "ultimativer-musikplayer.bedienung.dateien-laden.de",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Wie lade ich Musik in den Musikplayer?",
+      "keywords": [
+        "laden",
+        "hinzufügen",
+        "dateien auswählen",
+        "ordner auswählen",
+        "ordner laden",
+        "drag and drop",
+        "ziehen",
+        "ablegen",
+        "einfügen",
+        "strg+v",
+        "mehrere dateien",
+        "mehrere songs",
+        "unterordner",
+        "musiksammlung"
+      ],
+      "public_url": "https://kodinitools.com/ultimativer-musikplayer/app/",
+      "content": "Sie haben vier Wege, alle im Feld „Dateien oder Ordner hier ablegen“ über der Playlist:\n- „Dateien auswählen“: eine oder mehrere Audiodateien wählen.\n- „Ordner auswählen“: einen ganzen Ordner übernehmen, mit allen Unterordnern.\n- Dateien oder Ordner mit der Maus auf das Feld ziehen; auch Unterordner werden gelesen.\n- Kopierte Audiodateien mit Strg+V (Mac: Cmd+V) einfügen, sofern Ihr Browser Dateien aus der Zwischenablage weitergibt.\nNeue Titel werden immer hinten an die Playlist angehängt; die Meldung lautet „… Titel zur Playlist hinzugefügt.“ Nicht-Audiodateien im Ordner werden übersprungen. Dieselbe Datei können Sie mehrfach hinzufügen.\nWar die Playlist leer, wird der erste Titel ausgewählt, aber noch nicht abgespielt: Starten Sie mit Play in der Player-Leiste oder klicken Sie einen Titel in der Playlist an.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/AudioUploader.vue",
+          "lines": "1-56, 77-95, 141-189"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/stores/playerStore.js",
+          "lines": "57-60"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/App.vue",
+          "lines": "164-168, 266-271"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js",
+          "lines": "49-54, 102-104"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js"
+        }
+      ],
+      "approved": {
+        "hash": "1480f56bbbe5a5dc589d20b1a2f5fcde2dd0b58ef88aa30859896557f8192abc",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "ultimativer-musikplayer.bedienung.dateien-laden.en",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "How do I load music into the Music Player?",
+      "keywords": [
+        "load",
+        "add",
+        "select files",
+        "select folder",
+        "load folder",
+        "drag and drop",
+        "drag",
+        "drop",
+        "paste",
+        "ctrl+v",
+        "several files",
+        "multiple songs",
+        "subfolders",
+        "music collection"
+      ],
+      "public_url": "https://kodinitools.com/ultimativer-musikplayer/app/?lang=en",
+      "content": "You have four ways, all in the “Drop files or a folder here” area above the playlist:\n- “Select Files”: choose one or more audio files.\n- “Select Folder”: take over a whole folder, including all subfolders.\n- Drag files or folders onto the area with the mouse; subfolders are read too.\n- Paste copied audio files with Ctrl+V (Mac: Cmd+V), if your browser passes files from the clipboard.\nNew tracks are always appended to the end of the playlist; the message is “… track(s) added to the playlist.” Non-audio files in the folder are skipped. You can add the same file more than once.\nIf the playlist was empty, the first track is selected but not played yet: start with Play in the player bar or click a track in the playlist.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/AudioUploader.vue",
+          "lines": "1-56, 77-95, 141-189"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/stores/playerStore.js",
+          "lines": "57-60"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/App.vue",
+          "lines": "164-168, 266-271"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js",
+          "lines": "49-54, 102-104"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js"
+        }
+      ],
+      "approved": {
+        "hash": "44dc7ec4dfbc9525a51b0094593e66382bf8a6b191b9b64ec6fce0c9a0d471fe",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "ultimativer-musikplayer.technik.formate.de",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "de",
+      "topic": "technik",
+      "status": "freigegeben",
+      "title": "Welche Audioformate spielt der Musikplayer ab?",
+      "keywords": [
+        "formate",
+        "dateiformate",
+        "audioformate",
+        "mp3",
+        "wav",
+        "flac",
+        "m4a",
+        "aac",
+        "ogg",
+        "opus",
+        "webm",
+        "aiff",
+        "unterstützt",
+        "welche dateien"
+      ],
+      "public_url": "https://kodinitools.com/ultimativer-musikplayer/app/",
+      "content": "Der Musikplayer nimmt Dateien an, die der Browser als Audio meldet oder die auf .mp3, .wav, .flac, .m4a, .ogg, .aac, .webm, .opus, .aif oder .aiff enden. Abgespielt wird mit der Wiedergabe Ihres Browsers; der Player wandelt nichts um.\nUnter der Playlist stehen MP3, WAV, FLAC, M4A und OGG als unterstützte Formate. MP3, WAV und AAC/M4A laufen in aktuellen Browsern in der Regel; ob FLAC, OGG, Opus oder AIFF gehen, hängt vom Browser und Gerät ab.\nKann der Browser eine Datei nicht abspielen, erscheint beim Play „Wiedergabe fehlgeschlagen. Format wird möglicherweise nicht unterstützt.“ Wandeln Sie die Datei dann zum Beispiel mit dem Audiokonverter oder dem MP3-Konverter in MP3 um.\nEnthält eine Auswahl gar keine Audiodatei, meldet der Player „Keine gültigen Audiodateien gefunden.“",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/AudioUploader.vue",
+          "lines": "37-55, 77-87"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/composables/useAudioPlayer.js",
+          "lines": "73-122"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/Playlist.vue",
+          "lines": "67-71"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js",
+          "lines": "79-80, 99, 104, 190-194"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js"
+        }
+      ],
+      "approved": {
+        "hash": "4ce9e16c8e4fd651f6ad12492450a63fa604768cc37b8ab148c8436794316155",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "ultimativer-musikplayer.technik.formate.en",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "en",
+      "topic": "technik",
+      "status": "freigegeben",
+      "title": "Which audio formats does the Music Player play?",
+      "keywords": [
+        "formats",
+        "file formats",
+        "audio formats",
+        "mp3",
+        "wav",
+        "flac",
+        "m4a",
+        "aac",
+        "ogg",
+        "opus",
+        "webm",
+        "aiff",
+        "supported",
+        "which files"
+      ],
+      "public_url": "https://kodinitools.com/ultimativer-musikplayer/app/?lang=en",
+      "content": "The Music Player accepts files the browser reports as audio or that end in .mp3, .wav, .flac, .m4a, .ogg, .aac, .webm, .opus, .aif or .aiff. Playback uses your browser's own audio playback; the player converts nothing.\nBelow the playlist, MP3, WAV, FLAC, M4A and OGG are listed as supported formats. MP3, WAV and AAC/M4A usually play in current browsers; whether FLAC, OGG, Opus or AIFF work depends on the browser and device.\nIf the browser cannot play a file, pressing Play shows “Playback failed. The format may not be supported.” In that case convert the file to MP3, for example with the Audio Converter or the MP3 Converter.\nIf a selection contains no audio file at all, the player reports “No valid audio files found.”",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/AudioUploader.vue",
+          "lines": "37-55, 77-87"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/composables/useAudioPlayer.js",
+          "lines": "73-122"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/Playlist.vue",
+          "lines": "67-71"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js",
+          "lines": "79-80, 99, 104, 190-194"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js"
+        }
+      ],
+      "approved": {
+        "hash": "1ef5e9bbc6a39842f6cef7af0eff6f58fa145625d70f4d8d15f794b46ecc5dc8",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "ultimativer-musikplayer.bedienung.wiedergabe-steuern.de",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Wie steuere ich die Wiedergabe im Musikplayer?",
+      "keywords": [
+        "abspielen",
+        "play",
+        "pause",
+        "stopp",
+        "stop",
+        "nächster titel",
+        "vorheriger titel",
+        "zurück",
+        "weiter",
+        "springen",
+        "vorspulen",
+        "zurückspulen",
+        "fortschrittsbalken",
+        "position",
+        "restzeit",
+        "titel wechseln"
+      ],
+      "public_url": "https://kodinitools.com/ultimativer-musikplayer/app/",
+      "content": "Alle Tasten liegen in der Player-Leiste unten (von links): Zufallswiedergabe, „Vorheriger Titel“, „Stopp“, Play/Pause, „Nächster Titel“, Wiederholen.\n- Play/Pause startet oder unterbricht den gewählten Titel. „Stopp“ hält an und springt an den Anfang des Titels.\n- „Vorheriger Titel“ geht immer zum vorherigen Titel der Liste (nicht an den Anfang des laufenden Titels). Beim ersten Titel passiert nur etwas, wenn Wiederholen an ist; dann geht es zum letzten Titel.\n- Ein Klick auf einen Titel in der Playlist spielt ihn sofort ab.\n- Fortschrittsbalken: anklicken oder ziehen, um im Titel zu springen. Links steht die gespielte Zeit, rechts die Restzeit (mit Minus). Mit der Tastatur springen ← und → jeweils 5 Sekunden.\nLinks in der Leiste stehen Titel (oder Dateiname), Künstler und „Titel x von y“.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/PlayerBar.vue",
+          "lines": "1-74, 96-116"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/ProgressBar.vue",
+          "lines": "1-48, 108-112"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/composables/useAudioPlayer.js",
+          "lines": "99-166"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/stores/playerStore.js",
+          "lines": "147-158"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/Playlist.vue",
+          "lines": "147-152"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/App.vue",
+          "lines": "273-279"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js",
+          "lines": "55-63"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js"
+        }
+      ],
+      "approved": {
+        "hash": "ebc93ca05ca4109a19aa3464598e01fd448d3392982454da535e86c8b77068cd",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "ultimativer-musikplayer.bedienung.wiedergabe-steuern.en",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "How do I control playback in the Music Player?",
+      "keywords": [
+        "play",
+        "pause",
+        "stop",
+        "next track",
+        "previous track",
+        "back",
+        "skip",
+        "jump",
+        "fast forward",
+        "rewind",
+        "progress bar",
+        "position",
+        "remaining time",
+        "change track"
+      ],
+      "public_url": "https://kodinitools.com/ultimativer-musikplayer/app/?lang=en",
+      "content": "All buttons are in the player bar at the bottom (from left): shuffle, “Previous track”, “Stop”, play/pause, “Next track”, loop.\n- Play/pause starts or pauses the selected track. “Stop” halts playback and jumps to the start of the track.\n- “Previous track” always goes to the previous track in the list (not to the start of the current track). On the first track, it only does something when loop is on; it then goes to the last track.\n- Clicking a track in the playlist plays it immediately.\n- Progress bar: click or drag to jump within the track. On the left is the elapsed time, on the right the remaining time (with a minus). With the keyboard, ← and → jump 5 seconds each.\nOn the left of the bar you see the title (or file name), the artist and “Track x of y”.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/PlayerBar.vue",
+          "lines": "1-74, 96-116"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/ProgressBar.vue",
+          "lines": "1-48, 108-112"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/composables/useAudioPlayer.js",
+          "lines": "99-166"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/stores/playerStore.js",
+          "lines": "147-158"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/Playlist.vue",
+          "lines": "147-152"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/App.vue",
+          "lines": "273-279"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js",
+          "lines": "55-63"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js"
+        }
+      ],
+      "approved": {
+        "hash": "2e84b9b131f04391b5af62b997865265c7d8f73f60ec32d851c6b54a8dcbb00b",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "ultimativer-musikplayer.bedienung.zufall-wiederholen.de",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Wie funktionieren Shuffle (Zufallswiedergabe) und Loop (Wiederholen)?",
+      "keywords": [
+        "shuffle",
+        "zufall",
+        "zufallswiedergabe",
+        "mischen",
+        "loop",
+        "wiederholen",
+        "wiederholung",
+        "repeat",
+        "endlos",
+        "dauerschleife",
+        "einen titel wiederholen",
+        "lied wiederholen",
+        "song wiederholen",
+        "lied",
+        "song",
+        "hört auf",
+        "stoppt am ende"
+      ],
+      "public_url": "https://kodinitools.com/ultimativer-musikplayer/app/",
+      "content": "Beide Schalter sitzen außen in der Tastengruppe der Player-Leiste: links Shuffle (Pfeile über Kreuz), rechts Loop (Kreispfeile). Eingeschaltet sind sie farbig hervorgehoben („Shuffle: An“, „Loop: An“). Tastatur: S und L.\n- Ohne Shuffle läuft die Playlist der Reihe nach. Ohne Loop hält der Player nach dem letzten Titel an.\n- Loop wiederholt die ganze Playlist: Nach dem letzten Titel beginnt sie wieder von vorn.\n- Shuffle wählt nach jedem Titel zufällig einen anderen Titel. Derselbe Titel kommt nie zweimal direkt hintereinander, einzelne Titel können sich aber wiederholen, bevor alle gespielt wurden. Mit Shuffle läuft die Wiedergabe ohne Ende weiter.\nEinen einzelnen Titel endlos wiederholen geht nur, wenn er allein in der Playlist steht und Loop an ist.\nBeide Einstellungen bleiben im Browser gespeichert.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/PlayerBar.vue",
+          "lines": "29-37, 54-62"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/stores/playerStore.js",
+          "lines": "113-166"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/composables/useAudioPlayer.js",
+          "lines": "137-153, 198-200"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/composables/usePersistence.js",
+          "lines": "32-44"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js",
+          "lines": "68-75"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js"
+        }
+      ],
+      "approved": {
+        "hash": "026aad7b21d3e65623e5f8f78c6b3c2bc7ab682397f83325c739b4273ea341d0",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "ultimativer-musikplayer.bedienung.zufall-wiederholen.en",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "How do shuffle and loop work?",
+      "keywords": [
+        "shuffle",
+        "random",
+        "random playback",
+        "mix",
+        "loop",
+        "repeat",
+        "repeat all",
+        "endless",
+        "repeat one track",
+        "repeat song",
+        "song",
+        "stops",
+        "stops at the end"
+      ],
+      "public_url": "https://kodinitools.com/ultimativer-musikplayer/app/?lang=en",
+      "content": "Both toggles sit on the outside of the button group in the player bar: shuffle on the left (crossed arrows), loop on the right (circular arrows). When switched on they are highlighted (“Shuffle: On”, “Loop: On”). Keyboard: S and L.\n- Without shuffle, the playlist plays in order. Without loop, the player stops after the last track.\n- Loop repeats the whole playlist: after the last track it starts again from the beginning.\n- Shuffle picks another random track after each track. The same track never plays twice in a row, but individual tracks can repeat before all have been played. With shuffle, playback continues without end.\nRepeating a single track endlessly only works if it is alone in the playlist and loop is on.\nBoth settings stay stored in the browser.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/PlayerBar.vue",
+          "lines": "29-37, 54-62"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/stores/playerStore.js",
+          "lines": "113-166"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/composables/useAudioPlayer.js",
+          "lines": "137-153, 198-200"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/composables/usePersistence.js",
+          "lines": "32-44"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js",
+          "lines": "68-75"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js"
+        }
+      ],
+      "approved": {
+        "hash": "6f702a8699bccf8c8e916be5ce8898ed7f07850b5ddd2a991b9256b0d0b961f7",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "ultimativer-musikplayer.bedienung.wiedergabeliste.de",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Wie verwalte ich die Playlist (suchen, sortieren, Titel entfernen)?",
+      "keywords": [
+        "playlist",
+        "wiedergabeliste",
+        "titelliste",
+        "suchen",
+        "durchsuchen",
+        "sortieren",
+        "reihenfolge",
+        "verschieben",
+        "titel löschen",
+        "titel entfernen",
+        "papierkorb",
+        "anzahl titel"
+      ],
+      "public_url": "https://kodinitools.com/ultimativer-musikplayer/app/",
+      "content": "Die „Playlist“ steht rechts neben dem Player (auf schmaleren Bildschirmen darunter); die Zahl daneben zeigt die Anzahl der Titel.\n- Suchen: Ins Feld „Playlist durchsuchen …“ tippen. Gesucht wird in Dateiname, Titel, Künstler und Album. Ohne Treffer steht dort „Keine Treffer.“\n- Reihenfolge ändern: Einen Titel am Griff (sechs Punkte) mit der Maus an eine andere Stelle ziehen. Das geht nur, wenn das Suchfeld leer ist und mindestens zwei Titel in der Liste stehen; auf Touchscreens unterstützen das nicht alle Browser.\n- Titel entfernen: Auf den Papierkorb in der Zeile klicken (am Computer erscheint er, wenn Sie mit der Maus über die Zeile fahren). Läuft gerade dieser Titel, spielt der nächste weiter. Die Datei auf Ihrem Gerät bleibt unberührt.\n- Der gerade gewählte Titel ist hervorgehoben; ein Klick auf einen anderen Titel spielt ihn ab.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/Playlist.vue",
+          "lines": "1-73, 89-139, 154-159"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/stores/playerStore.js",
+          "lines": "62-97"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/composables/useAudioPlayer.js",
+          "lines": "229-245"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/assets/styles/main.css",
+          "lines": "684-690, 899-921"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js",
+          "lines": "64-67, 76-78, 105"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js"
+        }
+      ],
+      "approved": {
+        "hash": "11864e44291c5b7cd38e8ceed7ea330c03195ad3db88947e9ebcefb8d97c9099",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "ultimativer-musikplayer.bedienung.wiedergabeliste.en",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "How do I manage the playlist (search, reorder, remove tracks)?",
+      "keywords": [
+        "playlist",
+        "track list",
+        "search",
+        "search playlist",
+        "sort",
+        "order",
+        "reorder",
+        "move",
+        "delete track",
+        "remove track",
+        "trash",
+        "number of tracks"
+      ],
+      "public_url": "https://kodinitools.com/ultimativer-musikplayer/app/?lang=en",
+      "content": "The “Playlist” is to the right of the player (below it on narrower screens); the number next to it shows how many tracks it contains.\n- Search: type into “Search playlist …”. It searches file name, title, artist and album. Without matches it shows “No matches.”\n- Change the order: drag a track by its handle (six dots) to another position with the mouse. This only works when the search field is empty and at least two tracks are in the list; on touchscreens not every browser supports it.\n- Remove a track: click the trash can in its row (on a computer it appears when you move the mouse over the row). If this track is playing, the next one continues. The file on your device stays untouched.\n- The selected track is highlighted; clicking another track plays it.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/Playlist.vue",
+          "lines": "1-73, 89-139, 154-159"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/stores/playerStore.js",
+          "lines": "62-97"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/composables/useAudioPlayer.js",
+          "lines": "229-245"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/assets/styles/main.css",
+          "lines": "684-690, 899-921"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js",
+          "lines": "64-67, 76-78, 105"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js"
+        }
+      ],
+      "approved": {
+        "hash": "8328e2984cfea1752d31cf39f7ea0cead2519a565754250fc45115cee5ee1e71",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "ultimativer-musikplayer.bedienung.playlist-leeren.de",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Wie leere ich die ganze Playlist?",
+      "keywords": [
+        "playlist leeren",
+        "alle löschen",
+        "alles löschen",
+        "playlist löschen",
+        "alle titel entfernen",
+        "neu anfangen",
+        "liste leeren",
+        "papierkorb oben"
+      ],
+      "public_url": "https://kodinitools.com/ultimativer-musikplayer/app/",
+      "content": "Klicken Sie oben in der Playlist neben der Titelzahl auf den Papierkorb („Löschen“). Die Wiedergabe stoppt, alle Titel werden entfernt und die Meldung „Playlist geleert.“ erscheint.\nEs gibt keine Rückfrage und kein Rückgängig. Auch die im Browser gespeicherte Kopie der Playlist wird gelöscht; nach dem Neuladen ist die Liste leer. Ihre Musikdateien auf dem Gerät bleiben unberührt.\nEinstellungen wie Lautstärke, Equalizer und Visualisierung bleiben erhalten.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/Playlist.vue",
+          "lines": "9-16, 141-145"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/composables/useAudioPlayer.js",
+          "lines": "214-251"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/composables/usePersistence.js",
+          "lines": "21-30"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/composables/useVisualizer.js",
+          "lines": "189-197"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js",
+          "lines": "65, 106"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js"
+        }
+      ],
+      "approved": {
+        "hash": "c8b780fc3324b0afbe0b45454ca95c0f924789bcca5b6fc347ee374b4040e074",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "ultimativer-musikplayer.bedienung.playlist-leeren.en",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "How do I clear the whole playlist?",
+      "keywords": [
+        "clear playlist",
+        "delete all",
+        "remove all",
+        "delete playlist",
+        "remove all tracks",
+        "start over",
+        "empty list",
+        "trash at the top"
+      ],
+      "public_url": "https://kodinitools.com/ultimativer-musikplayer/app/?lang=en",
+      "content": "Click the trash can (“Clear”) at the top of the playlist next to the track count. Playback stops, all tracks are removed and the message “Playlist cleared.” appears.\nThere is no confirmation and no undo. The copy of the playlist stored in the browser is deleted as well; after a reload the list is empty. Your music files on the device stay untouched.\nSettings such as volume, equalizer and visualization are kept.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/Playlist.vue",
+          "lines": "9-16, 141-145"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/composables/useAudioPlayer.js",
+          "lines": "214-251"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/composables/usePersistence.js",
+          "lines": "21-30"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/composables/useVisualizer.js",
+          "lines": "189-197"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js",
+          "lines": "65, 106"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js"
+        }
+      ],
+      "approved": {
+        "hash": "cc9d19f4a1db0b7b9be6b404a31f29428546301dc6a07a4379ccb49550b77b78",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "ultimativer-musikplayer.technik.titelinfos.de",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "de",
+      "topic": "technik",
+      "status": "freigegeben",
+      "title": "Woher kommen Titel, Künstler und Cover in der Playlist?",
+      "keywords": [
+        "titel",
+        "künstler",
+        "interpret",
+        "album",
+        "cover",
+        "albumcover",
+        "bild",
+        "künstlername",
+        "titel stimmt nicht",
+        "nur dateiname",
+        "metadaten",
+        "tags",
+        "id3",
+        "dateiname",
+        "kein cover"
+      ],
+      "public_url": "https://kodinitools.com/ultimativer-musikplayer/app/",
+      "content": "Der Player liest die eingebetteten Angaben (Tags) direkt aus der Datei, im Browser:\n- MP3 (ID3v2) und FLAC: Titel, Künstler, Album und das eingebettete Cover.\n- Andere Formate wie M4A, OGG oder WAV: Hier liest der Player keine Tags; angezeigt wird der Dateiname und ein Notensymbol statt Cover.\nFehlen Tags oder sind sie sehr groß (über 6 MB, etwa wegen eines riesigen Covers), erscheint ebenfalls der Dateiname. Stimmen die Angaben nicht, ändern Sie die Tags der Datei, zum Beispiel mit einem Tag-Editor; im Player selbst lassen sie sich nicht bearbeiten.\nTitel, Künstler und Cover erscheinen in der Playlist, in der Player-Leiste und, sofern der Browser das unterstützt, auf dem Sperrbildschirm bzw. in der Medienanzeige des Systems.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/utils/audioMetadata.js",
+          "lines": "1-22"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/composables/useMetadata.js",
+          "lines": "1-38"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/Playlist.vue",
+          "lines": "46-53"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/PlayerBar.vue",
+          "lines": "96-111"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/composables/useMediaSession.js",
+          "lines": "41-59"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js"
+        }
+      ],
+      "approved": {
+        "hash": "d0546a00fbc5aecfa380315b039c614166d42af4414f834b714f3a6847aa6e60",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "ultimativer-musikplayer.technik.titelinfos.en",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "en",
+      "topic": "technik",
+      "status": "freigegeben",
+      "title": "Where do title, artist and cover in the playlist come from?",
+      "keywords": [
+        "title",
+        "artist",
+        "album",
+        "cover",
+        "album art",
+        "artwork",
+        "picture",
+        "metadata",
+        "tags",
+        "id3",
+        "file name",
+        "wrong title",
+        "no cover"
+      ],
+      "public_url": "https://kodinitools.com/ultimativer-musikplayer/app/?lang=en",
+      "content": "The player reads the embedded information (tags) directly from the file, in the browser:\n- MP3 (ID3v2) and FLAC: title, artist, album and the embedded cover.\n- Other formats such as M4A, OGG or WAV: the player does not read tags here; it shows the file name and a music note instead of a cover.\nIf tags are missing or very large (over 6 MB, for example due to a huge cover), the file name is shown as well. Correct wrong information in the file's tags, for example with a tag editor; it cannot be edited in the player itself.\nTitle, artist and cover appear in the playlist, in the player bar and, if the browser supports it, on the lock screen or in the system's media display.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/utils/audioMetadata.js",
+          "lines": "1-22"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/composables/useMetadata.js",
+          "lines": "1-38"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/Playlist.vue",
+          "lines": "46-53"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/PlayerBar.vue",
+          "lines": "96-111"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/composables/useMediaSession.js",
+          "lines": "41-59"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js"
+        }
+      ],
+      "approved": {
+        "hash": "0924701e0aedbf384f23b112d682ebece05227ebb57ee1e4f0b9a27538eacba9",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "ultimativer-musikplayer.bedienung.lautstaerke.de",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Wie stelle ich die Lautstärke ein oder schalte stumm?",
+      "keywords": [
+        "lautstärke",
+        "leiser",
+        "lauter",
+        "stumm",
+        "stummschalten",
+        "ton aus",
+        "mute",
+        "lautstärkeregler",
+        "lautsprecher"
+      ],
+      "public_url": "https://kodinitools.com/ultimativer-musikplayer/app/",
+      "content": "Rechts in der Player-Leiste stehen das Lautsprechersymbol (Stummschalten) und der Lautstärkeregler. Tastatur: ↑ und ↓ ändern die Lautstärke in 5-%-Schritten, M schaltet stumm.\nEin erneuter Klick auf das Lautsprechersymbol stellt die vorherige Lautstärke wieder her; wenn Sie den Regler bewegen, wird die Stummschaltung ebenfalls aufgehoben.\nAuf schmalen Bildschirmen (bis 768 Pixel Breite, etwa auf dem Smartphone) blendet der Player Regler und Stummschalter aus; stellen Sie die Lautstärke dort mit den Tasten des Geräts ein.\nDie Lautstärke bleibt im Browser gespeichert, die Stummschaltung nicht. Der Regler reicht bis zur vollen Lautstärke der Datei; lauter als das Original geht es nur über den Equalizer.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/VolumeControl.vue",
+          "lines": "1-35"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/composables/useAudioPlayer.js",
+          "lines": "168-185"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/stores/playerStore.js",
+          "lines": "168-177"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/composables/useKeyboardShortcuts.js",
+          "lines": "31-34, 65-72, 79-81"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/assets/styles/main.css",
+          "lines": "936-974"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/composables/usePersistence.js",
+          "lines": "32-44, 70"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js"
+        }
+      ],
+      "approved": {
+        "hash": "d2ef6682357ec0057281b4289751f8c809f431e7479e46d0b311bb423553e3e0",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "ultimativer-musikplayer.bedienung.lautstaerke.en",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "How do I set the volume or mute?",
+      "keywords": [
+        "volume",
+        "quieter",
+        "louder",
+        "mute",
+        "unmute",
+        "sound off",
+        "volume slider",
+        "speaker"
+      ],
+      "public_url": "https://kodinitools.com/ultimativer-musikplayer/app/?lang=en",
+      "content": "On the right of the player bar are the speaker icon (mute) and the volume slider. Keyboard: ↑ and ↓ change the volume in 5 % steps, M mutes.\nClicking the speaker icon again restores the previous volume; moving the slider also cancels muting.\nOn narrow screens (up to 768 pixels wide, for example on a smartphone) the player hides the slider and mute button; set the volume there with the device buttons.\nThe volume stays stored in the browser, muting does not. The slider goes up to the file's full volume; louder than the original is only possible via the equalizer.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/VolumeControl.vue",
+          "lines": "1-35"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/composables/useAudioPlayer.js",
+          "lines": "168-185"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/stores/playerStore.js",
+          "lines": "168-177"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/composables/useKeyboardShortcuts.js",
+          "lines": "31-34, 65-72, 79-81"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/assets/styles/main.css",
+          "lines": "936-974"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/composables/usePersistence.js",
+          "lines": "32-44, 70"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js"
+        }
+      ],
+      "approved": {
+        "hash": "097d80d831e81d8751597f5ec175976884ca4fe4e1f99437c81ac4389a7a3326",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "ultimativer-musikplayer.bedienung.equalizer.de",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Wie benutze ich den Equalizer im Musikplayer?",
+      "keywords": [
+        "equalizer",
+        "eq",
+        "klang",
+        "bass",
+        "höhen",
+        "bässe",
+        "frequenzen",
+        "bänder",
+        "voreinstellung",
+        "preset",
+        "rock",
+        "pop",
+        "jazz",
+        "klassik",
+        "bass-boost",
+        "gesang",
+        "neutral",
+        "zurücksetzen",
+        "klang einstellen"
+      ],
+      "public_url": "https://kodinitools.com/ultimativer-musikplayer/app/",
+      "content": "1. Klicken Sie unter dem Ablagefeld auf „Equalizer“, um ihn aufzuklappen.\n2. Schalten Sie ihn mit dem Schalter rechts daneben ein. Ausgeschaltet ist der Equalizer grau und klanglich wirkungslos; Reglerbewegungen hören Sie dann nicht.\n3. Wählen Sie unter „Voreinstellung“ Neutral, Rock, Pop, Jazz, Klassik, Bass-Boost, Höhen-Boost oder Gesang. Eine Voreinstellung schaltet den Equalizer automatisch ein.\n4. Oder stellen Sie die 10 Regler (31, 62, 125, 250 und 500 Hz sowie 1, 2, 4, 8 und 16 kHz) selbst ein, jeweils −12 bis +12 dB in 1-dB-Schritten. Die Voreinstellung zeigt dann „Benutzerdefiniert“.\n„Zurücksetzen“ stellt alle Bänder auf 0 dB (Neutral).\nDie Änderungen wirken sofort beim Abspielen. Die zuletzt genutzte Einstellung bleibt im Browser gespeichert; mehrere eigene Voreinstellungen unter Namen speichern können Sie nicht. Starke Anhebungen können übersteuern; nehmen Sie dann die Regler etwas zurück.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/EqualizerControls.vue",
+          "lines": "1-66, 83-108"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/utils/equalizerPresets.js",
+          "lines": "1-41"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/stores/playerStore.js",
+          "lines": "26-29, 199-223"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/composables/useAudioPlayer.js",
+          "lines": "19-44, 57-70"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/EqualizerControls.vue",
+          "lines": "220-222"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js",
+          "lines": "110-126"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js"
+        }
+      ],
+      "approved": {
+        "hash": "77666095621c0a45882043d6b5c178a15b97915d2e2160b0164cdb7356356ec0",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "ultimativer-musikplayer.bedienung.equalizer.en",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "How do I use the equalizer in the Music Player?",
+      "keywords": [
+        "equalizer",
+        "eq",
+        "sound",
+        "bass",
+        "treble",
+        "frequencies",
+        "bands",
+        "preset",
+        "rock",
+        "pop",
+        "jazz",
+        "classical",
+        "bass boost",
+        "vocal",
+        "flat",
+        "reset",
+        "adjust sound"
+      ],
+      "public_url": "https://kodinitools.com/ultimativer-musikplayer/app/?lang=en",
+      "content": "1. Click “Equalizer” below the drop area to expand it.\n2. Switch it on with the toggle to its right. When switched off, the equalizer is greyed out and has no effect on the sound; you will not hear slider changes.\n3. Under “Preset” choose Flat, Rock, Pop, Jazz, Classical, Bass boost, Treble boost or Vocal. Choosing a preset switches the equalizer on automatically.\n4. Or set the 10 sliders (31, 62, 125, 250 and 500 Hz and 1, 2, 4, 8 and 16 kHz) yourself, each from −12 to +12 dB in 1 dB steps. The preset then shows “Custom”.\n“Reset” sets all bands to 0 dB (Flat).\nChanges take effect immediately during playback. The last setting used stays stored in the browser; you cannot save several custom presets under names. Strong boosts can distort; in that case lower the sliders a little.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/EqualizerControls.vue",
+          "lines": "1-66, 83-108"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/utils/equalizerPresets.js",
+          "lines": "1-41"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/stores/playerStore.js",
+          "lines": "26-29, 199-223"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/composables/useAudioPlayer.js",
+          "lines": "19-44, 57-70"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/EqualizerControls.vue",
+          "lines": "220-222"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js",
+          "lines": "110-126"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js"
+        }
+      ],
+      "approved": {
+        "hash": "ee730baf9acefed4e510b28fdeab54d4a8a3de88fee3899513dc627b93758433",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "ultimativer-musikplayer.bedienung.visualisierung.de",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Welche Visualisierungen gibt es und wie stelle ich sie ein?",
+      "keywords": [
+        "visualisierung",
+        "visualizer",
+        "visualisierer",
+        "modus",
+        "darstellung",
+        "animation",
+        "intensität",
+        "mirror bars",
+        "liquid wave",
+        "plasma",
+        "arc spectrum",
+        "dna helix",
+        "warp tunnel",
+        "led equalizer",
+        "aurora",
+        "mandala",
+        "sparks",
+        "ribbon",
+        "nebula",
+        "starfield",
+        "kaleidoscope",
+        "particles"
+      ],
+      "public_url": "https://kodinitools.com/ultimativer-musikplayer/app/",
+      "content": "Unter der Visualisierung rechts stehen die Modusauswahl und ein Regler für die Intensität.\nZur Wahl stehen 10 Modi: Mirror Bars (Standard), Liquid Wave, Plasma, Arc Spectrum, DNA Helix, Warp Tunnel, LED Equalizer, Aurora, Mandala und Sparks. Auf der Startseite und in der FAQ heißen sie teils anders (Ribbon, Waves, Nebula, Spectrum, Orbits, Starfield, Grid, Aurora, Kaleidoscope, Particles); gemeint sind dieselben 10 Modi in dieser Reihenfolge.\nDer Regler steuert, wie stark die Darstellung ausschlägt (Standard etwa zwei Drittel). Modus und Intensität bleiben im Browser gespeichert.\nDie Visualisierung reagiert live auf die laufende Musik, nach dem Equalizer. Bei Pause oder Stopp klingt sie etwa anderthalb Sekunden aus, danach bleibt die Fläche schwarz.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/VisualizerControls.vue",
+          "lines": "1-30"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/composables/useVisualizer.js",
+          "lines": "13-24, 75-150, 175-197"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/stores/playerStore.js",
+          "lines": "22-24"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/App.vue",
+          "lines": "6-13"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js",
+          "lines": "12-15, 200-204"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js"
+        }
+      ],
+      "approved": {
+        "hash": "b00ccaec10665794c6cc71184d0d505a5be6bf00b37042ee9d8fa82bf5f7ac50",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "ultimativer-musikplayer.bedienung.visualisierung.en",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Which visualizations are there and how do I set them?",
+      "keywords": [
+        "visualization",
+        "visualizer",
+        "mode",
+        "display",
+        "animation",
+        "intensity",
+        "mirror bars",
+        "liquid wave",
+        "plasma",
+        "arc spectrum",
+        "dna helix",
+        "warp tunnel",
+        "led equalizer",
+        "aurora",
+        "mandala",
+        "sparks",
+        "ribbon",
+        "nebula",
+        "starfield",
+        "kaleidoscope",
+        "particles"
+      ],
+      "public_url": "https://kodinitools.com/ultimativer-musikplayer/app/?lang=en",
+      "content": "Below the visualization on the right are the mode selection and an intensity slider.\nThere are 10 modes: Mirror Bars (default), Liquid Wave, Plasma, Arc Spectrum, DNA Helix, Warp Tunnel, LED Equalizer, Aurora, Mandala and Sparks. On the start page and in the FAQ some have other names (Ribbon, Waves, Nebula, Spectrum, Orbits, Starfield, Grid, Aurora, Kaleidoscope, Particles); these are the same 10 modes in this order.\nThe slider controls how strongly the display reacts (default about two thirds). Mode and intensity stay stored in the browser.\nThe visualization reacts live to the playing music, after the equalizer. On pause or stop it fades out for about one and a half seconds, then the area stays black.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/VisualizerControls.vue",
+          "lines": "1-30"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/composables/useVisualizer.js",
+          "lines": "13-24, 75-150, 175-197"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/stores/playerStore.js",
+          "lines": "22-24"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/App.vue",
+          "lines": "6-13"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js",
+          "lines": "12-15, 200-204"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js"
+        }
+      ],
+      "approved": {
+        "hash": "5835ca27bffaa1eb1df838755b142df5d2556a0b75234cbb3eb1423dcdca6d10",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "ultimativer-musikplayer.bedienung.tastenkuerzel.de",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Welche Tastenkürzel hat der Musikplayer?",
+      "keywords": [
+        "tastenkürzel",
+        "tastatur",
+        "shortcuts",
+        "leertaste",
+        "taste",
+        "hotkeys",
+        "tastaturbefehle",
+        "tastenkombination",
+        "hilfe tastatur"
+      ],
+      "public_url": "https://kodinitools.com/ultimativer-musikplayer/app/",
+      "content": "- Leertaste oder K: Wiedergabe / Pause\n- ← / →: 5 Sekunden zurück / vor\n- ↑ / ↓: Lautstärke lauter / leiser (je 5 %)\n- N: Nächster Titel, P: Vorheriger Titel\n- M: Stummschalten\n- L: Wiederholung an/aus, S: Zufallswiedergabe an/aus\n- ?: Übersicht „Tastaturkürzel“ anzeigen, Esc schließt sie\nDie Übersicht öffnen Sie auch mit dem Tastatursymbol unten links über der Player-Leiste (auf Smartphones ausgeblendet).\nDie Kürzel wirken nicht, solange Sie in ein Eingabefeld (etwa die Playlist-Suche) tippen oder ein Regler bzw. eine Auswahlliste den Fokus hat, und nicht zusammen mit Strg, Cmd oder Alt.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/composables/useKeyboardShortcuts.js",
+          "lines": "1-95"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/ShortcutsHelp.vue",
+          "lines": "51-61"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/App.vue",
+          "lines": "46-56, 324-328"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js",
+          "lines": "148-159"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js"
+        }
+      ],
+      "approved": {
+        "hash": "f0bf99b0f1393c5359f34554b6e28adf90084264c682f558711201f98b50f633",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "ultimativer-musikplayer.bedienung.tastenkuerzel.en",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "freigegeben",
+      "title": "Which keyboard shortcuts does the Music Player have?",
+      "keywords": [
+        "keyboard shortcuts",
+        "keyboard",
+        "shortcuts",
+        "space bar",
+        "key",
+        "hotkeys",
+        "keyboard commands",
+        "key combination",
+        "keyboard help"
+      ],
+      "public_url": "https://kodinitools.com/ultimativer-musikplayer/app/?lang=en",
+      "content": "- Space or K: play / pause\n- ← / →: seek 5 seconds back / forward\n- ↑ / ↓: volume up / down (5 % each)\n- N: next track, P: previous track\n- M: mute\n- L: toggle loop, S: toggle shuffle\n- ?: show the “Keyboard shortcuts” overview, Esc closes it\nYou can also open the overview with the keyboard icon at the bottom left above the player bar (hidden on smartphones).\nThe shortcuts do not work while you are typing in an input field (such as the playlist search) or a slider or drop-down list has focus, and not together with Ctrl, Cmd or Alt.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/composables/useKeyboardShortcuts.js",
+          "lines": "1-95"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/ShortcutsHelp.vue",
+          "lines": "51-61"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/App.vue",
+          "lines": "46-56, 324-328"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js",
+          "lines": "148-159"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js"
+        }
+      ],
+      "approved": {
+        "hash": "25dc37f7c31a4a8598500c78625d4ad57140d16d20eb99e3ad5206e8da268f1f",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "ultimativer-musikplayer.technik.sperrbildschirm.de",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "de",
+      "topic": "technik",
+      "status": "freigegeben",
+      "title": "Kann ich den Musikplayer über Medientasten, Kopfhörer oder den Sperrbildschirm steuern?",
+      "keywords": [
+        "medientasten",
+        "sperrbildschirm",
+        "lockscreen",
+        "kopfhörer",
+        "headset",
+        "bluetooth",
+        "hintergrund",
+        "im hintergrund",
+        "bildschirm aus",
+        "tab wechseln",
+        "mediensteuerung",
+        "tastatur medientasten"
+      ],
+      "public_url": "https://kodinitools.com/ultimativer-musikplayer/app/",
+      "content": "Ja, sofern Ihr Browser die Mediensteuerung des Systems unterstützt. Der Player meldet dem System Titel, Künstler, Album und Cover und reagiert auf Play, Pause, Stopp, Nächster und Vorheriger Titel sowie auf das Springen im Titel. Das gilt für Medientasten der Tastatur, Tasten an Kopfhörern und die Steuerung auf dem Sperrbildschirm oder in der Benachrichtigungsleiste.\nDie Wiedergabe läuft weiter, wenn Sie den Tab wechseln. Ob sie bei ausgeschaltetem Bildschirm oder minimiertem Browser weiterläuft, entscheiden Browser und Betriebssystem; lassen Sie den Tab dafür geöffnet.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/composables/useMediaSession.js",
+          "lines": "1-70"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/App.vue",
+          "lines": "131-139"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js"
+        }
+      ],
+      "approved": {
+        "hash": "76dfba424a57eebe0734b0517b3a4aed207cae0b66569feb63cf405db2936ccd",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "ultimativer-musikplayer.technik.sperrbildschirm.en",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "en",
+      "topic": "technik",
+      "status": "freigegeben",
+      "title": "Can I control the Music Player with media keys, headphones or the lock screen?",
+      "keywords": [
+        "media keys",
+        "lock screen",
+        "headphones",
+        "headset",
+        "bluetooth",
+        "background",
+        "in the background",
+        "screen off",
+        "switch tabs",
+        "media controls",
+        "keyboard media keys"
+      ],
+      "public_url": "https://kodinitools.com/ultimativer-musikplayer/app/?lang=en",
+      "content": "Yes, if your browser supports the system's media controls. The player reports title, artist, album and cover to the system and reacts to play, pause, stop, next and previous track and to seeking within the track. This applies to media keys on the keyboard, buttons on headphones and the controls on the lock screen or in the notification area.\nPlayback continues when you switch tabs. Whether it continues with the screen off or the browser minimised is decided by the browser and operating system; keep the tab open for this.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/composables/useMediaSession.js",
+          "lines": "1-70"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/App.vue",
+          "lines": "131-139"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js"
+        }
+      ],
+      "approved": {
+        "hash": "c83df984bfaecd635e7966969d391020f253c77c9b900afe90e2c3058dd64f1a",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "ultimativer-musikplayer.technik.speichern-wiederherstellen.de",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "de",
+      "topic": "technik",
+      "status": "freigegeben",
+      "title": "Bleibt meine Playlist nach dem Neuladen oder beim nächsten Besuch erhalten?",
+      "keywords": [
+        "playlist gespeichert",
+        "neu laden",
+        "neuladen",
+        "nächster besuch",
+        "wiederherstellen",
+        "wiederhergestellt",
+        "gespeichert",
+        "speichert",
+        "merken",
+        "merkt sich",
+        "einstellungen merken",
+        "einstellungen gespeichert",
+        "browser schließen",
+        "playlist behalten"
+      ],
+      "public_url": "https://kodinitools.com/ultimativer-musikplayer/app/",
+      "content": "Ja, in diesem Browser auf diesem Gerät. Der Player legt eine Kopie Ihrer Playlist samt Audiodateien im Speicher des Browsers ab und lädt sie beim nächsten Öffnen wieder; die Meldung lautet „Playlist wiederhergestellt (… Titel).“ Der zuletzt gewählte Titel ist ausgewählt, startet aber erst mit Play.\nEbenfalls gespeichert werden Lautstärke, Shuffle, Loop, Visualisierungsmodus und Intensität sowie die Equalizer-Einstellung.\nNicht erhalten bleibt die Playlist\n- in einem anderen Browser oder auf einem anderen Gerät,\n- im privaten bzw. Inkognito-Modus nach dem Schließen,\n- wenn Sie die Websitedaten von kodinitools.com löschen oder die Playlist mit dem Papierkorb leeren,\n- wenn der Browser nicht genug Speicher dafür hat (das meldet der Player nicht).\nEine Playlist-Datei zum Herunterladen erzeugt der Player nicht; dafür gibt es den Wiedergabelisten-Generator.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/composables/usePersistence.js",
+          "lines": "1-97"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/utils/playlistRepository.js",
+          "lines": "1-74"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/App.vue",
+          "lines": "227-264"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/stores/toastStore.js",
+          "lines": "4, 19-26"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js",
+          "lines": "107"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js"
+        }
+      ],
+      "approved": {
+        "hash": "60db2d981c3bdec26565e67df4a7740eecf83c5bc63ab8423080ee8843ab1632",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "ultimativer-musikplayer.technik.speichern-wiederherstellen.en",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "en",
+      "topic": "technik",
+      "status": "freigegeben",
+      "title": "Is my playlist kept after a reload or on my next visit?",
+      "keywords": [
+        "playlist saved",
+        "reload",
+        "refresh",
+        "next visit",
+        "restore",
+        "restored",
+        "saved",
+        "remember",
+        "settings saved",
+        "close browser",
+        "keep playlist"
+      ],
+      "public_url": "https://kodinitools.com/ultimativer-musikplayer/app/?lang=en",
+      "content": "Yes, in this browser on this device. The player stores a copy of your playlist including the audio files in the browser's storage and loads it again the next time you open it; the message is “Playlist restored (… track(s)).” The last selected track is selected but only starts with Play.\nVolume, shuffle, loop, visualization mode and intensity and the equalizer setting are stored as well.\nThe playlist is not kept\n- in another browser or on another device,\n- in private or incognito mode after closing,\n- if you delete the site data for kodinitools.com or clear the playlist with the trash can,\n- if the browser does not have enough storage for it (the player does not report this).\nThe player does not create a playlist file for download; use the Playlist Generator for that.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/composables/usePersistence.js",
+          "lines": "1-97"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/utils/playlistRepository.js",
+          "lines": "1-74"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/App.vue",
+          "lines": "227-264"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/stores/toastStore.js",
+          "lines": "4, 19-26"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js",
+          "lines": "107"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js"
+        }
+      ],
+      "approved": {
+        "hash": "cc0b5ce47467fe12c8ec541494f788183276b32342628a14e8699cccf8736151",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "ultimativer-musikplayer.technik.datenschutz.de",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "de",
+      "topic": "technik",
+      "status": "freigegeben",
+      "title": "Werden meine Musikdateien hochgeladen oder gespeichert?",
+      "keywords": [
+        "hochladen",
+        "upload",
+        "hochgeladen",
+        "server",
+        "datenschutz",
+        "privat",
+        "lokal",
+        "gespeichert",
+        "wo gespeichert",
+        "sicher",
+        "speicher des browsers",
+        "indexeddb",
+        "daten löschen"
+      ],
+      "public_url": "https://kodinitools.com/ultimativer-musikplayer/app/",
+      "content": "Hochgeladen wird nichts. Der Musikplayer spielt Ihre Dateien direkt im Browser ab; auch die Visualisierung und das Auslesen von Titel und Cover laufen auf Ihrem Gerät. Im Code des Players gibt es keine Übertragung Ihrer Musik an einen Server.\nGespeichert wird nur lokal im Browser:\n- eine Kopie der Playlist mit den Audiodateien, damit sie nach dem Neuladen wieder da ist,\n- Lautstärke, Shuffle/Loop, Equalizer und Visualisierung,\n- Design, Sprache und Meldungen, die Sie mit „Nicht mehr anzeigen“ ausgeblendet haben.\nDiese Daten bleiben, bis Sie die Playlist mit dem Papierkorb leeren oder die Websitedaten von kodinitools.com in Ihrem Browser löschen. Auf einem gemeinsam genutzten Computer leeren Sie die Playlist am besten vor dem Gehen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/composables/useAudioPlayer.js",
+          "lines": "73-96"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/utils/playlistRepository.js",
+          "lines": "1-74"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/utils/sharedFileRepository.js",
+          "lines": "1-54"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/stores/toastStore.js",
+          "lines": "4-26"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/stores/settingsStore.js",
+          "lines": "20-40"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/App.vue",
+          "lines": "125-139"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js"
+        }
+      ],
+      "approved": {
+        "hash": "d92d369391a8fb7241d010b3e157a58d71fdf0703efea7a309312fd1102a4bd0",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "ultimativer-musikplayer.technik.datenschutz.en",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "en",
+      "topic": "technik",
+      "status": "freigegeben",
+      "title": "Are my music files uploaded or stored?",
+      "keywords": [
+        "upload",
+        "uploaded",
+        "server",
+        "privacy",
+        "private",
+        "local",
+        "stored",
+        "where stored",
+        "safe",
+        "browser storage",
+        "indexeddb",
+        "delete data"
+      ],
+      "public_url": "https://kodinitools.com/ultimativer-musikplayer/app/?lang=en",
+      "content": "Nothing is uploaded. The Music Player plays your files directly in the browser; the visualization and reading title and cover also run on your device. The player's code contains no transfer of your music to a server.\nThe only storage is local in the browser:\n- a copy of the playlist including the audio files, so that it is back after a reload,\n- volume, shuffle/loop, equalizer and visualization,\n- theme, language and messages you hid with “Don't show again”.\nThis data stays until you clear the playlist with the trash can or delete the site data for kodinitools.com in your browser. On a shared computer, it is best to clear the playlist before you leave.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/composables/useAudioPlayer.js",
+          "lines": "73-96"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/utils/playlistRepository.js",
+          "lines": "1-74"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/utils/sharedFileRepository.js",
+          "lines": "1-54"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/stores/toastStore.js",
+          "lines": "4-26"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/stores/settingsStore.js",
+          "lines": "20-40"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/App.vue",
+          "lines": "125-139"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js"
+        }
+      ],
+      "approved": {
+        "hash": "271d8fe2bf3548a8a48f21d85f843c4fa5e3f5a2688ad6bf09fe8c55a980fdfd",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "ultimativer-musikplayer.technik.uebernahme.de",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "de",
+      "topic": "technik",
+      "status": "freigegeben",
+      "title": "Dateien aus dem Audio-Normalizer oder dem Wiedergabelisten-Konverter im Musikplayer öffnen",
+      "keywords": [
+        "weitergeleitet",
+        "weitergeleitete dateien",
+        "weiterleiten",
+        "übernehmen",
+        "übernimmt",
+        "übergeben",
+        "audio-normalizer",
+        "normalisierte dateien",
+        "wiedergabelisten-konverter",
+        "playlist-konverter",
+        "an musikplayer",
+        "musik-player",
+        "aus anderem werkzeug"
+      ],
+      "public_url": "https://kodinitools.com/ultimativer-musikplayer/app/",
+      "content": "Der Musikplayer übernimmt Dateien aus zwei Werkzeugen direkt im Browser, ohne Upload:\n- Audio-Normalizer: unter „Weiterleiten an“ auf „Musik-Player“ klicken. Meldung: „… normalisierte Dateien erfolgreich geladen.“\n- Wiedergabelisten-Konverter: unter dem Download-Knopf „An Ultimativen Musikplayer weitergeben“. Meldung: „Playlist aus dem … erfolgreich geladen.“\nDer Player öffnet sich dafür in einem neuen Tab. Die übernommenen Dateien bilden dort die neue Playlist; eine vorher gespeicherte Playlist wird dabei ersetzt. Der erste Titel ist ausgewählt und startet mit Play.\n„Keine gemeinsam genutzten Dateien gefunden.“ bedeutet, dass die Übergabe schon abgeholt wurde (zum Beispiel beim zweiten Öffnen desselben Links) oder nicht ankam. Leiten Sie die Dateien dann erneut weiter. Bei „Fehler beim Laden der gemeinsam genutzten Dateien.“ laden Sie die Dateien im anderen Werkzeug herunter und fügen sie im Player selbst hinzu.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/App.vue",
+          "lines": "170-225, 245-264"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/utils/sharedFileRepository.js",
+          "lines": "1-54"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js",
+          "lines": "82-91"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js"
+        }
+      ],
+      "approved": {
+        "hash": "e0458a962a8a57107b9351430b946be62fe0489c1531071a7eaeace785790d1a",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "ultimativer-musikplayer.technik.uebernahme.en",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "en",
+      "topic": "technik",
+      "status": "freigegeben",
+      "title": "Open files from the Audio Normalizer or the Playlist Converter in the Music Player",
+      "keywords": [
+        "forwarded",
+        "forward",
+        "forwarded files",
+        "take over",
+        "hand over",
+        "audio normalizer",
+        "normalised files",
+        "playlist converter",
+        "to music player",
+        "from another tool"
+      ],
+      "public_url": "https://kodinitools.com/ultimativer-musikplayer/app/?lang=en",
+      "content": "The Music Player takes over files from two tools directly in the browser, without upload:\n- Audio Normalizer: click “Music Player” under “Send to”. Message: “… normalised file(s) loaded successfully.”\n- Playlist Converter: “Send to Ultimate Music Player” below the download button. Message: “Playlist from the Playlist Converter loaded successfully.”\nThe player opens in a new tab for this. The files taken over form the new playlist there; a previously saved playlist is replaced. The first track is selected and starts with Play.\n“No shared files found.” means the handover has already been collected (for example when opening the same link a second time) or did not arrive. In that case forward the files again. On “Error loading shared files.” download the files in the other tool and add them in the player yourself.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/App.vue",
+          "lines": "170-225, 245-264"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/utils/sharedFileRepository.js",
+          "lines": "1-54"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js",
+          "lines": "82-91"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js"
+        }
+      ],
+      "approved": {
+        "hash": "0f873ec6d2e830a92c7197526548cc10f445af7c1de414b1d63c231e501cca0c",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "ultimativer-musikplayer.technik.geraete-browser.de",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "de",
+      "topic": "technik",
+      "status": "freigegeben",
+      "title": "Funktioniert der Musikplayer auf Handy und Tablet?",
+      "keywords": [
+        "handy",
+        "smartphone",
+        "tablet",
+        "iphone",
+        "android",
+        "ipad",
+        "mobil",
+        "mobilgerät",
+        "touch",
+        "browser",
+        "chrome",
+        "safari",
+        "firefox",
+        "edge"
+      ],
+      "public_url": "https://kodinitools.com/ultimativer-musikplayer/app/",
+      "content": "Ja, der Player läuft in aktuellen Browsern auf Computer, Tablet und Smartphone. Auf kleinen Bildschirmen gibt es Unterschiede:\n- Die Playlist steht unter dem Player statt daneben.\n- Lautstärkeregler und Stummschalter sind ausgeblendet; nutzen Sie die Lautstärketasten des Geräts.\n- Das Tastatursymbol für die Tastenkürzel fehlt auf Smartphones.\n- Titel per Ziehen umsortieren unterstützen nicht alle Touch-Browser.\n- „Ordner auswählen“ hängt vom Browser ab; wählen Sie sonst mehrere Dateien mit „Dateien auswählen“.\n- Löschen-Knöpfe in der Playlist sind immer sichtbar.\nWelche Formate abspielbar sind und ob die Musik bei ausgeschaltetem Bildschirm weiterläuft, bestimmen Browser und Gerät.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/assets/styles/main.css",
+          "lines": "899-974"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/App.vue",
+          "lines": "324-328"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/Playlist.vue",
+          "lines": "107-108"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/AudioUploader.vue",
+          "lines": "46-55"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/composables/useMediaSession.js",
+          "lines": "10-13"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js"
+        }
+      ],
+      "approved": {
+        "hash": "e97f56f831f8fc6d09822bd234a12536279886ce338df33265b1deb227dfc415",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "ultimativer-musikplayer.technik.geraete-browser.en",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "en",
+      "topic": "technik",
+      "status": "freigegeben",
+      "title": "Does the Music Player work on phones and tablets?",
+      "keywords": [
+        "phone",
+        "mobile phone",
+        "smartphone",
+        "tablet",
+        "iphone",
+        "android",
+        "ipad",
+        "mobile",
+        "mobile device",
+        "touch",
+        "browser",
+        "chrome",
+        "safari",
+        "firefox",
+        "edge"
+      ],
+      "public_url": "https://kodinitools.com/ultimativer-musikplayer/app/?lang=en",
+      "content": "Yes, the player runs in current browsers on computer, tablet and smartphone. On small screens there are differences:\n- The playlist is below the player instead of next to it.\n- The volume slider and mute button are hidden; use the device's volume buttons.\n- The keyboard icon for the shortcuts is missing on smartphones.\n- Reordering tracks by dragging is not supported by every touch browser.\n- “Select Folder” depends on the browser; otherwise select several files with “Select Files”.\n- Delete buttons in the playlist are always visible.\nWhich formats play and whether music keeps playing with the screen off is decided by the browser and device.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/assets/styles/main.css",
+          "lines": "899-974"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/App.vue",
+          "lines": "324-328"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/Playlist.vue",
+          "lines": "107-108"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/AudioUploader.vue",
+          "lines": "46-55"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/composables/useMediaSession.js",
+          "lines": "10-13"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js"
+        }
+      ],
+      "approved": {
+        "hash": "1dc257ccfd30541fb887a584a0e221b880bc95043d148480e5b9d8f0f60e5eff",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "ultimativer-musikplayer.technik.einstellungen-sprache.de",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "de",
+      "topic": "technik",
+      "status": "freigegeben",
+      "title": "Wie wechsle ich Sprache oder dunkles Design im Musikplayer?",
+      "keywords": [
+        "sprache",
+        "englisch",
+        "deutsch",
+        "dunkelmodus",
+        "dunkles design",
+        "dunkler modus",
+        "hell",
+        "dunkel",
+        "design",
+        "theme",
+        "theme wechseln"
+      ],
+      "public_url": "https://kodinitools.com/ultimativer-musikplayer/",
+      "content": "- Sprache: Über die Sprachauswahl (DE/EN) in der Hauptnavigation oben. Englisch erreichen Sie auch mit ?lang=en am Ende der Adresse.\n- Helles oder dunkles Design: Über den Umschalter „Theme wechseln“ in der Hauptnavigation. Ohne eigene Wahl startet der Player hell.\nBeide Einstellungen werden im Browser gespeichert und gelten beim nächsten Besuch wieder. Für den eingebetteten Player auf fremden Seiten legt der Einbettungscode Design und Sprache fest.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/stores/settingsStore.js",
+          "lines": "42-125"
+        },
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "32c2445a80",
+          "path": "public/partials/nav.html"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/utils/localeSeo.js",
+          "lines": "1-10"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js"
+        }
+      ],
+      "approved": {
+        "hash": "ae7cec330f12b1f1e67164917f21308a5d2490cb447828179ec923d4ebe7b905",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "ultimativer-musikplayer.technik.einstellungen-sprache.en",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "en",
+      "topic": "technik",
+      "status": "freigegeben",
+      "title": "How do I switch language or dark theme in the Music Player?",
+      "keywords": [
+        "language",
+        "english",
+        "german",
+        "dark mode",
+        "dark theme",
+        "light",
+        "dark",
+        "design",
+        "theme",
+        "switch theme"
+      ],
+      "public_url": "https://kodinitools.com/ultimativer-musikplayer/?lang=en",
+      "content": "- Language: use the language switch (DE/EN) in the main navigation at the top. You also get English with ?lang=en at the end of the address.\n- Light or dark theme: use the theme toggle in the main navigation. Without your own choice, the player starts in light mode.\nBoth settings are stored in the browser and apply again on your next visit. For the embedded player on other websites, the embed code sets theme and language.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/stores/settingsStore.js",
+          "lines": "42-125"
+        },
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "32c2445a80",
+          "path": "public/partials/nav.html"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/utils/localeSeo.js",
+          "lines": "1-10"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js"
+        }
+      ],
+      "approved": {
+        "hash": "ae2fd5cd5cba9759f2ba326e9c267c95902cf29c7d537ca11e73f0e215e0450c",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "ultimativer-musikplayer.faq.speichern-export.de",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "de",
+      "topic": "faq",
+      "status": "freigegeben",
+      "title": "Kann ich Musik mit dem Equalizer bearbeiten und speichern?",
+      "keywords": [
+        "speichern",
+        "exportieren",
+        "export",
+        "herunterladen",
+        "download",
+        "bearbeitete datei",
+        "mit equalizer speichern",
+        "umwandeln",
+        "konvertieren",
+        "playlist exportieren",
+        "m3u"
+      ],
+      "public_url": "https://kodinitools.com/ultimativer-musikplayer/app/",
+      "content": "Nein. Der Musikplayer ist zum Anhören gedacht. Equalizer und Visualisierung wirken nur während der Wiedergabe; Ihre Originaldatei bleibt unverändert, und der Player speichert keine neue Audiodatei und keine Playlist-Datei.\nDafür gibt es andere Werkzeuge von KodiniTools:\n- Klang bearbeiten und als Datei speichern: 19-Band EQ Pro.\n- Lautstärke angleichen: Audio-Normalizer.\n- Format umwandeln: Audiokonverter oder MP3-Konverter.\n- Playlist-Datei (zum Beispiel M3U) erstellen: Wiedergabelisten-Generator.\n- Mehrere Titel zu einer Datei zusammenfügen: Wiedergabelisten-Konverter.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/composables/useAudioPlayer.js",
+          "lines": "19-44, 73-96"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/composables/usePersistence.js",
+          "lines": "1-17"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js",
+          "lines": "6, 16-19"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js"
+        }
+      ],
+      "approved": {
+        "hash": "3792086e08f1cbc6f1d625f8134d4ade088cfafe8bff03c8922049d94c972857",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "ultimativer-musikplayer.faq.speichern-export.en",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "en",
+      "topic": "faq",
+      "status": "freigegeben",
+      "title": "Can I edit music with the equalizer and save it?",
+      "keywords": [
+        "save",
+        "export",
+        "download",
+        "processed file",
+        "save with equalizer",
+        "convert",
+        "export playlist",
+        "m3u"
+      ],
+      "public_url": "https://kodinitools.com/ultimativer-musikplayer/app/?lang=en",
+      "content": "No. The Music Player is meant for listening. The equalizer and visualization only work during playback; your original file stays unchanged, and the player saves neither a new audio file nor a playlist file.\nOther KodiniTools tools cover this:\n- Edit the sound and save it as a file: 19-Band EQ Pro.\n- Even out loudness: Audio Normalizer.\n- Convert the format: Audio Converter or MP3 Converter.\n- Create a playlist file (for example M3U): Playlist Generator.\n- Join several tracks into one file: Playlist Converter.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/composables/useAudioPlayer.js",
+          "lines": "19-44, 73-96"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/composables/usePersistence.js",
+          "lines": "1-17"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js",
+          "lines": "6, 16-19"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js"
+        }
+      ],
+      "approved": {
+        "hash": "5fab7eaac4c8dae044de92dbb6d4550eda133ed828b8c4e082f5240705aac618",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "ultimativer-musikplayer.fehler.datei-spielt-nicht.de",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "Eine Datei wird nicht abgespielt: „Wiedergabe fehlgeschlagen“",
+      "keywords": [
+        "spielt nicht",
+        "wird nicht abgespielt",
+        "wiedergabe fehlgeschlagen",
+        "format wird möglicherweise nicht unterstützt",
+        "geht nicht",
+        "funktioniert nicht",
+        "keine gültigen audiodateien",
+        "datei wird nicht angenommen",
+        "nicht unterstützt"
+      ],
+      "public_url": "https://kodinitools.com/ultimativer-musikplayer/app/",
+      "content": "- „Wiedergabe fehlgeschlagen. Format wird möglicherweise nicht unterstützt.“: Ihr Browser kann diese Datei nicht abspielen, etwa weil das Format oder der Codec dort fehlt oder weil die Datei beschädigt ist. Probieren Sie einen anderen Browser oder wandeln Sie die Datei mit dem Audiokonverter oder MP3-Konverter in MP3 um.\n- „Keine gültigen Audiodateien gefunden.“: In Ihrer Auswahl war keine Audiodatei. Prüfen Sie die Dateiendung (zum Beispiel .mp3, .wav, .flac, .m4a, .ogg).\n- Kopiergeschützte Dateien aus Streaming- oder Musik-Apps lassen sich im Browser in der Regel nicht abspielen.\nAndere Titel der Playlist sind davon nicht betroffen; springen Sie mit „Nächster Titel“ weiter.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/composables/useAudioPlayer.js",
+          "lines": "99-122"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/AudioUploader.vue",
+          "lines": "77-87"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js",
+          "lines": "99, 104"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js"
+        }
+      ],
+      "approved": {
+        "hash": "a7e1500ae281d7e92f4043e7cd9a807bcfd9ac558ffbb14419dd81df09d32976",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "ultimativer-musikplayer.fehler.datei-spielt-nicht.en",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "A file does not play: “Playback failed”",
+      "keywords": [
+        "does not play",
+        "will not play",
+        "playback failed",
+        "format may not be supported",
+        "not working",
+        "does not work",
+        "no valid audio files",
+        "file not accepted",
+        "not supported"
+      ],
+      "public_url": "https://kodinitools.com/ultimativer-musikplayer/app/?lang=en",
+      "content": "- “Playback failed. The format may not be supported.”: your browser cannot play this file, for example because the format or codec is missing there or because the file is damaged. Try another browser or convert the file to MP3 with the Audio Converter or MP3 Converter.\n- “No valid audio files found.”: your selection contained no audio file. Check the file extension (for example .mp3, .wav, .flac, .m4a, .ogg).\n- Copy-protected files from streaming or music apps usually cannot be played in the browser.\nOther tracks in the playlist are not affected; skip ahead with “Next track”.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/composables/useAudioPlayer.js",
+          "lines": "99-122"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/AudioUploader.vue",
+          "lines": "77-87"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js",
+          "lines": "99, 104"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js"
+        }
+      ],
+      "approved": {
+        "hash": "efa49a192ff96c0f939dcc40d2f004e4b378eaf6dce783f6a58c7bb0604a2296",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "ultimativer-musikplayer.fehler.kein-ton.de",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "Ich höre nichts, obwohl ein Titel ausgewählt ist",
+      "keywords": [
+        "kein ton",
+        "nichts zu hören",
+        "höre nichts",
+        "stumm",
+        "leise",
+        "ton fehlt",
+        "kein sound",
+        "spielt nicht ab",
+        "startet nicht",
+        "kein klang"
+      ],
+      "public_url": "https://kodinitools.com/ultimativer-musikplayer/app/",
+      "content": "Gehen Sie diese Punkte durch:\n1. Haben Sie Play gedrückt? Nach dem Laden oder Neuladen ist der erste bzw. letzte Titel nur ausgewählt; die Wiedergabe startet erst mit Play oder einem Klick auf den Titel.\n2. Ist der Player stummgeschaltet (Lautsprechersymbol durchgestrichen) oder der Lautstärkeregler ganz links? Taste M hebt die Stummschaltung auf.\n3. Auf dem Smartphone: Lautstärketasten des Geräts und Stummschalter prüfen.\n4. Ist der Browser-Tab stummgeschaltet oder die Systemlautstärke niedrig bzw. ein anderes Ausgabegerät gewählt?\n5. Stehen beim eingeschalteten Equalizer viele Regler stark im Minus? „Zurücksetzen“ stellt alle auf 0 dB.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/VolumeControl.vue",
+          "lines": "1-22"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/composables/useAudioPlayer.js",
+          "lines": "99-135, 168-185"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/EqualizerControls.vue",
+          "lines": "18-28"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/assets/styles/main.css",
+          "lines": "936-974"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/composables/useVisualizer.js",
+          "lines": "75-94"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js"
+        }
+      ],
+      "approved": {
+        "hash": "36a5dbd40a9f8fe72af0634d322af0633611631c3cffb668b3a00615afe1b8f4",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "ultimativer-musikplayer.fehler.kein-ton.en",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "I hear nothing although a track is selected",
+      "keywords": [
+        "no sound",
+        "cannot hear",
+        "hear nothing",
+        "muted",
+        "quiet",
+        "sound missing",
+        "no audio",
+        "does not start",
+        "not playing"
+      ],
+      "public_url": "https://kodinitools.com/ultimativer-musikplayer/app/?lang=en",
+      "content": "Go through these points:\n1. Did you press Play? After loading or reloading, the first or last track is only selected; playback only starts with Play or a click on the track.\n2. Is the player muted (speaker icon crossed out) or the volume slider all the way to the left? The M key unmutes.\n3. On a smartphone: check the device's volume buttons and mute switch.\n4. Is the browser tab muted or the system volume low, or a different output device selected?\n5. With the equalizer on, are many sliders far below zero? “Reset” sets all to 0 dB.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/VolumeControl.vue",
+          "lines": "1-22"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/composables/useAudioPlayer.js",
+          "lines": "99-135, 168-185"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/EqualizerControls.vue",
+          "lines": "18-28"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/assets/styles/main.css",
+          "lines": "936-974"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/composables/useVisualizer.js",
+          "lines": "75-94"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js"
+        }
+      ],
+      "approved": {
+        "hash": "4f3b7e2edb8e9fe10ff7724f8f93db387d5ce6d583452b99af8a2df6591f02d1",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "ultimativer-musikplayer.fehler.playlist-weg.de",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "Meine Playlist ist nach dem Neuladen weg oder unvollständig",
+      "keywords": [
+        "playlist weg",
+        "playlist verschwunden",
+        "playlist leer",
+        "titel weg",
+        "nicht wiederhergestellt",
+        "playlist fehlt",
+        "nach neuladen leer",
+        "unvollständig"
+      ],
+      "public_url": "https://kodinitools.com/ultimativer-musikplayer/app/",
+      "content": "Die Playlist wird nur im Speicher dieses Browsers auf diesem Gerät abgelegt. Sie fehlt, wenn\n- Sie einen anderen Browser, ein anderes Gerät oder ein anderes Browserprofil nutzen,\n- Sie im privaten bzw. Inkognito-Modus waren,\n- Browserdaten oder Websitedaten von kodinitools.com gelöscht wurden (auch automatisch durch Aufräum-Programme oder Browser-Einstellungen),\n- Sie die Playlist mit dem Papierkorb geleert haben,\n- Sie Dateien aus dem Audio-Normalizer oder dem Wiedergabelisten-Konverter übernommen haben; diese ersetzen die vorher gespeicherte Playlist,\n- der Speicherplatz des Browsers für sehr viele oder sehr große Dateien nicht reichte; das meldet der Player nicht.\nFügen Sie die Dateien in diesen Fällen einfach erneut hinzu, am schnellsten mit „Ordner auswählen“.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/composables/usePersistence.js",
+          "lines": "21-30, 67-94"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/utils/playlistRepository.js",
+          "lines": "1-74"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/App.vue",
+          "lines": "245-264"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/Playlist.vue",
+          "lines": "141-145"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js"
+        }
+      ],
+      "approved": {
+        "hash": "8493a4349e4b4af5ec60c76c63df6d1a255a33453d3957bdb56ed10890ebdbd1",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "ultimativer-musikplayer.fehler.playlist-weg.en",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "My playlist is gone or incomplete after a reload",
+      "keywords": [
+        "playlist gone",
+        "playlist disappeared",
+        "playlist empty",
+        "tracks gone",
+        "not restored",
+        "playlist missing",
+        "empty after reload",
+        "incomplete"
+      ],
+      "public_url": "https://kodinitools.com/ultimativer-musikplayer/app/?lang=en",
+      "content": "The playlist is only stored in this browser on this device. It is missing if\n- you use another browser, device or browser profile,\n- you were in private or incognito mode,\n- browser data or site data for kodinitools.com was deleted (also automatically by clean-up programs or browser settings),\n- you cleared the playlist with the trash can,\n- you took over files from the Audio Normalizer or the Playlist Converter; these replace the previously saved playlist,\n- the browser's storage was not enough for very many or very large files; the player does not report this.\nIn these cases simply add the files again, fastest with “Select Folder”.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/composables/usePersistence.js",
+          "lines": "21-30, 67-94"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/utils/playlistRepository.js",
+          "lines": "1-74"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/App.vue",
+          "lines": "245-264"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/Playlist.vue",
+          "lines": "141-145"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js"
+        }
+      ],
+      "approved": {
+        "hash": "f442f5f0b727dab66afe6a0922d891e6390749482225aaa8b3b5c677a7debc2d",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "ultimativer-musikplayer.fehler.meldungen-ausgeblendet.de",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "Was bewirkt „Nicht mehr anzeigen“ bei Meldungen, und wie hole ich sie zurück?",
+      "keywords": [
+        "nicht mehr anzeigen",
+        "meldung ausgeblendet",
+        "meldungen ausblenden",
+        "hinweis kommt nicht mehr",
+        "keine meldungen mehr",
+        "benachrichtigung",
+        "toast",
+        "meldung zurückholen"
+      ],
+      "public_url": "https://kodinitools.com/ultimativer-musikplayer/app/",
+      "content": "Unter jeder Meldung des Players steht „Nicht mehr anzeigen“. Ein Klick blendet genau diese Meldung dauerhaft in diesem Browser aus, auch Fehlermeldungen wie „Wiedergabe fehlgeschlagen …“. Das „×“ schließt die Meldung dagegen nur einmal.\nEine Schaltfläche zum Wiederherstellen gibt es im Player nicht. Ausgeblendete Meldungen kommen erst zurück, wenn Sie die Websitedaten von kodinitools.com im Browser löschen. Dabei gehen auch die gespeicherte Playlist und Ihre Player-Einstellungen verloren.\nTipp: Klicken Sie bei Fehlermeldungen lieber auf „×“, damit Sie spätere Probleme weiter angezeigt bekommen.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/stores/toastStore.js",
+          "lines": "1-26, 61-69, 110-124"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/ToastContainer.vue",
+          "lines": "1-44"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js",
+          "lines": "92-94"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js"
+        }
+      ],
+      "approved": {
+        "hash": "d5f4231bea90867cb7e3eba35557e863504bd64bac7127b92b12d4c7ab371cbb",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "ultimativer-musikplayer.fehler.meldungen-ausgeblendet.en",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "What does “Don't show again” do on messages, and how do I get them back?",
+      "keywords": [
+        "don't show again",
+        "message hidden",
+        "hide messages",
+        "message no longer appears",
+        "no more messages",
+        "notification",
+        "toast",
+        "get messages back"
+      ],
+      "public_url": "https://kodinitools.com/ultimativer-musikplayer/app/?lang=en",
+      "content": "Below each message from the player there is “Don't show again”. Clicking it hides exactly this message permanently in this browser, including error messages such as “Playback failed …”. The “×” only closes the message once.\nThere is no button in the player to restore them. Hidden messages only come back when you delete the site data for kodinitools.com in the browser. This also removes the saved playlist and your player settings.\nTip: for error messages, rather click “×” so that you still see later problems.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/stores/toastStore.js",
+          "lines": "1-26, 61-69, 110-124"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/ToastContainer.vue",
+          "lines": "1-44"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js",
+          "lines": "92-94"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js"
+        }
+      ],
+      "approved": {
+        "hash": "1c45d2a440c65c07e5f8ae1ab9a5cff0be357ad6c653399406de465325ddba35",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "ultimativer-musikplayer.fehler.fehlermeldungen.de",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "de",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "Meldungen „Audio-Element nicht bereit“, „Titel nicht gefunden“ oder „Sprung zur Position fehlgeschlagen“",
+      "keywords": [
+        "audio-element nicht bereit",
+        "titel nicht gefunden",
+        "keine audiodatei geladen",
+        "sprung zur position fehlgeschlagen",
+        "fehlermeldung",
+        "meldung",
+        "fehler"
+      ],
+      "public_url": "https://kodinitools.com/ultimativer-musikplayer/app/",
+      "content": "- „Audio-Element nicht bereit. Bitte Seite neu laden.“: Der Player wurde nicht vollständig geladen. Laden Sie die Seite neu; Ihre Playlist wird danach wiederhergestellt.\n- „Titel nicht gefunden.“: Der gewählte Titel ist nicht mehr in der Playlist. Wählen Sie einen anderen Titel oder fügen Sie die Datei erneut hinzu.\n- „Keine Audiodatei geladen. Bitte zuerst eine Datei auswählen.“: Sie haben Play gedrückt, bevor ein Titel in der Playlist stand. Fügen Sie zuerst Musik hinzu.\n- „Sprung zur Position fehlgeschlagen.“: Der Browser konnte an diese Stelle nicht springen, etwa bei beschädigten Dateien. Versuchen Sie eine andere Stelle oder wandeln Sie die Datei in MP3 um.\nTreten Meldungen wiederholt auf, testen Sie einen anderen aktuellen Browser.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/composables/useAudioPlayer.js",
+          "lines": "73-96, 155-166"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js",
+          "lines": "95-101"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js"
+        }
+      ],
+      "approved": {
+        "hash": "582598dfc7f3728a763ea75d39f0295c73cb5b7fe243b825fca70fb2ac7765ce",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
+    },
+    {
+      "id": "ultimativer-musikplayer.fehler.fehlermeldungen.en",
+      "tool_id": "ultimativer-musikplayer",
+      "lang": "en",
+      "topic": "fehler",
+      "status": "freigegeben",
+      "title": "Messages “Audio element not ready”, “Track not found” or “Seeking to position failed”",
+      "keywords": [
+        "audio element not ready",
+        "track not found",
+        "no audio file loaded",
+        "seeking to position failed",
+        "error message",
+        "message",
+        "error"
+      ],
+      "public_url": "https://kodinitools.com/ultimativer-musikplayer/app/?lang=en",
+      "content": "- “Audio element not ready. Please reload the page.”: the player did not load completely. Reload the page; your playlist is restored afterwards.\n- “Track not found.”: the selected track is no longer in the playlist. Choose another track or add the file again.\n- “No audio file loaded. Please select a file first.”: you pressed Play before a track was in the playlist. Add music first.\n- “Seeking to position failed.”: the browser could not jump to this position, for example with damaged files. Try another position or convert the file to MP3.\nIf messages keep appearing, try another current browser.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/composables/useAudioPlayer.js",
+          "lines": "73-96, 155-166"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js",
+          "lines": "95-101"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js"
+        }
+      ],
+      "approved": {
+        "hash": "e09660794da1f836c1c6b94a4b147ac2350b5ea89277bd1feafcb242753cb164",
+        "date": "2026-12-12",
+        "by": "kodini"
+      }
     }
   ]
 }

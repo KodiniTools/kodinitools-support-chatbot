@@ -17,24 +17,53 @@
         "visualizer"
       ],
       "public_url": "https://kodinitools.com/ultimativer-musikplayer/app/",
-      "content": "1. Öffnen Sie den Musikplayer und klicken Sie auf „Dateien auswählen“ oder „Ordner auswählen“, oder legen Sie Dateien und Ordner im Feld ab.\n2. Die Titel erscheinen in der Wiedergabeliste; dort können Sie suchen, mischen und wiederholen.\n3. Mit dem Equalizer passen Sie den Klang an, die Visualisierung bietet 10 Modi.",
+      "content": "1. Öffnen Sie den Musikplayer (kodinitools.com/ultimativer-musikplayer/app/) und klicken Sie auf „Dateien auswählen“ oder „Ordner auswählen“, oder ziehen Sie Dateien und Ordner auf das Feld.\n2. Die Titel erscheinen in der Playlist; der erste ist ausgewählt. Starten Sie mit Play in der Player-Leiste oder klicken Sie einen Titel an. In der Playlist können Sie suchen, in der Player-Leiste Shuffle und Loop einschalten.\n3. Mit dem Equalizer (10 Bänder) passen Sie den Klang an, die Visualisierung bietet 10 Modi.",
       "facts": [],
       "provenance": [
         {
           "repo": "Ultimativer-Musikplayer",
-          "commit": "a395d07b33",
-          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js",
-          "lines": "14,48-50"
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/AudioUploader.vue",
+          "lines": "1-56"
         },
         {
           "repo": "Ultimativer-Musikplayer",
-          "commit": "a395d07b33",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/App.vue",
+          "lines": "164-168, 266-279"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/PlayerBar.vue",
+          "lines": "27-63"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/utils/equalizerPresets.js",
+          "lines": "8"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/VisualizerControls.vue",
+          "lines": "3-18"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
           "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js"
         }
       ],
       "approved": {
-        "hash": "afd27ab58eb396289a4e9b17fbc7322a567a636b62a6754e3f8a516596c3be80",
-        "date": "2026-11-28",
+        "hash": "be4afd71e2b0d20ddcd4326ca93eb94032a7afbdb1b615f0b248c60c0ba4752e",
+        "date": "2026-12-12",
         "by": "kodini"
       }
     },
@@ -54,24 +83,53 @@
         "visualizer"
       ],
       "public_url": "https://kodinitools.com/ultimativer-musikplayer/app/?lang=en",
-      "content": "1. Open the Music Player and click “Select Files” or “Select Folder”, or drop files and folders onto the area.\n2. The tracks appear in the playlist, where you can search, shuffle and repeat.\n3. The equalizer adjusts the sound; the visualization offers 10 modes.",
+      "content": "1. Open the Music Player (kodinitools.com/ultimativer-musikplayer/app/) and click “Select Files” or “Select Folder”, or drag files and folders onto the area.\n2. The tracks appear in the playlist; the first one is selected. Start with Play in the player bar or click a track. You can search in the playlist and switch on shuffle and loop in the player bar.\n3. The equalizer (10 bands) adjusts the sound; the visualization offers 10 modes.",
       "facts": [],
       "provenance": [
         {
           "repo": "Ultimativer-Musikplayer",
-          "commit": "a395d07b33",
-          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js",
-          "lines": "14,48-50"
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/AudioUploader.vue",
+          "lines": "1-56"
         },
         {
           "repo": "Ultimativer-Musikplayer",
-          "commit": "a395d07b33",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/App.vue",
+          "lines": "164-168, 266-279"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/PlayerBar.vue",
+          "lines": "27-63"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/utils/equalizerPresets.js",
+          "lines": "8"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/VisualizerControls.vue",
+          "lines": "3-18"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
           "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js"
         }
       ],
       "approved": {
-        "hash": "da5cf593e9d80a606c20db2c50047a28aa0bf1e8dcf3b9a08badd10b0c457b91",
-        "date": "2026-11-28",
+        "hash": "d55664b3b03ca38fc7174b7df91c89e7c136bffb0741503c4fd197458fcbc085",
+        "date": "2026-12-12",
         "by": "kodini"
       }
     },
@@ -90,25 +148,48 @@
         "export"
       ],
       "public_url": "https://kodinitools.com/ultimativer-musikplayer/",
-      "content": "Nein. Ihre Audiodateien bleiben lokal; der Musikplayer spielt sie direkt in Ihrem Browser ab. Er ist ein reiner Player und speichert keine bearbeiteten Dateien.",
+      "content": "Nein. Ihre Audiodateien werden nicht hochgeladen; der Musikplayer spielt sie direkt in Ihrem Browser ab. Damit die Playlist nach dem Neuladen wieder da ist, legt er eine Kopie nur im Speicher Ihres Browsers ab; mit dem Papierkorb oben in der Playlist löschen Sie sie. Er ist ein reiner Player und speichert keine bearbeiteten Dateien.",
       "facts": [],
       "provenance": [
         {
           "repo": "Ultimativer-Musikplayer",
-          "commit": "a395d07b33",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/composables/useAudioPlayer.js",
+          "lines": "73-96"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/utils/playlistRepository.js",
+          "lines": "1-50"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/composables/usePersistence.js",
+          "lines": "21-30"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/Playlist.vue",
+          "lines": "9-16, 141-145"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
           "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js",
           "lines": "34"
         },
         {
           "repo": "Ultimativer-Musikplayer",
-          "commit": "a395d07b33",
-          "path": "src/components/vue/ultimativer-musikplayer/AudioUploader.vue",
-          "lines": "42"
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js"
         }
       ],
       "approved": {
-        "hash": "a93197fdc8b34c0e6ce1dc65794ebe99210313b62a26310145e93ab62614171f",
-        "date": "2026-11-28",
+        "hash": "cf84cdaffcc77f414bb4c1a9fa061f77cdce0fe83d4ffbba093d33707af87da7",
+        "date": "2026-12-12",
         "by": "kodini"
       }
     },
@@ -127,25 +208,48 @@
         "export"
       ],
       "public_url": "https://kodinitools.com/ultimativer-musikplayer/?lang=en",
-      "content": "No. Your audio files stay local; the Music Player plays them right in your browser. It is a player only and does not save processed files.",
+      "content": "No. Your audio files are not uploaded; the Music Player plays them right in your browser. So that the playlist is back after a reload, it keeps a copy only in your browser's storage; the trash can at the top of the playlist deletes it. It is a player only and does not save processed files.",
       "facts": [],
       "provenance": [
         {
           "repo": "Ultimativer-Musikplayer",
-          "commit": "a395d07b33",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/composables/useAudioPlayer.js",
+          "lines": "73-96"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/utils/playlistRepository.js",
+          "lines": "1-50"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/composables/usePersistence.js",
+          "lines": "21-30"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/Playlist.vue",
+          "lines": "9-16, 141-145"
+        },
+        {
+          "repo": "Ultimativer-Musikplayer",
+          "commit": "26c81ab7c9",
           "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js",
           "lines": "34"
         },
         {
           "repo": "Ultimativer-Musikplayer",
-          "commit": "a395d07b33",
-          "path": "src/components/vue/ultimativer-musikplayer/AudioUploader.vue",
-          "lines": "42"
+          "commit": "26c81ab7c9",
+          "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js"
         }
       ],
       "approved": {
-        "hash": "a4677838626ff27845348eebd7448b1f7c5b82dca2ae37a0068262146090035e",
-        "date": "2026-11-28",
+        "hash": "f9f5be18244eba3d481363831a8178b79a82b0ef73a6d4303595eb1e3caf7521",
+        "date": "2026-12-12",
         "by": "kodini"
       }
     }

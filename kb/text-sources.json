@@ -1073,6 +1073,146 @@
       "verdict": "ok",
       "reason": "Stimmt: Wiedergabe per Objekt-URL im Browser, kein Netzwerkaufruf im Code (src/components/AudioPlayer.vue:303-333); im Browser gespeichert werden nur eigene Presets, Modus und Sprache.",
       "source_hash": "ab843c0da1da"
+    },
+    {
+      "id": "ultimativer-musikplayer.faq.faq-mobile-question.de",
+      "verdict": "korrigiert",
+      "reason": "Nicht alle Funktionen sind auf Touch-Geräten gleich: Lautstärkeregler und Stummschalter sind bis 768 px ausgeblendet (src/assets/styles/main.css:936-974), das Tastatursymbol bis 600 px (App.vue:324-328), Umsortieren nutzt HTML5-Drag-and-drop (Playlist.vue:38-44, 107-139), Ordnerauswahl per webkitdirectory (AudioUploader.vue:46-55). „funktioniert perfekt … alle Funktionen für Touch optimiert“ ist zu stark.",
+      "source_hash": "565a26ab155e",
+      "content": "Ja, der Player läuft auf Smartphones und Tablets im Browser. Auf kleinen Bildschirmen steht die Playlist unter dem Player, und Lautstärkeregler und Stummschalter sind ausgeblendet; dort nutzen Sie die Lautstärketasten des Geräts. Titel per Ziehen umsortieren und „Ordner auswählen“ unterstützen nicht alle mobilen Browser."
+    },
+    {
+      "id": "ultimativer-musikplayer.faq.faq-mobile-question.en",
+      "verdict": "korrigiert",
+      "reason": "Nicht alle Funktionen sind auf Touch-Geräten gleich: Lautstärkeregler und Stummschalter sind bis 768 px ausgeblendet (src/assets/styles/main.css:936-974), das Tastatursymbol bis 600 px (App.vue:324-328), Umsortieren nutzt HTML5-Drag-and-drop (Playlist.vue:38-44, 107-139), Ordnerauswahl per webkitdirectory (AudioUploader.vue:46-55). „funktioniert perfekt … alle Funktionen für Touch optimiert“ ist zu stark.",
+      "source_hash": "45aa157db778",
+      "content": "Yes, the player runs in the browser on smartphones and tablets. On small screens the playlist is below the player, and the volume slider and mute button are hidden; use the device's volume buttons there. Reordering tracks by dragging and “Select Folder” are not supported by every mobile browser."
+    },
+    {
+      "id": "ultimativer-musikplayer.faq.faq-privacy-question.de",
+      "verdict": "korrigiert",
+      "reason": "Hochgeladen wird nichts, aber die Playlist samt Audiodateien wird lokal im Browser (IndexedDB) gespeichert und beim nächsten Besuch wiederhergestellt (utils/playlistRepository.js:1-50, composables/usePersistence.js:21-30, App.vue:227-241). Ein glattes „Nein“ auf „irgendwo gespeichert“ ist irreführend.",
+      "source_hash": "48ba2b72b047",
+      "content": "Nicht auf unseren Servern: Ihre Audiodateien werden nicht hochgeladen. Damit die Playlist nach dem Neuladen wieder da ist, speichert der Player eine Kopie davon nur lokal im Speicher Ihres Browsers. Diese Kopie löschen Sie mit dem Papierkorb oben in der Playlist oder indem Sie die Websitedaten von kodinitools.com löschen."
+    },
+    {
+      "id": "ultimativer-musikplayer.faq.faq-privacy-question.en",
+      "verdict": "korrigiert",
+      "reason": "Hochgeladen wird nichts, aber die Playlist samt Audiodateien wird lokal im Browser (IndexedDB) gespeichert und beim nächsten Besuch wiederhergestellt (utils/playlistRepository.js:1-50, composables/usePersistence.js:21-30, App.vue:227-241). Ein glattes „Nein“ auf „irgendwo gespeichert“ ist irreführend.",
+      "source_hash": "ab30496baa04",
+      "content": "Not on our servers: your audio files are not uploaded. So that the playlist is back after a reload, the player stores a copy of it only locally in your browser's storage. You delete this copy with the trash can at the top of the playlist or by deleting the site data for kodinitools.com."
+    },
+    {
+      "id": "ultimativer-musikplayer.anleitung.blog-ultimativer-musikplayer-2.de",
+      "verdict": "korrigiert",
+      "reason": "Standard-Visualisierung ist „Mirror Bars“ (stores/playerStore.js:22-24, VisualizerControls.vue:8), nicht der LED-Equalizer; dieser ist einer von 10 Modi. Ordner werden an die Playlist angehängt (stores/playerStore.js:57-60).",
+      "source_hash": "a123b5d81ad0",
+      "content": "- Dateien und Ordner laden: Einzelne Titel oder ganze Ordner per Drag & Drop ablegen, über die Buttons auswählen oder mit Strg+V einfügen. Alle Audiodateien eines Ordners (auch aus Unterordnern) kommen in die Playlist.\n- Playlist-Verwaltung: Die Leiste unten zeigt den aktuellen Titel und die Position in der Liste, etwa „Titel 3 von 25“. Mit Vor und Zurück springen Sie durch die Sammlung.\n- Shuffle und Repeat: Zufällige Reihenfolge für Abwechslung, Wiederholung für Dauerbetrieb bei Party oder Arbeit.\n- Visualizer: 10 Darstellungen reagieren live auf die Musik, voreingestellt ist „Mirror Bars“; „LED Equalizer“ ist eine davon. Im Dropdown wählen Sie die Darstellung, ein Regler daneben passt die Intensität an.\n- Transport und Lautstärke: Play, Pause, Stopp, Fortschrittsbalken mit verstrichener und verbleibender Zeit sowie Lautstärkeregler mit Stummschaltung.\n- Formate: Alle gängigen Audioformate, die der Browser abspielen kann, darunter MP3, WAV, OGG, FLAC und M4A."
+    },
+    {
+      "id": "ultimativer-musikplayer.anleitung.blog-ultimativer-musikplayer-2.en",
+      "verdict": "korrigiert",
+      "reason": "Standard-Visualisierung ist „Mirror Bars“ (stores/playerStore.js:22-24, VisualizerControls.vue:8), nicht der LED-Equalizer; dieser ist einer von 10 Modi. Ordner werden an die Playlist angehängt (stores/playerStore.js:57-60).",
+      "source_hash": "ad5d1c4755a3",
+      "content": "- Load files and folders: drop single tracks or entire folders, pick them via the buttons, or paste with Ctrl+V. All audio files in a folder (including subfolders) go into the playlist.\n- Playlist management: the bar at the bottom shows the current track and its position in the list, such as “Track 3 of 25”. Previous and next jump through the collection.\n- Shuffle and repeat: random order for variety, repeat for continuous playback at a party or while working.\n- Visualizer: 10 display modes react live to the music, “Mirror Bars” is the default; “LED Equalizer” is one of them. Choose the mode in the dropdown, and a slider next to it adjusts the intensity.\n- Transport and volume: play, pause, stop, a progress bar with elapsed and remaining time, plus a volume slider with mute.\n- Formats: all common audio formats your browser can play, including MP3, WAV, OGG, FLAC and M4A."
+    },
+    {
+      "id": "ultimativer-musikplayer.anleitung.blog-ultimativer-musikplayer-3.de",
+      "verdict": "korrigiert",
+      "reason": "Nach dem Laden wird der erste Titel nur ausgewählt, nicht gestartet (App.vue:164-168, 266-271: preloadTrack ohne play). Die Modusauswahl steht unter der Visualisierung rechts (VisualizerControls.vue, kodini-player-stage4.css:15-20).",
+      "source_hash": "b993819c19a1",
+      "content": "Musikplayer öffnen\nBesuchen Sie kodinitools.com/ultimativer-musikplayer und klicken Sie auf „Musikplayer jetzt starten“ – kostenlos, keine Registrierung.\nDateien oder Ordner hinzufügen\nMusik in die gestrichelte Fläche ziehen oder „Dateien auswählen“ bzw. „Ordner auswählen“ anklicken. Die Titel landen sofort in der Playlist, der erste ist ausgewählt.\nWiedergabe steuern\nMit Play in der Leiste unten starten Sie die Wiedergabe; dort pausieren, stoppen oder springen Sie zum nächsten Titel. Ein Klick auf einen Titel in der Playlist spielt ihn sofort ab. Der Fortschrittsbalken lässt sich anklicken, um innerhalb eines Titels zu springen.\nShuffle oder Repeat aktivieren\nDie beiden äußeren Tasten der Transportgruppe schalten Zufallswiedergabe und Wiederholung ein und aus.\nVisualizer anpassen\nUnter dem Visualizer den gewünschten Modus im Dropdown wählen und mit dem Regler die Intensität feinjustieren.\nTipp für große Sammlungen: Legen Sie Ihre Musik in Unterordnern nach Genre oder Stimmung ab. Ein Ordner pro Anlass, per „Ordner auswählen“ geladen, ersetzt das manuelle Zusammenstellen einer Playlist. Wer Playlists als Datei braucht, findet im Wiedergabeliste Generator das passende Werkzeug."
+    },
+    {
+      "id": "ultimativer-musikplayer.anleitung.blog-ultimativer-musikplayer-3.en",
+      "verdict": "korrigiert",
+      "reason": "Nach dem Laden wird der erste Titel nur ausgewählt, nicht gestartet (App.vue:164-168, 266-271: preloadTrack ohne play). Die Modusauswahl steht unter der Visualisierung rechts (VisualizerControls.vue, kodini-player-stage4.css:15-20).",
+      "source_hash": "dc883bf7bc22",
+      "content": "Open the Music Player\nGo to kodinitools.com/ultimativer-musikplayer and click “Start Music Player” — free, no registration.\nAdd files or a folder\nDrag music into the dashed area or click “Select Files” or “Select Folder”. The tracks appear in the playlist immediately and the first one is selected.\nControl playback\nPress Play in the bar at the bottom to start playback; there you also pause, stop or skip to the next track. Clicking a track in the playlist plays it immediately. Click the progress bar to jump within a track.\nEnable shuffle or repeat\nThe two outer buttons of the transport group toggle random playback and repeat.\nAdjust the visualizer\nBelow the visualizer, choose the mode in the dropdown and fine-tune the intensity with the slider.\nTip for large collections: keep your music in subfolders by genre or mood. One folder per occasion, loaded via “Select Folder”, replaces assembling a playlist by hand. If you need playlists as files, the Playlist Generator is the right tool."
+    },
+    {
+      "id": "ultimativer-musikplayer.faq.faq-formats-question.de",
+      "verdict": "ok",
+      "reason": "Stimmt: Annahme per audio/* und Endungen mp3|wav|flac|m4a|ogg|aac|webm|opus|aiff (AudioUploader.vue:77-87), Wiedergabe über den Browser (useAudioPlayer.js:73-122); Einschränkung „hängt vom Browser ab“ steht im Text.",
+      "source_hash": "c4eb5ce8c778"
+    },
+    {
+      "id": "ultimativer-musikplayer.faq.faq-formats-question.en",
+      "verdict": "ok",
+      "reason": "Stimmt: Annahme per audio/* und Endungen mp3|wav|flac|m4a|ogg|aac|webm|opus|aiff (AudioUploader.vue:77-87), Wiedergabe über den Browser (useAudioPlayer.js:73-122); Einschränkung „hängt vom Browser ab“ steht im Text.",
+      "source_hash": "91ae1b004762"
+    },
+    {
+      "id": "ultimativer-musikplayer.faq.faq-free-question.de",
+      "verdict": "ok",
+      "reason": "Stimmt: keine Anmeldung oder Bezahlfunktion im Code; Repo unter MIT-Lizenz (LICENSE).",
+      "source_hash": "35743c1e3341"
+    },
+    {
+      "id": "ultimativer-musikplayer.faq.faq-free-question.en",
+      "verdict": "ok",
+      "reason": "Stimmt: keine Anmeldung oder Bezahlfunktion im Code; Repo unter MIT-Lizenz (LICENSE).",
+      "source_hash": "08253d4dcfb3"
+    },
+    {
+      "id": "ultimativer-musikplayer.faq.faq-visualization-question.de",
+      "verdict": "ok",
+      "reason": "Stimmt: 10 Modi und Intensitätsregler, Analyse per Web Audio AnalyserNode (VisualizerControls.vue:1-30, composables/useVisualizer.js:75-150, useAudioPlayer.js:47-66).",
+      "source_hash": "18edf2753973"
+    },
+    {
+      "id": "ultimativer-musikplayer.faq.faq-visualization-question.en",
+      "verdict": "ok",
+      "reason": "Stimmt: 10 Modi und Intensitätsregler, Analyse per Web Audio AnalyserNode (VisualizerControls.vue:1-30, composables/useVisualizer.js:75-150, useAudioPlayer.js:47-66).",
+      "source_hash": "34b30af84518"
+    },
+    {
+      "id": "ultimativer-musikplayer.faq.faq-upload-limit-question.de",
+      "verdict": "ok",
+      "reason": "Stimmt: keine Begrenzung der Titelzahl im Code (stores/playerStore.js:57-60); Grenze des Browser-Speichers fürs Wiederherstellen steht im Abschnitt technik.speichern-wiederherstellen.",
+      "source_hash": "e7d8d3e92b17"
+    },
+    {
+      "id": "ultimativer-musikplayer.faq.faq-upload-limit-question.en",
+      "verdict": "ok",
+      "reason": "Stimmt: keine Begrenzung der Titelzahl im Code (stores/playerStore.js:57-60); Grenze des Browser-Speichers fürs Wiederherstellen steht im Abschnitt technik.speichern-wiederherstellen.",
+      "source_hash": "81cfc098dac4"
+    },
+    {
+      "id": "ultimativer-musikplayer.anleitung.blog-ultimativer-musikplayer-1.de",
+      "verdict": "ok",
+      "reason": "Stimmt: lokale Wiedergabe, Ordner per Drag & Drop, Shuffle, Repeat und Visualizer (AudioUploader.vue, PlayerBar.vue, VisualizerControls.vue).",
+      "source_hash": "19a027192a62"
+    },
+    {
+      "id": "ultimativer-musikplayer.anleitung.blog-ultimativer-musikplayer-1.en",
+      "verdict": "ok",
+      "reason": "Stimmt: lokale Wiedergabe, Ordner per Drag & Drop, Shuffle, Repeat und Visualizer (AudioUploader.vue, PlayerBar.vue, VisualizerControls.vue).",
+      "source_hash": "fb613b812089"
+    },
+    {
+      "id": "ultimativer-musikplayer.anleitung.blog-ultimativer-musikplayer-4.de",
+      "verdict": "ok",
+      "reason": "Stimmt: Anwendungsbeispiele ohne technische Zusage; läuft ohne Installation im Browser.",
+      "source_hash": "293a8ca62354"
+    },
+    {
+      "id": "ultimativer-musikplayer.anleitung.blog-ultimativer-musikplayer-4.en",
+      "verdict": "ok",
+      "reason": "Stimmt: Anwendungsbeispiele ohne technische Zusage; läuft ohne Installation im Browser.",
+      "source_hash": "2d978163d62f"
+    },
+    {
+      "id": "ultimativer-musikplayer.anleitung.blog-ultimativer-musikplayer-5.de",
+      "verdict": "ok",
+      "reason": "Stimmt: kein Upload, Analyse per Web Audio im Browser (useAudioPlayer.js:47-96). Die lokale Playlist-Kopie im Browser beschreibt technik.datenschutz.",
+      "source_hash": "16e534243fc7"
+    },
+    {
+      "id": "ultimativer-musikplayer.anleitung.blog-ultimativer-musikplayer-5.en",
+      "verdict": "ok",
+      "reason": "Stimmt: kein Upload, Analyse per Web Audio im Browser (useAudioPlayer.js:47-96). Die lokale Playlist-Kopie im Browser beschreibt technik.datenschutz.",
+      "source_hash": "c3b70868120a"
     }
   ]
 }

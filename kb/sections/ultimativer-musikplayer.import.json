@@ -23,7 +23,7 @@
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "252ea346bf",
+          "commit": "32c2445a80",
           "path": "src/content/blog/de/ultimativer-musikplayer.html"
         }
       ],
@@ -51,18 +51,18 @@
         "visualizer"
       ],
       "public_url": "https://kodinitools.com/blog/ultimativer-musikplayer/",
-      "content": "- Dateien und Ordner laden: Einzelne Titel oder ganze Ordner per Drag & Drop ablegen, über die Buttons auswählen oder mit Strg+V einfügen. Ein Ordner wird komplett als Playlist übernommen.\n- Playlist-Verwaltung: Die Leiste unten zeigt den aktuellen Titel und die Position in der Liste, etwa „Titel 3 von 25\". Mit Vor und Zurück springen Sie durch die Sammlung.\n- Shuffle und Repeat: Zufällige Reihenfolge für Abwechslung, Wiederholung für Dauerbetrieb bei Party oder Arbeit.\n- Visualizer: Ein LED-Equalizer reagiert live auf die Musik. Im Dropdown lassen sich weitere Darstellungen wählen, ein Regler daneben passt die Anzeige an.\n- Transport und Lautstärke: Play, Pause, Stopp, Fortschrittsbalken mit verstrichener und verbleibender Zeit sowie Lautstärkeregler mit Stummschaltung.\n- Formate: Alle gängigen Audioformate, die der Browser abspielen kann, darunter MP3, WAV, OGG, FLAC und M4A.",
+      "content": "- Dateien und Ordner laden: Einzelne Titel oder ganze Ordner per Drag & Drop ablegen, über die Buttons auswählen oder mit Strg+V einfügen. Alle Audiodateien eines Ordners (auch aus Unterordnern) kommen in die Playlist.\n- Playlist-Verwaltung: Die Leiste unten zeigt den aktuellen Titel und die Position in der Liste, etwa „Titel 3 von 25“. Mit Vor und Zurück springen Sie durch die Sammlung.\n- Shuffle und Repeat: Zufällige Reihenfolge für Abwechslung, Wiederholung für Dauerbetrieb bei Party oder Arbeit.\n- Visualizer: 10 Darstellungen reagieren live auf die Musik, voreingestellt ist „Mirror Bars“; „LED Equalizer“ ist eine davon. Im Dropdown wählen Sie die Darstellung, ein Regler daneben passt die Intensität an.\n- Transport und Lautstärke: Play, Pause, Stopp, Fortschrittsbalken mit verstrichener und verbleibender Zeit sowie Lautstärkeregler mit Stummschaltung.\n- Formate: Alle gängigen Audioformate, die der Browser abspielen kann, darunter MP3, WAV, OGG, FLAC und M4A.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "252ea346bf",
+          "commit": "32c2445a80",
           "path": "src/content/blog/de/ultimativer-musikplayer.html"
         }
       ],
       "approved": {
-        "hash": "24375d80f7f9da3aae71a85c07ece3b24c3d721ec788cdcfd4e7f1a701123776",
-        "date": "2026-11-28",
+        "hash": "9d270966361b2902ad0cde40a23b9ec7336e24313c8571cd4d840713286cf1b8",
+        "date": "2026-12-12",
         "by": "kodini"
       }
     },
@@ -84,18 +84,18 @@
         "visualizer"
       ],
       "public_url": "https://kodinitools.com/blog/ultimativer-musikplayer/",
-      "content": "Musikplayer öffnen\nBesuchen Sie kodinitools.com/ultimativer-musikplayer – kostenlos, keine Registrierung.\nDateien oder Ordner hinzufügen\nMusik in die gestrichelte Fläche ziehen oder „Dateien auswählen\" bzw. „Ordner auswählen\" anklicken. Die Titel landen sofort in der Playlist, der erste startet.\nWiedergabe steuern\nMit den Tasten in der Leiste unten pausieren, stoppen oder zum nächsten Titel springen. Der Fortschrittsbalken lässt sich anklicken, um innerhalb eines Titels zu springen.\nShuffle oder Repeat aktivieren\nDie beiden äusseren Tasten der Transportgruppe schalten Zufallswiedergabe und Wiederholung ein und aus.\nVisualizer anpassen\nUnter dem Visualizer den gewünschten Modus im Dropdown wählen und mit dem Regler die Darstellung feinjustieren.\nTipp für grosse Sammlungen: Legen Sie Ihre Musik in Unterordnern nach Genre oder Stimmung ab. Ein Ordner pro Anlass, per „Ordner auswählen\" geladen, ersetzt das manuelle Zusammenstellen einer Playlist. Wer Playlists als Datei braucht, findet im Wiedergabeliste Generator das passende Werkzeug.",
+      "content": "Musikplayer öffnen\nBesuchen Sie kodinitools.com/ultimativer-musikplayer und klicken Sie auf „Musikplayer jetzt starten“ – kostenlos, keine Registrierung.\nDateien oder Ordner hinzufügen\nMusik in die gestrichelte Fläche ziehen oder „Dateien auswählen“ bzw. „Ordner auswählen“ anklicken. Die Titel landen sofort in der Playlist, der erste ist ausgewählt.\nWiedergabe steuern\nMit Play in der Leiste unten starten Sie die Wiedergabe; dort pausieren, stoppen oder springen Sie zum nächsten Titel. Ein Klick auf einen Titel in der Playlist spielt ihn sofort ab. Der Fortschrittsbalken lässt sich anklicken, um innerhalb eines Titels zu springen.\nShuffle oder Repeat aktivieren\nDie beiden äußeren Tasten der Transportgruppe schalten Zufallswiedergabe und Wiederholung ein und aus.\nVisualizer anpassen\nUnter dem Visualizer den gewünschten Modus im Dropdown wählen und mit dem Regler die Intensität feinjustieren.\nTipp für große Sammlungen: Legen Sie Ihre Musik in Unterordnern nach Genre oder Stimmung ab. Ein Ordner pro Anlass, per „Ordner auswählen“ geladen, ersetzt das manuelle Zusammenstellen einer Playlist. Wer Playlists als Datei braucht, findet im Wiedergabeliste Generator das passende Werkzeug.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "252ea346bf",
+          "commit": "32c2445a80",
           "path": "src/content/blog/de/ultimativer-musikplayer.html"
         }
       ],
       "approved": {
-        "hash": "ba316eb95723b515ed8e41c46136f680d90da6bbd93782bb0c27a86540165cea",
-        "date": "2026-11-28",
+        "hash": "7e2ba550af14c3032dc8e020987445d556aea329f18966937cb42478d1d70938",
+        "date": "2026-12-12",
         "by": "kodini"
       }
     },
@@ -122,7 +122,7 @@
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "252ea346bf",
+          "commit": "32c2445a80",
           "path": "src/content/blog/de/ultimativer-musikplayer.html"
         }
       ],
@@ -155,7 +155,7 @@
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "252ea346bf",
+          "commit": "32c2445a80",
           "path": "src/content/blog/de/ultimativer-musikplayer.html"
         }
       ],
@@ -187,7 +187,7 @@
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "252ea346bf",
+          "commit": "32c2445a80",
           "path": "src/content/blog/en/ultimate-music-player.html"
         }
       ],
@@ -215,18 +215,18 @@
         "visualizer"
       ],
       "public_url": "https://kodinitools.com/en/blog/ultimate-music-player/",
-      "content": "- Load files and folders: drop single tracks or entire folders, pick them via the buttons, or paste with Ctrl+V. A folder is taken over as a complete playlist.\n- Playlist management: the bar at the bottom shows the current track and its position in the list, such as \"Track 3 of 25\". Previous and next jump through the collection.\n- Shuffle and repeat: random order for variety, repeat for continuous playback at a party or while working.\n- Visualizer: an LED equalizer reacts live to the music. The dropdown offers further display modes, and a slider next to it adjusts the display.\n- Transport and volume: play, pause, stop, a progress bar with elapsed and remaining time, plus a volume slider with mute.\n- Formats: all common audio formats your browser can play, including MP3, WAV, OGG, FLAC and M4A.",
+      "content": "- Load files and folders: drop single tracks or entire folders, pick them via the buttons, or paste with Ctrl+V. All audio files in a folder (including subfolders) go into the playlist.\n- Playlist management: the bar at the bottom shows the current track and its position in the list, such as “Track 3 of 25”. Previous and next jump through the collection.\n- Shuffle and repeat: random order for variety, repeat for continuous playback at a party or while working.\n- Visualizer: 10 display modes react live to the music, “Mirror Bars” is the default; “LED Equalizer” is one of them. Choose the mode in the dropdown, and a slider next to it adjusts the intensity.\n- Transport and volume: play, pause, stop, a progress bar with elapsed and remaining time, plus a volume slider with mute.\n- Formats: all common audio formats your browser can play, including MP3, WAV, OGG, FLAC and M4A.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "252ea346bf",
+          "commit": "32c2445a80",
           "path": "src/content/blog/en/ultimate-music-player.html"
         }
       ],
       "approved": {
-        "hash": "0eeb50977fe1ef1149c3f577c7cc35b1d9924fae31e703c55f4d90174b5bc1bf",
-        "date": "2026-11-28",
+        "hash": "4269998994098ef072a5c9eb2c28fff0703c0016ce00f9a31ef18267590a0ab3",
+        "date": "2026-12-12",
         "by": "kodini"
       }
     },
@@ -248,18 +248,18 @@
         "local"
       ],
       "public_url": "https://kodinitools.com/en/blog/ultimate-music-player/",
-      "content": "Open the Music Player\nGo to kodinitools.com/ultimativer-musikplayer — free, no registration.\nAdd files or a folder\nDrag music into the dashed area or click \"Select Files\" or \"Select Folder\". The tracks appear in the playlist immediately and the first one starts.\nControl playback\nUse the buttons in the bar at the bottom to pause, stop or skip to the next track. Click the progress bar to jump within a track.\nEnable shuffle or repeat\nThe two outer buttons of the transport group toggle random playback and repeat.\nAdjust the visualizer\nBelow the visualizer, choose the mode in the dropdown and fine-tune the display with the slider.\nTip for large collections: keep your music in subfolders by genre or mood. One folder per occasion, loaded via \"Select Folder\", replaces assembling a playlist by hand. If you need playlists as files, the Playlist Generator is the right tool.",
+      "content": "Open the Music Player\nGo to kodinitools.com/ultimativer-musikplayer and click “Start Music Player” — free, no registration.\nAdd files or a folder\nDrag music into the dashed area or click “Select Files” or “Select Folder”. The tracks appear in the playlist immediately and the first one is selected.\nControl playback\nPress Play in the bar at the bottom to start playback; there you also pause, stop or skip to the next track. Clicking a track in the playlist plays it immediately. Click the progress bar to jump within a track.\nEnable shuffle or repeat\nThe two outer buttons of the transport group toggle random playback and repeat.\nAdjust the visualizer\nBelow the visualizer, choose the mode in the dropdown and fine-tune the intensity with the slider.\nTip for large collections: keep your music in subfolders by genre or mood. One folder per occasion, loaded via “Select Folder”, replaces assembling a playlist by hand. If you need playlists as files, the Playlist Generator is the right tool.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "252ea346bf",
+          "commit": "32c2445a80",
           "path": "src/content/blog/en/ultimate-music-player.html"
         }
       ],
       "approved": {
-        "hash": "c2fe5a804fa58dd6034a047ed348a5be34be8ed1fc913c119605d044d75d9aca",
-        "date": "2026-11-28",
+        "hash": "dcd7d35dd97cdc254daf93f66056e945672f55f7bedb149819bd7f32eb84c536",
+        "date": "2026-12-12",
         "by": "kodini"
       }
     },
@@ -286,7 +286,7 @@
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "252ea346bf",
+          "commit": "32c2445a80",
           "path": "src/content/blog/en/ultimate-music-player.html"
         }
       ],
@@ -319,7 +319,7 @@
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "252ea346bf",
+          "commit": "32c2445a80",
           "path": "src/content/blog/en/ultimate-music-player.html"
         }
       ],
@@ -348,7 +348,7 @@
       "provenance": [
         {
           "repo": "Ultimativer-Musikplayer",
-          "commit": "a395d07b33",
+          "commit": "26c81ab7c9",
           "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js"
         }
       ],
@@ -376,7 +376,7 @@
       "provenance": [
         {
           "repo": "Ultimativer-Musikplayer",
-          "commit": "a395d07b33",
+          "commit": "26c81ab7c9",
           "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js"
         }
       ],
@@ -404,7 +404,7 @@
       "provenance": [
         {
           "repo": "Ultimativer-Musikplayer",
-          "commit": "a395d07b33",
+          "commit": "26c81ab7c9",
           "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js"
         }
       ],
@@ -427,18 +427,18 @@
         "mobilgeräten"
       ],
       "public_url": "https://kodinitools.com/ultimativer-musikplayer/",
-      "content": "Ja, der Player ist vollständig responsiv und funktioniert perfekt auf Smartphones und Tablets. Alle Funktionen sind für Touch-Bedienung optimiert.",
+      "content": "Ja, der Player läuft auf Smartphones und Tablets im Browser. Auf kleinen Bildschirmen steht die Playlist unter dem Player, und Lautstärkeregler und Stummschalter sind ausgeblendet; dort nutzen Sie die Lautstärketasten des Geräts. Titel per Ziehen umsortieren und „Ordner auswählen“ unterstützen nicht alle mobilen Browser.",
       "facts": [],
       "provenance": [
         {
           "repo": "Ultimativer-Musikplayer",
-          "commit": "a395d07b33",
+          "commit": "26c81ab7c9",
           "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js"
         }
       ],
       "approved": {
-        "hash": "84e52cf91123a0c4375e67b39d0109f4af4fa19f8038dd02d6dcd837d502696c",
-        "date": "2026-11-28",
+        "hash": "4ccb99afe600c34d21957c845e290409ee59928b76d412770aff6919450b32bb",
+        "date": "2026-12-12",
         "by": "kodini"
       }
     },
@@ -457,18 +457,18 @@
         "gespeichert"
       ],
       "public_url": "https://kodinitools.com/ultimativer-musikplayer/",
-      "content": "Nein, alle Ihre Audio-Dateien bleiben lokal auf Ihrem Gerät. Es werden keine Dateien auf unsere Server hochgeladen. Der Player respektiert vollständig Ihre Privatsphäre.",
+      "content": "Nicht auf unseren Servern: Ihre Audiodateien werden nicht hochgeladen. Damit die Playlist nach dem Neuladen wieder da ist, speichert der Player eine Kopie davon nur lokal im Speicher Ihres Browsers. Diese Kopie löschen Sie mit dem Papierkorb oben in der Playlist oder indem Sie die Websitedaten von kodinitools.com löschen.",
       "facts": [],
       "provenance": [
         {
           "repo": "Ultimativer-Musikplayer",
-          "commit": "a395d07b33",
+          "commit": "26c81ab7c9",
           "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js"
         }
       ],
       "approved": {
-        "hash": "023f2ad74fbc99c93a7732caa3f35d122b84208fec7c203d8af06d439dc100da",
-        "date": "2026-11-28",
+        "hash": "656910b738339f79d703141ce322e454b06612a4a91bdf5ae77223c0ec11c59b",
+        "date": "2026-12-12",
         "by": "kodini"
       }
     },
@@ -490,7 +490,7 @@
       "provenance": [
         {
           "repo": "Ultimativer-Musikplayer",
-          "commit": "a395d07b33",
+          "commit": "26c81ab7c9",
           "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js"
         }
       ],
@@ -518,7 +518,7 @@
       "provenance": [
         {
           "repo": "Ultimativer-Musikplayer",
-          "commit": "a395d07b33",
+          "commit": "26c81ab7c9",
           "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js"
         }
       ],
@@ -546,7 +546,7 @@
       "provenance": [
         {
           "repo": "Ultimativer-Musikplayer",
-          "commit": "a395d07b33",
+          "commit": "26c81ab7c9",
           "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js"
         }
       ],
@@ -574,7 +574,7 @@
       "provenance": [
         {
           "repo": "Ultimativer-Musikplayer",
-          "commit": "a395d07b33",
+          "commit": "26c81ab7c9",
           "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js"
         }
       ],
@@ -598,18 +598,18 @@
         "devices"
       ],
       "public_url": "https://kodinitools.com/ultimativer-musikplayer/?lang=en",
-      "content": "Yes, the player is fully responsive and works perfectly on smartphones and tablets. All functions are optimized for touch operation.",
+      "content": "Yes, the player runs in the browser on smartphones and tablets. On small screens the playlist is below the player, and the volume slider and mute button are hidden; use the device's volume buttons there. Reordering tracks by dragging and “Select Folder” are not supported by every mobile browser.",
       "facts": [],
       "provenance": [
         {
           "repo": "Ultimativer-Musikplayer",
-          "commit": "a395d07b33",
+          "commit": "26c81ab7c9",
           "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js"
         }
       ],
       "approved": {
-        "hash": "8d6d00930b4bf73752d28efe2ed5e97228a55c6ac5b8c337ef6781acb286548a",
-        "date": "2026-11-28",
+        "hash": "ec4c89ecf462523560b6ecef8f92db0d10aacd8a9b801470d9fed101acbc1c8d",
+        "date": "2026-12-12",
         "by": "kodini"
       }
     },
@@ -626,18 +626,18 @@
         "anywhere"
       ],
       "public_url": "https://kodinitools.com/ultimativer-musikplayer/?lang=en",
-      "content": "No, all your audio files remain local on your device. No files are uploaded to our servers. The player fully respects your privacy.",
+      "content": "Not on our servers: your audio files are not uploaded. So that the playlist is back after a reload, the player stores a copy of it only locally in your browser's storage. You delete this copy with the trash can at the top of the playlist or by deleting the site data for kodinitools.com.",
       "facts": [],
       "provenance": [
         {
           "repo": "Ultimativer-Musikplayer",
-          "commit": "a395d07b33",
+          "commit": "26c81ab7c9",
           "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js"
         }
       ],
       "approved": {
-        "hash": "61eed801f5db7fd29512923a5fb47aaa044be90eb3a480ea584d2f13840f7090",
-        "date": "2026-11-28",
+        "hash": "0782ee20920558cea678f9748cd91aff2a69c46b4a2827bffadba493dca428b3",
+        "date": "2026-12-12",
         "by": "kodini"
       }
     },
@@ -660,7 +660,7 @@
       "provenance": [
         {
           "repo": "Ultimativer-Musikplayer",
-          "commit": "a395d07b33",
+          "commit": "26c81ab7c9",
           "path": "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js"
         }
       ],
