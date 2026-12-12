@@ -2166,6 +2166,8 @@
     { "q": "Wie übernehme ich die gemischte Reihenfolge aus dem Player in die Playliste?", "lang": "de", "page": "playlist-generator", "expect": "answer", "tool": "playlist-generator", "hit": ["playlist-generator.bedienung.player-zufallswiedergabe"]},
     { "q": "How do I apply the shuffled order from the player to the playlist?", "lang": "en", "page": "playlist-generator", "expect": "answer", "tool": "playlist-generator", "hit": ["playlist-generator.bedienung.player-zufallswiedergabe"]},
     { "q": "Ändert der Shuffle-Knopf meine exportierte Playliste?", "lang": "de", "page": "playlist-generator", "expect": "answer", "tool": "playlist-generator", "hit": ["playlist-generator.bedienung.player-zufallswiedergabe", "playlist-generator.bedienung.vorschau-player"]},
-    { "q": "Does the shuffle button change my exported playlist?", "lang": "en", "page": "playlist-generator", "expect": "answer", "tool": "playlist-generator", "hit": ["playlist-generator.bedienung.player-zufallswiedergabe", "playlist-generator.bedienung.vorschau-player"]}
+    { "q": "Does the shuffle button change my exported playlist?", "lang": "en", "page": "playlist-generator", "expect": "answer", "tool": "playlist-generator", "hit": ["playlist-generator.bedienung.player-zufallswiedergabe", "playlist-generator.bedienung.vorschau-player"]},
+    { "q": "Was würdest du mir für eine Schriftart empfehlen", "lang": "de", "page": "text-editor", "expect": "answer", "tool": "text-editor", "hit": "text-editor.bedienung.schrift-formatleiste" },
+    { "q": "Which font would you recommend?", "lang": "en", "page": "text-editor", "expect": "answer", "tool": "text-editor", "hit": "text-editor.bedienung.schrift-formatleiste" }
   ]
 }

@@ -857,7 +857,14 @@
         "zurücksetzen",
         "standard",
         "serif",
-        "mono"
+        "mono",
+        "schriftart empfehlen",
+        "empfehlen",
+        "empfehlung",
+        "welche schrift",
+        "welche schriftart",
+        "schrift auswählen",
+        "passende schrift"
       ],
       "public_url": "https://kodinitools.com/texteditor/app",
       "content": "Die Format-Leiste liegt direkt unter der Werkzeugleiste; „Format“ blendet sie ein und aus.\n- „Schrift“: Sans, Serif und Mono sowie weitere Schriften mit ihren Schnitten (etwa Bold oder Light).\n- „Größe“: 10 bis 42 Pixel (kleinste bis größte mögliche Größe), Standard 16. Tastatur: Strg+Shift+. größer, Strg+Shift+, kleiner.\n- „Zeilen“ (Zeilenabstand): 1 bis 3, Standard 1,7.\n- „Laufweite“ (Buchstabenabstand): −1 bis 8, Standard 0.\n- „Ausrichtung“: linksbündig, zentriert, rechtsbündig oder Blocksatz.\n- „Umbruch“: lange Zeilen umbrechen (Standard an).\nDiese Einstellungen gelten für den ganzen Text und für alle Dokumente, nicht nur für eine Markierung. „Zurücksetzen“ stellt sie auf den Standard zurück; ist Text markiert, entfernt es nur dort Fett, Kursiv und Farbe. Jede Änderung lässt sich mit Strg+Z rückgängig machen.",
@@ -890,8 +897,8 @@
         }
       ],
       "approved": {
-        "hash": "6d4d7f347c71e50095a23be17ca834dc905d423632a9b266a032ae2e1b4109c0",
-        "date": "2026-11-29",
+        "hash": "3ccb23ea0dfc274f6a26823118e42da1f3d90c1efd60834e0089845f4fc837ad",
+        "date": "2026-12-11",
         "by": "kodini"
       }
     },
@@ -921,7 +928,14 @@
         "reset",
         "default",
         "serif",
-        "mono"
+        "mono",
+        "recommend a font",
+        "recommend",
+        "recommendation",
+        "which font",
+        "best font",
+        "choose a font",
+        "suggest a font"
       ],
       "public_url": "https://kodinitools.com/texteditor/app?lang=en",
       "content": "The format bar sits directly below the toolbar; “Format” shows and hides it.\n- “Font”: Sans, Serif and Mono plus further fonts with their weights (such as Bold or Light).\n- “Size”: 10 to 42 pixels, default 16. Keyboard: Ctrl+Shift+. larger, Ctrl+Shift+, smaller.\n- “Line” (line height): 1 to 3, default 1.7.\n- “Spacing” (letter spacing): −1 to 8, default 0.\n- “Alignment”: left, center, right or justify.\n- “Wrap”: wrap long lines (on by default).\nThese settings apply to the whole text and to all documents, not just to a selection. “Reset” restores the defaults; if text is selected, it only removes bold, italic and color there. Every change can be undone with Ctrl+Z.",
@@ -954,8 +968,8 @@
         }
       ],
       "approved": {
-        "hash": "f41bb50c2f437881a514e41a3eefe6ee3a03500494b73e16da6ce9c327625ef1",
-        "date": "2026-11-29",
+        "hash": "52e05d4089a54ebca0e9f6059008a5fefec6355682a2de5005502edc6bd2f680",
+        "date": "2026-12-11",
         "by": "kodini"
       }
     },
