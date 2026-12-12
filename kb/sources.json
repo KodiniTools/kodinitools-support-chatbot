@@ -1126,11 +1126,22 @@
         "music player",
         "audio player",
         "mp3 abspielen",
-        "play music"
+        "play music",
+        "ultimate music player",
+        "mp3 player",
+        "online musikplayer"
       ],
       "allowed_files": [
         "src/components/vue/ultimativer-musikplayer/i18n/locales/de.js",
-        "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js"
+        "src/components/vue/ultimativer-musikplayer/i18n/locales/en.js",
+        "src/components/vue/ultimativer-musikplayer/App.vue",
+        "src/components/vue/ultimativer-musikplayer/AudioUploader.vue",
+        "src/components/vue/ultimativer-musikplayer/Playlist.vue",
+        "src/components/vue/ultimativer-musikplayer/PlayerBar.vue",
+        "src/components/vue/ultimativer-musikplayer/EqualizerControls.vue",
+        "src/components/vue/ultimativer-musikplayer/VisualizerControls.vue",
+        "src/components/vue/ultimativer-musikplayer/utils/equalizerPresets.js",
+        "src/components/vue/ultimativer-musikplayer/composables/useKeyboardShortcuts.js"
       ],
       "facts": []
     },
