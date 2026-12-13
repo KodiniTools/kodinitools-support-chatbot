@@ -9781,7 +9781,7 @@
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Aufnahme & Export: Video aufnehmen mit Vorbereiten, Start und Stop, Qualität und Bildrate",
       "keywords": [
         "aufnahme",
@@ -9890,14 +9890,19 @@
           "path": "src/components/RecorderPanel.vue",
           "lines": "100-115, 340-356"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "d3f9dfba6732459c7251942a416004de47eae8ab2c2716892a721b93cbb2213d",
+        "date": "2026-12-13",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.aufnahme-export.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Recording & export: record a video with Prepare, Start and Stop, quality and frame rate",
       "keywords": [
         "recording",
@@ -10005,7 +10010,12 @@
           "path": "src/components/RecorderPanel.vue",
           "lines": "100-115, 340-356"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "51b423e4da00048ea1ef849f08a9420e8f14c5c52345a485beff7d5a0a5718db",
+        "date": "2026-12-13",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.fehler.player-leiste-probleme.de",
@@ -10313,7 +10323,7 @@
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Lauftext (Ticker) einblenden und gestalten",
       "keywords": [
         "lauftext",
@@ -10375,14 +10385,19 @@
           "path": "src/lib/i18n/de.ts",
           "lines": "1619"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "049325205dcf2af8469cad02353efa72b97eb3e84d46d0d1be5a79e7f2a42c40",
+        "date": "2026-12-13",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.lauftext.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Show and style the scrolling text (ticker)",
       "keywords": [
         "scrolling text",
@@ -10443,7 +10458,12 @@
           "path": "src/lib/i18n/de.ts",
           "lines": "1619"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "a5403c4e8031b3c0f896f50d16f97d595b47a0d52fc8e3f0c85a443fc4473724",
+        "date": "2026-12-13",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.lauftext-audio-reaktiv.de",
@@ -11548,7 +11568,7 @@
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Leiste „Bilder auf Canvas“: Bilder auswählen, ordnen, ersetzen und löschen",
       "keywords": [
         "bilder auf canvas",
@@ -11611,14 +11631,19 @@
           "path": "src/components/canvas-bar/ImageThumbnailBar.vue",
           "lines": "58-62, 100-102"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "446a6df140e83cbf9872f7c49ceac5f6f383855edb052e5658b63c56b1aa7125",
+        "date": "2026-12-13",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.bilder-leiste.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "“Images on Canvas” bar: select, arrange, replace and delete images",
       "keywords": [
         "images on canvas",
@@ -11680,7 +11705,12 @@
           "path": "src/components/canvas-bar/ImageThumbnailBar.vue",
           "lines": "58-62, 100-102"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "27d58f7d4cd815de2a72dec5063197037e334094cf1299e58ef2418a5148ebc3",
+        "date": "2026-12-13",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.fehler.bild-probleme.de",
@@ -11827,7 +11857,7 @@
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "MP4 aus der Aufnahme erstellen (MP4 Konvertierung)",
       "keywords": [
         "mp4",
@@ -11918,14 +11948,19 @@
           "path": "src/components/recorder/RecorderSettingsPanel.vue",
           "lines": "38-62"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "7aa32910cc2e2c2cd0ddd8627cbaf557a4ca6d4c76a840f26d0c6f70ba1da5f5",
+        "date": "2026-12-13",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.mp4-konvertierung.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Create an MP4 from the recording (MP4 conversion)",
       "keywords": [
         "mp4",
@@ -12016,7 +12051,12 @@
           "path": "src/components/recorder/RecorderSettingsPanel.vue",
           "lines": "38-62"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "9209b9a1715b60becbf91d9654f93bade44eb5b455d3ca075f1c14d731bb84b8",
+        "date": "2026-12-13",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.gif-export.de",
@@ -12173,7 +12213,7 @@
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "HQ Frame Export: ruckelfreies MP4 Bild für Bild",
       "keywords": [
         "hq",
@@ -12243,14 +12283,19 @@
           "path": "src/lib/keyboardShortcuts.ts",
           "lines": "277-300"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "3915eb40c3c2aa67538f527f6be3972b9cfe25c2611164cf877d266366e8f803",
+        "date": "2026-12-13",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.hq-frame-export.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "HQ frame export: stutter-free MP4 frame by frame",
       "keywords": [
         "hq",
@@ -12319,14 +12364,19 @@
           "path": "src/lib/keyboardShortcuts.ts",
           "lines": "277-300"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "32a287999ca903ec3a795608baaa34f381f602f1d73d7b308b7f797df12ef66d",
+        "date": "2026-12-13",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.offline-export.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Offline-Export: MP4 im Browser erstellen, ohne Live-Aufnahme und ohne Upload",
       "keywords": [
         "offline export",
@@ -12395,14 +12445,19 @@
           "path": "src/components/recorder/RecorderOfflineExport.vue",
           "lines": "30-40"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "bd08aa70afb1f08e5a73327acaffd85628dec18f608ed29519295078b60cd71f",
+        "date": "2026-12-13",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.offline-export.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Offline export: create an MP4 in the browser, without live recording and without upload",
       "keywords": [
         "offline export",
@@ -12470,7 +12525,12 @@
           "path": "src/components/recorder/RecorderOfflineExport.vue",
           "lines": "30-40"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "de737d1c15b010a1c5eb2c1d3a521780c8ec674565d48fa7e4ba24fe2bdb7711",
+        "date": "2026-12-13",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.faq.export-wahl.de",
@@ -12604,7 +12664,7 @@
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Werden meine Aufnahmen hochgeladen? Was der Visualizer an den Server sendet und wann es gelöscht wird",
       "keywords": [
         "datenschutz",
@@ -12692,14 +12752,19 @@
           "path": "src/components/recorder/RecorderSettingsPanel.vue",
           "lines": "38-62"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "9a4fa614f32af8de4c0bdf6f89c7eb696f35cc6c21e481468833a973d9615e68",
+        "date": "2026-12-13",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.technik.export-datenschutz.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "technik",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Are my recordings uploaded? What the visualizer sends to the server and when it is deleted",
       "keywords": [
         "privacy",
@@ -12790,14 +12855,19 @@
           "path": "src/components/recorder/RecorderSettingsPanel.vue",
           "lines": "38-62"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "a52cf06ddac68fcfe242a7808e413e88c5705f2262e9a22fda14187bf11e2768",
+        "date": "2026-12-13",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.fehler.export-probleme.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "fehler",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Aufnahme und Export: häufige Probleme und Lösungen",
       "keywords": [
         "export fehler",
@@ -12874,14 +12944,19 @@
           "path": "src/lib/keyboardShortcuts.ts",
           "lines": "277-300"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "2dbcccf40220a4b75e344e442a27f54e485a2536e50c452cc0887a51a3bd3b84",
+        "date": "2026-12-13",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.fehler.export-probleme.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "fehler",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Recording and export: common problems and solutions",
       "keywords": [
         "export error",
@@ -12959,14 +13034,19 @@
           "path": "src/lib/keyboardShortcuts.ts",
           "lines": "277-300"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "4dcd012ab7b138003f57c1ea2d7849151d9841b2d90ff000411239159b5ac8a5",
+        "date": "2026-12-13",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.tastenkuerzel.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Tastenkürzel im Audio-Visualizer",
       "keywords": [
         "tastenkürzel",
@@ -13018,14 +13098,19 @@
           "path": "src/lib/keyboardShortcuts.ts",
           "lines": "277-300"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "8efdd662f4978303f620c00942c7added5a2fd927db93bf2e9b014dbb9fb9f79",
+        "date": "2026-12-13",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.bedienung.tastenkuerzel.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Keyboard shortcuts in the Audio Visualizer",
       "keywords": [
         "keyboard shortcuts",
@@ -13076,7 +13161,12 @@
           "path": "src/lib/keyboardShortcuts.ts",
           "lines": "277-300"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "a4885bf5e724f7767b1b9539d4f61dab059fa07fd156c7dc91a803c03d017500",
+        "date": "2026-12-13",
+        "by": "kodini"
+      }
     },
     {
       "id": "visualizer.technik.uebernahme.de",
