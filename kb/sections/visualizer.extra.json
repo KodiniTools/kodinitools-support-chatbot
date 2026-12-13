@@ -9781,7 +9781,7 @@
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Aufnahme & Export: Video aufnehmen mit Vorbereiten, Start und Stop, Qualität und Bildrate",
       "keywords": [
         "aufnahme",
@@ -9812,7 +9812,7 @@
         "nehmen sie auf"
       ],
       "public_url": "https://kodinitools.com/visualizer/app",
-      "content": "Ihr Video nehmen Sie im Fenster „Aufnahme & Export“ auf. Der Knopf ist der rote Punkt ganz rechts in der Player-Leiste; während der Aufnahme pulsiert der Knopf und zeigt einen kleinen zusätzlichen Punkt.\nAblauf:\n1. Wählen Sie „Video-Qualität“ (Low, Med, High, V.High, Ultra, 4K, 4K+ oder Max; voreingestellt High) und „Aufnahme-Bildrate“ (30 fps als empfohlener Standard oder 60 fps für flüssigere Bewegung auf moderner Hardware).\n2. Klicken Sie auf „Vorbereiten“. Der Status wechselt von „BEREIT“ auf „VORBEREITET“.\n3. Klicken Sie auf „Start“ und spielen Sie die Musik ab. Mit „Pause“ und „Fortsetzen“ unterbrechen Sie.\n4. Klicken Sie auf „Stop“. Beenden Sie die Aufnahme mit diesem Knopf: Mit der Taste R beendet, erscheinen keine Download-Knöpfe.\nDanach steht die Aufnahme als „WebM Download“ bereit. Für eine MP4 klicken Sie auf „Zu MP4 konvertieren“; dafür wird die Aufnahme zum Server hochgeladen, danach folgt „MP4 Download“. Ist „Auto-Konvertierung nach Aufnahme“ eingeschaltet (voreingestellt aus), geschieht das nach „Stop“ automatisch. Optional: „GIF Export“ und „HQ Frame Export“, ebenfalls über den Server.\nBeim Speichern legen Sie den Dateinamen fest; die Endung wird ergänzt.\n„Offline exportieren“ rendert den aktuellen Track Bild für Bild als MP4 im Browser, ohne Live-Aufnahme und ohne Upload. Lassen Sie die Seite offen; der Ton bleibt währenddessen stumm. Danach prüfen Sie das Video mit „Vorschau ansehen“ und speichern es mit „MP4 speichern“. Voraussetzung ist ein Browser mit WebCodecs; der Track darf höchstens 10 Minuten lang sein.\nWährend der Aufnahme können Sie mit „Mikrofon zuschalten“ Ihre Stimme dazunehmen.\n„Zurücksetzen“ verwirft die Vorbereitung.",
+      "content": "Ihr Video nehmen Sie im Fenster „Aufnahme & Export“ auf. Der Knopf ist der rote Punkt ganz rechts in der Player-Leiste; während der Aufnahme pulsiert der Knopf und zeigt einen kleinen zusätzlichen Punkt.\nAblauf:\n1. Wählen Sie „Video-Qualität“ (Low, Med, High, V.High, Ultra, 4K, 4K+ oder Max; voreingestellt High) und „Aufnahme-Bildrate“ (30 fps als empfohlener Standard oder 60 fps für flüssigere Bewegung auf moderner Hardware).\n2. Klicken Sie auf „Vorbereiten“. Der Status wechselt von „BEREIT“ auf „VORBEREITET“.\n3. Klicken Sie auf „Start“ und spielen Sie die Musik ab. Mit „Pause“ und „Fortsetzen“ unterbrechen Sie.\n4. Klicken Sie auf „Stop“. Die Tasten P und R wirken wie „Vorbereiten“, „Start“ und „Stop“, solange das Fenster „Aufnahme & Export“ offen ist.\nDanach steht die Aufnahme als „WebM Download“ bereit; nimmt Ihr Browser direkt im MP4-Format auf, heißt der Abschnitt „Aufnahme als MP4“ und der Knopf „MP4 Download“. Für eine MP4 klicken Sie auf „Zu MP4 konvertieren“; dafür wird die Aufnahme zum Server hochgeladen, danach folgt „MP4 Download“. Ist „Auto-Konvertierung nach Aufnahme“ eingeschaltet (voreingestellt aus), geschieht das nach „Stop“ automatisch. Optional: „GIF Export“ und „HQ Frame Export“, ebenfalls über den Server.\nBeim Speichern legen Sie den Dateinamen fest; die Endung wird ergänzt.\n„Offline exportieren“ rendert den aktuellen Track Bild für Bild als MP4 im Browser, ohne Live-Aufnahme und ohne Upload. Lassen Sie die Seite offen; der Ton bleibt währenddessen stumm. Danach prüfen Sie das Video mit „Vorschau ansehen“ und speichern es mit „MP4 speichern“. Voraussetzung ist ein Browser mit WebCodecs; der Track darf höchstens 10 Minuten lang sein.\nWährend der Aufnahme können Sie mit „Mikrofon zuschalten“ Ihre Stimme dazunehmen.\n„Zurücksetzen“ verwirft die Vorbereitung.",
       "facts": [],
       "provenance": [
         {
@@ -9883,20 +9883,21 @@
           "commit": "794ed32",
           "path": "src/lib/i18n/en.ts",
           "lines": "1185-1308"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f167264",
+          "path": "src/components/RecorderPanel.vue",
+          "lines": "100-115, 340-356"
         }
-      ],
-      "approved": {
-        "hash": "cc8d468004dc18b2532e756c3e191dd4448bee1b3670d35ff50fe304de925444",
-        "date": "2026-12-12",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "visualizer.bedienung.aufnahme-export.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Recording & export: record a video with Prepare, Start and Stop, quality and frame rate",
       "keywords": [
         "recording",
@@ -9926,7 +9927,7 @@
         "record video"
       ],
       "public_url": "https://kodinitools.com/visualizer/app?lang=en",
-      "content": "You record your video in the “Recording & export” window. The button is the red dot on the far right of the player bar; while recording the button pulses and shows a small extra dot.\nSteps:\n1. Choose “Video Quality” (Low, Med, High, V.High, Ultra, 4K, 4K+ or Max; default High) and “Recording Frame Rate” (30 fps as the recommended default or 60 fps for smoother motion on modern hardware).\n2. Click “Prepare”. The status changes from “IDLE” to “READY”.\n3. Click “Start” and play the music. Use “Pause” and “Resume” to interrupt.\n4. Click “Stop”. End the recording with this button: if you end it with the R key, no download buttons appear.\nThe recording is then available as “WebM Download”. For an MP4 click “Convert to MP4”; the recording is uploaded to the server for this, then “MP4 Download” follows. If “Auto-convert after recording” is switched on (off by default), this happens automatically after “Stop”. Optional: “GIF Export” and “HQ Frame Export”, also via the server.\nWhen saving you set the file name; the extension is added.\n“Export offline” renders the current track frame by frame as MP4 in the browser, without live recording and without upload. Keep the page open; the sound stays muted meanwhile. Afterwards check the video with “Watch preview” and save it with “Save MP4”. It requires a browser with WebCodecs; the track may be at most 10 minutes long.\nWhile recording you can add your voice with “Add microphone”.\n“Reset” discards the preparation.",
+      "content": "You record your video in the “Recording & export” window. The button is the red dot on the far right of the player bar; while recording the button pulses and shows a small extra dot.\nSteps:\n1. Choose “Video Quality” (Low, Med, High, V.High, Ultra, 4K, 4K+ or Max; default High) and “Recording Frame Rate” (30 fps as the recommended default or 60 fps for smoother motion on modern hardware).\n2. Click “Prepare”. The status changes from “IDLE” to “READY”.\n3. Click “Start” and play the music. Use “Pause” and “Resume” to interrupt.\n4. Click “Stop”. The P and R keys work like “Prepare”, “Start” and “Stop” as long as the “Recording & export” window is open.\nThe recording is then available as “WebM Download”; if your browser records directly in MP4 format, the section is called “Recording as MP4” and the button “MP4 Download”. For an MP4 click “Convert to MP4”; the recording is uploaded to the server for this, then “MP4 Download” follows. If “Auto-convert after recording” is switched on (off by default), this happens automatically after “Stop”. Optional: “GIF Export” and “HQ Frame Export”, also via the server.\nWhen saving you set the file name; the extension is added.\n“Export offline” renders the current track frame by frame as MP4 in the browser, without live recording and without upload. Keep the page open; the sound stays muted meanwhile. Afterwards check the video with “Watch preview” and save it with “Save MP4”. It requires a browser with WebCodecs; the track may be at most 10 minutes long.\nWhile recording you can add your voice with “Add microphone”.\n“Reset” discards the preparation.",
       "facts": [],
       "provenance": [
         {
@@ -9997,13 +9998,14 @@
           "commit": "794ed32",
           "path": "src/lib/i18n/en.ts",
           "lines": "1185-1308"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f167264",
+          "path": "src/components/RecorderPanel.vue",
+          "lines": "100-115, 340-356"
         }
-      ],
-      "approved": {
-        "hash": "f38c10ea73076a69fade116af4ac00c53dffedd362444d917b0fcc6e56f091e8",
-        "date": "2026-12-12",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "visualizer.fehler.player-leiste-probleme.de",
@@ -10311,7 +10313,7 @@
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Lauftext (Ticker) einblenden und gestalten",
       "keywords": [
         "lauftext",
@@ -10328,7 +10330,7 @@
         "textband"
       ],
       "public_url": "https://kodinitools.com/visualizer/app",
-      "content": "Ein Lauftext ist ein Textband, das über den Canvas läuft.\n1. Klappen Sie links „Lauftext (Ticker)“ auf und schalten Sie „Aktiviert“ ein.\n2. Geben Sie unter „Text & Schrift“ Ihren „Text“ ein. Voreingestellt ist „Willkommen beim KodiniTools Visualizer •“.\nDie Einstellungen in den Abschnitten:\n- „Text & Schrift“: „Schriftart“ (Systemschriften und „Mitgelieferte Schriften“), „Fett“, „Buchstabenabstand“ (−5 bis 40), „Buchstabengröße“ (12 bis 200, voreingestellt 48) und „Textfarbe“.\n- „Umrandung & Schatten“: „Umrandung“ mit „Umrandungsfarbe“ und „Umrandungsdicke“, „Schatten“ mit „Schattenfarbe“ und „Schattendicke“.\n- „Hintergrund“: „Hintergrundfarbe“ des Bandes und „Hintergrund-Transparenz“ (0 bis 100 %, voreingestellt 70 %). Bei 0 % ist kein Band zu sehen, bei 100 % ist es deckend.\n- „Position & Bewegung“: „Vertikale Position“ (0 % oben, 100 % unten; voreingestellt unten), „Zentrieren“ setzt 50 %. „Laufrichtung“: „Nach links“ (Standard), „Nach rechts“, „Nach oben“ oder „Nach unten“; bei „Nach oben“ und „Nach unten“ heißt der Regler „Horizontale Position“. „Laufgeschwindigkeit“ von 10 bis 600 (voreingestellt 120).\n- „Audio-Reaktivität“: lässt den Lauftext auf die Musik reagieren.\nDas Symbol am Abschnitt („Diese Sektion zurücksetzen“) stellt nur diesen Abschnitt zurück.\nDer Lauftext liegt über allen anderen Ebenen und erscheint in Aufnahme und Screenshot. Er ist in Canvas-Presets und in der Projekt-Datei enthalten; seine Einstellungen merkt sich der Browser. Ist das Textfeld leer, wird kein Lauftext gezeigt.",
+      "content": "Ein Lauftext ist ein Textband, das über den Canvas läuft.\n1. Klappen Sie links „Lauftext (Ticker)“ auf und schalten Sie „Aktiviert“ ein.\n2. Geben Sie unter „Text & Schrift“ Ihren „Text“ ein. Voreingestellt ist „Willkommen beim KodiniTools Visualizer •“.\nDie Einstellungen in den Abschnitten:\n- „Text & Schrift“: „Schriftart“ (Systemschriften und „Mitgelieferte Schriften“), „Fett“, „Buchstabenabstand“ (−5 bis 40), „Buchstabengröße“ (12 bis 200, voreingestellt 48) und „Textfarbe“.\n- „Umrandung & Schatten“: „Umrandung“ mit „Umrandungsfarbe“ und „Umrandungsdicke“, „Schatten“ mit „Schattenfarbe“ und „Schattendicke“.\n- „Hintergrund“: „Hintergrundfarbe“ des Bandes und „Hintergrund-Deckkraft“ (0 bis 100 %, voreingestellt 70 %). Bei 0 % ist kein Band zu sehen, bei 100 % ist es deckend.\n- „Position & Bewegung“: „Vertikale Position“ (0 % oben, 100 % unten; voreingestellt unten), „Zentrieren“ setzt 50 %. „Laufrichtung“: „Nach links“ (Standard), „Nach rechts“, „Nach oben“ oder „Nach unten“; bei „Nach oben“ und „Nach unten“ heißt der Regler „Horizontale Position“. „Laufgeschwindigkeit“ von 10 bis 600 (voreingestellt 120).\n- „Audio-Reaktivität“: lässt den Lauftext auf die Musik reagieren.\nDas Symbol am Abschnitt („Diese Sektion zurücksetzen“) stellt nur diesen Abschnitt zurück.\nDer Lauftext liegt über allen anderen Ebenen und erscheint in Aufnahme und Screenshot. Er ist in Canvas-Presets und in der Projekt-Datei enthalten; seine Einstellungen merkt sich der Browser. Ist das Textfeld leer, wird kein Lauftext gezeigt.",
       "facts": [],
       "provenance": [
         {
@@ -10366,20 +10368,21 @@
           "commit": "794ed32",
           "path": "src/lib/i18n/en.ts",
           "lines": "1591-1642"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f167264",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "1619"
         }
-      ],
-      "approved": {
-        "hash": "792e18c4c721df8ba688b2248465f1e114d0327784b55befa01873421df34ce3",
-        "date": "2026-12-12",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "visualizer.bedienung.lauftext.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Show and style the scrolling text (ticker)",
       "keywords": [
         "scrolling text",
@@ -10395,7 +10398,7 @@
         "lauftext"
       ],
       "public_url": "https://kodinitools.com/visualizer/app?lang=en",
-      "content": "The scrolling text is a band of text that runs across the canvas.\n1. On the left, expand “Scrolling Text (Ticker)” and switch on “Enabled”.\n2. Enter your “Text” under “Text & Font”. The default is “Willkommen beim KodiniTools Visualizer •”.\nThe settings in the sections:\n- “Text & Font”: “Font” (system fonts and “Included fonts”), “Bold”, “Letter Spacing” (−5 to 40), “Font Size” (12 to 200, default 48) and “Text Color”.\n- “Outline & Shadow”: “Outline” with “Outline Color” and “Outline Thickness”, “Shadow” with “Shadow Color” and “Shadow Thickness”.\n- “Background”: “Background Color” of the band and “Background Transparency” (0 to 100 %, default 70 %). At 0 % no band is visible, at 100 % it is opaque.\n- “Position & Motion”: “Vertical Position” (0 % top, 100 % bottom; default bottom), “Center” sets 50 %. “Direction”: “To the left” (default), “To the right”, “Upwards” or “Downwards”; with “Upwards” and “Downwards” the slider is called “Horizontal Position”. “Scroll Speed” from 10 to 600 (default 120).\n- “Audio Reactivity”: makes the scrolling text react to the music.\nThe icon on a section (“Reset this section”) resets only that section.\nThe scrolling text sits above all other layers and appears in recordings and screenshots. It is included in canvas presets and in the project file; the browser remembers its settings. If the text field is empty, no scrolling text is shown.",
+      "content": "The scrolling text is a band of text that runs across the canvas.\n1. On the left, expand “Scrolling Text (Ticker)” and switch on “Enabled”.\n2. Enter your “Text” under “Text & Font”. The default is “Willkommen beim KodiniTools Visualizer •”.\nThe settings in the sections:\n- “Text & Font”: “Font” (system fonts and “Included fonts”), “Bold”, “Letter Spacing” (−5 to 40), “Font Size” (12 to 200, default 48) and “Text Color”.\n- “Outline & Shadow”: “Outline” with “Outline Color” and “Outline Thickness”, “Shadow” with “Shadow Color” and “Shadow Thickness”.\n- “Background”: “Background Color” of the band and “Background Opacity” (0 to 100 %, default 70 %). At 0 % no band is visible, at 100 % it is opaque.\n- “Position & Motion”: “Vertical Position” (0 % top, 100 % bottom; default bottom), “Center” sets 50 %. “Direction”: “To the left” (default), “To the right”, “Upwards” or “Downwards”; with “Upwards” and “Downwards” the slider is called “Horizontal Position”. “Scroll Speed” from 10 to 600 (default 120).\n- “Audio Reactivity”: makes the scrolling text react to the music.\nThe icon on a section (“Reset this section”) resets only that section.\nThe scrolling text sits above all other layers and appears in recordings and screenshots. It is included in canvas presets and in the project file; the browser remembers its settings. If the text field is empty, no scrolling text is shown.",
       "facts": [],
       "provenance": [
         {
@@ -10433,13 +10436,14 @@
           "commit": "794ed32",
           "path": "src/lib/i18n/en.ts",
           "lines": "1591-1642"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f167264",
+          "path": "src/lib/i18n/de.ts",
+          "lines": "1619"
         }
-      ],
-      "approved": {
-        "hash": "a7cc7f216959b2c352c037de5706fbd3db2edcd087500d3d34c7264be50b92f6",
-        "date": "2026-12-12",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "visualizer.bedienung.lauftext-audio-reaktiv.de",
@@ -11544,7 +11548,7 @@
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Leiste „Bilder auf Canvas“: Bilder auswählen, ordnen, ersetzen und löschen",
       "keywords": [
         "bilder auf canvas",
@@ -11562,7 +11566,7 @@
         "aus galerie"
       ],
       "public_url": "https://kodinitools.com/visualizer/app",
-      "content": "Sobald Bilder auf dem Canvas liegen, erscheint darüber die Leiste „Bilder auf Canvas“ mit einer Miniatur je Bild.\n- Klick auf eine Miniatur wählt das Bild aus; links erscheinen seine Einstellungen.\n- Ziehen einer Miniatur an eine andere Stelle ändert die Ebenenreihenfolge.\n- Das X an der Miniatur löscht das Bild vom Canvas, „Alle löschen“ entfernt alle Bilder vom Canvas. Beides lässt sich mit „Rückgängig“ (Strg+Z) zurücknehmen.\n- Doppelklick öffnet „Bildvorschau“ mit „Bildinformationen“: Dateiname, Ebene, Abmessungen, Position und Größe.\nBild ersetzen: In der „Bildvorschau“ wählen Sie unter „Ersetzen mit“ „Bild hochladen“ oder „Aus Galerie“. Es erscheint „Neues Bild Vorschau“; mit „Ersetzen bestätigen“ tauschen Sie das Bild aus, „Abbrechen“ behält das alte.\nDie Leiste zeigt nur Bilder auf dem Canvas. Ihre hochgeladenen Bilder finden Sie links unter „Eigene Bilder“, Texte im Text-Verzeichnis und Videos im Fenster „Video“.",
+      "content": "Sobald Bilder auf dem Canvas liegen, erscheint darüber die Leiste „Bilder auf Canvas“ mit einer Miniatur je Bild.\n- Klick auf eine Miniatur wählt das Bild aus; links erscheinen seine Einstellungen.\n- Ziehen einer Miniatur an eine andere Stelle ändert die Ebenenreihenfolge.\n- Das X an der Miniatur löscht das Bild vom Canvas, „Alle löschen“ entfernt nach der Rückfrage „Alle Bilder vom Canvas entfernen?“ alle Bilder vom Canvas. Beides lässt sich mit „Rückgängig“ (Strg+Z) zurücknehmen.\n- Doppelklick öffnet „Bildvorschau“ mit „Bildinformationen“: Dateiname, Ebene, Abmessungen, Position und Größe.\nBild ersetzen: In der „Bildvorschau“ wählen Sie unter „Ersetzen mit“ „Bild hochladen“ oder „Aus Galerie“. Es erscheint „Neues Bild Vorschau“; mit „Ersetzen bestätigen“ tauschen Sie das Bild aus, „Abbrechen“ behält das alte.\nDie Leiste zeigt nur Bilder auf dem Canvas. Ihre hochgeladenen Bilder finden Sie links unter „Eigene Bilder“, Texte im Text-Verzeichnis und Videos im Fenster „Video“.",
       "facts": [],
       "provenance": [
         {
@@ -11600,20 +11604,21 @@
           "commit": "794ed32",
           "path": "src/lib/i18n/en.ts",
           "lines": "952-979"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f167264",
+          "path": "src/components/canvas-bar/ImageThumbnailBar.vue",
+          "lines": "58-62, 100-102"
         }
-      ],
-      "approved": {
-        "hash": "fb43126a8cbc71997c9feda5d181802e8d31c711b4e35232e19f52c660a04bc7",
-        "date": "2026-12-12",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "visualizer.bedienung.bilder-leiste.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "“Images on Canvas” bar: select, arrange, replace and delete images",
       "keywords": [
         "images on canvas",
@@ -11630,7 +11635,7 @@
         "from gallery"
       ],
       "public_url": "https://kodinitools.com/visualizer/app?lang=en",
-      "content": "As soon as images are on the canvas, the bar “Images on Canvas” appears above it with one thumbnail per image.\n- Clicking a thumbnail selects the image; its settings appear on the left.\n- Dragging a thumbnail to another position changes the layer order.\n- The X on the thumbnail deletes the image from the canvas, “Delete all” removes all images from the canvas. Both can be taken back with “Undo” (Ctrl+Z).\n- A double-click opens “Image Preview” with “Image Information”: file name, layer, dimensions, position and size.\nReplace an image: in the “Image Preview”, choose “Upload Image” or “From Gallery” under “Replace with”. “New Image Preview” appears; “Confirm Replace” swaps the image, “Cancel” keeps the old one.\nThe bar only shows images on the canvas. Your uploaded images are on the left under “My Images”, texts in the text directory and videos in the “Video” window.",
+      "content": "As soon as images are on the canvas, the bar “Images on Canvas” appears above it with one thumbnail per image.\n- Clicking a thumbnail selects the image; its settings appear on the left.\n- Dragging a thumbnail to another position changes the layer order.\n- The X on the thumbnail deletes the image from the canvas, “Delete all” removes all images from the canvas after you confirm the question. Both can be taken back with “Undo” (Ctrl+Z).\n- A double-click opens “Image Preview” with “Image Information”: file name, layer, dimensions, position and size.\nReplace an image: in the “Image Preview”, choose “Upload Image” or “From Gallery” under “Replace with”. “New Image Preview” appears; “Confirm Replace” swaps the image, “Cancel” keeps the old one.\nThe bar only shows images on the canvas. Your uploaded images are on the left under “My Images”, texts in the text directory and videos in the “Video” window.",
       "facts": [],
       "provenance": [
         {
@@ -11668,13 +11673,14 @@
           "commit": "794ed32",
           "path": "src/lib/i18n/en.ts",
           "lines": "952-979"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f167264",
+          "path": "src/components/canvas-bar/ImageThumbnailBar.vue",
+          "lines": "58-62, 100-102"
         }
-      ],
-      "approved": {
-        "hash": "24948986ba4f2c99672cb97f0ff473343141ede52cd410995c2d4c556d10176a",
-        "date": "2026-12-12",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "visualizer.fehler.bild-probleme.de",
@@ -11821,7 +11827,7 @@
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "MP4 aus der Aufnahme erstellen (MP4 Konvertierung)",
       "keywords": [
         "mp4",
@@ -11843,7 +11849,7 @@
         "welche qualität"
       ],
       "public_url": "https://kodinitools.com/visualizer/app",
-      "content": "Die Aufnahme entsteht im Browser als WebM. Eine MP4-Datei erstellt der KodiniTools-Server daraus.\nEinstellungen im Fenster „Aufnahme & Export“ unter „MP4 Konvertierung“:\n- Die Anzeige daneben meldet „FFmpeg Server verfügbar“ oder „FFmpeg Server nicht erreichbar“.\n- „Auto-Konvertierung nach Aufnahme“ ist voreingestellt aus. Schalten Sie den Schalter vor der Aufnahme ein, wird die Aufnahme nach „Stop“ automatisch zum Server übertragen und umgewandelt.\n- Qualität: „Preview“ (schnell, niedrige Qualität), „Medium“ (gute Balance), „Social“ (optimiert für Social Media, voreingestellt), „High“ oder „Highest“ (maximale Qualität). Die Auswahl erscheint bei eingeschalteter Auto-Konvertierung und gilt auch für die manuelle Umwandlung.\nAblauf: Während der Umwandlung zeigt ein Fenster „Dein Video wird konvertiert“; lassen Sie die Seite offen. „Abbrechen“ stoppt die Umwandlung. Bei „MP4 bereit!“ klicken Sie auf „MP4 Download“ und legen den Dateinamen fest.\nOhne Auto-Konvertierung (Standard) klicken Sie nach der Aufnahme auf „Zu MP4 konvertieren“; erst dann wird die Aufnahme hochgeladen.\nDie MP4 nutzt H.264 mit AAC-Ton. Kurz nach dem Download fordert die Seite das Löschen der Datei auf dem Server an; das X („Schließen und Server-Datei löschen“) löscht sie sofort. Nicht abgeholte Dateien löscht der Server automatisch nach 1 Stunde. Hochgeladen werden höchstens 5 GB.\nOhne Server: „Offline exportieren“ erstellt eine MP4 direkt im Browser.",
+      "content": "Die Aufnahme entsteht im Browser, meist als WebM. Eine MP4-Datei erstellt der KodiniTools-Server daraus.\nEinstellungen im Fenster „Aufnahme & Export“ unter „MP4 Konvertierung“:\n- Die Anzeige daneben meldet „FFmpeg Server verfügbar“ oder „FFmpeg Server nicht erreichbar“.\n- „Auto-Konvertierung nach Aufnahme“ ist voreingestellt aus. Schalten Sie den Schalter vor der Aufnahme ein, wird die Aufnahme nach „Stop“ automatisch zum Server übertragen und umgewandelt.\n- Qualität: „Preview“ (schnell, niedrige Qualität), „Medium“ (gute Balance), „Social“ (optimiert für Social Media, voreingestellt), „High“ oder „Highest“ (maximale Qualität). Die Auswahl erscheint, sobald die Umwandlung möglich ist, und gilt für die automatische und die manuelle Umwandlung.\nAblauf: Während der Umwandlung zeigt ein Fenster „Dein Video wird konvertiert“; lassen Sie die Seite offen. „Abbrechen“ stoppt die Umwandlung. Bei „MP4 bereit!“ klicken Sie auf „MP4 Download“ und legen den Dateinamen fest.\nOhne Auto-Konvertierung (Standard) klicken Sie nach der Aufnahme auf „Zu MP4 konvertieren“; erst dann wird die Aufnahme hochgeladen.\nDie MP4 nutzt H.264 mit AAC-Ton. Kurz nach dem Download fordert die Seite das Löschen der Datei auf dem Server an; das X („Schließen und Server-Datei löschen“) löscht sie sofort. Nicht abgeholte Dateien löscht der Server automatisch nach 1 Stunde. Hochgeladen werden höchstens 5 GB.\nOhne Server: „Offline exportieren“ erstellt eine MP4 direkt im Browser.",
       "facts": [],
       "provenance": [
         {
@@ -11905,20 +11911,21 @@
           "commit": "794ed32",
           "path": "src/lib/i18n/en.ts",
           "lines": "1207-1229, 1303-1307"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f167264",
+          "path": "src/components/recorder/RecorderSettingsPanel.vue",
+          "lines": "38-62"
         }
-      ],
-      "approved": {
-        "hash": "b6ad69f39b135f8dad7a9ac32a6d6c4d1be827d53a589925508f4cc5e7e9fad0",
-        "date": "2026-12-12",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "visualizer.bedienung.mp4-konvertierung.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Create an MP4 from the recording (MP4 conversion)",
       "keywords": [
         "mp4",
@@ -11940,7 +11947,7 @@
         "which quality"
       ],
       "public_url": "https://kodinitools.com/visualizer/app?lang=en",
-      "content": "The recording is created in the browser as WebM. The KodiniTools server makes an MP4 file from it.\nSettings in the “Recording & export” window under “MP4 Conversion”:\n- The indicator next to it shows “FFmpeg Server available” or “FFmpeg Server unavailable”.\n- “Auto-convert after recording” is off by default. If you switch it on before recording, the recording is sent to the server automatically after “Stop” and converted.\n- Quality: “Preview” (fast, lower quality), “Medium” (good balance), “Social” (optimized for social media, default), “High” or “Highest” (maximum quality). The choice appears while auto-convert is on and also applies to manual conversion.\nProcess: during the conversion a window shows “Your video is being converted”; keep the page open. “Cancel” stops the conversion. When “MP4 ready!” appears, click “MP4 Download” and set the file name.\nWithout auto-convert (the default), click “Convert to MP4” after the recording; only then is the recording uploaded.\nThe MP4 uses H.264 with AAC audio. Shortly after the download the page asks the server to delete the file; the X (“Close and delete server file”) deletes it right away. Files that are not collected are deleted by the server automatically after 1 hour. Uploads are limited to 5 GB.\nWithout the server: “Export offline” creates an MP4 directly in the browser.",
+      "content": "The recording is created in the browser, usually as WebM. The KodiniTools server makes an MP4 file from it.\nSettings in the “Recording & export” window under “MP4 Conversion”:\n- The indicator next to it shows “FFmpeg Server available” or “FFmpeg Server unavailable”.\n- “Auto-convert after recording” is off by default. If you switch it on before recording, the recording is sent to the server automatically after “Stop” and converted.\n- Quality: “Preview” (fast, lower quality), “Medium” (good balance), “Social” (optimized for social media, default), “High” or “Highest” (maximum quality). The choice is shown whenever conversion is possible and applies to automatic and manual conversion.\nProcess: during the conversion a window shows “Your video is being converted”; keep the page open. “Cancel” stops the conversion. When “MP4 ready!” appears, click “MP4 Download” and set the file name.\nWithout auto-convert (the default), click “Convert to MP4” after the recording; only then is the recording uploaded.\nThe MP4 uses H.264 with AAC audio. Shortly after the download the page asks the server to delete the file; the X (“Close and delete server file”) deletes it right away. Files that are not collected are deleted by the server automatically after 1 hour. Uploads are limited to 5 GB.\nWithout the server: “Export offline” creates an MP4 directly in the browser.",
       "facts": [],
       "provenance": [
         {
@@ -12002,13 +12009,14 @@
           "commit": "794ed32",
           "path": "src/lib/i18n/en.ts",
           "lines": "1207-1229, 1303-1307"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f167264",
+          "path": "src/components/recorder/RecorderSettingsPanel.vue",
+          "lines": "38-62"
         }
-      ],
-      "approved": {
-        "hash": "cded076be1873000c3afec8d79088d816e44af793c32186c5b408949d779b545",
-        "date": "2026-12-12",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "visualizer.bedienung.gif-export.de",
@@ -12165,7 +12173,7 @@
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "HQ Frame Export: ruckelfreies MP4 Bild für Bild",
       "keywords": [
         "hq",
@@ -12184,7 +12192,7 @@
         "60 fps"
       ],
       "public_url": "https://kodinitools.com/visualizer/app",
-      "content": "Der HQ Frame Export hilft, wenn die normale Aufnahme bei aufwendigen Visualizern ruckelt. Dabei werden Einzelbilder erfasst und auf dem KodiniTools-Server zu einer MP4 zusammengesetzt.\n1. Schalten Sie im Fenster „Aufnahme & Export“ unter „HQ Frame Export“ „HQ Export nach Aufnahme“ ein (voreingestellt aus, nur bei erreichbarem Server).\n2. Wählen Sie „FPS“: 24, 30 (voreingestellt) oder 60.\n3. Klicken Sie auf „Vorbereiten“ und „Start“. Während der Aufnahme zeigt das Fenster „Frames werden erfasst“ mit der Anzahl; die Bilder werden schon dabei an den Server übertragen.\n4. Nach „Stop“ folgen „Frames werden hochgeladen...“ (mit der Tonspur) und „FFmpeg assembliert...“.\n5. Bei „HQ Export bereit!“ klicken Sie auf „HQ MP4 Download“.\nStarten Sie die Aufnahme mit dem Knopf „Start“; über die Taste R gestartet, läuft der HQ-Export nicht mit.\nLöschen: Die Einzelbilder und die Tonspur entfernt der Server nach dem Zusammensetzen. Das fertige Video löscht er kurz nach dem Download, mit dem X sofort oder sonst nach 1 Stunde.\nOhne Server-Upload gibt es eine ähnliche Bild-für-Bild-Ausgabe mit „Offline exportieren“.",
+      "content": "Der HQ Frame Export hilft, wenn die normale Aufnahme bei aufwendigen Visualizern ruckelt. Dabei werden Einzelbilder erfasst und auf dem KodiniTools-Server zu einer MP4 zusammengesetzt.\n1. Schalten Sie im Fenster „Aufnahme & Export“ unter „HQ Frame Export“ „HQ Export nach Aufnahme“ ein (voreingestellt aus, nur bei erreichbarem Server).\n2. Wählen Sie „FPS“: 24, 30 (voreingestellt) oder 60.\n3. Klicken Sie auf „Vorbereiten“ und „Start“. Während der Aufnahme zeigt das Fenster „Frames werden erfasst“ mit der Anzahl; die Bilder werden schon dabei an den Server übertragen.\n4. Nach „Stop“ folgen „Frames werden hochgeladen...“ (mit der Tonspur) und „FFmpeg assembliert...“.\n5. Bei „HQ Export bereit!“ klicken Sie auf „HQ MP4 Download“.\nDie Taste R startet den HQ-Export mit, solange das Fenster „Aufnahme & Export“ offen ist; bei geschlossenem Fenster läuft er nicht mit.\nLöschen: Die Einzelbilder und die Tonspur entfernt der Server nach dem Zusammensetzen. Das fertige Video löscht er kurz nach dem Download, mit dem X sofort oder sonst nach 1 Stunde.\nOhne Server-Upload gibt es eine ähnliche Bild-für-Bild-Ausgabe mit „Offline exportieren“.",
       "facts": [],
       "provenance": [
         {
@@ -12228,20 +12236,21 @@
           "commit": "794ed32",
           "path": "src/lib/i18n/en.ts",
           "lines": "1284-1296"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f167264",
+          "path": "src/lib/keyboardShortcuts.ts",
+          "lines": "277-300"
         }
-      ],
-      "approved": {
-        "hash": "4215208c67209467694e976c7ef8c78b2cf7783aa5a2a371f4366b4b18374365",
-        "date": "2026-12-12",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "visualizer.bedienung.hq-frame-export.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "HQ frame export: stutter-free MP4 frame by frame",
       "keywords": [
         "hq",
@@ -12259,7 +12268,7 @@
         "60 fps"
       ],
       "public_url": "https://kodinitools.com/visualizer/app?lang=en",
-      "content": "The HQ frame export helps when the normal recording stutters with complex visualizers. Single frames are captured and assembled into an MP4 on the KodiniTools server.\n1. In the “Recording & export” window, switch on “HQ Export after recording” under “HQ Frame Export” (off by default, only when the server is reachable).\n2. Choose “FPS”: 24, 30 (default) or 60.\n3. Click “Prepare” and “Start”. During the recording the window shows “Capturing frames” with the count; the frames are already sent to the server meanwhile.\n4. After “Stop” you see “Uploading frames...” (with the audio track) and “FFmpeg assembling...”.\n5. When “HQ Export ready!” appears, click “HQ MP4 Download”.\nStart the recording with the “Start” button; when started with the R key, the HQ export does not run.\nDeletion: the server removes the frames and the audio track after assembling. It deletes the finished video shortly after the download, right away with the X, or otherwise after 1 hour.\nWithout a server upload, “Export offline” gives a similar frame-by-frame output.",
+      "content": "The HQ frame export helps when the normal recording stutters with complex visualizers. Single frames are captured and assembled into an MP4 on the KodiniTools server.\n1. In the “Recording & export” window, switch on “HQ Export after recording” under “HQ Frame Export” (off by default, only when the server is reachable).\n2. Choose “FPS”: 24, 30 (default) or 60.\n3. Click “Prepare” and “Start”. During the recording the window shows “Capturing frames” with the count; the frames are already sent to the server meanwhile.\n4. After “Stop” you see “Uploading frames...” (with the audio track) and “FFmpeg assembling...”.\n5. When “HQ Export ready!” appears, click “HQ MP4 Download”.\nThe R key starts the HQ export too as long as the “Recording & export” window is open; with the window closed it does not run.\nDeletion: the server removes the frames and the audio track after assembling. It deletes the finished video shortly after the download, right away with the X, or otherwise after 1 hour.\nWithout a server upload, “Export offline” gives a similar frame-by-frame output.",
       "facts": [],
       "provenance": [
         {
@@ -12303,20 +12312,21 @@
           "commit": "794ed32",
           "path": "src/lib/i18n/en.ts",
           "lines": "1284-1296"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f167264",
+          "path": "src/lib/keyboardShortcuts.ts",
+          "lines": "277-300"
         }
-      ],
-      "approved": {
-        "hash": "1cf56acf149f53567b54a22478c9dda25e8d92602831bcb112df1c1a62ae75a4",
-        "date": "2026-12-12",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "visualizer.bedienung.offline-export.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Offline-Export: MP4 im Browser erstellen, ohne Live-Aufnahme und ohne Upload",
       "keywords": [
         "offline export",
@@ -12334,7 +12344,7 @@
         "10 minuten"
       ],
       "public_url": "https://kodinitools.com/visualizer/app",
-      "content": "„Offline exportieren“ rendert den aktuellen Track Bild für Bild als MP4, ohne dass Sie ihn live abspielen und aufnehmen. Alles geschieht in Ihrem Browser; es wird nichts hochgeladen.\n1. Laden Sie einen Track (oder nutzen Sie „Ohne Track abspielen“) und stellen Sie die Audio-Quelle auf „Player“.\n2. Stellen Sie im Fenster „Aufnahme & Export“ „Video-Qualität“ und „Aufnahme-Bildrate“ ein; sie gelten auch hier.\n3. Klicken Sie unter „Offline-Export“ auf „Offline exportieren“. Ein Fenster zeigt den Fortschritt („Bild … von …“) und das Tempo („… × Echtzeit“). Lassen Sie die Seite offen; der Ton bleibt währenddessen stumm. „Abbrechen“ beendet den Export.\n4. Bei „Offline-Export fertig“ prüfen Sie das Video mit „Vorschau ansehen“ und klicken dann auf „MP4 speichern“, oder Sie verwerfen es mit „Verwerfen“.\nVoraussetzungen und Grenzen:\n- Ihr Browser muss Videos selbst kodieren können (WebCodecs). Die Meldung im Werkzeug nennt Chrome und Edge.\n- Der Track darf höchstens 10 Minuten lang sein.\n- Das Mikrofon lässt sich nicht offline exportieren.\n- Während einer laufenden Aufnahme ist der Offline-Export nicht möglich.\nOb der Export schneller oder langsamer als Echtzeit läuft, hängt von Szene und Gerät ab.",
+      "content": "„Offline exportieren“ rendert den aktuellen Track Bild für Bild als MP4, ohne dass Sie ihn live abspielen und aufnehmen. Alles geschieht in Ihrem Browser; es wird nichts hochgeladen.\n1. Laden Sie einen Track (oder nutzen Sie „Ohne Track abspielen“) und stellen Sie die Audio-Quelle auf „Player“.\n2. Stellen Sie im Fenster „Aufnahme & Export“ „Video-Qualität“ und „Aufnahme-Bildrate“ ein; sie gelten auch hier.\n3. Klicken Sie unter „Offline-Export“ auf „Offline exportieren“. Ein Fenster zeigt den Fortschritt („Bild … von …“) und das Tempo („… × Echtzeit“). Lassen Sie die Seite offen; der Ton bleibt währenddessen stumm. „Abbrechen“ beendet den Export.\n4. Bei „Offline-Export fertig“ prüfen Sie das Video mit „Vorschau ansehen“ und klicken dann auf „MP4 speichern“, oder Sie verwerfen es mit „Verwerfen“. Das X („Schließen und Ergebnis verwerfen“) verwirft das Video ebenfalls.\nVoraussetzungen und Grenzen:\n- Ihr Browser muss Videos selbst kodieren können (WebCodecs). Die Meldung im Werkzeug empfiehlt Chrome oder Edge.\n- Der Track darf höchstens 10 Minuten lang sein.\n- Das Mikrofon lässt sich nicht offline exportieren.\n- Während einer laufenden Aufnahme ist der Offline-Export nicht möglich.\nOb der Export schneller oder langsamer als Echtzeit läuft, hängt von Szene und Gerät ab.",
       "facts": [],
       "provenance": [
         {
@@ -12378,20 +12388,21 @@
           "commit": "794ed32",
           "path": "src/lib/i18n/en.ts",
           "lines": "1259-1283"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f167264",
+          "path": "src/components/recorder/RecorderOfflineExport.vue",
+          "lines": "30-40"
         }
-      ],
-      "approved": {
-        "hash": "7ddb0f13e3e593a340d720aaf1036e1ad9e7a866465b3b71fea77087facb055d",
-        "date": "2026-12-12",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "visualizer.bedienung.offline-export.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Offline export: create an MP4 in the browser, without live recording and without upload",
       "keywords": [
         "offline export",
@@ -12408,7 +12419,7 @@
         "10 minutes"
       ],
       "public_url": "https://kodinitools.com/visualizer/app?lang=en",
-      "content": "“Export offline” renders the current track frame by frame as MP4, without you having to play and record it live. Everything happens in your browser; nothing is uploaded.\n1. Load a track (or use “Play without a track”) and set the audio source to “Player”.\n2. In the “Recording & export” window, set “Video Quality” and “Recording Frame Rate”; they apply here as well.\n3. Under “Offline export” click “Export offline”. A window shows the progress (“Frame … of …”) and the speed (“… × real time”). Keep the page open; the sound stays muted meanwhile. “Cancel” stops the export.\n4. When “Offline export ready” appears, check the video with “Watch preview” and then click “Save MP4”, or throw it away with “Discard”.\nRequirements and limits:\n- Your browser must be able to encode video itself (WebCodecs). The message in the tool names Chrome and Edge.\n- The track may be at most 10 minutes long.\n- The microphone cannot be exported offline.\n- Offline export is not possible during a running recording.\nWhether the export runs faster or slower than real time depends on the scene and the device.",
+      "content": "“Export offline” renders the current track frame by frame as MP4, without you having to play and record it live. Everything happens in your browser; nothing is uploaded.\n1. Load a track (or use “Play without a track”) and set the audio source to “Player”.\n2. In the “Recording & export” window, set “Video Quality” and “Recording Frame Rate”; they apply here as well.\n3. Under “Offline export” click “Export offline”. A window shows the progress (“Frame … of …”) and the speed (“… × real time”). Keep the page open; the sound stays muted meanwhile. “Cancel” stops the export.\n4. When “Offline export ready” appears, check the video with “Watch preview” and then click “Save MP4”, or throw it away with “Discard”. The X (“Close and discard result”) also discards the video.\nRequirements and limits:\n- Your browser must be able to encode video itself (WebCodecs). The message in the tool recommends Chrome or Edge.\n- The track may be at most 10 minutes long.\n- The microphone cannot be exported offline.\n- Offline export is not possible during a running recording.\nWhether the export runs faster or slower than real time depends on the scene and the device.",
       "facts": [],
       "provenance": [
         {
@@ -12452,13 +12463,14 @@
           "commit": "794ed32",
           "path": "src/lib/i18n/en.ts",
           "lines": "1259-1283"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f167264",
+          "path": "src/components/recorder/RecorderOfflineExport.vue",
+          "lines": "30-40"
         }
-      ],
-      "approved": {
-        "hash": "338198ad9afdf9311d521ca946951ca6c1e57aaa0a79500f6f4df5d18c4b2bd7",
-        "date": "2026-12-12",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "visualizer.faq.export-wahl.de",
@@ -12592,7 +12604,7 @@
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "technik",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Werden meine Aufnahmen hochgeladen? Was der Visualizer an den Server sendet und wann es gelöscht wird",
       "keywords": [
         "datenschutz",
@@ -12612,7 +12624,7 @@
         "nicht hochladen"
       ],
       "public_url": "https://kodinitools.com/visualizer/app",
-      "content": "Im Browser bleiben: Ihre Musik, eigene Bilder und Videos, die Gestaltung, die Aufnahme als WebM und „Offline exportieren“.\nAn den KodiniTools-Server gehen nur diese Exporte, jeweils wenn der Server erreichbar ist:\n- MP4-Konvertierung: die fertige Aufnahme mit Bild und Ton, wenn Sie „Zu MP4 konvertieren“ klicken oder „Auto-Konvertierung nach Aufnahme“ eingeschaltet haben (voreingestellt aus).\n- „GIF nach Aufnahme erstellen“: die Aufnahme (voreingestellt aus).\n- „HQ Export nach Aufnahme“: Einzelbilder schon während der Aufnahme, danach die Tonspur (voreingestellt aus).\nGanz ohne Upload: Lassen Sie diese drei Schalter aus (Standard) und speichern Sie mit „WebM Download“, oder verwenden Sie „Offline exportieren“ für MP4. Die Einstellung „Upload-Modus“ („Automatisch“, „Server“, „Direkt“) hat derzeit keine Wirkung; maßgeblich sind die drei Schalter.\nLöschen: Die hochgeladene Ausgangsdatei löscht der Server nach der Umwandlung. Das Ergebnis löscht er auf Anforderung der Seite kurz nach dem Download, mit dem X („Schließen und Server-Datei löschen“) sofort, sonst automatisch nach 1 Stunde.\nGalerie-Bilder und mitgelieferte Schriften lädt der Browser von kodinitools.com.",
+      "content": "Im Browser bleiben: Ihre Musik, eigene Bilder und Videos, die Gestaltung, die direkte Aufnahme (WebM oder MP4) und „Offline exportieren“.\nAn den KodiniTools-Server gehen nur diese Exporte, jeweils wenn der Server erreichbar ist:\n- MP4-Konvertierung: die fertige Aufnahme mit Bild und Ton, wenn Sie „Zu MP4 konvertieren“ klicken oder „Auto-Konvertierung nach Aufnahme“ eingeschaltet haben (voreingestellt aus).\n- „GIF nach Aufnahme erstellen“: die Aufnahme (voreingestellt aus).\n- „HQ Export nach Aufnahme“: Einzelbilder schon während der Aufnahme, danach die Tonspur (voreingestellt aus).\nGanz ohne Upload: Lassen Sie diese drei Schalter aus (Standard) und speichern Sie mit „WebM Download“, oder verwenden Sie „Offline exportieren“ für MP4.\nLöschen: Die hochgeladene Ausgangsdatei löscht der Server nach der Umwandlung. Das Ergebnis löscht er auf Anforderung der Seite kurz nach dem Download, mit dem X („Schließen und Server-Datei löschen“) sofort, sonst automatisch nach 1 Stunde.\nGalerie-Bilder und mitgelieferte Schriften lädt der Browser von kodinitools.com.",
       "facts": [],
       "provenance": [
         {
@@ -12673,20 +12685,21 @@
           "repo": "Visualizer",
           "commit": "794ed32",
           "path": "src/lib/i18n/en.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f167264",
+          "path": "src/components/recorder/RecorderSettingsPanel.vue",
+          "lines": "38-62"
         }
-      ],
-      "approved": {
-        "hash": "6e784d75f76ede894109106807b41ea3c77da4b2998cc08e26be66808ac28e05",
-        "date": "2026-12-12",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "visualizer.technik.export-datenschutz.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "technik",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Are my recordings uploaded? What the visualizer sends to the server and when it is deleted",
       "keywords": [
         "privacy",
@@ -12709,7 +12722,7 @@
         "do not upload"
       ],
       "public_url": "https://kodinitools.com/visualizer/app?lang=en",
-      "content": "Staying in the browser: your music, your own images and videos, the design, the recording as WebM and “Export offline”.\nOnly these exports go to the KodiniTools server, each when the server is reachable:\n- MP4 conversion: the finished recording with picture and sound, when you click “Convert to MP4” or have switched on “Auto-convert after recording” (off by default).\n- “Create GIF after recording”: the recording (off by default).\n- “HQ Export after recording”: single frames already during the recording, then the audio track (off by default).\nNo upload at all: leave these three switches off (the default) and save with “WebM Download”, or use “Export offline” for MP4. The “Upload Mode” setting (“Auto”, “Server”, “Direct”) currently has no effect; the three switches are what counts.\nDeletion: the server deletes the uploaded source file after the conversion. It deletes the result when the page asks for it shortly after the download, right away with the X (“Close and delete server file”), otherwise automatically after 1 hour.\nGallery images and included fonts are loaded by the browser from kodinitools.com.",
+      "content": "Staying in the browser: your music, your own images and videos, the design, the direct recording (WebM or MP4) and “Export offline”.\nOnly these exports go to the KodiniTools server, each when the server is reachable:\n- MP4 conversion: the finished recording with picture and sound, when you click “Convert to MP4” or have switched on “Auto-convert after recording” (off by default).\n- “Create GIF after recording”: the recording (off by default).\n- “HQ Export after recording”: single frames already during the recording, then the audio track (off by default).\nNo upload at all: leave these three switches off (the default) and save with “WebM Download”, or use “Export offline” for MP4.\nDeletion: the server deletes the uploaded source file after the conversion. It deletes the result when the page asks for it shortly after the download, right away with the X (“Close and delete server file”), otherwise automatically after 1 hour.\nGallery images and included fonts are loaded by the browser from kodinitools.com.",
       "facts": [],
       "provenance": [
         {
@@ -12770,20 +12783,21 @@
           "repo": "Visualizer",
           "commit": "794ed32",
           "path": "src/lib/i18n/en.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f167264",
+          "path": "src/components/recorder/RecorderSettingsPanel.vue",
+          "lines": "38-62"
         }
-      ],
-      "approved": {
-        "hash": "ab45e70daf65e842316aa3d8b4fd748a41cc923db7b8a96d3d1a9243d7d6e540",
-        "date": "2026-12-12",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "visualizer.fehler.export-probleme.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "fehler",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Aufnahme und Export: häufige Probleme und Lösungen",
       "keywords": [
         "export fehler",
@@ -12803,7 +12817,7 @@
         "kein download nach der aufnahme"
       ],
       "public_url": "https://kodinitools.com/visualizer/app",
-      "content": "- „FFmpeg Server nicht erreichbar“: MP4-, GIF- und HQ-Export sind dann nicht bedienbar. Laden Sie die Seite später neu. Bis dahin speichern Sie mit „WebM Download“ oder „Offline exportieren“.\n- „Konvertierung fehlgeschlagen!“ oder „GIF-Erstellung fehlgeschlagen!“: Klicken Sie auf „Erneut versuchen“. Prüfen Sie die Internetverbindung und lassen Sie die Seite während der Umwandlung offen.\n- „HQ Export fehlgeschlagen“: Nehmen Sie erneut auf und starten Sie dabei mit dem Knopf „Start“.\n- Nach dem Beenden erscheinen keine Download-Knöpfe: Die Aufnahme wurde mit der Taste R beendet. Klicken Sie zum Beenden auf „Stop“; nur dann stehen „WebM Download“ und die Umwandlungen bereit.\n- „Offline-Export fehlgeschlagen“ mit\n• „Dein Browser kann Videos nicht selbst kodieren (WebCodecs)“: anderen Browser verwenden, die Meldung nennt Chrome oder Edge.\n• „Laden Sie zuerst einen Track …“: Track laden oder Stille hinzufügen.\n• „Der Track ist länger als 10 Minuten“: kürzeren Track nutzen oder live aufnehmen.\n• „Das Mikrofon lässt sich nicht offline exportieren“: Audio-Quelle auf „Player“ stellen.\n• „Eine Audiodatei konnte nicht gelesen werden“: Datei z. B. als MP3 neu speichern.\n- Speicherort: Erlaubt Ihr Browser keine Ordnerwahl, landet die Datei im Download-Ordner, oder der Browser fragt nach dem Ort, wenn das in seinen Einstellungen aktiviert ist.\n- Die Aufnahme ruckelt: niedrigere „Video-Qualität“ oder 30 fps wählen, „HQ Frame Export“ oder „Offline exportieren“ nutzen.",
+      "content": "- „FFmpeg Server nicht erreichbar“: MP4-, GIF- und HQ-Export sind dann nicht bedienbar. Laden Sie die Seite später neu. Bis dahin speichern Sie mit „WebM Download“ oder „Offline exportieren“.\n- „Konvertierung fehlgeschlagen!“ oder „GIF-Erstellung fehlgeschlagen!“: Klicken Sie auf „Erneut versuchen“. Prüfen Sie die Internetverbindung und lassen Sie die Seite während der Umwandlung offen.\n- „HQ Export fehlgeschlagen“: Nehmen Sie erneut auf und starten Sie dabei mit dem Knopf „Start“.\n- Nach dem Beenden erscheinen keine Download-Knöpfe: Die Aufnahme wurde mit der Taste R bei geschlossenem Fenster „Aufnahme & Export“ beendet. Lassen Sie das Fenster offen oder klicken Sie auf „Stop“; dann stehen der Download und die Umwandlungen bereit.\n- „Offline-Export fehlgeschlagen“ mit\n• „Dein Browser kann Videos nicht selbst kodieren (WebCodecs)“: Chrome oder Edge verwenden.\n• „Laden Sie zuerst einen Track …“: Track laden oder Stille hinzufügen.\n• „Der Track ist länger als 10 Minuten“: kürzeren Track nutzen oder live aufnehmen.\n• „Das Mikrofon lässt sich nicht offline exportieren“: Audio-Quelle auf „Player“ stellen.\n• „Eine Audiodatei konnte nicht gelesen werden“: Datei z. B. als MP3 neu speichern.\n- Speicherort: Erlaubt Ihr Browser keine Ordnerwahl, landet die Datei im Download-Ordner, oder der Browser fragt nach dem Ort, wenn das in seinen Einstellungen aktiviert ist.\n- Die Aufnahme ruckelt: niedrigere „Video-Qualität“ oder 30 fps wählen, „HQ Frame Export“ oder „Offline exportieren“ nutzen.",
       "facts": [],
       "provenance": [
         {
@@ -12853,20 +12867,21 @@
           "commit": "794ed32",
           "path": "src/lib/i18n/en.ts",
           "lines": "1211-1297"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f167264",
+          "path": "src/lib/keyboardShortcuts.ts",
+          "lines": "277-300"
         }
-      ],
-      "approved": {
-        "hash": "2cce2e1a0367a6edd4c55b55c40a3340fd9f2aa5d9240d2dc537d82aa9c5b2de",
-        "date": "2026-12-12",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "visualizer.fehler.export-probleme.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "fehler",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Recording and export: common problems and solutions",
       "keywords": [
         "export error",
@@ -12887,7 +12902,7 @@
         "no download appears"
       ],
       "public_url": "https://kodinitools.com/visualizer/app?lang=en",
-      "content": "- “FFmpeg Server unavailable”: MP4, GIF and HQ export cannot be used then. Reload the page later. Until then, save with “WebM Download” or “Export offline”.\n- “Conversion failed!” or “GIF creation failed!”: click “Retry”. Check the internet connection and keep the page open during the conversion.\n- “HQ Export failed”: record again and start with the “Start” button.\n- No download buttons appear after finishing: the recording was ended with the R key. Click “Stop” to finish; only then are “WebM Download” and the conversions available.\n- “Offline export failed” with\n• “Your browser cannot encode video itself (WebCodecs)”: use another browser, the message names Chrome or Edge.\n• “Load a track first …”: load a track or add silence.\n• “The track is longer than 10 minutes”: use a shorter track or record live.\n• “The microphone cannot be exported offline”: set the audio source to “Player”.\n• “An audio file could not be read”: save the file again, e.g. as MP3.\n- Save location: if your browser does not allow choosing a folder, the file goes to the downloads folder, or the browser asks for the location if that is enabled in its settings.\n- The recording stutters: choose a lower “Video Quality” or 30 fps, or use “HQ Frame Export” or “Export offline”.",
+      "content": "- “FFmpeg Server unavailable”: MP4, GIF and HQ export cannot be used then. Reload the page later. Until then, save with “WebM Download” or “Export offline”.\n- “Conversion failed!” or “GIF creation failed!”: click “Retry”. Check the internet connection and keep the page open during the conversion.\n- “HQ Export failed”: record again and start with the “Start” button.\n- No download buttons appear after finishing: the recording was ended with the R key while the “Recording & export” window was closed. Keep the window open or click “Stop”; then the download and the conversions are available.\n- “Offline export failed” with\n• “Your browser cannot encode video itself (WebCodecs)”: use Chrome or Edge.\n• “Load a track first …”: load a track or add silence.\n• “The track is longer than 10 minutes”: use a shorter track or record live.\n• “The microphone cannot be exported offline”: set the audio source to “Player”.\n• “An audio file could not be read”: save the file again, e.g. as MP3.\n- Save location: if your browser does not allow choosing a folder, the file goes to the downloads folder, or the browser asks for the location if that is enabled in its settings.\n- The recording stutters: choose a lower “Video Quality” or 30 fps, or use “HQ Frame Export” or “Export offline”.",
       "facts": [],
       "provenance": [
         {
@@ -12937,20 +12952,21 @@
           "commit": "794ed32",
           "path": "src/lib/i18n/en.ts",
           "lines": "1211-1297"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f167264",
+          "path": "src/lib/keyboardShortcuts.ts",
+          "lines": "277-300"
         }
-      ],
-      "approved": {
-        "hash": "9ae089dd127aa2748714ac3670400dce511fa5f5f06aa46f9bf67290c22f4b89",
-        "date": "2026-12-12",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "visualizer.bedienung.tastenkuerzel.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Tastenkürzel im Audio-Visualizer",
       "keywords": [
         "tastenkürzel",
@@ -12970,7 +12986,7 @@
         "esc"
       ],
       "public_url": "https://kodinitools.com/visualizer/app",
-      "content": "Wiedergabe:\n- Leertaste: Play/Pause.\n- M: Beat-Marker an der aktuellen Stelle setzen. Umschalt+M: Ton stumm/an.\n- Pfeil links/rechts: vorheriger/nächster Track (nur, wenn kein Objekt ausgewählt ist).\nAusgewähltes Objekt (Bild, Text, Form, Video):\n- Pfeiltasten: verschieben (5 Pixel, mit Umschalt 20 Pixel).\n- Strg+Pfeiltasten: Größe ändern (5 bzw. mit Umschalt 20 Pixel).\n- Entf oder Rücktaste: löschen. Strg+D: duplizieren. Strg+C / Strg+V: kopieren und einfügen.\n- Esc: Auswahl aufheben.\nAufnahme:\n- P: Aufnahme vorbereiten. R: vorbereitete Aufnahme starten bzw. beenden. Beenden Sie besser mit dem Knopf „Stop“: Mit R beendet erscheinen keine Download-Knöpfe, und der HQ-Export läuft nur beim Start über den Knopf.\nSonstiges:\n- G: Raster ein/aus.\n- Strg+Z: Rückgängig. Strg+Umschalt+Z oder Strg+Y: Wiederholen.\n- Ein einzelner Buchstabe ohne Auswahl öffnet den Texteditor mit diesem Zeichen.\nAuf dem Mac gilt Cmd statt Strg. In Eingabefeldern wirken die Kürzel nicht.",
+      "content": "Wiedergabe:\n- Leertaste: Play/Pause.\n- M: Beat-Marker an der aktuellen Stelle setzen. Umschalt+M: Ton stumm/an.\n- Pfeil links/rechts: vorheriger/nächster Track (nur, wenn kein Objekt ausgewählt ist).\nAusgewähltes Objekt (Bild, Text, Form, Video):\n- Pfeiltasten: verschieben (5 Pixel, mit Umschalt 20 Pixel).\n- Strg+Pfeiltasten: Größe ändern (5 bzw. mit Umschalt 20 Pixel).\n- Entf oder Rücktaste: löschen. Strg+D: duplizieren. Strg+C / Strg+V: kopieren und einfügen.\n- Esc: Auswahl aufheben.\nAufnahme:\n- P: Aufnahme vorbereiten. R: vorbereitete Aufnahme starten bzw. beenden. Ist das Fenster „Aufnahme & Export“ offen, wirken P und R genau wie die Knöpfe. Bei geschlossenem Fenster erscheinen nach R keine Download-Knöpfe, und der HQ-Export läuft nicht mit.\nSonstiges:\n- G: Raster ein/aus.\n- Strg+Z: Rückgängig. Strg+Umschalt+Z oder Strg+Y: Wiederholen.\n- Ein einzelner Buchstabe ohne Auswahl öffnet den Texteditor mit diesem Zeichen.\nAuf dem Mac gilt Cmd statt Strg. In Eingabefeldern wirken die Kürzel nicht.",
       "facts": [],
       "provenance": [
         {
@@ -12995,20 +13011,21 @@
           "repo": "Visualizer",
           "commit": "794ed32",
           "path": "src/lib/i18n/en.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f167264",
+          "path": "src/lib/keyboardShortcuts.ts",
+          "lines": "277-300"
         }
-      ],
-      "approved": {
-        "hash": "67f6243ccb6291e06b1f4ac4e4eda10d1610d9b41772d6c8ddce52324b83a0fa",
-        "date": "2026-12-12",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "visualizer.bedienung.tastenkuerzel.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Keyboard shortcuts in the Audio Visualizer",
       "keywords": [
         "keyboard shortcuts",
@@ -13027,7 +13044,7 @@
         "esc"
       ],
       "public_url": "https://kodinitools.com/visualizer/app?lang=en",
-      "content": "Playback:\n- Space: play/pause.\n- M: set a beat marker at the current position. Shift+M: mute/unmute.\n- Left/right arrow: previous/next track (only when no object is selected).\nSelected object (image, text, shape, video):\n- Arrow keys: move (5 pixels, with Shift 20 pixels).\n- Ctrl+arrow keys: resize (5, or with Shift 20 pixels).\n- Delete or Backspace: delete. Ctrl+D: duplicate. Ctrl+C / Ctrl+V: copy and paste.\n- Esc: clear the selection.\nRecording:\n- P: prepare the recording. R: start or stop the prepared recording. It is better to finish with the “Stop” button: when ended with R, no download buttons appear, and the HQ export only runs when started with the button.\nOther:\n- G: grid on/off.\n- Ctrl+Z: undo. Ctrl+Shift+Z or Ctrl+Y: redo.\n- A single letter without a selection opens the text editor with that character.\nOn a Mac use Cmd instead of Ctrl. Shortcuts do not work inside input fields.",
+      "content": "Playback:\n- Space: play/pause.\n- M: set a beat marker at the current position. Shift+M: mute/unmute.\n- Left/right arrow: previous/next track (only when no object is selected).\nSelected object (image, text, shape, video):\n- Arrow keys: move (5 pixels, with Shift 20 pixels).\n- Ctrl+arrow keys: resize (5, or with Shift 20 pixels).\n- Delete or Backspace: delete. Ctrl+D: duplicate. Ctrl+C / Ctrl+V: copy and paste.\n- Esc: clear the selection.\nRecording:\n- P: prepare the recording. R: start or stop the prepared recording. With the “Recording & export” window open, P and R work exactly like the buttons. With the window closed, no download buttons appear after R, and the HQ export does not run.\nOther:\n- G: grid on/off.\n- Ctrl+Z: undo. Ctrl+Shift+Z or Ctrl+Y: redo.\n- A single letter without a selection opens the text editor with that character.\nOn a Mac use Cmd instead of Ctrl. Shortcuts do not work inside input fields.",
       "facts": [],
       "provenance": [
         {
@@ -13052,13 +13069,14 @@
           "repo": "Visualizer",
           "commit": "794ed32",
           "path": "src/lib/i18n/en.ts"
+        },
+        {
+          "repo": "Visualizer",
+          "commit": "f167264",
+          "path": "src/lib/keyboardShortcuts.ts",
+          "lines": "277-300"
         }
-      ],
-      "approved": {
-        "hash": "837b4c286e3c4b4abb71bb5279d9956fd92162641d1c101d46d933fdda6dc81b",
-        "date": "2026-12-12",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "visualizer.technik.uebernahme.de",

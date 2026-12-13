@@ -2431,6 +2431,12 @@
     { "q": "Wie übernehme ich einen Screenshot in die Galerie?", "lang": "de", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.screenshot" },
     { "q": "How do I add a screenshot to the gallery?", "lang": "en", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.screenshot" },
     { "q": "Gibt es einen Vintage-Effekt für Bilder?", "lang": "de", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.bild-audio-effekte" },
-    { "q": "Is there a vintage film effect for images?", "lang": "en", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.bild-audio-effekte" }
+    { "q": "Is there a vintage film effect for images?", "lang": "en", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.bild-audio-effekte" },
+    { "q": "Meine Aufnahme hat die Endung .mp4 statt .webm, ist das richtig?", "lang": "de", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.aufnahme-export" },
+    { "q": "Why does my recording offer MP4 Download instead of WebM Download?", "lang": "en", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.aufnahme-export" },
+    { "q": "Startet die Taste R auch den HQ-Export?", "lang": "de", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.hq-frame-export" },
+    { "q": "Does the R key work like the Stop button?", "lang": "en", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.tastenkuerzel" },
+    { "q": "Wo stelle ich die Hintergrund-Deckkraft des Lauftexts ein?", "lang": "de", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.lauftext" },
+    { "q": "Where do I set the MP4 quality without auto-convert?", "lang": "en", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.mp4-konvertierung" }
   ]
 }
