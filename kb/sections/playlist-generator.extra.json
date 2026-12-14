@@ -6,7 +6,7 @@
       "tool_id": "playlist-generator",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Audiodateien zum Wiedergabelisten-Generator hinzufügen: Dateien, Ordner, Drag & Drop, Einfügen",
       "keywords": [
         "dateien hinzufügen",
@@ -119,14 +119,19 @@
           "path": "src/utils/sharedSources.ts",
           "lines": "5"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "e8de63c7debb306463a56c4376386992613a12e6ee3d3447c597c527b8914011",
+        "date": "2026-12-14",
+        "by": "kodini"
+      }
     },
     {
       "id": "playlist-generator.bedienung.dateien-hinzufuegen.en",
       "tool_id": "playlist-generator",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Add audio files to the Audio Playlist Generator: files, folders, drag and drop, paste",
       "keywords": [
         "add files",
@@ -239,7 +244,12 @@
           "path": "src/utils/sharedSources.ts",
           "lines": "5"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "b0b5b8ffb1106fabae4cd033dda6b88db32527367de766107f5a06b2b32c38e8",
+        "date": "2026-12-14",
+        "by": "kodini"
+      }
     },
     {
       "id": "playlist-generator.fehler.zip-archive.de",
