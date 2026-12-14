@@ -2437,6 +2437,10 @@
     { "q": "Startet die Taste R auch den HQ-Export?", "lang": "de", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.hq-frame-export" },
     { "q": "Does the R key work like the Stop button?", "lang": "en", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.tastenkuerzel" },
     { "q": "Wo stelle ich die Hintergrund-Deckkraft des Lauftexts ein?", "lang": "de", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.lauftext" },
-    { "q": "Where do I set the MP4 quality without auto-convert?", "lang": "en", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.mp4-konvertierung" }
+    { "q": "Where do I set the MP4 quality without auto-convert?", "lang": "en", "page": "visualizer", "expect": "answer", "tool": "visualizer", "hit": "visualizer.bedienung.mp4-konvertierung" },
+    { "q": "Kann man auch mpeg4 Dateien einfügen", "lang": "de", "page": "playlist-generator", "expect": "answer", "tool": "playlist-generator", "hit": "playlist-generator.bedienung.dateien-hinzufuegen" },
+    { "q": "Kann ich MP4-Dateien in die Playlist laden?", "lang": "de", "page": "playlist-generator", "expect": "answer", "tool": "playlist-generator", "hit": "playlist-generator.bedienung.dateien-hinzufuegen" },
+    { "q": "Can I add MP4 files to the playlist?", "lang": "en", "page": "playlist-generator", "expect": "answer", "tool": "playlist-generator", "hit": "playlist-generator.bedienung.dateien-hinzufuegen" },
+    { "q": "Does it support mpeg4 files?", "lang": "en", "page": "playlist-generator", "expect": "answer", "tool": "playlist-generator", "hit": "playlist-generator.bedienung.dateien-hinzufuegen" }
   ]
 }

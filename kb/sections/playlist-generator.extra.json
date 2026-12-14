@@ -6,7 +6,7 @@
       "tool_id": "playlist-generator",
       "lang": "de",
       "topic": "bedienung",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Audiodateien zum Wiedergabelisten-Generator hinzufügen: Dateien, Ordner, Drag & Drop, Einfügen",
       "keywords": [
         "dateien hinzufügen",
@@ -32,10 +32,21 @@
         "wma",
         "opus",
         "wird nicht übernommen",
-        "datei fehlt"
+        "datei fehlt",
+        "mp4",
+        "mpeg4",
+        "mpeg-4",
+        "mp4-datei",
+        "m4a-datei",
+        "video",
+        "videos",
+        "dateiformat",
+        "dateiformate",
+        "welche formate",
+        "unterstützte formate"
       ],
       "public_url": "https://kodinitools.com/playlist_generator/app",
-      "content": "Audiodateien fügen Sie oben im Bereich „Dateien“ hinzu. Übernommen werden nur MP3-, WAV- und FLAC-Dateien.\nSo geht es:\n- „Dateien hinzufügen“ öffnet die Dateiauswahl (Tastatur: Strg+O, auf dem Mac ⌘+O). Sie können dort auch ZIP-Archive und eine vorhandene Wiedergabeliste (M3U, M3U8, PLS, XSPF) mit auswählen.\n- „Ordner hinzufügen“ übernimmt alle Audiodateien eines Ordners samt Unterordnern.\n- Ziehen Sie Dateien oder ganze Ordner auf die Fläche „Dateien oder Ordner hierher ziehen“. Bei Ordnern erscheint kurz „Ordner wird durchsucht…“.\n- Haben Sie Dateien kopiert, fügen Sie sie mit Strg+V (⌘+V) ein.\nNeue Dateien kommen zur Liste dazu und werden nach der gewählten Reihenfolge einsortiert. Ist „Zufällig“ gewählt, landen sie an zufälligen Stellen, und die bisherige Reihenfolge bleibt. Eine Meldung nennt die Zahl, etwa „12 Dateien hinzugefügt“. Dateien mit einem Namen, der schon in der Liste steht, werden ausgelassen („3 Duplikate übersprungen“); Groß- und Kleinschreibung zählt dabei nicht.\nMöchten Sie neu anfangen, schalten Sie „Bestehende Liste ersetzen“ ein. Der Schalter erscheint, sobald die Liste Dateien enthält. Dann ersetzt der nächste Import die ganze Liste.\nHinweis: Andere Audioformate wie OGG, M4A, AAC, WMA oder OPUS lassen sich zwar auswählen, werden aber ohne Meldung nicht in die Liste übernommen. Wandeln Sie sie vorher mit dem Audio-Konverter um.",
+      "content": "Audiodateien fügen Sie oben im Bereich „Dateien“ hinzu. Übernommen werden nur MP3-, WAV- und FLAC-Dateien.\nSo geht es:\n- „Dateien hinzufügen“ öffnet die Dateiauswahl (Tastatur: Strg+O, auf dem Mac ⌘+O). Sie können dort auch ZIP-Archive und eine vorhandene Wiedergabeliste (M3U, M3U8, PLS, XSPF) mit auswählen.\n- „Ordner hinzufügen“ übernimmt alle Audiodateien eines Ordners samt Unterordnern.\n- Ziehen Sie Dateien oder ganze Ordner auf die Fläche „Dateien oder Ordner hierher ziehen“. Bei Ordnern erscheint kurz „Ordner wird durchsucht…“.\n- Haben Sie Dateien kopiert, fügen Sie sie mit Strg+V (⌘+V) ein.\nNeue Dateien kommen zur Liste dazu und werden nach der gewählten Reihenfolge einsortiert. Ist „Zufällig“ gewählt, landen sie an zufälligen Stellen, und die bisherige Reihenfolge bleibt. Eine Meldung nennt die Zahl, etwa „12 Dateien hinzugefügt“. Dateien mit einem Namen, der schon in der Liste steht, werden ausgelassen („3 Duplikate übersprungen“); Groß- und Kleinschreibung zählt dabei nicht.\nMöchten Sie neu anfangen, schalten Sie „Bestehende Liste ersetzen“ ein. Der Schalter erscheint, sobald die Liste Dateien enthält. Dann ersetzt der nächste Import die ganze Liste.\nHinweis: Andere Audioformate wie OGG, M4A, AAC, WMA oder OPUS lassen sich zwar auswählen, werden aber ohne Meldung nicht in die Liste übernommen. Wandeln Sie sie vorher mit dem Audio-Konverter um.\nAuch MPEG-4-Dateien werden nicht übernommen: M4A wandeln Sie mit dem Audio-Konverter in MP3 um. MP4-Videos stehen in der Dateiauswahl gar nicht zur Wahl und werden beim Hineinziehen ignoriert; den Ton daraus erhalten Sie, indem Sie das Video im Videokonverter in WebM umwandeln und dieses dann im Audio-Konverter in MP3.",
       "facts": [],
       "provenance": [
         {
@@ -77,20 +88,33 @@
           "repo": "Playlist-Generator",
           "commit": "ef596cb7d2",
           "path": "src/i18n/en.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "f1236aa",
+          "path": "src/stores/playlist.ts",
+          "lines": "254, 269-272"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "f1236aa",
+          "path": "src/utils/dropFiles.ts",
+          "lines": "6-8"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "f1236aa",
+          "path": "src/components/PlaylistConfig.vue",
+          "lines": "48"
         }
-      ],
-      "approved": {
-        "hash": "570cddfe1cb37c32f24892a5f0b080f1255d91a732ff8fa43f97a06b07670a63",
-        "date": "2026-12-11",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "playlist-generator.bedienung.dateien-hinzufuegen.en",
       "tool_id": "playlist-generator",
       "lang": "en",
       "topic": "bedienung",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Add audio files to the Audio Playlist Generator: files, folders, drag and drop, paste",
       "keywords": [
         "add files",
@@ -116,10 +140,21 @@
         "wma",
         "opus",
         "not added",
-        "file missing"
+        "file missing",
+        "mp4",
+        "mpeg4",
+        "mpeg-4",
+        "mp4 file",
+        "m4a file",
+        "video",
+        "videos",
+        "file format",
+        "file formats",
+        "which formats",
+        "supported formats"
       ],
       "public_url": "https://kodinitools.com/playlist_generator/app?lang=en",
-      "content": "You add audio files at the top of the “Files” panel. Only MP3, WAV and FLAC files are added.\nHow to do it:\n- “Add Files” opens the file picker (keyboard: Ctrl+O, on a Mac ⌘+O). There you can also select ZIP archives and an existing playlist (M3U, M3U8, PLS, XSPF).\n- “Add Folder” adds all audio files in a folder, including subfolders.\n- Drag files or whole folders onto the area “Drop files or folders here”. For folders, “Scanning folder…” appears briefly.\n- If you have copied files, paste them with Ctrl+V (⌘+V).\nNew files are added to the list and placed according to the chosen order. If “Random” is selected, they land at random positions and the existing order stays. A message shows the number, for example “12 files added”. Files whose name is already in the list are left out (“3 duplicates skipped”); upper and lower case do not matter.\nTo start over, switch on “Replace existing list”. The switch appears as soon as the list contains files. The next import then replaces the whole list.\nNote: other audio formats such as OGG, M4A, AAC, WMA or OPUS can be selected but are not added to the list, without a message. Convert them first with the Audio Converter.",
+      "content": "You add audio files at the top of the “Files” panel. Only MP3, WAV and FLAC files are added.\nHow to do it:\n- “Add Files” opens the file picker (keyboard: Ctrl+O, on a Mac ⌘+O). There you can also select ZIP archives and an existing playlist (M3U, M3U8, PLS, XSPF).\n- “Add Folder” adds all audio files in a folder, including subfolders.\n- Drag files or whole folders onto the area “Drop files or folders here”. For folders, “Scanning folder…” appears briefly.\n- If you have copied files, paste them with Ctrl+V (⌘+V).\nNew files are added to the list and placed according to the chosen order. If “Random” is selected, they land at random positions and the existing order stays. A message shows the number, for example “12 files added”. Files whose name is already in the list are left out (“3 duplicates skipped”); upper and lower case do not matter.\nTo start over, switch on “Replace existing list”. The switch appears as soon as the list contains files. The next import then replaces the whole list.\nNote: other audio formats such as OGG, M4A, AAC, WMA or OPUS can be selected but are not added to the list, without a message. Convert them first with the Audio Converter.\nMPEG-4 files are not added either: convert M4A to MP3 with the Audio Converter. MP4 videos cannot be selected in the file picker and are ignored when dropped; to get their sound, convert the video to WebM in the Video Converter and then to MP3 in the Audio Converter.",
       "facts": [],
       "provenance": [
         {
@@ -161,13 +196,26 @@
           "repo": "Playlist-Generator",
           "commit": "ef596cb7d2",
           "path": "src/i18n/en.ts"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "f1236aa",
+          "path": "src/stores/playlist.ts",
+          "lines": "254, 269-272"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "f1236aa",
+          "path": "src/utils/dropFiles.ts",
+          "lines": "6-8"
+        },
+        {
+          "repo": "Playlist-Generator",
+          "commit": "f1236aa",
+          "path": "src/components/PlaylistConfig.vue",
+          "lines": "48"
         }
-      ],
-      "approved": {
-        "hash": "58082b53e09a992ff6b1d01e7aa27546ca375ace2da170ce1b7f59d85b906cb1",
-        "date": "2026-12-11",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "playlist-generator.fehler.zip-archive.de",
