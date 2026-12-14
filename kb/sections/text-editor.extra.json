@@ -498,7 +498,7 @@
       "tool_id": "text-editor",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Im Texteditor drucken: Papierformat und Ränder",
       "keywords": [
         "drucken",
@@ -573,14 +573,19 @@
           "path": "src/style.css",
           "lines": "270-300"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "01d71aaad9ee3dc5623cec996c7e037bad57bb6698c3c10e9aca5b5685871514",
+        "date": "2026-12-14",
+        "by": "kodini"
+      }
     },
     {
       "id": "text-editor.bedienung.drucken.en",
       "tool_id": "text-editor",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Print from the Text Editor: paper size and margins",
       "keywords": [
         "print",
@@ -652,7 +657,12 @@
           "path": "src/style.css",
           "lines": "270-300"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "23271c939a0888b45df7c3ec474899a740830620c810d10704a07f00513dd33b",
+        "date": "2026-12-14",
+        "by": "kodini"
+      }
     },
     {
       "id": "text-editor.bedienung.vorschau.de",
