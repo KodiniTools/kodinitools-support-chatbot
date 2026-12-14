@@ -511,10 +511,23 @@
         "rand",
         "ränder",
         "als pdf speichern",
-        "druckvorschau"
+        "druckvorschau",
+        "kopfzeile",
+        "fußzeile",
+        "kopf- und fußzeilen",
+        "fußnote",
+        "fußnoten",
+        "seitentitel",
+        "webadresse",
+        "url im ausdruck",
+        "datum im ausdruck",
+        "seitenzahl",
+        "kodinitools im ausdruck",
+        "zeile entfernen",
+        "löschen"
       ],
       "public_url": "https://kodinitools.com/texteditor/app",
-      "content": "Klicken Sie „Drucken“ in der Werkzeugleiste oder drücken Sie Strg+P (Mac: ⌘+P). Es öffnet sich der Druckdialog des Browsers, gedruckt wird nur das Dokument ohne Leisten.\nDas Papierformat und die Ausrichtung kommen aus der Format-Leiste unter „Seite“ (A3, A4, A5, Letter, Legal, Hoch- oder Querformat), der Rand beträgt 18 mm. Bei „Bildschirm“ wird A4 Hochformat verwendet. Die Statusleiste unten rechts zeigt jederzeit, in welchem Format gedruckt wird.\nTipp: Im Druckdialog können Sie als Ziel „Als PDF speichern“ wählen. Diese PDF enthält echten, markierbaren Text.",
+      "content": "Klicken Sie „Drucken“ in der Werkzeugleiste oder drücken Sie Strg+P (Mac: ⌘+P). Es öffnet sich der Druckdialog des Browsers, gedruckt wird nur das Dokument ohne Leisten.\nDas Papierformat und die Ausrichtung kommen aus der Format-Leiste unter „Seite“ (A3, A4, A5, Letter, Legal, Hoch- oder Querformat), der Rand beträgt 18 mm. Bei „Bildschirm“ wird A4 Hochformat verwendet. Die Statusleiste unten rechts zeigt jederzeit, in welchem Format gedruckt wird.\nTipp: Im Druckdialog können Sie als Ziel „Als PDF speichern“ wählen. Diese PDF enthält echten, markierbaren Text.\nDer Ausdruck enthält nur Ihr Dokument, ohne Zeilen mit Seitentitel, Webadresse, Datum oder Seitenzahl. Erscheinen solche Zeilen in Ihrem Browser trotzdem oben oder unten (etwa „kodinitools.com/…“), fügt sie der Browser hinzu; schalten Sie im Druckdialog die Option „Kopf- und Fußzeilen“ aus. Die PDF aus „Speichern ▾“ → „Als PDF“ enthält solche Zeilen nie.",
       "facts": [],
       "provenance": [
         {
@@ -541,11 +554,29 @@
           "repo": "Text-Editor",
           "commit": "2f35722ea3",
           "path": "src/i18n/messages.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "fcbaa7d",
+          "path": "src/utils/exportPdf.ts",
+          "lines": "1-260"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "487ad4a",
+          "path": "src/utils/printLayout.ts",
+          "lines": "1-30"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "487ad4a",
+          "path": "src/style.css",
+          "lines": "270-300"
         }
       ],
       "approved": {
-        "hash": "3627f5646e4fdbeffb0fc0f25efe0508512f0a57ccc0adc76d3ada95aa668e3c",
-        "date": "2026-11-29",
+        "hash": "01d71aaad9ee3dc5623cec996c7e037bad57bb6698c3c10e9aca5b5685871514",
+        "date": "2026-12-14",
         "by": "kodini"
       }
     },
@@ -566,10 +597,21 @@
         "margin",
         "margins",
         "save as pdf",
-        "print preview"
+        "print preview",
+        "header",
+        "footer",
+        "headers and footers",
+        "footnote",
+        "footnotes",
+        "web address",
+        "url in printout",
+        "date in printout",
+        "kodinitools in printout",
+        "remove line",
+        "delete"
       ],
       "public_url": "https://kodinitools.com/texteditor/app?lang=en",
-      "content": "Click “Print” in the toolbar or press Ctrl+P (Mac: ⌘+P). The browser’s print dialog opens; only the document is printed, without the bars.\nPaper size and orientation come from “Page” in the format bar (A3, A4, A5, Letter, Legal, portrait or landscape); the margin is 18 mm. With “Screen”, A4 portrait is used. The status bar at the bottom right always shows which size will be printed.\nTip: in the print dialog you can choose “Save as PDF” as the destination. That PDF contains real, selectable text.",
+      "content": "Click “Print” in the toolbar or press Ctrl+P (Mac: ⌘+P). The browser’s print dialog opens; only the document is printed, without the bars.\nPaper size and orientation come from “Page” in the format bar (A3, A4, A5, Letter, Legal, portrait or landscape); the margin is 18 mm. With “Screen”, A4 portrait is used. The status bar at the bottom right always shows which size will be printed.\nTip: in the print dialog you can choose “Save as PDF” as the destination. That PDF contains real, selectable text.\nThe printout contains only your document, without lines showing the page title, web address, date or page number. If your browser still adds such lines at the top or bottom (for example “kodinitools.com/…”), switch off the “Headers and footers” option in the print dialog. The PDF from “Save ▾” → “As PDF” never has such lines.",
       "facts": [],
       "provenance": [
         {
@@ -596,11 +638,29 @@
           "repo": "Text-Editor",
           "commit": "2f35722ea3",
           "path": "src/i18n/messages.ts"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "fcbaa7d",
+          "path": "src/utils/exportPdf.ts",
+          "lines": "1-260"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "487ad4a",
+          "path": "src/utils/printLayout.ts",
+          "lines": "1-30"
+        },
+        {
+          "repo": "Text-Editor",
+          "commit": "487ad4a",
+          "path": "src/style.css",
+          "lines": "270-300"
         }
       ],
       "approved": {
-        "hash": "46ef1136cd58c809059ec8dd2edad2d22e93c097e5f214ea6798464b8286ec6e",
-        "date": "2026-11-29",
+        "hash": "23271c939a0888b45df7c3ec474899a740830620c810d10704a07f00513dd33b",
+        "date": "2026-12-14",
         "by": "kodini"
       }
     },
