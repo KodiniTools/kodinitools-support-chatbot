@@ -2441,6 +2441,8 @@
     { "q": "Kann man auch mpeg4 Dateien einfügen", "lang": "de", "page": "playlist-generator", "expect": "answer", "tool": "playlist-generator", "hit": "playlist-generator.bedienung.dateien-hinzufuegen" },
     { "q": "Kann ich MP4-Dateien in die Playlist laden?", "lang": "de", "page": "playlist-generator", "expect": "answer", "tool": "playlist-generator", "hit": "playlist-generator.bedienung.dateien-hinzufuegen" },
     { "q": "Can I add MP4 files to the playlist?", "lang": "en", "page": "playlist-generator", "expect": "answer", "tool": "playlist-generator", "hit": "playlist-generator.bedienung.dateien-hinzufuegen" },
-    { "q": "Does it support mpeg4 files?", "lang": "en", "page": "playlist-generator", "expect": "answer", "tool": "playlist-generator", "hit": "playlist-generator.bedienung.dateien-hinzufuegen" }
+    { "q": "Does it support mpeg4 files?", "lang": "en", "page": "playlist-generator", "expect": "answer", "tool": "playlist-generator", "hit": "playlist-generator.bedienung.dateien-hinzufuegen" },
+    { "q": "Wie mache ich aus MP4-Videos eine Audio-Playlist?", "lang": "de", "page": "playlist-generator", "expect": "answer", "tool": "playlist-generator", "hit": "playlist-generator.bedienung.dateien-hinzufuegen" },
+    { "q": "How do I make an audio playlist from MP4 videos?", "lang": "en", "page": "playlist-generator", "expect": "answer", "tool": "playlist-generator", "hit": "playlist-generator.bedienung.dateien-hinzufuegen" }
   ]
 }
