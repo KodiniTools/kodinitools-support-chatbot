@@ -3792,7 +3792,7 @@
       "tool_id": "collage-maker",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Fertige Formate für Instagram, Facebook, LinkedIn, X, Pinterest, YouTube und Druck in der Fotocollage",
       "keywords": [
         "instagram",
@@ -3855,14 +3855,19 @@
           "commit": "f49b669",
           "path": "src/lib/templatePlaceholders.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "5c543c4bdf65c77afad1457a18cc3ee7d103810b4074dfc652750c2b1a7c9b2a",
+        "date": "2026-12-19",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.leinwand-formate.en",
       "tool_id": "collage-maker",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Ready-made sizes for Instagram, Facebook, LinkedIn, X, Pinterest, YouTube and print in the Photo Collage",
       "keywords": [
         "instagram",
@@ -3923,14 +3928,19 @@
           "commit": "f49b669",
           "path": "src/lib/templatePlaceholders.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "7b2c97f6910524fe5a6bab08ce0a3da28b1765e76919ddb783c4a2756a610d92",
+        "date": "2026-12-19",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.gutschein-karte.de",
       "tool_id": "collage-maker",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Einen Gutschein, eine Karte oder Einladung mit Foto in der Fotocollage gestalten",
       "keywords": [
         "gutschein",
@@ -4009,14 +4019,19 @@
           "commit": "f49b669",
           "path": "src/composables/useKeyboardShortcuts.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "65fcb847d1984d5e07627dc9744994ca71a9d292486acd62d38297f51780916f",
+        "date": "2026-12-19",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.gutschein-karte.en",
       "tool_id": "collage-maker",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Design a voucher, card or invitation with a photo in the Photo Collage",
       "keywords": [
         "voucher",
@@ -4096,7 +4111,12 @@
           "commit": "f49b669",
           "path": "src/composables/useKeyboardShortcuts.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "a705b572a686981725e2d168aa4f3dc4f0559f5aab2bf20a2e225ecac8878ed4",
+        "date": "2026-12-19",
+        "by": "kodini"
+      }
     },
     {
       "id": "collage-maker.bedienung.hintergrund.de",
