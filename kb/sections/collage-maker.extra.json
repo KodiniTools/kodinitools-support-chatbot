@@ -3792,8 +3792,8 @@
       "tool_id": "collage-maker",
       "lang": "de",
       "topic": "bedienung",
-      "status": "freigegeben",
-      "title": "Fertige Formate für Instagram, Facebook und YouTube in der Fotocollage",
+      "status": "entwurf",
+      "title": "Fertige Formate für Instagram, Facebook, LinkedIn, X, Pinterest, YouTube und Druck in der Fotocollage",
       "keywords": [
         "instagram",
         "instagram post",
@@ -3810,47 +3810,55 @@
         "format vorlage",
         "größe für",
         "formatvorlagen",
-        "formatvorlage"
+        "formatvorlage",
+        "linkedin",
+        "linkedin banner",
+        "x beitrag",
+        "twitter",
+        "x header",
+        "pinterest",
+        "pin",
+        "kanalbanner",
+        "youtube banner",
+        "4:5",
+        "3:4",
+        "gutschein",
+        "einladung",
+        "druckformat"
       ],
       "public_url": "https://kodinitools.com/collagemaker/editor",
-      "content": "Die fertigen Formate stecken in der „Vorlagenbibliothek“ (oben) unter „Vorgefertigt“: Leere Leinwand Querformat 1200 × 800, Hochformat 800 × 1200 und Quadrat 1000 × 1000, Instagram Post 1080 × 1080, Instagram Story 1080 × 1920, Facebook Titelbild 820 × 312, YouTube Thumbnail 1280 × 720 sowie 2x2 und 3x3 Raster (je 1200 × 1200).\nKlicken Sie auf „Vorlage verwenden“. Ihre Bilder und Texte bleiben erhalten; die Vorlage setzt Größe, weißen Hintergrund und das Layout (Freestyle bzw. Raster). Bei Freestyle bleiben die Bilder an ihrer Pixelposition und können bei einer kleineren Leinwand außerhalb liegen; wählen Sie dann ein Layout oder verschieben Sie sie. Andere Maße stellen Sie unter „Leinwand“ > „Canvas-Größe“ ein.",
+      "content": "Die fertigen Formate stecken in der „Vorlagenbibliothek“ (oben) unter „Vorgefertigt“:\n- Leere Leinwand: Querformat 1200 × 800, Hochformat 800 × 1200, Quadrat 1000 × 1000.\n- Social Media: Instagram Post 1080 × 1080, Instagram Hochformat 4:5 1080 × 1350 und 3:4 1080 × 1440, Instagram Story 1080 × 1920, Facebook Titelbild 820 × 312, Facebook Beitrag 1200 × 630, LinkedIn Profilbanner 1584 × 396, X Beitrag 1600 × 900, X Header 1500 × 500, Pinterest Pin 1000 × 1500, YouTube Thumbnail 1280 × 720, YouTube Kanalbanner 2560 × 1440.\n- Raster: 2x2 und 3x3 (je 1200 × 1200).\n- Druck (300 dpi): Gutschein DIN lang 2480 × 1169, Einladung A6 1240 × 1748.\nKlicken Sie auf „Vorlage verwenden“. Ihre Bilder und Texte bleiben erhalten; die Vorlage setzt Größe, weißen Hintergrund und das Layout (Freestyle bzw. Raster). Bei Freestyle bleiben die Bilder an ihrer Pixelposition und können bei einer kleineren Leinwand außerhalb liegen; wählen Sie dann ein Layout oder verschieben Sie sie. Andere Maße stellen Sie unter „Leinwand“ > „Canvas-Größe“ ein.",
       "facts": [],
       "provenance": [
         {
           "repo": "Collage-Maker",
-          "commit": "c7fd967e6c",
+          "commit": "fa56202",
           "path": "public/templates/default-templates.json"
         },
         {
           "repo": "Collage-Maker",
-          "commit": "c7fd967e6c",
-          "path": "src/stores/collage/useTemplateIO.ts",
-          "lines": "99-172"
+          "commit": "fa56202",
+          "path": "src/stores/collage/useTemplateIO.ts"
         },
         {
           "repo": "Collage-Maker",
-          "commit": "c7fd967e6c",
+          "commit": "fa56202",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Collage-Maker",
-          "commit": "c7fd967e6c",
+          "commit": "fa56202",
           "path": "src/i18n/en.ts"
         }
-      ],
-      "approved": {
-        "hash": "a880432a7ba4f5807f67a8206bc1b513e6db54bb239ebc2316f1abdf8e47eaaf",
-        "date": "2026-11-29",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "collage-maker.bedienung.leinwand-formate.en",
       "tool_id": "collage-maker",
       "lang": "en",
       "topic": "bedienung",
-      "status": "freigegeben",
-      "title": "Ready-made sizes for Instagram, Facebook and YouTube in the Photo Collage",
+      "status": "entwurf",
+      "title": "Ready-made sizes for Instagram, Facebook, LinkedIn, X, Pinterest, YouTube and print in the Photo Collage",
       "keywords": [
         "instagram",
         "instagram post",
@@ -3865,39 +3873,47 @@
         "landscape",
         "1080",
         "size template",
-        "size for"
+        "size for",
+        "linkedin",
+        "linkedin banner",
+        "x post",
+        "twitter",
+        "x header",
+        "pinterest",
+        "pin",
+        "channel banner",
+        "youtube banner",
+        "4:5",
+        "3:4",
+        "voucher",
+        "invitation",
+        "print size"
       ],
       "public_url": "https://kodinitools.com/collagemaker/editor?lang=en",
-      "content": "The ready-made sizes are in the “Template Library” (top) under “Predefined”: Blank Canvas Landscape 1200 × 800, Portrait 800 × 1200 and Square 1000 × 1000, Instagram Post 1080 × 1080, Instagram Story 1080 × 1920, Facebook Cover 820 × 312, YouTube Thumbnail 1280 × 720 and 2x2 and 3x3 Grid (each 1200 × 1200).\nClick “Use Template”. Your images and texts are kept; the template sets the size, a white background and the layout (Freestyle or grid). With Freestyle the images stay at their pixel position and may lie outside a smaller canvas; then choose a layout or move them. Other sizes are set under “Canvas” > “Canvas Size”.",
+      "content": "The ready-made sizes are in the “Template Library” (top) under “Predefined”:\n- Blank canvas: Landscape 1200 × 800, Portrait 800 × 1200, Square 1000 × 1000.\n- Social media: Instagram Post 1080 × 1080, Instagram Portrait 4:5 1080 × 1350 and 3:4 1080 × 1440, Instagram Story 1080 × 1920, Facebook Cover 820 × 312, Facebook Post 1200 × 630, LinkedIn Profile Banner 1584 × 396, X Post 1600 × 900, X Header 1500 × 500, Pinterest Pin 1000 × 1500, YouTube Thumbnail 1280 × 720, YouTube Channel Banner 2560 × 1440.\n- Grids: 2x2 and 3x3 (each 1200 × 1200).\n- Print (300 dpi): Voucher DL 2480 × 1169, Invitation A6 1240 × 1748.\nClick “Use Template”. Your images and texts are kept; the template sets the size, a white background and the layout (Freestyle or grid). With Freestyle the images stay at their pixel position and may lie outside a smaller canvas; then choose a layout or move them. Other sizes are set under “Canvas” > “Canvas Size”.",
       "facts": [],
       "provenance": [
         {
           "repo": "Collage-Maker",
-          "commit": "c7fd967e6c",
+          "commit": "fa56202",
           "path": "public/templates/default-templates.json"
         },
         {
           "repo": "Collage-Maker",
-          "commit": "c7fd967e6c",
-          "path": "src/stores/collage/useTemplateIO.ts",
-          "lines": "99-172"
+          "commit": "fa56202",
+          "path": "src/stores/collage/useTemplateIO.ts"
         },
         {
           "repo": "Collage-Maker",
-          "commit": "c7fd967e6c",
+          "commit": "fa56202",
           "path": "src/i18n/de.ts"
         },
         {
           "repo": "Collage-Maker",
-          "commit": "c7fd967e6c",
+          "commit": "fa56202",
           "path": "src/i18n/en.ts"
         }
-      ],
-      "approved": {
-        "hash": "7fa6f8aa5c5131d974cd203049d336f8390ae1a9d522c0f111d62c138d21b8dc",
-        "date": "2026-11-29",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "collage-maker.bedienung.gutschein-karte.de",
@@ -3923,51 +3939,56 @@
         "selbst gestalten"
       ],
       "public_url": "https://kodinitools.com/collagemaker/editor",
-      "content": "Ja, das geht. Ein eigenes Gutschein-Motiv bringt das Tool nicht mit, Sie gestalten den Gutschein selbst aus Foto, Text und Format und speichern ihn als Bild oder PDF. Genauso entstehen Grußkarten oder Einladungen.\n1. Format: Rechts „Leinwand“ > „Canvas-Größe“ Breite und Höhe in Pixel einstellen (10 bis 8000). Zum Drucken bei 300 dpi z. B. 1748 × 1240 für A6 quer oder 2480 × 1169 für DIN lang. Formate wie Querformat 1200 × 800 stehen in der „Vorlagenbibliothek“.\n2. Foto: Links „Bilder hochladen“. Für den Druck vorher „Originalauflösung beibehalten“ einschalten. Unter „Layout“ „Freestyle“ wählen, dann lässt sich das Foto frei verschieben und skalieren. Soll das Foto die ganze Fläche füllen, wählen Sie es in der Galerie „Bilder“ aus und klicken auf „Als Hintergrund setzen“.\n3. Text: Reiter „Text“ > „Text hinzufügen“ (Taste T) und im Feld „Textinhalt“ z. B. „Gutschein für …“, Betrag oder Namen eintragen. Schriftart, Größe und Farbe stellen Sie darunter ein; „Textumrandung“ oder „Textschatten“ macht Text auf dem Foto lesbar. Für jede Zeile mit eigener Gestaltung einen weiteren Text hinzufügen.\n4. Optional: „Leinwand“ > „Rahmen“ und „Ecken abrunden“ für die ganze Karte.\n5. Speichern: Reiter „Export“ > „Herunterladen“ als PNG, JPEG, WebP oder PDF, oder „Drucken“.\nMit „Als Vorlage speichern“ können Sie den Entwurf für weitere Gutscheine wiederverwenden. Alles läuft in Ihrem Browser.",
+      "content": "Ja, das geht. Sie gestalten den Gutschein selbst aus Foto, Text und Format und speichern ihn als Bild oder PDF. Genauso entstehen Grußkarten oder Einladungen.\n1. Format: Oben „Vorlagenbibliothek“ > „Vorgefertigt“ > „Gutschein (DIN lang)“ (2480 × 1169) oder „Einladung (A6)“ (1240 × 1748) wählen und „Vorlage verwenden“ klicken; beide passen für den Druck bei 300 dpi und setzen das Layout „Freestyle“. Andere Maße stellen Sie rechts unter „Leinwand“ > „Canvas-Größe“ ein (10 bis 8000 Pixel).\n2. Foto: Links „Bilder hochladen“. Für den Druck vorher „Originalauflösung beibehalten“ einschalten. Das Foto lässt sich frei verschieben und skalieren. Soll das Foto die ganze Fläche füllen, wählen Sie es in der Galerie „Bilder“ aus und klicken auf „Als Hintergrund setzen“.\n3. Text: Reiter „Text“ > „Text hinzufügen“ (Taste T) und im Feld „Textinhalt“ z. B. „Gutschein für …“, Betrag oder Namen eintragen. Schriftart, Größe und Farbe stellen Sie darunter ein; „Textumrandung“ oder „Textschatten“ macht Text auf dem Foto lesbar. Für jede Zeile mit eigener Gestaltung einen weiteren Text hinzufügen.\n4. Optional: „Leinwand“ > „Rahmen“ und „Ecken abrunden“ für die ganze Karte.\n5. Speichern: Reiter „Export“ > „Herunterladen“ als PNG, JPEG, WebP oder PDF, oder „Drucken“.\nMit „Als Vorlage speichern“ können Sie den Entwurf für weitere Gutscheine wiederverwenden. Alles läuft in Ihrem Browser.",
       "facts": [],
       "provenance": [
         {
           "repo": "Collage-Maker",
-          "commit": "cfd4ebe0cd",
+          "commit": "fa56202",
           "path": "public/templates/default-templates.json"
         },
         {
           "repo": "Collage-Maker",
-          "commit": "cfd4ebe0cd",
+          "commit": "fa56202",
           "path": "src/components/canvas-settings/CanvasSizeControls.vue"
         },
         {
           "repo": "Collage-Maker",
-          "commit": "cfd4ebe0cd",
+          "commit": "fa56202",
           "path": "src/components/ImageUploader.vue"
         },
         {
           "repo": "Collage-Maker",
-          "commit": "cfd4ebe0cd",
+          "commit": "fa56202",
           "path": "src/stores/collage/useTexts.ts",
           "lines": "26-58"
         },
         {
           "repo": "Collage-Maker",
-          "commit": "cfd4ebe0cd",
+          "commit": "fa56202",
           "path": "src/lib/export-engine/exportToPdf.ts"
         },
         {
           "repo": "Collage-Maker",
-          "commit": "cfd4ebe0cd",
+          "commit": "fa56202",
           "path": "src/lib/export-engine/printCanvas.ts"
         },
         {
           "repo": "Collage-Maker",
-          "commit": "cfd4ebe0cd",
+          "commit": "fa56202",
           "path": "src/i18n/de.ts",
           "lines": "206-211, 323-335, 388-414, 440, 474-475, 595-639"
         },
         {
           "repo": "Collage-Maker",
-          "commit": "cfd4ebe0cd",
+          "commit": "fa56202",
           "path": "src/i18n/en.ts",
           "lines": "206-207, 319-331, 384-410, 436, 470-471, 590-634"
+        },
+        {
+          "repo": "Collage-Maker",
+          "commit": "fa56202",
+          "path": "src/tests/predefinedTemplates.spec.ts"
         }
       ]
     },
@@ -3996,51 +4017,56 @@
         "design my own"
       ],
       "public_url": "https://kodinitools.com/collagemaker/editor?lang=en",
-      "content": "Yes, you can. The tool has no built-in voucher design; you design the voucher yourself from a photo, text and a format and save it as an image or PDF. Greeting cards and invitations work the same way.\n1. Format: on the right, “Canvas” > “Canvas Size”, set width and height in pixels (10 to 8000). For printing at 300 dpi, e.g. 1748 × 1240 for A6 landscape or 2480 × 1169 for DL. Formats such as Landscape 1200 × 800 are in the “Template Library”.\n2. Photo: on the left, “Upload Images”. For printing, turn on “Keep original resolution” first. Under “Layout”, choose “Freestyle” so you can move and scale the photo freely. To fill the whole card with the photo, select it in the “Images” gallery and click “Set as background”.\n3. Text: “Text” tab > “Add Text” (key T) and type e.g. “Voucher for …”, an amount or a name in “Text Content”. Font, size and colour are set below; “Text Stroke” or “Text Shadow” keeps text readable on the photo. Add another text for each line that needs its own style.\n4. Optional: “Canvas” > “Frame” and “Rounded corners” for the whole card.\n5. Save: “Export” tab > “Download” as PNG, JPEG, WebP or PDF, or “Print”.\nWith “Save as Template” you can reuse the design for more vouchers. Everything runs in your browser.",
+      "content": "Yes, you can. You design the voucher yourself from a photo, text and a format and save it as an image or PDF. Greeting cards and invitations work the same way.\n1. Format: at the top, “Template Library” > “Predefined” > “Voucher (DL)” (2480 × 1169) or “Invitation (A6)” (1240 × 1748), then “Use Template”; both suit printing at 300 dpi and set the “Freestyle” layout. Other sizes are set on the right under “Canvas” > “Canvas Size” (10 to 8000 pixels).\n2. Photo: on the left, “Upload Images”. For printing, turn on “Keep original resolution” first. You can move and scale the photo freely. To fill the whole card with the photo, select it in the “Images” gallery and click “Set as background”.\n3. Text: “Text” tab > “Add Text” (key T) and type e.g. “Voucher for …”, an amount or a name in “Text Content”. Font, size and colour are set below; “Text Stroke” or “Text Shadow” keeps text readable on the photo. Add another text for each line that needs its own style.\n4. Optional: “Canvas” > “Frame” and “Rounded corners” for the whole card.\n5. Save: “Export” tab > “Download” as PNG, JPEG, WebP or PDF, or “Print”.\nWith “Save as Template” you can reuse the design for more vouchers. Everything runs in your browser.",
       "facts": [],
       "provenance": [
         {
           "repo": "Collage-Maker",
-          "commit": "cfd4ebe0cd",
+          "commit": "fa56202",
           "path": "public/templates/default-templates.json"
         },
         {
           "repo": "Collage-Maker",
-          "commit": "cfd4ebe0cd",
+          "commit": "fa56202",
           "path": "src/components/canvas-settings/CanvasSizeControls.vue"
         },
         {
           "repo": "Collage-Maker",
-          "commit": "cfd4ebe0cd",
+          "commit": "fa56202",
           "path": "src/components/ImageUploader.vue"
         },
         {
           "repo": "Collage-Maker",
-          "commit": "cfd4ebe0cd",
+          "commit": "fa56202",
           "path": "src/stores/collage/useTexts.ts",
           "lines": "26-58"
         },
         {
           "repo": "Collage-Maker",
-          "commit": "cfd4ebe0cd",
+          "commit": "fa56202",
           "path": "src/lib/export-engine/exportToPdf.ts"
         },
         {
           "repo": "Collage-Maker",
-          "commit": "cfd4ebe0cd",
+          "commit": "fa56202",
           "path": "src/lib/export-engine/printCanvas.ts"
         },
         {
           "repo": "Collage-Maker",
-          "commit": "cfd4ebe0cd",
+          "commit": "fa56202",
           "path": "src/i18n/de.ts",
           "lines": "206-211, 323-335, 388-414, 440, 474-475, 595-639"
         },
         {
           "repo": "Collage-Maker",
-          "commit": "cfd4ebe0cd",
+          "commit": "fa56202",
           "path": "src/i18n/en.ts",
           "lines": "206-207, 319-331, 384-410, 436, 470-471, 590-634"
+        },
+        {
+          "repo": "Collage-Maker",
+          "commit": "fa56202",
+          "path": "src/tests/predefinedTemplates.spec.ts"
         }
       ]
     },
