@@ -2447,6 +2447,14 @@
     { "q": "Wo kann ich die Fußnoten löschen, die automatisch mit eingefügt werden [ Kodinitools…]", "lang": "de", "page": "text-editor", "expect": "answer", "tool": "text-editor", "hit": "text-editor.bedienung.drucken" },
     { "q": "Beim Ausdruck steht oben kodinitools.com und das Datum, wie entferne ich das?", "lang": "de", "page": "text-editor", "expect": "answer", "tool": "text-editor", "hit": "text-editor.bedienung.drucken" },
     { "q": "How do I remove the kodinitools.com footer from my printout?", "lang": "en", "page": "text-editor", "expect": "answer", "tool": "text-editor", "hit": "text-editor.bedienung.drucken" },
-    { "q": "The printed page shows a header with the date and page title", "lang": "en", "page": "text-editor", "expect": "answer", "tool": "text-editor", "hit": "text-editor.bedienung.drucken" }
+    { "q": "The printed page shows a header with the date and page title", "lang": "en", "page": "text-editor", "expect": "answer", "tool": "text-editor", "hit": "text-editor.bedienung.drucken" },
+    { "q": "gutschein", "lang": "de", "page": "collage-maker", "expect": "answer", "tool": "collage-maker", "hit": "collage-maker.bedienung.gutschein-karte.de" },
+    { "q": "ich möchte mit einem Foto Gutschein erstellen", "lang": "de", "page": "collage-maker", "expect": "answer", "tool": "collage-maker", "hit": "collage-maker.bedienung.gutschein-karte.de" },
+    { "q": "Wie mache ich eine Einladungskarte mit Foto und Text?", "lang": "de", "page": "collage-maker", "expect": "answer", "tool": "collage-maker", "hit": "collage-maker.bedienung.gutschein-karte.de" },
+    { "q": "Kann ich einen Geschenkgutschein ausdrucken?", "lang": "de", "page": "collage-maker", "expect": "answer", "tool": "collage-maker", "hit": "collage-maker.bedienung.gutschein-karte.de" },
+    { "q": "voucher", "lang": "en", "page": "collage-maker", "expect": "answer", "tool": "collage-maker", "hit": "collage-maker.bedienung.gutschein-karte.en" },
+    { "q": "I want to create a gift voucher with a photo", "lang": "en", "page": "collage-maker", "expect": "answer", "tool": "collage-maker", "hit": "collage-maker.bedienung.gutschein-karte.en" },
+    { "q": "How do I make an invitation card with a photo and text?", "lang": "en", "page": "collage-maker", "expect": "answer", "tool": "collage-maker", "hit": "collage-maker.bedienung.gutschein-karte.en" },
+    { "q": "Can I print a gift card I designed?", "lang": "en", "page": "collage-maker", "expect": "answer", "tool": "collage-maker", "hit": "collage-maker.bedienung.gutschein-karte.en" }
   ]
 }
