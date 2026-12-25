@@ -6,7 +6,7 @@
       "tool_id": "audio-normalizer",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Lautstärke mehrerer Audiodateien angleichen",
       "keywords": [
         "normalisieren",
@@ -61,14 +61,19 @@
           "commit": "9c3a8c07f9",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "72ad03a1a1c332aa0ee14f3c97bf545b959b8f3aa0ad8cd70962401798c443e0",
+        "date": "2026-12-25",
+        "by": "kodini"
+      }
     },
     {
       "id": "audio-normalizer.bedienung.lautstaerke.en",
       "tool_id": "audio-normalizer",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Even out the loudness of several audio files",
       "keywords": [
         "normalize",
@@ -121,7 +126,12 @@
           "commit": "9c3a8c07f9",
           "path": "src/locales/en.json"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "0520076753dbe812b7006dbccaa60f894d4ed97f36dc598a4e7b42a18660466e",
+        "date": "2026-12-25",
+        "by": "kodini"
+      }
     },
     {
       "id": "audio-normalizer.technik.verarbeitung.de",
