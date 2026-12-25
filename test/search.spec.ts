@@ -55,6 +55,11 @@ describe('Textaufbereitung', () => {
     expect(stem('dateien', 'de')).toBe('datei');
     expect(stem('gross', 'de')).toBe('gross');
   });
+  it('ignoriert ausgeschriebene Zahlwörter (sie sagen nichts über das Thema)', () => {
+    expect(queryTerms('zwölf Dateien gleichzeitig', 'de')).toEqual([['datei'], ['gleichzeitig']]);
+    expect(queryTerms('twelve files at once', 'en').flat()).not.toContain('twelve');
+  });
+
   it('ergänzt Synonyme als gleichwertige Gruppe', () => {
     expect(queryTerms('Handy', 'de')).toEqual([['handy', 'smartphon', 'mobil', 'tablet']]);
   });

@@ -2464,6 +2464,9 @@
     { "q": "Is there an X header template?", "lang": "en", "page": "collage-maker", "expect": "answer", "tool": "collage-maker", "hit": "collage-maker.bedienung.leinwand-formate.en" },
     { "q": "Kann ich den Platzhaltertext im Gutschein ändern?", "lang": "de", "page": "collage-maker", "expect": "answer", "tool": "collage-maker", "hit": "collage-maker.bedienung.gutschein-karte.de" },
     { "q": "Can I change the placeholder text on the voucher?", "lang": "en", "page": "collage-maker", "expect": "answer", "tool": "collage-maker", "hit": "collage-maker.bedienung.gutschein-karte.en" },
-    { "q": "Welche Größe hat das Facebook Titelbild in der Collage?", "lang": "de", "page": "collage-maker", "expect": "answer", "tool": "collage-maker", "hit": "collage-maker.bedienung.leinwand-formate.de" }
+    { "q": "Welche Größe hat das Facebook Titelbild in der Collage?", "lang": "de", "page": "collage-maker", "expect": "answer", "tool": "collage-maker", "hit": "collage-maker.bedienung.leinwand-formate.de" },
+    { "q": "Wie kann ich es machen, dass zwölf Dateien gleichzeitig auf eine Lautstärke gebracht werden?", "lang": "de", "page": "audio-normalizer", "expect": "answer", "tool": "audio-normalizer", "hit": "audio-normalizer.bedienung.lautstaerke.de" },
+    { "q": "Wie bringe ich fünf Songs auf die gleiche Lautstärke?", "lang": "de", "page": "audio-normalizer", "expect": "answer", "tool": "audio-normalizer", "hit": "audio-normalizer.bedienung.lautstaerke.de" },
+    { "q": "How can I bring twelve files to the same volume at once?", "lang": "en", "page": "audio-normalizer", "expect": "answer", "tool": "audio-normalizer", "hit": "audio-normalizer.bedienung.lautstaerke.en" }
   ]
 }
