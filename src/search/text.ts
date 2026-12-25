@@ -26,7 +26,8 @@ const STOP: Record<Lang, ReadonlySet<string>> = {
       'unter vom von vor war was welche welcher welches wenn wer werden wie wieso wird wo wofür womit zu zum zur warum ' +
       'bitte hallo danke dort dies diese dieser dieses jetzt mal sollte soll möchte will würde geht gehen gut viel viele ' +
       'darf dürfen müssen kein keine meinem ihrem ihr eigentlich gerne genau einfach ' +
-      'bekomme bekommen bedeutet bedeuten heißt funktioniert klappt mache machen tun tue'
+      'bekomme bekommen bedeutet bedeuten heißt funktioniert klappt mache machen tun tue ' +
+      'zwei drei vier fünf sechs sieben acht neun zehn elf zwölf zwanzig dreißig fünfzig hundert tausend dutzend'
     ).split(' '),
   ),
   en: new Set(
@@ -34,7 +35,8 @@ const STOP: Record<Lang, ReadonlySet<string>> = {
       'a an and are as at be by can could do does for from have has how i if in into is it its me my no not of on or our ' +
       'please should so than that the their them then there these this to us was we what when where which who why will ' +
       'with would you your hello hi thanks there way get may must any some just ' +
-      'mean means does work works make got'
+      'mean means does work works make got ' +
+      'two three four five six seven eight nine ten eleven twelve twenty thirty fifty hundred thousand dozen'
     ).split(' '),
   ),
 };
