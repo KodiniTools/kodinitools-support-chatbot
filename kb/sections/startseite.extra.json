@@ -6,7 +6,7 @@
       "tool_id": "startseite",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Welches Tool passt zu meiner Datei? (Datei auf der Startseite ablegen)",
       "keywords": [
         "welches tool",
@@ -45,14 +45,19 @@
           "commit": "62c7beed61",
           "path": "src/content/toolCatalog.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "a293006788290c6c2cedb0dd6a2e99bc8cf66e576428ed7aea5e5552fd8d544d",
+        "date": "2026-12-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "startseite.bedienung.datei-ablegen.en",
       "tool_id": "startseite",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Which tool fits my file? (drop a file on the home page)",
       "keywords": [
         "which tool",
@@ -90,14 +95,19 @@
           "commit": "62c7beed61",
           "path": "src/content/toolCatalog.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "633185778c102403c64d24e9b41c3a0a4358c3dc63429c8b4f5c0d73fae13dd3",
+        "date": "2026-12-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "startseite.bedienung.datei-direkt-oeffnen.de",
       "tool_id": "startseite",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Warum muss ich die Datei im Tool noch einmal auswählen?",
       "keywords": [
         "öffnet mit deiner datei",
@@ -126,14 +136,19 @@
           "commit": "62c7beed61",
           "path": "src/i18n/home-ui.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "2104086f878dd3a8f2ce76b96f90f64f48339549101a17db03c10a457ccfbc85",
+        "date": "2026-12-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "startseite.bedienung.datei-direkt-oeffnen.en",
       "tool_id": "startseite",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Why do I have to select the file again in the tool?",
       "keywords": [
         "opens with your file",
@@ -163,14 +178,19 @@
           "commit": "62c7beed61",
           "path": "src/i18n/home-ui.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "609b9034755811f80a234c68791d22fde9c946cc6dd92c670da51e69607d6ea6",
+        "date": "2026-12-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "startseite.bedienung.tool-suche.de",
       "tool_id": "startseite",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Tool finden: Suche mit Strg+K und „Zuletzt genutzt“",
       "keywords": [
         "tool finden",
@@ -218,14 +238,19 @@
           "commit": "62c7beed61",
           "path": "src/components/ModernHome.astro"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "e52faa22e40bdff8a996e1ec584d40cd70415eed316345c4b2da9c65d64f47e3",
+        "date": "2026-12-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "startseite.bedienung.tool-suche.en",
       "tool_id": "startseite",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Find a tool: search with Ctrl+K and “Recently used”",
       "keywords": [
         "find a tool",
@@ -273,14 +298,19 @@
           "commit": "62c7beed61",
           "path": "src/components/ModernHome.astro"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "6fa4604aa086597812f073e7b44c7bcd03105ba5920a304806be9fe9858ff622",
+        "date": "2026-12-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "startseite.bedienung.favoriten.de",
       "tool_id": "startseite",
       "lang": "de",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Favoriten auf der Startseite: Tools merken und entfernen",
       "keywords": [
         "favoriten",
@@ -318,14 +348,19 @@
           "commit": "62c7beed61",
           "path": "src/i18n/home-ui.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "44301d4a7f09f249cb208d46a05567dde8b495f8d00e7b32d4c6d9a973faea41",
+        "date": "2026-12-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "startseite.bedienung.favoriten.en",
       "tool_id": "startseite",
       "lang": "en",
       "topic": "bedienung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Favorites on the home page: save and remove tools",
       "keywords": [
         "favorites",
@@ -361,14 +396,19 @@
           "commit": "62c7beed61",
           "path": "src/i18n/home-ui.ts"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "570e4f717590baf0437b045bdac2c57a3c968893779cb36580dfe47aca641ac1",
+        "date": "2026-12-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "startseite.ueberblick.tutorials.de",
       "tool_id": "startseite",
       "lang": "de",
       "topic": "ueberblick",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Video-Tutorials zu den Tools",
       "keywords": [
         "tutorial",
@@ -400,14 +440,19 @@
           "commit": "62c7beed61",
           "path": "src/components/pages/TutorialsPage.astro"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "7a1c023f6502be56abf61ab2bdd282018f1e0133788d32965982a55c83c70cea",
+        "date": "2026-12-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "startseite.ueberblick.tutorials.en",
       "tool_id": "startseite",
       "lang": "en",
       "topic": "ueberblick",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Video tutorials for the tools",
       "keywords": [
         "tutorial",
@@ -439,14 +484,19 @@
           "commit": "62c7beed61",
           "path": "src/components/pages/TutorialsPage.astro"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "378fcd4d5797efbb9b8e3b2e0494b1c5dd77e57e6c2507bcd59003bd2cff2750",
+        "date": "2026-12-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "startseite.ueberblick.ueber-kodinitools.de",
       "tool_id": "startseite",
       "lang": "de",
       "topic": "ueberblick",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Wer steckt hinter KodiniTools?",
       "keywords": [
         "wer steckt dahinter",
@@ -472,14 +522,19 @@
           "commit": "62c7beed61",
           "path": "src/components/pages/AboutPage.astro"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "a23c7462272876166bfd3e00276c662a591401cc63e0634262af03ae195221f9",
+        "date": "2026-12-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "startseite.ueberblick.ueber-kodinitools.en",
       "tool_id": "startseite",
       "lang": "en",
       "topic": "ueberblick",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Who is behind KodiniTools?",
       "keywords": [
         "who is behind",
@@ -505,14 +560,19 @@
           "commit": "62c7beed61",
           "path": "src/components/pages/AboutPage.astro"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "44b39051222888a7d43b4f1ef8be5df9265288f95d3759f143b9c129fc28f0f4",
+        "date": "2026-12-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "startseite.ueberblick.spenden.de",
       "tool_id": "startseite",
       "lang": "de",
       "topic": "ueberblick",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "KodiniTools mit einer Spende unterstützen",
       "keywords": [
         "spenden",
@@ -538,14 +598,19 @@
           "commit": "62c7beed61",
           "path": "src/components/pages/DonatePage.astro"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "28c1fc5c97e5be85108bff80308662c492ea7e4832bece4a3f7cda452cd99c14",
+        "date": "2026-12-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "startseite.ueberblick.spenden.en",
       "tool_id": "startseite",
       "lang": "en",
       "topic": "ueberblick",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Support KodiniTools with a donation",
       "keywords": [
         "donate",
@@ -571,14 +636,19 @@
           "commit": "62c7beed61",
           "path": "src/components/pages/DonatePage.astro"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "802d42345cb505f82bfd733ca14820221d83e93da6ea9de4e733408acd275367",
+        "date": "2026-12-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "startseite.ueberblick.impressum.de",
       "tool_id": "startseite",
       "lang": "de",
       "topic": "ueberblick",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Impressum und Kontakt",
       "keywords": [
         "impressum",
@@ -603,14 +673,19 @@
           "commit": "62c7beed61",
           "path": "src/components/pages/ImprintPage.astro"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "f6dfcfd215d64680d262374e5c9849eec8e0b210c063525b65d5dd0231b87a0d",
+        "date": "2026-12-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "startseite.ueberblick.impressum.en",
       "tool_id": "startseite",
       "lang": "en",
       "topic": "ueberblick",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Legal notice and contact",
       "keywords": [
         "legal notice",
@@ -635,7 +710,12 @@
           "commit": "62c7beed61",
           "path": "src/components/pages/ImprintPage.astro"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "c3d160fac0a094b29d0b5f80660d927e1d56321cbae06c6fb1d8b7c950ec75d9",
+        "date": "2026-12-28",
+        "by": "kodini"
+      }
     }
   ]
 }
