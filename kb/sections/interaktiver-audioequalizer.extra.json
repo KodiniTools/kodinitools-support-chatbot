@@ -2675,6 +2675,93 @@
         "date": "2026-12-12",
         "by": "kodini"
       }
+    },
+    {
+      "id": "interaktiver-audioequalizer.anleitung.instrument-zu-laut.de",
+      "tool_id": "interaktiver-audioequalizer",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Ein Instrument (z. B. Percussion oder Schlagzeug) klingt zu laut",
+      "keywords": [
+        "percussion",
+        "schlagzeug",
+        "drums",
+        "trommel",
+        "zu laut",
+        "instrument zu laut",
+        "hi-hat",
+        "becken",
+        "snare",
+        "bassdrum",
+        "leiser machen",
+        "einzelnes instrument"
+      ],
+      "public_url": "https://kodinitools.com/audioequalizer/",
+      "content": "Ob ein Instrument zu laut ist, entscheidet Ihr Gehör; der Equalizer hilft beim Ausprobieren und Vergleichen.\n1. Spielen Sie die Stelle ab (auf die Fortschrittslinie klicken) und beobachten Sie den „Audio-Visualisierer“: Die Balken zeigen, in welchen Frequenzen gerade viel Energie liegt.\n2. Faustregel für Schlagzeug und Percussion: Bassdrum 64 bis 125 Hz, Körper der Snare um 250 Hz, Anschlag von Snare und Klatschen 2 bis 4 kHz, Becken, Hi-Hats und Shaker 8 bis 16 kHz.\n3. Senken Sie das passende Band in kleinen Schritten, etwa um 2 bis 4 dB, und vergleichen Sie mit „Zurücksetzen“.\nGrenzen: Der Equalizer wirkt auf den ganzen Titel und auf alles, was in diesem Frequenzbereich klingt, nicht nur ab einer bestimmten Stelle und nicht nur auf ein Instrument. Er verändert die Datei nicht und speichert kein Ergebnis; Ihre Einstellung können Sie als eigenes Preset sichern.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "2a2438b532",
+          "path": "src/composables/useAudioEqualizer.js",
+          "lines": "15-31, 83-100, 318-339"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "2a2438b532",
+          "path": "src/components/AudioEqualizer.vue",
+          "lines": "47-73"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "2a2438b532",
+          "path": "src/composables/useVisualizer.js"
+        }
+      ]
+    },
+    {
+      "id": "interaktiver-audioequalizer.anleitung.instrument-zu-laut.en",
+      "tool_id": "interaktiver-audioequalizer",
+      "lang": "en",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "One instrument (e.g. percussion or drums) sounds too loud",
+      "keywords": [
+        "percussion",
+        "drums",
+        "drum",
+        "too loud",
+        "instrument too loud",
+        "hi-hat",
+        "cymbals",
+        "snare",
+        "kick drum",
+        "make quieter",
+        "single instrument"
+      ],
+      "public_url": "https://kodinitools.com/audioequalizer/",
+      "content": "Whether an instrument is too loud is up to your ears; the equalizer helps you try things out and compare.\n1. Play the passage (click the progress line) and watch the “Audio Visualizer”: the bars show which frequencies carry a lot of energy right now.\n2. Rule of thumb for drums and percussion: kick drum 64 to 125 Hz, snare body around 250 Hz, attack of snare and claps 2 to 4 kHz, cymbals, hi-hats and shakers 8 to 16 kHz.\n3. Lower the matching band in small steps, about 2 to 4 dB, and compare with “Reset”.\nLimits: the equalizer affects the whole track and everything that sounds in that frequency range, not just from a certain point and not just one instrument. It does not change the file or save a result; you can keep your setting as your own preset.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "2a2438b532",
+          "path": "src/composables/useAudioEqualizer.js",
+          "lines": "15-31, 83-100, 318-339"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "2a2438b532",
+          "path": "src/components/AudioEqualizer.vue",
+          "lines": "47-73"
+        },
+        {
+          "repo": "Interaktiver-Audioequalizer",
+          "commit": "2a2438b532",
+          "path": "src/composables/useVisualizer.js"
+        }
+      ]
     }
   ]
 }
