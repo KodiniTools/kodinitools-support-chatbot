@@ -311,7 +311,7 @@
       "source_hash": "d6b42e3b5e79"
     },
     {
-      "id": "visualizer.anleitung.blog-visualizer-effekte-9.de",
+      "id": "visualizer.anleitung.blog-visualizer-effekte-10.de",
       "verdict": "ok",
       "reason": "Stimmt: Analyse, Effekte und WebM-Aufnahme im Browser; MP4-, GIF- und HQ-Export über den Server, Löschung nach 1 Stunde (server/routes/api.js).",
       "source_hash": "ad06598dfc90"
@@ -395,8 +395,8 @@
     {
       "id": "startseite.faq.faq-questions-q21-question.de",
       "verdict": "korrigiert",
-      "reason": "Text nach Kodinitools-Home #558 (74858ec4b8) inhaltlich korrekt (Verarbeitung auf dem Server). Abschnitt nennt zusätzlich Text/Emoji als Quelle, die Eingabeformate und die Grenze von 10 MB (main.py, favicon_core.py).",
-      "source_hash": "bf5f95d29738",
+      "reason": "Text nach Kodinitools-Home #558 (74858ec4b8) inhaltlich korrekt (Verarbeitung auf dem Server). Abschnitt nennt zusätzlich Text/Emoji als Quelle, die Eingabeformate und die Grenze von 10 MB (main.py, favicon_core.py). Quelle Kodinitools-Home 62c7bee nur in Du-Form umformuliert; Korrektur gilt.",
+      "source_hash": "d69bf3bfd75f",
       "content": "Mit dem Favicon-Generator: Bild hochladen (PNG, JPG, WebP, GIF, BMP oder SVG, bis 10 MB) oder Text bzw. Emoji eingeben und das komplette Paket erhalten: favicon.ico (16, 32, 48 px), PNG in 16 und 32 px, Apple-Touch-Icon 180 px, Android-Icons 192 und 512 px (auch maskable), site.webmanifest und den passenden HTML-Code. Bei einer SVG-Quelle gibt es zusätzlich favicon.svg. Die Icons werden auf dem KodiniTools-Server erstellt; Ihr Bild wird dafür hochgeladen, nur im Arbeitsspeicher verarbeitet und nicht dauerhaft gespeichert."
     },
     {
@@ -553,15 +553,15 @@
     {
       "id": "bilder-batchbearbeitung.anleitung.blog-wasserzeichen-mehrere-bilder-3.de",
       "verdict": "korrigiert",
-      "reason": "Text: „Alle umschalten“, „Speichern…“ ergibt ein ZIP, nur 5 Formate. Code: Schaltfläche „Alle auswählen/abwählen“; Speichern… legt einzelne Dateien in einen Ordner, ein ZIP entsteht über „ZIP“; AVIF wird ebenfalls geladen (StatusBar.vue, AppPage.vue, image-types.ts).",
-      "source_hash": "ca6f762f3589",
+      "reason": "Text: „Alle umschalten“, „Speichern…“ ergibt ein ZIP, nur 5 Formate. Code: Schaltfläche „Alle auswählen/abwählen“; Speichern… legt einzelne Dateien in einen Ordner, ein ZIP entsteht über „ZIP“; AVIF wird ebenfalls geladen (StatusBar.vue, AppPage.vue, image-types.ts). Quelle Kodinitools-Home 62c7bee korrigiert Speichern…/ZIP; AVIF fehlt im Text weiterhin, Korrektur gilt.",
+      "source_hash": "a914848b278e",
       "content": "Bilderserie bearbeiten öffnen\nBesuchen Sie kodinitools.com/bilderseriebearbeiten – kostenlos, keine Registrierung.\nBilder laden\nDateien per Drag & Drop in den Bereich ziehen, „Dateien auswählen“ oder gleich „Ordner auswählen“ anklicken. Auch Ctrl+V aus der Zwischenablage funktioniert. JPEG, PNG, WebP, BMP, GIF und AVIF werden unterstützt.\nBilder auswählen\nMit „Alle auswählen/abwählen“ in der Gruppe „Auswahl“ der Statusleiste markieren Sie alle Bilder auf einmal, oder Sie klicken einzelne Bilder an. Die Stapelbearbeitung zeigt oben links, wie viele Bilder ausgewählt sind.\nWasserzeichen gestalten\nIm Panel „Stapelbearbeitung“ den Reiter „Wasserzeichen“ öffnen, „Wasserzeichen aktivieren“ anhaken und den Text eintippen, etwa „© Mein Name“. Dann Schriftart, Schriftgröße, Farbe, Deckkraft, Drehung und Position einstellen. Die Galerie aktualisiert sich bei jeder Änderung.\nExportieren\nIn der Export-Leiste „Speichern…“ (einzelne Dateien in einen Ordner) oder „ZIP“ (ein Archiv) wählen und dort Format und Qualität festlegen. Jedes Bild enthält das eingebrannte Wasserzeichen. Alternativ lassen sich die Bilder direkt als PDF exportieren.\nTipp für ein dezentes, aber wirksames Wasserzeichen: Weißer Text mit 30 bis 50 % Deckkraft funktioniert auf den meisten Fotos. Für Kundenvorschauen, die nicht ungefragt weiterverwendet werden sollen, wählen Sie „Kachel“ mit −30° Drehung: Der Text liegt dann über dem ganzen Motiv und lässt sich nicht einfach wegschneiden."
     },
     {
       "id": "bilder-batchbearbeitung.anleitung.blog-wasserzeichen-mehrere-bilder-3.en",
       "verdict": "korrigiert",
-      "reason": "Text: “Toggle All”, “Save As…” produces a ZIP, only 5 formats. Code: button “Select/Deselect all”; Save As… writes single files into a folder, a ZIP comes from “ZIP”; AVIF also loads (StatusBar.vue, AppPage.vue, image-types.ts).",
-      "source_hash": "19c6a000ebbf",
+      "reason": "Text: “Toggle All”, “Save As…” produces a ZIP, only 5 formats. Code: button “Select/Deselect all”; Save As… writes single files into a folder, a ZIP comes from “ZIP”; AVIF also loads (StatusBar.vue, AppPage.vue, image-types.ts). Quelle Kodinitools-Home 62c7bee korrigiert Save As…/ZIP; AVIF fehlt weiterhin, Korrektur gilt.",
+      "source_hash": "955d8308d34a",
       "content": "Open the batch image editor\nGo to kodinitools.com/bilderseriebearbeiten — free, no registration.\nLoad images\nDrag and drop files into the area, click \"Select Files\" or simply \"Select Folder\". Ctrl+V from the clipboard works too. JPEG, PNG, WebP, BMP, GIF and AVIF are supported.\nSelect images\nUse “Select/Deselect all” in the “Selection” group of the status bar to mark all images at once, or click individual images. The Batch Edit panel shows at the top left how many images are selected.\nDesign the watermark\nIn the \"Batch Edit\" panel open the \"Watermark\" tab, tick \"Enable watermark\" and type the text, for example \"© My Name\". Then set font, font size, color, opacity, rotation and position. The gallery updates with every change.\nExport\nIn the export bar choose “Save As…” (single files into a folder) or “ZIP” (one archive) and set format and quality there. Every image has the watermark burned in. Alternatively, export the images directly as a PDF.\nTip for a subtle yet effective watermark: white text at 30 to 50 % opacity works on most photos. For client previews that must not be reused without permission, choose \"Tile\" with −30° rotation: the text then covers the whole subject and cannot simply be cropped away."
     },
     {
@@ -757,15 +757,15 @@
     {
       "id": "collage-maker.anleitung.blog-fotocollage-erstellen-3.de",
       "verdict": "korrigiert",
-      "reason": "Text: Felder anklicken, Gutter-Einstellung, Export JPG/PNG „in beliebiger Auflösung“. Code: Bilder kommen über „Bilder hochladen“ und werden vom Layout verteilt (src/stores/collage.ts:165-248); keine Abstands-Einstellung; Export PNG, PNG (Transparent), JPEG, WebP, PDF in Leinwandgröße 10–8000 px.",
-      "source_hash": "a299a79264f7",
+      "reason": "Text: Felder anklicken, Gutter-Einstellung, Export JPG/PNG „in beliebiger Auflösung“. Code: Bilder kommen über „Bilder hochladen“ und werden vom Layout verteilt (src/stores/collage.ts:165-248); keine Abstands-Einstellung; Export PNG, PNG (Transparent), JPEG, WebP, PDF in Leinwandgröße 10–8000 px. Quelle Kodinitools-Home 62c7bee nur um Video-Hinweis ergänzt; Aussagen (Gutter, JPG/PNG beliebige Auflösung) weiterhin falsch, Korrektur gilt.",
+      "source_hash": "02f2ecf199af",
       "content": "Fotocollage öffnen\nBesuchen Sie kodinitools.com/collagemaker – kein Konto, keine Installation.\nLayout auswählen\nWählen Sie eines der Layouts, vom einfachen 2×2-Raster bis zu Mosaik- und Masonry-Anordnungen.\nFotos einfügen\nKlicken Sie auf „Bilder auswählen“ oder ziehen Sie die Bilder auf die Upload-Fläche oder direkt auf die Leinwand. Das Layout verteilt sie automatisch; Sie können sie danach frei verschieben. Alles bleibt lokal in Ihrem Browser.\nDesign anpassen\nHintergrundfarbe oder -bild, Rahmen, Ecken, Filter, Effekte und Texte – alles frei einstellbar.\nExportieren\nDownload als PNG, JPEG, WebP oder PDF in der Pixelgröße der Leinwand (10 bis 8000 Pixel je Seite) – fertig für Social Media oder Druckservice."
     },
     {
       "id": "collage-maker.anleitung.blog-fotocollage-erstellen-3.en",
       "verdict": "korrigiert",
-      "reason": "Text: click slots, gutter setting, export JPG/PNG “at any resolution”. Code: images come in via “Upload images” and the layout distributes them (src/stores/collage.ts:165-248); no spacing setting; export PNG, PNG (Transparent), JPEG, WebP, PDF in canvas size 10–8000 px.",
-      "source_hash": "775badab4456",
+      "reason": "Text: click slots, gutter setting, export JPG/PNG “at any resolution”. Code: images come in via “Upload images” and the layout distributes them (src/stores/collage.ts:165-248); no spacing setting; export PNG, PNG (Transparent), JPEG, WebP, PDF in canvas size 10–8000 px. Quelle Kodinitools-Home 62c7bee nur um Video-Hinweis ergänzt; Korrektur gilt.",
+      "source_hash": "34fb2798a2fd",
       "content": "Open Photo Collage\nVisit kodinitools.com/collagemaker — no account, no installation.\nChoose a layout\nSelect one of the layouts, from a simple 2×2 grid to mosaic and masonry arrangements.\nInsert photos\nClick “Select Images” or drag the images onto the upload area or straight onto the canvas. The layout distributes them automatically; you can move them freely afterwards. Everything stays local in your browser.\nCustomize design\nBackground colour or image, borders, corners, filters, effects and texts — all freely adjustable.\nExport\nDownload as PNG, JPEG, WebP or PDF at the pixel size of the canvas (10 to 8000 pixels per side) — ready for social media or a print service."
     },
     {
@@ -845,8 +845,8 @@
     {
       "id": "startseite.faq.faq-questions-q16-question.de",
       "verdict": "ok",
-      "reason": "Stimmt mit dem Code überein (nach Kodinitools-Home #550): Zielwert bzw. Preset wählen, das Tool bringt markierte Dateien auf die Lautheit; lokal im Browser.",
-      "source_hash": "b612c5a3271b"
+      "reason": "Stimmt mit dem Code überein (nach Kodinitools-Home #550): Zielwert bzw. Preset wählen, das Tool bringt markierte Dateien auf die Lautheit; lokal im Browser. Quelle Kodinitools-Home 62c7bee nur in Du-Form umformuliert; Inhalt unverändert.",
+      "source_hash": "73862188ea1d"
     },
     {
       "id": "startseite.faq.faq-questions-q16-question.en",
@@ -1229,7 +1229,7 @@
       "content": "Open “Recording & export” (red dot on the right of the player bar), click “Prepare” and “Start” and play your music. After “Stop” the recording is available as “WebM Download”. For an MP4 click “Convert to MP4”; the recording is uploaded to the KodiniTools server for this, then “MP4 Download” follows. Without any upload, “Export offline” creates an MP4 directly in the browser."
     },
     {
-      "id": "visualizer.anleitung.blog-visualizer-effekte-6.de",
+      "id": "visualizer.anleitung.blog-visualizer-effekte-7.de",
       "verdict": "korrigiert",
       "reason": "Beat-Drop-Effekte haben eine gemeinsame Quelle für alle vier Effekte, „Abklingen“ nur beim Flash, Strobe hat stattdessen eine Frequenz (src/components/canvas-control/BeatDropSection.vue:8-16, 100-130; src/stores/beatDropStore.ts).",
       "source_hash": "738253d33f88",
@@ -1255,6 +1255,51 @@
       "reason": "Inhalt stimmt mit dem Code überein (BeatMarkerPopover.vue, beatMarkerStore.ts, de.ts 1040-1160). Nur Formulierung: „mehrere Dinge gleichzeitig“ lenkte allgemeine Fragen zur Lautstärke mehrerer Songs (Audio-Normalizer) auf diesen Blogabschnitt.",
       "source_hash": "16d9c4eff6bd",
       "content": "One marker can trigger several changes at once. For each marker, you pick only what should change. Everything else stays as it is.\nVisualizer, color and visibility\nSwitch to a different visualizer or color on the drop. The “Show visualizer” switch decides whether the visualizer is visible from this marker on, or only the background remains. That way you build a calm intro without effects and let the visualizer kick in with the drop.\nBackground, background image and background video\nA marker can switch the background to one of your own presets or a template, turn an image from your gallery into the background, or start an uploaded video as the background. The video restarts at the marker, either looped or played once. If it plays once, the previous background comes back afterwards.\nText, shapes, images and videos on the canvas\nA song title, a logo, an arrow or a short clip: anything you placed on the canvas can be revealed by a marker. The element appears at the marker time and its animation restarts there. In the form, the Duration field shows how long the marker’s elements stay visible, and whether one of them stays on screen until another marker replaces it.\nA second track with automatic ducking\nA marker can start a track from your playlist on top of the current song, with its own volume and start position within the track. With “Lower music (ducking)”, the song gets quieter while the second track plays and comes back up afterwards. That works for a voice-over in a tutorial or a sound effect on the drop. The track is audible in the recording and also drives the visualizer."
+    },
+    {
+      "id": "visualizer.anleitung.blog-visualizer-effekte-2.de",
+      "verdict": "ok",
+      "reason": "Stimmt mit dem Code überein: sieben Gruppen plus eigene Presets; GPU-Presets 66, Laser 16 (davon 5 Smileys), LED-Ziffern 0–9 + LED-Zahlen, LED-Buchstaben A–Z + LED-Text, LED-Rahmen 5, Portrait (Bild) 5, Klassisch (Canvas2D) 47 (src/stores/visualizer/catalog.ts (VISUALIZER_CATEGORIES), src/lib/visualizers/aliases.ts, src/lib/i18n/de.ts:1425-1426, Visualizer af8983a).",
+      "source_hash": "06e5627fc9cb"
+    },
+    {
+      "id": "visualizer.anleitung.blog-visualizer-effekte-3.de",
+      "verdict": "ok",
+      "reason": "Laser-Gruppe mit 16 Effekten, davon 5 Laser-Smileys (src/stores/visualizer/catalog.ts (VISUALIZER_CATEGORIES), src/lib/visualizers/aliases.ts, src/lib/i18n/de.ts:1425-1426, Visualizer af8983a).",
+      "source_hash": "d4784cb93c3b"
+    },
+    {
+      "id": "visualizer.anleitung.blog-visualizer-effekte-4.de",
+      "verdict": "ok",
+      "reason": "LED-Ziffern 0–9, LED-Buchstaben A–Z, LED-Zahlen, LED-Text und fünf LED-Rahmen wie im Katalog (src/stores/visualizer/catalog.ts (VISUALIZER_CATEGORIES), src/lib/visualizers/aliases.ts, src/lib/i18n/de.ts:1425-1426, Visualizer af8983a).",
+      "source_hash": "27814dfd2216"
+    },
+    {
+      "id": "visualizer.anleitung.blog-visualizer-effekte-5.de",
+      "verdict": "ok",
+      "reason": "Fünf Portrait-Effekte glPortraitLed/Glitch/Wave/Edges/Halftone (src/stores/visualizer/catalog.ts (VISUALIZER_CATEGORIES), src/lib/visualizers/aliases.ts, src/lib/i18n/de.ts:1425-1426, Visualizer af8983a).",
+      "source_hash": "186f69240d7d"
+    },
+    {
+      "id": "visualizer.anleitung.blog-visualizer-effekte-2.en",
+      "verdict": "korrigiert",
+      "reason": "EN-Blog ist älter als der DE-Blog und der Code: „four groups“, Laser in den GPU-Presets, „Eleven laser effects“, „LED Letter A to E“. Code: sieben Gruppen (GPU 66, Laser 16 mit 5 Smileys, LED-Ziffern, LED-Buchstaben A–Z, LED-Rahmen 5, Portrait 5, Klassisch 47) plus eigene Presets (src/stores/visualizer/catalog.ts (VISUALIZER_CATEGORIES), src/lib/visualizers/aliases.ts, src/lib/i18n/de.ts:1425-1426, Visualizer af8983a).",
+      "source_hash": "5d3720fca918",
+      "content": "The effect picker is organised into seven collapsible groups, plus your own presets. The number in each group header shows how many effects are currently available. The search finds an effect directly by its name.\n- GPU Presets: The largest block with 66 effects. They are computed as shaders on the graphics card and stay smooth even in demanding scenes. They cover spectrum, geometry, light, LED, disco, fireworks and aurora.\n- Laser: 16 laser shows in time with the music, including five laser smileys.\n- LED Digits: The digits 0 to 9 in LED style and “LED Numbers” for multi-digit numbers, the time and a countdown.\n- LED Letters: The letters A to Z in LED style and “LED Text” for whole words.\n- LED Frames: Five lamp borders along the edge of the image, such as a chaser, spectrum, VU meter, beat pulse or rainbow.\n- Portrait (image): Five effects that take one of your own images, such as a photo or logo, and distort, glitch or dissolve it into LED dots in time with the music.\n- Classic (Canvas2D): 47 older effects that work without WebGL. They serve as a fallback on devices without WebGL2 and keep existing presets working.\n- My Presets: As soon as you save a layer combination, it shows up here as its own entry."
+    },
+    {
+      "id": "visualizer.anleitung.blog-visualizer-effekte-3.en",
+      "verdict": "korrigiert",
+      "reason": "EN-Blog ist älter als der DE-Blog und der Code: „four groups“, Laser in den GPU-Presets, „Eleven laser effects“, „LED Letter A to E“. Code: sieben Gruppen (GPU 66, Laser 16 mit 5 Smileys, LED-Ziffern, LED-Buchstaben A–Z, LED-Rahmen 5, Portrait 5, Klassisch 47) plus eigene Presets (src/stores/visualizer/catalog.ts (VISUALIZER_CATEGORIES), src/lib/visualizers/aliases.ts, src/lib/i18n/de.ts:1425-1426, Visualizer af8983a).",
+      "source_hash": "ade02ce41ab6",
+      "content": "Spectrum and Waveform\nThe foundation of every visualization: \"Bars\", \"Bars mirrored\" and \"Radial Bars\" show the frequency spectrum as columns, in a circle or mirrored around the centre line. \"Waveform\" draws the real time-domain signal as a glowing line with ghost traces, \"Strings\" makes lines vibrate like tuned strings, and \"LED Level Meter\" recreates the familiar green-yellow-red chain with peak hold. \"Audio Landscape\" rolls the spectrum history towards the viewer as a mountain range where bass raises the peaks.\nRings, Cores and Pulses\nIn \"Pulse Rings\", rings expand from a beating core, modulated by the spectrum. \"Centrifugal Rings\" goes one step further: every frame of the spectrum is born as its own ring and travels outward, so a beat becomes a thick wave. \"Audio Sphere\" is a raymarched sphere whose surface is displaced by the spectrum, and \"Blobs\" lets soft spheres merge and pop apart again while the bass inflates them.\nLight, Stage and Laser\nBeyond \"Light Rays\" there is a whole stage rig: \"Stage Lights\" shine down through fog from a truss, \"Footlights\" beam upward from the stage edge, and \"Corner Beams\", \"Side Lights\" and \"Searchlights\" swing their cones to the beat. The \"Colour Organ\" quotes the 70s with three frosted panels for bass, mids and treble. 16 laser effects, from \"Laser Fan\" through \"Laser Spirograph\" to \"Laser Oscilloscope\", draw thin beams in fog where bass and mids set the geometry and onsets re-orient the figure. Five laser smileys draw happy, winking, laughing, cool or surprised faces. Four disco effects add a mirror ball, sweeping reflections and a lit dance floor.\nTunnels and Space\n\"Tunnel\" flies through a twisting, noise-textured tube that twists on every onset. \"Honeycomb Tunnel\" lines the tube with hexagons that light up per frequency band. \"Stargate\" stacks concentric rings of glowing segments, each rotating at its own speed and direction. For outer space there are \"Warp Stars\" with hyperspace streaks, \"Galaxy\" with rotating spiral arms and \"Particle Storm\" with thousands of particles that burst outward on every beat. \"Neon Grid\" delivers the synthwave floor with a striped sun on the horizon.\nMandala, Fractals and Geometry"
+    },
+    {
+      "id": "visualizer.anleitung.blog-visualizer-effekte-4.en",
+      "verdict": "korrigiert",
+      "reason": "EN-Blog ist älter als der DE-Blog und der Code: „four groups“, Laser in den GPU-Presets, „Eleven laser effects“, „LED Letter A to E“. Code: sieben Gruppen (GPU 66, Laser 16 mit 5 Smileys, LED-Ziffern, LED-Buchstaben A–Z, LED-Rahmen 5, Portrait 5, Klassisch 47) plus eigene Presets (src/stores/visualizer/catalog.ts (VISUALIZER_CATEGORIES), src/lib/visualizers/aliases.ts, src/lib/i18n/de.ts:1425-1426, Visualizer af8983a).",
+      "source_hash": "82bf163a8fd1",
+      "content": "\"Mandala\" warps noise kaleidoscopically and places spectrum rings around a bass core. \"Fractal Bloom\" folds a fractal whose distances breathe with the bass and whose rotation follows the onsets. \"Flower of Life\" is a circle lattice that lights up from the inside out. \"Cymatics\" shows Chladni figures of a vibrating plate, \"Interference\" lets orbiting wave sources form moiré patterns, \"Crystal Cells\" lights a Voronoi mesh at the edges with treble and in the cores with bass, and \"Neon Maze\" draws endless curves from Truchet tiles that flip on every onset.\nNature, Fire and Fireworks\nSix aurora effects, from \"Northern Lights Curtain\" through \"Northern Lights Lake\" to \"Aurora Swirl\", bring calm colour veils for ambient and chill-out. \"Fire\" sends flames up from the bottom that roar on bass and throw embers on treble. Five fireworks variants, including peony, willow, rings, fountains and a \"Grand Finale\" with a sky flash, launch a rocket on every onset. \"Lightning\" strikes from the centre to the edge on beats, \"Matrix Rain\" lets columns of glyphs fall.\nLED Walls, Digits and Letters\nIf you want the look of real LED hardware, there are \"LED Wall\" (3×3 and 5×5), \"LED Matrix\", \"LED Ring\", \"LED Strips\", \"LED Blinder\", \"LED Sunstrip\" and \"LED Hex Panel\". Especially for countdowns and intros: \"LED Digit 0\" to \"LED Digit 9\" and \"LED Letter A\" to \"Z\" form a 5×7 dot matrix where every single lamp has its own frequency band, bass at the bottom, treble at the top. \"LED Numbers\" shows multi-digit numbers, the time or a countdown, \"LED Text\" whole words. Five \"LED Frame\" effects put a ring of lamps around the edge of the image, as a chaser, spectrum, VU meter, beat pulse or rainbow.\nPortrait Effects for Your Own Images\nFive effects take an image from the canvas or the gallery and turn it into the visualizer itself: \"LED Portrait\" rasterises the image into round LEDs, \"Glitch Portrait\" tears it apart with RGB split, displaced rows and scanlines, \"Sound-Wave Portrait\" bulges it with the bass and ripples it with the treble, \"Contour Portrait\" shows only glowing edges, and \"Halftone Portrait\" prints it as dots that grow with the bass. Ideal for cover art, logos and artist portraits."
     }
   ]
 }
