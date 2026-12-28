@@ -2681,7 +2681,7 @@
       "tool_id": "interaktiver-audioequalizer",
       "lang": "de",
       "topic": "anleitung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "Ein Instrument (z. B. Percussion oder Schlagzeug) klingt zu laut",
       "keywords": [
         "percussion",
@@ -2718,14 +2718,19 @@
           "commit": "2a2438b532",
           "path": "src/composables/useVisualizer.js"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "57b96e20b459e4407cef807cb5f0b2cf20256f0ccebba4badda8dcc423128810",
+        "date": "2026-12-28",
+        "by": "kodini"
+      }
     },
     {
       "id": "interaktiver-audioequalizer.anleitung.instrument-zu-laut.en",
       "tool_id": "interaktiver-audioequalizer",
       "lang": "en",
       "topic": "anleitung",
-      "status": "entwurf",
+      "status": "freigegeben",
       "title": "One instrument (e.g. percussion or drums) sounds too loud",
       "keywords": [
         "percussion",
@@ -2761,7 +2766,12 @@
           "commit": "2a2438b532",
           "path": "src/composables/useVisualizer.js"
         }
-      ]
+      ],
+      "approved": {
+        "hash": "a5d8917c8b7bb96b6a0b4e33a2e4b39e3827c8e19721e477328737075f62e2a0",
+        "date": "2026-12-28",
+        "by": "kodini"
+      }
     }
   ]
 }
