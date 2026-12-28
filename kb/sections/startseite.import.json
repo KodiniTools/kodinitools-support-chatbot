@@ -6,7 +6,7 @@
       "tool_id": "startseite",
       "lang": "de",
       "topic": "anleitung",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Keine Ladebalken, keine Wartezeit: Warum kodinitools.com auf maximale Geschwindigkeit setzt",
       "keywords": [
         "keine",
@@ -19,27 +19,22 @@
         "setzt"
       ],
       "public_url": "https://kodinitools.com/blog/maximale-geschwindigkeit/",
-      "content": "Wer im Netz schnell ein Bild bearbeiten, eine Audiodatei schneiden oder ein Dokument konvertieren möchte, will vor allem eines: sofort loslegen. Niemand möchte endlose Ladezeiten abwarten, sich durch Registrierungsformulare quälen oder Werbebanner wegklicken.\nDeshalb ist kodinitools.com von Grund auf so gebaut, dass Werkzeuge direkt im Browser bereitstehen – ohne Umwege, ohne Datenspeicherung auf fremden Servern und vor allem blitzschnell.\nEin aktueller Test mit Google PageSpeed Insights zeigt, was das für deinen Alltag am Bildschirm konkret bedeutet – und wie viel eine Reihe gezielter Optimierungen innerhalb eines einzigen Tages gebracht hat.",
+      "content": "Wer im Netz schnell ein Bild bearbeiten, eine Audiodatei schneiden oder ein Dokument konvertieren möchte, will vor allem eines: sofort loslegen. Niemand möchte endlose Ladezeiten abwarten, sich durch Registrierungsformulare quälen oder Werbebanner wegklicken.\nDeshalb ist kodinitools.com von Grund auf so gebaut, dass Werkzeuge direkt im Browser bereitstehen – ohne Umwege, ohne Datenspeicherung auf fremden Servern und vor allem blitzschnell.\nEin aktueller Test mit Google PageSpeed Insights zeigt, was das für deinen Alltag am Bildschirm konkret bedeutet – und wie viel eine Reihe gezielter Optimierungen gebracht hat.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "74858ec4b8",
+          "commit": "62c7beed61",
           "path": "src/content/blog/de/maximale-geschwindigkeit.html"
         }
-      ],
-      "approved": {
-        "hash": "2777601f29eb6bffdac86b50600280e75261cea55f668d4818fbf26076aa9da5",
-        "date": "2026-11-28",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "startseite.anleitung.blog-maximale-geschwindigkeit-2.de",
       "tool_id": "startseite",
       "lang": "de",
       "topic": "anleitung",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Keine Ladebalken, keine Wartezeit: Warum kodinitools.com auf maximale Geschwindigkeit setzt: Die volle Punktzahl: 100 von 100 am Computer",
       "keywords": [
         "volle",
@@ -52,61 +47,51 @@
         "kodinitools"
       ],
       "public_url": "https://kodinitools.com/blog/maximale-geschwindigkeit/",
-      "content": "Wenn du kodinitools.com auf dem Laptop oder PC öffnest, gibt es keine spürbare Verzögerung mehr. Google vergibt die Höchstwertung:\n- Startklar in 0,3 Sekunden: Bereits nach einem Wimpernschlag sind die ersten Inhalte für dich sichtbar (First Contentful Paint).\n- Vollständig geladen in 0,6 Sekunden: Auch das grösste Element im sichtbaren Bereich steht in deutlich unter einer Sekunde (Largest Contentful Paint).\n- Kein Ruckeln, kein Einfrieren: Die Blockierzeit durch Skripte liegt bei 0 Millisekunden (Total Blocking Time) – die Seite reagiert verzögerungsfrei auf jeden Klick.\n- Nichts springt: Mit einem Layout-Verschiebungswert von 0 (CLS) bleibt jedes Element genau an seinem Platz.\nAuch die Daten echter Besucher aus dem Chrome-UX-Bericht bestätigen das: Die Core-Web-Vitals-Bewertung für den Desktop ist bestanden.",
+      "content": "Wenn du kodinitools.com auf dem Laptop oder PC öffnest, gibt es keine spürbare Verzögerung mehr. Google vergibt die Höchstwertung, und zwar in allen vier Kategorien: Leistung, Barrierefreiheit, Best Practices und SEO.\n- Startklar in 0,3 Sekunden: Bereits nach einem Wimpernschlag sind die ersten Inhalte für dich sichtbar (First Contentful Paint).\n- Vollständig geladen in 0,3 Sekunden: Auch das grösste Element im sichtbaren Bereich steht in deutlich unter einer Sekunde (Largest Contentful Paint).\n- Kein Ruckeln, kein Einfrieren: Die Blockierzeit durch Skripte liegt bei 0 Millisekunden (Total Blocking Time) – die Seite reagiert verzögerungsfrei auf jeden Klick.\n- Nichts springt: Mit einem Layout-Verschiebungswert von 0 (CLS) bleibt jedes Element genau an seinem Platz.\nAuch die Daten echter Besucher aus dem Chrome-UX-Bericht bestätigen das: Die Core-Web-Vitals-Bewertung für den Desktop ist bestanden.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "74858ec4b8",
+          "commit": "62c7beed61",
           "path": "src/content/blog/de/maximale-geschwindigkeit.html"
         }
-      ],
-      "approved": {
-        "hash": "4128533cfb73eef91c52ab4fcf06e295ec432621aec5487a4b27b70b231dbc19",
-        "date": "2026-11-28",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "startseite.anleitung.blog-maximale-geschwindigkeit-3.de",
       "tool_id": "startseite",
       "lang": "de",
       "topic": "anleitung",
-      "status": "freigegeben",
-      "title": "Keine Ladebalken, keine Wartezeit: Warum kodinitools.com auf maximale Geschwindigkeit setzt: Auch unterwegs stark: 97 von 100 auf dem …",
+      "status": "entwurf",
+      "title": "Keine Ladebalken, keine Wartezeit: Warum kodinitools.com auf maximale Geschwindigkeit setzt: Auch unterwegs: 100 von 100 auf dem Smartphone",
       "keywords": [
         "unterwegs",
-        "stark",
         "smartphone",
         "keine",
         "ladebalken",
         "wartezeit",
         "warum",
-        "kodinitools"
+        "kodinitools",
+        "maximale"
       ],
       "public_url": "https://kodinitools.com/blog/maximale-geschwindigkeit/",
-      "content": "Auf Mobilgeräten sind Verbindungen unterwegs oft wechselhaft und Smartphones haben weniger Rechenleistung als ein Desktop-Computer. Google simuliert im Test deshalb ein durchschnittliches Smartphone mit gedrosselter Mobilfunkverbindung. Trotzdem erreicht die mobile Version 97 Punkte:\n- Sofort etwas zu sehen: Nach 1,4 Sekunden erscheinen die ersten Inhalte, und der sichtbare Bereich ist ebenfalls nach 1,4 Sekunden aufgebaut (First Contentful Paint, Speed Index).\n- Eingaben reagieren sofort: Die Blockierzeit durch Skripte liegt bei verschwindend geringen 10 Millisekunden (Total Blocking Time). Wenn du einen Button berührst, reagiert die Oberfläche unmittelbar.\n- Stabiles Layout ohne Fehlklicks: Viele mobile Seiten springen beim Laden hin und her, sodass man versehentlich das Falsche antippt. Bei uns liegt die Layout-Verschiebung bei 0 (CLS).\n- Technisch sauber: Volle 100 Punkte bei SEO, 94 Punkte bei der Barrierefreiheit und 92 Punkte bei den Best Practices.",
+      "content": "Auf Mobilgeräten sind Verbindungen unterwegs oft wechselhaft und Smartphones haben weniger Rechenleistung als ein Desktop-Computer. Google simuliert im Test deshalb ein durchschnittliches Smartphone mit gedrosselter Mobilfunkverbindung. Trotzdem erreicht auch die mobile Version 100 Punkte in allen vier Kategorien.\nWas das im Alltag bedeutet, zeigten schon die Einzelwerte vom September, als die Leistung noch bei 97 Punkten lag:\n- Sofort etwas zu sehen: Nach 1,4 Sekunden erschienen die ersten Inhalte, und der sichtbare Bereich war ebenfalls nach 1,4 Sekunden aufgebaut (First Contentful Paint, Speed Index).\n- Eingaben reagieren sofort: Die Blockierzeit durch Skripte lag bei verschwindend geringen 10 Millisekunden (Total Blocking Time). Wenn du einen Button berührst, reagiert die Oberfläche unmittelbar.\n- Stabiles Layout ohne Fehlklicks: Viele mobile Seiten springen beim Laden hin und her, sodass man versehentlich das Falsche antippt. Bei uns lag die Layout-Verschiebung bei 0 (CLS).\n- Technisch sauber: Bei der Barrierefreiheit ging es seitdem von 94 und bei den Best Practices von 92 auf jeweils 100 Punkte.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "74858ec4b8",
+          "commit": "62c7beed61",
           "path": "src/content/blog/de/maximale-geschwindigkeit.html"
         }
-      ],
-      "approved": {
-        "hash": "161d2db42087856345a1c9c4733a33fa33eabda376a9e4bf475cc0a4a49cacf5",
-        "date": "2026-11-28",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "startseite.anleitung.blog-maximale-geschwindigkeit-4.de",
       "tool_id": "startseite",
       "lang": "de",
       "topic": "anleitung",
-      "status": "freigegeben",
-      "title": "Keine Ladebalken, keine Wartezeit: Warum kodinitools.com auf maximale Geschwindigkeit setzt: Von 89 auf 97 Punkte: Vorher und nachher",
+      "status": "entwurf",
+      "title": "Keine Ladebalken, keine Wartezeit: Warum kodinitools.com auf maximale Geschwindigkeit setzt: Von 89 auf 100 Punkte: Vorher und nachher",
       "keywords": [
         "punkte",
         "vorher",
@@ -118,20 +103,15 @@
         "kodinitools"
       ],
       "public_url": "https://kodinitools.com/blog/maximale-geschwindigkeit/",
-      "content": "Beim ersten Test am Morgen lag die mobile Leistung noch bei 89 Punkten. Nach einer Reihe gezielter Optimierungen sieht der Vergleich so aus:\nMesswert (Smartphone)\nErster Test\nAktuell\nLeistung | 89 Punkte | 97 Punkte\nLargest Contentful Paint | 3,6 s | 2,6 s\nSpeed Index | 3,0 s | 1,4 s\nTotal Blocking Time | 30 ms | 10 ms\nCumulative Layout Shift | 0,015 | 0\nAm Computer ging es von 97 auf die vollen 100 Punkte, der Largest Contentful Paint sank von 0,8 auf 0,6 Sekunden.",
+      "content": "Beim ersten Test im September lag die mobile Leistung noch bei 89 Punkten. Eine Reihe gezielter Optimierungen brachte sie noch am selben Tag auf 97 Punkte, inzwischen sind es 100. So sah der Vergleich im September aus:\nMesswert (Smartphone)\nErster Test\nNach den Optimierungen\nLeistung | 89 Punkte | 97 Punkte\nLargest Contentful Paint | 3,6 s | 2,6 s\nSpeed Index | 3,0 s | 1,4 s\nTotal Blocking Time | 30 ms | 10 ms\nCumulative Layout Shift | 0,015 | 0\nAm Computer ging es von 97 auf die vollen 100 Punkte, der Largest Contentful Paint sank zuerst von 0,8 auf 0,6 Sekunden und liegt heute bei 0,3 Sekunden.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "74858ec4b8",
+          "commit": "62c7beed61",
           "path": "src/content/blog/de/maximale-geschwindigkeit.html"
         }
-      ],
-      "approved": {
-        "hash": "ff6e59933573341114f684ac2923483b43709c162f2cc3818328d8e216278568",
-        "date": "2026-11-28",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "startseite.anleitung.blog-maximale-geschwindigkeit-5.de",
@@ -171,7 +151,7 @@
       "tool_id": "startseite",
       "lang": "de",
       "topic": "anleitung",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Keine Ladebalken, keine Wartezeit: Warum kodinitools.com auf maximale Geschwindigkeit setzt: Wie es weitergeht",
       "keywords": [
         "weitergeht",
@@ -184,20 +164,15 @@
         "geschwindigkeit"
       ],
       "public_url": "https://kodinitools.com/blog/maximale-geschwindigkeit/",
-      "content": "Mit 2,6 Sekunden liegt der Largest Contentful Paint auf dem Smartphone nur noch knapp über der Marke von 2,5 Sekunden, ab der Google den Wert als „gut“ einstuft. Diese letzte Zehntelsekunde nehmen wir als Nächstes ins Visier, damit sich die mobilen Werkzeuge genauso schwerelos anfühlen wie auf dem Desktop.\nUnser Maßstab: Einfache Bedienung, Respekt vor deiner Zeit und verlässliche Tools – genau das bleibt der Maßstab für kodinitools.com.",
+      "content": "Die volle Punktzahl ist am Computer und auf dem Smartphone erreicht. Jetzt geht es darum, sie zu halten: Die Werte schwanken von Test zu Test leicht, und jede neue Funktion kann Ladezeit kosten. Deshalb messen wir regelmässig nach.\nUnser Maßstab: Einfache Bedienung, Respekt vor deiner Zeit und verlässliche Tools – genau das bleibt der Maßstab für kodinitools.com.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "74858ec4b8",
+          "commit": "62c7beed61",
           "path": "src/content/blog/de/maximale-geschwindigkeit.html"
         }
-      ],
-      "approved": {
-        "hash": "d6804437aa67df89761c2632497b10fd3d2af79b19bd5e1ab2e7779a0535b881",
-        "date": "2026-11-28",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "startseite.anleitung.blog-schluss-mit-abo-wahnsinn-1.de",
@@ -335,7 +310,7 @@
       "tool_id": "startseite",
       "lang": "en",
       "topic": "anleitung",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "No Loading Bars, No Waiting: Why kodinitools.com Is Built for Maximum Speed",
       "keywords": [
         "loading",
@@ -347,27 +322,22 @@
         "speed"
       ],
       "public_url": "https://kodinitools.com/en/blog/maximum-speed/",
-      "content": "If you want to quickly edit an image, trim an audio file or convert a document online, you want one thing above all: to get started right away. Nobody wants to sit through endless loading times, struggle with sign-up forms or click away ad banners.\nThat is why kodinitools.com is built from the ground up so that its tools are ready to use directly in your browser – no detours, no data stored on third-party servers and, above all, lightning fast.\nA recent test with Google PageSpeed Insights shows what this means for your everyday work in front of the screen – and how much a series of targeted optimisations achieved within a single day.",
+      "content": "If you want to quickly edit an image, trim an audio file or convert a document online, you want one thing above all: to get started right away. Nobody wants to sit through endless loading times, struggle with sign-up forms or click away ad banners.\nThat is why kodinitools.com is built from the ground up so that its tools are ready to use directly in your browser – no detours, no data stored on third-party servers and, above all, lightning fast.\nA recent test with Google PageSpeed Insights shows what this means for your everyday work in front of the screen – and how much a series of targeted optimisations achieved.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "74858ec4b8",
+          "commit": "62c7beed61",
           "path": "src/content/blog/en/maximum-speed.html"
         }
-      ],
-      "approved": {
-        "hash": "4d5a3376b9140dcee4e00ef8f28d448f8b0d3ae846021624c76b00616c2924a5",
-        "date": "2026-11-28",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "startseite.anleitung.blog-maximale-geschwindigkeit-2.en",
       "tool_id": "startseite",
       "lang": "en",
       "topic": "anleitung",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "No Loading Bars, No Waiting: Why kodinitools.com Is Built for Maximum Speed: A Perfect Score: 100 out of 100 on Desktop",
       "keywords": [
         "perfect",
@@ -380,61 +350,51 @@
         "built"
       ],
       "public_url": "https://kodinitools.com/en/blog/maximum-speed/",
-      "content": "When you open kodinitools.com on your laptop or PC, there is no noticeable delay. Google awards the top score:\n- Ready in 0.3 seconds: In the blink of an eye, the first content is visible to you (First Contentful Paint).\n- Fully loaded in 0.6 seconds: Even the largest element in the visible area is in place in well under a second (Largest Contentful Paint).\n- No stuttering, no freezing: Script blocking time is 0 milliseconds (Total Blocking Time) – the page responds to every click without delay.\n- Nothing jumps: With a layout shift score of 0 (CLS), every element stays exactly where it belongs.\nData from real visitors in the Chrome UX Report confirms it too: the Core Web Vitals assessment for desktop is passed.",
+      "content": "When you open kodinitools.com on your laptop or PC, there is no noticeable delay. Google awards the top score in all four categories: performance, accessibility, best practices and SEO.\n- Ready in 0.3 seconds: In the blink of an eye, the first content is visible to you (First Contentful Paint).\n- Fully loaded in 0.3 seconds: Even the largest element in the visible area is in place in well under a second (Largest Contentful Paint).\n- No stuttering, no freezing: Script blocking time is 0 milliseconds (Total Blocking Time) – the page responds to every click without delay.\n- Nothing jumps: With a layout shift score of 0 (CLS), every element stays exactly where it belongs.\nData from real visitors in the Chrome UX Report confirms it too: the Core Web Vitals assessment for desktop is passed.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "74858ec4b8",
+          "commit": "62c7beed61",
           "path": "src/content/blog/en/maximum-speed.html"
         }
-      ],
-      "approved": {
-        "hash": "3bbdc277daf1a34c736b32787392ecb53de98ba696a3e397be78ef63aafce87b",
-        "date": "2026-11-28",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "startseite.anleitung.blog-maximale-geschwindigkeit-3.en",
       "tool_id": "startseite",
       "lang": "en",
       "topic": "anleitung",
-      "status": "freigegeben",
-      "title": "No Loading Bars, No Waiting: Why kodinitools.com Is Built for Maximum Speed: Strong on the Go, Too: 97 out of 100 on Your Smartphone",
+      "status": "entwurf",
+      "title": "No Loading Bars, No Waiting: Why kodinitools.com Is Built for Maximum Speed: On the Go, Too: 100 out of 100 on Your Smartphone",
       "keywords": [
-        "strong",
         "smartphone",
         "loading",
         "bars",
         "waiting",
         "kodinitools",
         "built",
-        "maximum"
+        "maximum",
+        "speed"
       ],
       "public_url": "https://kodinitools.com/en/blog/maximum-speed/",
-      "content": "On mobile devices, connections on the go are often unreliable and smartphones have less computing power than a desktop computer. That is why Google simulates an average smartphone with a throttled mobile connection in its test. Even so, the mobile version scores 97 points:\n- Something to see right away: The first content appears after 1.4 seconds, and the visible area is also built up after 1.4 seconds (First Contentful Paint, Speed Index).\n- Inputs respond instantly: Script blocking time is a negligible 10 milliseconds (Total Blocking Time). When you tap a button, the interface reacts immediately.\n- Stable layout, no mis-taps: Many mobile pages jump around while loading, so you accidentally tap the wrong thing. On our pages the layout shift is 0 (CLS).\n- Technically clean: A full 100 points for SEO, 94 points for accessibility and 92 points for best practices.",
+      "content": "On mobile devices, connections on the go are often unreliable and smartphones have less computing power than a desktop computer. That is why Google simulates an average smartphone with a throttled mobile connection in its test. Even so, the mobile version also scores 100 points in all four categories.\nThe individual values from September, when performance was still at 97 points, already showed what this means in everyday use:\n- Something to see right away: The first content appeared after 1.4 seconds, and the visible area was also built up after 1.4 seconds (First Contentful Paint, Speed Index).\n- Inputs respond instantly: Script blocking time was a negligible 10 milliseconds (Total Blocking Time). When you tap a button, the interface reacts immediately.\n- Stable layout, no mis-taps: Many mobile pages jump around while loading, so you accidentally tap the wrong thing. On our pages the layout shift was 0 (CLS).\n- Technically clean: Since then, accessibility has gone from 94 and best practices from 92 to 100 points each.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "74858ec4b8",
+          "commit": "62c7beed61",
           "path": "src/content/blog/en/maximum-speed.html"
         }
-      ],
-      "approved": {
-        "hash": "aff1c5398192558c875c5ecdc0d5ab793545f1d977c5c4ae3d7a8433ff21f0b2",
-        "date": "2026-11-28",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "startseite.anleitung.blog-maximale-geschwindigkeit-4.en",
       "tool_id": "startseite",
       "lang": "en",
       "topic": "anleitung",
-      "status": "freigegeben",
-      "title": "No Loading Bars, No Waiting: Why kodinitools.com Is Built for Maximum Speed: From 89 to 97 Points: Before and After",
+      "status": "entwurf",
+      "title": "No Loading Bars, No Waiting: Why kodinitools.com Is Built for Maximum Speed: From 89 to 100 Points: Before and After",
       "keywords": [
         "points",
         "before",
@@ -446,20 +406,15 @@
         "maximum"
       ],
       "public_url": "https://kodinitools.com/en/blog/maximum-speed/",
-      "content": "In the first test that morning, mobile performance was still at 89 points. After a series of targeted optimisations, the comparison looks like this:\nMetric (smartphone)\nFirst test\nNow\nPerformance | 89 points | 97 points\nLargest Contentful Paint | 3.6 s | 2.6 s\nSpeed Index | 3.0 s | 1.4 s\nTotal Blocking Time | 30 ms | 10 ms\nCumulative Layout Shift | 0.015 | 0\nOn desktop, the score went from 97 to a full 100 points, and the Largest Contentful Paint dropped from 0.8 to 0.6 seconds.",
+      "content": "In the first test in September, mobile performance was still at 89 points. A series of targeted optimisations took it to 97 points that same day, and it now stands at 100. This was the comparison in September:\nMetric (smartphone)\nFirst test\nAfter the optimisations\nPerformance | 89 points | 97 points\nLargest Contentful Paint | 3.6 s | 2.6 s\nSpeed Index | 3.0 s | 1.4 s\nTotal Blocking Time | 30 ms | 10 ms\nCumulative Layout Shift | 0.015 | 0\nOn desktop, the score went from 97 to a full 100 points, and the Largest Contentful Paint first dropped from 0.8 to 0.6 seconds and is now at 0.3 seconds.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "74858ec4b8",
+          "commit": "62c7beed61",
           "path": "src/content/blog/en/maximum-speed.html"
         }
-      ],
-      "approved": {
-        "hash": "0a028eedeafa985e2ef6b0941ea6fe04ecf0dfc42f87114d2d692bf8c7f2f533",
-        "date": "2026-11-28",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "startseite.anleitung.blog-maximale-geschwindigkeit-5.en",
@@ -499,7 +454,7 @@
       "tool_id": "startseite",
       "lang": "en",
       "topic": "anleitung",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "No Loading Bars, No Waiting: Why kodinitools.com Is Built for Maximum Speed: What Comes Next",
       "keywords": [
         "comes",
@@ -512,20 +467,15 @@
         "maximum"
       ],
       "public_url": "https://kodinitools.com/en/blog/maximum-speed/",
-      "content": "At 2.6 seconds, the Largest Contentful Paint on smartphones is now only just above the 2.5-second mark at which Google rates the value as \"good\". That last tenth of a second is our next target, so the mobile tools feel just as weightless as they do on desktop.\nOur benchmark: Simple operation, respect for your time and reliable tools – that remains the benchmark for kodinitools.com.",
+      "content": "We have reached the full score on desktop and on smartphones. Now the goal is to keep it: the values vary slightly from test to test, and every new feature can cost loading time. That is why we keep measuring regularly.\nOur benchmark: Simple operation, respect for your time and reliable tools – that remains the benchmark for kodinitools.com.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "74858ec4b8",
+          "commit": "62c7beed61",
           "path": "src/content/blog/en/maximum-speed.html"
         }
-      ],
-      "approved": {
-        "hash": "90cbbd31f7ae6547b8093741c9148b583232e751b040a24f5c5d6c283b493ae2",
-        "date": "2026-11-28",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "startseite.faq.faq-questions-q1-question.de",
@@ -560,7 +510,7 @@
       "tool_id": "startseite",
       "lang": "de",
       "topic": "faq",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Werden meine Dateien gespeichert oder weitergegeben?",
       "keywords": [
         "werden",
@@ -570,20 +520,15 @@
         "weitergegeben"
       ],
       "public_url": "https://kodinitools.com/",
-      "content": "Nicht dauerhaft. Bei Browser-basierten Tools verlassen Ihre Dateien niemals Ihren Computer – die Verarbeitung erfolgt komplett lokal. Bei Server-basierten Tools werden Ihre Dateien verschlüsselt übertragen, nur für die Verarbeitung zwischengespeichert und spätestens nach 12 Stunden automatisch gelöscht. Dauerhafte Kopien Ihrer Dateien speichern wir nicht.",
+      "content": "Nicht dauerhaft. Bei Browser-basierten Tools verlassen deine Dateien niemals deinen Computer – die Verarbeitung erfolgt komplett lokal. Bei Server-basierten Tools werden deine Dateien verschlüsselt übertragen, nur für die Verarbeitung zwischengespeichert und spätestens nach 12 Stunden automatisch gelöscht. Dauerhafte Kopien deiner Dateien speichern wir nicht.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "74858ec4b8",
+          "commit": "62c7beed61",
           "path": "src/locales/de.json"
         }
-      ],
-      "approved": {
-        "hash": "a66d3742ee908fa2e9f6c3b4292fea047ce9eff4c6eeead6a849fd17da3884c9",
-        "date": "2026-11-28",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "startseite.faq.faq-questions-q3-question.de",
@@ -618,7 +563,7 @@
       "tool_id": "startseite",
       "lang": "de",
       "topic": "faq",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Was ist der Unterschied zwischen Browser- und Server-Verarbeitung?",
       "keywords": [
         "unterschied",
@@ -628,27 +573,22 @@
         "verarbeitung"
       ],
       "public_url": "https://kodinitools.com/",
-      "content": "Browser-basierte Tools verarbeiten Ihre Dateien direkt auf Ihrem Gerät – maximale Privatsphäre, keine Upload-Wartezeiten, funktioniert auch offline. Server-basierte Tools nutzen unsere leistungsstarken Server für rechenintensive Aufgaben – schnellere Verarbeitung großer Dateien, weniger Belastung für Ihr Gerät.",
+      "content": "Browser-basierte Tools verarbeiten deine Dateien direkt auf deinem Gerät – maximale Privatsphäre, keine Upload-Wartezeiten, funktioniert auch offline. Server-basierte Tools nutzen unsere leistungsstarken Server für rechenintensive Aufgaben – schnellere Verarbeitung großer Dateien, weniger Belastung für dein Gerät.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "74858ec4b8",
+          "commit": "62c7beed61",
           "path": "src/locales/de.json"
         }
-      ],
-      "approved": {
-        "hash": "08c5d520908318ee826ac852177feafca208319d83e07d7520c693776a2df1e5",
-        "date": "2026-11-28",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "startseite.faq.faq-questions-q5-question.de",
       "tool_id": "startseite",
       "lang": "de",
       "topic": "faq",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Muss ich mich registrieren, um die Tools zu nutzen?",
       "keywords": [
         "muss",
@@ -658,27 +598,22 @@
         "nutzen"
       ],
       "public_url": "https://kodinitools.com/",
-      "content": "Nein, für die Nutzung unserer Tools ist keine Registrierung erforderlich. Sie können sofort loslegen – einfach Tool auswählen, Datei hochladen und bearbeiten.",
+      "content": "Nein, für die Nutzung unserer Tools ist keine Registrierung erforderlich. Du kannst sofort loslegen – einfach Tool auswählen, Datei hochladen und bearbeiten.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "74858ec4b8",
+          "commit": "62c7beed61",
           "path": "src/locales/de.json"
         }
-      ],
-      "approved": {
-        "hash": "0581a0183a5f6c34d7d160d4777ab275e3f93e798216b2393d1b962356243d58",
-        "date": "2026-11-28",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "startseite.faq.faq-questions-q6-question.de",
       "tool_id": "startseite",
       "lang": "de",
       "topic": "faq",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Gibt es eine Größenbeschränkung für Dateien?",
       "keywords": [
         "größenbeschränkung",
@@ -686,27 +621,22 @@
         "startseite"
       ],
       "public_url": "https://kodinitools.com/",
-      "content": "Bei Browser-basierten Tools hängt die maximale Dateigröße von Ihrem Gerätespeicher ab. Bei Server-basierten Tools gibt es je nach Tool unterschiedliche Limits – der Videokonverter unterstützt beispielsweise Dateien bis zu 5 GB.",
+      "content": "Bei Browser-basierten Tools hängt die maximale Dateigröße von deinem Gerätespeicher ab. Bei Server-basierten Tools gibt es je nach Tool unterschiedliche Limits – der Videokonverter unterstützt beispielsweise Dateien bis zu 5 GB.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "74858ec4b8",
+          "commit": "62c7beed61",
           "path": "src/locales/de.json"
         }
-      ],
-      "approved": {
-        "hash": "b4982a692c3137b6fe740bed1983eeebeafb96c86de8e0cbe876baa5ad8b490e",
-        "date": "2026-11-28",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "startseite.faq.faq-questions-q7-question.de",
       "tool_id": "startseite",
       "lang": "de",
       "topic": "faq",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Funktionieren die Tools auf mobilen Geräten?",
       "keywords": [
         "funktionieren",
@@ -715,27 +645,22 @@
         "geräten"
       ],
       "public_url": "https://kodinitools.com/",
-      "content": "Ja, alle KodiniTools sind vollständig responsive und funktionieren auf Smartphones und Tablets. Die Benutzeroberfläche passt sich automatisch an Ihre Bildschirmgröße an.",
+      "content": "Ja, alle KodiniTools sind vollständig responsive und funktionieren auf Smartphones und Tablets. Die Benutzeroberfläche passt sich automatisch an deine Bildschirmgröße an.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "74858ec4b8",
+          "commit": "62c7beed61",
           "path": "src/locales/de.json"
         }
-      ],
-      "approved": {
-        "hash": "b0725fc3977784cd11ce69073abe064388660b9e0e77bb6f24eb82c0f0a4278b",
-        "date": "2026-11-28",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "startseite.faq.faq-questions-q8-question.de",
       "tool_id": "startseite",
       "lang": "de",
       "topic": "faq",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "In welchen Sprachen ist KodiniTools verfügbar?",
       "keywords": [
         "welchen",
@@ -744,27 +669,22 @@
         "verfügbar"
       ],
       "public_url": "https://kodinitools.com/",
-      "content": "KodiniTools ist derzeit in Deutsch und Englisch verfügbar. Sie können die Sprache jederzeit über den Sprachumschalter oben rechts ändern. Ihre Spracheinstellung wird gespeichert.",
+      "content": "KodiniTools ist derzeit in Deutsch und Englisch verfügbar. Du kannst die Sprache jederzeit über den Sprachumschalter oben rechts ändern. Deine Spracheinstellung wird gespeichert.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "74858ec4b8",
+          "commit": "62c7beed61",
           "path": "src/locales/de.json"
         }
-      ],
-      "approved": {
-        "hash": "bb44307d13356ce402250c1afcbfe8fe72543f4a8b8e0b9d334838382cf85e6a",
-        "date": "2026-11-28",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "startseite.faq.faq-questions-q9-question.de",
       "tool_id": "startseite",
       "lang": "de",
       "topic": "faq",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Wie kann ich Feedback geben oder neue Tools vorschlagen?",
       "keywords": [
         "feedback",
@@ -774,27 +694,22 @@
         "vorschlagen"
       ],
       "public_url": "https://kodinitools.com/",
-      "content": "Wir freuen uns über Ihr Feedback! Nutzen Sie unser Kontaktformular, um uns Ihre Vorschläge, Wünsche oder Verbesserungsideen mitzuteilen. Wir lesen jede Nachricht und arbeiten ständig daran, KodiniTools zu verbessern.",
+      "content": "Wir freuen uns über dein Feedback! Nutze unser Kontaktformular, um uns deine Vorschläge, Wünsche oder Verbesserungsideen mitzuteilen. Wir lesen jede Nachricht und arbeiten ständig daran, KodiniTools zu verbessern.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "74858ec4b8",
+          "commit": "62c7beed61",
           "path": "src/locales/de.json"
         }
-      ],
-      "approved": {
-        "hash": "a995140f0e9ab0124251ee14e3e69cfd70dca9ff325ce065a26bf30642a4ac13",
-        "date": "2026-11-28",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "startseite.faq.faq-questions-q10-question.de",
       "tool_id": "startseite",
       "lang": "de",
       "topic": "faq",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Ist KodiniTools DSGVO-konform?",
       "keywords": [
         "kodinitools",
@@ -802,20 +717,15 @@
         "konform"
       ],
       "public_url": "https://kodinitools.com/",
-      "content": "Ja, KodiniTools ist vollständig DSGVO-konform. Wir setzen keine Analyse-, Marketing- oder Tracking-Cookies ein und speichern keine personenbezogenen Daten ohne Ihre Einwilligung. Detaillierte Informationen finden Sie in unserer Datenschutzerklärung.",
+      "content": "Ja, KodiniTools ist vollständig DSGVO-konform. Wir setzen keine Analyse-, Marketing- oder Tracking-Cookies ein und speichern keine personenbezogenen Daten ohne deine Einwilligung. Detaillierte Informationen findest du in unserer Datenschutzerklärung.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "74858ec4b8",
+          "commit": "62c7beed61",
           "path": "src/locales/de.json"
         }
-      ],
-      "approved": {
-        "hash": "d6cb29bb71a0bc759840c01a96ddbd312e0e3954383b4cae43fa13bd6984c7eb",
-        "date": "2026-11-28",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "startseite.faq.faq-questions-q11-question.de",
@@ -850,7 +760,7 @@
       "tool_id": "startseite",
       "lang": "de",
       "topic": "faq",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Wie kann ich mehrere Bilder gleichzeitig verkleinern?",
       "keywords": [
         "mehrere",
@@ -859,27 +769,22 @@
         "verkleinern"
       ],
       "public_url": "https://kodinitools.com/",
-      "content": "Mit dem Batch-Bildbearbeiter können Sie über 100 Bilder auf einmal verkleinern: Bilder per Drag-and-Drop hochladen, Zielgröße in Pixeln oder Prozent festlegen und als ZIP-Archiv herunterladen. Die Bearbeitung läuft direkt im Browser, Ihre Bilder bleiben dabei auf Ihrem Computer. Einzige Ausnahme: Für den Export als SVG werden die Bilder zur Umwandlung an unseren Server übertragen.",
+      "content": "Mit dem Batch-Bildbearbeiter kannst du über 100 Bilder auf einmal verkleinern: Bilder per Drag-and-Drop hochladen, Zielgröße in Pixeln oder Prozent festlegen und als ZIP-Archiv herunterladen. Die Bearbeitung läuft direkt im Browser, deine Bilder bleiben dabei auf deinem Computer. Einzige Ausnahme: Für den Export als SVG werden die Bilder zur Umwandlung an unseren Server übertragen.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "74858ec4b8",
+          "commit": "62c7beed61",
           "path": "src/locales/de.json"
         }
-      ],
-      "approved": {
-        "hash": "238a25173e7dbe71e56d4a75fddd1e55d162db9076bb613df94c7deb353a8da7",
-        "date": "2026-11-28",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "startseite.faq.faq-questions-q13-question.de",
       "tool_id": "startseite",
       "lang": "de",
       "topic": "faq",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Was ist der Unterschied zwischen MP3 und WAV?",
       "keywords": [
         "unterschied",
@@ -887,20 +792,15 @@
         "startseite"
       ],
       "public_url": "https://kodinitools.com/",
-      "content": "MP3 ist ein komprimiertes Format – kleinere Dateigröße, leichter Qualitätsverlust durch Kompression, ideal für Streaming und Podcasts. WAV ist unkomprimiert – größere Dateigröße, verlustfreie Qualität, ideal für professionelle Musikproduktion und Archivierung. Mit dem Audio-Konverter können Sie jederzeit zwischen beiden Formaten wechseln.",
+      "content": "MP3 ist ein komprimiertes Format – kleinere Dateigröße, leichter Qualitätsverlust durch Kompression, ideal für Streaming und Podcasts. WAV ist unkomprimiert – größere Dateigröße, verlustfreie Qualität, ideal für professionelle Musikproduktion und Archivierung. Mit dem Audio-Konverter kannst du jederzeit zwischen beiden Formaten wechseln.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "74858ec4b8",
+          "commit": "62c7beed61",
           "path": "src/locales/de.json"
         }
-      ],
-      "approved": {
-        "hash": "11970418ded728d560d174eeb8b8ef0f2a59b2b15c223b453d3a0ed833440a5b",
-        "date": "2026-11-28",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "startseite.faq.faq-questions-q14-question.de",
@@ -965,7 +865,7 @@
       "tool_id": "startseite",
       "lang": "de",
       "topic": "faq",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Wie normalisiere ich die Lautstärke meiner Audiodateien?",
       "keywords": [
         "normalisiere",
@@ -974,20 +874,15 @@
         "audiodateien"
       ],
       "public_url": "https://kodinitools.com/",
-      "content": "Mit dem Audio-Normalizer von KodiniTools: Laden Sie Ihre Audiodateien und wählen Sie einen Zielwert, etwa ein Plattform-Preset wie Spotify (-14 LUFS) oder Podcast (-16 LUFS). Das Tool bringt alle markierten Dateien auf diese Lautheit. Besonders nützlich für Podcasts, Hörbücher oder Musiksammlungen, bei denen unterschiedliche Tracks unterschiedlich laut sind. Die Verarbeitung erfolgt lokal in Ihrem Browser, ohne Upload.",
+      "content": "Mit dem Audio-Normalizer von KodiniTools: Lade deine Audiodateien und wähle einen Zielwert, etwa ein Plattform-Preset wie Spotify (-14 LUFS) oder Podcast (-16 LUFS). Das Tool bringt alle markierten Dateien auf diese Lautheit. Besonders nützlich für Podcasts, Hörbücher oder Musiksammlungen, bei denen unterschiedliche Tracks unterschiedlich laut sind. Die Verarbeitung erfolgt lokal in deinem Browser, ohne Upload.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "74858ec4b8",
+          "commit": "62c7beed61",
           "path": "src/locales/de.json"
         }
-      ],
-      "approved": {
-        "hash": "ad02aa32aa61085680dba431b72b20bf314a3527a1b32bcd7265b366c2ca1cc6",
-        "date": "2026-11-30",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "startseite.faq.faq-questions-q17-question.de",
@@ -1023,7 +918,7 @@
       "tool_id": "startseite",
       "lang": "de",
       "topic": "faq",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Kann ich Audiodateien für Podcasts vorbereiten?",
       "keywords": [
         "audiodateien",
@@ -1031,20 +926,15 @@
         "vorbereiten"
       ],
       "public_url": "https://kodinitools.com/",
-      "content": "Ja, KodiniTools bietet mehrere Tools speziell für Podcaster: Mit dem Audio-Normalizer stellen Sie eine konstante Lautstärke sicher, mit dem MP3-Konverter erstellen Sie kompatible Podcast-Dateien und mit dem Audio-Konverter wechseln Sie zwischen Formaten wie WAV, MP3 oder M4A. Alle Tools sind kostenlos und ohne Registrierung nutzbar.",
+      "content": "Ja, KodiniTools bietet mehrere Tools speziell für Podcaster: Mit dem Audio-Normalizer stellst du eine konstante Lautstärke sicher, mit dem MP3-Konverter erstellst du kompatible Podcast-Dateien und mit dem Audio-Konverter wechselst du zwischen Formaten wie WAV, MP3 oder M4A. Alle Tools sind kostenlos und ohne Registrierung nutzbar.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "74858ec4b8",
+          "commit": "62c7beed61",
           "path": "src/locales/de.json"
         }
-      ],
-      "approved": {
-        "hash": "59f41c4cfbaf775bc153782ec894eb70bf6fb9b85819fb4359a3d4122f39533c",
-        "date": "2026-11-28",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "startseite.faq.faq-questions-q19-question.de",
@@ -1138,7 +1028,7 @@
       "tool_id": "startseite",
       "lang": "de",
       "topic": "faq",
-      "status": "freigegeben",
+      "status": "entwurf",
       "title": "Wie finde ich die Farbpalette eines Bildes heraus?",
       "keywords": [
         "finde",
@@ -1148,20 +1038,15 @@
         "heraus"
       ],
       "public_url": "https://kodinitools.com/",
-      "content": "Mit dem Kodini Farbextraktor: Bild hochladen, die Anzahl der Farben (1 bis 20) wählen und die Farbpunkte auf dem Bild verschieben, um andere Farben aufzunehmen. Die Farbcodes gibt es als HEX, RGB, RGBA, HSL, HSLA oder CSS-Variablen, mit einem Klick kopierbar oder als TXT- und PNG-Datei zum Download. Ihre Bilder werden nicht hochgeladen.",
+      "content": "Mit dem Kodini Farbextraktor: Bild hochladen, die Anzahl der Farben (1 bis 20) wählen und die Farbpunkte auf dem Bild verschieben, um andere Farben aufzunehmen. Die Farbcodes gibt es als HEX, RGB, RGBA, HSL, HSLA oder CSS-Variablen, mit einem Klick kopierbar oder als TXT- und PNG-Datei zum Download. Deine Bilder werden nicht hochgeladen.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "74858ec4b8",
+          "commit": "62c7beed61",
           "path": "src/locales/de.json"
         }
-      ],
-      "approved": {
-        "hash": "dbe28de09e4b476b686e8f8134ab5d0e552cf5e40fe3f409db042cd82683cde7",
-        "date": "2026-11-28",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "startseite.faq.faq-questions-q23-question.de",

@@ -431,8 +431,8 @@
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "anleitung",
-      "status": "freigegeben",
-      "title": "Visualizer-Effekte: 169 Audio-Visualisierungen, Multi-Layer & Beat-Reaktionen im Browser",
+      "status": "entwurf",
+      "title": "Visualizer-Effekte: 170+ Audio-Visualisierungen, Multi-Layer & Beat-Reaktionen im Browser",
       "keywords": [
         "visualizer",
         "effekte",
@@ -444,30 +444,25 @@
         "reaktionen"
       ],
       "public_url": "https://kodinitools.com/blog/visualizer-effekte/",
-      "content": "Ein Audio Visualizer steht und fällt mit seinen Effekten. Der KodiniTools Audio Visualizer bringt 169 davon mit: klassische Spektrum-Balken, pulsierende Ringe, Lichtstrahlen, Tunnel, Mandalas, Bühnenscheinwerfer, Laser, Feuerwerk und Nordlichter. Die meisten Effekte laufen als GPU-Presets per WebGL direkt auf der Grafikkarte, lassen sich als Ebenen übereinanderlegen und reagieren wahlweise auf Bass, Mitten, Höhen oder nur auf den Beat. Dieser Beitrag zeigt, welche Effekt-Familien es gibt, wie Sie sie kombinieren und wie Sie das Ergebnis als Video exportieren.",
+      "content": "Ein Audio Visualizer steht und fällt mit seinen Effekten. Der KodiniTools Audio Visualizer bringt mehr als 170 davon mit: klassische Spektrum-Balken, pulsierende Ringe, Lichtstrahlen, Tunnel, Mandalas, Bühnenscheinwerfer, Laser, LED-Ziffern und -Buchstaben, Feuerwerk und Nordlichter. Die meisten Effekte laufen als GPU-Presets per WebGL direkt auf der Grafikkarte, lassen sich als Ebenen übereinanderlegen und reagieren wahlweise auf Bass, Mitten, Höhen oder nur auf den Beat. Dieser Beitrag zeigt, welche Effekt-Familien es gibt, wie Sie sie kombinieren und wie Sie das Ergebnis als Video exportieren.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "32c2445a80",
+          "commit": "62c7beed61",
           "path": "src/content/blog/de/visualizer-effekte.html"
         }
-      ],
-      "approved": {
-        "hash": "abaabe78fecee7372adcd891e866eea90ba831796f06c643bffaa1b86f16f36f",
-        "date": "2026-11-29",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "visualizer.anleitung.blog-visualizer-effekte-2.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "anleitung",
-      "status": "freigegeben",
-      "title": "Visualizer-Effekte: 169 Audio-Visualisierungen, Multi-Layer & Beat-Reaktionen im Browser: Vier Effekt-Gruppen auf einen Blick",
+      "status": "entwurf",
+      "title": "Visualizer-Effekte: 170+ Audio-Visualisierungen, Multi-Layer & Beat-Reaktionen im Browser: Sieben Effekt-Gruppen auf einen Blick",
       "keywords": [
-        "vier",
+        "sieben",
         "effekt",
         "gruppen",
         "blick",
@@ -477,28 +472,23 @@
         "visualisierungen"
       ],
       "public_url": "https://kodinitools.com/blog/visualizer-effekte/",
-      "content": "Die Effektauswahl ist in vier Gruppen gegliedert. Die Zahl in der Überschrift der Liste zeigt jeweils, wie viele Effekte aktuell verfügbar sind.\n- GPU-Presets: Der grösste Block. Diese Effekte werden als Shader auf der Grafikkarte berechnet und bleiben auch bei aufwendigen Szenen flüssig. Dazu gehören Spektrum, Geometrie, Licht, Laser, LED, Disco, Feuerwerk und Aurora.\n- Portrait (Bild): Fünf Effekte, die ein eigenes Bild als Grundlage nehmen, etwa ein Foto oder Logo, und es zur Musik verformen, glitchen oder in LED-Punkte auflösen.\n- Klassisch (Canvas2D): 47 ältere Effekte, die ohne WebGL auskommen. Sie dienen als Fallback für Geräte ohne WebGL2 und bleiben für bestehende Presets erhalten.\n- Eigene Presets: Sobald Sie eine Ebenen-Kombination speichern, erscheint sie hier als eigener Eintrag.",
+      "content": "Die Effektauswahl ist in sieben aufklappbare Gruppen gegliedert, dazu kommen Ihre eigenen Presets. Die Zahl in der Überschrift jeder Gruppe zeigt, wie viele Effekte aktuell verfügbar sind. Über die Suche finden Sie einen Effekt direkt über seinen Namen.\n- GPU-Presets: Der grösste Block mit 66 Effekten. Sie werden als Shader auf der Grafikkarte berechnet und bleiben auch bei aufwendigen Szenen flüssig. Dazu gehören Spektrum, Geometrie, Licht, LED, Disco, Feuerwerk und Aurora.\n- Laser: 16 Laser-Shows im Takt, darunter fünf Laser-Smileys.\n- LED-Ziffern: Die Ziffern 0 bis 9 im LED-Look und „LED-Zahlen“ für mehrstellige Zahlen, Uhrzeit und Countdown.\n- LED-Buchstaben: Die Buchstaben A bis Z im LED-Look und „LED-Text“ für ganze Wörter.\n- LED-Rahmen: Fünf Lampenkränze entlang des Bildrands, etwa als Lauflicht, Spektrum, VU-Meter, Beat-Puls oder Regenbogen.\n- Portrait (Bild): Fünf Effekte, die ein eigenes Bild als Grundlage nehmen, etwa ein Foto oder Logo, und es zur Musik verformen, glitchen oder in LED-Punkte auflösen.\n- Klassisch (Canvas2D): 47 ältere Effekte, die ohne WebGL auskommen. Sie dienen als Fallback für Geräte ohne WebGL2 und bleiben für bestehende Presets erhalten.\n- Eigene Presets: Sobald Sie eine Ebenen-Kombination speichern, erscheint sie hier als eigener Eintrag.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "32c2445a80",
+          "commit": "62c7beed61",
           "path": "src/content/blog/de/visualizer-effekte.html"
         }
-      ],
-      "approved": {
-        "hash": "41d4ef4bc3938dc9c3bef5535a32c88298af46980759978bbc3a6af6bed08be7",
-        "date": "2026-11-29",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "visualizer.anleitung.blog-visualizer-effekte-3.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "anleitung",
-      "status": "freigegeben",
-      "title": "Visualizer-Effekte: 169 Audio-Visualisierungen, Multi-Layer & Beat-Reaktionen im Browser: Die wichtigsten Effekt-Familien (Teil 1)",
+      "status": "entwurf",
+      "title": "Visualizer-Effekte: 170+ Audio-Visualisierungen, Multi-Layer & Beat-Reaktionen im Browser: Die wichtigsten Effekt-Familien (Teil 1)",
       "keywords": [
         "wichtigsten",
         "effekt",
@@ -510,28 +500,23 @@
         "multi"
       ],
       "public_url": "https://kodinitools.com/blog/visualizer-effekte/",
-      "content": "Spektrum und Wellenform\nDie Basis jeder Visualisierung: „Balken\", „Balken gespiegelt\" und „Radiale Balken\" zeigen das Frequenzspektrum als Säulen, im Kreis oder gespiegelt um die Mittellinie. „Wellenform\" zeichnet das echte Zeitsignal als leuchtende Linie mit Geisterspuren, „Saiten\" lässt Linien wie gestimmte Saiten vibrieren, und „LED-Pegelmeter\" baut die bekannte Grün-Gelb-Rot-Kette mit Peak-Hold nach. „Audio-Landschaft\" rollt die Spektrum-Historie als Gebirge auf den Betrachter zu, bei dem der Bass die Berge aufwirft.\nRinge, Kerne und Pulse\nBei „Puls-Ringe\" dehnen sich Ringe aus einem schlagenden Kern aus, moduliert vom Spektrum. „Zentrifugale Ringe\" geht einen Schritt weiter: Jeder Frame des Spektrums wird als eigener Ring geboren und wandert nach aussen, so dass ein Beat zu einer dicken Welle wird. „Audio-Kugel\" ist eine per Raymarching gezeichnete Kugel, deren Oberfläche vom Spektrum verformt wird, und „Blobs\" lässt weiche Kugeln verschmelzen und wieder auseinanderplatzen, wobei der Bass sie aufbläht.\nLicht, Bühne und Laser\nNeben „Lichtstrahlen\" gibt es eine ganze Bühnenausstattung: „Bühnen-Scheinwerfer\" leuchten von einer Traverse durch Nebel nach unten, „Rampenlicht\" strahlt vom Bühnenrand nach oben, „Eck-Scheinwerfer\", „Seiten-Scheinwerfer\" und „Suchscheinwerfer\" schwenken ihre Kegel zum Beat. Die „Lichtorgel\" zitiert die 70er mit drei Milchglasfeldern für Bass, Mitten und Höhen. Elf Laser-Effekte, von „Laser-Fächer\" über „Laser-Spirograph\" bis „Laser-Oszilloskop\", zeichnen dünne Strahlen in Nebel, bei denen Bass und Mitten die Geometrie bestimmen und Onsets die Figur neu ausrichten. Dazu kommen vier Disco-Effekte mit Spiegelkugel, Lichtreflexen und beleuchtetem Tanzboden.\nTunnel und Raum\n„Tunnel\" fliegt durch eine sich windende, mit Rauschen texturierte Röhre, die sich bei jedem Onset verdreht. „Waben-Tunnel\" kleidet die Röhre mit Sechsecken aus, die je nach Frequenzband aufleuchten. „Sternentor\" stapelt konzentrische Ringe aus leuchtenden Segmenten, die sich in eigener Geschwindigkeit und Richtung drehen. Für den Weltraum gibt es „Warp-Sterne\" mit Hyperraum-Streifen, „Galaxie\" mit rotierenden Spiralarmen und „Partikelsturm\" mit tausenden Partikeln, die bei jedem Beat nach aussen platzen. „Neon-Grid\" liefert den Synthwave-Boden mit gestreifter Sonne am Horizont.\nMandala, Fraktale und Geometrie",
+      "content": "Spektrum und Wellenform\nDie Basis jeder Visualisierung: „Balken\", „Balken gespiegelt\" und „Radiale Balken\" zeigen das Frequenzspektrum als Säulen, im Kreis oder gespiegelt um die Mittellinie. „Wellenform\" zeichnet das echte Zeitsignal als leuchtende Linie mit Geisterspuren, „Saiten\" lässt Linien wie gestimmte Saiten vibrieren, und „LED-Pegelmeter\" baut die bekannte Grün-Gelb-Rot-Kette mit Peak-Hold nach. „Audio-Landschaft\" rollt die Spektrum-Historie als Gebirge auf den Betrachter zu, bei dem der Bass die Berge aufwirft.\nRinge, Kerne und Pulse\nBei „Puls-Ringe\" dehnen sich Ringe aus einem schlagenden Kern aus, moduliert vom Spektrum. „Zentrifugale Ringe\" geht einen Schritt weiter: Jeder Frame des Spektrums wird als eigener Ring geboren und wandert nach aussen, so dass ein Beat zu einer dicken Welle wird. „Audio-Kugel\" ist eine per Raymarching gezeichnete Kugel, deren Oberfläche vom Spektrum verformt wird, und „Blobs\" lässt weiche Kugeln verschmelzen und wieder auseinanderplatzen, wobei der Bass sie aufbläht.\nLicht, Bühne und Laser\nNeben „Lichtstrahlen\" gibt es eine ganze Bühnenausstattung: „Bühnen-Scheinwerfer\" leuchten von einer Traverse durch Nebel nach unten, „Rampenlicht\" strahlt vom Bühnenrand nach oben, „Eck-Scheinwerfer\", „Seiten-Scheinwerfer\" und „Suchscheinwerfer\" schwenken ihre Kegel zum Beat. Die „Lichtorgel\" zitiert die 70er mit drei Milchglasfeldern für Bass, Mitten und Höhen. 16 Laser-Effekte, von „Laser-Fächer\" über „Laser-Spirograph\" bis „Laser-Oszilloskop\", zeichnen dünne Strahlen in Nebel, bei denen Bass und Mitten die Geometrie bestimmen und Onsets die Figur neu ausrichten. Fünf Laser-Smileys zeichnen fröhliche, zwinkernde, lachende, coole oder staunende Gesichter. Dazu kommen vier Disco-Effekte mit Spiegelkugel, Lichtreflexen und beleuchtetem Tanzboden.\nTunnel und Raum",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "32c2445a80",
+          "commit": "62c7beed61",
           "path": "src/content/blog/de/visualizer-effekte.html"
         }
-      ],
-      "approved": {
-        "hash": "22c14a94483e4a7f0a5a6728ccda90c66be1b5cebb8d010c22c1ab84601bc757",
-        "date": "2026-11-29",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "visualizer.anleitung.blog-visualizer-effekte-4.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "anleitung",
-      "status": "freigegeben",
-      "title": "Visualizer-Effekte: 169 Audio-Visualisierungen, Multi-Layer & Beat-Reaktionen im Browser: Die wichtigsten Effekt-Familien (Teil 2)",
+      "status": "entwurf",
+      "title": "Visualizer-Effekte: 170+ Audio-Visualisierungen, Multi-Layer & Beat-Reaktionen im Browser: Die wichtigsten Effekt-Familien (Teil 2)",
       "keywords": [
         "wichtigsten",
         "effekt",
@@ -543,28 +528,51 @@
         "multi"
       ],
       "public_url": "https://kodinitools.com/blog/visualizer-effekte/",
-      "content": "„Mandala\" verzerrt Rauschen kaleidoskopisch und legt Spektrum-Ringe um einen Bass-Kern. „Fraktal-Blüte\" faltet ein Fraktal, dessen Abstände mit dem Bass atmen und dessen Rotation den Onsets folgt. „Blume des Lebens\" ist ein Kreisgitter, das von innen nach aussen aufleuchtet. „Cymatics\" zeigt Chladni-Figuren einer schwingenden Platte, „Interferenz\" lässt kreisende Wellenquellen Moiré-Muster bilden, „Kristallzellen\" leuchtet ein Voronoi-Netz an den Kanten mit den Höhen und in den Kernen mit dem Bass, und „Neon-Labyrinth\" zieht endlose Kurven aus Truchet-Kacheln, die bei jedem Onset kippen.\nNatur, Feuer und Feuerwerk\nSechs Aurora-Effekte, von „Nordlicht-Vorhang\" über „Nordlicht-Spiegelung\" mit See bis „Nordlicht-Wirbel\", bringen ruhige Farbschleier für Ambient und Chill-out. „Feuer\" lässt Flammen von unten aufsteigen, die beim Bass brüllen und bei den Höhen Funken werfen. Fünf Feuerwerk-Varianten, darunter Pfingstrose, Weiden, Ringe, Fontänen und ein „Finale\" mit Himmelsblitz, starten bei jedem Onset eine Rakete. „Blitze\" schlagen bei Beats vom Zentrum zum Rand ein, „Matrix-Regen\" lässt Zeichenkolonnen fallen.\nLED-Wände, Ziffern und Buchstaben\nWer den Look echter LED-Hardware sucht, findet „LED-Wand\" (3×3 und 5×5), „LED-Matrix\", „LED-Ring\", „LED-Streifen\", „LED-Blinder\", „LED-Sunstrip\" und „LED-Hexpanel\". Besonders für Countdowns und Intros: „LED-Ziffer 0\" bis „LED-Ziffer 9\" sowie „LED-Buchstabe A\" bis „E\" formen eine 5×7-Punktmatrix, bei der jede einzelne Lampe ihr eigenes Frequenzband hat, Bass unten, Höhen oben.\nPortrait-Effekte für eigene Bilder\nFünf Effekte nehmen ein Bild von der Leinwand oder aus der Galerie und machen es selbst zum Visualizer: „LED-Portrait\" rastert das Bild in runde LEDs, „Glitch-Portrait\" zerlegt es mit RGB-Versatz, verschobenen Zeilen und Scanlines, „Schallwellen-Portrait\" wölbt es mit dem Bass und kräuselt es mit den Höhen, „Konturen-Portrait\" zeigt nur leuchtende Kanten, und „Halbton-Portrait\" druckt es als Rasterpunkte, die mit dem Bass wachsen. Ideal für Cover-Art, Logos und Künstlerporträts.",
+      "content": "„Tunnel\" fliegt durch eine sich windende, mit Rauschen texturierte Röhre, die sich bei jedem Onset verdreht. „Waben-Tunnel\" kleidet die Röhre mit Sechsecken aus, die je nach Frequenzband aufleuchten. „Sternentor\" stapelt konzentrische Ringe aus leuchtenden Segmenten, die sich in eigener Geschwindigkeit und Richtung drehen. Für den Weltraum gibt es „Warp-Sterne\" mit Hyperraum-Streifen, „Galaxie\" mit rotierenden Spiralarmen und „Partikelsturm\" mit tausenden Partikeln, die bei jedem Beat nach aussen platzen. „Neon-Grid\" liefert den Synthwave-Boden mit gestreifter Sonne am Horizont.\nMandala, Fraktale und Geometrie\n„Mandala\" verzerrt Rauschen kaleidoskopisch und legt Spektrum-Ringe um einen Bass-Kern. „Fraktal-Blüte\" faltet ein Fraktal, dessen Abstände mit dem Bass atmen und dessen Rotation den Onsets folgt. „Blume des Lebens\" ist ein Kreisgitter, das von innen nach aussen aufleuchtet. „Cymatics\" zeigt Chladni-Figuren einer schwingenden Platte, „Interferenz\" lässt kreisende Wellenquellen Moiré-Muster bilden, „Kristallzellen\" leuchtet ein Voronoi-Netz an den Kanten mit den Höhen und in den Kernen mit dem Bass, und „Neon-Labyrinth\" zieht endlose Kurven aus Truchet-Kacheln, die bei jedem Onset kippen.\nNatur, Feuer und Feuerwerk\nSechs Aurora-Effekte, von „Nordlicht-Vorhang\" über „Nordlicht-Spiegelung\" mit See bis „Nordlicht-Wirbel\", bringen ruhige Farbschleier für Ambient und Chill-out. „Feuer\" lässt Flammen von unten aufsteigen, die beim Bass brüllen und bei den Höhen Funken werfen. Fünf Feuerwerk-Varianten, darunter Pfingstrose, Weiden, Ringe, Fontänen und ein „Finale\" mit Himmelsblitz, starten bei jedem Onset eine Rakete. „Blitze\" schlagen bei Beats vom Zentrum zum Rand ein, „Matrix-Regen\" lässt Zeichenkolonnen fallen.\nLED-Wände, Ziffern und Buchstaben\nWer den Look echter LED-Hardware sucht, findet „LED-Wand\" (3×3 und 5×5), „LED-Matrix\", „LED-Ring\", „LED-Streifen\", „LED-Blinder\", „LED-Sunstrip\" und „LED-Hexpanel\". Besonders für Countdowns und Intros: „LED-Ziffer 0\" bis „LED-Ziffer 9\" sowie „LED-Buchstabe A\" bis „Z\" formen eine 5×7-Punktmatrix, bei der jede einzelne Lampe ihr eigenes Frequenzband hat, Bass unten, Höhen oben. „LED-Zahlen\" zeigt mehrstellige Zahlen, die Uhrzeit oder einen Countdown, „LED-Text\" ganze Wörter. Fünf „LED-Rahmen\" legen einen Lampenkranz um den Bildrand, als Lauflicht, Spektrum, VU-Meter, Beat-Puls oder Regenbogen.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "32c2445a80",
+          "commit": "62c7beed61",
           "path": "src/content/blog/de/visualizer-effekte.html"
         }
-      ],
-      "approved": {
-        "hash": "89b7341cf4206ae35dd66285adc749a5b4934de3f7af964d3e9aaa6b5c57db77",
-        "date": "2026-11-29",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "visualizer.anleitung.blog-visualizer-effekte-5.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "anleitung",
-      "status": "freigegeben",
-      "title": "Visualizer-Effekte: 169 Audio-Visualisierungen, Multi-Layer & Beat-Reaktionen im Browser: Multi-Layer: Effekte übereinanderlegen",
+      "status": "entwurf",
+      "title": "Visualizer-Effekte: 170+ Audio-Visualisierungen, Multi-Layer & Beat-Reaktionen im Browser: Die wichtigsten Effekt-Familien (Teil 3)",
+      "keywords": [
+        "wichtigsten",
+        "effekt",
+        "familien",
+        "visualizer",
+        "effekte",
+        "audio",
+        "visualisierungen",
+        "multi"
+      ],
+      "public_url": "https://kodinitools.com/blog/visualizer-effekte/",
+      "content": "Portrait-Effekte für eigene Bilder\nFünf Effekte nehmen ein Bild von der Leinwand oder aus der Galerie und machen es selbst zum Visualizer: „LED-Portrait\" rastert das Bild in runde LEDs, „Glitch-Portrait\" zerlegt es mit RGB-Versatz, verschobenen Zeilen und Scanlines, „Schallwellen-Portrait\" wölbt es mit dem Bass und kräuselt es mit den Höhen, „Konturen-Portrait\" zeigt nur leuchtende Kanten, und „Halbton-Portrait\" druckt es als Rasterpunkte, die mit dem Bass wachsen. Ideal für Cover-Art, Logos und Künstlerporträts.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "62c7beed61",
+          "path": "src/content/blog/de/visualizer-effekte.html"
+        }
+      ]
+    },
+    {
+      "id": "visualizer.anleitung.blog-visualizer-effekte-6.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Visualizer-Effekte: 170+ Audio-Visualisierungen, Multi-Layer & Beat-Reaktionen im Browser: Multi-Layer: Effekte übereinanderlegen",
       "keywords": [
         "multi",
         "layer",
@@ -581,23 +589,18 @@
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "32c2445a80",
+          "commit": "62c7beed61",
           "path": "src/content/blog/de/visualizer-effekte.html"
         }
-      ],
-      "approved": {
-        "hash": "8adf269937c61bfcb9f13082847b74ffeffcc83f8adfcad945920fd27a57e2e0",
-        "date": "2026-11-29",
-        "by": "kodini"
-      }
+      ]
     },
     {
-      "id": "visualizer.anleitung.blog-visualizer-effekte-6.de",
+      "id": "visualizer.anleitung.blog-visualizer-effekte-7.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "anleitung",
-      "status": "freigegeben",
-      "title": "Visualizer-Effekte: 169 Audio-Visualisierungen, Multi-Layer & Beat-Reaktionen im Browser: Beat-Reaktionen: Was die Effekte zum Tanzen bringt",
+      "status": "entwurf",
+      "title": "Visualizer-Effekte: 170+ Audio-Visualisierungen, Multi-Layer & Beat-Reaktionen im Browser: Beat-Reaktionen: Was die Effekte zum Tanzen …",
       "keywords": [
         "beat",
         "reaktionen",
@@ -614,23 +617,18 @@
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "32c2445a80",
+          "commit": "62c7beed61",
           "path": "src/content/blog/de/visualizer-effekte.html"
         }
-      ],
-      "approved": {
-        "hash": "fe4ee6c206812462315b1ae947d31440c84f020dca00611b8948e1f5f1c04d31",
-        "date": "2026-12-12",
-        "by": "kodini"
-      }
+      ]
     },
     {
-      "id": "visualizer.anleitung.blog-visualizer-effekte-7.de",
+      "id": "visualizer.anleitung.blog-visualizer-effekte-8.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "anleitung",
-      "status": "freigegeben",
-      "title": "Visualizer-Effekte: 169 Audio-Visualisierungen, Multi-Layer & Beat-Reaktionen im Browser: Schritt-für-Schritt: Eine Effekt-Szene aufbauen",
+      "status": "entwurf",
+      "title": "Visualizer-Effekte: 170+ Audio-Visualisierungen, Multi-Layer & Beat-Reaktionen im Browser: Schritt-für-Schritt: Eine Effekt-Szene aufbauen",
       "keywords": [
         "schritt",
         "effekt",
@@ -647,23 +645,18 @@
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "32c2445a80",
+          "commit": "62c7beed61",
           "path": "src/content/blog/de/visualizer-effekte.html"
         }
-      ],
-      "approved": {
-        "hash": "0d68a2a5649bcc9e554849099855224f0bc258a919d029c2ce54a8c249b07daa",
-        "date": "2026-11-29",
-        "by": "kodini"
-      }
+      ]
     },
     {
-      "id": "visualizer.anleitung.blog-visualizer-effekte-8.de",
+      "id": "visualizer.anleitung.blog-visualizer-effekte-9.de",
       "tool_id": "visualizer",
       "lang": "de",
       "topic": "anleitung",
-      "status": "freigegeben",
-      "title": "Visualizer-Effekte: 169 Audio-Visualisierungen, Multi-Layer & Beat-Reaktionen im Browser: Mehr als Effekte: Text, Bilder, Lauftext",
+      "status": "entwurf",
+      "title": "Visualizer-Effekte: 170+ Audio-Visualisierungen, Multi-Layer & Beat-Reaktionen im Browser: Mehr als Effekte: Text, Bilder, Lauftext",
       "keywords": [
         "mehr",
         "effekte",
@@ -680,48 +673,10 @@
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "32c2445a80",
+          "commit": "62c7beed61",
           "path": "src/content/blog/de/visualizer-effekte.html"
         }
-      ],
-      "approved": {
-        "hash": "43676381014cceabc5d6832044814a0dfa6e43ce7011ea7fb77c67ddda1ad0bb",
-        "date": "2026-11-29",
-        "by": "kodini"
-      }
-    },
-    {
-      "id": "visualizer.anleitung.blog-visualizer-effekte-9.de",
-      "tool_id": "visualizer",
-      "lang": "de",
-      "topic": "anleitung",
-      "status": "freigegeben",
-      "title": "Visualizer-Effekte: 169 Audio-Visualisierungen, Multi-Layer & Beat-Reaktionen im Browser: Datenschutz: Privacy First",
-      "keywords": [
-        "datenschutz",
-        "privacy",
-        "first",
-        "visualizer",
-        "effekte",
-        "audio",
-        "visualisierungen",
-        "multi"
-      ],
-      "public_url": "https://kodinitools.com/blog/visualizer-effekte/",
-      "content": "Audio-Analyse, Effekt-Berechnung und Aufnahme laufen vollständig lokal in Ihrem Browser über Web Audio API, Canvas und WebGL. Ihre Audiodatei wird nicht hochgeladen. Nur die optionalen Server-Exporte, also die MP4-Konvertierung, der GIF-Export und der HQ-Frame-Export, senden das fertige Video beziehungsweise die gerenderten Einzelbilder an den KodiniTools-Server, wo die Dateien nach einer Stunde automatisch gelöscht werden. Wer das nicht möchte, nutzt den direkten WebM-Download und bleibt komplett im Browser.",
-      "facts": [],
-      "provenance": [
-        {
-          "repo": "Kodinitools-Home",
-          "commit": "32c2445a80",
-          "path": "src/content/blog/de/visualizer-effekte.html"
-        }
-      ],
-      "approved": {
-        "hash": "5d31259b57623c4d3a2e889006801b42d8cd07b41e9b845fdf2d0f3ecc73ba2a",
-        "date": "2026-11-29",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "visualizer.anleitung.blog-musik-video-tiktok-1.en",
@@ -1151,8 +1106,8 @@
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "anleitung",
-      "status": "freigegeben",
-      "title": "Visualizer Effects: 169 Audio Visualizations, Multi-Layer & Beat Reactions in Your Browser",
+      "status": "entwurf",
+      "title": "Visualizer Effects: 170+ Audio Visualizations, Multi-Layer & Beat Reactions in Your Browser",
       "keywords": [
         "visualizer",
         "effects",
@@ -1164,30 +1119,25 @@
         "reactions"
       ],
       "public_url": "https://kodinitools.com/en/blog/visualizer-effects/",
-      "content": "An audio visualizer is only as good as its effects. The KodiniTools Audio Visualizer ships 169 of them: classic spectrum bars, pulsing rings, light rays, tunnels, mandalas, stage lights, lasers, fireworks and northern lights. Most effects run as GPU presets via WebGL directly on your graphics card, can be stacked as layers and react to bass, mids, treble or only to the beat. This guide walks through the effect families, shows how to combine them and how to export the result as a video.",
+      "content": "An audio visualizer is only as good as its effects. The KodiniTools Audio Visualizer ships more than 170 of them: classic spectrum bars, pulsing rings, light rays, tunnels, mandalas, stage lights, lasers, LED digits and letters, fireworks and northern lights. Most effects run as GPU presets via WebGL directly on your graphics card, can be stacked as layers and react to bass, mids, treble or only to the beat. This guide walks through the effect families, shows how to combine them and how to export the result as a video.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "32c2445a80",
+          "commit": "62c7beed61",
           "path": "src/content/blog/en/visualizer-effects.html"
         }
-      ],
-      "approved": {
-        "hash": "7f864b7ebe7dc91f9ad4bec33e6affc23357384dbaaa733e587f9ccf7aa97bc3",
-        "date": "2026-11-29",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "visualizer.anleitung.blog-visualizer-effekte-2.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "anleitung",
-      "status": "freigegeben",
-      "title": "Visualizer Effects: 169 Audio Visualizations, Multi-Layer & Beat Reactions in Your Browser: Four Effect Groups at a Glance",
+      "status": "entwurf",
+      "title": "Visualizer Effects: 170+ Audio Visualizations, Multi-Layer & Beat Reactions in Your Browser: Seven Effect Groups at a Glance",
       "keywords": [
-        "four",
+        "seven",
         "effect",
         "groups",
         "glance",
@@ -1197,28 +1147,23 @@
         "visualizations"
       ],
       "public_url": "https://kodinitools.com/en/blog/visualizer-effects/",
-      "content": "The effect picker is organised into four groups. The number in the list header always shows how many effects are currently available.\n- GPU Presets: The largest block. These effects are computed as shaders on the graphics card and stay smooth even in demanding scenes. They cover spectrum, geometry, light, laser, LED, disco, fireworks and aurora.\n- Portrait (image): Five effects that take one of your own images, such as a photo or logo, and distort, glitch or dissolve it into LED dots in time with the music.\n- Classic (Canvas2D): 47 older effects that work without WebGL. They serve as a fallback on devices without WebGL2 and keep existing presets working.\n- My Presets: As soon as you save a layer combination, it shows up here as its own entry.",
+      "content": "The effect picker is organised into seven collapsible groups, plus your own presets. The number in each group header shows how many effects are currently available. The search finds an effect directly by its name.\n- GPU Presets: The largest block with 66 effects. They are computed as shaders on the graphics card and stay smooth even in demanding scenes. They cover spectrum, geometry, light, LED, disco, fireworks and aurora.\n- Laser: 16 laser shows in time with the music, including five laser smileys.\n- LED Digits: The digits 0 to 9 in LED style and “LED Numbers” for multi-digit numbers, the time and a countdown.\n- LED Letters: The letters A to Z in LED style and “LED Text” for whole words.\n- LED Frames: Five lamp borders along the edge of the image, such as a chaser, spectrum, VU meter, beat pulse or rainbow.\n- Portrait (image): Five effects that take one of your own images, such as a photo or logo, and distort, glitch or dissolve it into LED dots in time with the music.\n- Classic (Canvas2D): 47 older effects that work without WebGL. They serve as a fallback on devices without WebGL2 and keep existing presets working.\n- My Presets: As soon as you save a layer combination, it shows up here as its own entry.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "32c2445a80",
+          "commit": "62c7beed61",
           "path": "src/content/blog/en/visualizer-effects.html"
         }
-      ],
-      "approved": {
-        "hash": "9d56808fcaac24ed6df28ba89ffffbb92d605e5c5e63aad918dbd29a1e872368",
-        "date": "2026-11-29",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "visualizer.anleitung.blog-visualizer-effekte-3.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "anleitung",
-      "status": "freigegeben",
-      "title": "Visualizer Effects: 169 Audio Visualizations, Multi-Layer & Beat Reactions in Your Browser: The Most Important Effect Families (part 1)",
+      "status": "entwurf",
+      "title": "Visualizer Effects: 170+ Audio Visualizations, Multi-Layer & Beat Reactions in Your Browser: The Most Important Effect Families (part 1)",
       "keywords": [
         "most",
         "important",
@@ -1230,28 +1175,23 @@
         "visualizations"
       ],
       "public_url": "https://kodinitools.com/en/blog/visualizer-effects/",
-      "content": "Spectrum and Waveform\nThe foundation of every visualization: \"Bars\", \"Bars mirrored\" and \"Radial Bars\" show the frequency spectrum as columns, in a circle or mirrored around the centre line. \"Waveform\" draws the real time-domain signal as a glowing line with ghost traces, \"Strings\" makes lines vibrate like tuned strings, and \"LED Level Meter\" recreates the familiar green-yellow-red chain with peak hold. \"Audio Landscape\" rolls the spectrum history towards the viewer as a mountain range where bass raises the peaks.\nRings, Cores and Pulses\nIn \"Pulse Rings\", rings expand from a beating core, modulated by the spectrum. \"Centrifugal Rings\" goes one step further: every frame of the spectrum is born as its own ring and travels outward, so a beat becomes a thick wave. \"Audio Sphere\" is a raymarched sphere whose surface is displaced by the spectrum, and \"Blobs\" lets soft spheres merge and pop apart again while the bass inflates them.\nLight, Stage and Laser\nBeyond \"Light Rays\" there is a whole stage rig: \"Stage Lights\" shine down through fog from a truss, \"Footlights\" beam upward from the stage edge, and \"Corner Beams\", \"Side Lights\" and \"Searchlights\" swing their cones to the beat. The \"Colour Organ\" quotes the 70s with three frosted panels for bass, mids and treble. Eleven laser effects, from \"Laser Fan\" through \"Laser Spirograph\" to \"Laser Oscilloscope\", draw thin beams in fog where bass and mids set the geometry and onsets re-orient the figure. Four disco effects add a mirror ball, sweeping reflections and a lit dance floor.\nTunnels and Space\n\"Tunnel\" flies through a twisting, noise-textured tube that twists on every onset. \"Honeycomb Tunnel\" lines the tube with hexagons that light up per frequency band. \"Stargate\" stacks concentric rings of glowing segments, each rotating at its own speed and direction. For outer space there are \"Warp Stars\" with hyperspace streaks, \"Galaxy\" with rotating spiral arms and \"Particle Storm\" with thousands of particles that burst outward on every beat. \"Neon Grid\" delivers the synthwave floor with a striped sun on the horizon.\nMandala, Fractals and Geometry",
+      "content": "Spectrum and Waveform\nThe foundation of every visualization: \"Bars\", \"Bars mirrored\" and \"Radial Bars\" show the frequency spectrum as columns, in a circle or mirrored around the centre line. \"Waveform\" draws the real time-domain signal as a glowing line with ghost traces, \"Strings\" makes lines vibrate like tuned strings, and \"LED Level Meter\" recreates the familiar green-yellow-red chain with peak hold. \"Audio Landscape\" rolls the spectrum history towards the viewer as a mountain range where bass raises the peaks.\nRings, Cores and Pulses\nIn \"Pulse Rings\", rings expand from a beating core, modulated by the spectrum. \"Centrifugal Rings\" goes one step further: every frame of the spectrum is born as its own ring and travels outward, so a beat becomes a thick wave. \"Audio Sphere\" is a raymarched sphere whose surface is displaced by the spectrum, and \"Blobs\" lets soft spheres merge and pop apart again while the bass inflates them.\nLight, Stage and Laser\nBeyond \"Light Rays\" there is a whole stage rig: \"Stage Lights\" shine down through fog from a truss, \"Footlights\" beam upward from the stage edge, and \"Corner Beams\", \"Side Lights\" and \"Searchlights\" swing their cones to the beat. The \"Colour Organ\" quotes the 70s with three frosted panels for bass, mids and treble. 16 laser effects, from \"Laser Fan\" through \"Laser Spirograph\" to \"Laser Oscilloscope\", draw thin beams in fog where bass and mids set the geometry and onsets re-orient the figure. Five laser smileys draw happy, winking, laughing, cool or surprised faces. Four disco effects add a mirror ball, sweeping reflections and a lit dance floor.\nTunnels and Space\n\"Tunnel\" flies through a twisting, noise-textured tube that twists on every onset. \"Honeycomb Tunnel\" lines the tube with hexagons that light up per frequency band. \"Stargate\" stacks concentric rings of glowing segments, each rotating at its own speed and direction. For outer space there are \"Warp Stars\" with hyperspace streaks, \"Galaxy\" with rotating spiral arms and \"Particle Storm\" with thousands of particles that burst outward on every beat. \"Neon Grid\" delivers the synthwave floor with a striped sun on the horizon.\nMandala, Fractals and Geometry",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "32c2445a80",
+          "commit": "62c7beed61",
           "path": "src/content/blog/en/visualizer-effects.html"
         }
-      ],
-      "approved": {
-        "hash": "2c3b267d9345eacb593952ab32bc7b39e9c9a471186e99c534fdad3d4d98d769",
-        "date": "2026-11-29",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "visualizer.anleitung.blog-visualizer-effekte-4.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "anleitung",
-      "status": "freigegeben",
-      "title": "Visualizer Effects: 169 Audio Visualizations, Multi-Layer & Beat Reactions in Your Browser: The Most Important Effect Families (part 2)",
+      "status": "entwurf",
+      "title": "Visualizer Effects: 170+ Audio Visualizations, Multi-Layer & Beat Reactions in Your Browser: The Most Important Effect Families (part 2)",
       "keywords": [
         "most",
         "important",
@@ -1263,28 +1203,23 @@
         "visualizations"
       ],
       "public_url": "https://kodinitools.com/en/blog/visualizer-effects/",
-      "content": "\"Mandala\" warps noise kaleidoscopically and places spectrum rings around a bass core. \"Fractal Bloom\" folds a fractal whose distances breathe with the bass and whose rotation follows the onsets. \"Flower of Life\" is a circle lattice that lights up from the inside out. \"Cymatics\" shows Chladni figures of a vibrating plate, \"Interference\" lets orbiting wave sources form moiré patterns, \"Crystal Cells\" lights a Voronoi mesh at the edges with treble and in the cores with bass, and \"Neon Maze\" draws endless curves from Truchet tiles that flip on every onset.\nNature, Fire and Fireworks\nSix aurora effects, from \"Northern Lights Curtain\" through \"Northern Lights Lake\" to \"Aurora Swirl\", bring calm colour veils for ambient and chill-out. \"Fire\" sends flames up from the bottom that roar on bass and throw embers on treble. Five fireworks variants, including peony, willow, rings, fountains and a \"Grand Finale\" with a sky flash, launch a rocket on every onset. \"Lightning\" strikes from the centre to the edge on beats, \"Matrix Rain\" lets columns of glyphs fall.\nLED Walls, Digits and Letters\nIf you want the look of real LED hardware, there are \"LED Wall\" (3×3 and 5×5), \"LED Matrix\", \"LED Ring\", \"LED Strips\", \"LED Blinder\", \"LED Sunstrip\" and \"LED Hex Panel\". Especially for countdowns and intros: \"LED Digit 0\" to \"LED Digit 9\" and \"LED Letter A\" to \"E\" form a 5×7 dot matrix where every single lamp has its own frequency band, bass at the bottom, treble at the top.\nPortrait Effects for Your Own Images\nFive effects take an image from the canvas or the gallery and turn it into the visualizer itself: \"LED Portrait\" rasterises the image into round LEDs, \"Glitch Portrait\" tears it apart with RGB split, displaced rows and scanlines, \"Sound-Wave Portrait\" bulges it with the bass and ripples it with the treble, \"Contour Portrait\" shows only glowing edges, and \"Halftone Portrait\" prints it as dots that grow with the bass. Ideal for cover art, logos and artist portraits.",
+      "content": "\"Mandala\" warps noise kaleidoscopically and places spectrum rings around a bass core. \"Fractal Bloom\" folds a fractal whose distances breathe with the bass and whose rotation follows the onsets. \"Flower of Life\" is a circle lattice that lights up from the inside out. \"Cymatics\" shows Chladni figures of a vibrating plate, \"Interference\" lets orbiting wave sources form moiré patterns, \"Crystal Cells\" lights a Voronoi mesh at the edges with treble and in the cores with bass, and \"Neon Maze\" draws endless curves from Truchet tiles that flip on every onset.\nNature, Fire and Fireworks\nSix aurora effects, from \"Northern Lights Curtain\" through \"Northern Lights Lake\" to \"Aurora Swirl\", bring calm colour veils for ambient and chill-out. \"Fire\" sends flames up from the bottom that roar on bass and throw embers on treble. Five fireworks variants, including peony, willow, rings, fountains and a \"Grand Finale\" with a sky flash, launch a rocket on every onset. \"Lightning\" strikes from the centre to the edge on beats, \"Matrix Rain\" lets columns of glyphs fall.\nLED Walls, Digits and Letters\nIf you want the look of real LED hardware, there are \"LED Wall\" (3×3 and 5×5), \"LED Matrix\", \"LED Ring\", \"LED Strips\", \"LED Blinder\", \"LED Sunstrip\" and \"LED Hex Panel\". Especially for countdowns and intros: \"LED Digit 0\" to \"LED Digit 9\" and \"LED Letter A\" to \"Z\" form a 5×7 dot matrix where every single lamp has its own frequency band, bass at the bottom, treble at the top. \"LED Numbers\" shows multi-digit numbers, the time or a countdown, \"LED Text\" whole words. Five \"LED Frame\" effects put a ring of lamps around the edge of the image, as a chaser, spectrum, VU meter, beat pulse or rainbow.\nPortrait Effects for Your Own Images\nFive effects take an image from the canvas or the gallery and turn it into the visualizer itself: \"LED Portrait\" rasterises the image into round LEDs, \"Glitch Portrait\" tears it apart with RGB split, displaced rows and scanlines, \"Sound-Wave Portrait\" bulges it with the bass and ripples it with the treble, \"Contour Portrait\" shows only glowing edges, and \"Halftone Portrait\" prints it as dots that grow with the bass. Ideal for cover art, logos and artist portraits.",
       "facts": [],
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "32c2445a80",
+          "commit": "62c7beed61",
           "path": "src/content/blog/en/visualizer-effects.html"
         }
-      ],
-      "approved": {
-        "hash": "689fbd47383542f0ba2e80a34f8d2e01800f97d96340a1cdfd71a0bbc9ae6352",
-        "date": "2026-11-29",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "visualizer.anleitung.blog-visualizer-effekte-5.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "anleitung",
-      "status": "freigegeben",
-      "title": "Visualizer Effects: 169 Audio Visualizations, Multi-Layer & Beat Reactions in Your Browser: Multi-Layer: Stacking Effects",
+      "status": "entwurf",
+      "title": "Visualizer Effects: 170+ Audio Visualizations, Multi-Layer & Beat Reactions in Your Browser: Multi-Layer: Stacking Effects",
       "keywords": [
         "multi",
         "layer",
@@ -1301,23 +1236,18 @@
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "32c2445a80",
+          "commit": "62c7beed61",
           "path": "src/content/blog/en/visualizer-effects.html"
         }
-      ],
-      "approved": {
-        "hash": "d3ec23977b8b70b34c293b4cad7064589bf2c2736f4cb842743b1ec1c17ffe69",
-        "date": "2026-11-29",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "visualizer.anleitung.blog-visualizer-effekte-6.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "anleitung",
-      "status": "freigegeben",
-      "title": "Visualizer Effects: 169 Audio Visualizations, Multi-Layer & Beat Reactions in Your Browser: Beat Reactions: What Makes the Effects Dance",
+      "status": "entwurf",
+      "title": "Visualizer Effects: 170+ Audio Visualizations, Multi-Layer & Beat Reactions in Your Browser: Beat Reactions: What Makes the Effects Dance",
       "keywords": [
         "beat",
         "reactions",
@@ -1334,23 +1264,18 @@
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "32c2445a80",
+          "commit": "62c7beed61",
           "path": "src/content/blog/en/visualizer-effects.html"
         }
-      ],
-      "approved": {
-        "hash": "00e56c51ade65f90d1e5dcb08ebd4d6826c6f618940a4fc4ffce8988620f5e03",
-        "date": "2026-12-12",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "visualizer.anleitung.blog-visualizer-effekte-7.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "anleitung",
-      "status": "freigegeben",
-      "title": "Visualizer Effects: 169 Audio Visualizations, Multi-Layer & Beat Reactions in Your Browser: Step by Step: Building an Effect Scene",
+      "status": "entwurf",
+      "title": "Visualizer Effects: 170+ Audio Visualizations, Multi-Layer & Beat Reactions in Your Browser: Step by Step: Building an Effect Scene",
       "keywords": [
         "step",
         "building",
@@ -1367,23 +1292,18 @@
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "32c2445a80",
+          "commit": "62c7beed61",
           "path": "src/content/blog/en/visualizer-effects.html"
         }
-      ],
-      "approved": {
-        "hash": "52ef8ce1259a43f8e0ed1c0a4ad77e99fb37851e81e0ca52d2f8e141c7fd414f",
-        "date": "2026-11-29",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "visualizer.anleitung.blog-visualizer-effekte-8.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "anleitung",
-      "status": "freigegeben",
-      "title": "Visualizer Effects: 169 Audio Visualizations, Multi-Layer & Beat Reactions in Your Browser: More Than Effects: Text, Images, Ticker",
+      "status": "entwurf",
+      "title": "Visualizer Effects: 170+ Audio Visualizations, Multi-Layer & Beat Reactions in Your Browser: More Than Effects: Text, Images, Ticker",
       "keywords": [
         "than",
         "effects",
@@ -1400,23 +1320,18 @@
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "32c2445a80",
+          "commit": "62c7beed61",
           "path": "src/content/blog/en/visualizer-effects.html"
         }
-      ],
-      "approved": {
-        "hash": "2e6640ecce5bcaf29b07e6a247d42a2f75a1203937ee4cfdab5fdfe0e4df3b08",
-        "date": "2026-11-29",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "visualizer.anleitung.blog-visualizer-effekte-9.en",
       "tool_id": "visualizer",
       "lang": "en",
       "topic": "anleitung",
-      "status": "freigegeben",
-      "title": "Visualizer Effects: 169 Audio Visualizations, Multi-Layer & Beat Reactions in Your Browser: Privacy: Privacy First",
+      "status": "entwurf",
+      "title": "Visualizer Effects: 170+ Audio Visualizations, Multi-Layer & Beat Reactions in Your Browser: Privacy: Privacy First",
       "keywords": [
         "privacy",
         "first",
@@ -1433,15 +1348,10 @@
       "provenance": [
         {
           "repo": "Kodinitools-Home",
-          "commit": "32c2445a80",
+          "commit": "62c7beed61",
           "path": "src/content/blog/en/visualizer-effects.html"
         }
-      ],
-      "approved": {
-        "hash": "edada1249b005edeabcc94b6693c133bdd06f143fbfbb0b2251ca1470a147dbb",
-        "date": "2026-11-29",
-        "by": "kodini"
-      }
+      ]
     },
     {
       "id": "visualizer.faq.faq-items-0-question.de",
@@ -1840,6 +1750,34 @@
         "date": "2026-11-29",
         "by": "kodini"
       }
+    },
+    {
+      "id": "visualizer.anleitung.blog-visualizer-effekte-10.de",
+      "tool_id": "visualizer",
+      "lang": "de",
+      "topic": "anleitung",
+      "status": "entwurf",
+      "title": "Visualizer-Effekte: 170+ Audio-Visualisierungen, Multi-Layer & Beat-Reaktionen im Browser: Datenschutz: Privacy First",
+      "keywords": [
+        "datenschutz",
+        "privacy",
+        "first",
+        "visualizer",
+        "effekte",
+        "audio",
+        "visualisierungen",
+        "multi"
+      ],
+      "public_url": "https://kodinitools.com/blog/visualizer-effekte/",
+      "content": "Audio-Analyse, Effekt-Berechnung und Aufnahme laufen vollständig lokal in Ihrem Browser über Web Audio API, Canvas und WebGL. Ihre Audiodatei wird nicht hochgeladen. Nur die optionalen Server-Exporte, also die MP4-Konvertierung, der GIF-Export und der HQ-Frame-Export, senden das fertige Video beziehungsweise die gerenderten Einzelbilder an den KodiniTools-Server, wo die Dateien nach einer Stunde automatisch gelöscht werden. Wer das nicht möchte, nutzt den direkten WebM-Download und bleibt komplett im Browser.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "62c7beed61",
+          "path": "src/content/blog/de/visualizer-effekte.html"
+        }
+      ]
     }
   ]
 }

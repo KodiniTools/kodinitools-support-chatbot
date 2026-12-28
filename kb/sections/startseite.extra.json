@@ -1,0 +1,641 @@
+{
+  "tool_id": "startseite",
+  "sections": [
+    {
+      "id": "startseite.bedienung.datei-ablegen.de",
+      "tool_id": "startseite",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Welches Tool passt zu meiner Datei? (Datei auf der Startseite ablegen)",
+      "keywords": [
+        "welches tool",
+        "passendes tool",
+        "datei ablegen",
+        "datei hier ablegen",
+        "datei prüfen",
+        "dateiformat erkennen",
+        "welches werkzeug",
+        "datei wählen",
+        "dropzone",
+        "weiß nicht welches tool ich nehmen soll",
+        "richtiges tool finden"
+      ],
+      "public_url": "https://kodinitools.com/",
+      "content": "Ziehen Sie die Datei auf der Startseite oben in das Feld „Datei hier ablegen“ oder tippen Sie auf „Datei wählen“ (auf dem Handy heisst das Feld „Welches Tool passt zu deiner Datei?“). Die Startseite erkennt die Art der Datei an der Dateiendung und zeigt passende Tools, das wichtigste zuerst.\nErkannt werden Audio (z. B. MP3, WAV, FLAC, OGG, M4A), Bilder (z. B. JPG, PNG, WebP, GIF, HEIC), Videos (z. B. MP4, WebM, MOV), PDF, Texte und Wiedergabelisten (M3U, PLS, XSPF). Sie können auch mehrere Dateien auf einmal ablegen; dann stehen Tools für viele Dateien oben.\nBei der Prüfung wird nichts hochgeladen, die Datei wird nur in Ihrem Browser angesehen. Läuft ein vorgeschlagenes Tool auf dem KodiniTools-Server in Deutschland, steht das als Hinweis am Vorschlag.\nMeldet die Startseite „Für dieses Format haben wir kein Tool“, kann keines der Tools die Datei öffnen; „Die Datei ist leer“ erscheint bei 0 Byte.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "62c7beed61",
+          "path": "src/islands/dropzone/HeroDropzone.vue"
+        },
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "62c7beed61",
+          "path": "src/islands/dropzone/match.ts"
+        },
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "62c7beed61",
+          "path": "src/i18n/home-ui.ts"
+        },
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "62c7beed61",
+          "path": "src/content/toolCatalog.ts"
+        }
+      ]
+    },
+    {
+      "id": "startseite.bedienung.datei-ablegen.en",
+      "tool_id": "startseite",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Which tool fits my file? (drop a file on the home page)",
+      "keywords": [
+        "which tool",
+        "matching tool",
+        "drop a file",
+        "drop a file here",
+        "check a file",
+        "detect file format",
+        "choose file",
+        "dropzone",
+        "where can i drop a file",
+        "find the right tool"
+      ],
+      "public_url": "https://kodinitools.com/en/",
+      "content": "Drag the file onto the “Drop a file here” area at the top of the home page, or tap “Choose file” (on a phone the area is called “Which tool fits your file?”). The home page recognises the kind of file by its extension and shows matching tools, the most important one first.\nIt recognises audio (e.g. MP3, WAV, FLAC, OGG, M4A), images (e.g. JPG, PNG, WebP, GIF, HEIC), videos (e.g. MP4, WebM, MOV), PDF, text files and playlists (M3U, PLS, XSPF). You can also drop several files at once; tools for many files are then listed first.\nNothing is uploaded for this check; the file is only looked at in your browser. If a suggested tool runs on the KodiniTools server in Germany, the suggestion says so.\nIf the page says “We have no tool for this format”, none of the tools can open the file; “The file is empty” appears for 0 bytes.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "62c7beed61",
+          "path": "src/islands/dropzone/HeroDropzone.vue"
+        },
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "62c7beed61",
+          "path": "src/islands/dropzone/match.ts"
+        },
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "62c7beed61",
+          "path": "src/i18n/home-ui.ts"
+        },
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "62c7beed61",
+          "path": "src/content/toolCatalog.ts"
+        }
+      ]
+    },
+    {
+      "id": "startseite.bedienung.datei-direkt-oeffnen.de",
+      "tool_id": "startseite",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Warum muss ich die Datei im Tool noch einmal auswählen?",
+      "keywords": [
+        "öffnet mit deiner datei",
+        "datei noch einmal auswählen",
+        "datei erneut wählen",
+        "datei übernehmen",
+        "datei direkt öffnen",
+        "datei wird nicht übernommen"
+      ],
+      "public_url": "https://kodinitools.com/",
+      "content": "Nur Tools mit dem Hinweis „Öffnet mit deiner Datei“ übernehmen die auf der Startseite abgelegte Datei direkt: Audio-Konverter, 19-Band EQ Pro, Audio-Normalizer, Audio-Schneider (eine Datei auf einmal) und Bildkonverter (eine Datei öffnet den Editor, mehrere die Stapelverarbeitung). Die Datei wird dafür im Speicher Ihres Browsers übergeben, nicht hochgeladen.\nBei allen anderen Vorschlägen öffnet der Link nur das Tool, und Sie wählen die Datei dort noch einmal aus.\nKlappt die direkte Übergabe nicht (zum Beispiel weil der Browser-Speicher gesperrt oder voll ist), öffnet sich das Tool ebenfalls ohne Datei. Wählen Sie die Datei dann im Tool neu aus.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "62c7beed61",
+          "path": "src/islands/dropzone/handoff.ts"
+        },
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "62c7beed61",
+          "path": "src/content/toolCatalog.ts"
+        },
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "62c7beed61",
+          "path": "src/i18n/home-ui.ts"
+        }
+      ]
+    },
+    {
+      "id": "startseite.bedienung.datei-direkt-oeffnen.en",
+      "tool_id": "startseite",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Why do I have to select the file again in the tool?",
+      "keywords": [
+        "opens with your file",
+        "select the file again",
+        "choose the file again",
+        "take over the file",
+        "open file directly",
+        "file not taken over",
+        "have to select the file again in the tool"
+      ],
+      "public_url": "https://kodinitools.com/en/",
+      "content": "Only tools marked “Opens with your file” take over the file you dropped on the home page directly: Audio Converter, 19-Band EQ Pro, Audio Normalizer, Audio Cutter (one file at a time) and Image Converter (one file opens the editor, several open batch processing). The file is handed over in your browser’s storage, not uploaded.\nFor all other suggestions the link only opens the tool, and you select the file there once more.\nIf the direct handover fails (for example because browser storage is blocked or full), the tool also opens without the file. Select the file again in the tool.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "62c7beed61",
+          "path": "src/islands/dropzone/handoff.ts"
+        },
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "62c7beed61",
+          "path": "src/content/toolCatalog.ts"
+        },
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "62c7beed61",
+          "path": "src/i18n/home-ui.ts"
+        }
+      ]
+    },
+    {
+      "id": "startseite.bedienung.tool-suche.de",
+      "tool_id": "startseite",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Tool finden: Suche mit Strg+K und „Zuletzt genutzt“",
+      "keywords": [
+        "tool finden",
+        "tool suchen",
+        "tools durchsuchen",
+        "strg k",
+        "strg+k",
+        "cmd k",
+        "suche",
+        "suchfeld",
+        "zuletzt genutzt",
+        "zuletzt verwendet"
+      ],
+      "public_url": "https://kodinitools.com/",
+      "content": "Auf der Startseite öffnet Strg+K (Mac: ⌘+K) oder die Lupe oben rechts das Fenster „Tools durchsuchen“. Tippen Sie eine Aufgabe, einen Tool-Namen oder ein Dateiformat ein, zum Beispiel „lauter machen“, „schneiden“, „HEX“ oder „heic in jpg“. Mit ↑ ↓ wählen Sie einen Treffer, Enter öffnet ihn, Esc schliesst das Fenster.\nOhne Eingabe zeigt das Fenster Ihre Favoriten, „Zuletzt genutzt“ (die letzten fünf geöffneten Tools) und alle Tools. „Zuletzt genutzt“ wird nur in Ihrem Browser gespeichert.\nZusätzlich gibt es auf der Startseite das Suchfeld „Tools durchsuchen…“ und die Kategorien Audio, Bild, Video & Text und Alle Tools. Jede Tool-Karte zeigt, ob das Tool „Im Browser“, auf dem „Server (DE)“ oder „Hybrid“ arbeitet.\nFindet die Suche nichts, probieren Sie einen anderen Begriff oder ein Dateiformat.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "62c7beed61",
+          "path": "src/islands/palette/CommandPalette.vue"
+        },
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "62c7beed61",
+          "path": "src/islands/palette/PaletteDialog.vue"
+        },
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "62c7beed61",
+          "path": "src/islands/palette/search.ts"
+        },
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "62c7beed61",
+          "path": "src/islands/palette/recent.ts"
+        },
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "62c7beed61",
+          "path": "src/i18n/home-ui.ts"
+        },
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "62c7beed61",
+          "path": "src/components/ModernHome.astro"
+        }
+      ]
+    },
+    {
+      "id": "startseite.bedienung.tool-suche.en",
+      "tool_id": "startseite",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Find a tool: search with Ctrl+K and “Recently used”",
+      "keywords": [
+        "find a tool",
+        "search tools",
+        "ctrl k",
+        "ctrl+k",
+        "cmd k",
+        "search",
+        "search field",
+        "recently used",
+        "what does ctrl k do",
+        "search for a tool"
+      ],
+      "public_url": "https://kodinitools.com/en/",
+      "content": "On the home page, Ctrl+K (Mac: ⌘+K) or the magnifier at the top right opens the “Search tools” window. Type a task, a tool name or a file format, for example “make louder”, “trim”, “HEX” or “heic to jpg”. Use ↑ ↓ to pick a result, Enter opens it, Esc closes the window.\nWithout input, the window shows your favorites, “Recently used” (the last five tools you opened) and all tools. “Recently used” is stored only in your browser.\nThe home page also has the search field and the categories Audio, Image, Video & Text and All tools. Every tool card shows whether the tool works “In the browser”, on the “Server (Germany)” or “Hybrid”.\nIf the search finds nothing, try another term or a file format.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "62c7beed61",
+          "path": "src/islands/palette/CommandPalette.vue"
+        },
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "62c7beed61",
+          "path": "src/islands/palette/PaletteDialog.vue"
+        },
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "62c7beed61",
+          "path": "src/islands/palette/search.ts"
+        },
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "62c7beed61",
+          "path": "src/islands/palette/recent.ts"
+        },
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "62c7beed61",
+          "path": "src/i18n/home-ui.ts"
+        },
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "62c7beed61",
+          "path": "src/components/ModernHome.astro"
+        }
+      ]
+    },
+    {
+      "id": "startseite.bedienung.favoriten.de",
+      "tool_id": "startseite",
+      "lang": "de",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Favoriten auf der Startseite: Tools merken und entfernen",
+      "keywords": [
+        "favoriten",
+        "favorit",
+        "meine favoriten",
+        "tool merken",
+        "lesezeichen",
+        "zu favoriten hinzufügen",
+        "aus favoriten entfernen",
+        "alle entfernen",
+        "favoriten sind weg",
+        "favoriten verschwunden"
+      ],
+      "public_url": "https://kodinitools.com/",
+      "content": "Jede Tool-Karte auf der Startseite hat rechts ein Lesezeichen-Symbol „Zu Favoriten hinzufügen“. Ein Klick merkt sich das Tool, es erscheint dann im Bereich „Meine Favoriten“ und in der Suche (Strg+K) ganz oben.\nEin erneuter Klick auf das Symbol („Aus Favoriten entfernen“) nimmt das Tool wieder heraus, „Alle entfernen“ leert die ganze Liste.\nDie Favoriten werden nur in Ihrem Browser auf diesem Gerät gespeichert, ohne Konto. In einem anderen Browser, auf einem anderen Gerät oder nach dem Löschen der Website-Daten sind sie nicht vorhanden.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "62c7beed61",
+          "path": "src/islands/favorites/FavoritesSection.vue"
+        },
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "62c7beed61",
+          "path": "src/islands/favorites/favorites.ts"
+        },
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "62c7beed61",
+          "path": "src/components/ModernHome.astro"
+        },
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "62c7beed61",
+          "path": "src/i18n/home-ui.ts"
+        }
+      ]
+    },
+    {
+      "id": "startseite.bedienung.favoriten.en",
+      "tool_id": "startseite",
+      "lang": "en",
+      "topic": "bedienung",
+      "status": "entwurf",
+      "title": "Favorites on the home page: save and remove tools",
+      "keywords": [
+        "favorites",
+        "favourite",
+        "my favorites",
+        "save a tool",
+        "bookmark",
+        "add to favorites",
+        "remove from favorites",
+        "remove all"
+      ],
+      "public_url": "https://kodinitools.com/en/",
+      "content": "Every tool card on the home page has a bookmark icon “Add to favorites” on the right. One click saves the tool; it then appears in the “My Favorites” section and at the top of the search (Ctrl+K).\nClicking the icon again (“Remove from favorites”) takes the tool out, “Remove all” clears the whole list.\nFavorites are stored only in your browser on this device, without an account. They are not there in another browser, on another device or after clearing the site data.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "62c7beed61",
+          "path": "src/islands/favorites/FavoritesSection.vue"
+        },
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "62c7beed61",
+          "path": "src/islands/favorites/favorites.ts"
+        },
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "62c7beed61",
+          "path": "src/components/ModernHome.astro"
+        },
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "62c7beed61",
+          "path": "src/i18n/home-ui.ts"
+        }
+      ]
+    },
+    {
+      "id": "startseite.ueberblick.tutorials.de",
+      "tool_id": "startseite",
+      "lang": "de",
+      "topic": "ueberblick",
+      "status": "entwurf",
+      "title": "Video-Tutorials zu den Tools",
+      "keywords": [
+        "tutorial",
+        "tutorials",
+        "video tutorial",
+        "anleitungsvideo",
+        "erklärvideo",
+        "video anleitung",
+        "schritt für schritt video",
+        "video-tutorials",
+        "gibt es video-tutorials"
+      ],
+      "public_url": "https://kodinitools.com/tutorials/",
+      "content": "Auf der Seite „Tutorials“ (im Menü der Startseite) finden Sie alle Videos, die die KodiniTools Schritt für Schritt zeigen, zum Beispiel einen Überblick über alle Tools und Anleitungen zu Audio-Konverter, Collage-Maker und Bildkonverter. Unter jedem Video führt ein Link zum ausführlichen Blogbeitrag und einer direkt zum Tool.\nDie Videos liegen auf dem KodiniTools-Server; ein Video wird erst geladen, wenn Sie darauf klicken.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "62c7beed61",
+          "path": "src/i18n/tutorials.ts"
+        },
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "62c7beed61",
+          "path": "src/content/tutorials.ts"
+        },
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "62c7beed61",
+          "path": "src/components/pages/TutorialsPage.astro"
+        }
+      ]
+    },
+    {
+      "id": "startseite.ueberblick.tutorials.en",
+      "tool_id": "startseite",
+      "lang": "en",
+      "topic": "ueberblick",
+      "status": "entwurf",
+      "title": "Video tutorials for the tools",
+      "keywords": [
+        "tutorial",
+        "tutorials",
+        "video tutorial",
+        "how-to video",
+        "explainer video",
+        "video guide",
+        "step by step video",
+        "video tutorials",
+        "are there video tutorials"
+      ],
+      "public_url": "https://kodinitools.com/en/tutorials/",
+      "content": "The “Tutorials” page (in the home page menu) collects every video that shows the KodiniTools step by step, for example an overview of all tools and guides for the Audio Converter, Collage Maker and Image Converter. All videos include English subtitles. Below each video, one link leads to the detailed blog post and one straight to the tool.\nThe videos are hosted on the KodiniTools server; a video is only loaded when you click it.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "62c7beed61",
+          "path": "src/i18n/tutorials.ts"
+        },
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "62c7beed61",
+          "path": "src/content/tutorials.ts"
+        },
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "62c7beed61",
+          "path": "src/components/pages/TutorialsPage.astro"
+        }
+      ]
+    },
+    {
+      "id": "startseite.ueberblick.ueber-kodinitools.de",
+      "tool_id": "startseite",
+      "lang": "de",
+      "topic": "ueberblick",
+      "status": "entwurf",
+      "title": "Wer steckt hinter KodiniTools?",
+      "keywords": [
+        "wer steckt dahinter",
+        "über mich",
+        "betreiber",
+        "entwickler",
+        "wer hat das gemacht",
+        "wer macht kodinitools",
+        "idee melden",
+        "fehler melden"
+      ],
+      "public_url": "https://kodinitools.com/ueber-mich/",
+      "content": "KodiniTools wird von einem einzelnen Entwickler aus der Schweiz gebaut und betreut, einem gelernten Elektrotechniker. Mehr dazu steht auf der Seite „Über mich“ im Menü der Startseite.\nDie Idee: kostenlose, schlanke Werkzeuge ohne Konto, Abo und Tracking. Viele Tools laufen direkt auf Ihrem Gerät; wo Serverleistung nötig ist, läuft sie auf Servern in Deutschland.\nFehler oder Ideen für ein neues Werkzeug können Sie über das Kontaktformular schicken: https://kodinitools.com/kontaktformular/",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "62c7beed61",
+          "path": "src/i18n/about.ts"
+        },
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "62c7beed61",
+          "path": "src/components/pages/AboutPage.astro"
+        }
+      ]
+    },
+    {
+      "id": "startseite.ueberblick.ueber-kodinitools.en",
+      "tool_id": "startseite",
+      "lang": "en",
+      "topic": "ueberblick",
+      "status": "entwurf",
+      "title": "Who is behind KodiniTools?",
+      "keywords": [
+        "who is behind",
+        "about",
+        "operator",
+        "developer",
+        "who made this",
+        "who runs kodinitools",
+        "suggest an idea",
+        "report a bug"
+      ],
+      "public_url": "https://kodinitools.com/en/about/",
+      "content": "KodiniTools is built and maintained by a single developer based in Switzerland, a trained electrical technician. You can read more on the “About” page in the home page menu.\nThe idea: free, lightweight tools without accounts, subscriptions or tracking. Many tools run directly on your device; where server power is needed, it runs on servers in Germany.\nYou can send bug reports or ideas for a new tool through the contact form: https://kodinitools.com/kontaktformular/",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "62c7beed61",
+          "path": "src/i18n/about.ts"
+        },
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "62c7beed61",
+          "path": "src/components/pages/AboutPage.astro"
+        }
+      ]
+    },
+    {
+      "id": "startseite.ueberblick.spenden.de",
+      "tool_id": "startseite",
+      "lang": "de",
+      "topic": "ueberblick",
+      "status": "entwurf",
+      "title": "KodiniTools mit einer Spende unterstützen",
+      "keywords": [
+        "spenden",
+        "spende",
+        "unterstützen",
+        "paypal",
+        "buy me a coffee",
+        "kaffee spendieren",
+        "kostet das etwas",
+        "bezahlen"
+      ],
+      "public_url": "https://kodinitools.com/spenden/",
+      "content": "Alle Tools sind kostenlos, ohne Paywall und ohne Abo. Wer KodiniTools freiwillig unterstützen möchte, findet auf der Seite „Spenden“ (im Menü der Startseite) zwei Wege: PayPal und Buy Me a Coffee, jeweils mit Schaltfläche und QR-Code zum Scannen mit dem Smartphone.\nDen Betrag wählen Sie selbst. Die Spenden decken Server und Hosting und fliessen in die Weiterentwicklung der Tools.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "62c7beed61",
+          "path": "src/i18n/donate.ts"
+        },
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "62c7beed61",
+          "path": "src/components/pages/DonatePage.astro"
+        }
+      ]
+    },
+    {
+      "id": "startseite.ueberblick.spenden.en",
+      "tool_id": "startseite",
+      "lang": "en",
+      "topic": "ueberblick",
+      "status": "entwurf",
+      "title": "Support KodiniTools with a donation",
+      "keywords": [
+        "donate",
+        "donation",
+        "support",
+        "paypal",
+        "buy me a coffee",
+        "buy a coffee",
+        "does it cost anything",
+        "pay"
+      ],
+      "public_url": "https://kodinitools.com/en/donate/",
+      "content": "All tools are free, without a paywall or subscription. If you would like to support KodiniTools voluntarily, the “Donate” page (in the home page menu) offers two ways: PayPal and Buy Me a Coffee, each with a button and a QR code to scan with your phone.\nYou choose the amount. Donations cover servers and hosting and go into further development of the tools.",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "62c7beed61",
+          "path": "src/i18n/donate.ts"
+        },
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "62c7beed61",
+          "path": "src/components/pages/DonatePage.astro"
+        }
+      ]
+    },
+    {
+      "id": "startseite.ueberblick.impressum.de",
+      "tool_id": "startseite",
+      "lang": "de",
+      "topic": "ueberblick",
+      "status": "entwurf",
+      "title": "Impressum und Kontakt",
+      "keywords": [
+        "impressum",
+        "kontakt",
+        "kontaktformular",
+        "anbieter",
+        "adresse",
+        "rechtliches",
+        "haftungsausschluss"
+      ],
+      "public_url": "https://kodinitools.com/impressum/",
+      "content": "Das Impressum steht auf der Seite „Impressum“ (Link unten auf der Startseite). Es nennt den Betreiber der Website mit Kontaktadresse in der Schweiz (Angaben nach Schweizer Recht, Art. 3 Abs. 1 lit. s UWG) sowie Hinweise zu Haftung, Links, Urheberrechten und den Bildern der Bildergalerie.\nFür Fragen, Fehlermeldungen oder Ideen gibt es das Kontaktformular: https://kodinitools.com/kontaktformular/. Die Datenschutzerklärung finden Sie unter https://kodinitools.com/datenschutz/",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "62c7beed61",
+          "path": "src/i18n/imprint.ts"
+        },
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "62c7beed61",
+          "path": "src/components/pages/ImprintPage.astro"
+        }
+      ]
+    },
+    {
+      "id": "startseite.ueberblick.impressum.en",
+      "tool_id": "startseite",
+      "lang": "en",
+      "topic": "ueberblick",
+      "status": "entwurf",
+      "title": "Legal notice and contact",
+      "keywords": [
+        "legal notice",
+        "imprint",
+        "contact",
+        "contact form",
+        "provider",
+        "address",
+        "disclaimer"
+      ],
+      "public_url": "https://kodinitools.com/en/legal-notice/",
+      "content": "The legal notice is on the “Legal notice” page (link at the bottom of the home page). It names the operator of the website with a contact address in Switzerland (information under Swiss law, Art. 3 para. 1 lit. s UWG) and notes on liability, links, copyright and the images in the image gallery.\nFor questions, bug reports or ideas there is the contact form: https://kodinitools.com/kontaktformular/. The privacy policy is at https://kodinitools.com/datenschutz/",
+      "facts": [],
+      "provenance": [
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "62c7beed61",
+          "path": "src/i18n/imprint.ts"
+        },
+        {
+          "repo": "Kodinitools-Home",
+          "commit": "62c7beed61",
+          "path": "src/components/pages/ImprintPage.astro"
+        }
+      ]
+    }
+  ]
+}
