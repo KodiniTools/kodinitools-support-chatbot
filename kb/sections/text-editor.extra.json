@@ -1060,7 +1060,10 @@
         "strg+k",
         "füge",
         "link ein",
-        "füge einen link ein"
+        "füge einen link ein",
+        "hintergrund färben",
+        "hintergrundfarbe",
+        "textmarker"
       ],
       "public_url": "https://kodinitools.com/texteditor/app",
       "content": "Markieren Sie zuerst den Text und klicken Sie dann unter „Stil“ in der Format-Leiste auf Fett (Strg+B), Kursiv (Strg+I), Unterstrichen (Strg+U), Durchgestrichen (Strg+Shift+X) oder Hervorheben (Strg+Shift+H).\n- Textfarbe: unter „Farbe“ eine der acht Schnellfarben oder den Farbwähler „Eigene Textfarbe wählen“. Mit Markierung wird nur der markierte Text eingefärbt, ohne Markierung der ganze Text. „Automatisch (Design)“ nimmt die eigene Farbe wieder weg.\n- Link: Text markieren, „Link“ oder Strg+K, Adresse eingeben, „Übernehmen“. Steht der Cursor in einem Link, öffnet „Link“ das Feld erneut; dort ändern Sie die Adresse oder löschen den Link mit „Entfernen“. Ohne Markierung erscheint „Bitte zuerst Text markieren, um einen Link zu setzen“.\n- Formatierung entfernen: Strg+\\ für den markierten Text.",
@@ -1088,8 +1091,8 @@
         }
       ],
       "approved": {
-        "hash": "3da1863eadaf3bb79f2e83f070921f74917b25571a4ccc11a0c461184735d5bf",
-        "date": "2026-11-30",
+        "hash": "20020f637bfb08e409e46b38bcc9a4a473991a977e7fcd47cf769b1e559da180",
+        "date": "2026-12-31",
         "by": "kodini"
       }
     },
@@ -1115,7 +1118,10 @@
         "remove link",
         "clear formatting",
         "ctrl+b",
-        "ctrl+k"
+        "ctrl+k",
+        "background color",
+        "highlighter",
+        "colour the background"
       ],
       "public_url": "https://kodinitools.com/texteditor/app?lang=en",
       "content": "First select the text, then click bold (Ctrl+B), italic (Ctrl+I), underline (Ctrl+U), strikethrough (Ctrl+Shift+X) or highlight (Ctrl+Shift+H) under “Style” in the format bar.\n- Text color: under “Color”, one of the eight quick colors or the picker “Choose custom text color”. With a selection only the selected text is colored, without a selection the whole text. “Automatic (theme)” removes the custom color.\n- Link: select text, “Link” or Ctrl+K, enter the address, “Apply”. If the cursor is inside a link, “Link” opens the field again; there you change the address or delete the link with “Remove”. Without a selection you see “Select text first to add a link”.\n- Clear formatting: Ctrl+\\ for the selected text.",
@@ -1143,8 +1149,8 @@
         }
       ],
       "approved": {
-        "hash": "a5c1f9b54e4a81637352286e69abd98f8d73a0518f815b764503f8e2486aafe5",
-        "date": "2026-11-29",
+        "hash": "eec330e785066fb096f62f5daaef3bd5aae1b8f8f45ef6328fbc8b0a27fc5dcb",
+        "date": "2026-12-31",
         "by": "kodini"
       }
     },

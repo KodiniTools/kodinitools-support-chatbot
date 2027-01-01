@@ -2499,6 +2499,10 @@
     { "q": "Wie mache ich das Schlagzeug leiser?", "lang": "de", "page": "interaktiver-audioequalizer", "expect": "answer", "tool": "interaktiver-audioequalizer", "hit": "interaktiver-audioequalizer.anleitung.instrument-zu-laut.de" },
     { "q": "Die Hi-Hats sind zu laut", "lang": "de", "page": "interaktiver-audioequalizer", "expect": "answer", "tool": "interaktiver-audioequalizer", "hit": "interaktiver-audioequalizer.anleitung.instrument-zu-laut.de" },
     { "q": "The percussion is too loud", "lang": "en", "page": "interaktiver-audioequalizer", "expect": "answer", "tool": "interaktiver-audioequalizer", "hit": "interaktiver-audioequalizer.anleitung.instrument-zu-laut.en" },
-    { "q": "How do I make the drums quieter?", "lang": "en", "page": "interaktiver-audioequalizer", "expect": "answer", "tool": "interaktiver-audioequalizer", "hit": "interaktiver-audioequalizer.anleitung.instrument-zu-laut.en" }
+    { "q": "How do I make the drums quieter?", "lang": "en", "page": "interaktiver-audioequalizer", "expect": "answer", "tool": "interaktiver-audioequalizer", "hit": "interaktiver-audioequalizer.anleitung.instrument-zu-laut.en" },
+    { "q": "Wie färbe ich den Hintergrund?", "lang": "de", "page": "text-editor", "expect": "answer", "tool": "text-editor", "hit": "text-editor.bedienung.auszeichnung-farbe-link.de" },
+    { "q": "Gibt es einen Textmarker?", "lang": "de", "page": "text-editor", "expect": "answer", "tool": "text-editor", "hit": "text-editor.bedienung.auszeichnung-farbe-link.de" },
+    { "q": "How do I color the background?", "lang": "en", "page": "text-editor", "expect": "answer", "tool": "text-editor", "hit": "text-editor.bedienung.auszeichnung-farbe-link.en" },
+    { "q": "Is there a highlighter?", "lang": "en", "page": "text-editor", "expect": "answer", "tool": "text-editor", "hit": "text-editor.bedienung.auszeichnung-farbe-link.en" }
   ]
 }
